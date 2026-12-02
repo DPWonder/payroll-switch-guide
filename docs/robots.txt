@@ -70,4 +70,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://dpwonder.github.io/payroll-switch-guide/sitemap.xml
+Sitemap: https://payrollswitchguide.com/sitemap.xml

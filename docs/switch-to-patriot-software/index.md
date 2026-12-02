@@ -1,6 +1,6 @@
 # How do I switch to Patriot Software, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-patriot-software/
+Source: https://payrollswitchguide.com/switch-to-patriot-software/
 Checked: 2026-12-02
 
 On December 2, 2026, Patriot Software's own [help article on entering payroll history](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard) said that switching is allowed at any time, and that starting mid-year means entering all earlier payroll history for the current year so that W-2s are accurate.
@@ -90,7 +90,7 @@ Flat monthly fee plus per-worker fee, unlimited payroll runs, billed in arrears 
 
 Accountant partners get 5% to 30% off by client count, and $10 instead of $12 per additional state. The general FAQ page words billing differently: charged "on the first of each month". Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Patriot Software states for new or switching customers
 

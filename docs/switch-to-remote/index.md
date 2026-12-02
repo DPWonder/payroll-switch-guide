@@ -1,6 +1,6 @@
 # How do I switch to Remote, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-remote/
+Source: https://payrollswitchguide.com/switch-to-remote/
 Checked: 2026-12-02
 
 On December 2, 2026, Remote's own [help article on payroll implementation](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote) said that a standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity.
@@ -98,7 +98,7 @@ PEO FAQ says the $99 per employee per month is the administration fee; healthcar
 
 Global Payroll page repeats 'Starting at $19 employee per month', calls it flat per-employee-per-month pricing with no onboarding fees, and says it can be self-serve or fully managed. No US-specific price or tier table is shown. Source: [remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Remote states for new or switching customers
 

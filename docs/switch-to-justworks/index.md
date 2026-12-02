@@ -1,6 +1,6 @@
 # How do I switch to Justworks, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-justworks/
+Source: https://payrollswitchguide.com/switch-to-justworks/
 Checked: 2026-12-02
 
 On December 2, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that enrollment in its PEO can be completed in 2-3 weeks, and that start dates are the 1st or 16th of a month only.
@@ -118,7 +118,7 @@ Payroll-only: an accountant firm's wholesale bill covers base fee, per-person fe
 
 PEO onboarding guide: advanced time tracking costs $8 per active hourly user; accountants and other third-party admins do not count toward team member pricing. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Justworks states for new or switching customers
 

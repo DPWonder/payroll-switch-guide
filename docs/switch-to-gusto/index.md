@@ -1,6 +1,6 @@
 # How do I switch to Gusto, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-gusto/
+Source: https://payrollswitchguide.com/switch-to-gusto/
 Checked: 2026-12-02
 
 On December 2, 2026, Gusto's own [offer page for businesses switching to it](https://gusto.com/go/limited-time-migration) said that a business switching from another payroll provider gets its migration support free if it speaks to Gusto's sales team and creates an account by December 11, 2026, and that most switchers will not run their first Gusto payroll until January.
@@ -84,7 +84,7 @@ Gusto's ADP switching guide (published Jul 21, 2026) lists different figures fro
 
 Add-ons with stated prices include: next-day pay on Simple $15/mo + 3/mo per person; same-day pay $90 per payroll; instant pay $100 per payroll; Time & Attendance Plus $6/mo per person on Simple; health broker integration $6/mo per eligible employee; state tax registration varies by state. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Gusto states for new or switching customers
 

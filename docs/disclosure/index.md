@@ -1,6 +1,6 @@
 # How this site earns, and what every link is
 
-Source: https://dpwonder.github.io/payroll-switch-guide/disclosure/
+Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-02
 
 As of December 2, 2026, this site earns nothing. Every link to a payroll provider on it is a plain link to that provider's own public page, and each button says so: "This is not a referral link."

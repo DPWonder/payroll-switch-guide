@@ -1,6 +1,6 @@
 # How do I switch to QuickBooks Payroll, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-quickbooks-payroll/
+Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
 Checked: 2026-12-02
 
 On December 2, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a mid-year start is supported and needs year-to-date totals for each employee plus company totals for each payday in the current quarter. Its pages gave no time for a switch.
@@ -77,7 +77,7 @@ No annual contract, cancel anytime. Regular base prices are my reading of the fi
 
 Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer QuickBooks Payroll states for new or switching customers
 

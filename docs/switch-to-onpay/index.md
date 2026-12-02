@@ -1,6 +1,6 @@
 # How do I switch to OnPay, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-onpay/
+Source: https://payrollswitchguide.com/switch-to-onpay/
 Checked: 2026-12-02
 
 On December 2, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team moves all prior wages and employee data for free, and that switching works at any time of year.
@@ -93,7 +93,7 @@ Sales tax may be added to the subscription in many states. Mailing year-end form
 
 Inconsistency on the page: in the plan-quiz section the same two bundles show struck-through regular prices of $149 base + $8 and $164 base + $12, not the $139 and $154 shown in the bundles section (add-on prices sum to $139 and $154). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer OnPay states for new or switching customers
 

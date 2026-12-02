@@ -1,6 +1,6 @@
 # How do I switch to Deel, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-deel/
+Source: https://payrollswitchguide.com/switch-to-deel/
 Checked: 2026-12-02
 
 On December 2, 2026, Deel's own [article on switching payroll companies](https://www.deel.com/blog/switching-payroll-companies/) said that small and mid-size businesses can set up payroll in as little as 10 days through self-guided onboarding. The figure was not given separately for US payroll.
@@ -77,7 +77,7 @@ Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 2, 2026
 
 Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees. No self-signup button: each plan's button is 'Book a demo'. The bundle with HR ($22) is priced below standalone US payroll ($29). Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Deel states for new or switching customers
 

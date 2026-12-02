@@ -1,6 +1,6 @@
 # How do I switch to Rippling, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-rippling/
+Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-02
 
 On December 2, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that most small businesses take 1-3 weeks to set up, with about 3 calls with an implementation manager.
@@ -86,7 +86,7 @@ No extra charge for running payroll in multiple states; no minimum headcount; yo
 
 Startup programme: eligible US VC-backed startups get free access to Rippling for 6 months, depending on funding status and stage. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Rippling states for new or switching customers
 

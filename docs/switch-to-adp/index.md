@@ -1,6 +1,6 @@
 # How do I switch to ADP, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-adp/
+Source: https://payrollswitchguide.com/switch-to-adp/
 Checked: 2026-12-02
 
 On December 2, 2026, ADP's own [article on switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) said that many businesses can get up and running in just a few days, and that more complex setups, such as switching mid-year or mid-quarter, may take a few weeks.
@@ -74,7 +74,7 @@ FAQ: no long-term contract and you can cancel at any time; cost depends on payro
 
 Contractor payment bundle: a monthly base price plus a per-contractor fee; fees also apply for year-end tax filings. No amounts shown. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer ADP states for new or switching customers
 

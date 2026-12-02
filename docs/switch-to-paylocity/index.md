@@ -1,6 +1,6 @@
 # How do I switch to Paylocity, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-paylocity/
+Source: https://payrollswitchguide.com/switch-to-paylocity/
 Checked: 2026-12-02
 
 On December 2, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said that a business can change payroll providers at any point, and that a year-end switch needs no prior-year wages entered while a mid-year switch needs the data moved over.
@@ -69,7 +69,7 @@ Small business payroll FAQ says Paylocity charges per employee per month, not pe
 
 A note under the tier table says organizations with 1-50 employees are eligible for Small Business Grow tiers. The page does not say what 51-99 employee firms get. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Paylocity states for new or switching customers
 

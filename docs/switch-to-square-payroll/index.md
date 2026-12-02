@@ -1,6 +1,6 @@
 # How do I switch to Square Payroll, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-square-payroll/
+Source: https://payrollswitchguide.com/switch-to-square-payroll/
 Checked: 2026-12-02
 
 On December 2, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that a midyear switch needs each employee's exact year-to-date gross wages and the old provider's filings or paycheck reports. It gave no overall time for a switch.
@@ -96,7 +96,7 @@ Contractor-only plan does not include automated federal or state tax payments an
 
 Payroll specialist support hours stated as Monday-Friday, 6 a.m.-6 p.m. PT, included on both plans. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Square Payroll states for new or switching customers
 

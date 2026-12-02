@@ -1,6 +1,6 @@
 # How do I switch to SurePayroll, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-surepayroll/
+Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-02
 
 On December 2, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that its staff help move a customer's payroll history at no cost.
@@ -81,7 +81,7 @@ Year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fe
 
 Compare page lists for Full Service: local tax filing $9.99/mo; multiple state tax filing $9.99/mo; accounting integration $4.99/mo; own time clock integration $9.99/mo. No Tax Filing has 4-day processing, upgrade to 2-day $7.99/mo. Source: [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer SurePayroll states for new or switching customers
 

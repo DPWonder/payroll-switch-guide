@@ -1,6 +1,6 @@
 # How do I switch to Paychex, and what does it need from my old provider?
 
-Source: https://dpwonder.github.io/payroll-switch-guide/switch-to-paychex/
+Source: https://payrollswitchguide.com/switch-to-paychex/
 Checked: 2026-12-02
 
 On December 2, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said in its FAQ, in general terms and not as a promise, that a switch can take as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
@@ -74,7 +74,7 @@ Packages start at $65 per month plus $8 per employee. Packages with extra HR, co
 
 The small-business payroll page and the one-employee payroll page show no dollar figures at all; both send the visitor to 'Get a Quote' / 'Get a Free Quote'. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 2, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer Paychex states for new or switching customers
 
