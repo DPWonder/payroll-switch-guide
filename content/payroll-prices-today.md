@@ -1,0 +1,52 @@
+---
+title: What do payroll providers charge per month today?
+slug: payroll-prices-today
+type: tracker
+dated: reading
+checked: 2026-12-02
+description: Each payroll provider's published plan prices, read from its own pricing page every day, with the date, a link, and every earlier reading kept.
+---
+On {{n:day}}, {{n:priced}} of the {{n:n}} payroll providers this site reads showed a dollar price on their own public pages and {{n:unpriced}} showed no price, only a request for a quote ([every reading, with the provider's page linked]({{site}}data/pricing-history.csv)).
+
+The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
+
+## Published plans and prices
+
+{{table:prices}}
+
+## What changed since the last reading
+
+{{changes}}
+
+## Limited-time prices the providers state
+
+{{stated:limited_time_price}}
+
+Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](/offers/)
+
+## How to read this table
+
+- "Base" is a monthly fee for the account. "Per employee" or "per person" is charged for each person paid.
+- A provider with no dollar figure publishes none; this site does not estimate one.
+- Fees outside the monthly price, such as year-end forms, extra states, setup or history entry, are on each provider's own page and in its row on that provider's page here.
+- Every reading is kept, so a price that changes shows up under "What changed": [price history (CSV)]({{site}}data/pricing-history.csv).
+
+## Quick answers
+
+### Which payroll providers publish their prices?
+
+On {{n:day}}, {{n:priced}} of the {{n:n}} providers read showed a dollar price on their own public pages; {{n:unpriced}} asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
+
+### How often are these prices read?
+
+Once a day. Each reading is dated, and earlier readings are kept in a public file, so a change in a published price can be seen.
+
+### Do these prices include tax filing and year-end forms?
+
+It depends on the plan. Each row gives the provider's own description, and each provider's page on this site lists what its pricing page said about extra fees. Ask the provider for a written quote.
+
+## Sources
+
+- [Price history: every reading (CSV)]({{site}}data/pricing-history.csv)
+- [Every provider reading, with the page it came from (CSV)]({{site}}data/provider-facts.csv)
+- [How we check facts]({{site}}how-we-check-facts/)

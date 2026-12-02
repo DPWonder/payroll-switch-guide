@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.DS_Store
+changed-urls.txt
+.claude/
+# The owner's own files: kept in the private repository (see private-sync.sh)
+.private.git/
+CLAUDE.md
+RUNBOOK.md
+RESUME.md
+GROWTH.md
+BRIEF.md
+private-sync.sh
+owner/
+research/providers/
+research/official.csv
+show.py

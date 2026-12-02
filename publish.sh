@@ -1,0 +1,46 @@
+#!/bin/sh
+# Checks every page, rebuilds, publishes to GitHub Pages and tells search engines (IndexNow).
+#   ./publish.sh "what changed"
+set -e
+cd "$(dirname "$0")"
+PY=.venv/bin/python
+git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull first; continuing."
+$PY snapshot.py
+$PY check.py
+$PY build.py
+$PY check.py --built
+git add -A
+git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
+git push -q origin main
+./private-sync.sh "${1:-Update site}" || true
+$PY - <<'PY'
+import json, os, urllib.request
+cfg = json.load(open("site.json"))
+site = f"https://{cfg['host']}{cfg['base']}"
+urls = [l.strip() for l in open("changed-urls.txt")] if os.path.exists("changed-urls.txt") else []
+urls = [u for u in urls if u]
+if not urls:
+    print("No page changed; search engines not notified.")
+    raise SystemExit
+body = json.dumps({"host": cfg["host"], "key": cfg["indexnow_key"],
+                   "keyLocation": f"{site}{cfg['indexnow_key']}.txt", "urlList": urls}).encode()
+req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                             headers={"Content-Type": "application/json; charset=utf-8"})
+try:
+    print("Search engines notified (IndexNow):", urllib.request.urlopen(req, timeout=30).status, f"({len(urls)} pages)")
+except Exception as e:
+    print("IndexNow ping failed:", e)
+PY
+# Wait for GitHub's deploy; ask again if it fails (seen on a sister site).
+R=$($PY -c "import json;print(json.load(open('site.json'))['repo'])"); sha=$(git rev-parse HEAD); tries=0; i=0; live=no
+while [ $i -lt 40 ]; do
+  st=$(gh run list -R $R -w pages-build-deployment -L 1 --json headSha,status,conclusion -q '.[0].headSha+" "+.[0].status+" "+.[0].conclusion' 2>/dev/null || true)
+  case "$st" in
+    "$sha completed success") live=yes; break;;
+    *"completed failure"|*"completed cancelled")
+      [ $tries -ge 6 ] && break
+      tries=$((tries+1)); gh api -X POST repos/$R/pages/builds >/dev/null 2>&1 || true;;
+  esac
+  /bin/sleep 15; i=$((i+1))
+done
+if [ $live = yes ]; then echo "Published and live."; else echo "PUSHED BUT NOT LIVE: GitHub's deploy did not succeed ($st). Run ./publish.sh again later."; fi

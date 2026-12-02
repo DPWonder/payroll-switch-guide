@@ -1,0 +1,106 @@
+[
+ {
+  "slug": "gusto",
+  "name": "Gusto",
+  "page": "switch-to-gusto",
+  "lead_label": "offer page for businesses switching to it",
+  "lead_url": "https://gusto.com/go/limited-time-migration",
+  "lead": "that a business switching from another payroll provider gets its migration support free if it speaks to Gusto's sales team and creates an account by December 11, 2026, and that most switchers will not run their first Gusto payroll until January."
+ },
+ {
+  "slug": "adp",
+  "name": "ADP",
+  "page": "switch-to-adp",
+  "lead_label": "article on switching to RUN",
+  "lead_url": "https://www.adp.com/knowledge/products/run/implementation/switching-to-run",
+  "lead": "that many businesses can get up and running in just a few days, and that more complex setups, such as switching mid-year or mid-quarter, may take a few weeks."
+ },
+ {
+  "slug": "paychex",
+  "name": "Paychex",
+  "page": "switch-to-paychex",
+  "lead_label": "page about switching payroll companies",
+  "lead_url": "https://www.paychex.com/payroll/switch-payroll-companies",
+  "lead": "in its FAQ, in general terms and not as a promise, that a switch can take as few as two business days or up to a few weeks, depending on the provider and how fast you supply information."
+ },
+ {
+  "slug": "quickbooks-payroll",
+  "name": "QuickBooks Payroll",
+  "page": "switch-to-quickbooks-payroll",
+  "lead_label": "help article on adding pay history",
+  "lead_url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US",
+  "lead": "that a mid-year start is supported and needs year-to-date totals for each employee plus company totals for each payday in the current quarter. Its pages gave no time for a switch."
+ },
+ {
+  "slug": "rippling",
+  "name": "Rippling",
+  "page": "switch-to-rippling",
+  "lead_label": "small business page",
+  "lead_url": "https://www.rippling.com/solutions/small-businesses",
+  "lead": "that most small businesses take 1-3 weeks to set up, with about 3 calls with an implementation manager."
+ },
+ {
+  "slug": "onpay",
+  "name": "OnPay",
+  "page": "switch-to-onpay",
+  "lead_label": "page about switching payroll companies",
+  "lead_url": "https://onpay.com/payroll/software/switch-payroll-companies/",
+  "lead": "that its payroll team moves all prior wages and employee data for free, and that switching works at any time of year."
+ },
+ {
+  "slug": "justworks",
+  "name": "Justworks",
+  "page": "switch-to-justworks",
+  "lead_label": "enrollment FAQ for its PEO",
+  "lead_url": "https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs",
+  "lead": "that enrollment in its PEO can be completed in 2-3 weeks, and that start dates are the 1st or 16th of a month only."
+ },
+ {
+  "slug": "square-payroll",
+  "name": "Square Payroll",
+  "page": "switch-to-square-payroll",
+  "lead_label": "help article on signing up",
+  "lead_url": "https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll",
+  "lead": "that a midyear switch needs each employee's exact year-to-date gross wages and the old provider's filings or paycheck reports. It gave no overall time for a switch."
+ },
+ {
+  "slug": "patriot",
+  "name": "Patriot Software",
+  "page": "switch-to-patriot-software",
+  "lead_label": "help article on entering payroll history",
+  "lead_url": "https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard",
+  "lead": "that switching is allowed at any time, and that starting mid-year means entering all earlier payroll history for the current year so that W-2s are accurate."
+ },
+ {
+  "slug": "surepayroll",
+  "name": "SurePayroll",
+  "page": "switch-to-surepayroll",
+  "lead_label": "page about switching",
+  "lead_url": "https://www.surepayroll.com/switch",
+  "lead": "that its staff help move a customer's payroll history at no cost."
+ },
+ {
+  "slug": "paylocity",
+  "name": "Paylocity",
+  "page": "switch-to-paylocity",
+  "lead_label": "guide to switching payroll companies",
+  "lead_url": "https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/",
+  "lead": "that a business can change payroll providers at any point, and that a year-end switch needs no prior-year wages entered while a mid-year switch needs the data moved over."
+ },
+ {
+  "slug": "deel",
+  "name": "Deel",
+  "page": "switch-to-deel",
+  "lead_label": "article on switching payroll companies",
+  "lead_url": "https://www.deel.com/blog/switching-payroll-companies/",
+  "lead": "that small and mid-size businesses can set up payroll in as little as 10 days through self-guided onboarding. The figure was not given separately for US payroll."
+ },
+ {
+  "slug": "remote",
+  "name": "Remote",
+  "page": "switch-to-remote",
+  "lead_label": "help article on payroll implementation",
+  "lead_url": "https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote",
+  "lead": "that a standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity."
+ }
+]

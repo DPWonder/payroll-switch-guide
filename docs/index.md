@@ -1,0 +1,69 @@
+# What does each payroll provider say about switching to it?
+
+Source: https://dpwonder.github.io/payroll-switch-guide/
+Checked: 2026-12-02
+
+On December 2, 2026, 11 of the 13 payroll providers this site reads showed a monthly price on their own public pages, 11 stated how long a switch takes, and 3 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://dpwonder.github.io/payroll-switch-guide/data/provider-facts.csv)).
+
+This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Switching to one provider {#providers}
+
+Each page answers: how do I switch to this provider, and what does it need from my old one?
+
+- [How do I switch to Gusto, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-gusto/)
+- [How do I switch to ADP, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-adp/)
+- [How do I switch to Paychex, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-paychex/)
+- [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-quickbooks-payroll/)
+- [How do I switch to Rippling, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-rippling/)
+- [How do I switch to OnPay, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-onpay/)
+- [How do I switch to Justworks, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-justworks/)
+- [How do I switch to Square Payroll, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-square-payroll/)
+- [How do I switch to Patriot Software, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-patriot-software/)
+- [How do I switch to SurePayroll, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-surepayroll/)
+- [How do I switch to Paylocity, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-paylocity/)
+- [How do I switch to Deel, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-deel/)
+- [How do I switch to Remote, and what does it need from my old provider?](https://dpwonder.github.io/payroll-switch-guide/switch-to-remote/)
+
+## Questions about switching {#questions}
+
+- [Can I switch payroll providers mid-year?](https://dpwonder.github.io/payroll-switch-guide/can-i-switch-payroll-providers-mid-year/)
+- [How long does it take to switch payroll providers?](https://dpwonder.github.io/payroll-switch-guide/how-long-does-it-take-to-switch-payroll-providers/)
+- [When do I have to switch payroll to start on January 1?](https://dpwonder.github.io/payroll-switch-guide/when-to-switch-payroll-to-start-january-1/)
+- [Who files the W-2s if I switch payroll in December or January?](https://dpwonder.github.io/payroll-switch-guide/who-files-w2s-if-i-switch-payroll/)
+
+## Prices and offers, read every day
+
+- [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/) Every published plan price, with each day's reading kept.
+- [Which payroll providers have an offer for new or switching customers?](https://dpwonder.github.io/payroll-switch-guide/offers/) Only offers a provider states on its own page, with its terms and end date.
+
+## Who should not switch now
+
+A switch is not always the right move this month. Each provider page lists the cases its own pages point to. The common ones:
+
+- A payday is closer than the time the new provider says it needs.
+- You cannot yet get this year's payroll reports out of the old system.
+- You are in the middle of a quarter and have not agreed in writing which provider files that quarter's returns.
+- You have not read the notice and termination terms in your current contract.
+
+## Quick answers
+
+### Can I switch payroll providers at any time of year?
+
+Of the 13 providers read on December 2, 2026, 13 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://dpwonder.github.io/payroll-switch-guide/can-i-switch-payroll-providers-mid-year/)
+
+### How long does it take to switch payroll providers?
+
+It depends on the provider. On December 2, 2026, 11 of the 13 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://dpwonder.github.io/payroll-switch-guide/how-long-does-it-take-to-switch-payroll-providers/)
+
+### Does this site earn money from the providers it lists?
+
+Not today. Every provider link on this site is a plain link, labelled as not a referral link. If that changes, the link is disclosed beside the button with what the site earns. See [how this site earns](https://dpwonder.github.io/payroll-switch-guide/disclosure/).
+
+## Sources
+
+- [Every provider reading, with the page it came from (CSV)](https://dpwonder.github.io/payroll-switch-guide/data/provider-facts.csv)
+- [Official facts from IRS, SSA and state pages (CSV)](https://dpwonder.github.io/payroll-switch-guide/data/official.csv)
+- [How we check facts](https://dpwonder.github.io/payroll-switch-guide/how-we-check-facts/)
+
+This page is information, not tax, legal or payroll advice.
