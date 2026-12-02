@@ -35,9 +35,6 @@ date,provider,kind,value,url
 2026-12-02,onpay,plan,"Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker",https://onpay.com/payroll/software/costs-pricing/
 2026-12-02,onpay,plan,"Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker",https://onpay.com/payroll/software/costs-pricing/
 2026-12-02,onpay,offer,First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration.,https://onpay.com/get-started/
-2026-12-02,justworks,plan,Justworks Payroll (payroll-only): $50/month base fee per client + $8/month per employee or contractor. Source is a help article for accountants that calls these the standard Justworks Payroll rates; the public pricing page itself could not be read.,https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing
-2026-12-02,justworks,plan,"Justworks PEO Basic: price could not be read (pricing page blocked). Help article gives no dollar figure; says the admin fee is per employee per month, set by the number of active W-2 employees. Includes payroll, compliance and HR support, workers' comp (required), 401(k) access.",https://help.justworks.com/hc/en-us/articles/360004481791-Pricing
-2026-12-02,justworks,plan,"Justworks PEO Plus: price could not be read (pricing page blocked). Help article gives no dollar figure; Plus is Basic plus access to medical, dental and vision plans, HSA and FSA, One Medical and Teladoc.",https://help.justworks.com/hc/en-us/articles/360004481791-Pricing
 2026-12-02,square-payroll,plan,Full-service payroll: $35/month base + $6/month per person paid,https://squareup.com/us/en/payroll/pricing
 2026-12-02,square-payroll,plan,Contractor-only payroll: $6/month per person paid (no base fee shown),https://squareup.com/us/en/payroll/pricing
 2026-12-02,patriot,plan,Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes.,https://www.patriotsoftware.com/pricing/
@@ -69,3 +66,7 @@ date,provider,kind,value,url
 2026-12-02,remote,plan,"Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company.",https://remote.com/pricing
 2026-12-02,remote,plan,Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor.,https://remote.com/pricing
 2026-12-02,remote,offer,Remote says it will reimburse up to $500 per employee to help offset switching costs.,https://remote.com/global-hr/switching-to-remote-hr
+2026-12-02,justworks,plan,Payroll: $50/month base fee + $8/month per employee,https://www.justworks.com/pricing
+2026-12-02,justworks,plan,"PEO Basic: $79/month per employee, no base fee",https://www.justworks.com/pricing
+2026-12-02,justworks,plan,"PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA)",https://www.justworks.com/pricing
+2026-12-02,justworks,plan,"EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan)",https://www.justworks.com/pricing
