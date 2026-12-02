@@ -27,6 +27,8 @@ Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state wit
 
 ## How long Justworks says a switch takes
 
+Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026.
+
 PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 2, 2026.
 
 Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 2, 2026.
@@ -40,6 +42,8 @@ PEO: customer sends the YTD report; Justworks uses it to track FICA and FUTA and
 Payroll-only: customer uploads history reports in an onboarding task; Justworks Payroll records the previous payroll history so the year's filings and W-2s or 1099s are correct. Cost of this not stated. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 2, 2026.
 
 ## Who does the setup, and what Justworks says it costs
+
+No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 2, 2026.
 
 PEO: customer completes application and invites employees; an onboarding associate makes contact within a couple of days of the start date request and guides to first payroll. Setup fee: not stated. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 2, 2026.
 
@@ -75,6 +79,8 @@ Payroll-only: filings are under the company's own EIN; history reports are reque
 
 ## Other things Justworks's pages say about switching
 
+Accountants moving clients over are told to contact their Justworks relationship manager first. Customers can also move between Justworks Payroll and Justworks PEO; a month or more of notice is requested if possible. Source: [justworks.com/partners/accountants](https://www.justworks.com/partners/accountants), read December 2, 2026.
+
 PEO: end the old payroll, EPLI and health providers as of the day before the confirmed start date; end workers' comp as of the start date. Some providers need a number of days' notice. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 2, 2026.
 
 PEO: close state withholding tax accounts once Justworks has taken over filings; California employers must keep CA tax accounts open and give the details to onboarding. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 2, 2026.
@@ -87,11 +93,20 @@ Leaving a PEO for payroll-only: register state withholding and unemployment acco
 
 ## What Justworks charges, as its pricing page showed on December 2, 2026
 
-- Justworks Payroll (payroll-only): $50/month base fee per client + $8/month per employee or contractor. Source is a help article for accountants that calls these the standard Justworks Payroll rates; the public pricing page itself could not be read.
-- Justworks PEO Basic: price could not be read (pricing page blocked). Help article gives no dollar figure; says the admin fee is per employee per month, set by the number of active W-2 employees. Includes payroll, compliance and HR support, workers' comp (required), 401(k) access.
-- Justworks PEO Plus: price could not be read (pricing page blocked). Help article gives no dollar figure; Plus is Basic plus access to medical, dental and vision plans, HSA and FSA, One Medical and Teladoc.
+- Payroll: $50/month base fee + $8/month per employee.
+- PEO Basic: $79/month per employee, no base fee.
+- PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA)
+- EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan)
 
-Source: [help.justworks.com/hc/en-us/articles/43711761718555-Advis...](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 2, 2026.
+Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 2, 2026.
+
+No volume tiers shown. FAQ says PEO pricing 'starts at' $79 (Basic) and $124 (Plus). Part-time employees (29 or fewer expected hours a week) cost $79 each on both PEO Basic and Plus and are not benefits-eligible; $8 each on Payroll. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 2, 2026.
+
+Add-ons: time tracking $8/month per employee; US-based contractors $8/month per paid contractor (only in months paid); international contractors $39/month per paid contractor plus exchange rate fees; dedicated HR consulting $30/month per employee (PEO only). Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 2, 2026.
+
+Payroll add-on for health insurance access (medical, dental, vision, COBRA admin): $8/month per benefits-eligible employee. Health insurance reimbursements (CHOICE, via Thatch): $25/month per enrolled employee, on Payroll and both PEO plans. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 2, 2026.
+
+Billing: PEO customers are billed on the fifth of each month for every employee with active status (including those on leave and unterminated seasonal staff); Payroll customers on the 15th of the following month for every active member. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 2, 2026.
 
 PEO billing: admin fee charged monthly for each active employee, each employee paid that month and each unpaid owner. Benefits-eligible part-timers (30+ hours) at full-time rate; other part-timers and paid interns at Basic rate. Contractors and vendors billed per one paid per month. Source: [help.justworks.com/hc/en-us/articles/360004481791-Pricing](https://help.justworks.com/hc/en-us/articles/360004481791-Pricing), read December 2, 2026.
 
@@ -101,17 +116,21 @@ Payroll-only add-ons: time tracking $8 per month per non-exempt employee and 109
 
 Payroll-only: an accountant firm's wholesale bill covers base fee, per-person fee, time tracking, benefits per-person fee and state registration fees; it does not cover year-end / quarter-end filing fees, payroll taxes or workers' comp. Amounts of those fees not stated. Source: [help.justworks.com/hc/en-us/articles/43711761718555-Advis...](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 2, 2026.
 
-PEO: international contractors shown as '39$/contractor'; advanced time tracking $8 per active hourly user; accountants and other third-party admins do not count toward team member pricing. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 2, 2026.
+PEO onboarding guide: advanced time tracking costs $8 per active hourly user; accountants and other third-party admins do not count toward team member pricing. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 2, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://dpwonder.github.io/payroll-switch-guide/payroll-prices-today/)
 
 ## Any offer Justworks states for new or switching customers
 
-This could not be read from Justworks's pages on December 2, 2026 (the page did not load for a plain reader). Ask Justworks directly before relying on anything here.
+Not stated. No offer for new or switching customers is shown: no free months, discount, credit or promo code on the pricing page, home page or Payroll product page. Standing claim only: no implementation fee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 2, 2026.
+
+Not an offer, but related: sign-up for the PEO starts with a 'trial account' (terms not given), and new PEO customers may be able to prepay the first year of admin fees; no discount for prepaying is stated. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 2, 2026.
+
+Not stated (no offer shown, so no terms or end date). Time tracking is described as half off for Payroll users at $8/month per employee, with no end date given. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026.
 
 ## Who should not switch now
 
-- An employer whose next payday is closer than the time Justworks states for a switch. Its page said: PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours.
+- An employer whose next payday is closer than the time Justworks states for a switch. Its page said: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours.
 - An employer that cannot yet get its records out of the old system. Justworks asks for: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification.
 - An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
@@ -121,7 +140,7 @@ This could not be read from Justworks's pages on December 2, 2026 (the page did 
 
 ### How long does it take to switch to Justworks?
 
-Justworks's own page, read December 2, 2026, said: PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours.
+Justworks's own page, read December 2, 2026, said: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours.
 
 ### What does Justworks need from my old payroll provider?
 
@@ -133,24 +152,27 @@ Justworks's own page, read December 2, 2026, said: PEO: YTD data lets Justworks 
 
 ## Sources
 
+- [Justworks: justworks.com/pricing](https://www.justworks.com/pricing) (read December 2, 2026)
+- [Justworks: justworks.com/compare](https://www.justworks.com/compare) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports) (read December 2, 2026)
+- [Justworks: justworks.com/platform/payroll](https://www.justworks.com/platform/payroll) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004473152-Employe...](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings) (read December 2, 2026)
+- [Justworks: justworks.com/partners/accountants](https://www.justworks.com/partners/accountants) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/25284070225819-Justw...](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) (read December 2, 2026)
-- [Justworks: justworks.com/pricing](https://www.justworks.com/pricing) (read December 2, 2026)
-- [Justworks: help.justworks.com/hc/en-us/articles/43711761718555-Advis...](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004481791-Pricing](https://help.justworks.com/hc/en-us/articles/360004481791-Pricing) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004431292-Payment...](https://help.justworks.com/hc/en-us/articles/360004431292-Payments-and-Fees) (read December 2, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/26781936949915-Justw...](https://help.justworks.com/hc/en-us/articles/26781936949915-Justworks-Payroll-Time-Tracking-Billing-Admin) (read December 2, 2026)
+- [Justworks: help.justworks.com/hc/en-us/articles/43711761718555-Advis...](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 
-[Open Justworks's own page about switching](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs). This is not a referral link. This site earns nothing if you use it.
+[Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
 This page is information, not tax, legal or payroll advice.
