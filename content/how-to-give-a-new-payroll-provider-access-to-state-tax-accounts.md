@@ -3,11 +3,11 @@ title: How do I give a new payroll provider access to my state tax accounts?
 slug: how-to-give-a-new-payroll-provider-access-to-state-tax-accounts
 type: question
 checked: 2026-12-02
-description: What California, New York and Texas agencies say about letting a payroll provider act on a state tax account, and how the old provider's access ends.
+description: What 15 state agencies say about letting a payroll provider act on a state tax account, and how the old provider's access ends.
 ---
 On December 2, 2026, California's Employment Development Department (EDD) said that an employer cannot itself grant a payroll agent online access in e-Services for Business: the EDD verifies the agent first, then sends the employer a letter saying a third party was granted access ([California EDD, e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)).
 
-Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers California, New York and Texas, from each agency's own pages. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## California
 
@@ -30,6 +30,87 @@ These readings come from two New York agencies, and each names its own form. The
 
 The two Texas readings were seen only through a page summary, not confirmed in the page's own text. Open the Texas Workforce Commission pages linked above before relying on them.
 
+## Twelve more states
+
+These readings are from each state agency's own pages and forms, read in the page's own text on December 2, 2026. They cover the points each agency states; where an agency's page was silent on a point, nothing is listed for it.
+
+### Colorado
+
+- {{official:state_co,0}}
+- {{official:state_co,1}}
+- {{official:state_co,2}}
+- {{official:state_co,3}}
+
+### Florida
+
+- {{official:state_fl,0}}
+- {{official:state_fl,1}}
+- {{official:state_fl,2}}
+
+### Georgia
+
+- {{official:state_ga,0}}
+- {{official:state_ga,1}}
+- {{official:state_ga,2}}
+
+### Illinois
+
+- {{official:state_il,0}}
+- {{official:state_il,1}}
+- {{official:state_il,2}}
+
+### Massachusetts
+
+- {{official:state_ma,0}}
+- {{official:state_ma,1}}
+- {{official:state_ma,2}}
+- {{official:state_ma,3}}
+
+### Michigan
+
+- {{official:state_mi,0}}
+- {{official:state_mi,1}}
+- {{official:state_mi,2}}
+- {{official:state_mi,3}}
+
+### New Jersey
+
+- {{official:state_nj,0}}
+- {{official:state_nj,1}}
+- {{official:state_nj,2}}
+
+### North Carolina
+
+- {{official:state_nc,0}}
+- {{official:state_nc,1}}
+- {{official:state_nc,2}}
+- {{official:state_nc,3}}
+
+### Ohio
+
+- {{official:state_oh,0}}
+- {{official:state_oh,1}}
+- {{official:state_oh,2}}
+
+### Pennsylvania
+
+- {{official:state_pa,0}}
+- {{official:state_pa,1}}
+- {{official:state_pa,2}}
+
+### Virginia
+
+- {{official:state_va,0}}
+- {{official:state_va,1}}
+- {{official:state_va,2}}
+
+### Washington
+
+- {{official:state_wa,0}}
+- {{official:state_wa,1}}
+- {{official:state_wa,2}}
+- {{official:state_wa,3}}
+
 ## What the federal form covers
 
 - {{official:form_8655,3}}
@@ -50,7 +131,7 @@ For any other provider, and any other state, ask the provider which state forms 
 
 ## Ending the old provider's access
 
-Of the three states, the California and Texas readings name a way to end an agent's authority: Manage Third Party Access in California's e-Services for Business, and Form C-43 in Texas. The New York readings do not say how an appointment ends. On the federal side:
+Of the first three states above, the California and Texas readings name a way to end an agent's authority: Manage Third Party Access in California's e-Services for Business, and Form C-43 in Texas. The New York readings do not say how an appointment ends. For the twelve other states, each agency's own wording on removing or changing an agent is in its section above, where the agency states it. On the federal side:
 
 - {{official:form_8655_change_agent,0}}
 

@@ -89,6 +89,22 @@ Discount applies to the monthly base price only, first 3 months, new QuickBooks 
 
 End date: banner says "Ends 12/04". Fine print gives no date and says Intuit may modify or end the offer at any time. Free trial likewise excludes per-employee, per-contractor and state tax filing fees and auto-charges at the end. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
 
+## If you later leave QuickBooks Payroll: what its own pages say
+
+**How to cancel.** QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 2, 2026.
+
+Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 2, 2026.
+
+**Notice and fees.** Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 2, 2026.
+
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 2, 2026.
+
+**Your records afterwards.** QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 2, 2026.
+
+**Who files after you leave.** Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 2, 2026.
+
+If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer with a payday in the next few days. QuickBooks Payroll's pages read on December 2, 2026 did not state how long a switch takes, so there is no stated time to plan around.
@@ -118,6 +134,8 @@ QuickBooks Payroll's own page, read December 2, 2026, said: Yes, current-year on
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US) (read December 2, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/) (read December 2, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 2, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) (read December 2, 2026)
+- [QuickBooks Payroll: intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 

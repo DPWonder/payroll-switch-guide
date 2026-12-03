@@ -43,7 +43,7 @@ Form 8655 is a federal form. Its line 19 can cover related state or local return
 - Texas: Form C-42 authorises an individual or service company to represent the employer before TWC. It is submitted online in Unemployment Tax Services (Account Info tab, Third Party Authorization, signed by DocuSign) by an owner, partner or officer. Form C-43 revokes it. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/forms/c-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42).
 - Texas: TWC says a new Texas Unemployment System (TxUS) will replace current systems, go-live date still being finalised. Employers using an agent will need a new TWC Agent ID from the agent and then add the agent themselves. Existing C-42s: not stated. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/texas-unemploymen...](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement).
 
-For any other state, ask the state agency or the new provider what it needs.
+Twelve more states' agency pages are quoted on [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/) For any other state, ask the state agency or the new provider what it needs.
 
 ## What stays with the employer
 

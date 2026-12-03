@@ -45,7 +45,7 @@ Form 8655 is a federal form. Its line 19 can cover related state or local return
 - Texas: {{official:state_tx,0}}
 - Texas: {{official:state_tx,1}}
 
-For any other state, ask the state agency or the new provider what it needs.
+Twelve more states' agency pages are quoted on [How do I give a new payroll provider access to my state tax accounts?](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/) For any other state, ask the state agency or the new provider what it needs.
 
 ## What stays with the employer
 
