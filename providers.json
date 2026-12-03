@@ -102,5 +102,29 @@
   "lead_label": "help article on US payroll implementation",
   "lead_url": "https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work",
   "lead": "that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters."
+ },
+ {
+  "slug": "paycor",
+  "name": "Paycor",
+  "page": "switch-to-paycor",
+  "lead_label": "implementation page",
+  "lead_url": "https://www.paycor.com/implementation-onboarding/",
+  "lead": "that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live."
+ },
+ {
+  "slug": "paycom",
+  "name": "Paycom",
+  "page": "switch-to-paycom",
+  "lead_label": "switching checklist",
+  "lead_url": "https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/",
+  "lead": "that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months."
+ },
+ {
+  "slug": "trinet",
+  "name": "TriNet",
+  "page": "switch-to-trinet",
+  "lead_label": "payroll page",
+  "lead_url": "https://www.trinet.com/payroll",
+  "lead": "that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks."
  }
 ]

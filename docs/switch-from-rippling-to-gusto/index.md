@@ -1,7 +1,7 @@
 # How do I switch from Rippling to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-rippling-to-gusto/
-Checked: 2026-12-02
+Checked: 2026-12-03
 
 On December 2, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
 
@@ -55,7 +55,7 @@ The reports each provider asks for are listed together on [What reports do I nee
 
 Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
 
-Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 2, 2026.
+Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 3, 2026.
 
 Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
 
@@ -63,9 +63,9 @@ Gusto's published plan prices, read every day, are on [What do payroll providers
 
 ### How long Gusto says a switch takes
 
-Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 2, 2026.
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 3, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 2, 2026.
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 3, 2026.
 
 Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 2, 2026.
 
@@ -131,9 +131,9 @@ At least thirty (30) days written notice of non-renewal before the subscription 
 
 What Gusto's own pages said about timing:
 
-Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 2, 2026.
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 3, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 2, 2026.
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 3, 2026.
 
 Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 2, 2026.
 

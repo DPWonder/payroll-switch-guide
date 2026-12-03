@@ -1,107 +1,109 @@
 # How do I switch to QuickBooks Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
-Checked: 2026-12-02
+Checked: 2026-12-03
 
-On December 2, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
+On December 3, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
 
 Everything below is what QuickBooks Payroll's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps QuickBooks Payroll describes
 
-Import route: Start onboarding; answer Yes to having paid employees this year; Add your team > Upload reports; pick old provider; upload the reports it lists; expert reviews the import; review team; enter tax info and e-sign; match taxes; confirm YTD and quarter totals; connect bank. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 2, 2026.
+Import route: Start onboarding; answer Yes to having paid employees this year; Add your team > Upload reports; pick old provider; upload the reports it lists; expert reviews the import; review team; enter tax info and e-sign; match taxes; confirm YTD and quarter totals; connect bank. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 3, 2026.
 
-Manual route: add every employee paid this year (including leavers); Payroll > Overview > Add your payroll history; enter each employee's year-to-date amounts; then enter company totals for each payday in the current quarter. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 2, 2026.
+Manual route: add every employee paid this year (including leavers); Payroll > Overview > Add your payroll history; enter each employee's year-to-date amounts; then enter company totals for each payday in the current quarter. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 3, 2026.
 
-Blog list: agree services and start date with new provider; send business, employee and tax history; arrange cancellation with old provider; name an internal owner; tell employees; set up the new account and check the first payroll. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 2, 2026.
+Blog list: agree services and start date with new provider; send business, employee and tax history; arrange cancellation with old provider; name an internal owner; tell employees; set up the new account and check the first payroll. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 3, 2026.
 
 ## What QuickBooks Payroll says it needs from your old provider
 
-Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 2, 2026.
+Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 3, 2026.
 
-Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 2, 2026.
+Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 3, 2026.
 
-For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 2, 2026.
+For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long QuickBooks Payroll says a switch takes
 
-Not stated in either help article or on the pricing page. Blog FAQ only: plan at least one month ahead and finish the first payroll run within the first month. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 2, 2026.
+Not stated in either help article or on the pricing page. Blog FAQ only: plan at least one month ahead and finish the first payroll run within the first month. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether QuickBooks Payroll brings over your payroll history
 
-Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 2, 2026.
+Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 3, 2026.
 
-From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 2, 2026.
+From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what QuickBooks Payroll says it costs
 
-Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 2, 2026.
+Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date QuickBooks Payroll states
 
-Not stated. No QuickBooks cutoff date stated anywhere read. Blog only says a January 1 start means preparing in December and points to a calendar that is an image (not readable as text). Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 2, 2026.
+Not stated. No QuickBooks cutoff date stated anywhere read. Blog only says a January 1 start means preparing in December and points to a calendar that is an image (not readable as text). Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to QuickBooks Payroll mid-year or mid-quarter
 
-Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 2, 2026.
+Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 3, 2026.
 
-Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 2, 2026.
+Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to QuickBooks Payroll
 
-Entered pay history goes onto employees' W-2s and other payroll tax forms. Some federal or state annual forms need totals by quarter, taken from the prior provider's quarterly tax liability report. Who files forms for pre-switch quarters: not stated. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 2, 2026.
+Entered pay history goes onto employees' W-2s and other payroll tax forms. Some federal or state annual forms need totals by quarter, taken from the prior provider's quarterly tax liability report. Who files forms for pre-switch quarters: not stated. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 3, 2026.
 
-Blog: if the new provider runs the first payroll of the new year it has what it needs to file quarterly and year-end forms. Employees lose access to old paystubs; advises printing a year's worth. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 2, 2026.
+Blog: if the new provider runs the first payroll of the new year it has what it needs to file quarterly and year-end forms. Employees lose access to old paystubs; advises printing a year's worth. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things QuickBooks Payroll's pages say about switching
 
-Pay history can be edited only until a paycheck has been created; after that the customer must contact support. In the import route, tax matching locks once you continue. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 2, 2026.
+Pay history can be edited only until a paycheck has been created; after that the customer must contact support. In the import route, tax matching locks once you continue. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 3, 2026.
 
-Fine print: automated tax payments and filings cover federal and state only; local taxes need the user to print and upload forms; Workforce Payroll (lowest plan) has no local tax payments or filings. E-services enrollment required. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+Fine print: automated tax payments and filings cover federal and state only; local taxes need the user to print and upload forms; Workforce Payroll (lowest plan) has no local tax payments or filings. E-services enrollment required. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-Help articles still use the old plan names (Payroll Core, Premium, Elite); the pricing page now sells Workforce Payroll, Workforce Premium, Workforce Elite. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 2, 2026.
+Help articles still use the old plan names (Payroll Core, Premium, Elite); the pricing page now sells Workforce Payroll, Workforce Premium, Workforce Elite. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 3, 2026.
 
-## What QuickBooks Payroll charges, as its pricing page showed on December 2, 2026
+## What QuickBooks Payroll charges, as its pricing page showed on December 3, 2026
 
 - Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months)
 - Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months)
 - Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months)
 
-Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-70% off the base price for 3 months, banner "Ends 12/04". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+70% off the base price for 3 months, banner "Ends 12/04". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-No annual contract, cancel anytime. Regular base prices are my reading of the first figure on each card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+No annual contract, cancel anytime. Regular base prices are my reading of the first figure on each card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
+
+Workers' Comp Payment Service, for a workers' comp policy through NEXT, has its own monthly fee, currently $5, added to the Intuit invoice. It needs an active paid Workforce plan. That insurance is not offered in OH, ND, WA or WY. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any offer QuickBooks Payroll states for new or switching customers
 
-"Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+"Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
-End date: banner says "Ends 12/04". Fine print gives no date and says Intuit may modify or end the offer at any time. Free trial likewise excludes per-employee, per-contractor and state tax filing fees and auto-charges at the end. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 2, 2026.
+End date: banner says "Ends 12/04". Fine print gives no date and says Intuit may modify or end the offer at any time. Free trial likewise excludes per-employee, per-contractor and state tax filing fees and auto-charges at the end. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 3, 2026.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -136,7 +138,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ## Who should not switch now
 
-- An employer with a payday in the next few days. QuickBooks Payroll's pages read on December 2, 2026 did not state how long a switch takes, so there is no stated time to plan around.
+- An employer with a payday in the next few days. QuickBooks Payroll's pages read on December 3, 2026 did not state how long a switch takes, so there is no stated time to plan around.
 - An employer that cannot yet get its records out of the old system. QuickBooks Payroll asks for: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
 - An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
@@ -146,23 +148,23 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ### What does QuickBooks Payroll need from my old payroll provider?
 
-QuickBooks Payroll's own page, read December 2, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
+QuickBooks Payroll's own page, read December 3, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
 
 ### Can I switch to QuickBooks Payroll in the middle of the year?
 
-QuickBooks Payroll's own page, read December 2, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
+QuickBooks Payroll's own page, read December 3, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
 
 ### Does QuickBooks Payroll move my payroll history over?
 
-QuickBooks Payroll's own page, read December 2, 2026, said: Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it.
+QuickBooks Payroll's own page, read December 3, 2026, said: Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it.
 
 ## Sources
 
-- [QuickBooks Payroll: quickbooks.intuit.com/payroll](https://quickbooks.intuit.com/payroll/) (read December 2, 2026)
-- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) (read December 2, 2026)
-- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US) (read December 2, 2026)
-- [QuickBooks Payroll: quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/) (read December 2, 2026)
-- [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 2, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/payroll](https://quickbooks.intuit.com/payroll/) (read December 3, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) (read December 3, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US) (read December 3, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/) (read December 3, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 3, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) (read December 2, 2026)
 - [QuickBooks Payroll: intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)

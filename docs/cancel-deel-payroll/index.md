@@ -1,7 +1,7 @@
 # How do I cancel Deel Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-deel-payroll/
-Checked: 2026-12-02
+Checked: 2026-12-03
 
 On December 2, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 2, 2026.
 
@@ -21,7 +21,7 @@ Not stated: no help-centre article was found on ending Deel Payroll - US alone w
 
 ## Notice and fees Deel states
 
-This could not be read from Deel's pages on December 2, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+This could not be read from Deel's pages on December 3, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
 The notice and any fee that apply to a business are the ones in its own Deel agreement.
 
@@ -78,7 +78,7 @@ Each line repeats something in the readings above. None of it is advice.
 
 What Deel's own pages said about notice and fees:
 
-This could not be read from Deel's pages on December 2, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+This could not be read from Deel's pages on December 3, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
 ### Can I still get W-2s after cancelling Deel?
 
@@ -98,7 +98,7 @@ Not stated: no Deel help-centre article found says who files the quarter's retur
 
 Deel's pages put notice and fees together, so the readings are the same ones:
 
-This could not be read from Deel's pages on December 2, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+This could not be read from Deel's pages on December 3, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
 The notice that binds a business is the one in its own Deel agreement, which this site has not read.
 

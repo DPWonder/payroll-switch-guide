@@ -42,6 +42,7 @@ https://payrollswitchguide.com/switch-from-paychex-to-gusto/
 https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/
 https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/
 https://payrollswitchguide.com/switch-from-rippling-to-gusto/
+https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/
 https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
 https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
@@ -59,3 +60,6 @@ https://payrollswitchguide.com/switch-to-surepayroll/
 https://payrollswitchguide.com/switch-to-paylocity/
 https://payrollswitchguide.com/switch-to-deel/
 https://payrollswitchguide.com/switch-to-remote/
+https://payrollswitchguide.com/switch-to-paycor/
+https://payrollswitchguide.com/switch-to-paycom/
+https://payrollswitchguide.com/switch-to-trinet/
