@@ -441,6 +441,20 @@ def expand(body, pages_by_type):
         if kind == "official":
             key, _, i = arg.partition(",")
             return official_line(key, int(i or 0))
+        if kind in ("pfacts", "pday"):
+            # ONE provider: {{pfacts:<provider-slug>,<field>}} is its readings for one field, written as on its own page
+            # (each row with its source and date, or the plain "did not state this"); {{pday:<provider-slug>,<field>}} is
+            # the day the first of those rows was read. A misspelt provider or field stops the build: it must never
+            # print "did not state this" about a provider because of a typing mistake, nor show an owner-only row.
+            slug, _, field = (x.strip() for x in arg.partition(","))
+            p = next((x for x in PROVIDERS if x["slug"] == slug), None)
+            if not p or not any(r["topic"] in ("switching", "offer", "pricing", "leaving")
+                                for d in FACTS.values() for r in d.get(field, [])):
+                raise SystemExit(f"{m.group(0)}: needs the slug of a provider that has been read and a field its public rows use")
+            if kind == "pfacts":
+                return fact_paragraphs(p, field)
+            first = (rows(slug, field, True) or rows(slug, field) or [{}])[0]
+            return long(first.get("date_read") or read_day(slug))
         raise SystemExit(f"unknown token {m.group(0)}")
     return re.sub(r"\{\{([^}]+)\}\}", tok, body)
 

@@ -46,7 +46,6 @@ These come from the IRS, not from any provider, and they apply whoever runs your
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- 
 - The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 

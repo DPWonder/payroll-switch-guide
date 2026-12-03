@@ -110,6 +110,24 @@ Available to clients who sign a committed contract for at least 1 year. No end d
 
 Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 2, 2026.
 
+## If you later leave Remote: what its own pages say
+
+**How to cancel.** Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
+
+Help article on cancelling a Remote contract (shown as updated over 1 year ago) is written for employees hired through Remote: all must be off-boarded, Remote processes final salary and payslip, confirms by email and issues the final invoice. It gives no steps for payroll-only customers. Source: [support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract), read December 2, 2026.
+
+**Notice and fees.** Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
+
+General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
+
+**Your records afterwards.** A company account can be deleted only if nobody invited to it has logged in. Where an employee was hired, Remote says it cannot delete all personal data; it archives the profile and erases data in line with the statutory requirements of the worker's jurisdiction. Source: [support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account), read December 2, 2026.
+
+Not stated: the Payroll Services terms do not say how long payroll records or tax forms stay available after the service ends. They say using the platform does not relieve the customer of its own legal duty to keep payroll records. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
+
+**Who files after you leave.** Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
+
+Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Remote states for a switch. Its page said: A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Marketing page says payroll will be running 'in weeks, not months'. Its FAQ gives a range only for EOR switches: a few weeks to a couple of months. No figure specific to US payroll or the US PEO. Bank account verification by test transactions 'may take a couple of days'. No overall timeline is given in this US article.
@@ -144,6 +162,9 @@ Remote's own page, read December 2, 2026, said: Mid-year go-live is supported: Y
 - [Remote: support.remote.com/peo/client-onboarding/what-is-a-peo-an...](https://support.remote.com/peo/client-onboarding/what-is-a-peo-and-how-does-it-work) (read December 2, 2026)
 - [Remote: support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for) (read December 2, 2026)
 - [Remote: remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll) (read December 2, 2026)
+- [Remote: remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service) (read December 2, 2026)
+- [Remote: support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract) (read December 2, 2026)
+- [Remote: support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 

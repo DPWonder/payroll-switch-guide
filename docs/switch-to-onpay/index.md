@@ -103,6 +103,22 @@ The free 30 days begin once the 7-step self-onboarding is done and the bank acco
 
 Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 2, 2026.
 
+## If you later leave OnPay: what its own pages say
+
+**How to cancel.** In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 2, 2026.
+
+Terms of Service (updated February 12, 2025): the service continues until the client or OnPay gives thirty (30) days' prior written notice, unless it is ended for cause. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 2, 2026.
+
+**Notice and fees.** Terms of Service (updated February 12, 2025): 30 days' prior written notice from either side. No cancellation or early termination fee is named. OnPay may recover its costs, including attorneys' fees, tied to a termination or to collecting amounts due. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 2, 2026.
+
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 2, 2026.
+
+**Your records afterwards.** After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 2, 2026.
+
+Terms of Service (updated February 12, 2025) say using the service does not relieve the client of its own legal duty to keep records. They do not say how long OnPay keeps records available after the service ends. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 2, 2026.
+
+**Who files after you leave.** You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time OnPay states for a switch. Its page said: Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. During setup OnPay recommends choosing a first check date at least one week away, to give its team time to set the account up. Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given.
@@ -142,6 +158,8 @@ OnPay's own page, read December 2, 2026, said: Switch page says switching works 
 - [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 2, 2026)
 - [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 2, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 2, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) (read December 2, 2026)
+- [OnPay: onpay.com/terms-of-service](https://onpay.com/terms-of-service/) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 

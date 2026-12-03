@@ -87,6 +87,18 @@ Through an existing user's referral link, a new customer gets $500 in Prepaid Bi
 
 PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 2, 2026.
 
+## If you later leave Deel: what its own pages say
+
+**How to cancel.** Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 2, 2026.
+
+Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 2, 2026.
+
+**Your records afterwards.** Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 2, 2026.
+
+While a US payroll client: a year-to-date report (all payroll detail from the start of the year, including employees terminated that year) is requested from Support, which sends it back for review. The article does not say whether this is available after leaving. Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 2, 2026.
+
+Not stated: the article on closing the organization account does not say whether admins can still reach payroll records or tax forms afterwards, or for how long. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Deel states for a switch. Its page said: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days.
@@ -123,6 +135,9 @@ Deel's own page, read December 2, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report) (read December 2, 2026)
 - [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 2, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 2, 2026)
+- [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 2, 2026)
+- [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 2, 2026)
+- [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 

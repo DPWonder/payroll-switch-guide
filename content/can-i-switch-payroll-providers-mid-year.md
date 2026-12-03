@@ -23,7 +23,7 @@ What changes mid-year is the paperwork: the new provider needs the pay history f
 - {{official:one_941_per_quarter,0}}
 - {{official:employer_stays_liable,3}}
 - {{official:form_8655_change_agent,0}}
-- {{official:ss_wage_base_2026,1}}
+- {{official:ss_wage_base_2026,0}}
 - {{official:futa_wage_base,0}}
 - {{official:peo_wage_base,0}}
 - {{official:records_keep,0}}

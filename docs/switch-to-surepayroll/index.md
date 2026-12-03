@@ -95,6 +95,14 @@ Credits show on the invoice. Covers only base and per-employee payroll fees; exc
 
 A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 2, 2026.
 
+## If you later leave SurePayroll: what its own pages say
+
+**How to cancel.** Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 2, 2026.
+
+Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 2, 2026.
+
+**Notice and fees.** Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time SurePayroll states for a switch. Its page said: Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch.
@@ -126,6 +134,8 @@ SurePayroll's own page, read December 2, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch) (read December 2, 2026)
 - [SurePayroll: surepayroll.com/payroll](https://www.surepayroll.com/payroll) (read December 2, 2026)
 - [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 2, 2026)
+- [SurePayroll: surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use) (read December 2, 2026)
+- [SurePayroll: secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 

@@ -77,6 +77,8 @@ for p in pages:
         bad(f"description is {len(p['description'])} characters (160 at most)")
     if "{{" in body or "{{" in p["title"]:
         bad("unexpanded {{token}}")
+    if re.search(r"^[-*] *$", body, re.M):
+        bad("empty bullet (a token pointing at a reading that does not exist?)")
     main = body.split("## Sources")[0]
     text = re.sub(r"\]\([^)]*\)", "]", main)
     # what a provider's own page said is a reading, shown under "its page said"; the word rules are for OUR words only

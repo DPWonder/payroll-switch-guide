@@ -25,7 +25,6 @@ These come from the IRS, not from any provider, and they apply whoever runs your
 - {{official:w2_due_date_2026,0}}
 - {{official:w2_due_date_2026,1}}
 - {{official:form_941_due,0}}
-- {{official:form_941_due,1}}
 - {{official:form_940_due,0}}
 - {{official:employer_stays_liable,4}}
 

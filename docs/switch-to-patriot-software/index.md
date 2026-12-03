@@ -100,6 +100,30 @@ No end date, eligibility rule or terms shown; page calls it "the current" offer.
 
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 2, 2026.
 
+## If you later leave Patriot Software: what its own pages say
+
+**How to cancel.** In the account, at any time: Settings > Manage Subscription > Add or Cancel Software, click the active product, pick a reason, answer the follow-up questions and Save Changes. Enter every payroll you still need first; after cancelling, no more payrolls can be entered. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 2, 2026.
+
+Full-Service Payroll adds a step: pick an end date for tax filing (actual cancellation date, end of the month, end of the quarter or end of the year), say whether the next Form 941 is your final one, review whose tax duties are whose, then click Cancel Software. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 2, 2026.
+
+**Notice and fees.** Month-to-month, no contract and no cancellation fee. Billing is in arrears: cancel mid-month and you pay only for the days the product was active, on an invoice dated the first of the following month. No notice period is stated. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 2, 2026.
+
+If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charges the existing base price for each additional month upfront; through year-end, the rest of the year's balance is billed upfront. If it is refunding tax collections, it shows the refund amount. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 2, 2026.
+
+Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 2, 2026.
+
+**Your records afterwards.** After cancelling you can still log in to view and download all reports, Full-Service tax filings, collections and deposits, and Forms W-2, W-3, 1099 and 1096. Employees and contractors keep lifetime access to their worker portal for pay stubs, W-2s and 1099s. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 2, 2026.
+
+Cancelling does not erase your data. You can still generate, download and print W-2s and W-3s at year-end after cancelling, provided the account was in good standing when cancelled. Source: [help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription), read December 2, 2026.
+
+Subscription Agreement (no date shown on the page): on termination, access changes to read only. Patriot is not obliged to keep your data for more than one year from the effective date of the termination notice and may delete it after that. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 2, 2026.
+
+**Who files after you leave.** Full-Service Payroll: you choose the end date. Patriot files and deposits payroll taxes through that date; cancel before year-end without a December 31 end date and Patriot does not handle year-end filings. Choose 12/31 and it files the fourth quarter and year-end. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 2, 2026.
+
+Patriot may not file W-2s for you, depending on your cancellation date; you generate the forms in the software and handle the filing if Patriot does not. Source: [help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription), read December 2, 2026.
+
+Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Patriot Software states for a switch. Its page said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.
@@ -139,6 +163,9 @@ Patriot Software's own page, read December 2, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service) (read December 2, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/16100700-how-do-i-en...](https://help.patriotsoftware.com/en/articles/16100700-how-do-i-enter-existing-time-off-balances-when-switching-from-another-payroll-provider) (read December 2, 2026)
 - [Patriot Software: signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250) (read December 2, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product) (read December 2, 2026)
+- [Patriot Software: patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/) (read December 2, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 
