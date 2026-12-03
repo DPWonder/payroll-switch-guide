@@ -28,4 +28,10 @@ It is not a payroll provider, an accounting firm or a law firm, and it is not ru
 
 ## Cookies and counting
 
-This site sets no cookies and loads no trackers today. If visit counting is added, this page will say which tool, what it stores, and how to turn it off.
+Since December 2, 2026 this site counts visits with Google Analytics, a tool made by Google. No other tracker is loaded, and the site shows no ads.
+
+What it stores: two cookies in your browser, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number that tells one browser from another. They do not hold your name or email address, and this site has no forms that ask for either.
+
+What it counts: which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, and presses on a button that leads to a provider's own site.
+
+How to turn it off: switch on "Do Not Track" or Global Privacy Control in your browser and this site does not load the counter at all. Google's own [opt-out add-on](https://tools.google.com/dlpage/gaoptout) and any content blocker also stop it. Every page reads the same with the counter off.

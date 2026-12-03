@@ -1,0 +1,15 @@
+<script>
+/* Visit counting (Google Analytics). Not loaded when the browser sends Do Not Track or Global Privacy Control. See /disclosure/. */
+(function(){
+  var n=navigator;
+  if(n.globalPrivacyControl||n.doNotTrack==="1"||window.doNotTrack==="1")return;
+  var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-KS79SCNB";document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){dataLayer.push(arguments);};
+  gtag("js",new Date());
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[data-out]");
+    if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
+  });
+})();
+</script>

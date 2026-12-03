@@ -19,6 +19,21 @@
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v=dc4914c0">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How this site earns, and what every link is", "description": "Payroll Switch Guide earns nothing today. If a provider's referral link is ever added, it is named beside the button with what the site earns.", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://payrollswitchguide.com/disclosure/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/"}}</script>
+<script>
+/* Visit counting (Google Analytics). Not loaded when the browser sends Do Not Track or Global Privacy Control. See /disclosure/. */
+(function(){
+  var n=navigator;
+  if(n.globalPrivacyControl||n.doNotTrack==="1"||window.doNotTrack==="1")return;
+  var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-KS79SCNB";document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){dataLayer.push(arguments);};
+  gtag("js",new Date());
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[data-out]");
+    if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
+  });
+})();
+</script>
 </head>
 <body class="t-site">
 <a class="skip" href="#main">Skip to the page</a>
@@ -54,7 +69,10 @@
 <h2 id="what-this-site-is-not">What this site is not</h2>
 <p>It is not a payroll provider, an accounting firm or a law firm, and it is not run by or affiliated with any provider named on it. It is information, not tax, legal or payroll advice. Switching payroll has real tax and filing consequences, so ask your accountant about your own case.</p>
 <h2 id="cookies-and-counting">Cookies and counting</h2>
-<p>This site sets no cookies and loads no trackers today. If visit counting is added, this page will say which tool, what it stores, and how to turn it off.</p>
+<p>Since December 2, 2026 this site counts visits with Google Analytics, a tool made by Google. No other tracker is loaded, and the site shows no ads.</p>
+<p>What it stores: two cookies in your browser, <code>_ga</code> and one whose name starts with <code>_ga_</code>, each kept for up to two years. They hold a random number that tells one browser from another. They do not hold your name or email address, and this site has no forms that ask for either.</p>
+<p>What it counts: which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, and presses on a button that leads to a provider's own site.</p>
+<p>How to turn it off: switch on "Do Not Track" or Global Privacy Control in your browser and this site does not load the counter at all. Google's own <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">opt-out add-on</a> and any content blocker also stop it. Every page reads the same with the counter off.</p>
 
 <p class="fine">This page is information, not tax, legal or payroll advice. It reports what each provider's own pages and official government pages said on the date shown. Pages change; open the source before you act, and ask your accountant about your own case.</p>
 </article>
