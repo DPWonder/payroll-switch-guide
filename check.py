@@ -53,6 +53,19 @@ for slug, by_field in build.FACTS.items():
             if r["topic"] in ("switching", "offer", "pricing", "leaving") and not build.silent(r["value"]) and TOOLTALK.search(r["value"]):
                 problems.append(f"{slug}.csv [{r['field']}]: reader's tool note in a public value: {TOOLTALK.search(r['value']).group(0)!r} in {r['value'][:90]!r}")
 
+# an owner-only reading (topic partner, or meta outside the public meta fields) never reaches a page
+PRIVATE = set()
+for by_field in build.FACTS.values():
+    for rs in by_field.values():
+        for r in rs:
+            if (r["topic"] == "partner" or (r["topic"] == "meta" and r["field"] not in build.META_FIELDS)) \
+                    and len(r["value"]) > 30 and not build.silent(r["value"]):
+                PRIVATE.add(build.md_cell(build.sentence(r["value"])))
+for p in pages:
+    for v in PRIVATE:
+        if v in p["body"]:
+            problems.append(f"{p['slug']}: shows an owner-only reading (partner or meta): {v[:80]!r}")
+
 # a provider's hand-written opening fact: its figures and its source address must be in that provider's own readings
 for p in build.PROVIDERS:
     if p.get("lead"):

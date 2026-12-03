@@ -247,6 +247,70 @@ def pair_section(p):
     return out
 
 
+# H. A short side-by-side table near the top of every switch-from-<a>-to-<b> page (debt 8): for each topic, what each
+# provider's own public rows say, each cell with its source page and the day it was read. Only public topics are read
+# (partner and meta rows are the owner's and never shown); no ranking, no winner column, no words of our own about
+# either provider beyond "not stated". A cell shows the first reading(s) of its topic; the rest are on the provider page.
+PUBLIC_TOPICS = ("switching", "offer", "pricing", "leaving")
+PAIR_TABLE = [      # (row label, fields tried in order, how many readings a cell shows)
+    ("Price as its pricing page showed it", ("plan", "pricing_note"), 2),
+    ("Offer it stated for new or switching customers", ("current_offer",), 1),
+    ("Time to switch, as it stated", ("time_stated",), 1),
+    ("Who does the setup, as it stated", ("who_does_setup_and_cost",), 1),
+    ("How to cancel it, as it stated", ("leaving_how_to_cancel",), 1),
+    ("Notice and fees to leave it", ("leaving_notice_or_fees",), 1),
+]
+
+
+def public_rows(slug, field, stated_only=True):
+    return [r for r in rows(slug, field, stated_only) if r.get("topic") in PUBLIC_TOPICS]
+
+
+def pair_cell(p, fields, most):
+    n, slug = p["name"], p["slug"]
+    st = next((public_rows(slug, f) for f in fields if public_rows(slug, f)), [])
+    if not st:
+        quiet = [r for f in fields for r in public_rows(slug, f, False)]
+        day = long((quiet[0]["date_read"] if quiet and quiet[0].get("date_read") else None) or read_day(slug))
+        if quiet and all(r["value"].lower().startswith("could not be read") for r in quiet):
+            return f"Could not be read from {n}'s pages on {day}."
+        return f"Not stated on {n}'s pages read {day}."
+    if st[0]["field"] == "plan":        # a price: the plans that show a dollar figure come first, in the page's order
+        st = [r for r in st if "$" in r["value"]] + [r for r in st if "$" not in r["value"]]
+    shown = st[:most]
+    text = " ".join(md_cell(sentence(r["value"])) + ("." if r["value"].endswith(")") and len(shown) > 1 else "")
+                    for r in shown)
+    if any(r.get("read_method") == "webfetch" for r in shown):
+        text += " (Seen only through a page summary, not confirmed in the page's own text.)"
+    where = {}
+    for r in shown:
+        where.setdefault(r["url"], r["date_read"])
+    text += " (" + "; ".join(f"[{short_url(u)}]({u}), read {long(d)}" for u, d in where.items() if u.startswith("http")) + ")"
+    if len(st) > most:
+        k = len(st) - most
+        text += f" {k} more reading{'s' if k != 1 else ''} on [this site's {n} page](/{p['page']}/)."
+    return text
+
+
+def pair_table(a, b):
+    """Markdown: the heading, one line on what the table is, and the table itself, for a switch from a to b."""
+    pa, pb = (next(p for p in PROVIDERS if p["slug"] == s) for s in (a, b))
+    lines = [f"| Topic | Leaving: {pa['name']} | Joining: {pb['name']} |", "|---|---|---|"]
+    for label, fields, most in PAIR_TABLE:
+        lines.append(f"| {label} | {pair_cell(pa, fields, most)} | {pair_cell(pb, fields, most)} |")
+    return (f"## {pa['name']} and {pb['name']} side by side, from their own pages\n\n"
+            f"Each cell is what that provider's own public page said, with the page linked and the day it was read. "
+            f"The table puts the readings next to each other and does not rank them; every reading is in the sections below "
+            f"and on each provider's page here.\n\n" + "\n".join(lines))
+
+
+def with_pair_table(body, pair):
+    """The pair table goes before the page's first section, so the opening answer stays first."""
+    i = body.find("\n## ")
+    t = pair_table(*pair)
+    return body + "\n\n" + t if i < 0 else body[:i] + "\n\n" + t + "\n" + body[i:]
+
+
 def provider_page(p):
     n, slug = p["name"], p["slug"]
     day_iso = read_day(slug)
@@ -651,6 +715,8 @@ def all_pages():
             # B: the home page lists the switch-from-<a>-to-<b> pages in their own group, right after the questions
             pg["body"] = pg["body"].replace("{{list:questions}}", "{{list:questions}}\n\n## " + PAIR_HEAD + " {#pairs}\n\n{{list:pairs}}", 1)
         pg["body"] = expand(pg["body"], by_type)
+        if pg.get("pair"):          # H: the side-by-side table near the top of a switch-from-<a>-to-<b> page
+            pg["body"] = with_pair_table(pg["body"], pg["pair"])
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
     SITE_PAGES[:] = hand + prov
@@ -779,8 +845,37 @@ def related_html(pg):
         names = " or ".join(p["name"] for s in pg["pair"] for p in PROVIDERS if p["slug"] == s)
         out += block(f"Other switches from or to {names}", [q for q in SITE_PAGES if q.get("pair") and q["slug"] != pg["slug"]
                                                              and set(q["pair"]) & set(pg["pair"])])
-    return out + block("Questions about switching", [q for q in SITE_PAGES if q["type"] == "question" and not q.get("pair")
-                                                       and q["slug"] != pg["slug"]])
+    return out + questions_block([q for q in SITE_PAGES if q["type"] == "question" and not q.get("pair")
+                                  and q["slug"] != pg["slug"]])
+
+
+# I. The "Questions about switching" block (debt 5), in short labelled groups so a reader and a crawler see its shape.
+# A page's group is found from its slug; one that matches no rule goes under the first group, so no link is ever lost.
+QUESTION_GROUPS = [
+    ("Before you switch", None),
+    ("Taxes and forms", r"w-?2|941|940|8655|1099|tax|wage-base|form-"),
+    ("Leaving a provider", r"^cancel-|when-i-leave-|^leaving-|-leaving-"),
+]
+
+
+def question_group(slug):
+    for label, pat in reversed(QUESTION_GROUPS):        # most specific first: leaving, then taxes, then the rest
+        if pat and re.search(pat, slug):
+            return label
+    return QUESTION_GROUPS[0][0]
+
+
+def questions_block(items, label="Questions about switching"):
+    if not items:
+        return ""
+    groups = ""
+    for g, _ in QUESTION_GROUPS:
+        mine = [q for q in items if question_group(q["slug"]) == g]
+        if mine:
+            lis = "".join(f'<li><a href="{BASE}{q["slug"]}/">{html.escape(q["title"])}</a></li>' for q in mine)
+            groups += f'<h3>{html.escape(g)}</h3><ul>{lis}</ul>'
+    return (f'<nav class="more" aria-label="{html.escape(label)}"><p class="eyebrow">{html.escape(label)}</p>'
+            f'{groups}</nav>\n')
 
 
 def page_html(pg, published, modified=None):

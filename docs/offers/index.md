@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/offers/
 Checked: 2026-12-03
 
-On December 3, 2026, 12 of the 16 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 3, 2026, 13 of the 18 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
@@ -23,8 +23,9 @@ Only offers a provider states on its own page are listed, in the provider's own 
 | [Deel](https://payrollswitchguide.com/switch-to-deel/) | On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated. Through an existing user's referral link, a new customer gets $500 in Prepaid Billing Credits once it qualifies. This is the only stated new-customer benefit that can apply to US Payroll. | PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. | [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026 |
 | [Remote](https://payrollswitchguide.com/switch-to-remote/) | Remote says it will reimburse up to $500 per employee to help offset switching costs. | Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. | [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 3, 2026 |
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. | Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. | [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 3, 2026 |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Payroll page: 'Try payroll software free for 30 days.'. | The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. | [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 3, 2026 |
 
-No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet.
+No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet, Toast Payroll.
 
 ## Links on this page
 
@@ -41,7 +42,7 @@ Every provider link on this site today is a plain link to the provider's own pag
 
 ### Do payroll providers give free months for switching?
 
-On December 3, 2026, 12 of the 16 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
+On December 3, 2026, 13 of the 18 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
 
 ### When do these offers end?
 

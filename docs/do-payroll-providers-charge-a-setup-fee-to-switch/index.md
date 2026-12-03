@@ -25,6 +25,8 @@ A line such as "no setup fee" is the provider's own statement on the day it was 
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor's switching article says its implementation team handles data migration and parallel processing. No setup fee amount is shown on the under-50 plan cards. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 3, 2026.
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Dedicated Paycom implementation team, training of whole company 'at no added cost'; pricing FAQ says a one-time implementation fee is included in the quote and ongoing specialist support is at no cost. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 3, 2026.
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 3, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 3, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 3, 2026.
 
 ## Costs a switch can bring that are not a setup fee
 
@@ -55,7 +57,7 @@ A free setup does not move any duty to the provider. The IRS pages say:
 
 ### Is there a fee to switch payroll providers?
 
-It depends on the provider. On December 3, 2026, several of the 16 providers read said on their own pages that setup or onboarding is free, and others stated no figure. Each one's wording is on this page with a link to its source.
+It depends on the provider. On December 3, 2026, several of the 18 providers read said on their own pages that setup or onboarding is free, and others stated no figure. Each one's wording is on this page with a link to its source.
 
 ### Do payroll providers charge to move my payroll history over?
 

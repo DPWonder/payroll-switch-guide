@@ -108,7 +108,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## If you later leave Paychex: what its own pages say
 
-**Notice and fees.** Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 2, 2026 (seen only through a page summary, not confirmed in the page's own text).
+**Notice and fees.** Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 3, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 2, 2026.
 
@@ -161,7 +161,7 @@ Paychex's own page, read December 3, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 3, 2026)
 - [Paychex: paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program) (read December 3, 2026)
 - [Paychex: paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection) (read December 3, 2026)
-- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 2, 2026)
+- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 3, 2026)
 - [Paychex: paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms) (read December 2, 2026)
 - [Paychex: paychex.com/support](https://www.paychex.com/support) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)

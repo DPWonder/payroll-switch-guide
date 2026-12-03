@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-03
 
-On December 3, 2026, 11 of the 16 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. In the December 3, 2026 readings, Gusto's Simple plan showed $49 a month plus $7 per person, and Paychex showed plans starting at $65 a month plus $8 per employee; ADP and Paylocity showed no price ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 3, 2026, 12 of the 18 payroll providers this site reads showed a dollar price on their own public pages and 6 showed none. In the December 3, 2026 readings, Gusto's Simple plan showed $49 a month plus $7 per person, and Paychex showed plans starting at $65 a month plus $8 per employee; ADP and Paylocity showed no price ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
@@ -70,6 +70,9 @@ The table gives each plan and its price in the provider's own terms, read on the
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Complete +ASO: no price shown on the plan card; pricing is given through the request form. | December 3, 2026 | [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) |
 | [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. | December 3, 2026 | [paycom.com/pricing](https://www.paycom.com/pricing/) |
 | [TriNet](https://payrollswitchguide.com/switch-to-trinet/) | No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. | December 3, 2026 | [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing) |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) | December 3, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 3, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
+| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Help article: a monthly software fee is charged once a month, on the payroll with the first check date of the month. It is the higher of a monthly minimum (per pay group), a per-employee-per-month rate times active employees, or a base fee plus that rate, whichever the contract uses. Its worked examples use sample figures, not a price list. Other fees listed (contract terms may override): $20 shipping per package; $25 per direct deposit reversal; $5 per printed Form W-2; $100 per month for a missing EIN; $250 per wage or SSN/name amendment request; insufficient funds 2% or $300 minimum; $25 per stop payment; off-cycle payroll no fee at this time. | December 3, 2026 | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) |
 
 ## What changed since the last reading
 
@@ -85,7 +88,7 @@ The table gives each plan and its price in the provider's own terms, read on the
 - **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 3, 2026.
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 3, 2026.
 
-Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet.
+Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll, Toast Payroll.
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -100,7 +103,7 @@ Offers for new or switching customers, with their terms and end dates, are on [W
 
 ### Which payroll providers publish their prices?
 
-On December 3, 2026, 11 of the 16 providers read showed a dollar price on their own public pages; 5 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
+On December 3, 2026, 12 of the 18 providers read showed a dollar price on their own public pages; 6 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
 
 ### How often are these prices read?
 

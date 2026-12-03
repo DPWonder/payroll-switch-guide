@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-Newest reading: December 3, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet.
+Newest reading: December 3, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll.
 Every page has a Markdown copy at its URL plus index.md. Facts may be quoted with credit: Source: Payroll Switch Guide (https://payrollswitchguide.com/)
 
 ## Read every day
@@ -63,6 +63,8 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 - [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/index.md): From 5 of Paycor's own pages, read December 3, 2026: steps, records to bring, stated timing, a January 1 start, an offer and no published price.
 - [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/index.md): From 3 of Paycom's own pages, read December 3, 2026: steps, records to bring, stated timing, a January 1 start and no published price.
 - [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/index.md): From 9 of TriNet's own pages, read December 3, 2026: steps, stated timing and no published price.
+- [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/index.md): From 12 of Wave Payroll's own pages, read December 3, 2026: steps, records to bring, stated timing, an offer and 2 plan prices.
+- [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/index.md): From 12 of Toast Payroll's own pages, read December 3, 2026: steps, records to bring, no stated timing and no published price.
 
 ## Switching from one provider to another
 

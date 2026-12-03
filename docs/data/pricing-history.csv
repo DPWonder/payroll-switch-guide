@@ -149,3 +149,6 @@ date,provider,kind,value,url
 2026-12-03,paycor,offer,"Under-50 pricing page: ""Limited Time Offer: Get 50% OFF for 6 months"" for new customers, repeated at the pricing request form as 50% off the first 6 months.",https://www.paycor.com/plans-pricing/small-business/
 2026-12-03,paycom,plan,"No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees.",https://www.paycom.com/pricing/
 2026-12-03,trinet,plan,"No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.",https://www.trinet.com/peo/pricing
+2026-12-03,wave-payroll,plan,US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee),https://www.waveapps.com/payroll
+2026-12-03,wave-payroll,plan,"Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it.",https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription
+2026-12-03,wave-payroll,offer,Payroll page: 'Try payroll software free for 30 days.',https://www.waveapps.com/payroll

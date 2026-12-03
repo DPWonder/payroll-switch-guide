@@ -22,7 +22,7 @@ How fast a switch goes depends mostly on how fast these arrive.
 
 ## Who does the setup
 
-{{facts:who_does_setup_and_cost}}
+Whether the provider's staff or you do the setup changes how long it takes. What each provider says about who does it, and whether it charges for it, is on [Do payroll providers charge a setup fee to switch?](/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## What sets the pace that is not the provider
 
