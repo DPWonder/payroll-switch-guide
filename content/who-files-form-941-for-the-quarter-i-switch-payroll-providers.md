@@ -53,6 +53,12 @@ A professional employer organization (PEO) may pay wages under its own number. T
 
 Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
 
+## What providers say they file after a customer leaves
+
+This is the old provider's side of the same question, from each provider's own pages or terms on leaving.
+
+{{facts:leaving_who_files_after}}
+
 ## Who should not switch now
 
 - An employer that has no written answer from both providers on which one files the Form 941 for the quarter of the switch.
