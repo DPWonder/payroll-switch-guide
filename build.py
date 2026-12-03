@@ -496,7 +496,7 @@ def abs_links(md):
 
 
 def to_html(md):
-    h = markdown.markdown(md, extensions=["tables", "sane_lists", "attr_list"])
+    h = markdown.markdown(md, extensions=["tables", "sane_lists", "attr_list", "toc"])
     h = h.replace('href="/', f'href="{BASE}')
     h = h.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
     h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', h)
@@ -509,6 +509,35 @@ def cta_html(c, pos):
     rel = "sponsored nofollow noopener" if c["sponsored"] else "noopener"
     return (f'<aside class="cta"><a class="btn" href="{html.escape(c["url"])}" rel="{rel}" data-out="{c["key"]}" data-pos="{pos}">'
             f'{html.escape(c["label"])}</a><p class="note">{html.escape(c["note"])}</p></aside>')
+
+
+EYEBROW = {"provider": "Switching to one provider", "question": "Questions about switching", "tracker": "Read every day",
+           "offers": "Read every day", "site": "About this site"}
+FONT = "fonts/source-serif-4-latin-wght-normal.woff2"
+FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#141412"/>'
+           '<path d="M9 7h8.2a6.3 6.3 0 0 1 0 12.6H13V25H9zm4 3.6v5.4h3.9a2.7 2.7 0 0 0 0-5.4z" fill="#fbf9f2"/>'
+           '<rect x="9" y="27" width="14" height="2" fill="#3fb58d"/></svg>')
+
+
+def toc_html(body):
+    """The page's sections, for the side rail on wide screens."""
+    heads = [(i, re.sub(r"<[^>]+>", "", t)) for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body, re.S)]
+    if len(heads) < 4:
+        return ""
+    items = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in heads)
+    return f'<aside class="rail"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol>{items}</ol></nav></aside>'
+
+
+def home_strip():
+    """Four counts from the day's readings, each linked to the page that shows the readings behind it."""
+    c = counts()
+    cells = [(c["priced"], "published a monthly price", "payroll-prices-today"),
+             (c["timed"], "stated how long a switch takes", "how-long-does-it-take-to-switch-payroll-providers"),
+             (c["mid"], "said something about switching mid-year", "can-i-switch-payroll-providers-mid-year"),
+             (c["offers"], "stated an offer or promotion for new customers", "offers")]
+    out = "".join(f'<a class="stat" href="{BASE}{slug}/"><span class="num">{n}<small> of {c["n"]}</small></span>'
+                  f'<span class="lab">{label}</span></a>' for n, label, slug in cells)
+    return f'<div class="stats" aria-label="Counts from the readings of {html.escape(c["day"])}">{out}</div>'
 
 
 def page_html(pg, published):
@@ -527,7 +556,17 @@ def page_html(pg, published):
     full_title = title if len(title) > 58 or pg["slug"] == "index" else f"{title} | {NAME}"
     e = html.escape
     md_url = f"{url}index.md"
-    crumbs = "" if pg["slug"] == "index" else f'<p class="crumb"><a href="{BASE}">Home</a> &rsaquo; {e(pg.get("crumb") or pg["title"])}</p>'
+    kind = pg.get("type", "site")
+    home = pg["slug"] == "index"
+    wide = kind in ("tracker", "offers")
+    rail = "" if (home or wide) else toc_html(body)
+    if home:        # the provider index: the name set large, the searcher's question under it (same link, same words)
+        body = re.sub(r'<li><a href="([^"]+)">(How do I switch to (.+?), and [^<]*)</a></li>',
+                      r'<li><a href="\1"><span class="pn">\3</span> <span class="pq">\2</span></a></li>', body)
+    eyebrow = "" if home else (f'<p class="eyebrow crumb"><a href="{BASE}">Home</a><span aria-hidden="true"> / </span>'
+                               f'{e(pg.get("crumb") or EYEBROW.get(kind, "This site"))}</p>')
+    layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
+    newest = counts()["day"]
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -543,25 +582,46 @@ def page_html(pg, published):
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="{e(NAME)}">
 <meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#fbf9f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
+<link rel="preload" href="{BASE}{FONT}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{BASE}style.css?v={CSS_V}">
 {VERIFY}{ld_html}
 {ANALYTICS}</head>
-<body>
-<header class="top"><div class="wrap">
+<body class="t-{e(kind)}">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="bar"><div class="wrap"><span>Read from each provider's own pages</span><span>Newest reading: {e(newest)}</span></div></div>
+<header class="mast"><div class="wrap">
 <a class="brand" href="{BASE}">{e(NAME)}</a>
-<nav><a href="{BASE}#providers">Providers</a> <a href="{BASE}#questions">Questions</a> <a href="{BASE}payroll-prices-today/">Prices today</a> <a href="{BASE}offers/">Offers</a></nav>
+<p class="strap">Independent. Not run by, or affiliated with, any payroll provider.</p>
 </div></header>
-<main class="wrap">
-{crumbs}
+<nav class="sections" aria-label="Sections"><div class="wrap">
+<a href="{BASE}#providers">Providers</a><a href="{BASE}#questions">Questions</a><a href="{BASE}payroll-prices-today/">Prices today</a><a href="{BASE}offers/">Offers</a><a href="{BASE}how-we-check-facts/">How we check facts</a>
+</div></nav>
+<main class="wrap" id="main">
+<div class="head">
+{eyebrow}
 <h1>{e(pg['title'])}</h1>
-<p class="meta">Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page. <a href="{BASE}how-we-check-facts/">How we check facts</a></p>
+<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page. <a href="{BASE}how-we-check-facts/">How we check facts</a></p>
+</div>
+{home_strip() if home else ''}
+<div class="{layout}">
+<article class="prose">
 {body}
 {cta_html(pg.get('cta'), 'bottom')}
 <p class="fine">{ADVICE} It reports what each provider's own pages and official government pages said on the date shown. Pages change; open the source before you act, and ask your accountant about your own case.</p>
+</article>
+{rail}
+</div>
 </main>
 <footer><div class="wrap">
-<p><a href="{BASE}">Home</a> · <a href="{BASE}payroll-prices-today/">Prices today</a> · <a href="{BASE}offers/">Offers</a> · <a href="{BASE}disclosure/">How this site earns</a> · <a href="{BASE}how-we-check-facts/">How we check facts</a> · <a href="{BASE}about/">About</a> · <a href="{md_url}">This page as Markdown</a></p>
-<p>{e(NAME)} is independent. It is not run by, or affiliated with, any payroll provider. Provider names are the trademarks of their owners and are used only to say whose page was read. Found a mistake? <a href="https://github.com/{REPO}/issues" rel="noopener">Tell us</a>.</p>
+<div class="cols">
+<div><p class="brand2">{e(NAME)}</p><p>{e(NAME)} is independent. It is not run by, or affiliated with, any payroll provider. Provider names are the trademarks of their owners and are used only to say whose page was read.</p></div>
+<div><p class="eyebrow">Read every day</p><ul><li><a href="{BASE}payroll-prices-today/">Prices today</a></li><li><a href="{BASE}offers/">Offers</a></li><li><a href="{BASE}#providers">Provider pages</a></li><li><a href="{BASE}#questions">Questions</a></li></ul></div>
+<div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li><li><a href="{md_url}">This page as Markdown</a></li></ul></div>
+</div>
+<p class="colophon">Found a mistake? <a href="https://github.com/{REPO}/issues" rel="noopener">Tell us</a> with the page address. <a href="{BASE}">Home</a></p>
 </div></footer>
 </body>
 </html>
@@ -611,6 +671,8 @@ def main():
         (d / "index.md").write_text(md_copy(pg))
     pub_path.write_text(json.dumps(published, indent=1, sort_keys=True) + "\n")
     shutil.copy(ROOT / "style.css", OUT / "style.css")
+    shutil.copytree(ROOT / "fonts", OUT / "fonts")
+    (OUT / "favicon.svg").write_text(FAVICON)
     (OUT / f"{KEY}.txt").write_text(KEY)
     (OUT / ".nojekyll").write_text("")
     if CFG.get("cname"):
