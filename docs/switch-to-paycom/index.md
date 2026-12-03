@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
+**How long a switch takes, from Paycom's own pages:** Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data. Every reading on timing, with its link, is under "How long Paycom says a switch takes" below.
+
 Everything below is what Paycom's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps Paycom describes

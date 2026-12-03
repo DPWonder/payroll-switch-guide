@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.
 
+**How long a switch takes, from Justworks's own pages:** Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. Every reading on timing, with its link, is under "How long Justworks says a switch takes" below.
+
 Everything below is what Justworks's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps Justworks describes

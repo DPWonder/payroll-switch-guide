@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
+**How long a switch takes, from Deel's own pages:** Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Every reading on timing, with its link, is under "How long Deel says a switch takes" below.
+
 Everything below is what Deel's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps Deel describes

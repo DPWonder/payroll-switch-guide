@@ -339,6 +339,13 @@ def provider_page(p):
         b = [f"On {day}, {n}'s own [{p.get('lead_label', 'page about switching')}]({lead_url}) said {p['lead']}"]
     else:
         b = [f"On {day}, {n}'s own [page about switching]({lead_url}) said this: {one_line(p, 'time_stated') or one_line(p, 'steps')}"]
+    # The title promises timing, so the opening says it: the first time_stated reading, or that none was stated (12-03 review)
+    timed = rows(slug, "time_stated", True)
+    if timed:
+        b.append(f"**How long a switch takes, from {n}'s own pages:** {sentence(timed[0]['value'])} "
+                 f"Every reading on timing, with its link, is under \"How long {n} says a switch takes\" below.")
+    else:
+        b.append(f"**How long a switch takes:** the {n} pages read on {day} gave no time for a switch. Ask {n} directly.")
     b.append(f"Everything below is what {n}'s own public pages said on the date shown, each with a link to the page, so you "
              f"can check it yourself. Where a page was silent, this page says so. {ADVICE} "
              "Payroll and tax consequences are real, so ask your accountant about your own case.")

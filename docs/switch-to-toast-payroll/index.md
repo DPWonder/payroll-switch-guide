@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
 
+**How long a switch takes:** the Toast Payroll pages read on December 3, 2026 gave no time for a switch. Ask Toast Payroll directly.
+
 Everything below is what Toast Payroll's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps Toast Payroll describes

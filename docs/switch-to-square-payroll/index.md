@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
 
+**How long a switch takes:** the Square Payroll pages read on December 3, 2026 gave no time for a switch. Ask Square Payroll directly.
+
 Everything below is what Square Payroll's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps Square Payroll describes

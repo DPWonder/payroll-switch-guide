@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, ADP's own [article on switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) said that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider.
 
+**How long a switch takes, from ADP's own pages:** Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Every reading on timing, with its link, is under "How long ADP says a switch takes" below.
+
 Everything below is what ADP's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps ADP describes

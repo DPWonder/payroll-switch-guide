@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 
+**How long a switch takes, from Patriot Software's own pages:** Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Every reading on timing, with its link, is under "How long Patriot Software says a switch takes" below.
+
 Everything below is what Patriot Software's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps Patriot Software describes

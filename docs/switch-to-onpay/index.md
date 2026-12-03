@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
 
+**How long a switch takes, from OnPay's own pages:** Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Every reading on timing, with its link, is under "How long OnPay says a switch takes" below.
+
 Everything below is what OnPay's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps OnPay describes

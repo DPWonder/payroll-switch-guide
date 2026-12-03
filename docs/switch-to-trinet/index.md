@@ -5,6 +5,8 @@ Checked: 2026-12-03
 
 On December 3, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
 
+**How long a switch takes, from TriNet's own pages:** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Every reading on timing, with its link, is under "How long TriNet says a switch takes" below.
+
 Everything below is what TriNet's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
 ## The steps TriNet describes
