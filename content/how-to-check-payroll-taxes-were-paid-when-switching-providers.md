@@ -1,5 +1,6 @@
 ---
 title: How do I check my payroll taxes were paid when I switch providers?
+seo_title: How do I check payroll taxes were paid when I switch?
 slug: how-to-check-payroll-taxes-were-paid-when-switching-providers
 type: question
 checked: 2026-12-02

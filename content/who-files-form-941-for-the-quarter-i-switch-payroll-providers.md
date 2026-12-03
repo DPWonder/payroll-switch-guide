@@ -1,5 +1,6 @@
 ---
 title: Who files Form 941 for the quarter I switch payroll providers?
+seo_title: Who files Form 941 for the quarter I switch payroll?
 slug: who-files-form-941-for-the-quarter-i-switch-payroll-providers
 type: question
 dated: reading

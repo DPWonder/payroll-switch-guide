@@ -1,5 +1,6 @@
 ---
 title: What does each payroll provider say about switching to it?
+seo_title: How do I switch payroll providers?
 slug: index
 type: home
 dated: reading

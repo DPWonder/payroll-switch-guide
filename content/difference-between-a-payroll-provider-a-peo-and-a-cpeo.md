@@ -1,5 +1,6 @@
 ---
 title: What is the difference between a payroll provider, a PEO and a CPEO?
+seo_title: Payroll provider, PEO or CPEO: what is the difference?
 slug: difference-between-a-payroll-provider-a-peo-and-a-cpeo
 type: question
 checked: 2026-12-02

@@ -1,5 +1,6 @@
 ---
 title: Do tax wage bases restart when I join or leave a PEO mid-year?
+seo_title: Do wage bases restart if I join or leave a PEO mid-year?
 slug: do-wage-bases-restart-when-i-join-or-leave-a-peo
 type: question
 checked: 2026-12-02

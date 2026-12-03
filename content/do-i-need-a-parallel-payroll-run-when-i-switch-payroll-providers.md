@@ -1,5 +1,6 @@
 ---
 title: Do I need a parallel payroll run when I switch payroll providers?
+seo_title: Do I need a parallel payroll run when I switch providers?
 slug: do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers
 type: question
 checked: 2026-12-02

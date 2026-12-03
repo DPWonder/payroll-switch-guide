@@ -158,3 +158,16 @@ footer a:hover{text-decoration:underline}
   th,td{padding:10px 14px 10px 0}
 }
 @media print{.bar,.sections,.rail,footer,.skip{display:none}body{background:#fff}}
+
+/* links under a page (related questions, other switch pages) and the home page's third index: ruled lists, as above */
+.more{margin:56px 0 0;border-top:2px solid var(--ink);padding-top:12px}
+.more ul{list-style:none;margin:0;padding:0;columns:2;column-gap:64px}
+.more li{margin:0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.more a{display:block;padding:10px 0;font:14.5px/1.4 var(--sans);text-decoration:none}
+.more a:hover{color:var(--accent)}
+.t-home #pairs+ul{list-style:none;padding:0;border-top:1px solid var(--rule)}
+.t-home #pairs+ul li{margin:0;border-bottom:1px solid var(--rule)}
+.t-home #pairs+ul a{display:block;padding:13px 0;text-decoration:none;font-size:19px;line-height:1.35}
+.t-home #pairs+ul a:hover{color:var(--accent)}
+@media(max-width:860px){.more ul{columns:1}}
+@media print{.more{display:none}}

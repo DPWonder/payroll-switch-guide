@@ -23,9 +23,13 @@ From the old provider, for the current year: all payroll registers by pay date, 
 
 For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
 ## How long Patriot Software says a switch takes
 
 Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Patriot Software brings over your payroll history
 
@@ -37,17 +41,23 @@ File import of history exists only for QuickBooks Online Payroll (Payroll Detail
 
 Patriot checks entered history against its own tax settings; if amounts differ it requires tax adjustments, and accepting them is mandatory to approve history. Approved history cannot be edited: it must be voided via live support and re-entered. Source: [help.patriotsoftware.com/en/articles/15861554-why-payroll...](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
 ## Who does the setup, and what Patriot Software says it costs
 
 Free payroll setup on request: Patriot will enter employee data and year-to-date payroll information. Sign up for the free trial first, then call 877-968-7147 option 2, email success@patriotsoftware.com or use chat. Otherwise do it yourself in the wizard. Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), read December 2, 2026.
 
 Pricing page says no setup fees or other hidden fees; free payroll setup assistance listed as a feature of both payroll plans (help entering employee data and year-to-date payroll information). Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
 ## Starting on January 1: any cutoff or date Patriot Software states
 
 Not stated. No cutoff or recommended sign-up date for a January 1 start on any page read. FAQ says customers can switch at any time, including fresh in the new year. Blog guide says year-end is the easiest time, quarter-end next. Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), read December 2, 2026.
 
 Not stated. Related year-end limit: Patriot says back-filing of payroll taxes for the past year closes in January of the current year. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Patriot Software mid-year or mid-quarter
 
@@ -57,6 +67,8 @@ Full Service: customer picks a tax filing start date; choosing a past date may i
 
 Blog guide lists April 30, July 31, October 31 and January 31 as dates to keep in mind for a quarter-end switch, and advises agreeing in writing which provider files the final quarter and which runs the last/first payroll. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
 ## W-2s and quarterly tax forms after a switch to Patriot Software
 
 Full Service Payroll files 940, 941, W-2 and W-3 data with the agencies each quarter or at year-end at no additional fee, plus state and local filings. Basic Payroll only calculates: the customer deposits and files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 2, 2026.
@@ -64,6 +76,8 @@ Full Service Payroll files 940, 941, W-2 and W-3 data with the agencies each qua
 Year-end with a mid-year start: Patriot handles all year-end filings incl. W-2/W-3; accuracy depends on the prior payroll data the customer enters. Employees get digital or printed W-2s. 1099 e-filing must be started by the customer. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 2, 2026.
 
 Blog guide: decide in writing which provider files the final quarter's 941 and state returns and which issues W-2/W-3 and 1099s; avoid overlap to prevent duplicate filings. Patriot states no fixed rule of its own for this split. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Patriot Software's pages say about switching
 
@@ -100,6 +114,8 @@ No end date, eligibility rule or terms shown; page calls it "the current" offer.
 
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
 ## If you later leave Patriot Software: what its own pages say
 
 **How to cancel.** In the account, at any time: Settings > Manage Subscription > Add or Cancel Software, click the active product, pick a reason, answer the follow-up questions and Save Changes. Enter every payroll you still need first; after cancelling, no more payrolls can be entered. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 2, 2026.
@@ -123,6 +139,10 @@ Subscription Agreement (no date shown on the page): on termination, access chang
 Patriot may not file W-2s for you, depending on your cancellation date; you generate the forms in the software and handle the filing if Patriot does not. Source: [help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription), read December 2, 2026.
 
 Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 2, 2026.
+
+## Cancelling Patriot Software
+
+What Patriot Software's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
 
 ## Who should not switch now
 

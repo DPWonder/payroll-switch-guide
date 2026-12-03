@@ -27,6 +27,8 @@ Ask the old provider for: a service end date matching Remote's go-live month, co
 
 General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal. Source: [support.remote.com/payroll/client-onboarding/what-type-of...](https://support.remote.com/payroll/client-onboarding/what-type-of-information-should-i-prepare-before-starting-payroll-implementation-with-remote), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
 ## How long Remote says a switch takes
 
 A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 2, 2026.
@@ -35,11 +37,15 @@ Marketing page says payroll will be running 'in weeks, not months'. Its FAQ give
 
 Bank account verification by test transactions 'may take a couple of days'. No overall timeline is given in this US article. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+
 ## Whether Remote brings over your payroll history
 
 Yes for go-lives during the tax year: Remote loads payroll history from the start of the tax year up to the period before go-live (YTD), then processes the month before go-live alongside the current provider and compares results. No payments are made in that parallel run. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 2, 2026.
 
 Says existing financial-year data can be brought into the platform 'depending on your needs', and that setup replicates the current payroll process including benefits and deductions. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Remote says it costs
 
@@ -49,11 +55,15 @@ Pricing FAQ says there are no setup or onboarding fees and the platform is inclu
 
 Under US Global Payroll the company stays the legal employer and stays responsible for employment compliance and Form I-9; it must supply accurate data, approve payroll by the deadlines and keep funds in its own bank account for wages and taxes. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
 ## Starting on January 1: any cutoff or date Remote states
 
 Not stated. No date to be ready for a January 1 start is given on any page read. Related: a go-live at the start of the tax year needs no YTD load; Remote instead does a test run on a sample payroll from the previous year. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 2, 2026.
 
 Not stated as a date. The YTD conversion register is described as required only for companies migrating from a prior provider after the first payroll of the year in January. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Remote mid-year or mid-quarter
 
@@ -63,6 +73,8 @@ For a mid-year US move the YTD register must be summed by quarter for closed qua
 
 Guide says that for mid-year transitions the data from the previous provider and Remote should be consolidated to avoid reporting gaps, and the old provider should file its final 941/944 and settle pending tax liabilities. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
 ## W-2s and quarterly tax forms after a switch to Remote
 
 Guide says all YTD data (withholdings, benefits) must be transferred to Remote so W-2s are issued correctly at year-end; customer should confirm Remote takes over ongoing filings such as Form 941/944 and state unemployment. Article updated about 2 years ago. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide), read December 2, 2026.
@@ -70,6 +82,8 @@ Guide says all YTD data (withholdings, benefits) must be transferred to Remote s
 The authorized signatory signs payroll tax authorizations and any state forms in Remote. Payroll tax payments are funded directly from the employer's own bank account. The article does not say in so many words who files W-2s. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 2, 2026.
 
 US PEO page lists federal, state and local tax filings and state tax registration set-up and management as included. Nothing about who files for the part of the year before a switch. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Remote's pages say about switching
 
@@ -110,6 +124,8 @@ Available to clients who sign a committed contract for at least 1 year. No end d
 
 Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
 ## If you later leave Remote: what its own pages say
 
 **How to cancel.** Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
@@ -127,6 +143,10 @@ Not stated: the Payroll Services terms do not say how long payroll records or ta
 **Who files after you leave.** Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
 
 Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 2, 2026.
+
+## Cancelling Remote
+
+What Remote's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/)
 
 ## Who should not switch now
 

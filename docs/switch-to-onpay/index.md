@@ -27,6 +27,8 @@ FEIN, a state tax ID for each state obligation, Form 8655 signed by an owner or 
 
 General guide list: staff list with SSNs and addresses, W-4s, garnishments, deductions, current-year Form 941 copies, bank details, tax IDs, state unemployment rates, year-to-date payroll summary by employee and by quarter, accrual balances. Tip: have it ready about 30 days before. Source: [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
 ## How long OnPay says a switch takes
 
 Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 2, 2026.
@@ -35,21 +37,29 @@ During setup OnPay recommends choosing a first check date at least one week away
 
 Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given. Source: [help.onpay.com/hc/en-us/articles/360048243172-Getting-the...](https://help.onpay.com/hc/en-us/articles/360048243172-Getting-the-most-out-of-OnPay-right-away), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+
 ## Whether OnPay brings over your payroll history
 
 OnPay's payroll team migrates all prior wages and employee data for free. The pricing table lists free migration of prior wage and employee data as included in the base plan. Source: [onpay.com/payroll/software/switch-payroll-companies](https://onpay.com/payroll/software/switch-payroll-companies/), read December 2, 2026.
 
 If staff were already paid this year, the customer sends payroll reports for year-to-date wages and OnPay's Implementation team does the entry. Entering workers and entering year-to-date payroll details are treated as two separate things. Source: [help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-e...](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
 ## Who does the setup, and what OnPay says it costs
 
 OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date OnPay states
 
 Not stated. The year-end hub promotes starting 2027 on OnPay but gives no sign-up cutoff or ready-by date for a January 1 start. Switch page and switching help article are silent too. Source: [onpay.com/year-end](https://onpay.com/year-end/), read December 2, 2026.
 
 Not stated for switchers. This article only lists deadlines for existing clients closing 2026: bonus pay runs in by December 21, 2026; all 2026 payroll entries completed by December 31, 2026; 2027 tax rates and deposit frequencies entered by December 31, 2026. Source: [help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to OnPay mid-year or mid-quarter
 
@@ -59,6 +69,8 @@ If switching mid-quarter, tell the current provider and make sure it does not fi
 
 Guide says start of a quarter is cleaner; mid-quarter the old and new providers each handle part of the tax work. Advises a final payroll with the old vendor and sending that last payroll to the new provider so nothing is missed. June and July are called popular months. Source: [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
 ## W-2s and quarterly tax forms after a switch to OnPay
 
 OnPay uses the year-to-date wage reports to calculate withholdings, stay within wage bases and process year-end forms and filings. Year-end filings, W-2s and 1099s are included in the base plan. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 2, 2026.
@@ -66,6 +78,8 @@ OnPay uses the year-to-date wage reports to calculate withholdings, stay within 
 Guide says filings from earlier in the year should be handled by the provider used at that time and tells readers to confirm it. It also says the new provider has no access to W-2s, W-4s or 1099s processed by the former provider, so collect them. Source: [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 2, 2026.
 
 Self-printing W-2s and 1099s is free; OnPay mailing them costs $10 per form. For 2026 forms the article lists delivery options under a January 12, 2027 deadline and says workers must have their forms by February 1, 2027. Source: [help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things OnPay's pages say about switching
 
@@ -103,6 +117,8 @@ The free 30 days begin once the 7-step self-onboarding is done and the bank acco
 
 Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
 ## If you later leave OnPay: what its own pages say
 
 **How to cancel.** In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 2, 2026.
@@ -118,6 +134,17 @@ Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay ru
 Terms of Service (updated February 12, 2025) say using the service does not relieve the client of its own legal duty to keep records. They do not say how long OnPay keeps records available after the service ends. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 2, 2026.
 
 **Who files after you leave.** You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 2, 2026.
+
+## Cancelling OnPay
+
+What OnPay's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
+
+## Switching between OnPay and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/)
+- [How do I switch from Gusto to OnPay?](https://payrollswitchguide.com/switch-from-gusto-to-onpay/)
 
 ## Who should not switch now
 

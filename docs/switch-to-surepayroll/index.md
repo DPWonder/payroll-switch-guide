@@ -19,6 +19,8 @@ Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amou
 
 January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
 ## How long SurePayroll says a switch takes
 
 Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 2, 2026.
@@ -26,6 +28,8 @@ Blog FAQ: most payroll transitions take two to four weeks from decision to first
 Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 2, 2026.
 
 Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether SurePayroll brings over your payroll history
 
@@ -35,21 +39,29 @@ Says its team will work with the customer to move all existing payroll informati
 
 Mid-year: its onboarding team transfers existing payroll data at no cost. January start: generally no import of prior-year wages or tax deposits. A later section says 'you or your new payroll provider' imports the year-to-date data. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
 ## Who does the setup, and what SurePayroll says it costs
 
 Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge. The customer enters company, employee, tax ID and bank details and confirms accuracy before going live. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 2, 2026.
 
 Lists 'FREE onboarding with help from real humans'; the customer adds company, employee, bank and tax information, and onboarding support is described as always free. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
 ## Starting on January 1: any cutoff or date SurePayroll states
 
 Not stated. No fixed cutoff date stated. Says to work backward from the first January payday and its payroll submission deadline (likely several business days before payday). Starting in October gives more room, but October 'is not a hard deadline'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to SurePayroll mid-year or mid-quarter
 
 Says you can switch mid-year, at quarter-end or at year-end. Mid-year needs verified year-to-date totals; mid-quarter also needs quarter-to-date totals. Advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 2, 2026.
 
 Says 'Switching mid-year? No problem.' and that its team moves the existing payroll information. Source: [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to SurePayroll
 
@@ -58,6 +70,8 @@ If the old provider ran every payroll of the year, confirm it does that year's t
 Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. Deposit records and year-to-date totals must be carried over so year-end forms come out right. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 2, 2026.
 
 SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things SurePayroll's pages say about switching
 
@@ -95,6 +109,8 @@ Credits show on the invoice. Covers only base and per-employee payroll fees; exc
 
 A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
 ## If you later leave SurePayroll: what its own pages say
 
 **How to cancel.** Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 2, 2026.
@@ -102,6 +118,10 @@ A separate household version has the same shape: 9 free months over 18 and free 
 Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 2, 2026.
 
 **Notice and fees.** Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 2, 2026.
+
+## Cancelling SurePayroll
+
+What SurePayroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
 
 ## Who should not switch now
 

@@ -1,0 +1,246 @@
+{
+ "about": {
+  "hash": "162df0bbc6faec8ffb406fbd79095076",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "can-i-switch-payroll-providers-mid-year": {
+  "hash": "97a6c3986c1235fc5c9d8dda865550c9",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-adp-payroll": {
+  "hash": "212480f937e526e6837494d6fe2a34d3",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-deel-payroll": {
+  "hash": "b371c05cd8f5b801ff81f67f04592a35",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-gusto-payroll": {
+  "hash": "9932702c947eb3d71940c6f0393d7598",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-justworks-payroll": {
+  "hash": "dcb61b1ce4942a077d1a0324968b5430",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-onpay-payroll": {
+  "hash": "14825ccfbc23d64fc9ad4af697895809",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-patriot-payroll": {
+  "hash": "84d49adb8992cc8a474dadf6c0ac8a9c",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-paychex-payroll": {
+  "hash": "ceae1ba7a65899a65a7c9d707ac85d65",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-paylocity-payroll": {
+  "hash": "3518eec6d17d260b61a13293ae7224d0",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-quickbooks-payroll": {
+  "hash": "11c3974d213d0a5cf08beeca261fe2e7",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-remote-payroll": {
+  "hash": "31d8160bc4af7adb566514406ae4a00e",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-rippling-payroll": {
+  "hash": "b3ceb7e00a61b086ec5ec45b6836ac3b",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-square-payroll": {
+  "hash": "a994bde3c9c1062a40dc026b0a974373",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "cancel-surepayroll-payroll": {
+  "hash": "a2e248da228171f7cebcfdda606dc03a",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "difference-between-a-payroll-provider-a-peo-and-a-cpeo": {
+  "hash": "09bf36997ffbb74d29375fc790417796",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "disclosure": {
+  "hash": "91b982415f8dd8135ba6c56053344424",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "do-i-need-a-new-form-8655-when-i-switch-payroll-providers": {
+  "hash": "e49fb0051dbde27840459f4e5154b60e",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers": {
+  "hash": "6d5c3cd66785b3f8d8cc2adee36c4293",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "do-payroll-providers-charge-a-setup-fee-to-switch": {
+  "hash": "bcecbb70b2a841f5f4b79187e32cddd5",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "do-wage-bases-restart-when-i-join-or-leave-a-peo": {
+  "hash": "5ae9c29598f94d79875d7a050ef88cdb",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "employer-switched-payroll-two-w2s": {
+  "hash": "d10bb4d957e03fec637fff61a32969d5",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "how-long-does-it-take-to-switch-payroll-providers": {
+  "hash": "a840aee8920ec8ad1e7838f1b053695d",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "how-to-check-payroll-taxes-were-paid-when-switching-providers": {
+  "hash": "f6013c928ed1218a647cbb0b5bfd373a",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "how-to-give-a-new-payroll-provider-access-to-state-tax-accounts": {
+  "hash": "4f923385db0f865ed1d9ba1c8e884e09",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "how-we-check-facts": {
+  "hash": "38466ce6f74513fd29907d671c5b1ee9",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "index": {
+  "hash": "1cf6cb439836215c33d1fdbfacee5a1f",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "offers": {
+  "hash": "6cdcaf551c6d7d365a7107d1e91e6ebb",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "payroll-prices-today": {
+  "hash": "6d5a5d684fa75d6ee5542ac94eae7854",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "payroll-provider-switching-checklist": {
+  "hash": "e8328bf1ee443c605624e2eeefbe2cc1",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-adp-to-gusto": {
+  "hash": "2960ed55f78704255fe4b1789f347386",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-adp-to-onpay": {
+  "hash": "e89e9366252327acef0318627383174c",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-adp-to-paychex": {
+  "hash": "5ae6162c9ae751fd5ce0ea7dcd313e52",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-adp-to-quickbooks-payroll": {
+  "hash": "9ac3b6f4ed9b366008dd1b5cd949e674",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-adp-to-rippling": {
+  "hash": "d0ccf184729087ea4dabb47c99bf8784",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-gusto-to-adp": {
+  "hash": "094648825cb02ea4118712b5a4d5620c",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-gusto-to-onpay": {
+  "hash": "f2edac694a498b7b3624ed49d1272001",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-gusto-to-quickbooks-payroll": {
+  "hash": "5629671c144e5c96e3e8030e36df6783",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-gusto-to-rippling": {
+  "hash": "dd9b65f70790beb295d730d803b45700",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-paychex-to-adp": {
+  "hash": "a6b1a20747f99ee03aa4d67deef4b713",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-paychex-to-gusto": {
+  "hash": "cd3257642854aec4427b8a02a8a36058",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-paychex-to-quickbooks-payroll": {
+  "hash": "1a7cfd53816e5226abd8a369d89580f1",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-quickbooks-payroll-to-gusto": {
+  "hash": "518eeee2d5ef510bf7aa902e32f140c8",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-from-rippling-to-gusto": {
+  "hash": "1cc566f0815b72da1b7b25c1ed2c0770",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-adp": {
+  "hash": "3e349edc1c58685b704eb075b280569b",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-deel": {
+  "hash": "324850d4df5c865981198c0611e4a63d",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-gusto": {
+  "hash": "81eaa8e9656388aa68a58cc940e89c89",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-justworks": {
+  "hash": "6f9833956798f16b2e6c36ece5739fa9",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-onpay": {
+  "hash": "7cc66f2eccd88072a0c799cf68a7c53e",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-patriot-software": {
+  "hash": "2cecee4c5baafd40378a84127a81a4d3",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-paychex": {
+  "hash": "cf85eea2415369ce08191ecf1d368048",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-paylocity": {
+  "hash": "9c57ae97711d7d2f95ce3981b55b5995",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-quickbooks-payroll": {
+  "hash": "60c25f2b99428cc9192a6b9d98e7a143",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-remote": {
+  "hash": "862e4a6e3c10ecfd735c42be943a42a6",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-rippling": {
+  "hash": "a1447878a2ab919f012815fd1ea368a4",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-square-payroll": {
+  "hash": "a6aa636d3ed731b46b440a2df1754fed",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "switch-to-surepayroll": {
+  "hash": "00ce94e1dc9dc8e92dadaea6d39be404",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "what-reports-do-i-need-from-my-old-payroll-provider": {
+  "hash": "1b7a07c3b61a6593e58fd83112c4a7c8",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "when-to-switch-payroll-to-start-january-1": {
+  "hash": "c3cce26a6f578af42443fbfda26573da",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
+  "hash": "eb05b48b526fba785c2a5b6726524e76",
+  "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "who-files-w2s-if-i-switch-payroll": {
+  "hash": "1bff825da092994d20ccb7cefb90d5fd",
+  "modified": "2026-12-02T20:10:21-08:00"
+ }
+}

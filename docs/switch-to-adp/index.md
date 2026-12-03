@@ -19,6 +19,8 @@ Business information (legal name, address, tax IDs); employee details (names, ad
 
 Not stated: page only says ADP will tell you what forms and documents to provide. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
 ## How long ADP says a switch takes
 
 Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026.
@@ -27,11 +29,15 @@ Many businesses can get up and running in just a few days; more complex setups, 
 
 Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+
 ## Whether ADP brings over your payroll history
 
 Existing payroll and employee data can be carried over through a payroll data migration process. The customer provides prior payroll data (year-to-date wages, taxes, deductions, recent history); ADP support can help add it. Most complete the switch online on their own. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
 
 Says ADP helps with all the data transfers and system setup, whether you switch mid-year or at year-end. Year-to-date figures and payroll history are not mentioned by name. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what ADP says it costs
 
@@ -39,11 +45,15 @@ ADP implementation experts guide the move and ADP says it helps with data transf
 
 Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
 ## Starting on January 1: any cutoff or date ADP states
 
 Not stated: no January 1 cutoff or year-end deadline. Article says there is no single best time; a start-of-year or start-of-quarter switch has less history to carry over and may need fewer inputs. Only dated item is the offer deadline. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
 
 Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to ADP mid-year or mid-quarter
 
@@ -51,11 +61,15 @@ ADP says it can support a move at any time of year, though some people prefer to
 
 You can switch at any point in the year. Mid-year or mid-quarter needs year-to-date wages, taxes and deductions, and recent payroll history, and may take a few weeks. Extra steps if payroll is already processed, tax filings already submitted, or records need reconciling. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
 ## W-2s and quarterly tax forms after a switch to ADP
 
 RUN product page: generates and e-files W-2 and 1099 year-end forms, and can file federal, state and local payroll taxes with authorisation. Pricing page: ADP creates and delivers W-2 and 1099 forms for an additional fee. Nothing about a switching year. Source: [adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp), read December 2, 2026.
 
 Not stated: neither switching page says who files W-2s or quarterly forms (old provider or ADP) for the part of the year before the switch. The article only says the extra payroll details keep payroll and tax filings accurate after the transition. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things ADP's pages say about switching
 
@@ -86,6 +100,8 @@ Must keep processing 3 consecutive months at the same bundle, frequency and disc
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
 ## If you later leave ADP: what its own pages say
 
 **How to cancel.** RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 2, 2026.
@@ -103,6 +119,22 @@ While a client: employees can view pay history and up to three years of W-2s/109
 **Who files after you leave.** If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 2, 2026.
 
 Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 2, 2026.
+
+## Cancelling ADP
+
+What ADP's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+
+## Switching between ADP and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/)
+- [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/)
+- [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
+- [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/)
+- [How do I switch from ADP to Paychex?](https://payrollswitchguide.com/switch-from-adp-to-paychex/)
+- [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
+- [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
 
 ## Who should not switch now
 

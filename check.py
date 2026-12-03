@@ -7,6 +7,7 @@
 import csv
 import json
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -61,8 +62,33 @@ for p in build.PROVIDERS:
                 problems.append(f"providers.json {p['slug']}: figure {num!r} in its lead is not in its readings")
         if p.get("lead_url") and p["lead_url"] not in mine:
             problems.append(f"providers.json {p['slug']}: lead_url is not a page in its readings")
+    if p.get("description"):
+        mine = " ".join(r["value"] + " " + r["url"] + " " + build.long(r["date_read"]) for rs in build.FACTS[p["slug"]].values() for r in rs).replace("–", "-")
+        for num in re.findall(r"\$?\d[\d,.-]*\d|\d", p["description"].replace("–", "-")):
+            if num.rstrip(".,") not in mine:
+                problems.append(f"providers.json {p['slug']}: figure {num!r} in its description is not in its readings")
 
 approved = {v["url"] for v in build.LINKS.values() if v.get("approved")}
+
+# what a search result shows: the <title> and the description. No two pages may share either, and none may be cut.
+head_titles, descriptions = {}, {}
+for p in pages:
+    t = build.head_title(p)
+    if len(t) > build.TITLE_MAX:
+        problems.append(f"{p['slug']}: <title> is {len(t)} characters ({build.TITLE_MAX} at most): add a line "
+                        f"'seo_title: <the same question, shorter>' under 'title:' in its front matter")
+    if p.get("seo_title") and p["type"] in ("provider", "question", "tracker", "offers") and "?" not in p["seo_title"]:
+        problems.append(f"{p['slug']}: seo_title is not the searcher's question")
+    for kind, seen, v in (("<title>", head_titles, t), ("description", descriptions, p.get("description", ""))):
+        if v in seen:
+            problems.append(f"{p['slug']}: same {kind} as {seen[v]}")
+        seen.setdefault(v, p["slug"])
+swapped = {}
+for p in pages:
+    if p["type"] == "provider":
+        name = next(x["name"] for x in build.PROVIDERS if x["slug"] == p["provider"])
+        swapped.setdefault(p["description"].replace(name, "X"), []).append(p["slug"])
+same_but_name = [v for v in swapped.values() if len(v) > 1]
 
 for p in pages:
     s, body = p["slug"], p["body"]
@@ -84,6 +110,11 @@ for p in pages:
     # what a provider's own page said is a reading, shown under "its page said"; the word rules are for OUR words only
     for v in READING_VALUES:
         text = text.replace(v, " ")
+    text += "\n" + p.get("seo_title", "")
+    desc = p.get("description", "")
+    for v in READING_VALUES:
+        desc = desc.replace(v, " ")
+    text += "\n" + desc
     for pat, what in ((HYPE, "hype word"), (ADVICE_WORDS, "advice wording"), (DISPARAGE, "disparaging word"), (FIRST_PERSON, "first-person claim")):
         for m in re.finditer(pat, text, re.I if what != "first-person claim" else 0):
             ctx = text[max(0, m.start() - 30):m.end() + 20].replace("\n", " ")
@@ -152,7 +183,7 @@ if "--built" in sys.argv:
             problems.append(f"{p['slug']}: no Markdown copy")
         if f"<loc>{url}</loc>" not in sm:
             problems.append(f"{p['slug']}: not in sitemap")
-        if p["slug"] != "index" and f"({url})" not in llms:
+        if p["slug"] != "index" and f"({url}index.md)" not in llms:      # llms.txt links the Markdown copy of each page
             problems.append(f"{p['slug']}: not in llms.txt")
         if 'name="viewport"' not in h or f'rel="canonical" href="{url}"' not in h:
             problems.append(f"{p['slug']}: viewport or canonical missing")
@@ -163,14 +194,72 @@ if "--built" in sys.argv:
                 problems.append(f"{p['slug']}: <img> without src")
         if "<table>" in h.replace('<div class="tw"><table>', ""):
             problems.append(f"{p['slug']}: a table outside its scroll box (would widen a phone)")
+        try:
+            ld = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)]
+        except ValueError:
+            problems.append(f"{p['slug']}: a JSON-LD block does not parse")
+            continue
+        if any(not isinstance(x, dict) or "@type" not in x for x in ld):
+            problems.append(f"{p['slug']}: a JSON-LD block is not one typed object")
+            continue
         if p["type"] in NEEDS_FULL:
-            faq = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)]
-            faq = [x for x in faq if x.get("@type") == "FAQPage"]
+            faq = [x for x in ld if x.get("@type") == "FAQPage"]
             if not faq or len(faq[0]["mainEntity"]) != 3:
                 problems.append(f"{p['slug']}: FAQPage JSON-LD does not hold 3 questions")
+        # the head a search engine or a link preview reads
+        m = re.search(r"<title>(.*?)</title>", h, re.S)
+        if not m or len(build.html.unescape(m.group(1))) > build.TITLE_MAX:
+            problems.append(f"{p['slug']}: <title> missing or over {build.TITLE_MAX} characters")
+        for tag in ('property="og:image" content="' + build.SITE + build.OG_IMAGE + '"', 'name="twitter:card" content="summary_large_image"',
+                    'name="twitter:title"', 'name="twitter:description"', 'name="twitter:image" content="' + build.SITE + build.OG_IMAGE + '"'):
+            if tag not in h:
+                problems.append(f"{p['slug']}: head tag missing: {tag.split(' content')[0]}")
+        # structured data: WebSite and Organization on the home page; Article and BreadcrumbList on every other page
+        types = [x["@type"] for x in ld]
+        if p["slug"] == "index":
+            if "WebSite" not in types or "Organization" not in types or "Article" in types:
+                problems.append("index: home page JSON-LD must be WebSite and Organization, not Article")
+        else:
+            art = next((x for x in ld if x["@type"] == "Article"), None)
+            crumbs = next((x for x in ld if x["@type"] == "BreadcrumbList"), None)
+            if not art or not re.search(r"T\d\d:\d\d:\d\d[+-]\d\d:\d\d$", art.get("dateModified", "")) \
+                    or not re.search(r"[+-]\d\d:\d\d$", art.get("datePublished", "")):
+                problems.append(f"{p['slug']}: Article JSON-LD missing, or its dates carry no time zone")
+            elif art["datePublished"] > art["dateModified"] or art["author"].get("url") != build.SITE + "about/":
+                problems.append(f"{p['slug']}: Article dates out of order, or author.url is not the about page")
+            if not crumbs or len(crumbs["itemListElement"]) < 2 or crumbs["itemListElement"][-1].get("item") != url \
+                    or any(not i.get("name") or not i.get("item") for i in crumbs["itemListElement"]):
+                problems.append(f"{p['slug']}: BreadcrumbList JSON-LD missing or does not end at this page")
+        # internal links: question pages under every page; on a provider page each section's question page and its pair pages
+        if p["slug"] != "index":
+            for q in pages:
+                if q["type"] == "question" and not q.get("pair") and q["slug"] != p["slug"] and f'href="{build.BASE}{q["slug"]}/"' not in h:
+                    problems.append(f"{p['slug']}: does not link the question page {q['slug']}")
+        if p["type"] == "provider":
+            want = {s for ss in build.QUESTION_FOR.values() for s in ss if s in slugs}
+            want |= {s for s, ab in build.PAIRS.items() if p["provider"] in ab}
+            for s in sorted(want):
+                if f'href="{build.BASE}{s}/"' not in h.split('<nav class="more"')[0]:
+                    problems.append(f"{p['slug']}: its sections do not link {s}")
     for name in ("robots.txt", "llms.txt", "sitemap.xml", f"{build.KEY}.txt", "404.html", "data/provider-facts.csv"):
         if not (docs / name).exists():
             problems.append(f"docs/{name} missing")
+    # the link-preview image and the logo: real PNG files of the sizes the head tags and Organization.logo promise
+    for name, ok, what in ((build.OG_IMAGE, lambda w, h: (w, h) == (1200, 630), "1200x630"),
+                           (build.LOGO, lambda w, h: w == h and w >= 112, "square, 112 or more")):
+        raw = (docs / name).read_bytes()[:24] if (docs / name).exists() else b""
+        if raw[:8] != b"\x89PNG\r\n\x1a\n" or not ok(*struct.unpack(">II", raw[16:24])):
+            problems.append(f"docs/{name} missing or not a PNG of the right size ({what})")
+    # the 404 page has no address of its own
+    nf = (docs / "404.html").read_text() if (docs / "404.html").exists() else ""
+    if 'rel="canonical"' in nf or 'og:url' in nf or "index.md" in nf or 'content="noindex"' not in nf or "ld+json" in nf:
+        problems.append("404.html: must be noindex, with no canonical, og:url, Markdown link or JSON-LD")
+    # sitemap dates carry a time zone and every page listed in llms.txt points at a Markdown copy that was built
+    if re.search(r"<lastmod>(?![^<]*T\d\d:\d\d:\d\d[+-]\d\d:\d\d<)", sm):
+        problems.append("sitemap.xml: a lastmod has no time and zone")
+    for u in re.findall(r"\]\((" + re.escape(build.SITE) + r"[^)]*index\.md)\)", llms):
+        if not (docs / u[len(build.SITE):]).exists():
+            problems.append(f"llms.txt links a Markdown copy that was not built: {u}")
     for forbidden in ("BRIEF.md", "RESUME.md", "GROWTH.md", "RUNBOOK.md", "CLAUDE.md"):
         if (docs / forbidden).exists():
             problems.append(f"docs/{forbidden} must not be published")
@@ -180,5 +269,8 @@ for x in problems:
     print(" -", x)
 long_titles = sorted(((len(p["title"]), p["slug"]) for p in pages if len(p.get("title", "")) > 75), reverse=True)
 if long_titles:
-    print(f"note: {len(long_titles)} titles are over 75 characters (search results cut them)")
+    print(f"note: {len(long_titles)} page titles (the h1) are over 75 characters; search results get their shorter seo_title")
+if same_but_name:
+    print(f"note: {sum(len(v) for v in same_but_name)} provider descriptions differ only by the provider's name: "
+          + "; ".join(", ".join(v) for v in same_but_name))
 sys.exit(1 if problems else 0)

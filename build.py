@@ -11,9 +11,11 @@ import html
 import json
 import re
 import shutil
+import subprocess
 import sys
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 
 import markdown
@@ -35,6 +37,14 @@ VERIFY = (ROOT / "verify.html").read_text() if (ROOT / "verify.html").exists() e
 def long(d):
     """2026-12-02 -> December 2, 2026"""
     return date.fromisoformat(d).strftime("%B %-d, %Y")
+
+
+TZ = ZoneInfo(CFG.get("timezone", "America/Los_Angeles"))
+
+
+def stamp(d):
+    """G. A machine date with its time zone: 2026-12-02 -> 2026-12-02T00:00:00-08:00; a full timestamp is left as it is."""
+    return d if "T" in d else datetime.fromisoformat(d).replace(tzinfo=TZ).isoformat()
 
 
 # ---------------------------------------------------------------- readings
@@ -185,6 +195,58 @@ def cta_for(p):
             "note": "This is not a referral link. This site earns nothing if you use it.", "sponsored": False, "key": p["slug"]}
 
 
+# B. Internal links (audit items 3 and 8). Each section of a provider page links the question page that holds the same
+# reading for every provider, and a provider page lists the switch-from-<a>-to-<b> pages that start or end at it.
+# Both are made from the pages that exist, so a page that is added or removed is picked up by the next build.
+QUESTION_FOR = {
+    "data_needed": ["what-reports-do-i-need-from-my-old-payroll-provider"],
+    "time_stated": ["how-long-does-it-take-to-switch-payroll-providers"],
+    "history_migration": ["can-i-switch-payroll-providers-mid-year"],
+    "who_does_setup_and_cost": ["do-payroll-providers-charge-a-setup-fee-to-switch"],
+    "jan1_cutoff": ["when-to-switch-payroll-to-start-january-1"],
+    "mid_year_mid_quarter": ["can-i-switch-payroll-providers-mid-year"],
+    "w2_and_tax_forms": ["who-files-w2s-if-i-switch-payroll", "who-files-form-941-for-the-quarter-i-switch-payroll-providers"],
+    "current_offer": ["offers"],
+}
+HAND = {}        # slug -> title of every hand-written page; filled by all_pages() before the provider pages are made
+PAIRS = {}       # slug of a switch-from-<a>-to-<b> page -> (provider a, provider b); filled by all_pages()
+PAIR_HEAD = "Switching from one provider to another"
+
+
+def see_also(field):
+    """One line under a provider-page section: the page(s) with this reading for every provider. '' if none exists."""
+    links = [f"[{HAND[s]}](/{s}/)" for s in QUESTION_FOR.get(field, []) if s in HAND]
+    return f"The same reading for every provider this site reads, on one page: {' and '.join(links)}" if links else ""
+
+
+def pair_of(slug):
+    """('adp', 'gusto') for the page 'switch-from-adp-to-gusto', found by the providers' own slugs; None for any other."""
+    if not slug.startswith("switch-from-"):
+        return None
+    keys = {p["slug"]: {p["slug"], p["page"].removeprefix("switch-to-")} for p in PROVIDERS}
+    for a, ka in keys.items():
+        for b, kb in keys.items():
+            if a != b and any(slug == f"switch-from-{x}-to-{y}" for x in ka for y in kb):
+                return a, b
+    return None
+
+
+def pair_section(p):
+    """The switch-from-<a>-to-<b> pages that end at this provider, then those that start from it; [] if there are none."""
+    mine = [f"- [{HAND[s]}](/{s}/)" for end in (1, 0) for s, ab in PAIRS.items() if ab[end] == p["slug"]]
+    # the provider's own cancel page (cancel-<slug>-payroll, or cancel-<slug> when the slug already ends in payroll)
+    cancel = next((c for c in (f"cancel-{p['slug']}-payroll", f"cancel-{p['slug']}") if c in HAND), None)
+    out = []
+    if cancel:
+        out += [f"## Cancelling {p['name']}",
+                f"What {p['name']}'s own pages say about cancelling, notice, fees and records afterwards is on [{HAND[cancel]}](/{cancel}/)"]
+    if mine:
+        out += [f"## Switching between {p['name']} and one other provider",
+                "Each of these pages puts what one provider's own pages say about leaving it beside what the other's own "
+                "pages say about switching to it.", "\n".join(mine)]
+    return out
+
+
 def provider_page(p):
     n, slug = p["name"], p["slug"]
     day_iso = read_day(slug)
@@ -201,6 +263,8 @@ def provider_page(p):
     for field, head in SECTIONS:
         b.append(f"## {head.format(n=n)}")
         b.append(fact_paragraphs(p, field))
+        if see_also(field):                 # B: the same reading for every provider
+            b.append(see_also(field))
     other = rows(slug, "other_switching_note", True)
     if other:
         b.append(f"## Other things {n}'s pages say about switching")
@@ -223,12 +287,15 @@ def provider_page(p):
     b.append(fact_paragraphs(p, "current_offer"))
     if rows(slug, "offer_terms", True):
         b.append(fact_paragraphs(p, "offer_terms"))
+    if see_also("current_offer"):           # B
+        b.append(see_also("current_offer"))
     if leaving:
         b.append(f"## If you later leave {n}: what its own pages say")
         heads = {"leaving_how_to_cancel": "How to cancel", "leaving_notice_or_fees": "Notice and fees",
                  "leaving_record_access_after": "Your records afterwards", "leaving_who_files_after": "Who files after you leave"}
         for f in leaving:
             b.append(f"**{heads[f]}.** " + fact_paragraphs(p, f))
+    b += pair_section(p)                    # B: the pages for a switch from or to this provider and one other
     # who should not
     b.append("## Who should not switch now")
     b.append(who_should_not(p))
@@ -264,9 +331,82 @@ def provider_page(p):
             srcs.append(f"- [{r['agency']}: {short_url(r['url'])}]({r['url']}) (read {long(r['date_read'])})")
     b.append("\n".join(srcs))
     title = f"How do I switch to {n}, and what does it need from my old provider?"
-    return {"slug": p["page"], "title": title, "type": "provider", "checked": day_iso, "provider": slug,
-            "description": f"What {n}'s own pages said on {day} about switching payroll to it: steps, documents, timing, history, year-end and price."[:160],
-            "body": "\n\n".join(b), "cta": cta_for(p)}
+    return {"slug": p["page"], "title": title, "seo_title": provider_seo_title(p), "type": "provider", "checked": day_iso,
+            "provider": slug, "description": provider_description(p, day), "body": "\n\n".join(b), "cta": cta_for(p)}
+
+
+# A. <title> for search results (audit item 2). The visible <h1>, og:title and llms.txt keep the full question; only
+# <title> gets a shorter form, because a search result cuts a long one. A content page may carry `seo_title:` in its
+# front matter; a provider page gets one made from its readings; the site name is added only where it still fits.
+TITLE_MAX = 60
+TITLE_TOPICS = [("steps", "steps"), ("data_needed", "records"), ("time_stated", "timing"), ("jan1_cutoff", "Jan. 1 start")]
+TITLE_KEEP = ("jan1_cutoff", "data_needed", "time_stated", "steps")     # which topics stay when 60 characters run out
+
+
+def provider_seo_title(p):
+    """'How do I switch to Gusto? Records, timing, Jan. 1 start': the question, then only the topics this provider's own
+    pages state, so two providers' titles differ by more than the name wherever their readings differ."""
+    head = f"How do I switch to {p['name']}?"
+
+    def tail(fields):
+        labels = [label for f, label in TITLE_TOPICS if f in fields]
+        t = " and ".join(labels) if len(labels) == 2 else ", ".join(labels)
+        return t[:1].upper() + t[1:]
+
+    keep = []
+    for f in TITLE_KEEP:
+        if rows(p["slug"], f, True) and len(f"{head} {tail(keep + [f])}") <= TITLE_MAX:
+            keep.append(f)
+    return f"{head} {tail(keep)}" if keep else head
+
+
+def head_title(pg):
+    """The text of <title>: the page's seo_title (or its title), with the site name where the whole stays at 60 or under."""
+    seo = pg.get("seo_title") or pg["title"]
+    if pg["slug"] == "index":
+        return f"{NAME}: {seo}"
+    if NAME in seo or len(seo) + len(NAME) + 3 > TITLE_MAX:
+        return seo
+    return f"{seo} | {NAME}"
+
+
+# E. Meta description of a provider page (audit item 9): made from that provider's own readings, so no two are one
+# sentence with the name swapped. It is the page's own opening fact (the lead, which check.py holds to the readings),
+# as many of its whole sentences as fit and never part of one; where not even the first fits, a list of what was read.
+# The only figures are the provider's own (in its lead) and counts of its own rows and pages.
+DESC_MAX = 159
+DESC_TOPICS = [("steps", "steps"), ("data_needed", "records to bring"), ("time_stated", "stated timing"),
+               ("jan1_cutoff", "a January 1 start"), ("current_offer", "an offer")]
+
+
+def public_urls(slug):
+    """The provider's own pages behind its public rows (the same pages its Sources section lists)."""
+    return {r["url"] for rs in FACTS[slug].values() for r in rs
+            if r["topic"] in ("switching", "offer", "pricing", "leaving") and r["url"].startswith("http")}
+
+
+def provider_description(p, day):
+    n, slug = p["name"], p["slug"]
+    if p.get("description"):                 # the owner's own, in providers.json; check.py holds its figures to the readings
+        return p["description"]
+    d = ""
+    for s in re.split(r"(?<=[.!?])\s+", p.get("lead", "").strip()):      # the page's own opening fact, sentence by sentence
+        longer = f"{d} {s}" if d else f"On {day}, {n}'s own page said {s}"
+        if not s or len(longer) > DESC_MAX:
+            break
+        d = longer
+    if d:
+        return d
+    items = [label if rows(slug, f, True) else "no stated timing" for f, label in DESC_TOPICS
+             if rows(slug, f, True) or f == "time_stated"]
+    priced = len([r for r in rows(slug, "plan", True) if "$" in r["value"]])
+    items.append(f"{priced} plan price{'s' if priced != 1 else ''}" if priced else "no published price")
+    head = f"From {len(public_urls(slug))} of {n}'s own pages, read {day}: "
+    while True:
+        d = head + (", ".join(items[:-1]) + " and " + items[-1] if len(items) > 1 else items[0]) + "."
+        if len(d) <= DESC_MAX or len(items) == 1:
+            return d
+        items.pop(0)
 
 
 def who_should_not(p):
@@ -432,8 +572,9 @@ def expand(body, pages_by_type):
             return history_changes()
         if kind == "list" and arg == "providers":
             return provider_list()
-        if kind == "list" and arg == "questions":
-            return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []))
+        if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list
+            return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", [])
+                             if (q["slug"] in PAIRS) == (arg == "pairs"))
         if kind == "n":
             return str(c[arg])
         if kind == "site":
@@ -490,6 +631,14 @@ def plain(md):
 
 def all_pages():
     hand = [parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
+    HAND.clear()                    # B: the provider pages link the hand-written pages, so those are known first
+    PAIRS.clear()
+    for pg in hand:
+        if "{{" not in pg["title"]:
+            HAND[pg["slug"]] = pg["title"]
+        if pair_of(pg["slug"]):
+            PAIRS[pg["slug"]] = pg["pair"] = pair_of(pg["slug"])
+            pg.setdefault("crumb", PAIR_HEAD)
     prov = [provider_page(p) for p in PROVIDERS if FACTS.get(p["slug"])]
     by_type = {}
     for pg in hand + prov:
@@ -498,9 +647,15 @@ def all_pages():
     for pg in hand:
         if "{{" in pg["body"] and newest and pg.get("dated") == "reading":
             pg["checked"] = newest
+        if pg["slug"] == "index" and PAIRS and "{{list:pairs}}" not in pg["body"]:
+            # B: the home page lists the switch-from-<a>-to-<b> pages in their own group, right after the questions
+            pg["body"] = pg["body"].replace("{{list:questions}}", "{{list:questions}}\n\n## " + PAIR_HEAD + " {#pairs}\n\n{{list:pairs}}", 1)
         pg["body"] = expand(pg["body"], by_type)
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
+    SITE_PAGES[:] = hand + prov
+    HOME_IDS.clear()                # the home page's section anchors, for the breadcrumb's middle step
+    HOME_IDS.update(i for pg in hand if pg["slug"] == "index" for i in re.findall(r'id="([^"]+)"', to_html(pg["body"])))
     return hand + prov
 
 
@@ -554,20 +709,87 @@ def home_strip():
     return f'<div class="stats" aria-label="Counts from the readings of {html.escape(c["day"])}">{out}</div>'
 
 
-def page_html(pg, published):
+SITE_PAGES = []         # every page, filled by all_pages(); the related links under a page are made from it
+HOME_IDS = set()        # the ids of the home page's sections, filled by all_pages()
+STRAP = "Independent. Not run by, or affiliated with, any payroll provider."
+# D. The link-preview image (1200x630) and the square logo (512x512): static files in this folder, copied to docs/ by
+# main(). Both are drawn from the stylesheet's own values (paper, ink, the serif in fonts/); the logo is FAVICON's drawing.
+OG_IMAGE, LOGO = "og.png", "logo.png"
+SECTION_ANCHOR = {"provider": "providers", "question": "questions", "tracker": "prices-and-offers-read-every-day",
+                  "offers": "prices-and-offers-read-every-day"}
+
+
+def crumb_trail(pg):
+    """[(name, address or None)] from the home page to this page. The middle step is the home-page section that lists
+    the page, linked only when the home page really has that section."""
+    kind = pg.get("type", "site")
+    anchor = "pairs" if pg.get("pair") else SECTION_ANCHOR.get(kind)
+    url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
+    return [("Home", SITE), (pg.get("crumb") or EYEBROW.get(kind, "This site"), f"{SITE}#{anchor}" if anchor in HOME_IDS else None),
+            (pg["title"], url)]
+
+
+def json_ld(pg, url, published, modified):
+    """C. Structured data (audit item 6). One block per Google documentation page, each a plain object:
+    - home page, WebSite: https://developers.google.com/search/docs/appearance/site-names
+      ("To indicate your site name preference, add WebSite structured data to your home page")
+    - home page, Organization: https://developers.google.com/search/docs/appearance/structured-data/organization
+      (no required property; the logo must be 112x112 at least)
+    - inner pages, Article: https://developers.google.com/search/docs/appearance/structured-data/article
+      (author.url is "a web page that uniquely identifies the author", here /about/; dates carry a time zone)
+    - inner pages, BreadcrumbList: https://developers.google.com/search/docs/appearance/structured-data/breadcrumb
+      (each ListItem has position, name and item)
+    - FAQPage is kept exactly as it was (check.py --built wants 3 questions). Google retired its FAQ result in 2026, so
+      it is not extended."""
+    ctx = "https://schema.org"
+    if pg["slug"] == "index":
+        about = next((p["description"] for p in SITE_PAGES if p["slug"] == "about"), TAGLINE)
+        ld = [{"@context": ctx, "@type": "WebSite", "@id": f"{SITE}#website", "name": NAME, "url": SITE,
+               "description": TAGLINE, "inLanguage": "en", "publisher": {"@id": f"{SITE}#organization"}},
+              {"@context": ctx, "@type": "Organization", "@id": f"{SITE}#organization", "name": NAME, "url": SITE,
+               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}"]}]
+    else:
+        who = {"@type": "Organization", "name": NAME, "url": f"{SITE}about/"}
+        trail = [(n, u) for n, u in crumb_trail(pg) if u]
+        ld = [{"@context": ctx, "@type": "Article", "headline": pg["title"], "description": pg["description"],
+               "image": [f"{SITE}{OG_IMAGE}"], "datePublished": stamp(published), "dateModified": stamp(modified),
+               "mainEntityOfPage": url, "author": who, "publisher": dict(who, logo=f"{SITE}{LOGO}")},
+              {"@context": ctx, "@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}]
+    pairs = faq_pairs(pg["body"])
+    if pairs:
+        ld.append({"@context": ctx, "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]})
+    return ld
+
+
+def related_html(pg):
+    """B. Under every page but the home page: every question page (each had 1 to 3 links pointing at it), and on a
+    switch-from-<a>-to-<b> page the other such pages that share a provider. Made from the page list, never by hand."""
+    if pg["slug"] == "index":
+        return ""
+
+    def block(label, items):
+        lis = "".join(f'<li><a href="{BASE}{q["slug"]}/">{html.escape(q["title"])}</a></li>' for q in items)
+        return (f'<nav class="more" aria-label="{html.escape(label)}"><p class="eyebrow">{html.escape(label)}</p>'
+                f'<ul>{lis}</ul></nav>\n') if items else ""
+
+    out = ""
+    if pg.get("pair"):
+        names = " or ".join(p["name"] for s in pg["pair"] for p in PROVIDERS if p["slug"] == s)
+        out += block(f"Other switches from or to {names}", [q for q in SITE_PAGES if q.get("pair") and q["slug"] != pg["slug"]
+                                                             and set(q["pair"]) & set(pg["pair"])])
+    return out + block("Questions about switching", [q for q in SITE_PAGES if q["type"] == "question" and not q.get("pair")
+                                                       and q["slug"] != pg["slug"]])
+
+
+def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = to_html(pg["body"])
-    pairs = faq_pairs(pg["body"])
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": pg["title"], "description": pg["description"],
-           "datePublished": published, "dateModified": pg["checked"], "mainEntityOfPage": url,
-           "author": {"@type": "Organization", "name": NAME, "url": SITE},
-           "publisher": {"@type": "Organization", "name": NAME, "url": SITE}}]
-    if pairs:
-        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]})
+    nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
+    ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
-    title = pg["title"] if pg["slug"] != "index" else f"{NAME}: {pg['title']}"
-    full_title = title if len(title) > 58 or pg["slug"] == "index" else f"{title} | {NAME}"
+    full_title = head_title(pg)          # A: a shorter <title> for search; the <h1> below keeps the full question
     e = html.escape
     md_url = f"{url}index.md"
     kind = pg.get("type", "site")
@@ -577,8 +799,15 @@ def page_html(pg, published):
     if home:        # the provider index: the name set large, the searcher's question under it (same link, same words)
         body = re.sub(r'<li><a href="([^"]+)">(How do I switch to (.+?), and [^<]*)</a></li>',
                       r'<li><a href="\1"><span class="pn">\3</span> <span class="pq">\2</span></a></li>', body)
-    eyebrow = "" if home else (f'<p class="eyebrow crumb"><a href="{BASE}">Home</a><span aria-hidden="true"> / </span>'
-                               f'{e(pg.get("crumb") or EYEBROW.get(kind, "This site"))}</p>')
+    sec_name, sec_url = crumb_trail(pg)[1]          # C: the visible trail links the same section the BreadcrumbList names
+    sec = f'<a href="{BASE}#{sec_url.split("#")[1]}">{e(sec_name)}</a>' if sec_url else e(sec_name)
+    eyebrow = "" if home else f'<p class="eyebrow crumb"><a href="{BASE}">Home</a><span aria-hidden="true"> / </span>{sec}</p>'
+    self_links = "" if nf else (f'<link rel="canonical" href="{url}">\n'
+                                f'<link rel="alternate" type="text/markdown" href="{md_url}">\n')
+    robots = '<meta name="robots" content="noindex">\n' if nf else ""
+    og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
+    md_link = "" if nf else f'<li><a href="{md_url}">This page as Markdown</a></li>'
+    og_alt = f"{NAME}. {STRAP}"
     layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
     newest = counts()["day"]
     return f"""<!doctype html>
@@ -588,14 +817,18 @@ def page_html(pg, published):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(pg['description'])}">
-<link rel="canonical" href="{url}">
-<link rel="alternate" type="text/markdown" href="{md_url}">
-<meta property="og:type" content="article">
+{robots}{self_links}<meta property="og:type" content="{'website' if home else 'article'}">
 <meta property="og:title" content="{e(pg['title'])}">
 <meta property="og:description" content="{e(pg['description'])}">
-<meta property="og:url" content="{url}">
-<meta property="og:site_name" content="{e(NAME)}">
-<meta name="twitter:card" content="summary">
+{og_url}<meta property="og:site_name" content="{e(NAME)}">
+<meta property="og:image" content="{SITE}{OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(og_alt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{e(pg['title'])}">
+<meta name="twitter:description" content="{e(pg['description'])}">
+<meta name="twitter:image" content="{SITE}{OG_IMAGE}">
 <meta name="theme-color" content="#fbf9f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
@@ -608,7 +841,7 @@ def page_html(pg, published):
 <div class="bar"><div class="wrap"><span>Read from each provider's own pages</span><span>Newest reading: {e(newest)}</span></div></div>
 <header class="mast"><div class="wrap">
 <a class="brand" href="{BASE}">{e(NAME)}</a>
-<p class="strap">Independent. Not run by, or affiliated with, any payroll provider.</p>
+<p class="strap">{e(STRAP)}</p>
 </div></header>
 <nav class="sections" aria-label="Sections"><div class="wrap">
 <a href="{BASE}#providers">Providers</a><a href="{BASE}#questions">Questions</a><a href="{BASE}payroll-prices-today/">Prices today</a><a href="{BASE}offers/">Offers</a><a href="{BASE}how-we-check-facts/">How we check facts</a>
@@ -628,12 +861,12 @@ def page_html(pg, published):
 </article>
 {rail}
 </div>
-</main>
+{related_html(pg)}</main>
 <footer><div class="wrap">
 <div class="cols">
 <div><p class="brand2">{e(NAME)}</p><p>{e(NAME)} is independent. It is not run by, or affiliated with, any payroll provider. Provider names are the trademarks of their owners and are used only to say whose page was read.</p></div>
 <div><p class="eyebrow">Read every day</p><ul><li><a href="{BASE}payroll-prices-today/">Prices today</a></li><li><a href="{BASE}offers/">Offers</a></li><li><a href="{BASE}#providers">Provider pages</a></li><li><a href="{BASE}#questions">Questions</a></li></ul></div>
-<div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li><li><a href="{md_url}">This page as Markdown</a></li></ul></div>
+<div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li>{md_link}</ul></div>
 </div>
 <p class="colophon">Found a mistake? <a href="https://github.com/{REPO}/issues" rel="noopener">Tell us</a> with the page address. <a href="{BASE}">Home</a></p>
 </div></footer>
@@ -658,33 +891,69 @@ ROBOTS_BOTS = ["*", "Googlebot", "bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-
 CSS_V = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8]
 
 
-def write(path, text, changed, url=None):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    old = OLD.get(str(path.relative_to(OUT)))
-    if url and old != hashlib.md5(text.encode()).hexdigest():
-        changed.append(url)
-    path.write_text(text)
+# G. Dates (audit item 4). The visible "Checked" date moves whenever a page is re-read. The machine dates (JSON-LD
+# dateModified, sitemap lastmod) and the list of pages sent to IndexNow move only when the page's own words change:
+# its text with the reading dates taken out is hashed and kept, with the time it last changed, in modified.json
+# (committed with every publish, like published.json).
+def content_hash(pg):
+    text = "\n".join([pg["title"], pg.get("seo_title", ""), pg["description"], pg["body"], json.dumps(pg.get("cta"), sort_keys=True)])
+    days = {r["date_read"] for d in FACTS.values() for rs in d.values() for r in rs} | {pg["checked"]}
+    days |= {r["date_read"] for rs in OFFICIAL.values() for r in rs}
+    for d in sorted((x for x in days if re.fullmatch(r"\d{4}-\d\d-\d\d", x or "")), reverse=True):
+        text = text.replace(long(d), "").replace(d, "")
+    text = re.sub(r"\d+ readings so far", "", text)       # the price page's count of daily readings is a date in disguise
+    return hashlib.md5(text.encode()).hexdigest()
+
+
+def last_published(on_disk):
+    """modified.json as the last publish left it: the copy in the last commit, so that building twice before a publish
+    still reports every page changed since that publish. Without git here (a scratch copy), the copy on disk."""
+    try:
+        top = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--show-toplevel"], capture_output=True, text=True, timeout=20)
+        if top.returncode != 0 or Path(top.stdout.strip()).resolve() != ROOT.resolve():
+            return dict(on_disk)
+        out = subprocess.run(["git", "-C", str(ROOT), "show", "HEAD:modified.json"], capture_output=True, text=True, timeout=20)
+        return json.loads(out.stdout) if out.returncode == 0 else {}
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return dict(on_disk)
 
 
 def main():
-    global OLD
-    OLD = {str(f.relative_to(OUT)): hashlib.md5(f.read_bytes()).hexdigest() for f in OUT.rglob("*.html")} if OUT.exists() else {}
-    pub_path = ROOT / "published.json"
+    pub_path, mod_path = ROOT / "published.json", ROOT / "modified.json"
     published = json.loads(pub_path.read_text()) if pub_path.exists() else {}
+    try:
+        seen = json.loads(mod_path.read_text()) if mod_path.exists() else {}
+    except ValueError:
+        seen = {}
+    base = last_published(seen)
     pages = all_pages()
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
     changed = []
     today = date.today().isoformat()
+    now = datetime.now(TZ).isoformat(timespec="seconds")
     for pg in pages:
-        published.setdefault(pg["slug"], today)
-        d = OUT if pg["slug"] == "index" else OUT / pg["slug"]
-        url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-        write(d / "index.html", page_html(pg, published[pg["slug"]]), changed, url)
+        slug = pg["slug"]
+        published.setdefault(slug, today)
+        d = OUT if slug == "index" else OUT / slug
+        url = SITE if slug == "index" else f"{SITE}{slug}/"
+        h = content_hash(pg)
+        if base.get(slug, {}).get("hash") == h:         # as published: keep the date it was published with
+            seen[slug] = base[slug]
+        else:
+            changed.append(url)                         # its words differ from the last publish: IndexNow is told
+            if seen.get(slug, {}).get("hash") != h:
+                seen[slug] = {"hash": h, "modified": now}
+        pg["modified"] = seen[slug]["modified"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(page_html(pg, published[slug], pg["modified"]))
         (d / "index.md").write_text(md_copy(pg))
     pub_path.write_text(json.dumps(published, indent=1, sort_keys=True) + "\n")
+    mod_path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     shutil.copy(ROOT / "style.css", OUT / "style.css")
+    for name in (OG_IMAGE, LOGO):               # D: the link-preview image and the square logo
+        shutil.copy(ROOT / name, OUT / name)
     shutil.copytree(ROOT / "fonts", OUT / "fonts")
     (OUT / "favicon.svg").write_text(FAVICON)
     (OUT / f"{KEY}.txt").write_text(KEY)
@@ -692,7 +961,7 @@ def main():
     if CFG.get("cname"):
         (OUT / "CNAME").write_text(CFG["cname"] + "\n")
     (OUT / "robots.txt").write_text("".join(f"User-agent: {b}\nAllow: /\n\n" for b in ROBOTS_BOTS) + f"Sitemap: {SITE}sitemap.xml\n")
-    urls = [(SITE if p["slug"] == "index" else f"{SITE}{p['slug']}/", p["checked"]) for p in pages]
+    urls = [(SITE if p["slug"] == "index" else f"{SITE}{p['slug']}/", p["modified"]) for p in pages]     # G: lastmod follows the words
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
     (ROOT / "urls.txt").write_text("\n".join(u for u, _ in urls) + "\n")
@@ -728,23 +997,26 @@ def main():
          f"Newest reading: {c['day']}. Providers read: {c['names']}.",
          "Every page has a Markdown copy at its URL plus index.md. Facts may be quoted with credit: Source: " + f"{NAME} ({SITE})", "",
          "## Read every day", ""]
+    def item(p):        # F: the list links the Markdown copy this file advertises (the HTML address is its Source: line)
+        return f"- [{p['title']}]({SITE}{p['slug']}/index.md): {p['description']}"
+
     for p in by.get("tracker", []) + by.get("offers", []):
-        L.append(f"- [{p['title']}]({SITE}{p['slug']}/): {p['description']}")
+        L.append(item(p))
     L += [f"- [All provider readings (CSV)]({SITE}data/provider-facts.csv): one row per fact, with the provider's page and the date read.",
           f"- [Price history (CSV)]({SITE}data/pricing-history.csv): each provider's published plan prices, one reading a day.",
           f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.", "", "## Questions about switching payroll", ""]
-    for p in by.get("question", []):
-        L.append(f"- [{p['title']}]({SITE}{p['slug']}/): {p['description']}")
+    L += [item(p) for p in by.get("question", []) if not p.get("pair")]
     L += ["", "## Switching to one provider", ""]
-    for p in by.get("provider", []):
-        L.append(f"- [{p['title']}]({SITE}{p['slug']}/): {p['description']}")
+    L += [item(p) for p in by.get("provider", [])]
+    if PAIRS:           # B: the switch-from-<a>-to-<b> pages in their own group
+        L += ["", f"## {PAIR_HEAD}", ""]
+        L += [item(p) for p in by.get("question", []) if p.get("pair")]
     L += ["", "## About this site", ""]
-    for p in by.get("site", []):
-        L.append(f"- [{p['title']}]({SITE}{p['slug']}/): {p['description']}")
+    L += [item(p) for p in by.get("site", [])]
     (OUT / "llms.txt").write_text("\n".join(L) + "\n")
     (OUT / "404.html").write_text(page_html({"slug": "404", "title": "That page is not here", "description": "Page not found.",
                                              "checked": today, "body": f"The address may have changed. [Go to the home page](/) for every provider and question page.",
-                                             "cta": None, "crumb": "Not found"}, today).replace('<link rel="canonical"', '<meta name="robots" content="noindex">\n<link rel="canonical"'))
+                                             "cta": None, "crumb": "Not found", "type": "site", "notfound": True}, today))
     print(f"{len(pages)} pages built, {len(changed)} changed -> docs/")
     return pages
 

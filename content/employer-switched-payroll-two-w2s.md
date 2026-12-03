@@ -1,5 +1,6 @@
 ---
 title: My employer switched payroll and I have two W-2s. Is that right?
+seo_title: Two W-2s after my employer switched payroll: is that right?
 slug: employer-switched-payroll-two-w2s
 type: question
 dated: reading

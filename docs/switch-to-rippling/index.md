@@ -23,6 +23,8 @@ If moving mid-year you may also need to hand over payroll tax returns, copies of
 
 For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
 ## How long Rippling says a switch takes
 
 Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 2, 2026.
@@ -31,11 +33,15 @@ Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 3
 
 Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+
 ## Whether Rippling brings over your payroll history
 
 Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 2, 2026.
 
 Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Rippling says it costs
 
@@ -43,15 +49,21 @@ A Rippling Implementation Manager guides the customer through importing employee
 
 Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
 ## Starting on January 1: any cutoff or date Rippling states
 
 No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Rippling mid-year or mid-quarter
 
 You can switch to Rippling at any time, including mid-year. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 2, 2026.
 
 Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Rippling
 
@@ -60,6 +72,8 @@ Rippling files W-2s and 1099s with tax authorities at year end and gives staff d
 If you start with the new vendor on Jan. 1, it will have everything it needs to file both quarterly and year-end taxes. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 2, 2026.
 
 Payroll split across two systems in January fragments W-2s and year-to-date tax records across providers. Blog advises confirming quarter-end and year-end filing responsibilities with the vendor in writing. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 2, 2026.
+
+The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Rippling's pages say about switching
 
@@ -98,6 +112,8 @@ Must be VC-backed, incorporated in the US, UK, Ireland, Germany or France, and n
 
 Terms also mention one Theragun or one $100 gift card for US residents who complete a qualifying demo and meet eligibility, and a $50 gift card via a form at rippling.com/overwhelmed. Joining lets Rippling run a case study on the company. Excludes taxes and transaction fees. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 2, 2026.
 
+The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
 ## If you later leave Rippling: what its own pages say
 
 **How to cancel.** Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
@@ -109,6 +125,18 @@ A customer can deactivate its Rippling account at any time with the tools in the
 **Your records afterwards.** Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 2, 2026.
 
 **Who files after you leave.** From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 2, 2026.
+
+## Cancelling Rippling
+
+What Rippling's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+
+## Switching between Rippling and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
+- [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
+- [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/)
 
 ## Who should not switch now
 

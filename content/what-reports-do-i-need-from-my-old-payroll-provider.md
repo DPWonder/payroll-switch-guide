@@ -1,5 +1,6 @@
 ---
 title: What reports do I need from my old payroll provider to switch?
+seo_title: What reports do I need from my old payroll provider?
 slug: what-reports-do-i-need-from-my-old-payroll-provider
 type: question
 dated: reading

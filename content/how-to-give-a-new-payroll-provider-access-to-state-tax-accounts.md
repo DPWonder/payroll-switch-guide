@@ -1,5 +1,6 @@
 ---
 title: How do I give a new payroll provider access to my state tax accounts?
+seo_title: How do I give a payroll provider state tax account access?
 slug: how-to-give-a-new-payroll-provider-access-to-state-tax-accounts
 type: question
 checked: 2026-12-02
