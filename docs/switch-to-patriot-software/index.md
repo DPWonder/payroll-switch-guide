@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
 Checked: 2026-12-02
 
-On December 2, 2026, Patriot Software's own [help article on entering payroll history](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard) said that switching is allowed at any time, and that starting mid-year means entering all earlier payroll history for the current year so that W-2s are accurate.
+On December 2, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 
 Everything below is what Patriot Software's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 

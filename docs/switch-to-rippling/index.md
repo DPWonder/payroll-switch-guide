@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-02
 
-On December 2, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that most small businesses take 1-3 weeks to set up, with about 3 calls with an implementation manager.
+On December 2, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 
 Everything below is what Rippling's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
@@ -98,6 +98,18 @@ Must be VC-backed, incorporated in the US, UK, Ireland, Germany or France, and n
 
 Terms also mention one Theragun or one $100 gift card for US residents who complete a qualifying demo and meet eligibility, and a $50 gift card via a form at rippling.com/overwhelmed. Joining lets Rippling run a case study on the company. Excludes taxes and transaction fees. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 2, 2026.
 
+## If you later leave Rippling: what its own pages say
+
+**How to cancel.** Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
+
+A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
+
+**Notice and fees.** At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
+
+**Your records afterwards.** Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 2, 2026.
+
+**Who files after you leave.** From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Rippling states for a switch. Its page said: Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off.
@@ -134,6 +146,8 @@ Rippling's own page, read December 2, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/resources/payroll-switch-guide-and-checklist](https://www.rippling.com/resources/payroll-switch-guide-and-checklist) (read December 2, 2026)
 - [Rippling: rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack) (read December 2, 2026)
 - [Rippling: rippling.com/products/payroll](https://www.rippling.com/products/payroll) (read December 2, 2026)
+- [Rippling: app.rippling.com/legal](https://app.rippling.com/legal) (read December 2, 2026)
+- [Rippling: app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 

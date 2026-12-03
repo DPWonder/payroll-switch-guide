@@ -5,7 +5,7 @@ type: question
 checked: 2026-12-02
 description: What 15 state agencies say about letting a payroll provider act on a state tax account, and how the old provider's access ends.
 ---
-On December 2, 2026, California's Employment Development Department (EDD) said that an employer cannot itself grant a payroll agent online access in e-Services for Business: the EDD verifies the agent first, then sends the employer a letter saying a third party was granted access ([California EDD, e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)).
+On December 2, 2026, the agency pages read for 15 states showed no single way to give a payroll provider access to a state tax account. In some, the employer grants access in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer ([every state reading, with the agency's page linked]({{site}}data/official.csv)).
 
 Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

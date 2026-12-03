@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-justworks/
 Checked: 2026-12-02
 
-On December 2, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that enrollment in its PEO can be completed in 2-3 weeks, and that start dates are the 1st or 16th of a month only.
+On December 2, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.
 
 Everything below is what Justworks's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
@@ -134,7 +134,7 @@ Not stated (no offer shown, so no terms or end date). Time tracking is described
 
 **Notice and fees.** Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 2, 2026.
 
-**Your records afterwards.** All Justworks employers: after ending the relationship, admins can view employee documents in the platform until April 30 following the termination date. The article says to download payroll records, employee documents, W-2s, 1099s and benefits information in that window. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 2, 2026.
+**Your records afterwards.** All Justworks employers: after ending the relationship, admins can still see employee documents in the platform until the April 30 after the termination date. The article says to download payroll records, employee documents, W-2s, 1099s and benefits information in that window. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 2, 2026.
 
 After that window, records come only by written request to Justworks Support, with a signed, dated and notarized letter from an authorized officer plus proof of that authority. Justworks says it keeps records for a legally required period, 'usually several years'. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 2, 2026.
 

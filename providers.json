@@ -3,9 +3,9 @@
   "slug": "gusto",
   "name": "Gusto",
   "page": "switch-to-gusto",
-  "lead_label": "offer page for businesses switching to it",
-  "lead_url": "https://gusto.com/go/limited-time-migration",
-  "lead": "that a business switching from another payroll provider gets its migration support free if it speaks to Gusto's sales team and creates an account by December 11, 2026, and that most switchers will not run their first Gusto payroll until January."
+  "lead_label": "page about switching",
+  "lead_url": "https://gusto.com/product/solutions/switch-providers",
+  "lead": "that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments."
  },
  {
   "slug": "adp",
@@ -13,7 +13,7 @@
   "page": "switch-to-adp",
   "lead_label": "article on switching to RUN",
   "lead_url": "https://www.adp.com/knowledge/products/run/implementation/switching-to-run",
-  "lead": "that many businesses can get up and running in just a few days, and that more complex setups, such as switching mid-year or mid-quarter, may take a few weeks."
+  "lead": "that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider."
  },
  {
   "slug": "paychex",
@@ -21,7 +21,7 @@
   "page": "switch-to-paychex",
   "lead_label": "page about switching payroll companies",
   "lead_url": "https://www.paychex.com/payroll/switch-payroll-companies",
-  "lead": "in its FAQ, in general terms and not as a promise, that a switch can take as few as two business days or up to a few weeks, depending on the provider and how fast you supply information."
+  "lead": "that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider."
  },
  {
   "slug": "quickbooks-payroll",
@@ -29,7 +29,7 @@
   "page": "switch-to-quickbooks-payroll",
   "lead_label": "help article on adding pay history",
   "lead_url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US",
-  "lead": "that a mid-year start is supported and needs year-to-date totals for each employee plus company totals for each payday in the current quarter. Its pages gave no time for a switch."
+  "lead": "that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report."
  },
  {
   "slug": "rippling",
@@ -37,7 +37,7 @@
   "page": "switch-to-rippling",
   "lead_label": "small business page",
   "lead_url": "https://www.rippling.com/solutions/small-businesses",
-  "lead": "that most small businesses take 1-3 weeks to set up, with about 3 calls with an implementation manager."
+  "lead": "that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts."
  },
  {
   "slug": "onpay",
@@ -45,7 +45,7 @@
   "page": "switch-to-onpay",
   "lead_label": "page about switching payroll companies",
   "lead_url": "https://onpay.com/payroll/software/switch-payroll-companies/",
-  "lead": "that its payroll team moves all prior wages and employee data for free, and that switching works at any time of year."
+  "lead": "that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them."
  },
  {
   "slug": "justworks",
@@ -53,7 +53,7 @@
   "page": "switch-to-justworks",
   "lead_label": "enrollment FAQ for its PEO",
   "lead_url": "https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs",
-  "lead": "that enrollment in its PEO can be completed in 2-3 weeks, and that start dates are the 1st or 16th of a month only."
+  "lead": "that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports."
  },
  {
   "slug": "square-payroll",
@@ -61,15 +61,15 @@
   "page": "switch-to-square-payroll",
   "lead_label": "help article on signing up",
   "lead_url": "https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll",
-  "lead": "that a midyear switch needs each employee's exact year-to-date gross wages and the old provider's filings or paycheck reports. It gave no overall time for a switch."
+  "lead": "that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year."
  },
  {
   "slug": "patriot",
   "name": "Patriot Software",
   "page": "switch-to-patriot-software",
-  "lead_label": "help article on entering payroll history",
-  "lead_url": "https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard",
-  "lead": "that switching is allowed at any time, and that starting mid-year means entering all earlier payroll history for the current year so that W-2s are accurate."
+  "lead_label": "payroll page",
+  "lead_url": "https://www.patriotsoftware.com/payroll/",
+  "lead": "that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings."
  },
  {
   "slug": "surepayroll",
@@ -77,7 +77,7 @@
   "page": "switch-to-surepayroll",
   "lead_label": "page about switching",
   "lead_url": "https://www.surepayroll.com/switch",
-  "lead": "that its staff help move a customer's payroll history at no cost."
+  "lead": "that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports."
  },
  {
   "slug": "paylocity",
@@ -85,22 +85,22 @@
   "page": "switch-to-paylocity",
   "lead_label": "guide to switching payroll companies",
   "lead_url": "https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/",
-  "lead": "that a business can change payroll providers at any point, and that a year-end switch needs no prior-year wages entered while a mid-year switch needs the data moved over."
+  "lead": "as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms."
  },
  {
   "slug": "deel",
   "name": "Deel",
   "page": "switch-to-deel",
-  "lead_label": "article on switching payroll companies",
-  "lead_url": "https://www.deel.com/blog/switching-payroll-companies/",
-  "lead": "that small and mid-size businesses can set up payroll in as little as 10 days through self-guided onboarding. The figure was not given separately for US payroll."
+  "lead_label": "help article on US payroll setup",
+  "lead_url": "https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account",
+  "lead": "that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports."
  },
  {
   "slug": "remote",
   "name": "Remote",
   "page": "switch-to-remote",
-  "lead_label": "help article on payroll implementation",
-  "lead_url": "https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote",
-  "lead": "that a standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity."
+  "lead_label": "help article on US payroll implementation",
+  "lead_url": "https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work",
+  "lead": "that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters."
  }
 ]

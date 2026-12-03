@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
 Checked: 2026-12-02
 
-On December 2, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a mid-year start is supported and needs year-to-date totals for each employee plus company totals for each payday in the current quarter. Its pages gave no time for a switch.
+On December 2, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
 
 Everything below is what QuickBooks Payroll's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 

@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
 Checked: 2026-12-02
 
-On December 2, 2026, 11 of the 13 payroll providers this site reads stated on their own public pages how long a switch or setup takes, and the stated times ran from days to several weeks ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 2, 2026, 11 of the 13 payroll providers this site reads stated on their own public pages how long a switch or setup takes. In the December 2, 2026 readings, ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Remote 8–12 weeks for a standard implementation ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 

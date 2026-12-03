@@ -6,7 +6,7 @@ dated: reading
 checked: 2026-12-02
 description: What each payroll provider's own pages say about switching mid-year or mid-quarter, and what the IRS says about one Form 941 per quarter.
 ---
-On {{n:day}}, {{n:mid}} of the {{n:n}} payroll providers this site reads said something on their own public pages about switching in the middle of a year or a quarter, and none of the pages read said a mid-year switch is not allowed ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, the pages read said yes: {{n:mid}} of the {{n:n}} payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 What changes mid-year is the paperwork: the new provider needs the pay history for the year so far, and you and both providers have to agree who files each return. This page lists what each provider said and what the IRS says. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/
 Checked: 2026-12-02
 
-On December 2, 2026, 13 of the 13 payroll providers this site reads said something on their own public pages about switching in the middle of a year or a quarter, and none of the pages read said a mid-year switch is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 2, 2026, the pages read said yes: 13 of the 13 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 What changes mid-year is the paperwork: the new provider needs the pay history for the year so far, and you and both providers have to agree who files each return. This page lists what each provider said and what the IRS says. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

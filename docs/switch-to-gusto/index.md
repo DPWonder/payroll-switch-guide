@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-gusto/
 Checked: 2026-12-02
 
-On December 2, 2026, Gusto's own [offer page for businesses switching to it](https://gusto.com/go/limited-time-migration) said that a business switching from another payroll provider gets its migration support free if it speaks to Gusto's sales team and creates an account by December 11, 2026, and that most switchers will not run their first Gusto payroll until January.
+On December 2, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
 
 Everything below is what Gusto's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 

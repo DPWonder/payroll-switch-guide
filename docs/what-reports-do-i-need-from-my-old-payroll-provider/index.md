@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
 Checked: 2026-12-02
 
-On December 2, 2026, the lists that the 13 payroll providers this site reads gave on their own public pages asked a switching employer for much the same records from the old provider: pay and taxes for the year so far for every employee, and in many lists the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 2, 2026, the 13 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

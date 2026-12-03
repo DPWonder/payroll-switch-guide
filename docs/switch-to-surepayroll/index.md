@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-02
 
-On December 2, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that its staff help move a customer's payroll history at no cost.
+On December 2, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
 Everything below is what SurePayroll's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 

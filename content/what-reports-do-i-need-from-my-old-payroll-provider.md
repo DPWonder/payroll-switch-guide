@@ -6,7 +6,7 @@ dated: reading
 checked: 2026-12-02
 description: The reports and records each payroll provider's own pages ask a switching employer to bring from the old provider, side by side, with links.
 ---
-On {{n:day}}, the lists that the {{n:n}} payroll providers this site reads gave on their own public pages asked a switching employer for much the same records from the old provider: pay and taxes for the year so far for every employee, and in many lists the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, the {{n:n}} payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

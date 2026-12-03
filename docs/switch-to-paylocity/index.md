@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-paylocity/
 Checked: 2026-12-02
 
-On December 2, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said that a business can change payroll providers at any point, and that a year-end switch needs no prior-year wages entered while a mid-year switch needs the data moved over.
+On December 2, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 
 Everything below is what Paylocity's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
@@ -85,6 +85,16 @@ Free W-2s means standard W-2 processing fees waived for the first applicable tax
 
 Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 2, 2026.
 
+## If you later leave Paylocity: what its own pages say
+
+**Notice and fees.** Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 2, 2026 (seen only through a page summary, not confirmed in the page's own text).
+
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 2, 2026 (seen only through a page summary, not confirmed in the page's own text).
+
+**Your records afterwards.** Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 2, 2026.
+
+Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 2, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paylocity states for a switch. Its page said: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; payroll and time usually go first.
@@ -119,6 +129,10 @@ Paylocity's own page, read December 2, 2026, said: Says you can change at any po
 - [Paylocity: paylocity.com/resources/learn/guides/hcm-implementation-c...](https://www.paylocity.com/resources/learn/guides/hcm-implementation-checklist/) (read December 2, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/) (read December 2, 2026)
 - [Paylocity: paylocity.com/pricing](https://www.paylocity.com/pricing/) (read December 2, 2026)
+- [Paylocity: paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/) (read December 2, 2026)
+- [Paylocity: paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/) (read December 2, 2026)
+- [Paylocity: investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b...](https://investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b7fc-4c8051728881) (read December 2, 2026)
+- [Paylocity: paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 

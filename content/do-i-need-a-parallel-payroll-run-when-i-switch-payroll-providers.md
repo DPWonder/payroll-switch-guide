@@ -5,7 +5,7 @@ type: question
 checked: 2026-12-02
 description: What payroll providers' own pages say about a test, practice or parallel payroll before the first live one, and about paying through two systems at once.
 ---
-On December 2, 2026, 7 of the 13 payroll providers this site reads mentioned a test, practice or parallel payroll before the first live one on their own public pages, and the pages read for the other 6 did not mention one ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On December 2, 2026, no IRS page this site has read required or mentioned a test or parallel payroll. Of the 13 payroll providers this site reads, 7 mentioned a test, practice or parallel payroll before the first live one on their own public pages, and the pages read for the other 6 did not mention one ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

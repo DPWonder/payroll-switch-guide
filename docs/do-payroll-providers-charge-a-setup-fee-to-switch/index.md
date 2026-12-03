@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
 Checked: 2026-12-02
 
-On December 2, 2026, the own public pages of the 13 payroll providers this site reads were read for who does the setup when an employer switches and what it costs: several said setup or onboarding is free, several stated no figure, and some named services that are priced separately ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 2, 2026, 7 of the 13 payroll providers this site reads said on their own public pages that setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll and Remote. The other 6 stated no setup fee amount; Paylocity's offer terms named setup fees without one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
 

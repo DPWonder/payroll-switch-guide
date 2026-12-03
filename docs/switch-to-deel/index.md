@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-deel/
 Checked: 2026-12-02
 
-On December 2, 2026, Deel's own [article on switching payroll companies](https://www.deel.com/blog/switching-payroll-companies/) said that small and mid-size businesses can set up payroll in as little as 10 days through self-guided onboarding. The figure was not given separately for US payroll.
+On December 2, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
 Everything below is what Deel's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 

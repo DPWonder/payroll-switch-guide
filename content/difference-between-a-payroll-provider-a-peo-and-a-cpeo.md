@@ -5,7 +5,7 @@ type: question
 checked: 2026-12-02
 description: How IRS pages tell apart a payroll service provider, a reporting agent, a section 3504 agent, a PEO and a certified PEO, and what that changes in a switch.
 ---
-On December 2, 2026, the IRS page on third party arrangements said that a payroll service provider prepares returns and makes deposits under the client's own employer identification number (EIN), and takes on no liability for the client's withholding, reporting, payment or filing ([IRS, Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
+On December 2, 2026, IRS pages said a payroll service provider prepares returns and makes deposits under the client's own employer identification number (EIN) and takes on no liability, and that a certified PEO (CPEO) is generally solely liable for employment taxes on pay it remits to work site employees; they said little about a PEO that is not certified ([every IRS reading, with its page linked]({{site}}data/official.csv)).
 
 The IRS pages tell these arrangements apart by two things: whose EIN the returns and deposits go under, and who is liable for the tax. Those two things are what a switch from one kind to another changes. This page lists what the IRS pages said about each kind, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
