@@ -10,7 +10,7 @@ On {{pday:gusto,leaving_how_to_cancel}}, Gusto's own pages said this about how a
 
 This page puts two sets of statements side by side and stops there: what Gusto's own public pages say about leaving Gusto, and what QuickBooks Payroll's own public pages say about switching to QuickBooks Payroll. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](/switch-to-quickbooks-payroll/) and [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/).
+Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](/switch-to-quickbooks-payroll/) and [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/). The move in the other direction is on [How do I switch from QuickBooks Payroll to Gusto?](/switch-from-quickbooks-payroll-to-gusto/).
 
 ## Leaving Gusto: what Gusto's own pages say
 

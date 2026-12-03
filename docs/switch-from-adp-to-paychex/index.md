@@ -9,7 +9,7 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what Paychex's own public pages say about switching to Paychex. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/).
+Everything this site has read from each provider is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). The move in the other direction is on [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/).
 
 
 ## ADP and Paychex side by side, from their own pages
@@ -161,5 +161,7 @@ Every statement from ADP and Paychex above links the provider's own page it was 
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Open Paychex's own page about switching](https://www.paychex.com/payroll/switch-payroll-companies). This is not a referral link. This site earns nothing if you use it.
 
 This page is information, not tax, legal or payroll advice.

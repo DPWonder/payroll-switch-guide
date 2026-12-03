@@ -182,6 +182,24 @@ def official_line(key, i=0):
     return f"{sentence(r['fact'])} Source: [{r['agency']}, {short_url(r['url'])}]({r['url']})." if r else ""
 
 
+def referral_links_md():
+    """The disclosure page's list of referral links, made from links.json so an approval needs no hand edit."""
+    names = {p["slug"]: p["name"] for p in PROVIDERS}
+    rows_ = [(k, v) for k, v in LINKS.items() if v.get("approved")]
+    if not rows_:
+        return "None. Every provider button on this site is a plain link to the provider's own page."
+    return "\n".join(f"- {names.get(k, k)}: {v['program']}, added {long(v['added'])}. {v['disclosure']}" for k, v in sorted(rows_))
+
+
+def earns_today_md():
+    if not any(v.get("approved") for v in LINKS.values()):
+        return ('As of December 2, 2026, this site earns nothing. Every link to a payroll provider on it is a plain link to '
+                'that provider\'s own public page, and each button says so: "This is not a referral link."')
+    return ("Some provider buttons on this site are referral links. Each one is listed below, with the program and what the "
+            "site owner earns, and the words beside the button say the same. Every other provider button is a plain link "
+            'to the provider\'s own page and says so: "This is not a referral link."')
+
+
 def cta_for(p):
     """The call to action for a provider: an approved, disclosed referral link if links.json has one, else a plain link."""
     link = LINKS.get(p["slug"])
@@ -714,7 +732,10 @@ def all_pages():
         if pg["slug"] == "index" and PAIRS and "{{list:pairs}}" not in pg["body"]:
             # B: the home page lists the switch-from-<a>-to-<b> pages in their own group, right after the questions
             pg["body"] = pg["body"].replace("{{list:questions}}", "{{list:questions}}\n\n## " + PAIR_HEAD + " {#pairs}\n\n{{list:pairs}}", 1)
+        pg["body"] = pg["body"].replace("{{referral_links}}", referral_links_md()).replace("{{earns_today}}", earns_today_md())
         pg["body"] = expand(pg["body"], by_type)
+        if pg.get("pair"):          # the joining provider's button: its approved referral link from links.json, else its own page
+            pg["cta"] = cta_for(next(p for p in PROVIDERS if p["slug"] == pg["pair"][1]))
         if pg.get("pair"):          # H: the side-by-side table near the top of a switch-from-<a>-to-<b> page
             pg["body"] = with_pair_table(pg["body"], pg["pair"])
         pg["title"] = expand(pg["title"], by_type)
@@ -881,6 +902,8 @@ def questions_block(items, label="Questions about switching"):
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = to_html(pg["body"])
+    if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
+        body = body.replace("</p>", "</p>\n" + cta_html(pg["cta"], "top"), 1)
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)

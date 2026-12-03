@@ -164,6 +164,14 @@ Not stated for Justworks PEO: the help centre articles found on leaving cover Ju
 
 What Justworks's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
 
+## Switching between Justworks and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
+- [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
+- [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Justworks states for a switch. Its page said: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours.

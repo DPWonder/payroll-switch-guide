@@ -6,7 +6,7 @@ type: site
 checked: 2026-12-02
 description: Payroll Switch Guide earns nothing today. If a provider's referral link is ever added, it is named beside the button with what the site earns.
 ---
-As of December 2, 2026, this site earns nothing. Every link to a payroll provider on it is a plain link to that provider's own public page, and each button says so: "This is not a referral link."
+{{earns_today}}
 
 ## What may change, and how you will know
 
@@ -21,7 +21,7 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 
 ## Referral links on this site today
 
-None.
+{{referral_links}}
 
 ## What this site is not
 

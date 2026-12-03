@@ -146,6 +146,12 @@ Subscription Agreement (no date shown on the page): if the relationship ends for
 
 What Patriot Software's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
 
+## Switching between Patriot Software and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Patriot Software states for a switch. Its page said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.

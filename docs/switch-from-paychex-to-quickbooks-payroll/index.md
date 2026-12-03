@@ -11,7 +11,7 @@ This page puts two sets of statements side by side and stops there: what Paychex
 
 Paychex's public pages did not state most of the leaving side. No page with steps for cancelling Paychex payroll was found, and the payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
+Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). The move in the other direction is on [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
 
 
 ## Paychex and QuickBooks Payroll side by side, from their own pages
@@ -163,5 +163,7 @@ Every statement from Paychex and QuickBooks Payroll above links the provider's o
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
 
 This page is information, not tax, legal or payroll advice.

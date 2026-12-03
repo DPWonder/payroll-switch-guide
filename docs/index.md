@@ -65,19 +65,33 @@ Each page answers: how do I switch to this provider, and what does it need from 
 ## Switching from one provider to another {#pairs}
 
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
+- [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
 - [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/)
+- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
 - [How do I switch from ADP to Paychex?](https://payrollswitchguide.com/switch-from-adp-to-paychex/)
+- [How do I switch from ADP to Paylocity?](https://payrollswitchguide.com/switch-from-adp-to-paylocity/)
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
 - [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/)
+- [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
 - [How do I switch from Gusto to OnPay?](https://payrollswitchguide.com/switch-from-gusto-to-onpay/)
+- [How do I switch from Gusto to Paychex?](https://payrollswitchguide.com/switch-from-gusto-to-paychex/)
 - [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
 - [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
+- [How do I switch from Paychex to OnPay?](https://payrollswitchguide.com/switch-from-paychex-to-onpay/)
+- [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
 - [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
+- [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
+- [How do I switch from QuickBooks Payroll to ADP?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-adp/)
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
+- [How do I switch from QuickBooks Payroll to OnPay?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-onpay/)
+- [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/)
+- [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
+- [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/)
 - [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/)
+- [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/)
 
 ## Prices and offers, read every day
 

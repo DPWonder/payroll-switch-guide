@@ -115,6 +115,13 @@ Not stated: no public Paylocity page found says how long an employer keeps acces
 
 What Paylocity's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
 
+## Switching between Paylocity and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from ADP to Paylocity?](https://payrollswitchguide.com/switch-from-adp-to-paylocity/)
+- [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paylocity states for a switch. Its page said: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; payroll and time usually go first.

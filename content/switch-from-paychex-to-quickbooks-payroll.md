@@ -12,7 +12,7 @@ This page puts two sets of statements side by side and stops there: what Paychex
 
 Paychex's public pages did not state most of the leaving side. No page with steps for cancelling Paychex payroll was found, and the payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](/cancel-paychex-payroll/).
+Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). The move in the other direction is on [How do I switch from QuickBooks Payroll to Paychex?](/switch-from-quickbooks-payroll-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](/cancel-paychex-payroll/).
 
 ## Leaving Paychex: what Paychex's own pages say
 

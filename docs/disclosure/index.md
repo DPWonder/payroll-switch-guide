@@ -18,7 +18,7 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 
 ## Referral links on this site today
 
-None.
+None. Every provider button on this site is a plain link to the provider's own page.
 
 ## What this site is not
 

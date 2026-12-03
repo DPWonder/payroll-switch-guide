@@ -125,9 +125,14 @@ What Paychex's own pages say about cancelling, notice, fees and records afterwar
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
 - [How do I switch from ADP to Paychex?](https://payrollswitchguide.com/switch-from-adp-to-paychex/)
+- [How do I switch from Gusto to Paychex?](https://payrollswitchguide.com/switch-from-gusto-to-paychex/)
+- [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/)
 - [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
+- [How do I switch from Paychex to OnPay?](https://payrollswitchguide.com/switch-from-paychex-to-onpay/)
+- [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
 - [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
+- [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
 
 ## Who should not switch now
 
