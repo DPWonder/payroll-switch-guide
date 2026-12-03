@@ -1,0 +1,126 @@
+---
+title: How do I switch from Paychex to ADP?
+slug: switch-from-paychex-to-adp
+type: question
+dated: reading
+checked: 2026-12-02
+description: What Paychex's own pages say about leaving it, and what ADP's own pages say about switching to it: notice, records, setup, timing and W-2s.
+---
+On {{pday:paychex,leaving_notice_or_fees}}, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:paychex,leaving_notice_or_fees}}
+
+This page puts two sets of statements side by side and stops there: what Paychex's own public pages say about leaving Paychex, and what ADP's own public pages say about switching to ADP. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Paychex agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Paychex's public pages did not state most of the leaving side. No page with steps for cancelling Paychex payroll was found, and the payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
+
+Everything this site has read from each provider is on [How do I switch to ADP, and what does it need from my old provider?](/switch-to-adp/) and [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](/cancel-paychex-payroll/). The move in the other direction is on [How do I switch from ADP to Paychex?](/switch-from-adp-to-paychex/).
+
+## Leaving Paychex: what Paychex's own pages say
+
+### How Paychex says to cancel
+
+{{pfacts:paychex,leaving_how_to_cancel}}
+
+### Notice and fees Paychex states
+
+{{pfacts:paychex,leaving_notice_or_fees}}
+
+### Your Paychex records after you leave
+
+{{pfacts:paychex,leaving_record_access_after}}
+
+### Who files after you leave Paychex
+
+{{pfacts:paychex,leaving_who_files_after}}
+
+## Joining ADP: what ADP's own pages say
+
+### The steps ADP describes
+
+{{pfacts:adp,steps}}
+
+### What ADP says it needs
+
+{{pfacts:adp,data_needed}}
+
+The reports each provider asks for are listed together on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+### Who does the setup, and what ADP says it costs
+
+{{pfacts:adp,who_does_setup_and_cost}}
+
+ADP's published plan prices, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+
+### How long ADP says a switch takes
+
+{{pfacts:adp,time_stated}}
+
+### What ADP does with this year's pay history
+
+{{pfacts:adp,history_migration}}
+
+### W-2s and tax forms after a switch to ADP
+
+{{pfacts:adp,w2_and_tax_forms}}
+
+What every provider's pages say about year-end forms, with the IRS due dates, is on [Who files the W-2s if I switch payroll in December or January?](/who-files-w2s-if-i-switch-payroll/)
+
+### Switching to ADP mid-year or mid-quarter
+
+{{pfacts:adp,mid_year_mid_quarter}}
+
+What every provider's pages say about this is on [Can I switch payroll providers mid-year?](/can-i-switch-payroll-providers-mid-year/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
+
+- {{official:employer_stays_liable,3}}
+- {{official:employer_stays_liable,4}}
+- {{official:one_941_per_quarter,0}}
+- {{official:form_8655_change_agent,0}}
+- {{official:records_keep,0}}
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- An employer that has not read its own Paychex agreement for any notice it has to give and anything charged at the end. What Paychex's public pages said is under "Notice and fees Paychex states" above.
+- An employer whose next payday is closer than the time ADP's pages state for a switch, shown above.
+- An employer that has not yet saved its payroll reports and tax forms out of Paychex. What Paychex's pages said about access after leaving is above.
+- An employer in the middle of a quarter that has not agreed with both Paychex and ADP, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### What notice or fee does Paychex state for leaving?
+
+What Paychex's own pages said about notice and fees:
+
+{{pfacts:paychex,leaving_notice_or_fees}}
+
+### How long does ADP say a switch from another provider takes?
+
+What ADP's own pages said about timing:
+
+{{pfacts:adp,time_stated}}
+
+### Who files the W-2s and tax forms after a switch from Paychex to ADP?
+
+What Paychex's own pages said about filing after a customer leaves:
+
+{{pfacts:paychex,leaving_who_files_after}}
+
+What ADP's own pages said about W-2s and tax forms after a switch to it:
+
+{{pfacts:adp,w2_and_tax_forms}}
+
+## Sources
+
+Every statement from Paychex and ADP above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)]({{site}}data/provider-facts.csv)
