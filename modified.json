@@ -4,8 +4,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "can-i-switch-payroll-providers-mid-year": {
-  "hash": "86325482cb3b092329a55488c038e8cb",
-  "modified": "2026-12-03T10:40:50-08:00"
+  "hash": "1ee29c911b6d2c31b7cb690dbb517406",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "cancel-adp-payroll": {
   "hash": "212480f937e526e6837494d6fe2a34d3",
@@ -80,8 +80,8 @@
   "modified": "2026-12-03T09:55:24-08:00"
  },
  "do-payroll-providers-charge-a-setup-fee-to-switch": {
-  "hash": "7e39598bd7d99900c049cd018d4517c7",
-  "modified": "2026-12-04T07:59:32-08:00"
+  "hash": "460906f208dbe3a314dd7f4ac98ec29c",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "do-wage-bases-restart-when-i-join-or-leave-a-peo": {
   "hash": "5ae9c29598f94d79875d7a050ef88cdb",
@@ -92,8 +92,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "how-long-does-it-take-to-switch-payroll-providers": {
-  "hash": "cd5f7e7031478945ea0681fdd95c2e2b",
-  "modified": "2026-12-04T07:59:32-08:00"
+  "hash": "4eb7b077f8b552d52a14392f2a6dee14",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "how-to-check-payroll-taxes-were-paid-when-switching-providers": {
   "hash": "f6013c928ed1218a647cbb0b5bfd373a",
@@ -116,16 +116,16 @@
   "modified": "2026-12-04T10:51:17-08:00"
  },
  "payroll-prices-today": {
-  "hash": "800e057112ab03aa0e863960418b50a5",
-  "modified": "2026-12-04T07:59:32-08:00"
+  "hash": "fa3984b4233b6d494175929443a05b55",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "payroll-provider-switching-checklist": {
-  "hash": "6b22e0f00fca622214ab990f7c83ef2b",
-  "modified": "2026-12-03T10:40:50-08:00"
+  "hash": "fa534641d951e27ab5b24239b3560d36",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "payroll-switching-data": {
-  "hash": "fd7cfe106a070377a6c3bdb83d58e1a0",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "b754525828a02d76aeca88118aa20e6b",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "rippling-vs-adp": {
   "hash": "f30b28a280b73c71adc86793dadc0724",
@@ -380,19 +380,19 @@
   "modified": "2026-12-03T09:55:24-08:00"
  },
  "what-reports-do-i-need-from-my-old-payroll-provider": {
-  "hash": "6d6f7ff80a1a7c1a0dd650fb05ca77d5",
-  "modified": "2026-12-03T10:40:50-08:00"
+  "hash": "f645531078a0758fdf136b2641aee83c",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "4f9709628498a36c3be5f7e4a7417d9b",
-  "modified": "2026-12-04T07:59:32-08:00"
+  "hash": "2331e592ef63590cce4cc2ba34784854",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
-  "hash": "a58fd77d432e5f99fc092e8ee1f5c320",
-  "modified": "2026-12-04T07:59:32-08:00"
+  "hash": "682d85829b6a5047a9f0c88d7e9f2116",
+  "modified": "2026-12-04T13:03:08-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {
-  "hash": "d16d043a06077ba682b1a0a7fd7281d4",
-  "modified": "2026-12-03T10:40:50-08:00"
+  "hash": "2fbba90d7fee51a8fb1b67f0a88ab114",
+  "modified": "2026-12-04T13:03:08-08:00"
  }
 }

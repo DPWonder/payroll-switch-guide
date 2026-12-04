@@ -545,6 +545,22 @@ def md_cell(s):
     return s.replace("|", "/").replace("\n", " ")
 
 
+def ref_link(p, pos):
+    """An approved, disclosed referral link for provider p, inline (table cells, fact bullets); '' if it has none.
+    Counted like every provider button (data-out); the disclosure goes under the block with ref_notes()."""
+    link = LINKS.get(p["slug"])
+    if not (link and link.get("approved")):
+        return ""
+    return (f' <a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" data-out="{p["slug"]}" '
+            f'data-pos="{pos}">{html.escape(p["name"])}\'s own page (referral link)</a>')
+
+
+def ref_notes(slugs):
+    """The disclosure for each referral link shown in a block, in the words links.json holds."""
+    names = {p["slug"]: p["name"] for p in PROVIDERS}
+    return "".join(f"\n\nReferral link beside {names.get(s, s)}: {LINKS[s]['disclosure']}" for s in dict.fromkeys(slugs))
+
+
 def field_table(field, head="What its own page said"):
     """| Provider | what its page said | source |  for every provider with a stated value; then one line naming the silent ones."""
     lines = [f"| Provider | {head} | Source |", "|---|---|---|"]
@@ -563,7 +579,7 @@ def field_table(field, head="What its own page said"):
 
 def field_facts(field, with_detail=True):
     """One bullet per provider with what its own pages said for a field, sources linked; then the silent ones named."""
-    out, quiet = [], []
+    out, quiet, refs = [], [], []
     for p in PROVIDERS:
         st = rows(p["slug"], field, True)
         if not st and with_detail:
@@ -582,25 +598,32 @@ def field_facts(field, with_detail=True):
             if r["url"] not in seen:
                 seen.add(r["url"])
                 links.append(src(r))
-        out.append(f"- **[{p['name']}](/{p['page']}/):** {one_line(p, field)} Source: {', '.join(links)}, read {long(st[0]['date_read'])}.")
+        ref = ref_link(p, f"facts-{field}")
+        if ref:
+            refs.append(p["slug"])
+        out.append(f"- **[{p['name']}](/{p['page']}/):** {one_line(p, field)} Source: {', '.join(links)}, read {long(st[0]['date_read'])}.{ref}")
     text = "\n".join(out)
     if quiet:
         text += ("\n\n" if text else "") + "Providers whose pages did not state this when read: " + ", ".join(quiet) + "."
-    return text
+    return text + ref_notes(refs)
 
 
 def price_table():
     lines = ["| Provider | Plan and price as its page showed it | Read | Source |", "|---|---|---|---|"]
+    refs = []
     for p in PROVIDERS:
         plans = rows(p["slug"], "plan", True)
+        ref = ref_link(p, "prices")
+        if ref:
+            refs.append(p["slug"])
         if not plans:
             pg = (rows(p["slug"], "pricing_page") or [None])[0]
             why = one_line(p, "pricing_note") or "No price was shown on the pages read."
-            lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(why)} | {long(read_day(p['slug']))} | {src(pg) if pg and pg['url'].startswith('http') else ''} |")
+            lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(why)} | {long(read_day(p['slug']))} | {src(pg) if pg and pg['url'].startswith('http') else ''}{ref} |")
             continue
-        for r in plans:
-            lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(sentence(r['value']))} | {long(r['date_read'])} | {src(r)} |")
-    return "\n".join(lines)
+        for i, r in enumerate(plans):
+            lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(sentence(r['value']))} | {long(r['date_read'])} | {src(r)}{ref if i == 0 else ''} |")
+    return "\n".join(lines) + ref_notes(refs)
 
 
 def offer_table():
@@ -1028,7 +1051,7 @@ def page_html(pg, published, modified=None):
 <div><p class="eyebrow">Read every day</p><ul><li><a href="{BASE}payroll-prices-today/">Prices today</a></li><li><a href="{BASE}offers/">Offers</a></li><li><a href="{BASE}#providers">Provider pages</a></li><li><a href="{BASE}#questions">Questions</a></li></ul></div>
 <div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li>{md_link}</ul></div>
 </div>
-<p class="colophon">Found a mistake? <a href="https://github.com/{REPO}/issues" rel="noopener">Tell us</a> with the page address. <a href="{BASE}">Home</a></p>
+<p class="colophon">Found a mistake, or a question this site does not answer? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/{REPO}/issues" rel="noopener">open an issue</a>, with the page address. <a href="{BASE}">Home</a></p>
 </div></footer>
 </body>
 </html>
