@@ -4,6 +4,15 @@
 set -e
 cd "$(dirname "$0")"
 PY=.venv/bin/python
+# One publish at a time: several scheduled runs share this folder, and two builds or commits at once would mix their work.
+LOCK="$HOME/Products/_work/payroll-switch/publish.lock"; n=0
+while ! mkdir "$LOCK" 2>/dev/null; do
+  if [ -n "$(find "$LOCK" -maxdepth 0 -mmin +20 2>/dev/null)" ]; then rmdir "$LOCK" 2>/dev/null || true; continue; fi
+  n=$((n+1)); if [ $n -gt 80 ]; then echo "Another publish has held the line for 20 minutes; not publishing. Run ./publish.sh again."; exit 1; fi
+  [ $n -eq 1 ] && echo "Another run is publishing; waiting my turn."
+  /bin/sleep 15
+done
+trap 'rmdir "$LOCK" 2>/dev/null' EXIT INT TERM
 git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull first; continuing."
 $PY snapshot.py
 $PY check.py
