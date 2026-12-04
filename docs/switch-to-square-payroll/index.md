@@ -148,6 +148,12 @@ Deactivated team members can reach payroll documents such as tax forms and payst
 
 What Square Payroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
 
+## Switching between Square Payroll and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from Square Payroll to Rippling?](https://payrollswitchguide.com/switch-from-square-payroll-to-rippling/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Square Payroll states for a switch. Its page said: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date.

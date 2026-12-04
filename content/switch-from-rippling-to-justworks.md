@@ -12,7 +12,7 @@ This page puts two sets of statements side by side and stops there: what Ripplin
 
 Rippling's terms treat two things separately: deactivating the account in the product, and ending the agreement. The readings below say which is which. The length of a customer's term and the amounts it owes are on its own Order Form, which is not public.
 
-Everything this site has read from each provider is on [How do I switch to Justworks, and what does it need from my old provider?](/switch-to-justworks/) and [How do I switch to Rippling, and what does it need from my old provider?](/switch-to-rippling/). Cancelling Rippling on its own is on [How do I cancel Rippling payroll, and is there a fee?](/cancel-rippling-payroll/).
+Everything this site has read from each provider is on [How do I switch to Justworks, and what does it need from my old provider?](/switch-to-justworks/) and [How do I switch to Rippling, and what does it need from my old provider?](/switch-to-rippling/). Cancelling Rippling on its own is on [How do I cancel Rippling payroll, and is there a fee?](/cancel-rippling-payroll/). The move in the other direction is on [How do I switch from Justworks to Rippling?](/switch-from-justworks-to-rippling/).
 
 ## Leaving Rippling: what Rippling's own pages say
 

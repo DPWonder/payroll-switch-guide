@@ -112,6 +112,12 @@ If the business is closing, final filings (marking wages final, closing IRS and 
 
 What Wave Payroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/)
 
+## Switching between Wave Payroll and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from Wave Payroll to Rippling?](https://payrollswitchguide.com/switch-from-wave-payroll-to-rippling/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Wave Payroll states for a switch. Its page said: After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'.

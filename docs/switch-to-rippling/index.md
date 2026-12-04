@@ -139,9 +139,17 @@ What Rippling's own pages say about cancelling, notice, fees and records afterwa
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
+- [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
+- [How do I switch from Justworks to Rippling?](https://payrollswitchguide.com/switch-from-justworks-to-rippling/)
+- [How do I switch from OnPay to Rippling?](https://payrollswitchguide.com/switch-from-onpay-to-rippling/)
+- [How do I switch from Patriot Software to Rippling?](https://payrollswitchguide.com/switch-from-patriot-software-to-rippling/)
 - [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
+- [How do I switch from Paylocity to Rippling?](https://payrollswitchguide.com/switch-from-paylocity-to-rippling/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
+- [How do I switch from Square Payroll to Rippling?](https://payrollswitchguide.com/switch-from-square-payroll-to-rippling/)
+- [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
+- [How do I switch from Wave Payroll to Rippling?](https://payrollswitchguide.com/switch-from-wave-payroll-to-rippling/)
 - [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/)
 - [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/)
 - [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/)

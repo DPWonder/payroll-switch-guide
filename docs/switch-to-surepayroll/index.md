@@ -126,6 +126,12 @@ Not stated: the public Terms of Use (effective June 5, 2026) cover use of the we
 
 What SurePayroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
 
+## Switching between SurePayroll and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time SurePayroll states for a switch. Its page said: Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch.

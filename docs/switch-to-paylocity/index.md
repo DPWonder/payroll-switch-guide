@@ -123,6 +123,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 - [How do I switch from ADP to Paylocity?](https://payrollswitchguide.com/switch-from-adp-to-paylocity/)
 - [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
+- [How do I switch from Paylocity to Rippling?](https://payrollswitchguide.com/switch-from-paylocity-to-rippling/)
 
 ## Who should not switch now
 

@@ -121,6 +121,12 @@ Not stated: the article on closing the organization account does not say whether
 
 What Deel's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
 
+## Switching between Deel and one other provider
+
+Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+
+- [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Deel states for a switch. Its page said: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days.
