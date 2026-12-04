@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-02
 
-As of December 2, 2026, this site earns nothing. Every link to a payroll provider on it is a plain link to that provider's own public page, and each button says so: "This is not a referral link."
+Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner earns, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
 ## What may change, and how you will know
 
@@ -18,7 +18,7 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 
 ## Referral links on this site today
 
-None. Every provider button on this site is a plain link to the provider's own page.
+- Rippling: Rippling affiliate program (PartnerStack), added December 4, 2026. This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 ## What this site is not
 

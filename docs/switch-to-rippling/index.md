@@ -187,6 +187,6 @@ Rippling's own page, read December 4, 2026, said: You can switch to Rippling at 
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
 
-[Open Rippling's own page about switching](https://www.rippling.com/lp/switch-to-rippling). This is not a referral link. This site earns nothing if you use it.
+[Open Rippling's payroll page (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 This page is information, not tax, legal or payroll advice.

@@ -68,8 +68,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "disclosure": {
-  "hash": "9f69c0e8352adc70dd8322334260c448",
-  "modified": "2026-12-03T13:50:46-08:00"
+  "hash": "fde2efdc5f70b7e9a90976eeb3283091",
+  "modified": "2026-12-04T09:18:09-08:00"
  },
  "do-i-need-a-new-form-8655-when-i-switch-payroll-providers": {
   "hash": "e49fb0051dbde27840459f4e5154b60e",
@@ -156,8 +156,8 @@
   "modified": "2026-12-04T07:59:32-08:00"
  },
  "switch-from-adp-to-rippling": {
-  "hash": "9f2c74be4a7e2fcf8f501ed8f8b601f3",
-  "modified": "2026-12-03T13:50:04-08:00"
+  "hash": "b2098c1faf2b10315bcef61452b59a48",
+  "modified": "2026-12-04T09:18:09-08:00"
  },
  "switch-from-gusto-to-adp": {
   "hash": "dd160caabbd6f0d407983972f088013e",
@@ -180,8 +180,8 @@
   "modified": "2026-12-04T07:59:32-08:00"
  },
  "switch-from-gusto-to-rippling": {
-  "hash": "fb7cfefe3211d747f91537f04c178baa",
-  "modified": "2026-12-03T13:50:04-08:00"
+  "hash": "57f30aa299c4858d56c030e2135f863c",
+  "modified": "2026-12-04T09:18:09-08:00"
  },
  "switch-from-paychex-to-adp": {
   "hash": "67d84153bdff18566041af2b78c1f407",
@@ -204,8 +204,8 @@
   "modified": "2026-12-04T07:59:32-08:00"
  },
  "switch-from-paychex-to-rippling": {
-  "hash": "3a3a18c53e5c3861e26da24d6f154872",
-  "modified": "2026-12-03T13:50:04-08:00"
+  "hash": "8764af98b68e7168135d956cbdf5b38c",
+  "modified": "2026-12-04T09:18:09-08:00"
  },
  "switch-from-quickbooks-payroll-to-adp": {
   "hash": "f2e01db3cb2ef8d16f65cbe8dfe366ba",
@@ -224,8 +224,8 @@
   "modified": "2026-12-04T07:59:32-08:00"
  },
  "switch-from-quickbooks-payroll-to-rippling": {
-  "hash": "65bbf06fd2c4845002cfaf551ac45c15",
-  "modified": "2026-12-04T07:59:32-08:00"
+  "hash": "6a9c9e363c05469090943ac630fc7e12",
+  "modified": "2026-12-04T09:18:09-08:00"
  },
  "switch-from-rippling-to-adp": {
   "hash": "3369961ded806222f82be6dae649d518",
@@ -288,8 +288,8 @@
   "modified": "2026-12-04T07:59:32-08:00"
  },
  "switch-to-rippling": {
-  "hash": "e4be050f7d059bc16032aba6e6fdb33f",
-  "modified": "2026-12-03T13:51:29-08:00"
+  "hash": "6b97f86cb34cb36793025df4f637001f",
+  "modified": "2026-12-04T09:18:09-08:00"
  },
  "switch-to-square-payroll": {
   "hash": "44d3c4a222b6b51aa8663a435822b27c",
