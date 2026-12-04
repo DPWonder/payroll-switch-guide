@@ -10,6 +10,9 @@ Every fact about a provider is read from that provider's own public pages, dated
   - [provider-facts.csv](https://payrollswitchguide.com/data/provider-facts.csv): one row per fact, with the provider's page and the date read.
   - [pricing-history.csv](https://payrollswitchguide.com/data/pricing-history.csv): published plan prices and offers, one reading per day.
   - [official.csv](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state pages say, with links.
+  - [switch-times-offers-prices.csv](https://payrollswitchguide.com/data/switch-times-offers-prices.csv): each provider's stated switch time, offer and price in one table.
+  - [price-changes.csv](https://payrollswitchguide.com/data/price-changes.csv): every change in a published price or offer since the last reading.
+  - Licence: Creative Commons Attribution 4.0 (CC BY 4.0). Credit "Payroll Switch Guide (https://payrollswitchguide.com/)". Described on [the data page](https://payrollswitchguide.com/payroll-switching-data/); a copy is on [Kaggle](https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices).
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/) · [How this site earns](https://payrollswitchguide.com/disclosure/)
 
 Found something that does not match a provider's page? Open an issue with the page address.

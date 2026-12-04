@@ -1,0 +1,58 @@
+/* Payroll Switch Guide: the switch planner. Reads window.PLANNER (each provider's own readings on switch time, and the
+   longest number of days they state) and window.PLANNER_CTA (each provider's button), both inlined by build.py.
+   Lists providers alphabetically, never by fit. No libraries, nothing stored. */
+(function(){
+  var P=window.PLANNER,C=window.PLANNER_CTA||{},box=document.getElementById("planner");
+  if(!P||!box)return;
+  var M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
+  function long(s){var p=s.split("-");return M[+p[1]-1]+" "+(+p[2])+", "+p[0];}
+  function short(u){var a=document.createElement("a");a.href=u;var s=a.hostname.replace(/^www\./,"")+a.pathname.replace(/\/$/,"");return s.length>60?s.slice(0,57)+"...":s;}
+  function sentence(v){v=v.trim();if(v&&".!?)".indexOf(v.slice(-1))<0)v+=".";return v.charAt(0).toUpperCase()+v.slice(1);}
+  function midnight(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate());}
+  var today=midnight(new Date()),start=new Date(today);start.setDate(start.getDate()+14);
+  var rows=P.slice().sort(function(a,b){return a.name.localeCompare(b.name);});
+  function btn(p){
+    var c=C[p.slug];if(!c||!c.url)return"";
+    var rel=c.sponsored?"sponsored nofollow noopener":"noopener";
+    return'<div class="pl-cta"><a class="btn" href="'+esc(c.url)+'" rel="'+rel+'" data-out="'+esc(p.slug)+'" data-pos="planner">'+esc(c.label)+'</a>'+
+      (c.note?'<p class="pl-fine">'+esc(c.note)+'</p>':"")+"</div>";
+  }
+  function said(p){
+    if(!p.stated.length)return'<p class="pl-said">Its pages read did not state a time.</p>';
+    return p.stated.map(function(s){
+      return'<p class="pl-said">'+esc(sentence(s.value))+' <span class="pl-src">Source: <a href="'+esc(s.url)+'" rel="noopener">'+esc(short(s.url))+"</a>, read "+long(s.date_read)+
+        (s.summary_only?" (seen only through a page summary, not confirmed in the page's own text)":"")+".</span></p>";
+    }).join("");
+  }
+  function status(p,days){
+    if(!p.stated.length)return["none","Its pages state no time"];
+    if(p.max_days==null)return["vague","Its stated time gives no number of days to compare"];
+    return p.max_days<=days?["fits","Its stated time fits before your date"]:["long","Its stated time is longer than the days you have"];
+  }
+  box.innerHTML='<div class="pl-pick"><label for="pl-date">Date of your first payroll with the new provider</label>'+
+    '<input type="date" id="pl-date" min="'+iso(today)+'" value="'+iso(start)+'"><p class="pl-days" aria-live="polite"></p></div>'+
+    '<ol class="pl-list"></ol>';
+  var input=box.querySelector("#pl-date"),out=box.querySelector(".pl-days"),list=box.querySelector(".pl-list"),used=false;
+  function draw(){
+    var v=input.value,d=v?v.split("-"):null,when=d?new Date(+d[0],+d[1]-1,+d[2]):null;
+    var days=when?Math.round((when-today)/864e5):NaN;
+    if(isNaN(days)){out.textContent="Pick a date to compare.";}
+    else if(days<0){out.textContent="That date has passed. Pick a later one.";}
+    else{out.textContent=days+(days===1?" day":" days")+" from today to "+long(v)+".";}
+    list.innerHTML=rows.map(function(p){
+      var s=(isNaN(days)||days<0)?null:status(p,days);
+      return'<li class="pl-row"><div class="pl-head"><a class="pl-name" href="/'+esc(p.page)+'/">'+esc(p.name)+"</a>"+
+        (s?'<span class="pl-st pl-'+s[0]+'">'+s[1]+"</span>":"")+"</div>"+said(p)+
+        (p.max_days!=null?'<p class="pl-fine">Longest time its pages state, as days: '+p.max_days+".</p>":"")+btn(p)+"</li>";
+    }).join("");
+    return days;
+  }
+  draw();
+  input.addEventListener("change",function(){
+    var days=draw();
+    if(!used&&!isNaN(days)&&typeof window.gtag==="function")window.gtag("event","planner_used",{days:days});
+    used=true;
+  });
+})();

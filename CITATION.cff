@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "US Payroll Provider Switching Facts and Prices (daily)"
+type: dataset
+authors:
+  - name: "Payroll Switch Guide"
+    website: "https://payrollswitchguide.com/"
+license: CC-BY-4.0
+url: "https://payrollswitchguide.com/payroll-switching-data/"
+repository-code: "https://github.com/DPWonder/payroll-switch-guide"
+date-released: 2026-12-02
+keywords:
+  - payroll
+  - payroll providers
+  - small business
+  - pricing
+  - United States
+abstract: >-
+  Daily readings of what 18 US payroll providers' own public pages state about
+  switch and setup time, offers for new or switching customers, published plan
+  prices and leaving terms, plus what IRS, SSA and state agency pages say about
+  switching payroll. Every row carries the source URL and the date read. Not a
+  ranking, and not tax, legal or payroll advice.

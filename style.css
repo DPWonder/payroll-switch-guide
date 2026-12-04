@@ -171,3 +171,27 @@ footer a:hover{text-decoration:underline}
 .t-home #pairs+ul a:hover{color:var(--accent)}
 @media(max-width:860px){.more ul{columns:1}}
 @media print{.more{display:none}}
+
+/* the switch planner (/switch-planner/): a date, then one ruled row per provider; words carry the status, not colour */
+.pl{margin:8px 0 30px}
+.pl-note{font:13px/1.45 var(--sans);color:var(--soft);margin:0 0 14px}
+.pl-pick{border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0 12px;margin:0 0 4px}
+.pl-pick label{display:block;font:700 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.075em;color:var(--soft);margin:0 0 8px}
+.pl-pick input{font:16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:0;padding:8px 10px;min-height:42px}
+.pl-pick input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pl-days{font:14px/1.45 var(--sans);color:var(--soft);margin:10px 0 0}
+.pl-list{list-style:none;margin:0;padding:0}
+.pl-row{margin:0;padding:16px 0 18px;border-bottom:1px solid var(--rule)}
+.pl-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;margin:0 0 8px}
+.pl-name{font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.012em;text-decoration:none}
+.pl-st{font:700 12px/1.35 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.pl-st::before{content:"";display:inline-block;width:8px;height:8px;margin:0 8px 1px 0;border:1px solid currentColor;vertical-align:middle}
+.pl-fits{color:var(--accent)}
+.pl-fits::before{background:currentColor}
+.pl-long{color:var(--ink)}
+.pl-said{font-size:16px;line-height:1.55;margin:0 0 8px}
+.pl-src,.pl-fine{font:13px/1.45 var(--sans);color:var(--soft)}
+.pl-fine{margin:4px 0 0}
+.pl-cta{margin:12px 0 0}
+.pl-cta .btn{padding:11px 16px 10px;font-size:12px}
+@media(max-width:600px){.pl-name{font-size:20px}.pl-said{font-size:15.5px}}

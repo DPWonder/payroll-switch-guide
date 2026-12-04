@@ -32,6 +32,8 @@ PROVIDERS = [p for p in ALL_PROVIDERS if not p.get("skip")]
 LINKS = json.loads((ROOT / "links.json").read_text()) if (ROOT / "links.json").exists() else {}
 ANALYTICS = (ROOT / "analytics.html").read_text() if (ROOT / "analytics.html").exists() else ""
 VERIFY = (ROOT / "verify.html").read_text() if (ROOT / "verify.html").exists() else ""
+sys.path.insert(0, str(ROOT / "owner" / "tools"))
+import make_planner     # noqa: E402  /switch-planner/: each provider's stated switch time, read fresh on every build
 
 
 def long(d):
@@ -551,7 +553,7 @@ def ref_link(p, pos):
     link = LINKS.get(p["slug"])
     if not (link and link.get("approved")):
         return ""
-    return (f' <a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" data-out="{p["slug"]}" '
+    return (f'<br><a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" data-out="{p["slug"]}" '
             f'data-pos="{pos}">{html.escape(p["name"])}\'s own page (referral link)</a>')
 
 
@@ -727,8 +729,36 @@ def expand(body, pages_by_type):
             if kind == "purl":
                 return first.get("url") or SITE
             return long(first.get("date_read") or read_day(slug))
+        if kind == "planner":
+            return planner_md()
         raise SystemExit(f"unknown token {m.group(0)}")
     return re.sub(r"\{\{([^}]+)\}\}", tok, body)
+
+
+# ---------------------------------------------------------------- the switch planner (/switch-planner/)
+def planner_md():
+    """{{planner}}: each provider's own readings on switch time, alphabetical, as a plain list (what a reader without
+    JavaScript, the Markdown copy and check.py see), between two markers that planner_html() turns into the tool."""
+    out = []
+    for r in make_planner.planner():
+        said = " ".join(f"{sentence(s['value'])} Source: {src(s)}, read {long(s['date_read'])}"
+                        + (" (seen only through a page summary, not confirmed in the page's own text)" if s.get("summary_only") else "")
+                        + "." for s in r["stated"])
+        out.append(f"- **[{r['name']}](/{r['page']}/):** {said or 'Its pages read did not state a time.'}")
+    return "<!--planner-->\n\n" + "\n".join(out) + "\n\n<!--/planner-->"
+
+
+def planner_html(body):
+    """After markdown: the static list goes inside <div id="planner">, followed by the data and planner.js."""
+    if "<!--planner-->" not in body:
+        return body
+    rows_ = [{k: v for k, v in r.items() if k != "max_days_basis"} for r in make_planner.planner()]
+    cta = {p["slug"]: {k: c[k] for k in ("url", "label", "note", "sponsored")} for p in PROVIDERS for c in [cta_for(p)] if c}
+    js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
+    note = '<p class="pl-note">Turn on JavaScript to compare against your date; the stated times are below.</p>'
+    return (body.replace("<!--planner-->", f'<div id="planner" class="pl">{note}', 1)
+                .replace("<!--/planner-->", f"</div>\n<script>window.PLANNER={js(rows_)};window.PLANNER_CTA={js(cta)};</script>"
+                         f'<script src="{BASE}planner.js?v={JS_V}" defer></script>', 1))
 
 
 # ---------------------------------------------------------------- hand-written pages
@@ -901,12 +931,16 @@ def json_ld(pg, url, published, modified):
               {"@context": ctx, "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}]
     if pg.get("dataset"):       # a page that describes the public data files (Google Dataset Search reads this)
-        ld.append({"@context": ctx, "@type": "Dataset", "name": pg["title"], "description": pg["description"],
+        ld.append({"@context": ctx, "@type": "Dataset", "name": "US Payroll Provider Switching Facts and Prices (daily)",
+                   "alternateName": pg["title"], "description": pg["description"],
                    "url": url, "creator": who, "license": "https://creativecommons.org/licenses/by/4.0/",
                    "isAccessibleForFree": True, "dateModified": stamp(modified), "spatialCoverage": "United States",
+                   "temporalCoverage": "2026-12-02/..",
+                   "sameAs": ["https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices"],
                    "keywords": ["payroll", "payroll providers", "switching payroll", "payroll prices", "small business"],
                    "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}data/{n}"}
-                                    for n in ("switch-times-offers-prices.csv", "provider-facts.csv", "pricing-history.csv", "official.csv")]})
+                                    for n in ("switch-times-offers-prices.csv", "provider-facts.csv", "pricing-history.csv",
+                                              "price-changes.csv", "official.csv")]})
     pairs = faq_pairs(pg["body"])
     if pairs:
         ld.append({"@context": ctx, "@type": "FAQPage", "mainEntity": [
@@ -966,7 +1000,7 @@ def questions_block(items, label="Questions about switching"):
 
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = to_html(pg["body"])
+    body = planner_html(to_html(pg["body"]))
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
         body = body.replace("</p>", "</p>\n" + cta_html(pg["cta"], "top"), 1)
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
@@ -1060,7 +1094,8 @@ def page_html(pg, published, modified=None):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n\n{abs_links(pg['body'])}\n"
+    body = re.sub(r"<!--/?planner-->\n*", "", pg["body"])         # the planner's markers are for the HTML only
+    out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n\n{abs_links(body)}\n"
     c = pg.get("cta")
     if c:
         out += f"\n[{c['label']}]({c['url']}). {c['note']}\n"
@@ -1072,6 +1107,7 @@ ROBOTS_BOTS = ["*", "Googlebot", "bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-
                "CCBot", "meta-webindexer", "meta-externalfetcher", "Bravebot", "DuckAssistBot", "DuckDuckBot", "YouBot",
                "Amazonbot", "MistralAI-User", "cohere-ai"]
 CSS_V = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8]
+JS_V = hashlib.md5((ROOT / "planner.js").read_bytes()).hexdigest()[:8]
 
 
 # G. Dates (audit item 4). The visible "Checked" date moves whenever a page is re-read. The machine dates (JSON-LD
@@ -1135,6 +1171,7 @@ def main():
     pub_path.write_text(json.dumps(published, indent=1, sort_keys=True) + "\n")
     mod_path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     shutil.copy(ROOT / "style.css", OUT / "style.css")
+    shutil.copy(ROOT / "planner.js", OUT / "planner.js")
     for name in (OG_IMAGE, LOGO):               # D: the link-preview image and the square logo
         shutil.copy(ROOT / name, OUT / name)
     shutil.copytree(ROOT / "fonts", OUT / "fonts")
