@@ -57,13 +57,19 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 - [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 - [My employer switched payroll and I have two W-2s. Is that right?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/)
+- [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/)
 - [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+- [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
 - [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
+- [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/)
+- [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 - [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
 - [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 - [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 - [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
@@ -3006,6 +3012,114 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# How do I pay employees as a small business?
+
+Source: https://payrollswitchguide.com/how-do-i-pay-employees/
+Checked: 2026-12-04
+
+On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Before the first paycheck
+
+- The first step the IRS names is to classify the worker correctly as an employee or an independent contractor. For an employee, the employer must have an EIN, and its tax duties include withholding, depositing, reporting and paying employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/busines...](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees).
+- An employer that must report employment taxes or give tax statements to employees needs an employer identification number (EIN), a nine-digit number the IRS issues. It goes on everything sent to the IRS and the SSA, and a social security number cannot be used in its place. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The IRS online tool issues an EIN free of charge and, if the application is approved, immediately. The page warns about websites that charge for an EIN. A corporation or LLC is formed with its state before applying, and only 1 EIN per responsible party can be applied for per day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/get-an-...](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number).
+- The IRS page on hiring says to ask every new employee for a signed Form W-4 when they start work and to make it effective with the first wage payment. Income tax withholding is based on the filing status and adjustments on the form, and a Form W-4 stays in effect until the employee gives a new one. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
+- All U.S. employers must complete Form I-9 for every person they hire, citizens and noncitizens alike, to verify identity and employment authorization. The employee and the employer (or its authorized representative) each complete part of the form. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
+- The employer is required to get each employee's name and social security number and to enter them on Form W-2. Pub. 15 says to ask to see the social security card, but the employee is not required to show it if it is not available. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- All 50 states and most territories have a new hire registry, and an employer is required to report each new employee to its state's registry. Many states accept a copy of Form W-4 with the employer's information added. This Pub. 15 paragraph gives no deadline and points to acf.gov/css/employers. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## What comes out of each paycheck
+
+- Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+The rates and wage bases for each year, in one table, are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
+
+## What the employer pays on top of the wages
+
+- Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
+
+More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+
+## What counts as wages, and when
+
+- Wages subject to federal employment taxes generally include all pay given to an employee for services, in cash or in other forms: salaries, vacation allowances, bonuses, commissions and taxable fringe benefits. For these taxes it does not matter how the payments are measured or made. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A payroll period is the period of service for which an employer usually pays wages. With a regular payroll period, income tax is withheld for that period even if the employee does not work all of it. The section does not say how often employees must be paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
+- Pub. 15 notes that the Fair Labor Standards Act generally requires employers to pay covered, nonexempt employees at least one-and-a-half times their regular rate of pay for hours worked over 40 in a week, and points to dol.gov/agencies/whd/overtime for more. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Check, cash or direct deposit
+
+- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+The federal tax pages read for this page deal with the tax on wages, not with the form the payment takes. The U.S. Department of Labor's pages could not be read on December 4, 2026, so this page gives nothing from them.
+
+## Where the withheld money goes
+
+- All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+
+The deposit schedules and every due date are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+## The forms that report the pay
+
+- Employers that withhold federal income tax, social security or Medicare taxes file Form 941 each quarter, or Form 944 once a year if the IRS has notified them in writing. FUTA tax is reported on Form 940. At year end each employee's pay goes on Form W-2, sent to SSA with Form W-3. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+- Employers complete a Form W-2 for each employee, file it with the SSA electronically or by mail, and give copies to the employee. An employer that e-files Forms W-2 with the SSA does not file a separate Form W-3: SSA's W-2 online service creates an electronic one. Source: [IRS, irs.gov/taxtopics/tc752](https://www.irs.gov/taxtopics/tc752).
+
+## Paying employees through a payroll provider
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+
+## Who should not switch now
+
+This page is about paying employees, not about changing how payroll is run. For an employer that is thinking of moving its payroll to a provider, or away from one, the official pages read point to these cases:
+
+- An employer in the middle of a quarter that has no record of its own of the wages paid, the tax withheld and the deposits made so far. Publication 15 lists those amounts and dates among the records an employer keeps for at least 4 years.
+- An employer handing its deposits to a third party that has no plan to activate the EFTPS Inquiry PIN it will be sent. Publication 15 says that PIN lets the employer see that the required deposits are being made.
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How do I pay my first employee?
+
+IRS pages read on December 4, 2026 list these steps before the first wage payment: get an employer identification number (EIN), complete Form I-9 to verify that the employee may work in the United States, and ask for a signed Form W-4, which takes effect with the first wage payment. From that payment on, the employer withholds federal income tax and the employee's share of social security and Medicare taxes and deposits them with its own share.
+
+### What do I have to take out of an employee's paycheck?
+
+IRS Publication 15 (2026), read on December 4, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $184,500 in 2026; Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
+
+### Can I pay employees by check, cash or direct deposit?
+
+IRS Publication 15 (2026), read on December 4, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
+- [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
+- [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
+- [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
+- [IRS: Topic no. 758, Form 941 and Form 944](https://www.irs.gov/taxtopics/tc758)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # How long does it take to switch payroll providers?
 
 Source: https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
@@ -3107,6 +3221,96 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# How much are payroll taxes?
+
+Source: https://payrollswitchguide.com/how-much-are-payroll-taxes/
+Checked: 2026-12-04
+
+On December 4, 2026, IRS Publication 15 said that for 2026 social security tax is 6.2% each for the employer and the employee on wages up to $184,500, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+The tables below give each federal rate and wage base as the IRS and SSA pages printed it, with the year it applies to. Nothing here is worked out for a particular business, and federal income tax withholding has no single rate: it is figured from each employee's Form W-4. Every figure was read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Federal payroll tax rates for 2026
+
+| Tax | Employer's rate | Employee's rate | Wages it applies to |
+|---|---|---|---|
+| Social security | 6.2% | 6.2% | Up to the wage base limit of $184,500 |
+| Medicare | 1.45% | 1.45% | All covered wages; no wage base limit |
+| Additional Medicare Tax | No employer share | 0.9%, withheld by the employer | Wages above $200,000 in a calendar year |
+| Federal unemployment (FUTA) | 6.0%; 0.6% after the maximum 5.4% state credit | Not withheld from pay | The first $7,000 paid to each employee in the year |
+
+Source for every row: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), sections 9 and 14, read December 4, 2026. The readings behind the table:
+
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Topic no. 751 gives the same rates: social security 6.2% for the employer and 6.2% for the employee, Medicare 1.45% and 1.45%, a 0.9% Additional Medicare Tax above $200,000 with no employer match, and a social security wage base limit of $184,500 for earnings in 2026. Source: [IRS, irs.gov/taxtopics/tc751](https://www.irs.gov/taxtopics/tc751).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
+
+## Social security wage base by year
+
+| Year | Social security wage base | Rate published with it | Where it is published |
+|---|---|---|---|
+| 2023 | $160,200 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
+| 2024 | $168,600 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
+| 2025 | $176,100 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
+| 2026 | $184,500 | 6.2% each, 12.4% total | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 9 |
+| 2027 | $192,300 | Not stated on the pages read | [SSA notice in the Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027) |
+
+- Pub. 15 (2026) Table 3 lists the social security wage base limit for the three prior years: $176,100 for 2025, $168,600 for 2024 and $160,200 for 2023, each at a combined rate of 12.4%. Medicare applied to all wages at a combined 2.9% in each of those years. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- SSA's notice published October 26, 2026 sets the Social Security (OASDI) contribution and benefit base at $192,300 for pay received in 2027, up from the current base of $184,500. The base is the most annual earnings on which the tax is paid. Source: [SSA, federalregister.gov/documents/2026/10/26/2026-21796/cost-...](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027).
+
+Table 3 carries a footnote to its 2023 rate about certain sick and family leave wages for leave taken in 2020 and 2021.
+
+## What the official pages do not give
+
+- Not stated. On 2026-12-04 Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
+
+The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base could not be read on December 4, 2026; the 2027 figure above comes from SSA's notice in the Federal Register.
+
+## Who pays which tax
+
+- Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+
+More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Who should not switch now
+
+This page is about tax rates, not about changing providers. The pages read state the rates with no difference for who runs the payroll. An IRS reading held on this site says the annual wage base applies employer by employer, so the official pages point to these cases:
+
+- An employer with an employee near the $184,500 social security wage base, or still under the $7,000 FUTA wage base, that is moving to or from an arrangement that files under a different employer identification number, and has not asked what happens to the wages already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How much are payroll taxes for an employer in 2026?
+
+IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federal rates as 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, which is 0.6% after the maximum 5.4% credit for state unemployment tax. State unemployment tax is separate and varies by state.
+
+### What is the social security wage base for 2026 and 2027?
+
+The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). For 2027 it is $192,300, in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
+
+### What is the FUTA tax rate?
+
+IRS Publication 15 (2026), read on December 4, 2026, says the FUTA tax rate for 2026 is 6.0% on the first $7,000 paid to each employee during the year. An employer entitled to the maximum 5.4% credit for state unemployment tax pays 0.6%. Only the employer pays FUTA tax; it is not withheld from wages.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
+- [IRS: Topic no. 759, Form 940 and FUTA tax](https://www.irs.gov/taxtopics/tc759)
+- [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # How do I check my payroll taxes were paid when I switch providers?
 
 Source: https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/
@@ -3187,6 +3391,123 @@ The employer. The IRS pages say that if a third party does not pay, the employer
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I do payroll myself for a small business?
+
+Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
+Checked: 2026-12-04
+
+On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+None of the official pages read treats doing payroll yourself as a separate set of rules: the duties are the employer's, with or without a payroll service. This page puts those duties in the order they come up, each with the official page that states it, read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Step 1: set up before the first payday
+
+- The first step the IRS names is to classify the worker correctly as an employee or an independent contractor. For an employee, the employer must have an EIN, and its tax duties include withholding, depositing, reporting and paying employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/busines...](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees).
+- An employer that must report employment taxes or give tax statements to employees needs an employer identification number (EIN), a nine-digit number the IRS issues. It goes on everything sent to the IRS and the SSA, and a social security number cannot be used in its place. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The IRS online tool issues an EIN free of charge and, if the application is approved, immediately. The page warns about websites that charge for an EIN. A corporation or LLC is formed with its state before applying, and only 1 EIN per responsible party can be applied for per day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/get-an-...](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number).
+- SBA's steps to set up payroll include: get an EIN; find out whether state or local tax IDs are needed; decide between an independent contractor and an employee; have new employees return a completed W-4; schedule pay periods; choose in-house or an external service; report payroll taxes quarterly and annually. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
+- Pub. 15 covers federal tax only: for state or local income tax it says to contact the state or local tax department. It says most employers pay both a federal and a state unemployment tax and points to the U.S. Department of Labor's list of state unemployment agencies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
+
+## Step 2: collect the forms from each new employee
+
+- The IRS page on hiring says to ask every new employee for a signed Form W-4 when they start work and to make it effective with the first wage payment. Income tax withholding is based on the filing status and adjustments on the form, and a Form W-4 stays in effect until the employee gives a new one. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
+- If an employee does not give a properly completed Form W-4, the employer withholds federal income tax as if the employee were single or married filing separately with no other entries in steps 2, 3 or 4. The employer keeps each signed Form W-4 in its records for at least 4 years. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
+- All U.S. employers must complete Form I-9 for every person they hire, citizens and noncitizens alike, to verify identity and employment authorization. The employee and the employer (or its authorized representative) each complete part of the form. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
+- Form I-9 is not filed with USCIS or ICE. The employer keeps a completed Form I-9 for each person on its payroll who must complete one, for three years after the date of hire or one year after employment ends, whichever is later, and shows it to authorized government officials on request. Source: [USCIS, uscis.gov/i-9](https://www.uscis.gov/i-9).
+- The employer is required to get each employee's name and social security number and to enter them on Form W-2. Pub. 15 says to ask to see the social security card, but the employee is not required to show it if it is not available. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- All 50 states and most territories have a new hire registry, and an employer is required to report each new employee to its state's registry. Many states accept a copy of Form W-4 with the employer's information added. This Pub. 15 paragraph gives no deadline and points to acf.gov/css/employers. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Step 3: each payday, figure the pay and withhold
+
+- Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
+
+The rates and wage bases for each year are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/) What happens on payday is on [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/)
+
+## Step 4: deposit the taxes
+
+- All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A new employer that indicated a federal tax obligation when it asked for its EIN is pre-enrolled in EFTPS. It is mailed an EFTPS personal identification number (PIN) with instructions for activating it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A new employer's tax liability for any lookback quarter before it started the business is treated as zero, so a Form 941 filer is a monthly schedule depositor for its first calendar year, unless the $100,000 next-day deposit rule applies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- No deposit is required when Form 941 total tax for the current quarter or for the prior quarter is less than $2,500 and no $100,000 next-day deposit obligation arose in the current quarter: the tax may be paid with a timely filed Form 941 without penalty. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Step 5: file the returns and the Forms W-2
+
+- Employers that withhold federal income tax, social security or Medicare taxes file Form 941 each quarter, or Form 944 once a year if the IRS has notified them in writing. FUTA tax is reported on Form 940. At year end each employee's pay goes on Form W-2, sent to SSA with Form W-3. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- The 2026 Form 940 is due February 1, 2027. An employer that deposited all its FUTA tax when it was due may file by February 10, 2027. Source: [IRS, irs.gov/instructions/i940](https://www.irs.gov/instructions/i940).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Pub. 15 says SSA's free e-file service (Business Services Online, at SSA.gov/employer) lets an employer create Forms W-2 online by typing in the wage information, submit them to the SSA and print copies for employees and state or local governments; Form W-3 is created from them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+Every deposit and filing date is on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+## Step 6: keep the records
+
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 lists what employment tax records include: the EIN; amounts and dates of all wage payments; employees' names, addresses, SSNs and occupations; dates of employment; copies of Forms W-4; dates and amounts of tax deposits with their acknowledgment numbers; and copies of returns filed. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The W-2 instructions say to keep a copy of Form W-3 and of each Form W-2 Copy A for at least 4 years, and to keep for 4 years any employee copies of Form W-2 that could not be delivered. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## What the IRS says happens when a step is missed
+
+- If federal income, social security or Medicare tax that must be withheld is not withheld, or is not deposited or paid, the trust fund recovery penalty may apply. It is 100% of the unpaid trust fund tax and can be imposed on the persons the IRS finds responsible for collecting and paying it who acted willfully. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## What a payroll provider changes, and what it does not
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Who should not switch now
+
+For an employer weighing a move between running payroll itself and using a provider, the official pages read point to these cases:
+
+- An employer partway through a quarter that has not written down, for each payday, the wages paid, the tax withheld and the deposits made. Publication 15 lists those among the records to keep, and the Form 941 instructions say one Form 941 is filed for each quarter.
+- An employer that has not activated its own EFTPS enrollment. Publication 15 says a new employer that indicated a federal tax obligation is pre-enrolled and is mailed a PIN, and that all federal tax deposits are electronic.
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How do I set up payroll for the first time?
+
+IRS, USCIS and SBA pages read on December 4, 2026 list these steps: classify the worker as an employee or an independent contractor; get an employer identification number, which the IRS issues online free of charge; find out whether state or local tax IDs are needed; complete Form I-9 and collect a signed Form W-4 from each new employee; report the new employee to the state's new hire registry; then withhold, deposit and report the taxes from the first wage payment.
+
+### How do I do payroll for one employee?
+
+The IRS pages read on December 4, 2026 make no separate rule for an employer with one employee. Topic no. 752 says a Form W-2 is completed for each employee. Publication 15 says an employer is subject to federal unemployment (FUTA) tax once it pays wages of $1,500 or more in a calendar quarter or has one or more employees in 20 or more different weeks of the year, that a new employer is a monthly schedule depositor in its first calendar year, and that Form 941 tax of less than $2,500 for the quarter may be paid with the return.
+
+### Can I do payroll without a payroll service?
+
+Nothing in the IRS pages read on December 4, 2026 requires a payroll service. Publication 15 says an employer can make its federal tax deposits itself through EFTPS, IRS Direct Pay or its IRS business tax account, each free of charge, and that SSA's free online service lets an employer create and submit Forms W-2. It also says an employer that uses a payroll service provider remains liable for its employment taxes.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
+- [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
+- [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
+- [IRS: Topic no. 753, Form W-4](https://www.irs.gov/taxtopics/tc753)
+- [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Instructions for Form 940 (2026)](https://www.irs.gov/instructions/i940)
+- [IRS: General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)
+- [USCIS: Form I-9, Employment Eligibility Verification](https://www.uscis.gov/i-9)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.
@@ -3643,6 +3964,182 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# What is a PEO?
+
+Source: https://payrollswitchguide.com/what-is-a-peo/
+Checked: 2026-12-04
+
+On December 4, 2026, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
+
+That is a description of what PEOs do, not a legal definition. The IRS pages define one kind exactly, the certified PEO (CPEO), and say much less about a PEO that is not certified. This page lists what the IRS pages said about each, read on December 4, 2026, and what they left out. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What the IRS says a PEO does
+
+- The IRS describes professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs. Source: [IRS, irs.gov/tax-professionals/certified-professional-employer...](https://www.irs.gov/tax-professionals/certified-professional-employer-organization).
+- Pub. 15 names non-certified PEOs as an example of other third-party payers that file an aggregate Form 941. They must complete Schedule R when they have clients claiming an employment tax credit. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The IRS may designate a third party under section 3504 when it has a service agreement in which it asserts it is the employer of the workers, pays their wages and takes on withholding, reporting and paying the tax. It then uses its own EIN, and it and the employer are jointly liable. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. The IRS pages read describe what PEOs do and define a certified PEO, but none gives a legal definition of a PEO that is not certified, none gives a price for a PEO, and none uses the word co-employment. Source: [IRS, irs.gov/tax-professionals/certified-professional-employer...](https://www.irs.gov/tax-professionals/certified-professional-employer-organization).
+
+## What a certified PEO (CPEO) is
+
+- A certified professional employer organization (CPEO) is a PEO that applied to the IRS and that the IRS has certified as meeting the requirements. Certification is voluntary: a law enacted December 19, 2014 required the IRS to set up the program. Source: [IRS, irs.gov/tax-professionals/certified-professional-employer...](https://www.irs.gov/tax-professionals/certified-professional-employer-organization).
+- To be eligible for certification a PEO must be a business entity with at least one physical business location in the United States. The IRS page also lists a history of financial responsibility, organizational integrity and tax compliance. Source: [IRS, irs.gov/tax-professionals/certified-professional-employer...](https://www.irs.gov/tax-professionals/certified-professional-employer-organization).
+- Under a CPEO contract the CPEO pays wages to the customer's workers and is responsible for withholding, reporting and paying federal employment taxes on those wages. A CPEO files aggregate returns using the CPEO's own EIN, and Form 8973 tells the IRS when a contract starts or ends. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The IRS publishes a list of every organization certified as a CPEO, with the date its certification took effect. A CPEO contract must contain the exact name and EIN of the CPEO. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
+
+## Who stays liable for the payroll taxes
+
+- Depending on the facts and the type of third-party arrangement, an employer that uses a third party for federal employment tax work may remain solely liable for the taxes, may become jointly and severally liable, or may be relieved of liability. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+- A CPEO is generally solely liable for employment taxes on pay it remits to work site employees; CPEO and customer may both be liable for non-worksite employees. Form 8973 tells IRS a contract started or ended. Customers cannot see the CPEO's deposits in EFTPS. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
+- A CPEO is generally treated for employment tax purposes as the employer of a person who works for its customer under a CPEO contract, but only for pay the CPEO itself pays. For certain covered employees the customer may also be treated as an employer and may also be liable for the tax. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+The section 3504 reading above does not use the word PEO: it describes a third party by its service agreement, and says that once the IRS has designated it, it and the employer are jointly liable. The IRS pages read do not say in one place what applies to a PEO that is not certified.
+
+For comparison, an ordinary payroll service takes on no liability:
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+## PEO, CPEO and payroll service side by side
+
+| Arrangement | Whose EIN the returns go under | Who is liable for the employment taxes |
+|---|---|---|
+| Payroll service provider | The employer's | The employer; the provider takes on no liability |
+| Third party designated by the IRS under section 3504 (its service agreement says it is the employer of the workers) | The third party's own | The third party and the employer, jointly |
+| Certified PEO (CPEO) | The CPEO's own | Generally the CPEO alone for pay it remits to work site employees; both may be liable for other covered employees |
+
+Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 16, and [IRS, CPEO customers: what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know), read December 4, 2026. A longer comparison is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+
+## What a PEO costs
+
+The IRS pages read say only that PEOs are usually paid a fee based on payroll costs; they give no price. What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Who should not switch now
+
+- An employer that does not know whether the PEO it is about to join is a certified one. The IRS publishes the list of CPEOs, and the liability for the taxes differs between the two kinds.
+- An employer joining or leaving a PEO part-way through a year that has not asked what happens to the wage bases already counted and to the Forms W-2. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/) and [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
+- An employer that counts on seeing its deposits in its own EFTPS account and is moving to a CPEO. The IRS page for CPEO customers says they cannot view the CPEO's deposits there.
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### What does a PEO do?
+
+The IRS, on a page read December 4, 2026, describes PEOs as taking on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs. Under a contract with a certified PEO, the CPEO pays wages to the customer's workers and is responsible for withholding, reporting and paying federal employment taxes on those wages.
+
+### What is the difference between a PEO and a CPEO?
+
+A CPEO is a PEO that applied to the IRS and was certified as meeting the requirements of a voluntary program. The IRS pages read on December 4, 2026 say a CPEO is generally solely liable for employment taxes on pay it remits to work site employees, and the IRS publishes a list of every CPEO. Those pages give no legal definition of a PEO that is not certified.
+
+### Who is liable for payroll taxes with a PEO?
+
+It depends on the kind. IRS pages read on December 4, 2026 say an employer that uses a third party may remain solely liable, become jointly and severally liable, or be relieved of liability. A CPEO is generally solely liable for pay it remits to work site employees. A payer the IRS has designated under section 3504 by service agreement is jointly liable with the employer.
+
+## Sources
+
+- [IRS: Certified professional employer organization (CPEO)](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)
+- [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Outsourcing payroll and third party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What payroll taxes does an employer pay?
+
+Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
+Checked: 2026-12-04
+
+On December 4, 2026, IRS pages said an employer itself pays its share of social security tax (6.2% of wages up to $184,500 per employee in 2026), its share of Medicare tax (1.45% of all wages) and federal unemployment (FUTA) tax (6.0% of the first $7,000 paid to each employee, or 0.6% after the maximum state credit), and withholds federal income tax and the employee's matching shares from pay ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+So there are two groups: taxes the employer pays on top of the wages, and taxes it takes out of the wages and passes on. This page lists each one with the IRS page that states it, read on December 4, 2026. It covers federal taxes; for state taxes it gives only what the federal pages said. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Taxes the employer pays itself
+
+- Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
+- General test for 2026: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2025 or 2026, or had one or more employees for at least some part of a day in 20 or more different weeks of 2025 or of 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Taxes the employer withholds from pay and passes on
+
+- Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Side by side
+
+| Federal tax | Paid by the employer | Withheld from the employee | Source |
+|---|---|---|---|
+| Federal income tax | No | Yes, based on Form W-4 | [IRS, Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes) |
+| Social security tax | Yes, 6.2% | Yes, 6.2% | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
+| Medicare tax | Yes, 1.45% | Yes, 1.45% | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
+| Additional Medicare Tax | No employer share | Yes, 0.9% on wages above $200,000 in a calendar year | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
+| Federal unemployment (FUTA) tax | Yes, 6.0% on the first $7,000; 0.6% after the maximum state credit | No | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
+
+Rates are the 2026 rates, read on December 4, 2026. The rates and wage bases for other years are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
+
+## State payroll taxes
+
+- Pub. 15 covers federal tax only: for state or local income tax it says to contact the state or local tax department. It says most employers pay both a federal and a state unemployment tax and points to the U.S. Department of Labor's list of state unemployment agencies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
+
+The federal pages read give no state rates, and this page gives none.
+
+## How these taxes reach the government
+
+- There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+- FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Employers that withhold federal income tax, social security or Medicare taxes file Form 941 each quarter, or Form 944 once a year if the IRS has notified them in writing. FUTA tax is reported on Form 940. At year end each employee's pay goes on Form W-2, sent to SSA with Form W-3. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+
+The schedules and dates are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+## If a payroll provider or a PEO handles the payroll
+
+- Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+
+What a professional employer organization is, and who is liable with one, is on [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/) What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Who should not switch now
+
+This page is about the taxes, not about changing providers. For an employer that is thinking of moving its payroll, the official pages read point to these cases:
+
+- An employer that has not checked, with its own EFTPS access, that the taxes on this page were deposited for the quarters already run. The IRS says the employer is ultimately responsible for them even when a provider makes the deposits.
+- An employer moving to or from an arrangement that files under a different employer identification number that has not asked what happens to the $184,500 and $7,000 wage bases already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### What are employer payroll taxes?
+
+On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and federal unemployment (FUTA) tax. The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
+
+### Does the employer pay half of social security and Medicare?
+
+IRS Publication 15 (2026), read on December 4, 2026, gives the same rate for each side: social security tax is 6.2% each for the employer and the employee (12.4% total) and Medicare tax is 1.45% each (2.9% total). The 0.9% Additional Medicare Tax on wages above $200,000 is imposed only on the employee; there is no employer share.
+
+### Do employees pay federal unemployment (FUTA) tax?
+
+No. The IRS page on understanding employment taxes, read on December 4, 2026, says the employer pays FUTA tax only from its own funds and that employees do not pay it or have it withheld from their pay.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
+- [IRS: Topic no. 759, Form 940 and FUTA tax](https://www.irs.gov/taxtopics/tc759)
+- [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
+- [IRS: Outsourcing payroll and third party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # What reports do I need from my old payroll provider to switch?
 
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
@@ -3732,6 +4229,115 @@ The IRS's Publication 15 says to keep all employment tax records for at least 4 
 - [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# When are payroll tax deposits, Form 941 and W-2s due?
+
+Source: https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/
+Checked: 2026-12-04
+
+On December 4, 2026, IRS pages said monthly schedule depositors deposit payroll taxes by the 15th day of the following month and semiweekly schedule depositors by the following Wednesday or Friday, Form 941 is due April 30, July 31, October 31 and January 31, and 2026 Forms W-2 are due to the Social Security Administration and to employees by February 1, 2027 ([IRS, Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates); [IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
+
+Deposits and returns run on separate calendars: the deposit moves the money, the return reports it. This page gives both as the IRS pages state them, read on December 4, 2026. They are federal dates; for state rules Publication 15 says to contact the state or local tax department. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Deposits of withheld income tax, social security and Medicare taxes
+
+| Deposit rule | Who it applies to | Deposit is due |
+|---|---|---|
+| Monthly | Taxes of $50,000 or less reported in the lookback period | By the 15th day of the following month |
+| Semiweekly | Taxes of more than $50,000 reported in the lookback period | Payday on Wednesday, Thursday or Friday: the following Wednesday. Payday on Saturday, Sunday, Monday or Tuesday: the following Friday |
+| Next day | $100,000 or more in taxes accumulated on any day | The next business day |
+
+Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 11, read December 4, 2026. The readings behind the table:
+
+- There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For an employer that has filed only Form 941, the lookback period is the 12 months from July 1 of the second preceding year to June 30 of the prior year. Taxes of $50,000 or less reported in that period mean monthly deposits; more than $50,000, semiweekly. Source: [IRS, irs.gov/taxtopics/tc757](https://www.irs.gov/taxtopics/tc757).
+- Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- $100,000 next-day rule: $100,000 or more of tax accumulated on any day in a deposit period must be deposited by the next business day. A monthly depositor that hits it becomes semiweekly for the rest of that year and the following year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A new employer's tax liability for any lookback quarter before it started the business is treated as zero, so a Form 941 filer is a monthly schedule depositor for its first calendar year, unless the $100,000 next-day deposit rule applies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- No deposit is required when Form 941 total tax for the current quarter or for the prior quarter is less than $2,500 and no $100,000 next-day deposit obligation arose in the current quarter: the tax may be paid with a timely filed Form 941 without penalty. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Deposit due dates are often different from return due dates, and depositing the taxes does not report them or remove the duty to file a return. A deposit date that falls on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
+
+## Federal unemployment (FUTA) tax deposits
+
+- FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
+
+## Returns and Forms W-2 for 2026 wages
+
+| Form | What it covers | Due |
+|---|---|---|
+| Form 941 | Each calendar quarter | April 30, July 31, October 31 and January 31; 10 more days when all deposits were made on time and in full |
+| Form 944, only for employers the IRS has notified | The year 2026 | February 1, 2027; February 10, 2027 when deposits were made on time and in full |
+| Form 940 | FUTA tax for 2026 | February 1, 2027; February 10, 2027 when all FUTA tax was deposited when due |
+| Forms W-2 with Form W-3, to the SSA | Wages paid in 2026 | February 1, 2027 |
+| Forms W-2, to employees | Wages paid in 2026 | February 1, 2027 |
+
+The readings behind the table:
+
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- For 2026, Form 944 is due February 1, 2027, or February 10, 2027 if deposits were made on time in full payment of the year's taxes. Form 944 is filed only once for each calendar year. Source: [IRS, irs.gov/instructions/i944](https://www.irs.gov/instructions/i944).
+- Form 944 is designed for employers with an annual employment tax liability of $1,000 or less and replaces the four quarterly Forms 941 with one annual return. An employer may not file it unless the IRS has notified it to do so. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
+- The 2026 Form 940 is due February 1, 2027. An employer that deposited all its FUTA tax when it was due may file by February 10, 2027. Source: [IRS, irs.gov/instructions/i940](https://www.irs.gov/instructions/i940).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The IRS due-dates page groups the returns: Form 941 each quarter, due April 30, July 31, Oct. 31 and Jan. 31; and, due Jan. 31 each year, Forms W-2 with Form W-3 to the SSA, Forms W-2 to employees, Form 940 and Form 944. A date on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
+
+The IRS due-dates page gives January 31 as the yearly date and says a date on a Saturday, Sunday or legal holiday moves to the next business day; the 2026 form instructions print February 1, 2027 and February 10, 2027.
+
+## How a deposit is made, and by what time
+
+- All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- EFTPS takes same-day payments of $1 million or less if submitted before 3:00 p.m. Eastern on a business day; larger ones are due by 8:00 p.m. Eastern the day before. A third party depositing for you may have different cutoff times. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## What the IRS charges for a late deposit
+
+- Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## What the pages do not give
+
+The pages read give no deposit or filing dates for state income tax withholding or state unemployment tax; Publication 15 says to contact the state or local tax department. The Form 941 instructions print no dated calendar for 2027: they give the four dates and the next-business-day rule.
+
+What happens on each payday is on [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/) What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Who should not switch now
+
+The IRS pages read state these dates with no exception for an employer that is changing payroll providers. So the official pages point to these cases:
+
+- An employer changing who makes its deposits that has no written date for the old arrangement's last deposit and the new one's first. A semiweekly schedule depositor has a deposit due within days of each payday.
+- An employer changing providers in December or January that has no written answer on who files the Forms W-2 due February 1, 2027. More is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### What is the payroll tax deposit schedule?
+
+IRS Publication 15 (2026), read on December 4, 2026, gives two schedules. A monthly schedule depositor, with $50,000 or less of taxes in the lookback period, deposits by the 15th day of the following month. A semiweekly schedule depositor, with more than $50,000, deposits by the following Wednesday for paydays on Wednesday to Friday and by the following Friday for paydays on Saturday to Tuesday. Either one deposits by the next business day once $100,000 or more accumulates on any day.
+
+### When is Form 941 due?
+
+Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+### What is the W-2 deadline for 2026 wages?
+
+February 1, 2027. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, give that date both for filing 2026 Forms W-2 and W-3 with the Social Security Administration, on paper or electronically, and for furnishing Copies B, C and 2 to employees.
+
+## Sources
+
+- [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Topic no. 757, Forms 941 and 944 deposit requirements](https://www.irs.gov/taxtopics/tc757)
+- [IRS: Topic no. 758, Form 941 and Form 944](https://www.irs.gov/taxtopics/tc758)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Instructions for Form 944 (2026)](https://www.irs.gov/instructions/i944)
+- [IRS: Instructions for Form 940 (2026)](https://www.irs.gov/instructions/i940)
+- [IRS: General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.
 

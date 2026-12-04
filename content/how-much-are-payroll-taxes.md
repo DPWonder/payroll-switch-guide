@@ -1,0 +1,87 @@
+---
+title: How much are payroll taxes?
+slug: how-much-are-payroll-taxes
+type: question
+checked: 2026-12-04
+description: Social security, Medicare and federal unemployment tax rates and wage bases by year, exactly as IRS and SSA pages published them.
+---
+On December 4, 2026, IRS Publication 15 said that for 2026 social security tax is 6.2% each for the employer and the employee on wages up to $184,500, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+The tables below give each federal rate and wage base as the IRS and SSA pages printed it, with the year it applies to. Nothing here is worked out for a particular business, and federal income tax withholding has no single rate: it is figured from each employee's Form W-4. Every figure was read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Federal payroll tax rates for 2026
+
+| Tax | Employer's rate | Employee's rate | Wages it applies to |
+|---|---|---|---|
+| Social security | 6.2% | 6.2% | Up to the wage base limit of $184,500 |
+| Medicare | 1.45% | 1.45% | All covered wages; no wage base limit |
+| Additional Medicare Tax | No employer share | 0.9%, withheld by the employer | Wages above $200,000 in a calendar year |
+| Federal unemployment (FUTA) | 6.0%; 0.6% after the maximum 5.4% state credit | Not withheld from pay | The first $7,000 paid to each employee in the year |
+
+Source for every row: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), sections 9 and 14, read December 4, 2026. The readings behind the table:
+
+- {{official:employer_tax_rates,0}}
+- {{official:employer_tax_rates,1}}
+- {{official:employer_tax_rates,2}}
+- {{official:futa_wage_base,0}}
+- {{official:futa_tax,0}}
+
+## Social security wage base by year
+
+| Year | Social security wage base | Rate published with it | Where it is published |
+|---|---|---|---|
+| 2023 | $160,200 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
+| 2024 | $168,600 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
+| 2025 | $176,100 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
+| 2026 | $184,500 | 6.2% each, 12.4% total | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 9 |
+| 2027 | $192,300 | Not stated on the pages read | [SSA notice in the Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027) |
+
+- {{official:ss_wage_base_by_year,0}}
+- {{official:ss_wage_base_by_year,1}}
+
+Table 3 carries a footnote to its 2023 rate about certain sick and family leave wages for leave taken in 2020 and 2021.
+
+## What the official pages do not give
+
+- {{official:employer_tax_rates_2027,0}}
+- {{official:each_payday,1}}
+- {{official:state_payroll_taxes,1}}
+
+The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base could not be read on December 4, 2026; the 2027 figure above comes from SSA's notice in the Federal Register.
+
+## Who pays which tax
+
+- {{official:employer_tax_rates,3}}
+
+More on each tax is on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](/payroll-prices-today/)
+
+## Who should not switch now
+
+This page is about tax rates, not about changing providers. The pages read state the rates with no difference for who runs the payroll. An IRS reading held on this site says the annual wage base applies employer by employer, so the official pages point to these cases:
+
+- An employer with an employee near the $184,500 social security wage base, or still under the $7,000 FUTA wage base, that is moving to or from an arrangement that files under a different employer identification number, and has not asked what happens to the wages already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How much are payroll taxes for an employer in 2026?
+
+IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federal rates as 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, which is 0.6% after the maximum 5.4% credit for state unemployment tax. State unemployment tax is separate and varies by state.
+
+### What is the social security wage base for 2026 and 2027?
+
+The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). For 2027 it is $192,300, in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
+
+### What is the FUTA tax rate?
+
+IRS Publication 15 (2026), read on December 4, 2026, says the FUTA tax rate for 2026 is 6.0% on the first $7,000 paid to each employee during the year. An employer entitled to the maximum 5.4% credit for state unemployment tax pays 0.6%. Only the employer pays FUTA tax; it is not withheld from wages.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
+- [IRS: Topic no. 759, Form 940 and FUTA tax](https://www.irs.gov/taxtopics/tc759)
+- [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
+- [Official facts from IRS, SSA and state pages (CSV)]({{site}}data/official.csv)

@@ -1,0 +1,114 @@
+---
+title: How do I do payroll myself for a small business?
+slug: how-to-do-payroll-yourself
+type: question
+checked: 2026-12-04
+description: The steps IRS, USCIS and SBA pages list for an employer running its own payroll: EIN, Form W-4, Form I-9, withholding, deposits, Form 941 and W-2s.
+---
+On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+None of the official pages read treats doing payroll yourself as a separate set of rules: the duties are the employer's, with or without a payroll service. This page puts those duties in the order they come up, each with the official page that states it, read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Step 1: set up before the first payday
+
+- {{official:before_first_paycheck,2}}
+- {{official:before_first_paycheck,0}}
+- {{official:before_first_paycheck,1}}
+- {{official:before_first_paycheck,8}}
+- {{official:state_payroll_taxes,0}}
+- {{official:state_payroll_taxes,1}}
+
+## Step 2: collect the forms from each new employee
+
+- {{official:before_first_paycheck,4}}
+- {{official:before_first_paycheck,5}}
+- {{official:before_first_paycheck,3}}
+- {{official:records,2}}
+- {{official:before_first_paycheck,6}}
+- {{official:before_first_paycheck,7}}
+
+## Step 3: each payday, figure the pay and withhold
+
+- {{official:each_payday,0}}
+- {{official:each_payday,1}}
+- {{official:employer_tax_rates,0}}
+- {{official:employer_tax_rates,1}}
+- {{official:each_payday,5}}
+
+The rates and wage bases for each year are on [How much are payroll taxes?](/how-much-are-payroll-taxes/) What happens on payday is on [How do I pay employees as a small business?](/how-do-i-pay-employees/)
+
+## Step 4: deposit the taxes
+
+- {{official:deposit_basics,4}}
+- {{official:deposit_basics,5}}
+- {{official:deposit_basics,2}}
+- {{official:deposit_schedule,0}}
+- {{official:deposit_basics,3}}
+- {{official:futa_tax,2}}
+
+## Step 5: file the returns and the Forms W-2
+
+- {{official:payroll_returns,0}}
+- {{official:form_941_due,0}}
+- {{official:due_dates,3}}
+- {{official:w2_due_date_2026,0}}
+- {{official:w2_due_date_2026,1}}
+- {{official:w2_filing,1}}
+
+Every deposit and filing date is on [When are payroll tax deposits, Form 941 and W-2s due?](/when-are-payroll-tax-deposits-and-forms-due/)
+
+## Step 6: keep the records
+
+- {{official:records_keep,0}}
+- {{official:records,0}}
+- {{official:records,1}}
+
+## What the IRS says happens when a step is missed
+
+- {{official:trust_fund_penalty,0}}
+- {{official:deposit_schedule,3}}
+
+## What a payroll provider changes, and what it does not
+
+- {{official:employer_stays_liable,3}}
+
+What payroll providers charge is on [What do payroll providers charge per month today?](/payroll-prices-today/)
+
+## Who should not switch now
+
+For an employer weighing a move between running payroll itself and using a provider, the official pages read point to these cases:
+
+- An employer partway through a quarter that has not written down, for each payday, the wages paid, the tax withheld and the deposits made. Publication 15 lists those among the records to keep, and the Form 941 instructions say one Form 941 is filed for each quarter.
+- An employer that has not activated its own EFTPS enrollment. Publication 15 says a new employer that indicated a federal tax obligation is pre-enrolled and is mailed a PIN, and that all federal tax deposits are electronic.
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How do I set up payroll for the first time?
+
+IRS, USCIS and SBA pages read on December 4, 2026 list these steps: classify the worker as an employee or an independent contractor; get an employer identification number, which the IRS issues online free of charge; find out whether state or local tax IDs are needed; complete Form I-9 and collect a signed Form W-4 from each new employee; report the new employee to the state's new hire registry; then withhold, deposit and report the taxes from the first wage payment.
+
+### How do I do payroll for one employee?
+
+The IRS pages read on December 4, 2026 make no separate rule for an employer with one employee. Topic no. 752 says a Form W-2 is completed for each employee. Publication 15 says an employer is subject to federal unemployment (FUTA) tax once it pays wages of $1,500 or more in a calendar quarter or has one or more employees in 20 or more different weeks of the year, that a new employer is a monthly schedule depositor in its first calendar year, and that Form 941 tax of less than $2,500 for the quarter may be paid with the return.
+
+### Can I do payroll without a payroll service?
+
+Nothing in the IRS pages read on December 4, 2026 requires a payroll service. Publication 15 says an employer can make its federal tax deposits itself through EFTPS, IRS Direct Pay or its IRS business tax account, each free of charge, and that SSA's free online service lets an employer create and submit Forms W-2. It also says an employer that uses a payroll service provider remains liable for its employment taxes.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
+- [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
+- [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
+- [IRS: Topic no. 753, Form W-4](https://www.irs.gov/taxtopics/tc753)
+- [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Instructions for Form 940 (2026)](https://www.irs.gov/instructions/i940)
+- [IRS: General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)
+- [USCIS: Form I-9, Employment Eligibility Verification](https://www.uscis.gov/i-9)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
+- [Official facts from IRS, SSA and state pages (CSV)]({{site}}data/official.csv)

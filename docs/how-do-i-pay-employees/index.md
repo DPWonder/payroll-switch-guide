@@ -1,0 +1,105 @@
+# How do I pay employees as a small business?
+
+Source: https://payrollswitchguide.com/how-do-i-pay-employees/
+Checked: 2026-12-04
+
+On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Before the first paycheck
+
+- The first step the IRS names is to classify the worker correctly as an employee or an independent contractor. For an employee, the employer must have an EIN, and its tax duties include withholding, depositing, reporting and paying employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/busines...](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees).
+- An employer that must report employment taxes or give tax statements to employees needs an employer identification number (EIN), a nine-digit number the IRS issues. It goes on everything sent to the IRS and the SSA, and a social security number cannot be used in its place. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The IRS online tool issues an EIN free of charge and, if the application is approved, immediately. The page warns about websites that charge for an EIN. A corporation or LLC is formed with its state before applying, and only 1 EIN per responsible party can be applied for per day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/get-an-...](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number).
+- The IRS page on hiring says to ask every new employee for a signed Form W-4 when they start work and to make it effective with the first wage payment. Income tax withholding is based on the filing status and adjustments on the form, and a Form W-4 stays in effect until the employee gives a new one. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
+- All U.S. employers must complete Form I-9 for every person they hire, citizens and noncitizens alike, to verify identity and employment authorization. The employee and the employer (or its authorized representative) each complete part of the form. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
+- The employer is required to get each employee's name and social security number and to enter them on Form W-2. Pub. 15 says to ask to see the social security card, but the employee is not required to show it if it is not available. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- All 50 states and most territories have a new hire registry, and an employer is required to report each new employee to its state's registry. Many states accept a copy of Form W-4 with the employer's information added. This Pub. 15 paragraph gives no deadline and points to acf.gov/css/employers. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## What comes out of each paycheck
+
+- Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+The rates and wage bases for each year, in one table, are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
+
+## What the employer pays on top of the wages
+
+- Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
+
+More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+
+## What counts as wages, and when
+
+- Wages subject to federal employment taxes generally include all pay given to an employee for services, in cash or in other forms: salaries, vacation allowances, bonuses, commissions and taxable fringe benefits. For these taxes it does not matter how the payments are measured or made. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A payroll period is the period of service for which an employer usually pays wages. With a regular payroll period, income tax is withheld for that period even if the employee does not work all of it. The section does not say how often employees must be paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
+- Pub. 15 notes that the Fair Labor Standards Act generally requires employers to pay covered, nonexempt employees at least one-and-a-half times their regular rate of pay for hours worked over 40 in a week, and points to dol.gov/agencies/whd/overtime for more. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Check, cash or direct deposit
+
+- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+The federal tax pages read for this page deal with the tax on wages, not with the form the payment takes. The U.S. Department of Labor's pages could not be read on December 4, 2026, so this page gives nothing from them.
+
+## Where the withheld money goes
+
+- All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+
+The deposit schedules and every due date are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+## The forms that report the pay
+
+- Employers that withhold federal income tax, social security or Medicare taxes file Form 941 each quarter, or Form 944 once a year if the IRS has notified them in writing. FUTA tax is reported on Form 940. At year end each employee's pay goes on Form W-2, sent to SSA with Form W-3. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+- Employers complete a Form W-2 for each employee, file it with the SSA electronically or by mail, and give copies to the employee. An employer that e-files Forms W-2 with the SSA does not file a separate Form W-3: SSA's W-2 online service creates an electronic one. Source: [IRS, irs.gov/taxtopics/tc752](https://www.irs.gov/taxtopics/tc752).
+
+## Paying employees through a payroll provider
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+
+## Who should not switch now
+
+This page is about paying employees, not about changing how payroll is run. For an employer that is thinking of moving its payroll to a provider, or away from one, the official pages read point to these cases:
+
+- An employer in the middle of a quarter that has no record of its own of the wages paid, the tax withheld and the deposits made so far. Publication 15 lists those amounts and dates among the records an employer keeps for at least 4 years.
+- An employer handing its deposits to a third party that has no plan to activate the EFTPS Inquiry PIN it will be sent. Publication 15 says that PIN lets the employer see that the required deposits are being made.
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How do I pay my first employee?
+
+IRS pages read on December 4, 2026 list these steps before the first wage payment: get an employer identification number (EIN), complete Form I-9 to verify that the employee may work in the United States, and ask for a signed Form W-4, which takes effect with the first wage payment. From that payment on, the employer withholds federal income tax and the employee's share of social security and Medicare taxes and deposits them with its own share.
+
+### What do I have to take out of an employee's paycheck?
+
+IRS Publication 15 (2026), read on December 4, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $184,500 in 2026; Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
+
+### Can I pay employees by check, cash or direct deposit?
+
+IRS Publication 15 (2026), read on December 4, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
+- [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
+- [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
+- [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
+- [IRS: Topic no. 758, Form 941 and Form 944](https://www.irs.gov/taxtopics/tc758)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
