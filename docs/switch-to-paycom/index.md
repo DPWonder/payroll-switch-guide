@@ -69,6 +69,8 @@ Get a quote only. FAQ: one-time implementation fee included in quote; no third-p
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Paycom's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/)
+
 ## Any offer Paycom states for new or switching customers
 
 Paycom's pages read on December 4, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.

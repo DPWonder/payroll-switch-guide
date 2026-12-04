@@ -111,6 +111,8 @@ Inconsistency on the page: in the plan-quiz section the same two bundles show st
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+OnPay's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/)
+
 ## Any offer OnPay states for new or switching customers
 
 First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 4, 2026.

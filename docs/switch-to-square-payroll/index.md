@@ -116,6 +116,8 @@ Payroll specialist support hours stated as Monday-Friday, 6 a.m.-6 p.m. PT, incl
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Square Payroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/)
+
 ## Any offer Square Payroll states for new or switching customers
 
 Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 4, 2026.

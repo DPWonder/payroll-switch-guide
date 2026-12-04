@@ -1,0 +1,120 @@
+# How much does OnPay cost per month?
+
+Source: https://payrollswitchguide.com/onpay-payroll-cost/
+Checked: 2026-12-04
+
+On December 4, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
+
+This page states what OnPay's own public pages show about its price, in OnPay's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with OnPay, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+What OnPay's pages say about switching to it is on [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## OnPay's plans and prices, in its own terms
+
+**The page read.** Public pricing page with dollar figures and a cost calculator; no quote or sales call needed. Page title says pricing starts at $55 per month (base plan with one worker) and first month free. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+| Plan and price, as OnPay's page showed it | Read | Source |
+|---|---|---|
+| Payroll Essentials (the one base plan): $49/month base + $6/month per worker. | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| HR add-on: + $15/month base and $2/month per worker. | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Time Tracking add-on: + $15/month base and $4/month per worker. | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Compliance Resources add-on: + $10/month base (no per-worker fee shown). | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Live HR Support add-on: + $65/month base (no per-worker fee shown). | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only. | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. | December 4, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+
+A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Any limited-time price or offer OnPay states
+
+**Limited-time price.** Not stated. None marked as limited-time. Bundle prices are labelled discounted monthly prices with the regular price struck through, but no end date or time limit is shown. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+**Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 4, 2026.
+
+**Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 4, 2026.
+
+Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 4, 2026.
+
+The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What else OnPay's pages say about its price: add-ons, extra fees and terms
+
+These lines are outside the plan prices above. Each is what a page of OnPay's said on the day shown.
+
+Per-worker fee is charged once a month for each employee or contractor included in at least one pay run in the billing period, even at $0 pay. Unlimited pay runs, multi-state payroll, tax filings and year-end W-2s/1099s are included. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
+
+Sales tax may be added to the subscription in many states. Mailing year-end forms costs $10 per form (self-print is free). Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 4, 2026.
+
+Inconsistency on the page: in the plan-quiz section the same two bundles show struck-through regular prices of $149 base + $8 and $164 base + $12, not the $139 and $154 shown in the bundles section (add-on prices sum to $139 and $154). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+## Setup and implementation: who does it, and what OnPay says it costs
+
+OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## Who should not switch now
+
+- An employer that has only the published price above and no written quote from OnPay. A published price is what a page showed on the day it was read; the price a business pays is the one in its own quote or agreement.
+- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
+- An employer whose next payday is closer than the time OnPay's pages state for a switch. What OnPay's pages said about timing is on [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/)
+- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### How much does OnPay cost per employee?
+
+These are the lines on OnPay's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+
+Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+HR add-on: + $15/month base and $2/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+Time Tracking add-on: + $15/month base and $4/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+Compliance Resources add-on: + $10/month base (no per-worker fee shown). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+Live HR Support add-on: + $65/month base (no per-worker fee shown). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+### Does OnPay charge a setup fee?
+
+What OnPay's own pages said about who does the setup and what it costs:
+
+OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+### Is there a free trial or discount on OnPay right now?
+
+What OnPay's own pages showed on the day they were read. An offer can end or change after that day.
+
+**Limited-time price.** Not stated. None marked as limited-time. Bundle prices are labelled discounted monthly prices with the regular price struck through, but no end date or time limit is shown. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 4, 2026.
+
+**Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 4, 2026.
+
+**Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 4, 2026.
+
+Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 4, 2026.
+
+## Sources
+
+Every line from OnPay above links the page of OnPay's it was read from. The pages read:
+
+- [OnPay: onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) (read December 4, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 4, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 4, 2026)
+- [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 4, 2026)
+- [OnPay: onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/) (read December 4, 2026)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Open OnPay's own pricing page](https://onpay.com/payroll/software/costs-pricing/). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.

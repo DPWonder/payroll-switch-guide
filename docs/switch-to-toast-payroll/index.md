@@ -81,6 +81,8 @@ Other fees listed (contract may override): $20 shipping per package; $25 per dir
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Toast Payroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/)
+
 ## Any offer Toast Payroll states for new or switching customers
 
 This could not be read from Toast Payroll's pages on December 4, 2026 (the page did not load for a plain reader). Ask Toast Payroll directly before relying on anything here.

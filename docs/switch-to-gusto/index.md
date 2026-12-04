@@ -102,6 +102,8 @@ Add-ons with stated prices include: next-day pay on Simple $15/mo + 3/mo per per
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Gusto's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+
 ## Any offer Gusto states for new or switching customers
 
 Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 4, 2026.

@@ -92,6 +92,8 @@ The small-business payroll page and the one-employee payroll page show no dollar
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Paychex's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
+
 ## Any offer Paychex states for new or switching customers
 
 Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 4, 2026.

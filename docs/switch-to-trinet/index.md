@@ -79,6 +79,8 @@ HR Plus (ASO) page shows no prices. Source: [trinet.com/hr-plus](https://www.tri
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+TriNet's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
+
 ## Any offer TriNet states for new or switching customers
 
 Not stated: no customer offer found. (A referrer promotion runs Nov 16 - Dec 4, 2026: $200 Visa gift card instead of $100 for a completed first meeting.) Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 4, 2026.

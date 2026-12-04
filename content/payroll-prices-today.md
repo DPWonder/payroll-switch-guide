@@ -24,6 +24,12 @@ The table gives each plan and its price in the provider's own terms, read on the
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](/offers/)
 
+## One provider's price on a page of its own
+
+Each page below gives one provider's plans, prices, offers and extra fees as its own pages showed them, with the day they were read.
+
+{{list:costs}}
+
 ## How to read this table
 
 - "Base" is a monthly fee for the account. "Per employee" or "per person" is charged for each person paid.

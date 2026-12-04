@@ -104,6 +104,8 @@ Startup programme: eligible US VC-backed startups get free access to Rippling fo
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Rippling's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+
 ## Any offer Rippling states for new or switching customers
 
 Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Source: [rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 4, 2026.

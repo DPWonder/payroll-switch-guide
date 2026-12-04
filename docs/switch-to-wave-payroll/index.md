@@ -82,6 +82,8 @@ Billed on the first day of each month: the current month's base fee plus the pre
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Wave Payroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/)
+
 ## Any offer Wave Payroll states for new or switching customers
 
 Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.

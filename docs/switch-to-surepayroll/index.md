@@ -100,6 +100,8 @@ Compare page lists for Full Service: local tax filing $9.99/mo; multiple state t
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+SurePayroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/)
+
 ## Any offer SurePayroll states for new or switching customers
 
 'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 4, 2026.

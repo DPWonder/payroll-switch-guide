@@ -26,6 +26,12 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [What do payroll providers charge per month today?](/payroll-prices-today/) Every published plan price, with each day's reading kept.
 - [Which payroll providers have an offer for new or switching customers?](/offers/) Only offers a provider states on its own page, with its terms and end date.
 
+## What one provider charges {#costs}
+
+Each page gives one provider's plans, prices, offers and extra fees as its own pages showed them, with the day they were read.
+
+{{list:costs}}
+
 ## Who should not switch now
 
 A switch is not always the right move this month. Each provider page lists the cases its own pages point to. The common ones:

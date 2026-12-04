@@ -92,6 +92,8 @@ Contractor payment bundle: a monthly base price plus a per-contractor fee; fees 
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+ADP's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/)
+
 ## Any offer ADP states for new or switching customers
 
 Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 4, 2026.

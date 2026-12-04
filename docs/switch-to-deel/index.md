@@ -95,6 +95,8 @@ Pricing FAQ: month-to-month, no long-term contract required, cancel any time, an
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Deel's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
+
 ## Any offer Deel states for new or switching customers
 
 The pricing page PEO card says Deel PEO is 3 months free for a limited time. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.

@@ -91,13 +91,15 @@ Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/pa
 
 70% off the base price for 3 months, banner "Ends 12/04". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
 
-No annual contract, cancel anytime. Regular base prices are my reading of the first figure on each card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+No annual contract, cancel anytime. The regular base prices are the first figure on each plan card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
 
 Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
 
 Workers' Comp Payment Service, for a workers' comp policy through NEXT, has its own monthly fee, currently $5, added to the Intuit invoice. It needs an active paid Workforce plan. That insurance is not offered in OH, ND, WA or WY. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+QuickBooks Payroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
 
 ## Any offer QuickBooks Payroll states for new or switching customers
 

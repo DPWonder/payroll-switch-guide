@@ -108,6 +108,8 @@ Accountant partners get 5% to 30% off by client count, and $10 instead of $12 pe
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Patriot Software's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/)
+
 ## Any offer Patriot Software states for new or switching customers
 
 30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 4, 2026.

@@ -78,6 +78,8 @@ Businesses with 50 or more employees get a custom quote. The page offers a sales
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Paycor's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
+
 ## Any offer Paycor states for new or switching customers
 
 Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 4, 2026.

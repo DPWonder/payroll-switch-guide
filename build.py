@@ -232,6 +232,8 @@ HAND = {}        # slug -> title of every hand-written page; filled by all_pages
 PAIRS = {}       # slug of a switch-from-<a>-to-<b> page -> (provider a, provider b); filled by all_pages()
 PAIR_HEAD = "Switching from one provider to another"
 VS = {}          # slug of a <a>-vs-<b> page -> (provider a, provider b): two providers side by side, no direction
+COSTS = {}       # slug of a <provider>-payroll-cost page -> that provider's slug; filled by all_pages()
+COST_HEAD = "What one provider charges"
 
 
 def see_also(field):
@@ -262,6 +264,16 @@ def vs_of(slug):
             if a != b and any(slug == f"{x}-vs-{y}" for x in ka for y in kb):
                 return a, b
     return None
+
+
+def cost_slug(slug):
+    """adp -> adp-payroll-cost; quickbooks-payroll -> quickbooks-payroll-cost (the cancel pages' rule, turned round)."""
+    return f"{slug}-cost" if slug.endswith("-payroll") else f"{slug}-payroll-cost"
+
+
+def cost_of(slug):
+    """'adp' for the page 'adp-payroll-cost' (written by owner/tools/make_cost.py); None for any other."""
+    return next((p["slug"] for p in PROVIDERS if slug == cost_slug(p["slug"])), None)
 
 
 def pair_section(p):
@@ -391,6 +403,9 @@ def provider_page(p):
             b.append(fact_paragraphs(p, f))
     b.append("Prices for every provider this site reads, with each day's reading, are on "
              "[What do payroll providers charge per month today?](/payroll-prices-today/)")
+    if cost_slug(slug) in HAND:             # J: this provider's price on its own page
+        b.append(f"{n}'s price on a page of its own, with its offers and the fees its pages state outside the plan price, "
+                 f"is on [{HAND[cost_slug(slug)]}](/{cost_slug(slug)}/)")
     b.append(f"## Any offer {n} states for new or switching customers")
     b.append(fact_paragraphs(p, "current_offer"))
     if rows(slug, "offer_terms", True):
@@ -540,6 +555,177 @@ def who_should_not(p):
         out.append(f"- {p['not_for']}")
     out.append("- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.")
     return "\n".join(out)
+
+
+# ---------------------------------------------------------------- one provider's price on its own page
+# J. <provider>-payroll-cost ("How much does <Provider> cost per month?"), written by owner/tools/make_cost.py. The
+# page's own words are fixed; everything about the provider is a {{cost:<provider-slug>,<part>}} token made here from
+# its public pricing, offer and setup rows on every build, so a price that is re-read changes the page with no hand
+# edit. No part works out a total, ranks or compares: each shows the provider's own lines, the page and the day read.
+COST_FIELDS = ("pricing_page", "plan", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
+               "who_does_setup_and_cost")
+PER_PERSON = re.compile(r"\bper[- ](?:\w+[- ])?(?:employee|person|worker|user|member|head)\b"
+                        r"|/ ?(?:employee|person|worker|user)\b|\bPEPM\b", re.I)
+
+
+def said(r):
+    """A reading as a sentence. One that opens with an address is left as written (sentence() would write 'Https')."""
+    v = r["value"]
+    s = v + ("" if v[-1:] in ".!?)" else ".") if v.startswith("http") else sentence(v)
+    return s + ("." if s.endswith(")") else "")         # sentence() leaves a closing bracket bare
+
+
+def sourced(r):
+    """One reading with the page it came from and the day it was read, as fact_paragraphs() writes it."""
+    note = " (seen only through a page summary, not confirmed in the page's own text)" if r.get("read_method") == "webfetch" else ""
+    return f"{said(r)} Source: {src(r)}, read {long(r['date_read'])}{note}."
+
+
+def has_say(slug, field):
+    """True when fact_paragraphs() would show something the provider's pages said, not the plain 'did not state this'."""
+    return any(not silent(r["value"]) or (len(r["value"]) > 70 and not r["value"].lower().startswith("could not be read"))
+               for r in public_rows(slug, field, False))
+
+
+def cost_lead(p):
+    """The opening: the answer in one dated, linked sentence, in the provider's own figures, or the plain statement
+    that its page showed no dollar price, or that its page could not be read."""
+    n, slug = p["name"], p["slug"]
+    plans = public_rows(slug, "plan")
+    priced = [r for r in plans if "$" in r["value"]]
+    page = (public_rows(slug, "pricing_page") or [None])[0]
+    if priced:                      # up to three lines that show a dollar figure, in the page's own order
+        first, shown = priced[0], priced[:3]
+        what = "pricing page" if not page or first["url"] == page["url"] else "page"
+        def figure_first(r):         # in the opening only: start each line at its first sentence that carries a dollar figure
+            parts = re.split(r"(?<=[.!?])\s+(?=[A-Z'\"])", r["value"])
+            i = next((k for k, x in enumerate(parts) if "$" in x), 0)
+            return {**r, "value": " ".join(parts[i:])}
+        bits = [said(figure_first(r)) + ("" if (r["url"], r["date_read"]) == (first["url"], first["date_read"])
+                           else f" (That line is from {src(r)}, read {long(r['date_read'])}.)") for r in shown]
+        out = (f"On {long(first['date_read'])}, {n}'s own [{what}]({first['url']}) showed "
+               f"{'this price' if len(shown) == 1 else 'these prices'}: {' '.join(bits)}")
+        if len(plans) > len(shown):
+            out += (f" All {len(plans)} lines read from {n}'s pages about its plans and prices are in the table below, "
+                    f"each with the day it was read.")
+        return out
+    r = page or (plans[0] if plans else None)
+    if r:                           # its pages were read and stated plans or a pricing page, with no dollar figure
+        asks = any(re.search(r"(?<!\bno )\bquote\b", x["value"], re.I)
+                   for f in ("pricing_page", "plan", "pricing_note") for x in public_rows(slug, f))
+        return (f"On {long(r['date_read'])}, {n}'s own [pricing page]({r['url']}) showed no dollar price for any plan"
+                f"{'; it asks for a quote' if asks else ''}. What the page showed, as read: {said(r)}")
+    quiet = [x for f in ("pricing_page", "plan") for x in public_rows(slug, f, False) if x["url"].startswith("http")]
+    if quiet and all(x["value"].lower().startswith("could not be read") for x in quiet):
+        r = quiet[0]
+        out = (f"On {long(r['date_read'])}, {n}'s own [pricing page]({r['url']}) could not be read by this site, so this "
+               f"page shows no plan and no price from it.")
+        note = (public_rows(slug, "pricing_note") or [None])[0]
+        if note:
+            out += (f" A {n} page that could be read said this about its price: {said(note)} "
+                    f"(That line is from {src(note)}, read {long(note['date_read'])}.)")
+        return out
+    day = long(read_day(slug))
+    where = f"[{short_url(quiet[0]['url'])}]({quiet[0]['url']})" if quiet else f"[every reading]({SITE}data/provider-facts.csv)"
+    return f"On {day}, the {n} pages this site read ({where}) stated no plan and no price. Ask {n} for a written quote."
+
+
+def cost_links(p):
+    """This provider's other pages here (switching to it, cancelling it) and the page with every provider's prices."""
+    n, slug = p["name"], p["slug"]
+    out = (f"What {n}'s pages say about switching to it is on "
+           f"[How do I switch to {n}, and what does it need from my old provider?](/{p['page']}/).")
+    cancel = next((c for c in (f"cancel-{slug}-payroll", f"cancel-{slug}") if c in HAND), None)
+    if cancel:
+        out += f" What its pages say about cancelling, notice and fees at the end is on [{HAND[cancel]}](/{cancel}/)."
+    if "payroll-prices-today" in HAND:
+        out += (f" The published prices of every provider this site reads, read every day, are on "
+                f"[{HAND['payroll-prices-today']}](/payroll-prices-today/)")
+    return out
+
+
+def cost_plans(p):
+    """What the pricing page is, then each plan line in the provider's own terms with the day read and its page."""
+    n, slug = p["name"], p["slug"]
+    out = [f"**The page read.** {sourced(r)}" for r in public_rows(slug, "pricing_page")]
+    plans = public_rows(slug, "plan")
+    if not plans:
+        return "\n\n".join(out + [fact_paragraphs(p, "plan")])
+    lines = [f"| Plan and price, as {n}'s page showed it | Read | Source |", "|---|---|---|"]
+    for r in plans:
+        note = " (Seen only through a page summary, not confirmed in the page's own text.)" if r.get("read_method") == "webfetch" else ""
+        lines.append(f"| {md_cell(said(r))}{note} | {long(r['date_read'])} | {src(r)} |")
+    return "\n\n".join(out + ["\n".join(lines)])
+
+
+def cost_offers(p):
+    """Any limited-time price, any offer for new or switching customers and the terms the provider states for it."""
+    slug = p["slug"]
+    out = []
+    for label, f in (("Limited-time price", "limited_time_price"), ("Offer for new or switching customers", "current_offer"),
+                     ("Terms of the offer", "offer_terms")):
+        if f != "offer_terms" or has_say(slug, f):
+            out.append(f"**{label}.** {fact_paragraphs(p, f)}")
+    return "\n\n".join(out)
+
+
+def cost_notes(p):
+    """A section only when the provider's pages state something outside the plan price: add-ons, extra fees, terms."""
+    n, slug = p["name"], p["slug"]
+    if not has_say(slug, "pricing_note"):
+        return ""
+    return (f"## What else {n}'s pages say about its price: add-ons, extra fees and terms\n\n"
+            f"These lines are outside the plan prices above. Each is what a page of {n}'s said on the day shown.\n\n"
+            + fact_paragraphs(p, "pricing_note"))
+
+
+def cost_setup(p):
+    """A section only when the provider's pages say who does the setup or what it costs."""
+    n, slug = p["name"], p["slug"]
+    if not has_say(slug, "who_does_setup_and_cost"):
+        return ""
+    out = [f"## Setup and implementation: who does it, and what {n} says it costs", fact_paragraphs(p, "who_does_setup_and_cost")]
+    if see_also("who_does_setup_and_cost"):
+        out.append(see_also("who_does_setup_and_cost"))
+    return "\n\n".join(out)
+
+
+def cost_per(p):
+    """The provider's own lines that name a fee per employee, per person or per worker (its formula, never a total);
+    where none does, that is said and its plan lines are shown as they are."""
+    n, slug = p["name"], p["slug"]
+    for f in ("plan", "pricing_note"):
+        hits = [r for r in public_rows(slug, f) if PER_PERSON.search(r["value"])]
+        if hits:
+            return (f"These are the lines on {n}'s own pages that name a fee per employee, per person or per worker, as read. "
+                    f"This site works out no total from them.\n\n" + "\n\n".join(sourced(r) for r in hits))
+    return (f"No line read from {n}'s pages on {long(read_day(slug))} named a fee per employee, per person or per worker. "
+            f"What its pages showed for its plans:\n\n" + fact_paragraphs(p, "plan"))
+
+
+def cost_sources(p):
+    """The provider's own pages behind every line on its cost page, each with the day it was read."""
+    seen = {}
+    for f in COST_FIELDS:
+        for r in public_rows(p["slug"], f, False):
+            if r["url"].startswith("http"):
+                seen.setdefault(r["url"], r["date_read"])
+    return "\n".join(f"- [{p['name']}: {short_url(u)}]({u}) (read {long(d)})" for u, d in seen.items())
+
+
+COST_PARTS = {"lead": cost_lead, "links": cost_links, "plans": cost_plans, "offers": cost_offers, "notes": cost_notes,
+              "setup": cost_setup, "per": cost_per, "sources": cost_sources}
+
+
+def cost_cta(p):
+    """The button on a cost page: the provider's approved, disclosed referral link if links.json has one (the same
+    button its other pages get); otherwise a plain link to its own pricing page, labelled as not a referral link."""
+    link = LINKS.get(p["slug"])
+    r = next((x for f in ("pricing_page", "plan") for x in public_rows(p["slug"], f, False) if x["url"].startswith("http")), None)
+    if (link and link.get("approved")) or not r:
+        return cta_for(p)
+    return {"url": r["url"], "label": f"Open {p['name']}'s own pricing page",
+            "note": "This is not a referral link. This site earns nothing if you use it.", "sponsored": False, "key": p["slug"]}
 
 
 # ---------------------------------------------------------------- tables for hand-written pages
@@ -705,7 +891,17 @@ def expand(body, pages_by_type):
             return provider_list()
         if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", [])
-                             if (q["slug"] in PAIRS or q["slug"] in VS) == (arg == "pairs"))
+                             if (q["slug"] in PAIRS or q["slug"] in VS) == (arg == "pairs") and q["slug"] not in COSTS)
+        if kind == "list" and arg == "costs":                     # J: the <provider>-payroll-cost pages are their own list
+            return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in COSTS)
+        if kind == "cost":
+            # ONE provider's price page: {{cost:<provider-slug>,<part>}}, parts in COST_PARTS. A misspelt provider or
+            # part stops the build, for the same reason as {{pfacts}} below.
+            slug, _, part = (x.strip() for x in arg.partition(","))
+            p = next((x for x in PROVIDERS if x["slug"] == slug), None)
+            if not p or part not in COST_PARTS:
+                raise SystemExit(f"{m.group(0)}: needs the slug of a provider that has been read and one of {', '.join(COST_PARTS)}")
+            return COST_PARTS[part](p)
         if kind == "n":
             return str(c[arg])
         if kind == "site":
@@ -795,9 +991,13 @@ def all_pages():
     HAND.clear()                    # B: the provider pages link the hand-written pages, so those are known first
     PAIRS.clear()
     VS.clear()
+    COSTS.clear()
     for pg in hand:
         if "{{" not in pg["title"]:
             HAND[pg["slug"]] = pg["title"]
+        if cost_of(pg["slug"]):     # J: one provider's price on its own page
+            COSTS[pg["slug"]] = pg["cost"] = cost_of(pg["slug"])
+            pg.setdefault("crumb", COST_HEAD)
         if pair_of(pg["slug"]):
             PAIRS[pg["slug"]] = pg["pair"] = pair_of(pg["slug"])
             pg.setdefault("crumb", PAIR_HEAD)
@@ -825,6 +1025,8 @@ def all_pages():
             vp = [next(p for p in PROVIDERS if p["slug"] == s) for s in pg["vs"]]   # two has an approved, disclosed link
             pg["cta"] = cta_for(next((p for p in vp if LINKS.get(p["slug"], {}).get("approved")), vp[0]))
             pg["body"] = with_pair_table(pg["body"], pg["vs"], sides=("", ""))
+        if pg.get("cost"):          # J: the provider's approved, disclosed referral link, else its own pricing page
+            pg["cta"] = cost_cta(next(p for p in PROVIDERS if p["slug"] == pg["cost"]))
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
     SITE_PAGES[:] = hand + prov
@@ -897,7 +1099,7 @@ def crumb_trail(pg):
     """[(name, address or None)] from the home page to this page. The middle step is the home-page section that lists
     the page, linked only when the home page really has that section."""
     kind = pg.get("type", "site")
-    anchor = "pairs" if pg.get("pair") else SECTION_ANCHOR.get(kind)
+    anchor = "pairs" if pg.get("pair") else "costs" if pg.get("cost") else SECTION_ANCHOR.get(kind)
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     return [("Home", SITE), (pg.get("crumb") or EYEBROW.get(kind, "This site"), f"{SITE}#{anchor}" if anchor in HOME_IDS else None),
             (pg["title"], url)]
@@ -959,12 +1161,15 @@ def related_html(pg):
         return (f'<nav class="more" aria-label="{html.escape(label)}"><p class="eyebrow">{html.escape(label)}</p>'
                 f'<ul>{lis}</ul></nav>\n') if items else ""
 
+    def about(q):       # the provider(s) a switch-from, vs or cost page is about (J: a cost page is about one)
+        return q.get("pair") or q.get("vs") or ((q["cost"],) if q.get("cost") else ())
+
     out = ""
-    two = pg.get("pair") or pg.get("vs")
+    two = about(pg)
     if two:
         names = " or ".join(p["name"] for s in two for p in PROVIDERS if p["slug"] == s)
-        out += block(f"Other pages on {names}", [q for q in SITE_PAGES if (q.get("pair") or q.get("vs")) and q["slug"] != pg["slug"]
-                                                 and set(q.get("pair") or q.get("vs")) & set(two)])
+        out += block(f"Other pages on {names}", [q for q in SITE_PAGES if about(q) and q["slug"] != pg["slug"]
+                                                 and set(about(q)) & set(two)])
     return out + questions_block([q for q in SITE_PAGES if q["type"] == "question" and not q.get("pair")
                                   and q["slug"] != pg["slug"]])
 
@@ -975,6 +1180,7 @@ QUESTION_GROUPS = [
     ("Before you switch", None),
     ("Taxes and forms", r"w-?2|941|940|8655|1099|tax|wage-base|form-"),
     ("Leaving a provider", r"^cancel-|when-i-leave-|^leaving-|-leaving-"),
+    ("What one provider charges", r"-payroll-cost$"),        # J: the <provider>-payroll-cost pages
 ]
 
 
@@ -1237,7 +1443,11 @@ def main():
     L += [f"- [All provider readings (CSV)]({SITE}data/provider-facts.csv): one row per fact, with the provider's page and the date read.",
           f"- [Price history (CSV)]({SITE}data/pricing-history.csv): each provider's published plan prices, one reading a day.",
           f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.", "", "## Questions about switching payroll", ""]
-    L += [item(p) for p in by.get("question", []) if not (p.get("pair") or p.get("vs"))]
+    L += [item(p) for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost"))]
+    costs = [p for p in by.get("question", []) if p.get("cost")]
+    if costs:           # J: one provider's price on its own page, in their own group
+        L += ["", f"## {COST_HEAD}", ""]
+        L += [item(p) for p in costs]
     L += ["", "## Switching to one provider", ""]
     L += [item(p) for p in by.get("provider", [])]
     twos = [p for p in by.get("question", []) if p.get("pair") or p.get("vs")]
@@ -1248,7 +1458,7 @@ def main():
     L += [item(p) for p in by.get("site", [])]
     L += ["", "## Optional", "", f"- [Every page above in one file]({SITE}llms-full.txt): the Markdown copy of each page, one after another."]
     (OUT / "llms.txt").write_text("\n".join(L) + "\n")
-    full += [p for p in by.get("question", []) if not (p.get("pair") or p.get("vs"))] + by.get("provider", []) + twos + by.get("site", [])
+    full += [p for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost"))] + costs + by.get("provider", []) + twos + by.get("site", [])
     home = [p for p in pages if p["slug"] == "index"]
     (OUT / "llms-full.txt").write_text(L[0] + "\n\n" + L[2] + "\n\n" + "\n---\n\n".join(md_copy(p) for p in home + by.get("site", []) + [p for p in full if p not in by.get("site", [])]))
     (OUT / "404.html").write_text(page_html({"slug": "404", "title": "That page is not here", "description": "Page not found.",

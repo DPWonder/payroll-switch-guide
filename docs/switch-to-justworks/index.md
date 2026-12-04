@@ -136,6 +136,8 @@ PEO onboarding guide: advanced time tracking costs $8 per active hourly user; ac
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Justworks's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
+
 ## Any offer Justworks states for new or switching customers
 
 Not stated. No offer for new or switching customers is shown: no free months, discount, credit or promo code on the pricing page, home page or Payroll product page. Standing claim only: no implementation fee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 4, 2026.

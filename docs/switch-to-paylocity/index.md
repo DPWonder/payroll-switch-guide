@@ -87,6 +87,8 @@ A note under the tier table says organizations with 1-50 employees are eligible 
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Paylocity's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
+
 ## Any offer Paylocity states for new or switching customers
 
 Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 4, 2026.

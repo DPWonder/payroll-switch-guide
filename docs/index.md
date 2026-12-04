@@ -116,6 +116,29 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every published plan price, with each day's reading kept.
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/) Only offers a provider states on its own page, with its terms and end date.
 
+## What one provider charges {#costs}
+
+Each page gives one provider's plans, prices, offers and extra fees as its own pages showed them, with the day they were read.
+
+- [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/)
+- [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
+- [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+- [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
+- [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/)
+- [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/)
+- [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
+- [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/)
+- [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
+- [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
+- [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
+- [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/)
+- [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+- [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/)
+- [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/)
+- [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/)
+- [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
+- [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/)
+
 ## Who should not switch now
 
 A switch is not always the right move this month. Each provider page lists the cases its own pages point to. The common ones:

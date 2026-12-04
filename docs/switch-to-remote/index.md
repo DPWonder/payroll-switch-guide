@@ -118,6 +118,8 @@ Global Payroll page repeats 'Starting at $19 employee per month', calls it flat 
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+Remote's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/)
+
 ## Any offer Remote states for new or switching customers
 
 Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 4, 2026.
