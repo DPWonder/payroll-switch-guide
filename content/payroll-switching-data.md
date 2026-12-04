@@ -1,0 +1,64 @@
+---
+title: Is there a free data file of payroll provider prices, offers and switch times?
+seo_title: Is there free data on payroll prices and switch times?
+slug: payroll-switching-data
+type: tracker
+dated: reading
+dataset: true
+checked: 2026-12-04
+description: Free CSV files of what US payroll providers' own pages state about switch time, setup cost, offers and prices, each row dated and linked.
+---
+On {{n:day}}, {{n:timed}} of the {{n:n}} payroll providers this site reads stated a switch or setup time on their own public pages, {{n:offers}} showed an offer for new or switching customers and {{n:priced}} showed a dollar price ([the file, one row per fact with its source page]({{site}}data/switch-times-offers-prices.csv)).
+
+Yes: the readings behind this site are free to download as plain CSV files that open in any spreadsheet. Every row carries the provider's own words in short, the date the page was read and the address of that page, so each figure can be checked at its source. The files are rewritten whenever the pages are read again. They are information, not tax, legal or payroll advice, and they are not a ranking: a provider's own statement is not a measurement, and plans differ in what they include.
+
+## The files
+
+- [Switch times, setup cost, offers and prices (CSV)]({{site}}data/switch-times-offers-prices.csv): one short file with the facts asked about most. Columns: provider, fact, value, date_read, source_url.
+- [Every provider reading (CSV)]({{site}}data/provider-facts.csv): every fact read from each provider's own pages, including switching steps, data needed, mid-year switches, W-2s and leaving. Columns: date_read, provider, topic, field, value, url.
+- [Price history (CSV)]({{site}}data/pricing-history.csv): each provider's published plan prices and offers, one reading a day, kept from the first reading on.
+- [Price changes (CSV)]({{site}}data/price-changes.csv): what a provider's pricing or offer page showed differently from the reading before.
+- [Official facts (CSV)]({{site}}data/official.csv): what IRS, SSA and state agency pages say about switching payroll, with links.
+
+The facts may be reused freely with credit to {{site}} (Creative Commons Attribution 4.0). Where a provider's page is silent, the files say so rather than leave the row out.
+
+## What the short file holds today
+
+### Switch or setup time, in each provider's words
+
+{{facts:time_stated}}
+
+### Offers for new or switching customers
+
+{{table:offers}}
+
+### Plan prices
+
+Every plan price in the file, as a table, is on [What do payroll providers charge per month today?](/payroll-prices-today/)
+
+## Who should not switch now
+
+- An employer whose next payday is closer than the time its new provider states above.
+- An employer counting on an offer whose end date is before its own switch date.
+- An employer that has not agreed in writing with both providers who files the returns for the quarter of the switch.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Is there a free data file of payroll provider prices?
+
+Yes. This site publishes each provider's published plan prices as a CSV file, read from the provider's own pricing page, with the date read and a link on every row, and it keeps every earlier reading in a price history file.
+
+### Can I reuse the data?
+
+Yes, with credit to Payroll Switch Guide (Creative Commons Attribution 4.0). Each row names the provider page it came from, so check a figure there before you rely on it.
+
+### How often is the data updated?
+
+The providers' pages are read again most mornings, and the files are rewritten each time. A row keeps its old date when its page could not be read that day.
+
+## Sources
+
+- [Gusto: pricing](https://gusto.com/product/pricing)
+- [Justworks: pricing](https://www.justworks.com/pricing)
+- [ADP: 6 Months Free offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)

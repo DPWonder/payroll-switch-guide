@@ -1,7 +1,7 @@
 # My employer switched payroll and I have two W-2s. Is that right?
 
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
-Checked: 2026-12-03
+Checked: 2026-12-04
 
 On December 2, 2026, the IRS instructions for Forms W-2 and W-3 said that an employer may issue more than one Form W-2 to an employee if necessary, and that the same federal tax data must not be reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 
@@ -39,11 +39,11 @@ Payroll-only: filings are under the company's own EIN; history reports are reque
 
 ### SurePayroll
 
-If the old provider ran every payroll of the year, confirm it does that year's tax filings and W-2s; the new provider covers forms from the first January payroll. If the new provider runs payroll before year-end with full year-to-date data, it can produce one full-year W-2 per employee. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 3, 2026.
+If the old provider ran every payroll of the year, confirm it does that year's tax filings and W-2s; the new provider covers forms from the first January payroll. If the new provider runs payroll before year-end with full year-to-date data, it can produce one full-year W-2 per employee. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 4, 2026.
 
-Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. Deposit records and year-to-date totals must be carried over so year-end forms come out right. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 3, 2026.
+Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. Deposit records and year-to-date totals must be carried over so year-end forms come out right. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 4, 2026.
 
-SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 3, 2026.
+SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 4, 2026.
 
 What every provider's pages say about year-end forms is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 

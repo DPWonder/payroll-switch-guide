@@ -1,7 +1,7 @@
 # How do I cancel ADP RUN payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-adp-payroll/
-Checked: 2026-12-03
+Checked: 2026-12-04
 
 On December 2, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 2, 2026.
 

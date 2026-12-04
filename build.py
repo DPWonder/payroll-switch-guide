@@ -850,6 +850,13 @@ def json_ld(pg, url, published, modified):
                "mainEntityOfPage": url, "author": who, "publisher": dict(who, logo=f"{SITE}{LOGO}")},
               {"@context": ctx, "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}]
+    if pg.get("dataset"):       # a page that describes the public data files (Google Dataset Search reads this)
+        ld.append({"@context": ctx, "@type": "Dataset", "name": pg["title"], "description": pg["description"],
+                   "url": url, "creator": who, "license": "https://creativecommons.org/licenses/by/4.0/",
+                   "isAccessibleForFree": True, "dateModified": stamp(modified), "spatialCoverage": "United States",
+                   "keywords": ["payroll", "payroll providers", "switching payroll", "payroll prices", "small business"],
+                   "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}data/{n}"}
+                                    for n in ("switch-times-offers-prices.csv", "provider-facts.csv", "pricing-history.csv", "official.csv")]})
     pairs = faq_pairs(pg["body"])
     if pairs:
         ld.append({"@context": ctx, "@type": "FAQPage", "mainEntity": [
@@ -1102,6 +1109,17 @@ def main():
                 for r in rs:
                     if r["topic"] in ("switching", "offer", "pricing", "leaving"):
                         w.writerow([r["date_read"], r["provider"], r["topic"], r["field"], r["value"], r["url"]])
+    # the short file others can cite: what each provider states about switch time, setup cost, offers and prices
+    with (data / "switch-times-offers-prices.csv").open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["provider", "fact", "value", "date_read", "source_url"])
+        label = {"time_stated": "switch or setup time stated", "who_does_setup_and_cost": "who does the setup and its cost",
+                 "current_offer": "offer for new or switching customers", "offer_terms": "offer terms",
+                 "plan": "plan price", "limited_time_price": "limited-time price"}
+        for p in PROVIDERS:
+            for fld, lab in label.items():
+                for r in rows(p["slug"], fld, True):
+                    w.writerow([r["provider"], lab, r["value"], r["date_read"], r["url"]])
     for name in ("pricing-history.csv", "price-changes.csv"):
         if (ROOT / "research" / name).exists():
             shutil.copy(ROOT / "research" / name, data / name)
