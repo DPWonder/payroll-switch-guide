@@ -65,6 +65,14 @@ Each page answers: how do I switch to this provider, and what does it need from 
 
 ## Switching from one provider to another {#pairs}
 
+- [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/)
+- [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
+- [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
+- [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
+- [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/)
+- [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
+- [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
+- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
 - [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/)

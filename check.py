@@ -172,7 +172,7 @@ for p in pages:
             if m.group(0).replace(",", "") not in readings_norm:
                 bad(f"dollar figure {m.group(0)} is not in any reading")
     c = p.get("cta")
-    if p["type"] == "provider" or p.get("pair"):
+    if p["type"] == "provider" or p.get("pair") or p.get("vs"):
         if not c:
             bad("no call to action")
         elif not c["sponsored"] and "not a referral link" not in c["note"]:

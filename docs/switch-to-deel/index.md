@@ -97,7 +97,7 @@ Prices for every provider this site reads, with each day's reading, are on [What
 
 ## Any offer Deel states for new or switching customers
 
-On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+The pricing page PEO card says Deel PEO is 3 months free for a limited time. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 
 Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 4, 2026.
 
@@ -126,6 +126,7 @@ What Deel's own pages say about cancelling, notice, fees and records afterwards 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
 - [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/)
+- [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
 
 ## Who should not switch now
 

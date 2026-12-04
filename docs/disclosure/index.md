@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-02
 
-Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner earns, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
+Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
 ## What may change, and how you will know
 

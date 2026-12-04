@@ -153,6 +153,14 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/)
 - [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/)
 - [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/)
+- [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/)
+- [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
+- [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
+- [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
+- [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/)
+- [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
+- [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
+- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
 
 ## Who should not switch now
 

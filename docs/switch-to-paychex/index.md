@@ -135,6 +135,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
 - [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
 - [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
+- [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
 
 ## Who should not switch now
 

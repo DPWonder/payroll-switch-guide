@@ -174,6 +174,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
 - [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/)
 - [How do I switch from Justworks to Rippling?](https://payrollswitchguide.com/switch-from-justworks-to-rippling/)
+- [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
 
 ## Who should not switch now
 

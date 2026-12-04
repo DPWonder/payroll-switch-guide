@@ -196,7 +196,7 @@ def earns_today_md():
         return ('As of December 2, 2026, this site earns nothing. Every link to a payroll provider on it is a plain link to '
                 'that provider\'s own public page, and each button says so: "This is not a referral link."')
     return ("Some provider buttons on this site are referral links. Each one is listed below, with the program and what the "
-            "site owner earns, and the words beside the button say the same. Every other provider button is a plain link "
+            "site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link "
             'to the provider\'s own page and says so: "This is not a referral link."')
 
 
@@ -229,6 +229,7 @@ QUESTION_FOR = {
 HAND = {}        # slug -> title of every hand-written page; filled by all_pages() before the provider pages are made
 PAIRS = {}       # slug of a switch-from-<a>-to-<b> page -> (provider a, provider b); filled by all_pages()
 PAIR_HEAD = "Switching from one provider to another"
+VS = {}          # slug of a <a>-vs-<b> page -> (provider a, provider b): two providers side by side, no direction
 
 
 def see_also(field):
@@ -249,9 +250,22 @@ def pair_of(slug):
     return None
 
 
+def vs_of(slug):
+    """('rippling', 'gusto') for the page 'rippling-vs-gusto'; None for any other."""
+    if "-vs-" not in slug:
+        return None
+    keys = {p["slug"]: {p["slug"], p["page"].removeprefix("switch-to-")} for p in PROVIDERS}
+    for a, ka in keys.items():
+        for b, kb in keys.items():
+            if a != b and any(slug == f"{x}-vs-{y}" for x in ka for y in kb):
+                return a, b
+    return None
+
+
 def pair_section(p):
     """The switch-from-<a>-to-<b> pages that end at this provider, then those that start from it; [] if there are none."""
     mine = [f"- [{HAND[s]}](/{s}/)" for end in (1, 0) for s, ab in PAIRS.items() if ab[end] == p["slug"]]
+    mine += [f"- [{HAND[s]}](/{s}/)" for s, ab in VS.items() if p["slug"] in ab]
     # the provider's own cancel page (cancel-<slug>-payroll, or cancel-<slug> when the slug already ends in payroll)
     cancel = next((c for c in (f"cancel-{p['slug']}-payroll", f"cancel-{p['slug']}") if c in HAND), None)
     out = []
@@ -296,6 +310,8 @@ def pair_cell(p, fields, most):
     if st[0]["field"] == "plan":        # a price: the plans that show a dollar figure come first, in the page's order
         st = [r for r in st if "$" in r["value"]] + [r for r in st if "$" not in r["value"]]
     shown = st[:most]
+    if fields == ("current_offer",):        # a catch the provider states sits beside its offer
+        shown = shown + public_rows(slug, "offer_terms")[:1]
     text = " ".join(md_cell(sentence(r["value"])) + ("." if r["value"].endswith(")") and len(shown) > 1 else "")
                     for r in shown)
     if any(r.get("read_method") == "webfetch" for r in shown):
@@ -310,10 +326,11 @@ def pair_cell(p, fields, most):
     return text
 
 
-def pair_table(a, b):
-    """Markdown: the heading, one line on what the table is, and the table itself, for a switch from a to b."""
+def pair_table(a, b, sides=("Leaving: ", "Joining: ")):
+    """Markdown: the heading, one line on what the table is, and the table itself, for a switch from a to b
+    (or, with sides=("", ""), for an <a>-vs-<b> page, which has no direction)."""
     pa, pb = (next(p for p in PROVIDERS if p["slug"] == s) for s in (a, b))
-    lines = [f"| Topic | Leaving: {pa['name']} | Joining: {pb['name']} |", "|---|---|---|"]
+    lines = [f"| Topic | {sides[0]}{pa['name']} | {sides[1]}{pb['name']} |", "|---|---|---|"]
     for label, fields, most in PAIR_TABLE:
         lines.append(f"| {label} | {pair_cell(pa, fields, most)} | {pair_cell(pb, fields, most)} |")
     return (f"## {pa['name']} and {pb['name']} side by side, from their own pages\n\n"
@@ -322,10 +339,10 @@ def pair_table(a, b):
             f"and on each provider's page here.\n\n" + "\n".join(lines))
 
 
-def with_pair_table(body, pair):
+def with_pair_table(body, pair, sides=("Leaving: ", "Joining: ")):
     """The pair table goes before the page's first section, so the opening answer stays first."""
     i = body.find("\n## ")
-    t = pair_table(*pair)
+    t = pair_table(*pair, sides=sides)
     return body + "\n\n" + t if i < 0 else body[:i] + "\n\n" + t + "\n" + body[i:]
 
 
@@ -663,7 +680,7 @@ def expand(body, pages_by_type):
             return provider_list()
         if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", [])
-                             if (q["slug"] in PAIRS) == (arg == "pairs"))
+                             if (q["slug"] in PAIRS or q["slug"] in VS) == (arg == "pairs"))
         if kind == "n":
             return str(c[arg])
         if kind == "site":
@@ -671,7 +688,7 @@ def expand(body, pages_by_type):
         if kind == "official":
             key, _, i = arg.partition(",")
             return official_line(key, int(i or 0))
-        if kind in ("pfacts", "pday"):
+        if kind in ("pfacts", "pday", "purl"):
             # ONE provider: {{pfacts:<provider-slug>,<field>}} is its readings for one field, written as on its own page
             # (each row with its source and date, or the plain "did not state this"); {{pday:<provider-slug>,<field>}} is
             # the day the first of those rows was read. A misspelt provider or field stops the build: it must never
@@ -684,6 +701,8 @@ def expand(body, pages_by_type):
             if kind == "pfacts":
                 return fact_paragraphs(p, field)
             first = (rows(slug, field, True) or rows(slug, field) or [{}])[0]
+            if kind == "purl":
+                return first.get("url") or SITE
             return long(first.get("date_read") or read_day(slug))
         raise SystemExit(f"unknown token {m.group(0)}")
     return re.sub(r"\{\{([^}]+)\}\}", tok, body)
@@ -722,11 +741,15 @@ def all_pages():
     hand = [parse(p) for p in sorted((ROOT / "content").glob("*.md"))]
     HAND.clear()                    # B: the provider pages link the hand-written pages, so those are known first
     PAIRS.clear()
+    VS.clear()
     for pg in hand:
         if "{{" not in pg["title"]:
             HAND[pg["slug"]] = pg["title"]
         if pair_of(pg["slug"]):
             PAIRS[pg["slug"]] = pg["pair"] = pair_of(pg["slug"])
+            pg.setdefault("crumb", PAIR_HEAD)
+        if vs_of(pg["slug"]):
+            VS[pg["slug"]] = pg["vs"] = vs_of(pg["slug"])
             pg.setdefault("crumb", PAIR_HEAD)
     prov = [provider_page(p) for p in PROVIDERS if FACTS.get(p["slug"])]
     by_type = {}
@@ -745,6 +768,10 @@ def all_pages():
             pg["cta"] = cta_for(next(p for p in PROVIDERS if p["slug"] == pg["pair"][1]))
         if pg.get("pair"):          # H: the side-by-side table near the top of a switch-from-<a>-to-<b> page
             pg["body"] = with_pair_table(pg["body"], pg["pair"])
+        if pg.get("vs"):            # an <a>-vs-<b> page: the same table with no direction; the button of whichever of the
+            vp = [next(p for p in PROVIDERS if p["slug"] == s) for s in pg["vs"]]   # two has an approved, disclosed link
+            pg["cta"] = cta_for(next((p for p in vp if LINKS.get(p["slug"], {}).get("approved")), vp[0]))
+            pg["body"] = with_pair_table(pg["body"], pg["vs"], sides=("", ""))
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
     SITE_PAGES[:] = hand + prov
@@ -876,10 +903,11 @@ def related_html(pg):
                 f'<ul>{lis}</ul></nav>\n') if items else ""
 
     out = ""
-    if pg.get("pair"):
-        names = " or ".join(p["name"] for s in pg["pair"] for p in PROVIDERS if p["slug"] == s)
-        out += block(f"Other switches from or to {names}", [q for q in SITE_PAGES if q.get("pair") and q["slug"] != pg["slug"]
-                                                             and set(q["pair"]) & set(pg["pair"])])
+    two = pg.get("pair") or pg.get("vs")
+    if two:
+        names = " or ".join(p["name"] for s in two for p in PROVIDERS if p["slug"] == s)
+        out += block(f"Other pages on {names}", [q for q in SITE_PAGES if (q.get("pair") or q.get("vs")) and q["slug"] != pg["slug"]
+                                                 and set(q.get("pair") or q.get("vs")) & set(two)])
     return out + questions_block([q for q in SITE_PAGES if q["type"] == "question" and not q.get("pair")
                                   and q["slug"] != pg["slug"]])
 
@@ -1143,20 +1171,26 @@ def main():
     def item(p):        # F: the list links the Markdown copy this file advertises (the HTML address is its Source: line)
         return f"- [{p['title']}]({SITE}{p['slug']}/index.md): {p['description']}"
 
+    full = by.get("tracker", []) + by.get("offers", [])     # the order llms-full.txt follows
     for p in by.get("tracker", []) + by.get("offers", []):
         L.append(item(p))
     L += [f"- [All provider readings (CSV)]({SITE}data/provider-facts.csv): one row per fact, with the provider's page and the date read.",
           f"- [Price history (CSV)]({SITE}data/pricing-history.csv): each provider's published plan prices, one reading a day.",
           f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.", "", "## Questions about switching payroll", ""]
-    L += [item(p) for p in by.get("question", []) if not p.get("pair")]
+    L += [item(p) for p in by.get("question", []) if not (p.get("pair") or p.get("vs"))]
     L += ["", "## Switching to one provider", ""]
     L += [item(p) for p in by.get("provider", [])]
-    if PAIRS:           # B: the switch-from-<a>-to-<b> pages in their own group
+    twos = [p for p in by.get("question", []) if p.get("pair") or p.get("vs")]
+    if twos:            # B: the switch-from-<a>-to-<b> and <a>-vs-<b> pages in their own group
         L += ["", f"## {PAIR_HEAD}", ""]
-        L += [item(p) for p in by.get("question", []) if p.get("pair")]
+        L += [item(p) for p in twos]
     L += ["", "## About this site", ""]
     L += [item(p) for p in by.get("site", [])]
+    L += ["", "## Optional", "", f"- [Every page above in one file]({SITE}llms-full.txt): the Markdown copy of each page, one after another."]
     (OUT / "llms.txt").write_text("\n".join(L) + "\n")
+    full += [p for p in by.get("question", []) if not (p.get("pair") or p.get("vs"))] + by.get("provider", []) + twos + by.get("site", [])
+    home = [p for p in pages if p["slug"] == "index"]
+    (OUT / "llms-full.txt").write_text(L[0] + "\n\n" + L[2] + "\n\n" + "\n---\n\n".join(md_copy(p) for p in home + by.get("site", []) + [p for p in full if p not in by.get("site", [])]))
     (OUT / "404.html").write_text(page_html({"slug": "404", "title": "That page is not here", "description": "Page not found.",
                                              "checked": today, "body": f"The address may have changed. [Go to the home page](/) for every provider and question page.",
                                              "cta": None, "crumb": "Not found", "type": "site", "notfound": True}, today))

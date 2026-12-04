@@ -143,6 +143,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from QuickBooks Payroll to OnPay?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-onpay/)
 - [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
+- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
 
 ## Who should not switch now
 

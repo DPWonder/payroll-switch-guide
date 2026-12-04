@@ -154,6 +154,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from Gusto to Paychex?](https://payrollswitchguide.com/switch-from-gusto-to-paychex/)
 - [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
+- [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
 
 ## Who should not switch now
 

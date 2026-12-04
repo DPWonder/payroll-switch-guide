@@ -70,6 +70,14 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 
 ## Switching from one provider to another
 
+- [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/index.md): Rippling and ADP side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+- [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/index.md): Rippling and Deel side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+- [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/index.md): Rippling and Gusto side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+- [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/index.md): Rippling and Justworks side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+- [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/index.md): Rippling and OnPay side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+- [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/index.md): Rippling and Paychex side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+- [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/index.md): Rippling and Paylocity side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/index.md): Rippling and QuickBooks Payroll side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): What ADP's own pages say about leaving it, and what Gusto's own pages say about switching to it: notice, records, setup, timing and W-2s.
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/index.md): What ADP's own pages say about leaving it, and what Justworks's own pages say about switching to it: notice, records, setup, timing and W-2s.
 - [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/index.md): What ADP's own pages say about leaving it, and what OnPay's own pages say about switching to it: notice, records, setup, timing and W-2s.
@@ -112,3 +120,7 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 - [About Payroll Switch Guide](https://payrollswitchguide.com/about/index.md): A small independent site that reads what each payroll provider's own pages say about switching to it, and dates and links every fact.
 - [How this site earns, and what every link is](https://payrollswitchguide.com/disclosure/index.md): Payroll Switch Guide earns nothing today. If a provider's referral link is ever added, it is named beside the button with what the site earns.
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/index.md): Every provider fact on Payroll Switch Guide is read from that provider's own public page, dated and linked. Here is the method and its limits.
+
+## Optional
+
+- [Every page above in one file](https://payrollswitchguide.com/llms-full.txt): the Markdown copy of each page, one after another.
