@@ -1351,8 +1351,47 @@ def slim_pair(body, a, b):
     return re.sub(r' is under "Notice and fees [^"\n]+ states" above\.', " is in the table above.", body)
 
 
+def vs_opening(pa, pb):
+    """The opening of a vs page (afternoon review, 2026-12-05: search visitors landed on vs pages and left at once; the
+    opening said only that the site had read two pages). It now says, in each provider's own words, the first price
+    sentence its pages showed and the first switch time they stated, each dated and linked. Nothing is ranked or added up."""
+    def price(p):
+        for r in public_rows(p["slug"], "plan", True) + public_rows(p["slug"], "pricing_note", True):
+            for t in re.split(r"(?<=[.!?])\s", sentence(r["value"])):
+                if "$" in t:
+                    return r, t
+        r = first_row(p["slug"], "plan", "pricing_note")
+        return (r, re.split(r"(?<=[.!?])\s", sentence(r["value"]))[0]) if r else (None, "")
+    def timed(p):
+        for r in public_rows(p["slug"], "time_stated", True):
+            if r["value"].strip().lower().startswith(("no overall", "no fixed", "no payroll-only")):
+                continue                # the page gave no time (same rule as counts())
+            for t in re.split(r"(?<=[.!?])\s", sentence(r["value"])):
+                if re.search(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|few)\b", t, re.I) and not t.lower().startswith("no "):
+                    return r, t
+        return None, ""
+    (ra, xa), (rb, xb) = price(pa), price(pb)
+    if not (ra and rb):
+        return None
+    end = lambda t: t if t[-1:] in ".!?" else t + "."
+    what = lambda r: "pricing page" if "pric" in r["url"].lower() else "page"
+    out = (f"On {long(ra['date_read'])}, {pa['name']}'s own [{what(ra)}]({ra['url']}) said this about its price: {end(xa)} "
+           f"{pb['name']}'s own [{what(rb)}]({rb['url']}), read {long(rb['date_read'])}, said this: {end(xb)}")
+    for p in (pa, pb):
+        r, t = timed(p)
+        if r:
+            out += f" On timing, {p['name']}'s [own page]({r['url']}) said, on {long(r['date_read'])}: {end(t)}"
+    return out + (" The links in this paragraph are plain links, not referral links; a provider button on this page that is a "
+                  "referral link says so beside it. The table below puts every topic side by side, and this page stops there.")
+
+
 def slim_vs(body, a, b):
     pa, pb = (next(p for p in PROVIDERS if p["slug"] == s) for s in (a, b))
+    opening = vs_opening(pa, pb)
+    if opening:
+        head, sep, rest = body.lstrip("\n").partition("\n\n")
+        if head.startswith("On {{pday:"):
+            body = opening + sep + rest
     lines = []
     for p in (pa, pb):
         links = [f"[{HAND[s]}](/{s}/)" for s in (cost_slug(p["slug"]), cancel_page(p["slug"])) if s and s in HAND]
