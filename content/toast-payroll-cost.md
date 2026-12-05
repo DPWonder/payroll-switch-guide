@@ -13,7 +13,7 @@ This page states what Toast Payroll's own public pages show about its price, in 
 
 {{cost:toast-payroll,links}}
 
-## Toast Payroll's plans and prices, in its own terms
+## {{cost:toast-payroll,planheading}}
 
 {{cost:toast-payroll,plans}}
 

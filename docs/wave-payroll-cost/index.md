@@ -9,7 +9,7 @@ This page states what Wave Payroll's own public pages show about its price, in W
 
 What Wave Payroll's pages say about switching to it is on [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Wave Payroll's plans and prices, in its own terms
+## Wave Payroll's plans and prices, in its own terms: Limited-access payroll subscription
 
 **The page read.** Payroll page has a 'Payroll pricing' section with US and Canada prices; Wave's help centre has a pricing article for the full-access payroll subscription. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 

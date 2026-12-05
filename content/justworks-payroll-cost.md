@@ -13,7 +13,7 @@ This page states what Justworks's own public pages show about its price, in Just
 
 {{cost:justworks,links}}
 
-## Justworks's plans and prices, in its own terms
+## {{cost:justworks,planheading}}
 
 {{cost:justworks,plans}}
 

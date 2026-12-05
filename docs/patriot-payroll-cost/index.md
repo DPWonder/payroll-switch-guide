@@ -9,7 +9,7 @@ This page states what Patriot Software's own public pages show about its price, 
 
 What Patriot Software's pages say about switching to it is on [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Patriot Software's plans and prices, in its own terms
+## Patriot Software's plans and prices, in its own terms: Basic Payroll and Full Service Payroll
 
 **The page read.** Patriot's pricing page, with payroll and accounting plans on one page. It shows Basic Payroll at $17/month plus $4 per worker paid and Full Service Payroll at $37/month plus $5 per worker paid, before the current offer. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 5, 2026.
 

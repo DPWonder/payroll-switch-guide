@@ -9,7 +9,7 @@ This page states what ADP's own public pages show about its price, in ADP's own 
 
 What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## ADP's plans and prices, in its own terms
+## ADP's plans and prices, in its own terms: Essential Payroll, Enhanced Payroll, Complete Payroll & HR+ and HR Pro Payroll & HR
 
 **The page read.** Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales). Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 4, 2026.
 

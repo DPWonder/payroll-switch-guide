@@ -9,7 +9,7 @@ This page states what Paychex's own public pages show about its price, in Payche
 
 What Paychex's pages say about switching to it is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Paychex's plans and prices, in its own terms
+## Paychex's plans and prices, in its own terms: Basic, Foundations, Advanced and Complete
 
 **The page read.** Public page headed 'Packages for Every Business Size'. It shows one starting price and four named packages; every package button is 'Request Pricing' and leads to the sales contact form (/contact/sales). Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 5, 2026.
 

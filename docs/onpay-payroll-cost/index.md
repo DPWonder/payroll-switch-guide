@@ -9,7 +9,7 @@ This page states what OnPay's own public pages show about its price, in OnPay's 
 
 What OnPay's pages say about switching to it is on [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## OnPay's plans and prices, in its own terms
+## OnPay's plans and prices, in its own terms: Payroll Essentials
 
 **The page read.** Public pricing page with dollar figures and a cost calculator; no quote or sales call needed. Page title says pricing starts at $55 per month (base plan with one worker) and first month free. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026.
 

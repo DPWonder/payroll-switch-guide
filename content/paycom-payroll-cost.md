@@ -13,7 +13,7 @@ This page states what Paycom's own public pages show about its price, in Paycom'
 
 {{cost:paycom,links}}
 
-## Paycom's plans and prices, in its own terms
+## {{cost:paycom,planheading}}
 
 {{cost:paycom,plans}}
 

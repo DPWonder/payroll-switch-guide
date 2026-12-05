@@ -9,7 +9,7 @@ This page states what SurePayroll's own public pages show about its price, in Su
 
 What SurePayroll's pages say about switching to it is on [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## SurePayroll's plans and prices, in its own terms
+## SurePayroll's plans and prices, in its own terms: Full Service, Full Service payroll + SureHR and Household Payroll
 
 **The page read.** Public small-business pricing page with dollar figures; household pricing is on a separate page (/pricing-household, not read). Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
 

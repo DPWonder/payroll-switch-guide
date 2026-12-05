@@ -13,7 +13,7 @@ This page states what Rippling's own public pages show about its price, in Rippl
 
 {{cost:rippling,links}}
 
-## Rippling's plans and prices, in its own terms
+## {{cost:rippling,planheading}}
 
 {{cost:rippling,plans}}
 

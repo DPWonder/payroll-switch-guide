@@ -9,7 +9,7 @@ This page states what Paylocity's own public pages show about its price, in Payl
 
 What Paylocity's pages say about switching to it is on [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Paylocity's plans and prices, in its own terms
+## Paylocity's plans and prices, in its own terms: Express, Enrich and Elite
 
 **The page read.** No prices shown. Page lists product areas and has Get Pricing and Request Pricing buttons that open a demo/quote form. No dollar figure appears anywhere on the page. Source: [paylocity.com/pricing](https://www.paylocity.com/pricing/), read December 5, 2026.
 

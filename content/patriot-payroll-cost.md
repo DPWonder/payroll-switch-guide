@@ -13,7 +13,7 @@ This page states what Patriot Software's own public pages show about its price, 
 
 {{cost:patriot,links}}
 
-## Patriot Software's plans and prices, in its own terms
+## {{cost:patriot,planheading}}
 
 {{cost:patriot,plans}}
 

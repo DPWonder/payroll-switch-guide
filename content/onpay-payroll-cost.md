@@ -13,7 +13,7 @@ This page states what OnPay's own public pages show about its price, in OnPay's 
 
 {{cost:onpay,links}}
 
-## OnPay's plans and prices, in its own terms
+## {{cost:onpay,planheading}}
 
 {{cost:onpay,plans}}
 

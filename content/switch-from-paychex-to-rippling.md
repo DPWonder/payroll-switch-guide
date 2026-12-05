@@ -4,9 +4,11 @@ slug: switch-from-paychex-to-rippling
 type: question
 dated: reading
 checked: 2026-12-02
-description: What Paychex's own pages say about leaving it, and what Rippling's own pages say about switching to it: notice, records, setup, timing and W-2s.
+description: How payroll history moves from Paychex to Rippling, by Rippling's own pages, then Paychex's notice, records and who files after you leave, each dated.
 ---
-On {{pday:paychex,leaving_notice_or_fees}}, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:paychex,leaving_notice_or_fees}}
+On {{pday:rippling,history_migration}}, Rippling's own pages said this about moving payroll history over from another provider such as Paychex ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:rippling,history_migration}}
+
+Paychex's own pages said this about the notice for ending its services, read {{pday:paychex,leaving_notice_or_fees}}: {{pfacts:paychex,leaving_notice_or_fees}}
 
 This page puts two sets of statements side by side and stops there: what Paychex's own public pages say about leaving Paychex, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Paychex agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

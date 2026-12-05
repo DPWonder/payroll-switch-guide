@@ -13,7 +13,7 @@ This page states what Deel's own public pages show about its price, in Deel's ow
 
 {{cost:deel,links}}
 
-## Deel's plans and prices, in its own terms
+## {{cost:deel,planheading}}
 
 {{cost:deel,plans}}
 

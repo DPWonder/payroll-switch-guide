@@ -9,7 +9,7 @@ This page states what Remote's own public pages show about its price, in Remote'
 
 What Remote's pages say about switching to it is on [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Remote's plans and prices, in its own terms
+## Remote's plans and prices, in its own terms: Global Payroll, Employer of Record, Contractor Management, Contractor Management Plus and Contractor of Record
 
 **The page read.** Public pricing page with one 'Starting at' price per product. Every product's button is 'Book a demo'; no self-serve checkout shown. Source: [remote.com/pricing](https://remote.com/pricing), read December 5, 2026.
 

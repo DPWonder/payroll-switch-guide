@@ -13,7 +13,7 @@ This page states what Paylocity's own public pages show about its price, in Payl
 
 {{cost:paylocity,links}}
 
-## Paylocity's plans and prices, in its own terms
+## {{cost:paylocity,planheading}}
 
 {{cost:paylocity,plans}}
 

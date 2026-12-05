@@ -9,7 +9,7 @@ This page states what Paycor's own public pages show about its price, in Paycor'
 
 What Paycor's pages say about switching to it is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Paycor's plans and prices, in its own terms
+## Paycor's plans and prices, in its own terms: Basic, Essential, Cor and Complete +ASO
 
 **The page read.** Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page. Source: [paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/), read December 5, 2026.
 

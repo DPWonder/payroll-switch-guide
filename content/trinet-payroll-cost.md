@@ -13,7 +13,7 @@ This page states what TriNet's own public pages show about its price, in TriNet'
 
 {{cost:trinet,links}}
 
-## TriNet's plans and prices, in its own terms
+## {{cost:trinet,planheading}}
 
 {{cost:trinet,plans}}
 

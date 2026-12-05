@@ -13,7 +13,7 @@ This page states what Gusto's own public pages show about its price, in Gusto's 
 
 {{cost:gusto,links}}
 
-## Gusto's plans and prices, in its own terms
+## {{cost:gusto,planheading}}
 
 {{cost:gusto,plans}}
 

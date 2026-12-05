@@ -9,7 +9,7 @@ This page states what Deel's own public pages show about its price, in Deel's ow
 
 What Deel's pages say about switching to it is on [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Deel's plans and prices, in its own terms
+## Deel's plans and prices, in its own terms: Deel Payroll, Deel HR + Deel Payroll - US bundle, PEO Starter and Deel HR + PEO Starter bundles
 
 **The page read.** Public pricing page with tabs Hire, Manage, Pay, Equip and Bundle. It opens on the Hire tab, whose cards give 'Starting at' prices per worker, contractor or employee per month. No base monthly fee appears, and each card's button is 'Book a demo'. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 5, 2026.
 

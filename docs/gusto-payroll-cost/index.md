@@ -9,7 +9,7 @@ This page states what Gusto's own public pages show about its price, in Gusto's 
 
 What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Gusto's plans and prices, in its own terms
+## Gusto's plans and prices, in its own terms: Simple, Plus, Premium and Solo
 
 **The page read.** Public pricing page with three team plans (Simple, Plus, Premium) and a Solo plan on a 'Pay Myself' tab. All show dollar prices; a 'Contact us' link exists for help choosing but no plan is quote-only. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 5, 2026.
 

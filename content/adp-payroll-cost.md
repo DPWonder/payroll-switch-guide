@@ -13,7 +13,7 @@ This page states what ADP's own public pages show about its price, in ADP's own 
 
 {{cost:adp,links}}
 
-## ADP's plans and prices, in its own terms
+## {{cost:adp,planheading}}
 
 {{cost:adp,plans}}
 

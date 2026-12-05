@@ -9,7 +9,7 @@ This page states what Justworks's own public pages show about its price, in Just
 
 What Justworks's pages say about switching to it is on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Justworks's plans and prices, in its own terms
+## Justworks's plans and prices, in its own terms: Payroll, PEO Basic, PEO Plus and EOR
 
 **The page read.** Public pricing page with four plan cards (Payroll, PEO Basic, PEO Plus marked 'Popular', EOR), a feature comparison table, add-on prices and an FAQ. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 5, 2026.
 

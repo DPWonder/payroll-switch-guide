@@ -25,6 +25,8 @@ If moving mid-year you may also need to hand over payroll tax returns, copies of
 
 For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 5, 2026.
 
+A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 5, 2026.
+
 The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long Rippling says a switch takes
@@ -42,6 +44,8 @@ The same reading for every provider this site reads, on one page: [How long does
 Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
 
 Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
+
+Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
@@ -65,6 +69,8 @@ You can switch to Rippling at any time, including mid-year. Source: [rippling.co
 
 Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
 
+A 2021 Rippling switch guide says that when you switch in the middle of a quarter, you tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; you then enter the unpaid tax liabilities in Rippling, which collects them and files the next quarterly documents. It also says to cancel the old service on time so it does not file duplicate or incomplete tax documents. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 5, 2026.
+
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Rippling
@@ -86,6 +92,8 @@ Blog suggests at least one full parallel payroll (two is better), ideally about 
 A Sep 2026 blog, framed around UK and Irish tax rules, says migrations for smaller organisations typically run four to ten weeks from kickoff to cutover and that the implementation team does most of the data mapping while the customer validates. Source: [rippling.com/blog/switching-hr-software](https://www.rippling.com/blog/switching-hr-software), read December 5, 2026.
 
 A step-by-step guide, sample timelines by company size and a go-live checklist are offered, but only after an email form (not submitted). The page says it covers a 9-step framework and parallel payroll testing. Source: [rippling.com/resources/payroll-switch-guide-and-checklist](https://www.rippling.com/resources/payroll-switch-guide-and-checklist), read December 5, 2026.
+
+A 2021 Rippling guide for leaving Intuit Online Payroll gives two ways to bring this year's payroll history: give Rippling access (enter the old login during setup, or add setup@rippling.com as an admin), after which Rippling's team starts the import within four business days; or download the payroll detail reports for employees and for contractors and email them to the Rippling contact. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 5, 2026.
 
 ## What Rippling charges, as its pricing page showed on December 5, 2026
 
@@ -146,7 +154,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Rippling states for a switch. Its page said: Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off.
-- An employer that cannot yet get its records out of the old system. Rippling asks for: New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified.
+- An employer that cannot yet get its records out of the old system. Rippling asks for: New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census.
 - An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
@@ -159,11 +167,11 @@ Rippling's own page, read December 5, 2026, said: Small businesses can be live f
 
 ### What does Rippling need from my old payroll provider?
 
-Rippling's own page, read December 5, 2026, said: New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified.
+Rippling's own page, read December 5, 2026, said: New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census.
 
 ### Can I switch to Rippling in the middle of the year?
 
-Rippling's own page, read December 5, 2026, said: You can switch to Rippling at any time, including mid-year. Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier.
+Rippling's own page, read December 5, 2026, said: You can switch to Rippling at any time, including mid-year. Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. A 2021 Rippling switch guide says that when you switch in the middle of a quarter, you tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; you then enter the unpaid tax liabilities in Rippling, which collects them and files the next quarterly documents. It also says to cancel the old service on time so it does not file duplicate or incomplete tax documents.
 
 ## Sources
 
@@ -172,8 +180,10 @@ Rippling's own page, read December 5, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/implementation](https://www.rippling.com/implementation) (read December 5, 2026)
 - [Rippling: rippling.com/blog/how-to-sign-up-for-rippling-payroll](https://www.rippling.com/blog/how-to-sign-up-for-rippling-payroll) (read December 5, 2026)
 - [Rippling: rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide) (read December 5, 2026)
+- [Rippling: go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf) (read December 5, 2026)
 - [Rippling: rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses) (read December 5, 2026)
 - [Rippling: rippling.com/pricing](https://www.rippling.com/pricing) (read December 5, 2026)
+- [Rippling: go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf) (read December 5, 2026)
 - [Rippling: rippling.com/blog/switching-hr-software](https://www.rippling.com/blog/switching-hr-software) (read December 5, 2026)
 - [Rippling: help.rippling.com](https://help.rippling.com/) (read December 4, 2026)
 - [Rippling: rippling.com/resources/payroll-switch-guide-and-checklist](https://www.rippling.com/resources/payroll-switch-guide-and-checklist) (read December 5, 2026)

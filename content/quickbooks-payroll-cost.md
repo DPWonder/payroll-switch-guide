@@ -13,7 +13,7 @@ This page states what QuickBooks Payroll's own public pages show about its price
 
 {{cost:quickbooks-payroll,links}}
 
-## QuickBooks Payroll's plans and prices, in its own terms
+## {{cost:quickbooks-payroll,planheading}}
 
 {{cost:quickbooks-payroll,plans}}
 

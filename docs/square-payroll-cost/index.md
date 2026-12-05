@@ -9,7 +9,7 @@ This page states what Square Payroll's own public pages show about its price, in
 
 What Square Payroll's pages say about switching to it is on [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## Square Payroll's plans and prices, in its own terms
+## Square Payroll's plans and prices, in its own terms: Full-service payroll and Contractor-only payroll
 
 **The page read.** Public pricing page with two plans and prices shown; no 'contact sales' needed to see a price. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
 

@@ -13,7 +13,7 @@ This page states what Paychex's own public pages show about its price, in Payche
 
 {{cost:paychex,links}}
 
-## Paychex's plans and prices, in its own terms
+## {{cost:paychex,planheading}}
 
 {{cost:paychex,plans}}
 

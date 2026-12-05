@@ -9,7 +9,7 @@ This page states what QuickBooks Payroll's own public pages show about its price
 
 What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## QuickBooks Payroll's plans and prices, in its own terms
+## QuickBooks Payroll's plans and prices, in its own terms: Workforce Payroll, Workforce Premium and Workforce Elite
 
 **The page read.** Public pricing page titled "Payroll Services Pricing". Plans are branded QuickBooks Workforce. Self-serve checkout, sales phone 888-857-3710; no quote needed. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 

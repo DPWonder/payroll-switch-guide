@@ -13,7 +13,7 @@ This page states what SurePayroll's own public pages show about its price, in Su
 
 {{cost:surepayroll,links}}
 
-## SurePayroll's plans and prices, in its own terms
+## {{cost:surepayroll,planheading}}
 
 {{cost:surepayroll,plans}}
 

@@ -13,7 +13,7 @@ This page states what Paycor's own public pages show about its price, in Paycor'
 
 {{cost:paycor,links}}
 
-## Paycor's plans and prices, in its own terms
+## {{cost:paycor,planheading}}
 
 {{cost:paycor,plans}}
 

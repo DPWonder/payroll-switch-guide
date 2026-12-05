@@ -13,7 +13,7 @@ This page states what Wave Payroll's own public pages show about its price, in W
 
 {{cost:wave-payroll,links}}
 
-## Wave Payroll's plans and prices, in its own terms
+## {{cost:wave-payroll,planheading}}
 
 {{cost:wave-payroll,plans}}
 

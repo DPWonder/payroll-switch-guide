@@ -13,7 +13,7 @@ This page states what Square Payroll's own public pages show about its price, in
 
 {{cost:square-payroll,links}}
 
-## Square Payroll's plans and prices, in its own terms
+## {{cost:square-payroll,planheading}}
 
 {{cost:square-payroll,plans}}
 

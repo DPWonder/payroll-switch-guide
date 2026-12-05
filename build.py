@@ -683,6 +683,30 @@ def cost_plans(p):
     return "\n\n".join(out + ["\n".join(lines)])
 
 
+def plan_names(p):
+    """The plan names on the provider's own plan rows, in its order: the words before the first colon when they are a
+    short name with no figure in them (Gusto: Simple, Plus, Premium, Solo). An empty list when no row has a plain name."""
+    names = []
+    for r in public_rows(p["slug"], "plan"):
+        head = r["value"].split(":", 1)[0].strip() if ":" in r["value"] else ""
+        head = re.sub(r"\s*\(.*?\)\s*", " ", head)
+        head = re.sub(r"\s*,?\s*marked\b.*$", "", head).strip()
+        if (3 <= len(head) <= 40 and head[0].isupper() and not re.search(r"[$\d,]|\bpage\b|\badd-on\b|^No\b", head)
+                and head not in names):
+            names.append(head)
+    return names if len(names) <= 5 else []
+
+
+def cost_planheading(p):
+    """The heading over the plans table, carrying the plan names the provider's own page uses, since people (and the
+    assistants searching for them) type those names: "Gusto's plans and prices: Simple, Plus, Premium and Solo"."""
+    names = plan_names(p)
+    if not names:
+        return f"{p['name']}'s plans and prices, in its own terms"
+    joined = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+    return f"{p['name']}'s plans and prices, in its own terms: {joined}"
+
+
 def cost_offers(p):
     """Any limited-time price, any offer for new or switching customers and the terms the provider states for it."""
     slug = p["slug"]
@@ -757,7 +781,7 @@ def starts_list():
     return "\n".join(out)
 
 
-COST_PARTS = {"lead": cost_lead, "links": cost_links, "plans": cost_plans, "offers": cost_offers, "notes": cost_notes,
+COST_PARTS = {"lead": cost_lead, "links": cost_links, "plans": cost_plans, "planheading": cost_planheading, "offers": cost_offers, "notes": cost_notes,
               "setup": cost_setup, "per": cost_per, "sources": cost_sources}
 
 
