@@ -713,6 +713,25 @@ def cost_sources(p):
     return "\n".join(f"- [{p['name']}: {short_url(u)}]({u}) (read {long(d)})" for u, d in seen.items())
 
 
+def starts_list():
+    """{{list:starts}}: for every provider whose plan readings show a dollar figure, alphabetical (a list, not a
+    ranking), its first such line from the sentence with the figure on, with its source and date, linked to its cost
+    page. Providers that showed no dollar price are named after, so the list never reads as complete without them."""
+    out, none = [], []
+    for p in sorted(PROVIDERS, key=lambda x: x["name"].lower()):
+        r = next((x for x in public_rows(p["slug"], "plan") if "$" in x["value"]), None)
+        if not r:
+            none.append(p["name"])
+            continue
+        parts = re.split(r"(?<=[.!?])\s+(?=[A-Z'\"])", r["value"])
+        i = next((k for k, x in enumerate(parts) if "$" in x), 0)
+        name = f"[{p['name']}](/{cost_slug(p['slug'])}/)" if cost_slug(p["slug"]) in HAND else p["name"]
+        out.append(f"- **{name}:** {said({**r, 'value': ' '.join(parts[i:])})} Source: {src(r)}, read {long(r['date_read'])}.")
+    if none:
+        out.append(f"- **No dollar price on the pages this site could read:** {', '.join(none)}.")
+    return "\n".join(out)
+
+
 COST_PARTS = {"lead": cost_lead, "links": cost_links, "plans": cost_plans, "offers": cost_offers, "notes": cost_notes,
               "setup": cost_setup, "per": cost_per, "sources": cost_sources}
 
@@ -894,6 +913,8 @@ def expand(body, pages_by_type):
                              if (q["slug"] in PAIRS or q["slug"] in VS) == (arg == "pairs") and q["slug"] not in COSTS)
         if kind == "list" and arg == "costs":                     # J: the <provider>-payroll-cost pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in COSTS)
+        if kind == "list" and arg == "starts":                    # K: each priced provider's first dollar line, A to Z
+            return starts_list()
         if kind == "cost":
             # ONE provider's price page: {{cost:<provider-slug>,<part>}}, parts in COST_PARTS. A misspelt provider or
             # part stops the build, for the same reason as {{pfacts}} below.

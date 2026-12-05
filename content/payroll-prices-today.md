@@ -3,12 +3,18 @@ title: What do payroll providers charge per month today?
 slug: payroll-prices-today
 type: tracker
 dated: reading
-checked: 2026-12-02
+checked: 2026-12-04
 description: Each payroll provider's published plan prices, read from its own pricing page every day, with the date, a link, and every earlier reading kept.
 ---
 On {{n:day}}, {{n:priced}} of the {{n:n}} payroll providers this site reads showed a dollar price on their own public pages and {{n:unpriced}} showed none. In the December 3, 2026 readings, Gusto's Simple plan showed $49 a month plus $7 per person, and Paychex showed plans starting at $65 a month plus $8 per employee; ADP and Paylocity showed no price ([every reading, with the provider's page linked]({{site}}data/pricing-history.csv)).
 
 The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
+
+## How much does a payroll service cost for a small business?
+
+On {{n:day}}, {{n:priced}} of the {{n:n}} payroll providers this site reads published a dollar price and {{n:unpriced}} did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
+
+{{list:starts}}
 
 ## Published plans and prices
 
