@@ -1390,6 +1390,15 @@ def first_say(slug, *fields):
     return re.split(r"(?<=[.!?])\s", sentence(r["value"]))[0] if r else ""
 
 
+def price_say(slug):
+    """The first sentence of a provider's price readings that shows a dollar figure; else its first sentence."""
+    for r in public_rows(slug, "plan", True) + public_rows(slug, "pricing_note", True):
+        for t in re.split(r"(?<=[.!?])\s", sentence(r["value"])):
+            if "$" in t:
+                return t
+    return first_say(slug, "plan", "pricing_note")
+
+
 def own_description(pg):
     name = lambda s: next(p["name"] for p in PROVIDERS if p["slug"] == s)
     day = lambda s: long(read_day(s))
@@ -1405,7 +1414,7 @@ def own_description(pg):
         return None
     if pg.get("vs"):
         a, b = pg["vs"]
-        x, y = first_say(a, "plan", "pricing_note"), first_say(b, "plan", "pricing_note")
+        x, y = price_say(a), price_say(b)
         return clip(f"{name(a)}: {clip(x, 64)} {name(b)}: {clip(y, 64)}", 160) if x and y else None
     if pg["slug"].startswith("cancel-"):
         s = next((p["slug"] for p in PROVIDERS if pg["slug"] in (f"cancel-{p['slug']}-payroll", f"cancel-{p['slug']}")), None)
