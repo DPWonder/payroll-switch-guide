@@ -25,7 +25,7 @@ The first four rows are what QuickBooks Payroll's own pages say about leaving it
 | How long OnPay says a switch takes | OnPay | Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. ([onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 5, 2026) 2 more readings on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). |
 | Who does the setup at OnPay, and what it costs | OnPay | OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. ([onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026) |
 | This year's pay history at OnPay | OnPay | OnPay's payroll team migrates all prior wages and employee data for free. The pricing table lists free migration of prior wage and employee data as included in the base plan. ([onpay.com/payroll/software/switch-payroll-companies](https://onpay.com/payroll/software/switch-payroll-companies/), read December 5, 2026) 1 more reading on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). |
-| W-2s and tax forms after a switch to OnPay | OnPay | OnPay uses the year-to-date wage reports to calculate withholdings, stay within wage bases and process year-end forms and filings. Year-end filings, W-2s and 1099s are included in the base plan. ([help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 4, 2026) 2 more readings on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). |
+| W-2s and tax forms after a switch to OnPay | OnPay | OnPay uses the year-to-date wage reports to calculate withholdings, stay within wage bases and process year-end forms and filings. Year-end filings, W-2s and 1099s are included in the base plan. ([help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 5, 2026) 2 more readings on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). |
 
 - Everything QuickBooks Payroll's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 - Every step OnPay's own pages describe, and everything they say OnPay needs: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/)
@@ -68,9 +68,9 @@ What OnPay's own pages said about timing:
 
 Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 5, 2026.
 
-During setup OnPay recommends choosing a first check date at least one week away, to give its team time to set the account up. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 4, 2026.
+During setup OnPay recommends choosing a first check date at least one week away, to give its team time to set the account up. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 5, 2026.
 
-Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given. Source: [help.onpay.com/hc/en-us/articles/360048243172-Getting-the...](https://help.onpay.com/hc/en-us/articles/360048243172-Getting-the-most-out-of-OnPay-right-away), read December 4, 2026.
+Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given. Source: [help.onpay.com/hc/en-us/articles/360048243172-Getting-the...](https://help.onpay.com/hc/en-us/articles/360048243172-Getting-the-most-out-of-OnPay-right-away), read December 5, 2026.
 
 ### Who files the W-2s and tax forms after a switch from QuickBooks Payroll to OnPay?
 
@@ -82,11 +82,11 @@ If your payroll service has you pay or file your own taxes: before cancelling, p
 
 What OnPay's own pages said about W-2s and tax forms after a switch to it:
 
-OnPay uses the year-to-date wage reports to calculate withholdings, stay within wage bases and process year-end forms and filings. Year-end filings, W-2s and 1099s are included in the base plan. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 4, 2026.
+OnPay uses the year-to-date wage reports to calculate withholdings, stay within wage bases and process year-end forms and filings. Year-end filings, W-2s and 1099s are included in the base plan. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 5, 2026.
 
 Guide says filings from earlier in the year should be handled by the provider used at that time and tells readers to confirm it. It also says the new provider has no access to W-2s, W-4s or 1099s processed by the former provider, so collect them. Source: [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 5, 2026.
 
-Self-printing W-2s and 1099s is free; OnPay mailing them costs $10 per form. For 2026 forms the article lists delivery options under a January 12, 2027 deadline and says workers must have their forms by February 1, 2027. Source: [help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 4, 2026.
+Self-printing W-2s and 1099s is free; OnPay mailing them costs $10 per form. For 2026 forms the article lists delivery options under a January 12, 2027 deadline and says workers must have their forms by February 1, 2027. Source: [help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 5, 2026.
 
 ## Sources
 

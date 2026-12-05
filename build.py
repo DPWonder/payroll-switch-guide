@@ -905,7 +905,11 @@ def provider_list():
 def counts():
     priced = [p for p in PROVIDERS if any("$" in r["value"] for r in rows(p["slug"], "plan", True))]
     cut = [p for p in PROVIDERS if rows(p["slug"], "jan1_cutoff", True)]
-    timed = [p for p in PROVIDERS if rows(p["slug"], "time_stated", True)]
+    # a provider counts only when its first time_stated reading gives a time (rows that open "No overall time",
+    # "No fixed duration" or "No payroll-only setup time" say the page gave none)
+    no_time = ("no overall", "no fixed", "no payroll-only")
+    timed = [p for p in PROVIDERS if (lambda rs: bool(rs) and not silent(rs[0]["value"])
+                                      and not rs[0]["value"].strip().lower().startswith(no_time))(rows(p["slug"], "time_stated"))]
     offers = [p for p in PROVIDERS if rows(p["slug"], "current_offer", True)]
     mid = [p for p in PROVIDERS if rows(p["slug"], "mid_year_mid_quarter", True)]
     w2 = [p for p in PROVIDERS if rows(p["slug"], "w2_and_tax_forms", True)]

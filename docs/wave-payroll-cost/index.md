@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/wave-payroll-cost/
 Checked: 2026-12-05
 
-On December 5, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 4, 2026.)
+On December 5, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 5, 2026.)
 
 This page states what Wave Payroll's own public pages show about its price, in Wave Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Wave Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -16,7 +16,7 @@ What Wave Payroll's pages say about switching to it is on [How do I switch to Wa
 | Plan and price, as Wave Payroll's page showed it | Read | Source |
 |---|---|---|
 | US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). | December 5, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
-| Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 4, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
+| Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 5, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
 
 A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -36,7 +36,7 @@ These lines are outside the plan prices above. Each is what a page of Wave Payro
 
 Prices apply to new payroll customers who signed up after April 2, 2025. Since then the US price is the same in all states, as tax service now covers all 50 states. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 
-Billed on the first day of each month: the current month's base fee plus the previous month's employee and contractor fees. The first bill has only the base fee; activating in the last 10 days of a month gives a pro-rated first base fee. Sales tax is charged where required. An active employee counts even if not paid that period. Source: [support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing), read December 4, 2026.
+Billed on the first day of each month: the current month's base fee plus the previous month's employee and contractor fees. The first bill has only the base fee; activating in the last 10 days of a month gives a pro-rated first base fee. Sales tax is charged where required. An active employee counts even if not paid that period. Source: [support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing), read December 5, 2026.
 
 ## Setup and implementation: who does it, and what Wave Payroll says it costs
 
@@ -73,8 +73,8 @@ What Wave Payroll's own pages showed on the day they were read. An offer can end
 Every line from Wave Payroll above links the page of Wave Payroll's it was read from. The pages read:
 
 - [Wave Payroll: waveapps.com/payroll](https://www.waveapps.com/payroll) (read December 5, 2026)
-- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 4, 2026)
-- [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 4, 2026)
+- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 5, 2026)
+- [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 5, 2026)
 - [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 5, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)

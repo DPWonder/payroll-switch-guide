@@ -3,16 +3,17 @@ title: Do I need a parallel payroll run when I switch payroll providers?
 seo_title: Do I need a parallel payroll run when I switch providers?
 slug: do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers
 type: question
-checked: 2026-12-02
+checked: 2026-12-05
+dated: reading
 description: What payroll providers' own pages say about a test, practice or parallel payroll before the first live one, and about paying through two systems at once.
 ---
-On December 2, 2026, no IRS page this site has read required or mentioned a test or parallel payroll. Of the 13 payroll providers this site read that day, 7 mentioned a test, practice or parallel payroll before the first live one on their own public pages, and the pages read for the other 6 did not mention one ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, this site's readings of {{n:n}} payroll providers' own public pages showed 9 mentioning a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 9 did not mention one, and no IRS page this site has read required or mentioned one ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What each provider's own pages said
 
-On December 2, 2026:
+The first seven were first read on December 2, 2026; the date of each provider's current reading is in the data file linked above.
 
 - [Gusto](/switch-to-gusto/): its [guide to switching payroll providers](https://gusto.com/resources/guides/switch-payroll-providers) listed running a test or parallel payroll as one of its 8 steps, after verifying the migrated data and before notifying employees. Its [guide to switching from ADP](https://gusto.com/resources/guides/switch-payroll-providers/adp) warned not to run the same live payroll through both providers: a parallel run should compare draft calculations only.
 - [Patriot Software](/switch-to-patriot-software/): its [getting started article](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll) put a test payroll at the end of its setup wizard order and recommended a test (mock) payroll before the first real one. Its [blog guide](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/) listed running a practice payroll and avoiding running payroll in both systems, and its typical timeline gave the payroll test 1-3 business days.
@@ -22,11 +23,14 @@ On December 2, 2026:
 - [Paylocity](/switch-to-paylocity/): its [Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/) listed test payroll runs and dual maintenance of the old system as parts of a managed setup service. The price was not stated.
 - [Deel](/switch-to-deel/): a [Deel blog post](https://www.deel.com/blog/switching-payroll-companies/) listed a parallel run among Deel's own steps, after a data audit and before go-live. Its [Parallel Payroll help article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll) is written for its Global Payroll implementation and was not said to apply to US self-serve; it asks for a gross-to-net report and payslips from the current payroll system.
 
-Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll. That does not mean they do not offer one; ask the provider.
+- [Paycor](/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read {{pday:paycor,steps}}).
+- [Paycom](/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read {{pday:paycom,steps}}).
+
+Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll. That does not mean they do not offer one; ask the provider.
 
 ## Running live payroll in two systems at once
 
-Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading, from December 2, 2026: [Square Payroll](/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
+Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading (read {{pday:square-payroll,mid_year_mid_quarter}}): [Square Payroll](/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
 
 The IRS readings this site holds do not mention a test or parallel payroll. Two of them are about reporting the same wages only once:
 
@@ -48,11 +52,11 @@ A parallel run compares the new system's figures with the old provider's figures
 
 ### What is a parallel payroll run?
 
-Remote's implementation article, read on December 2, 2026, describes it as processing the month before go-live alongside the current provider and comparing the results, with no payments made. Gusto's guides say a parallel run should compare draft calculations only.
+Remote's implementation article describes it as processing the month before go-live alongside the current provider and comparing the results, with no payments made. Gusto's guides say a parallel run should compare draft calculations only.
 
 ### Which payroll providers mention a test payroll before the first live one?
 
-On December 2, 2026, the pages read for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity and Deel mentioned a test, practice or parallel payroll. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks and Square Payroll did not.
+On {{n:day}}, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll and Toast Payroll did not mention one.
 
 ### Can I run live payroll with both providers at the same time as a test?
 
@@ -65,6 +69,8 @@ Gusto's guides warn not to run the same live payroll through both providers, and
 - [SurePayroll: how to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
 - [Remote: what the implementation process looks like for payroll](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote)
 - [Rippling: blog post on switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide)
+- [Paycor: switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/)
+- [Paycom: payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/)
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
 - [Every provider reading, with the page it came from (CSV)]({{site}}data/provider-facts.csv)

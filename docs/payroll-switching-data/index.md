@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-switching-data/
 Checked: 2026-12-05
 
-On December 5, 2026, 18 of the 18 payroll providers this site reads stated a switch or setup time on their own public pages, 13 showed an offer for new or switching customers and 12 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
+On December 5, 2026, 13 of the 18 payroll providers this site reads stated a switch or setup time on their own public pages, 13 showed an offer for new or switching customers and 12 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
 Yes: the readings behind this site are free to download as plain CSV files that open in any spreadsheet. Every row carries the provider's own words in short, the date the page was read and the address of that page, so each figure can be checked at its source. The files are rewritten whenever the pages are read again. They are information, not tax, legal or payroll advice, and they are not a ranking: a provider's own statement is not a measurement, and plans differ in what they include.
 

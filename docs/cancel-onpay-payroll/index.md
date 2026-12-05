@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/cancel-onpay-payroll/
 Checked: 2026-12-05
 
-On December 4, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
+On December 5, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 5, 2026.
 
 Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
@@ -13,7 +13,7 @@ What OnPay's pages say about switching to it, with its prices, is on [How do I s
 
 ## How OnPay says to cancel
 
-In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
+In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 5, 2026.
 
 Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
@@ -21,13 +21,13 @@ Terms of Service (updated December 3, 2026): the customer may cancel the account
 
 Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 5, 2026.
 
 The notice and any fee that apply to a business are the ones in its own OnPay agreement.
 
 ## Your records and your employees' access after you cancel OnPay
 
-After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
+After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 5, 2026.
 
 Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
@@ -35,7 +35,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 ## Who files the quarter's returns and the year's W-2s after you leave OnPay
 
-You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
+You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 5, 2026.
 
 Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
@@ -80,19 +80,19 @@ What OnPay's own pages said about notice and fees:
 
 Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 5, 2026.
 
 ### Can I still get W-2s after cancelling OnPay?
 
 What OnPay's own pages said about records and forms after a customer cancels:
 
-After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
+After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 5, 2026.
 
 Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
 What OnPay's own pages said about who files after a customer leaves:
 
-You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
+You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 5, 2026.
 
 Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
@@ -102,7 +102,7 @@ OnPay's pages put notice and fees together, so the readings are the same ones:
 
 Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
 
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 5, 2026.
 
 The notice that binds a business is the one in its own OnPay agreement, which this site has not read.
 

@@ -6,7 +6,7 @@ dated: reading
 checked: 2026-12-02
 description: What each payroll provider's own pages say about who does the setup when you switch and what it costs, side by side, with links.
 ---
-On December 2, 2026, 7 of the 13 payroll providers this site read that day said on their own public pages that setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll and Remote. The other 6 stated no setup fee amount; Paylocity's offer terms named setup fees without one ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, this site's readings of {{n:n}} payroll providers' own public pages showed 8 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote and Wave Payroll. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
 
@@ -43,7 +43,7 @@ A free setup does not move any duty to the provider. The IRS pages say:
 
 ### Is there a fee to switch payroll providers?
 
-It depends on the provider. On {{n:day}}, several of the {{n:n}} providers read said on their own pages that setup or onboarding is free, and others stated no figure. Each one's wording is on this page with a link to its source.
+It depends on the provider. On {{n:day}}, 8 of the {{n:n}} providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
 
 ### Do payroll providers charge to move my payroll history over?
 

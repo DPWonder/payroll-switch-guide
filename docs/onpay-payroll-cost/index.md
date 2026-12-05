@@ -35,7 +35,7 @@ A published price can change. Each day's reading is kept in the [price history (
 
 **Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 5, 2026.
 
-Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 4, 2026.
+Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 5, 2026.
 
 The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -43,9 +43,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 These lines are outside the plan prices above. Each is what a page of OnPay's said on the day shown.
 
-Per-worker fee is charged once a month for each employee or contractor included in at least one pay run in the billing period, even at $0 pay. Unlimited pay runs, multi-state payroll, tax filings and year-end W-2s/1099s are included. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
+Per-worker fee is charged once a month for each employee or contractor included in at least one pay run in the billing period, even at $0 pay. Unlimited pay runs, multi-state payroll, tax filings and year-end W-2s/1099s are included. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 5, 2026.
 
-Sales tax may be added to the subscription in many states. Mailing year-end forms costs $10 per form (self-print is free). Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 4, 2026.
+Sales tax may be added to the subscription in many states. Mailing year-end forms costs $10 per form (self-print is free). Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 5, 2026.
 
 Inconsistency on the page: in the plan-quiz section the same two bundles show struck-through regular prices of $149 base + $8 and $164 base + $12, not the $139 and $154 shown in the bundles section (add-on prices sum to $139 and $154). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026.
 
@@ -93,15 +93,15 @@ What OnPay's own pages showed on the day they were read. An offer can end or cha
 
 **Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 5, 2026.
 
-Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 4, 2026.
+Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 5, 2026.
 
 ## Sources
 
 Every line from OnPay above links the page of OnPay's it was read from. The pages read:
 
 - [OnPay: onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) (read December 5, 2026)
-- [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 4, 2026)
-- [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 4, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 5, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 5, 2026)
 - [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 5, 2026)
 - [OnPay: onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/) (read December 5, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)

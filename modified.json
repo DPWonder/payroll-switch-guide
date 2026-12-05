@@ -88,12 +88,12 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers": {
-  "hash": "2bd85396c2fd6165ec5f7fbf2cc3c2f3",
-  "modified": "2026-12-03T09:55:24-08:00"
+  "hash": "28ccab2d8f5f9cc66a70f113437537a2",
+  "modified": "2026-12-05T07:59:21-08:00"
  },
  "do-payroll-providers-charge-a-setup-fee-to-switch": {
-  "hash": "ec0a7013dbb07f7ed0d3339c43c8c7c5",
-  "modified": "2026-12-04T13:08:46-08:00"
+  "hash": "3d1734551c56dffcd667343c6d9c4b4e",
+  "modified": "2026-12-05T07:59:21-08:00"
  },
  "do-wage-bases-restart-when-i-join-or-leave-a-peo": {
   "hash": "5ae9c29598f94d79875d7a050ef88cdb",
@@ -144,8 +144,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "6422b633bfcc8923989976dbb9714f48",
-  "modified": "2026-12-05T06:50:32-08:00"
+  "hash": "4e23b275e93e42a44b0333de2107b7ab",
+  "modified": "2026-12-05T07:59:21-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "f22fd1386addbddc04cfe0436391a5b0",
@@ -192,16 +192,16 @@
   "modified": "2026-12-05T04:22:53-08:00"
  },
  "payroll-prices-today": {
-  "hash": "953882f4ed1aa6ac3ca5afadd6deada0",
-  "modified": "2026-12-05T04:22:53-08:00"
+  "hash": "6a0e768062777ffa1e0f69d280434930",
+  "modified": "2026-12-05T07:59:21-08:00"
  },
  "payroll-provider-switching-checklist": {
   "hash": "9c6b1341b782cd7035ca46054b15c43b",
   "modified": "2026-12-04T13:08:46-08:00"
  },
  "payroll-switching-data": {
-  "hash": "f86d6ae01416a5e3066dba966a688bad",
-  "modified": "2026-12-05T06:50:32-08:00"
+  "hash": "d3019f2a60bf8312c3901c68147781ee",
+  "modified": "2026-12-05T07:59:21-08:00"
  },
  "quickbooks-payroll-cost": {
   "hash": "6856f18ac674232480f2c6fd0b8cf2e4",
