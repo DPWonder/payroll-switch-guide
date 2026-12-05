@@ -22,19 +22,13 @@ Yes: the readings behind this site are free to download as plain CSV files that 
 
 The facts may be reused freely with credit to {{site}} (Creative Commons Attribution 4.0). Where a provider's page is silent, the files say so rather than leave the row out.
 
-## What the short file holds today
+## Where the same readings are shown as pages
 
-### Switch or setup time, in each provider's words
+The files above are the whole record. The same readings, laid out to be read, are on these pages:
 
-{{facts:time_stated}}
-
-### Offers for new or switching customers
-
-{{table:offers}}
-
-### Plan prices
-
-Every plan price in the file, as a table, is on [What do payroll providers charge per month today?](/payroll-prices-today/)
+- Switch or setup time, in each provider's words: [How long does it take to switch payroll providers?](/how-long-does-it-take-to-switch-payroll-providers/)
+- Offers for new or switching customers, with their terms and end dates: [Which payroll providers have an offer for new or switching customers?](/offers/)
+- Every plan price in the file, as a table: [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## Who should not switch now
 

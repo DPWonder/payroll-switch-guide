@@ -939,6 +939,7 @@ def expand(body, pages_by_type):
         if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", [])
                              if (q["slug"] in PAIRS or q["slug"] in VS) == (arg == "pairs") and q["slug"] not in COSTS
+                             and not is_noindex(q)       # the home page does not send a first crawl into noindex pages
                              and (arg == "pairs" or q["slug"] not in BASICS))
         if kind == "list" and arg == "basics":                    # L: the payroll-basics pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in BASICS)
@@ -1404,11 +1405,14 @@ def own_description(pg):
     day = lambda s: long(read_day(s))
     if pg.get("cost"):
         s = pg["cost"]
-        say = first_say(s, "plan", "pricing_note")
+        say = price_say(s)
         return clip(f"{name(s)} pricing on {long(first_row(s, 'plan', 'pricing_note')['date_read'])}: {say}", 160) if say else None
     if pg.get("pair"):
         a, b = pg["pair"]
-        x, y = first_say(a, "leaving_notice_or_fees", "leaving_how_to_cancel"), first_say(b, "time_stated", "steps")
+        x = first_say(a, "leaving_notice_or_fees", "leaving_how_to_cancel")
+        timed = [t for r in public_rows(b, "time_stated", True) for t in re.split(r"(?<=[.!?])\s", sentence(r["value"]))
+                 if re.search(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|few)\b", t, re.I) and not t.lower().startswith("no ")]
+        y = timed[0] if timed else first_say(b, "steps", "time_stated")
         if x and y:
             return clip(f"Leaving {name(a)}: {clip(x, 62)} Joining {name(b)}: {clip(y, 62)}", 160)
         return None
