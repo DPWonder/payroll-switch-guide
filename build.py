@@ -297,8 +297,11 @@ def pair_section(p):
     cancel = next((c for c in (f"cancel-{p['slug']}-payroll", f"cancel-{p['slug']}") if c in HAND), None)
     out = []
     if cancel:
-        out += [f"## Cancelling {p['name']}",
-                f"What {p['name']}'s own pages say about cancelling, notice, fees and records afterwards is on [{HAND[cancel]}](/{cancel}/)"]
+        out += [f"## Cancelling {p['name']}"]
+        r = (rows(p["slug"], "leaving_notice_or_fees", True) or rows(p["slug"], "leaving_how_to_cancel", True) or [None])[0]
+        if r:
+            out += [f"{sentence(r['value'])} Source: {src(r)}, read {long(r['date_read'])}."]
+        out += [f"Everything {p['name']}'s own pages say about cancelling, notice, fees, records afterwards and who files is on [{HAND[cancel]}](/{cancel}/)"]
     if mine:
         out += [f"## Switching between {p['name']} and one other provider",
                 "Each of these pages puts what one provider's own pages say about leaving it beside what the other's own "
@@ -349,7 +352,9 @@ def pair_cell(p, fields, most):
     text += " (" + "; ".join(f"[{short_url(u)}]({u}), read {long(d)}" for u, d in where.items() if u.startswith("http")) + ")"
     if len(st) > most:
         k = len(st) - most
-        text += f" {k} more reading{'s' if k != 1 else ''} on [this site's {n} page](/{p['page']}/)."
+        c = cancel_page(slug) if fields[0].startswith("leaving_") else None
+        text += (f" {k} more reading{'s' if k != 1 else ''} on [this site's page about cancelling {n}](/{c}/)." if c else
+                 f" {k} more reading{'s' if k != 1 else ''} on [this site's {n} page](/{p['page']}/).")
     return text
 
 
@@ -362,7 +367,7 @@ def pair_table(a, b, sides=("Leaving: ", "Joining: ")):
         lines.append(f"| {label} | {pair_cell(pa, fields, most)} | {pair_cell(pb, fields, most)} |")
     return (f"## {pa['name']} and {pb['name']} side by side, from their own pages\n\n"
             f"Each cell is what that provider's own public page said, with the page linked and the day it was read. "
-            f"The table puts the readings next to each other and does not rank them; every reading is in the sections below "
+            f"The table puts the readings next to each other and does not rank them; the full readings are further down this page "
             f"and on each provider's page here.\n\n" + "\n".join(lines))
 
 
@@ -406,26 +411,30 @@ def provider_page(p):
     # price
     b.append(f"## What {n} charges, as its pricing page showed on {day}")
     plans = rows(slug, "plan", True)
-    if plans:
+    own_cost = cost_slug(slug) in HAND          # P: its price has a page of its own, so this page shows one line and links it
+    if plans and own_cost:
+        first = next((r for r in plans if "$" in r["value"]), plans[0])
+        b.append(f"{sentence(first['value'])} Source: {src(first)}, read {long(first['date_read'])}.")
+    elif plans:
         b.append("\n".join(f"- {sentence(r['value'])}" for r in plans))
         b.append(f"Source: {src(plans[0])}, read {day}.")
     else:
         b.append(fact_paragraphs(p, "plan"))
     for f in ("limited_time_price", "pricing_note"):
-        if rows(slug, f, True):
+        if rows(slug, f, True) and not (plans and own_cost):
             b.append(fact_paragraphs(p, f))
     b.append("Prices for every provider this site reads, with each day's reading, are on "
              "[What do payroll providers charge per month today?](/payroll-prices-today/)")
     if cost_slug(slug) in HAND:             # J: this provider's price on its own page
-        b.append(f"{n}'s price on a page of its own, with its offers and the fees its pages state outside the plan price, "
-                 f"is on [{HAND[cost_slug(slug)]}](/{cost_slug(slug)}/)")
+        b.append(f"Every plan and price line {n}'s pages showed, with its offers and the fees its pages state outside the "
+                 f"plan price, is on [{HAND[cost_slug(slug)]}](/{cost_slug(slug)}/)")
     b.append(f"## Any offer {n} states for new or switching customers")
     b.append(fact_paragraphs(p, "current_offer"))
     if rows(slug, "offer_terms", True):
         b.append(fact_paragraphs(p, "offer_terms"))
     if see_also("current_offer"):           # B
         b.append(see_also("current_offer"))
-    if leaving:
+    if leaving and not cancel_page(slug):       # P: a provider with a cancel page shows one line and links it (pair_section)
         b.append(f"## If you later leave {n}: what its own pages say")
         heads = {"leaving_how_to_cancel": "How to cancel", "leaving_notice_or_fees": "Notice and fees",
                  "leaving_record_access_after": "Your records afterwards", "leaving_who_files_after": "Who files after you leave"}
@@ -1048,9 +1057,20 @@ def all_pages():
         if pair_of(pg["slug"]):
             PAIRS[pg["slug"]] = pg["pair"] = pair_of(pg["slug"])
             pg.setdefault("crumb", PAIR_HEAD)
+            pa, pb = pg["pair"]
+            own = pair_only_md(pa, pb)
+            if own and "\n## Leaving " in pg["body"]:
+                pg["body"] = pg["body"].replace("\n## Leaving ", "\n" + own + "## Leaving ", 1)
+            if not own and not (LINKS.get(pb, {}).get("approved") and pa in PARTNER_PAIR_FROM):
+                pg["noindex"] = "true"
         if vs_of(pg["slug"]):
             VS[pg["slug"]] = pg["vs"] = vs_of(pg["slug"])
             pg.setdefault("crumb", PAIR_HEAD)
+    for pg in hand:                 # P: once every hand-written page is known (the slim pages link them by title)
+        if pg.get("pair"):
+            pg["body"] = slim_pair(pg["body"], *pg["pair"])
+        if pg.get("vs"):
+            pg["body"] = slim_vs(pg["body"], *pg["vs"])
     prov = [provider_page(p) for p in PROVIDERS if FACTS.get(p["slug"])]
     by_type = {}
     for pg in hand + prov:
@@ -1066,11 +1086,13 @@ def all_pages():
         pg["body"] = expand(pg["body"], by_type)
         if pg.get("pair"):          # the joining provider's button: its approved referral link from links.json, else its own page
             pg["cta"] = cta_for(next(p for p in PROVIDERS if p["slug"] == pg["pair"][1]))
-        if pg.get("pair"):          # H: the side-by-side table near the top of a switch-from-<a>-to-<b> page
-            pg["body"] = with_pair_table(pg["body"], pg["pair"])
+        # H, changed 2026-12-05: a switch-from-<a>-to-<b> page carries its own ordered table (handoff_md), not the
+        # same-topic table, which stays on the <a>-vs-<b> pages.
         if pg.get("vs"):            # an <a>-vs-<b> page: the same table with no direction; the button of whichever of the
             vp = [next(p for p in PROVIDERS if p["slug"] == s) for s in pg["vs"]]   # two has an approved, disclosed link
             pg["cta"] = cta_for(next((p for p in vp if LINKS.get(p["slug"], {}).get("approved")), vp[0]))
+            if pg["cta"]:           # the other provider gets a button too: a plain link to its own pricing page
+                pg["cta2"] = cost_cta(next(p for p in vp if p["slug"] != pg["cta"]["key"]))
             pg["body"] = with_pair_table(pg["body"], pg["vs"], sides=("", ""))
         if pg.get("cost"):          # J: the provider's approved, disclosed referral link, else its own pricing page
             pg["cta"] = cost_cta(next(p for p in PROVIDERS if p["slug"] == pg["cost"]))
@@ -1080,6 +1102,7 @@ def all_pages():
                 pg["cta"] = cost_cta(fp)
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
+        pg["description"] = own_description(pg) or pg["description"]
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
             pg["seo_title"] = expand(pg["seo_title"], by_type)
     SITE_PAGES[:] = hand + prov
@@ -1203,9 +1226,211 @@ def json_ld(pg, url, published, modified):
     return ld
 
 
+# N. Switch-from pairs (outside audit, 2026-12-05: 36 pairs were 96% the same rows as the two providers' own pages).
+# A pair page stays in search only when it has something of its own: statements on the joined provider's pages that
+# NAME the provider being left (import reports, per-provider guides), shown in a section of their own near the top, or
+# an approved, disclosed partner link at the provider being joined. Any other pair is built and linked but `noindex`,
+# and comes back by itself the day either becomes true.
+PAIR_ONLY_FIELDS = ("steps", "data_needed", "history_migration", "who_does_setup_and_cost", "time_stated", "other_switching_note")
+PAIR_ALIAS = {"QuickBooks Payroll": ("QuickBooks",), "Patriot Software": ("Patriot",), "Wave Payroll": ("Wave Payroll",),
+              "Square Payroll": ("Square Payroll",), "Toast Payroll": ("Toast Payroll",), "Remote": ("Remote.com",)}
+
+
+def pair_only_rows(a, b):
+    """The readings of provider b (the one being joined) whose own words name provider a (the one being left)."""
+    name = next(p["name"] for p in PROVIDERS if p["slug"] == a)
+    names = PAIR_ALIAS.get(name, (name,))
+    return [r for f in PAIR_ONLY_FIELDS for r in public_rows(b, f, True)
+            if any(re.search(rf"\b{re.escape(n)}\b", r["value"]) for n in names)]
+
+
+def pair_only_md(a, b):
+    got = pair_only_rows(a, b)
+    if not got:
+        return ""
+    an, bn = (next(p["name"] for p in PROVIDERS if p["slug"] == s) for s in (a, b))
+    return (f"## What {bn}'s own pages say about coming from {an}\n\n"
+            f"These lines are the ones on {bn}'s own pages that name {an}. Each has the page it was read from and the day.\n\n"
+            + "\n\n".join(f"{sentence(r['value'])} Source: {src(r)}, read {long(r['date_read'])}." for r in got) + "\n\n")
+
+
+# P. Slimmer templated pages (outside audit, round 2, 2026-12-05). A switch-from-<a>-to-<b> page used to repeat, in full,
+# the rows that are already on cancel-<a> and switch-to-<b>; an <a>-vs-<b> page repeated its own table provider by
+# provider. Now the pair page keeps its opening, the side-by-side table, the lines only that pair has, one handoff table
+# (what a's pages say you leave with beside what b's pages ask for) and its quick answers, and links the two pages that
+# hold every reading. The vs page keeps its opening, the table and its quick answers. The content files are unchanged:
+# the cut is made here, so every page of a kind has the same shape.
+PARTNER_PAIR_FROM = {"adp", "gusto", "paychex", "quickbooks-payroll", "surepayroll"}   # the providers a searcher names
+SWITCH_TITLE = "How do I switch to {n}, and what does it need from my old provider?"
+
+
+def split_sections(body):
+    parts = re.split(r"(?m)^## (.+)$", body)
+    return [(None, parts[0])] + [(parts[i], parts[i + 1]) for i in range(1, len(parts), 2)]
+
+
+def join_sections(secs):
+    return "".join(t if h is None else f"## {h}{t}" for h, t in secs)
+
+
+def cancel_page(slug):
+    return next((c for c in (f"cancel-{slug}-payroll", f"cancel-{slug}") if c in HAND), None)
+
+
+PAIR_STEPS = [     # (step, which side, field): the switch in order, the leaving side first
+    ("Cancel {a}", 0, "leaving_how_to_cancel"),
+    ("Notice and fees to leave {a}", 0, "leaving_notice_or_fees"),
+    ("Your {a} records after you leave", 0, "leaving_record_access_after"),
+    ("Who files after you leave {a}", 0, "leaving_who_files_after"),
+    ("What {b} asks for", 1, "data_needed"),
+    ("How long {b} says a switch takes", 1, "time_stated"),
+    ("Who does the setup at {b}, and what it costs", 1, "who_does_setup_and_cost"),
+    ("This year's pay history at {b}", 1, "history_migration"),
+    ("W-2s and tax forms after a switch to {b}", 1, "w2_and_tax_forms"),
+]
+IRS_KEEP = ("employer_stays_liable,3", "one_941_per_quarter,0")      # the two IRS lines a pair or vs page still prints
+
+
+def handoff_md(a, b):
+    """One table for a switch from a to b, in the order it happens: what a's own pages say about leaving, then what b's
+    own pages say about joining. Each row is the first reading on that step; the pages that hold every reading follow."""
+    pp = [next(p for p in PROVIDERS if p["slug"] == s) for s in (a, b)]
+    an, bn = pp[0]["name"], pp[1]["name"]
+    table = ["| Step | Whose page | What it said |", "|---|---|---|"]
+    table += [f"| {step.format(a=an, b=bn)} | {pp[side]['name']} | {pair_cell(pp[side], (field,), 1)} |" for step, side, field in PAIR_STEPS]
+    where = []
+    c = cancel_page(a)
+    if c:
+        where.append(f"Everything {an}'s own pages say about cancelling, notice, fees, records afterwards and who files: [{HAND[c]}](/{c}/)")
+    where.append(f"Every step {bn}'s own pages describe, and everything they say {bn} needs: [{SWITCH_TITLE.format(n=bn)}](/{pp[1]['page']}/)")
+    if cost_slug(b) in HAND:
+        where.append(f"{bn}'s plans and prices, in its own terms: [{HAND[cost_slug(b)]}](/{cost_slug(b)}/)")
+    vs = next((s for s, ab in VS.items() if set(ab) == {a, b}), None)
+    if vs:
+        where.append(f"{an} and {bn} on the same topics, side by side (price, offer, time, setup, cancelling): [{HAND[vs]}](/{vs}/)")
+    for slug, lead in (("what-reports-do-i-need-from-my-old-payroll-provider", "The reports each provider asks for, together"),
+                       ("who-files-w2s-if-i-switch-payroll", "Year-end forms for every provider, with the IRS due dates"),
+                       ("can-i-switch-payroll-providers-mid-year", "A mid-year switch, for every provider"),
+                       ("offers", "Offers every provider states for new or switching customers")):
+        if slug in HAND:
+            where.append(f"{lead}: [{HAND[slug]}](/{slug}/)")
+    return "\n\n".join([
+        f"## The switch from {an} to {bn} in order, from their own pages",
+        f"The first four rows are what {an}'s own pages say about leaving it. The rest are what {bn}'s own pages say about "
+        f"joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table "
+        f"ranks nothing and works nothing out.",
+        "\n".join(table),
+        "\n".join("- " + w for w in where)]) + "\n\n"
+
+
+def slim_irs(text):
+    """The IRS section of a pair or vs page: two lines stay, the rest are one line of links to the pages that carry them."""
+    kept = [l for l in text.split("\n") if not l.startswith("- {{official:") or any(k in l for k in IRS_KEEP)]
+    more = [f"[{HAND[s]}](/{s}/)" for s in ("do-i-need-a-new-form-8655-when-i-switch-payroll-providers", "who-files-w2s-if-i-switch-payroll",
+                                             "how-long-to-keep-payroll-records") if s in HAND]
+    out = "\n".join(l for l in kept if not l.startswith("More on the authorization form"))
+    out = re.sub(r"\n{3,}", "\n\n", out).rstrip("\n")
+    return out + ("\n\nThe IRS lines on the authorization form, W-2s and keeping records are on " + ", ".join(more) if more else "") + "\n\n"
+
+
+def slim_pair(body, a, b):
+    out, placed = [], False
+    for h, t in split_sections(body):
+        if h and ((h.startswith("Leaving ") and cancel_page(a)) or h.startswith("Joining ")):
+            if not placed:
+                out.append((None, handoff_md(a, b)))
+                placed = True
+            continue
+        out.append((h, slim_irs(t) if h and h.startswith("What the IRS says") else t))
+    body = join_sections(out)
+    return re.sub(r' is under "Notice and fees [^"\n]+ states" above\.', " is in the table above.", body)
+
+
+def slim_vs(body, a, b):
+    pa, pb = (next(p for p in PROVIDERS if p["slug"] == s) for s in (a, b))
+    lines = []
+    for p in (pa, pb):
+        links = [f"[{HAND[s]}](/{s}/)" for s in (cost_slug(p["slug"]), cancel_page(p["slug"])) if s and s in HAND]
+        links.insert(1, f"[{SWITCH_TITLE.format(n=p['name'])}](/{p['page']}/)")
+        lines.append(f"- {p['name']}: " + "; ".join(links))
+    both = [f"[{HAND[s]}](/{s}/)" for s in ("payroll-prices-today", "offers") if s in HAND]
+    if both:
+        lines.append("- Every provider this site reads, on one page: " + " and ".join(both))
+    where = (f"## Where every reading for {pa['name']} and {pb['name']} is\n\n"
+             f"The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:\n\n"
+             + "\n".join(lines) + "\n\n")
+    out, placed = [], False
+    for h, t in split_sections(body):
+        if h and (h.endswith(": what its own pages say") or h == "Who should not switch now"):
+            if not placed:
+                out.append((None, where))
+                placed = True
+            continue
+        out.append((h, slim_irs(t) if h and h.startswith("What the IRS says") else t))
+    return join_sections(out)
+
+
+# O. A description of its own for each page of a templated kind (outside audit, 2026-12-05: every cost, cancel, pair and
+# vs page had the same description with the provider's name swapped). The description now carries that page's own first
+# reading, in the reading's own words, cut at a word. Where a provider has no such reading the hand-written one stays.
+def clip(t, n):
+    t = re.sub(r"\s+", " ", t).strip()
+    if len(t) <= n:
+        return t
+    cut = t[:n - 1]
+    return cut[:cut.rfind(" ")].rstrip(" ,;:.(") + "…"
+
+
+def first_row(slug, *fields):
+    return next((r[0] for r in (public_rows(slug, f, True) for f in fields) if r), None)
+
+
+def first_say(slug, *fields):
+    r = first_row(slug, *fields)
+    return re.split(r"(?<=[.!?])\s", sentence(r["value"]))[0] if r else ""
+
+
+def own_description(pg):
+    name = lambda s: next(p["name"] for p in PROVIDERS if p["slug"] == s)
+    day = lambda s: long(read_day(s))
+    if pg.get("cost"):
+        s = pg["cost"]
+        say = first_say(s, "plan", "pricing_note")
+        return clip(f"{name(s)} pricing on {long(first_row(s, 'plan', 'pricing_note')['date_read'])}: {say}", 160) if say else None
+    if pg.get("pair"):
+        a, b = pg["pair"]
+        x, y = first_say(a, "leaving_notice_or_fees", "leaving_how_to_cancel"), first_say(b, "time_stated", "steps")
+        if x and y:
+            return clip(f"Leaving {name(a)}: {clip(x, 62)} Joining {name(b)}: {clip(y, 62)}", 160)
+        return None
+    if pg.get("vs"):
+        a, b = pg["vs"]
+        x, y = first_say(a, "plan", "pricing_note"), first_say(b, "plan", "pricing_note")
+        return clip(f"{name(a)}: {clip(x, 64)} {name(b)}: {clip(y, 64)}", 160) if x and y else None
+    if pg["slug"].startswith("cancel-"):
+        s = next((p["slug"] for p in PROVIDERS if pg["slug"] in (f"cancel-{p['slug']}-payroll", f"cancel-{p['slug']}")), None)
+        say = s and first_say(s, "leaving_notice_or_fees", "leaving_how_to_cancel")
+        return (clip(f"Cancelling {name(s)}, from its own pages on "
+                     f"{long(first_row(s, 'leaving_notice_or_fees', 'leaving_how_to_cancel')['date_read'])}: {say}", 160) if say else None)
+    return None
+
+
+def is_noindex(pg):
+    """Front matter `noindex: true` (outside audit, 2026-12-05): a page that is mostly the same rows as other pages stays
+    reachable and readable but is kept out of search indexes, the sitemap, urls.txt, llms.txt and the blocks under pages,
+    until it carries facts of its own. Take the line out of the front matter to bring it back."""
+    return str(pg.get("noindex", "")).strip().lower() in ("true", "yes", "1")
+
+
+RELATED_MAX = 12        # links under a page (outside audit, 2026-12-05: every page carried all 74 question pages)
+
+
 def related_html(pg):
-    """B. Under every page but the home page: every question page (each had 1 to 3 links pointing at it), and on a
-    switch-from-<a>-to-<b> page the other such pages that share a provider. Made from the page list, never by hand."""
+    """B. Under every page but the home page: at most RELATED_MAX links, the pages nearest to this one. First the other
+    pages about the same provider(s) (8 at most, a provider's cost and vs pages before its pairs), then the page's own
+    question group, starting just after this page in the list and wrapping round, so every page of a group is linked
+    from its neighbours and none depends on being first. The full list is one link away, on the home page. A page marked
+    `noindex` in its front matter is never listed. Made from the page list, never by hand."""
     if pg["slug"] == "index":
         return ""
 
@@ -1217,14 +1442,24 @@ def related_html(pg):
     def about(q):       # the provider(s) a switch-from, vs or cost page is about (J: a cost page is about one)
         return q.get("pair") or q.get("vs") or ((q["cost"],) if q.get("cost") else ())
 
-    out = ""
+    def listed(q):
+        return q["slug"] != pg["slug"] and not is_noindex(q)
+
+    out, shown = "", 0
     two = about(pg)
     if two:
         names = " or ".join(p["name"] for s in two for p in PROVIDERS if p["slug"] == s)
-        out += block(f"Other pages on {names}", [q for q in SITE_PAGES if about(q) and q["slug"] != pg["slug"]
-                                                 and set(about(q)) & set(two)])
-    return out + questions_block([q for q in SITE_PAGES if q["type"] == "question" and not q.get("pair")
-                                  and q["slug"] != pg["slug"]])
+        same = [q for q in SITE_PAGES if about(q) and listed(q) and set(about(q)) & set(two)]
+        same.sort(key=lambda q: (bool(q.get("pair")), not set(about(q)) >= set(two)))     # cost and vs pages first
+        same = same[:8]
+        shown = len(same)
+        out += block(f"Other pages on {names}", same)
+    group = question_group(pg["slug"]) if pg["type"] == "question" else QUESTION_GROUPS[0][0]
+    ring = [q for q in SITE_PAGES if q["type"] == "question" and not q.get("pair") and not q.get("vs")
+            and not is_noindex(q) and question_group(q["slug"]) == group]
+    at = next((i for i, q in enumerate(ring) if q["slug"] == pg["slug"]), -1)
+    ring = [q for q in ring[at + 1:] + ring[:max(at, 0)] if listed(q)][:max(0, RELATED_MAX - shown)]
+    return out + questions_block(ring, label=group, flat=True)
 
 
 # I. The "Questions about switching" block (debt 5), in short labelled groups so a reader and a crawler see its shape.
@@ -1247,9 +1482,13 @@ def question_group(slug):
     return QUESTION_GROUPS[0][0]
 
 
-def questions_block(items, label="Questions about switching"):
+def questions_block(items, label="Questions about switching", flat=False):
     if not items:
         return ""
+    if flat:        # under a page: one short list of its own group, then the way to the full list
+        lis = "".join(f'<li><a href="{BASE}{q["slug"]}/">{html.escape(q["title"])}</a></li>' for q in items)
+        return (f'<nav class="more" aria-label="{html.escape(label)}"><p class="eyebrow">{html.escape(label)}</p>'
+                f'<ul>{lis}<li><a href="{BASE}#questions">Every question on this site</a></li></ul></nav>\n')
     groups = ""
     for g, _ in QUESTION_GROUPS:
         mine = [q for q in items if question_group(q["slug"]) == g]
@@ -1267,7 +1506,7 @@ def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = planner_html(to_html(pg["body"]))
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
-        body = body.replace("</p>", "</p>\n" + cta_html(pg["cta"], "top"), 1)
+        body = body.replace("</p>", "</p>\n" + cta_html(pg["cta"], "top") + cta_html(pg.get("cta2"), "top"), 1)
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
@@ -1288,7 +1527,8 @@ def page_html(pg, published, modified=None):
     eyebrow = "" if home else f'<p class="eyebrow crumb"><a href="{BASE}">Home</a><span aria-hidden="true"> / </span>{sec}</p>'
     self_links = "" if nf else (f'<link rel="canonical" href="{url}">\n'
                                 f'<link rel="alternate" type="text/markdown" href="{md_url}">\n')
-    robots = '<meta name="robots" content="noindex">\n' if nf else ""
+    robots = ('<meta name="robots" content="noindex">\n' if nf else
+              '<meta name="robots" content="noindex,follow">\n' if is_noindex(pg) else "")
     og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
     md_link = "" if nf else f'<li><a href="{md_url}">This page as Markdown</a></li>'
     og_alt = f"{NAME}. {STRAP}"
@@ -1340,7 +1580,7 @@ def page_html(pg, published, modified=None):
 <div class="{layout}">
 <article class="prose">
 {body}
-{cta_html(pg.get('cta'), 'bottom')}
+{cta_html(pg.get('cta'), 'bottom')}{cta_html(pg.get('cta2'), 'bottom')}
 <p class="fine">{ADVICE} It reports what each provider's own pages and official government pages said on the date shown. Pages change; open the source before you act, and ask your accountant about your own case.</p>
 </article>
 {rail}
@@ -1349,7 +1589,7 @@ def page_html(pg, published, modified=None):
 <footer><div class="wrap">
 <div class="cols">
 <div><p class="brand2">{e(NAME)}</p><p>{e(NAME)} is independent. It is not run by, or affiliated with, any payroll provider. Provider names are the trademarks of their owners and are used only to say whose page was read.</p></div>
-<div><p class="eyebrow">Read every day</p><ul><li><a href="{BASE}payroll-prices-today/">Prices today</a></li><li><a href="{BASE}offers/">Offers</a></li><li><a href="{BASE}#providers">Provider pages</a></li><li><a href="{BASE}#questions">Questions</a></li></ul></div>
+<div><p class="eyebrow">Read every day</p><ul><li><a href="{BASE}payroll-prices-today/">Prices today</a></li><li><a href="{BASE}offers/">Offers</a></li><li><a href="{BASE}payroll-switching-data/">Free data file</a></li><li><a href="{BASE}#providers">Provider pages</a></li><li><a href="{BASE}#questions">Questions</a></li></ul></div>
 <div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li>{md_link}</ul></div>
 </div>
 <p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="{ask_url}" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/{REPO}/issues" rel="noopener">open an issue</a>, with the page address. <a href="{BASE}">Home</a></p>
@@ -1363,9 +1603,9 @@ def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = re.sub(r"<!--/?planner-->\n*", "", pg["body"])         # the planner's markers are for the HTML only
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n\n{abs_links(body)}\n"
-    c = pg.get("cta")
-    if c:
-        out += f"\n[{c['label']}]({c['url']}). {c['note']}\n"
+    for c in (pg.get("cta"), pg.get("cta2")):
+        if c:
+            out += f"\n[{c['label']}]({c['url']}). {c['note']}\n"
     return out + f"\n{ADVICE}\n"
 
 
@@ -1382,7 +1622,8 @@ JS_V = hashlib.md5((ROOT / "planner.js").read_bytes()).hexdigest()[:8]
 # its text with the reading dates taken out is hashed and kept, with the time it last changed, in modified.json
 # (committed with every publish, like published.json).
 def content_hash(pg):
-    text = "\n".join([pg["title"], pg.get("seo_title", ""), pg["description"], pg["body"], json.dumps(pg.get("cta"), sort_keys=True)])
+    text = "\n".join([pg["title"], pg.get("seo_title", ""), pg["description"], pg["body"], json.dumps(pg.get("cta"), sort_keys=True)]
+                     + ([json.dumps(pg["cta2"], sort_keys=True)] if pg.get("cta2") else []))
     days = {r["date_read"] for d in FACTS.values() for rs in d.values() for r in rs} | {pg["checked"]}
     days |= {r["date_read"] for rs in OFFICIAL.values() for r in rs}
     for d in sorted((x for x in days if re.fullmatch(r"\d{4}-\d\d-\d\d", x or "")), reverse=True):
@@ -1435,6 +1676,20 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page_html(pg, published[slug], pg["modified"]))
         (d / "index.md").write_text(md_copy(pg))
+    # Folded pages (redirects.json: {"old-slug": "new-slug"}): the old address stays as a stub whose canonical is the new
+    # page and that sends a reader there (no noindex: beside a canonical to another page it would be a second, different order). It is in no list, sitemap or llms.txt.
+    rd = ROOT / "redirects.json"
+    for old, new in (json.loads(rd.read_text()) if rd.exists() else {}).items():
+        if old in {p["slug"] for p in pages} or new not in {p["slug"] for p in pages}:
+            raise SystemExit(f"redirects.json: {old} -> {new}: the old page must be gone and the new one must exist")
+        to = f"{SITE}{new}/"
+        title = html.escape(next(p["title"] for p in pages if p["slug"] == new))
+        (OUT / old).mkdir(parents=True, exist_ok=True)
+        (OUT / old / "index.html").write_text(
+            f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n<title>Moved: {title}</title>\n'
+            f'<link rel="canonical" href="{to}">\n'
+            f'<meta http-equiv="refresh" content="0; url={to}">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            f'</head><body><p>This page is now part of <a href="{to}">{title}</a>.</p></body></html>\n')
     pub_path.write_text(json.dumps(published, indent=1, sort_keys=True) + "\n")
     mod_path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     shutil.copy(ROOT / "style.css", OUT / "style.css")
@@ -1448,7 +1703,7 @@ def main():
     if CFG.get("cname"):
         (OUT / "CNAME").write_text(CFG["cname"] + "\n")
     (OUT / "robots.txt").write_text("".join(f"User-agent: {b}\nAllow: /\n\n" for b in ROBOTS_BOTS) + f"Sitemap: {SITE}sitemap.xml\n")
-    urls = [(SITE if p["slug"] == "index" else f"{SITE}{p['slug']}/", p["modified"]) for p in pages]     # G: lastmod follows the words
+    urls = [(SITE if p["slug"] == "index" else f"{SITE}{p['slug']}/", p["modified"]) for p in pages if not is_noindex(p)]     # G: lastmod follows the words
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
     (ROOT / "urls.txt").write_text("\n".join(u for u, _ in urls) + "\n")
@@ -1489,7 +1744,8 @@ def main():
     c = counts()
     by = {}
     for p in pages:
-        by.setdefault(p["type"], []).append(p)
+        if not is_noindex(p):
+            by.setdefault(p["type"], []).append(p)
     L = [f"# {NAME}", "", f"> {TAGLINE} Every provider fact is read from that provider's own public page and carries the date it was read and a link. "
          "Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.", "",
          f"Newest reading: {c['day']}. Providers read: {c['names']}.",

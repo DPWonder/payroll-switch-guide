@@ -79,20 +79,11 @@ Related companies seen on Paychex's pages: SurePayroll is described as a Paychex
 
 ## What Paychex charges, as its pricing page showed on December 5, 2026
 
-- Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan.
-- Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'.
-- Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'.
-- Complete (described as premium services): no price shown, button 'Request Pricing'.
-
-Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 5, 2026.
-
-Packages start at $65 per month plus $8 per employee. Packages with extra HR, compliance and workforce features are priced by quote. Final price depends on number of employees, payroll frequency and add-ons. Hero also says 'No long-term commitment'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 5, 2026.
-
-The small-business payroll page and the one-employee payroll page show no dollar figures at all; both send the visitor to 'Get a Quote' / 'Get a Free Quote'. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 5, 2026.
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Paychex's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
+Every plan and price line Paychex's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
 
 ## Any offer Paychex states for new or switching customers
 
@@ -110,19 +101,11 @@ Not stated for any general new-customer offer, because none is shown. The pricin
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Paychex: what its own pages say
-
-**Notice and fees.** Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 5, 2026.
-
-**Who files after you leave.** Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 5, 2026.
-
-Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 5, 2026.
-
 ## Cancelling Paychex
 
-What Paychex's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
+
+Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 
 ## Switching between Paychex and one other provider
 

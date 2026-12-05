@@ -101,22 +101,11 @@ If the business type changes and the IRS issues a new EIN, a new Square Payroll 
 
 ## What Square Payroll charges, as its pricing page showed on December 5, 2026
 
-- Full-service payroll: $35/month base + $6/month per person paid.
-- Contractor-only payroll: $6/month per person paid (no base fee shown)
-
-Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
-
-Both plans: unlimited pay runs per month, no commitment or long-term contract. Mailing paper W-2s/1099s costs an annual fee of $3 per mailed form (per employee or contractor); digital delivery is included. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
-
-Listed as add-ons, with no price shown: workers' compensation, paid amendment services, health insurance and 401(k) retirement benefits (the last two on full-service only). Free seasonal inactivity is included on full-service only. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
-
-Contractor-only plan does not include automated federal or state tax payments and filings, auto payroll, off-cycle payments, multistate payroll, new-hire reporting or benefit deductions; these are full-service only. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
-
-Payroll specialist support hours stated as Monday-Friday, 6 a.m.-6 p.m. PT, included on both plans. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
+Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Square Payroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/)
+Every plan and price line Square Payroll's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/)
 
 ## Any offer Square Payroll states for new or switching customers
 
@@ -132,23 +121,11 @@ Not stated (no general offer shown). Square's affiliate terms (last updated Janu
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Square Payroll: what its own pages say
-
-**How to cancel.** In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 5, 2026.
-
-Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 5, 2026.
-
-**Notice and fees.** General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 5, 2026.
-
-Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 5, 2026.
-
-**Your records afterwards.** General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 5, 2026.
-
-Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 5, 2026.
-
 ## Cancelling Square Payroll
 
-What Square Payroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 5, 2026.
+
+Everything Square Payroll's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
 
 ## Switching between Square Payroll and one other provider
 

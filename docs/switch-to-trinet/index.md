@@ -69,17 +69,11 @@ Switching PEOs: the new PEO should help coordinate with the old one and set tran
 
 ## What TriNet charges, as its pricing page showed on December 5, 2026
 
-- No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.
-
-Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
-
-Quote via 3-step process; price depends on size, industry, location and services. Benefits premiums and payroll taxes are outside the PEPM fee. TriNet requires a minimum worksite employee count (number not stated on pricing page). Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
-
-HR Plus (ASO) page shows no prices. Source: [trinet.com/hr-plus](https://www.trinet.com/hr-plus), read December 5, 2026.
+No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-TriNet's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
+Every plan and price line TriNet's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
 
 ## Any offer TriNet states for new or switching customers
 

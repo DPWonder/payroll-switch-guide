@@ -3,7 +3,7 @@ title: How this site earns, and what every link is
 seo_title: How Payroll Switch Guide earns, and what every link is
 slug: disclosure
 type: site
-checked: 2026-12-02
+checked: 2026-12-05
 description: How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.
 ---
 {{earns_today}}

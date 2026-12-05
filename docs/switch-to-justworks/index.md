@@ -109,34 +109,11 @@ Leaving a PEO for payroll-only: register state withholding and unemployment acco
 
 ## What Justworks charges, as its pricing page showed on December 5, 2026
 
-- Payroll: $50/month base fee + $8/month per employee.
-- PEO Basic: $79/month per employee, no base fee.
-- PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA)
-- EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan)
-
-Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 5, 2026.
-
-No volume tiers shown. FAQ says PEO pricing 'starts at' $79 (Basic) and $124 (Plus). Part-time employees (29 or fewer expected hours a week) cost $79 each on both PEO Basic and Plus and are not benefits-eligible; $8 each on Payroll. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 5, 2026.
-
-Add-ons: time tracking $8/month per employee; US-based contractors $8/month per paid contractor (only in months paid); international contractors $39/month per paid contractor plus exchange rate fees; dedicated HR consulting $30/month per employee (PEO only). Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 3, 2026.
-
-Payroll add-on for health insurance access (medical, dental, vision, COBRA admin): $8/month per benefits-eligible employee. Health insurance reimbursements (CHOICE, via Thatch): $25/month per enrolled employee, on Payroll and both PEO plans. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 5, 2026.
-
-Billing: PEO customers are billed on the fifth of each month for every employee with active status (including those on leave and unterminated seasonal staff); Payroll customers on the 15th of the following month for every active member. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 5, 2026.
-
-PEO billing: admin fee charged monthly for each active employee, each employee paid that month and each unpaid owner. Benefits-eligible part-timers (30+ hours) at full-time rate; other part-timers and paid interns at Basic rate. Contractors and vendors billed per one paid per month. Source: [help.justworks.com/hc/en-us/articles/360004481791-Pricing](https://help.justworks.com/hc/en-us/articles/360004481791-Pricing), read December 4, 2026.
-
-PEO: fees are billed on one monthly invoice processed on the fifth of each month; admin fees monthly unless the first 12 months are paid up front. EPLI, statutory disability and commuter benefits are bundled into the admin fee. Source: [help.justworks.com/hc/en-us/articles/360004431292-Payment...](https://help.justworks.com/hc/en-us/articles/360004431292-Payments-and-Fees), read December 4, 2026.
-
-Payroll-only add-ons: time tracking $8 per month per non-exempt employee and 1099 contractor (all of them, not just active users), invoiced on the 15th of the following month. Source: [help.justworks.com/hc/en-us/articles/26781936949915-Justw...](https://help.justworks.com/hc/en-us/articles/26781936949915-Justworks-Payroll-Time-Tracking-Billing-Admin), read December 4, 2026.
-
-Payroll-only: an accountant firm's wholesale bill covers base fee, per-person fee, time tracking, benefits per-person fee and state registration fees; it does not cover year-end / quarter-end filing fees, payroll taxes or workers' comp. Amounts of those fees not stated. Source: [help.justworks.com/hc/en-us/articles/43711761718555-Advis...](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 4, 2026.
-
-PEO onboarding guide: advanced time tracking costs $8 per active hourly user; accountants and other third-party admins do not count toward team member pricing. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 4, 2026.
+Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Justworks's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
+Every plan and price line Justworks's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
 
 ## Any offer Justworks states for new or switching customers
 
@@ -148,25 +125,11 @@ Not stated (no offer shown, so no terms or end date). Time tracking is described
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Justworks: what its own pages say
-
-**How to cancel.** Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 4, 2026.
-
-**Notice and fees.** Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 4, 2026.
-
-**Your records afterwards.** All Justworks employers: after ending the relationship, admins can still see employee documents in the platform until the April 30 after the termination date. The article says to download payroll records, employee documents, W-2s, 1099s and benefits information in that window. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 4, 2026.
-
-After that window, records come only by written request to Justworks Support, with a signed, dated and notarized letter from an authorized officer plus proof of that authority. Justworks says it keeps records for a legally required period, 'usually several years'. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 4, 2026.
-
-Justworks Payroll: no payments can be processed through the platform after the company's termination date. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 4, 2026.
-
-**Who files after you leave.** Justworks Payroll files under your company's own EIN, and you decide: whether Justworks Payroll or the new provider produces W-2s and 1099s, files the current quarter's returns and the annual returns, and whether state returns are marked 'final' to close the state accounts. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 4, 2026.
-
-Not stated for Justworks PEO: the help centre articles found on leaving cover Justworks Payroll's filings and record access for all employers, and none says who files the quarter's returns or the year's W-2s when a PEO customer leaves. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 4, 2026.
-
 ## Cancelling Justworks
 
-What Justworks's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
+Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 4, 2026.
+
+Everything Justworks's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
 
 ## Switching between Justworks and one other provider
 

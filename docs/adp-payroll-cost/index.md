@@ -7,7 +7,7 @@ On December 4, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/
 
 This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). What its pages say it charges outside the plan price is on [What fees does ADP charge on top of its plan price?](https://payrollswitchguide.com/adp-payroll-fees/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## ADP's plans and prices, in its own terms
 
@@ -51,14 +51,6 @@ ADP implementation experts guide the move and ADP says it helps with data transf
 Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
-
-## Who should not switch now
-
-- An employer that has only the published price above and no written quote from ADP. A published price is what a page showed on the day it was read; the price a business pays is the one in its own quote or agreement.
-- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
-- An employer whose next payday is closer than the time ADP's pages state for a switch. What ADP's pages said about timing is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/)
-- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
 
 ## Quick answers
 

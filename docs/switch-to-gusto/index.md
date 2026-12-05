@@ -87,22 +87,11 @@ The migration checklist guide (18 min read, three phases: prepare, migrate, veri
 
 ## What Gusto charges, as its pricing page showed on December 5, 2026
 
-- Simple: $49/month base + $7/month per person (basic payroll in one state)
-- Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE')
-- Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay)
-- Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan)
-
-Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 5, 2026.
-
-Month-to-month, no contract, cancel anytime. Unlimited payroll runs. Charged only for active employees; US contractors billed per person only in months they are paid. Downgrades take effect on the first of the next month. Priority Support add-on $30/mo + $3/mo per person. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 5, 2026.
-
-Gusto's ADP switching guide (published Jul 21, 2026) lists different figures from its pricing page: Simple $49 + $6, Plus $80 + $12, Premium $180 + $22 per person. The switching page says prices start at $56/month, which matches the pricing page ($49 + $7). Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 2, 2026.
-
-Add-ons with stated prices include: next-day pay on Simple $15/mo + 3/mo per person; same-day pay $90 per payroll; instant pay $100 per payroll; Time & Attendance Plus $6/mo per person on Simple; health broker integration $6/mo per eligible employee; state tax registration varies by state. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 5, 2026.
+Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Gusto's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+Every plan and price line Gusto's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
 
 ## Any offer Gusto states for new or switching customers
 
@@ -120,27 +109,11 @@ What the support would cost without the offer is not stated: the same page also 
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Gusto: what its own pages say
-
-**How to cancel.** An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-**Notice and fees.** No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-**Your records afterwards.** After cancelling, admins can still view company forms, reports, employee information and past payrolls, and employees and contractors can still sign in for paystubs and forms. The article says access to all historical records continues; it gives no end date. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-**Who files after you leave.** If you pick 'switching to a new payroll provider': Gusto refunds the outstanding tax balance, stops all future tax payments and filings, and the new provider handles them. You share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
-
-Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly and year-end returns, including Form 940, W-2s and 1099s (fees apply). No: Gusto refunds overpaid taxes and you file everything. The choice covers all filings, not some. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
 ## Cancelling Gusto
 
-What Gusto's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+Everything Gusto's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
 
 ## Switching between Gusto and one other provider
 

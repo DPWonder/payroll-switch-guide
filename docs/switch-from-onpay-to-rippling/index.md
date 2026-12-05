@@ -11,121 +11,43 @@ This page puts two sets of statements side by side and stops there: what OnPay's
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). Cancelling OnPay on its own is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/).
 
+## The switch from OnPay to Rippling in order, from their own pages
 
-## OnPay and Rippling side by side, from their own pages
+The first four rows are what OnPay's own pages say about leaving it. The rest are what Rippling's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
 
-Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; every reading is in the sections below and on each provider's page here.
-
-| Topic | Leaving: OnPay | Joining: Rippling |
+| Step | Whose page | What it said |
 |---|---|---|
-| Price as its pricing page showed it | Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. ([onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026) 7 more readings on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026) |
-| Offer it stated for new or switching customers | First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. ([onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026; [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 5, 2026) | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 5, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 5, 2026) |
-| Time to switch, as it stated | Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. ([onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 5, 2026) 2 more readings on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 5, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
-| Who does the setup, as it stated | OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. ([onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026) | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
-| How to cancel it, as it stated | In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. ([help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026) 1 more reading on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
-| Notice and fees to leave it | Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. ([onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026) 1 more reading on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026) |
+| Cancel OnPay | OnPay | In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. ([help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026) 1 more reading on [this site's page about cancelling OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/). |
+| Notice and fees to leave OnPay | OnPay | Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. ([onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026) 1 more reading on [this site's page about cancelling OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/). |
+| Your OnPay records after you leave | OnPay | After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. ([help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026) 1 more reading on [this site's page about cancelling OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/). |
+| Who files after you leave OnPay | OnPay | You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. ([help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026) 1 more reading on [this site's page about cancelling OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/). |
+| What Rippling asks for | Rippling | New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. ([rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| How long Rippling says a switch takes | Rippling | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 5, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| Who does the setup at Rippling, and what it costs | Rippling | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| This year's pay history at Rippling | Rippling | Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| W-2s and tax forms after a switch to Rippling | Rippling | Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 
-## Leaving OnPay: what OnPay's own pages say
-
-### How OnPay says to cancel
-
-In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
-
-Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
-### Notice and fees OnPay states
-
-Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
-
-### Your OnPay records after you leave
-
-After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
-
-Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
-### Who files after you leave OnPay
-
-You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
-
-Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
-## Joining Rippling: what Rippling's own pages say
-
-### The steps Rippling describes
-
-Six steps, written as general advice: 1 plan ahead and give the old provider notice; 2 gather information for the new vendor; 3 migrate payroll data; 4 tell employees; 5 close the old account once the data is confirmed moved; 6 run payroll after checking the migration. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
-
-Rippling's own process: discovery, then system configuration, data setup, and a go-live timed to the customer's payroll schedule. More complex organisations may add integrations, historical data migration and structured project planning. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 5, 2026.
-
-Self-serve sign-up: a registration form; a setup assistant that collects 7 data points (one is whether you have run payroll before); then a 15-step checklist covering EIN and state registration, bank verification, identity check, employees, pay schedules, tax forms and a signatory. Source: [rippling.com/blog/how-to-sign-up-for-rippling-payroll](https://www.rippling.com/blog/how-to-sign-up-for-rippling-payroll), read December 5, 2026.
-
-### What Rippling says it needs
-
-New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
-
-If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
-
-For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 5, 2026.
-
-The reports each provider asks for are listed together on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-### Who does the setup, and what Rippling says it costs
-
-A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026.
-
-Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 5, 2026.
-
-Rippling's published plan prices, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
-
-### How long Rippling says a switch takes
-
-Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 5, 2026.
-
-Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026.
-
-Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 5, 2026.
-
-### What Rippling does with this year's pay history
-
-Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
-
-Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
-
-### W-2s and tax forms after a switch to Rippling
-
-Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026.
-
-If you start with the new vendor on Jan. 1, it will have everything it needs to file both quarterly and year-end taxes. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
-
-Payroll split across two systems in January fragments W-2s and year-to-date tax records across providers. Blog advises confirming quarter-end and year-end filing responsibilities with the vendor in writing. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 5, 2026.
-
-What every provider's pages say about year-end forms, with the IRS due dates, is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-
-### Switching to Rippling mid-year or mid-quarter
-
-You can switch to Rippling at any time, including mid-year. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
-
-Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
-
-What every provider's pages say about this is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Everything OnPay's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
+- Every step Rippling's own pages describe, and everything they say Rippling needs: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
+- Rippling's plans and prices, in its own terms: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+- OnPay and Rippling on the same topics, side by side (price, offer, time, setup, cancelling): [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/)
+- The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms for every provider, with the IRS due dates: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- A mid-year switch, for every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers every provider states for new or switching customers: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What the IRS says stays with the employer
 
 These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
 ## Who should not switch now
 
-- An employer that has not read its own OnPay agreement for any notice it has to give and anything charged at the end. What OnPay's public pages said is under "Notice and fees OnPay states" above.
+- An employer that has not read its own OnPay agreement for any notice it has to give and anything charged at the end. What OnPay's public pages said is in the table above.
 - An employer whose next payday is closer than the time Rippling's pages state for a switch, shown above.
 - An employer that has not yet saved its payroll reports and tax forms out of OnPay. What OnPay's pages said about access after leaving is above.
 - An employer in the middle of a quarter that has not agreed with both OnPay and Rippling, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.

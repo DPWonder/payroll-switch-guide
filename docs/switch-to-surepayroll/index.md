@@ -85,22 +85,11 @@ Product page FAQ: payroll data can be transferred and the customer can start onl
 
 ## What SurePayroll charges, as its pricing page showed on December 5, 2026
 
-- Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included.
-- Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility.
-- No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
-- Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.
-
-Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
-
-Add-ons: accounting software integration $4.99/month; time clock integration from $5/month + $3 per employee; 401(k) plans by custom quote. Billed monthly, cancel anytime. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
-
-Year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
-
-Compare page lists for Full Service: local tax filing $9.99/mo; multiple state tax filing $9.99/mo; accounting integration $4.99/mo; own time clock integration $9.99/mo. No Tax Filing has 4-day processing, upgrade to 2-day $7.99/mo. Source: [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), read December 5, 2026.
+Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-SurePayroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/)
+Every plan and price line SurePayroll's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/)
 
 ## Any offer SurePayroll states for new or switching customers
 
@@ -116,17 +105,11 @@ A separate household version has the same shape: 9 free months over 18 and free 
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave SurePayroll: what its own pages say
-
-**How to cancel.** Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
-
-Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 5, 2026.
-
-**Notice and fees.** Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
-
 ## Cancelling SurePayroll
 
-What SurePayroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+
+Everything SurePayroll's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
 
 ## Switching between SurePayroll and one other provider
 

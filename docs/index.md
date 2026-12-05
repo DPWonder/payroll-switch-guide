@@ -32,7 +32,6 @@ Each page answers: how do I switch to this provider, and what does it need from 
 
 ## Questions about switching {#questions}
 
-- [What fees does ADP charge on top of its plan price?](https://payrollswitchguide.com/adp-payroll-fees/)
 - [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 - [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
 - [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
@@ -54,7 +53,6 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 - [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 - [My employer switched payroll and I have two W-2s. Is that right?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/)
-- [What fees does Gusto charge on top of its plan price?](https://payrollswitchguide.com/gusto-payroll-fees/)
 - [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
@@ -62,8 +60,6 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
 - [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
-- [What fees does QuickBooks Payroll charge on top of its plan price?](https://payrollswitchguide.com/quickbooks-payroll-fees/)
-- [What fees does Rippling charge on top of its plan price?](https://payrollswitchguide.com/rippling-payroll-fees/)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
 - [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
 - [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)

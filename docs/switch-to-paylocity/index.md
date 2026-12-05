@@ -75,19 +75,11 @@ Guide advises not ending the current contract until a replacement is chosen, and
 
 ## What Paylocity charges, as its pricing page showed on December 5, 2026
 
-- Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page.
-- Enrich (Payroll + HR + Time + General Ledger), marked Most Popular: price not shown, Get Started opens a pop-up, not a price.
-- Elite (Payroll + HR + Time + Talent + Compliance + Expense): price not shown, Get Started opens a pop-up, not a price.
-
-Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 5, 2026.
-
-Small business payroll FAQ says Paylocity charges per employee per month, not per payroll run, and that cost depends on modules, services and employee count. It also claims no upgrade costs or tiered pricing thresholds as you grow. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 4, 2026.
-
-A note under the tier table says organizations with 1-50 employees are eligible for Small Business Grow tiers. The page does not say what 51-99 employee firms get. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 4, 2026.
+Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 4, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Paylocity's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
+Every plan and price line Paylocity's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
 
 ## Any offer Paylocity states for new or switching customers
 
@@ -105,19 +97,11 @@ Benefit must be written into the order form, quote or agreement. Client must sta
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Paylocity: what its own pages say
-
-**Notice and fees.** Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026.
-
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 5, 2026.
-
-**Your records afterwards.** Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 4, 2026.
-
-Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 4, 2026.
-
 ## Cancelling Paylocity
 
-What Paylocity's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026.
+
+Everything Paylocity's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
 
 ## Switching between Paylocity and one other provider
 

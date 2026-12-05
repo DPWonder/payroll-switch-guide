@@ -29,14 +29,6 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:toast-payroll,setup}}
 
-## Who should not switch now
-
-- An employer that has only the published price above and no written quote from Toast Payroll. A published price is what a page showed on the day it was read; the price a business pays is the one in its own quote or agreement.
-- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
-- An employer whose next payday is closer than the time Toast Payroll's pages state for a switch. What Toast Payroll's pages said about timing is on [How do I switch to Toast Payroll, and what does it need from my old provider?](/switch-to-toast-payroll/)
-- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
-
 ## Quick answers
 
 ### How much does Toast Payroll cost per employee?

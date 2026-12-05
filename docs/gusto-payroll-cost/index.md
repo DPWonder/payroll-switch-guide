@@ -7,7 +7,7 @@ On December 5, 2026, Gusto's own [pricing page](https://gusto.com/product/pricin
 
 This page states what Gusto's own public pages show about its price, in Gusto's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Gusto, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). What its pages say it charges outside the plan price is on [What fees does Gusto charge on top of its plan price?](https://payrollswitchguide.com/gusto-payroll-fees/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Gusto's plans and prices, in its own terms
 
@@ -59,14 +59,6 @@ Offer page: under 10 employees get Priority Migration Support (scheduled calls, 
 Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
-
-## Who should not switch now
-
-- An employer that has only the published price above and no written quote from Gusto. A published price is what a page showed on the day it was read; the price a business pays is the one in its own quote or agreement.
-- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
-- An employer whose next payday is closer than the time Gusto's pages state for a switch. What Gusto's pages said about timing is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/)
-- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
 
 ## Quick answers
 

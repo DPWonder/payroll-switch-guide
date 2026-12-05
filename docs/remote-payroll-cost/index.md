@@ -60,14 +60,6 @@ Terms of Service (last updated August 3, 2026), Payroll Services fees: a flat on
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
-## Who should not switch now
-
-- An employer that has only the published price above and no written quote from Remote. A published price is what a page showed on the day it was read; the price a business pays is the one in its own quote or agreement.
-- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
-- An employer whose next payday is closer than the time Remote's pages state for a switch. What Remote's pages said about timing is on [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/)
-- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
-
 ## Quick answers
 
 ### How much does Remote cost per employee?

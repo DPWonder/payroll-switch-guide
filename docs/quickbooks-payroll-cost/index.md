@@ -7,7 +7,7 @@ On December 5, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.
 
 This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). What its pages say it charges outside the plan price is on [What fees does QuickBooks Payroll charge on top of its plan price?](https://payrollswitchguide.com/quickbooks-payroll-fees/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## QuickBooks Payroll's plans and prices, in its own terms
 
@@ -52,14 +52,6 @@ Workforce Elite ($134/month list): a payroll expert completes setup and, for swi
 Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 4, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
-
-## Who should not switch now
-
-- An employer that has only the published price above and no written quote from QuickBooks Payroll. A published price is what a page showed on the day it was read; the price a business pays is the one in its own quote or agreement.
-- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
-- An employer whose next payday is closer than the time QuickBooks Payroll's pages state for a switch. What QuickBooks Payroll's pages said about timing is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/)
-- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
 
 ## Quick answers
 

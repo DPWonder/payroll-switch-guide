@@ -11,127 +11,54 @@ This page puts two sets of statements side by side and stops there: what ADP's o
 
 Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). The move in the other direction is on [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/).
 
+## What Gusto's own pages say about coming from ADP
 
-## ADP and Gusto side by side, from their own pages
-
-Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; every reading is in the sections below and on each provider's page here.
-
-| Topic | Leaving: ADP | Joining: Gusto |
-|---|---|---|
-| Price as its pricing page showed it | Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 4, 2026) 2 more readings on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). | Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 5, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
-| Offer it stated for new or switching customers | Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. "6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 5, 2026; [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 5, 2026) | Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. ([gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 5, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
-| Time to switch, as it stated | Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026) 2 more readings on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). | Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. ([gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 3, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
-| Who does the setup, as it stated | ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026) 1 more reading on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). | Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
-| How to cancel it, as it stated | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026) 1 more reading on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). | An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
-| Notice and fees to leave it | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026) | No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
-
-## Leaving ADP: what ADP's own pages say
-
-### How ADP says to cancel
-
-RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026.
-
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026.
-
-### Notice and fees ADP states
-
-At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026.
-
-### Your ADP records after you leave
-
-Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026.
-
-ADP may keep payroll reports and tax forms for a period it chooses after services end and make them available to view, print or download, as a convenience and without obligation. No length of time is stated. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026.
-
-While a client: employees can view pay history and up to three years of W-2s/1099s in ADP Employee Access. The page does not say whether that continues after the employer leaves. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026.
-
-### Who files after you leave ADP
-
-If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026.
-
-Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026.
-
-## Joining Gusto: what Gusto's own pages say
-
-### The steps Gusto describes
-
-Three steps on the switching page: 1) start Gusto's step-by-step onboarding, which says what forms and information each step needs; 2) lean on its team for benefits, deductions, PTO and integrations; 3) Gusto confirms setup is complete, then you run payroll in the next cycle. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 2, 2026.
-
-Gusto's general guide gives 8 steps: choose switch date and owner; gather payroll, employee and tax records; configure the new system; document the tax-filing handoff; verify migrated data; run a test or parallel payroll; notify employees; run first payroll and close the old account. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
-
-### What Gusto says it needs
-
-For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026.
-
-Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+These lines are the ones on Gusto's own pages that name ADP. Each has the page it was read from and the day.
 
 Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
 
-The reports each provider asks for are listed together on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-### Who does the setup, and what Gusto says it costs
-
-Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
-
-Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 5, 2026.
+Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
 
 Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
 
-Gusto's published plan prices, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
-
-### How long Gusto says a switch takes
-
-Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 3, 2026.
-
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 5, 2026.
-
-Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 2, 2026.
-
-### What Gusto does with this year's pay history
-
-Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026.
-
-Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
-
-### W-2s and tax forms after a switch to Gusto
-
-After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
-
-Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
-
-What every provider's pages say about year-end forms, with the IRS due dates, is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-
-### Switching to Gusto mid-year or mid-quarter
-
-Allowed at any time. Prior provider files completed quarters; Gusto files from the quarter containing the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Example given: join May 7, old provider files Q1, Gusto files Q2. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
-
-If you switch mid-quarter, the old provider should refund state/local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter; Gusto then collects and pays them. For prior quarters Gusto did not handle it can only debit FUTA, and it cannot amend filings it did not make. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
-
-What every provider's pages say about this is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
-
-### Other things Gusto's pages say about switching
-
 Per-old-provider guides, all under gusto.com/resources/guides/switch-payroll-providers/ : /adp, /paychex, /quickbooks, /bamboo-hr (also linked as /bamboohr), /trinet, /rippling. Also /checklist (migration checklist) and /cancel-adp (how to cancel ADP). Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
 
-Gusto's guides warn not to run the same live payroll through both providers: a parallel run should compare draft calculations only. They also say to export records before the old account closes and keep employment tax records at least 4 years. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 2, 2026.
+## The switch from ADP to Gusto in order, from their own pages
 
-The migration checklist guide (18 min read, three phases: prepare, migrate, verify and go live) states no number of days or weeks. It repeats that Gusto files from the quarter of the first Gusto check date and prepares year-end forms when given full prior data. Source: [gusto.com/resources/guides/switch-payroll-providers/check...](https://gusto.com/resources/guides/switch-payroll-providers/checklist), read December 2, 2026.
+The first four rows are what ADP's own pages say about leaving it. The rest are what Gusto's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
+
+| Step | Whose page | What it said |
+|---|---|---|
+| Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026) |
+| Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 5, 2026) |
+| What Gusto asks for | Gusto | For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| How long Gusto says a switch takes | Gusto | Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. ([gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 3, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| Who does the setup at Gusto, and what it costs | Gusto | Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| This year's pay history at Gusto | Gusto | Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| W-2s and tax forms after a switch to Gusto | Gusto | After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. ([support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+
+- Everything ADP's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- Every step Gusto's own pages describe, and everything they say Gusto needs: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/)
+- Gusto's plans and prices, in its own terms: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+- The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms for every provider, with the IRS due dates: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- A mid-year switch, for every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers every provider states for new or switching customers: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What the IRS says stays with the employer
 
 These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
 ## Who should not switch now
 
-- An employer that has not read its own ADP agreement for any notice it has to give and anything charged at the end. What ADP's public pages said is under "Notice and fees ADP states" above.
+- An employer that has not read its own ADP agreement for any notice it has to give and anything charged at the end. What ADP's public pages said is in the table above.
 - An employer whose next payday is closer than the time Gusto's pages state for a switch, shown above.
 - An employer that has not yet saved its payroll reports and tax forms out of ADP. What ADP's pages said about access after leaving is above.
 - An employer in the middle of a quarter that has not agreed with both ADP and Gusto, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.

@@ -89,22 +89,11 @@ A step-by-step guide, sample timelines by company size and a go-live checklist a
 
 ## What Rippling charges, as its pricing page showed on December 5, 2026
 
-- No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote.
-- Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added.
-
-Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
-
-Rippling Payroll price depends on number of employees and products selected; quote only. Most products are per employee per month and some carry a monthly base fee. Partner pricing exists for brokers and accountants. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
-
-Payroll can be processed as often as needed at no extra charge. Source: [rippling.com/products/payroll](https://www.rippling.com/products/payroll), read December 5, 2026.
-
-No extra charge for running payroll in multiple states; no minimum headcount; you pay only for products turned on. Printing and mailing W-2s or 1099s costs a small fee (amount not stated). Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026.
-
-Startup programme: eligible US VC-backed startups get free access to Rippling for 6 months, depending on funding status and stage. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Rippling's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+Every plan and price line Rippling's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
 
 ## Any offer Rippling states for new or switching customers
 
@@ -120,21 +109,11 @@ Startup Stack for 1-50 staff, US only: the Rippling Corporate Card earns 1.75% c
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Rippling: what its own pages say
-
-**How to cancel.** Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
-
-A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
-
-**Notice and fees.** At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
-
-**Your records afterwards.** Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 2, 2026.
-
-**Who files after you leave.** From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 2, 2026.
-
 ## Cancelling Rippling
 
-What Rippling's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
+
+Everything Rippling's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
 
 ## Switching between Rippling and one other provider
 

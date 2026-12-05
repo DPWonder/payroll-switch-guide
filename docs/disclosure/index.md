@@ -1,7 +1,7 @@
 # How this site earns, and what every link is
 
 Source: https://payrollswitchguide.com/disclosure/
-Checked: 2026-12-02
+Checked: 2026-12-05
 
 Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 

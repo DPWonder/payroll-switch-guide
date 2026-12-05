@@ -1,0 +1,6 @@
+{
+ "adp-payroll-fees": "adp-payroll-cost",
+ "gusto-payroll-fees": "gusto-payroll-cost",
+ "rippling-payroll-fees": "rippling-payroll-cost",
+ "quickbooks-payroll-fees": "quickbooks-payroll-cost"
+}

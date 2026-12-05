@@ -93,22 +93,11 @@ Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist
 
 ## What Patriot Software charges, as its pricing page showed on December 5, 2026
 
-- Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes.
-- Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
-
-Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 5, 2026.
-
-Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 5, 2026.
-
-Add-ons: Time & Attendance $6/month + $2 per employee; HR Software $6/month + $2 per employee. Examples before discount (Basic / Full Service): 1 worker $21/$42; 5 $37/$62; 10 $57/$87; 25 $117/$162; 50 $217/$287. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 5, 2026.
-
-Flat monthly fee plus per-worker fee, unlimited payroll runs, billed in arrears each month. A month with no payroll is charged the base price only. No setup fees. Cards only (Visa, Mastercard, Amex, Discover). 1099 e-filing has nominal fees on Basic. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 5, 2026.
-
-Accountant partners get 5% to 30% off by client count, and $10 instead of $12 per additional state. The general FAQ page words billing differently: charged "on the first of each month". Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), read December 4, 2026.
+Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Patriot Software's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/)
+Every plan and price line Patriot Software's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/)
 
 ## Any offer Patriot Software states for new or switching customers
 
@@ -122,33 +111,11 @@ Fees are charged monthly in arrears after any promotional period (Subscription A
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Patriot Software: what its own pages say
-
-**How to cancel.** In the account, at any time: Settings > Manage Subscription > Add or Cancel Software, click the active product, pick a reason, answer the follow-up questions and Save Changes. Enter every payroll you still need first; after cancelling, no more payrolls can be entered. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
-
-Full-Service Payroll adds a step: pick an end date for tax filing (actual cancellation date, end of the month, end of the quarter or end of the year), say whether the next Form 941 is your final one, review whose tax duties are whose, then click Cancel Software. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
-
-**Notice and fees.** Month-to-month, no contract and no cancellation fee. Billing is in arrears: cancel mid-month and you pay only for the days the product was active, on an invoice dated the first of the following month. No notice period is stated. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
-
-If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charges the existing base price for each additional month upfront; through year-end, the rest of the year's balance is billed upfront. If it is refunding tax collections, it shows the refund amount. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
-
-Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 5, 2026.
-
-**Your records afterwards.** After cancelling you can still log in to view and download all reports, Full-Service tax filings, collections and deposits, and Forms W-2, W-3, 1099 and 1096. Employees and contractors keep lifetime access to their worker portal for pay stubs, W-2s and 1099s. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
-
-Cancelling does not erase your data. You can still generate, download and print W-2s and W-3s at year-end after cancelling, provided the account was in good standing when cancelled. Source: [help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription), read December 5, 2026.
-
-Subscription Agreement (no date shown on the page): on termination, access changes to read only. Patriot is not obliged to keep your data for more than one year from the effective date of the termination notice and may delete it after that. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 5, 2026.
-
-**Who files after you leave.** Full-Service Payroll: you choose the end date. Patriot files and deposits payroll taxes through that date; cancel before year-end without a December 31 end date and Patriot does not handle year-end filings. Choose 12/31 and it files the fourth quarter and year-end. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
-
-Patriot may not file W-2s for you, depending on your cancellation date; you generate the forms in the software and handle the filing if Patriot does not. Source: [help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription), read December 5, 2026.
-
-Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 5, 2026.
-
 ## Cancelling Patriot Software
 
-What Patriot Software's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
+Month-to-month, no contract and no cancellation fee. Billing is in arrears: cancel mid-month and you pay only for the days the product was active, on an invoice dated the first of the following month. No notice period is stated. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
+
+Everything Patriot Software's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
 
 ## Switching between Patriot Software and one other provider
 

@@ -91,27 +91,11 @@ Employees default to a Single/0 tax election unless they or an admin set otherwi
 
 ## What OnPay charges, as its pricing page showed on December 5, 2026
 
-- Payroll Essentials (the one base plan): $49/month base + $6/month per worker.
-- HR add-on: + $15/month base and $2/month per worker.
-- Time Tracking add-on: + $15/month base and $4/month per worker.
-- Compliance Resources add-on: + $10/month base (no per-worker fee shown)
-- Live HR Support add-on: + $65/month base (no per-worker fee shown)
-- Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only.
-- Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker.
-- Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker.
-- Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker.
-
-Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026.
-
-Per-worker fee is charged once a month for each employee or contractor included in at least one pay run in the billing period, even at $0 pay. Unlimited pay runs, multi-state payroll, tax filings and year-end W-2s/1099s are included. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
-
-Sales tax may be added to the subscription in many states. Mailing year-end forms costs $10 per form (self-print is free). Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 4, 2026.
-
-Inconsistency on the page: in the plan-quiz section the same two bundles show struck-through regular prices of $149 base + $8 and $164 base + $12, not the $139 and $154 shown in the bundles section (add-on prices sum to $139 and $154). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026.
+Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-OnPay's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/)
+Every plan and price line OnPay's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/)
 
 ## Any offer OnPay states for new or switching customers
 
@@ -123,27 +107,11 @@ Help centre pricing article says OnPay is unable to offer student or other disco
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave OnPay: what its own pages say
-
-**How to cancel.** In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
-
-Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
-**Notice and fees.** Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 4, 2026.
-
-**Your records afterwards.** After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
-
-Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
-**Who files after you leave.** You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 4, 2026.
-
-Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
-
 ## Cancelling OnPay
 
-What OnPay's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
+Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 5, 2026.
+
+Everything OnPay's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
 
 ## Switching between OnPay and one other provider
 

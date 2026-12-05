@@ -81,21 +81,11 @@ Help centre: a US Payroll client can ask Deel Support for a year-to-date (YTD) r
 
 ## What Deel charges, as its pricing page showed on December 5, 2026
 
-- Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown.
-- Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk).
-- Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys.
-- Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools.
-- PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity.
-- Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included).
-- Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5.
-
-Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 5, 2026.
-
-Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees. No self-signup button: each plan's button is 'Book a demo'. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 5, 2026.
+Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Deel's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
+Every plan and price line Deel's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
 
 ## Any offer Deel states for new or switching customers
 
@@ -107,21 +97,11 @@ PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 20
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Deel: what its own pages say
-
-**How to cancel.** Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 5, 2026.
-
-Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 5, 2026.
-
-**Your records afterwards.** Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 5, 2026.
-
-While a US payroll client: a year-to-date report (all payroll detail from the start of the year, including employees terminated that year) is requested from Support, which sends it back for review. The article does not say whether this is available after leaving. Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 5, 2026.
-
-Not stated: the article on closing the organization account does not say whether admins can still reach payroll records or tax forms afterwards, or for how long. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 5, 2026.
-
 ## Cancelling Deel
 
-What Deel's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
+Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 5, 2026.
+
+Everything Deel's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
 
 ## Switching between Deel and one other provider
 

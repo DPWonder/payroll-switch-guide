@@ -106,6 +106,25 @@ for p in pages:
         name = next(x["name"] for x in build.PROVIDERS if x["slug"] == p["provider"])
         swapped.setdefault(p["description"].replace(name, "X"), []).append(p["slug"])
 same_but_name = [v for v in swapped.values() if len(v) > 1]
+for v in same_but_name:     # outside audit, round 2: this was only a note; it is a failure now
+    problems.append(f"{v[0]}: its description differs from {', '.join(v[1:])} only by the provider's name")
+# Outside audit, 2026-12-05: within one templated kind, two pages may not share a description once provider names are
+# swapped out; each has to carry a reading of its own page.
+_names = sorted((x["name"] for x in build.PROVIDERS), key=len, reverse=True)
+_kind = lambda p: ("cost" if p.get("cost") else "pair" if p.get("pair") else "vs" if p.get("vs")
+                   else "cancel" if p["slug"].startswith("cancel-") else None)
+_seen = {}
+for p in pages:
+    k = _kind(p)
+    if not k:
+        continue
+    d = p.get("description", "")
+    for n in _names:
+        d = d.replace(n, "X")
+    key = (k, re.sub(r"[A-Z][a-z]+ \d{1,2}, \d{4}", "DATE", d))
+    if key in _seen and not build.is_noindex(p):
+        problems.append(f"{p['slug']}: its description is the same as {_seen[key]}'s with the provider's name swapped")
+    _seen.setdefault(key, p["slug"])
 
 for p in pages:
     s, body = p["slug"], p["body"]
@@ -164,7 +183,7 @@ for p in pages:
         bad("first paragraph is too short to stand alone")
     if "information, not tax, legal or payroll advice" not in body:
         bad("no advice line ('information, not tax, legal or payroll advice')")
-    if p["type"] in NEEDS_WHO and "## Who should not switch now" not in body:
+    if p["type"] in NEEDS_WHO and not (p.get("cost") or p.get("vs")) and "## Who should not switch now" not in body:
         bad("no 'Who should not switch now' section")
     if "## Sources" not in body:
         bad("no Sources section")
@@ -188,6 +207,7 @@ for p in pages:
         elif c["sponsored"] and "earn" not in c["note"]:
             bad("referral link without what the site owner earns")
 
+INBOUND = {}
 if "--built" in sys.argv:
     docs = ROOT / "docs"
     sm = (docs / "sitemap.xml").read_text() if (docs / "sitemap.xml").exists() else ""
@@ -202,10 +222,16 @@ if "--built" in sys.argv:
         h = f.read_text()
         if not (d / "index.md").exists():
             problems.append(f"{p['slug']}: no Markdown copy")
-        if f"<loc>{url}</loc>" not in sm:
-            problems.append(f"{p['slug']}: not in sitemap")
-        if p["slug"] != "index" and f"({url}index.md)" not in llms:      # llms.txt links the Markdown copy of each page
-            problems.append(f"{p['slug']}: not in llms.txt")
+        if build.is_noindex(p):         # a noindex page is built and linked, but is in no sitemap or llms.txt, and says so in its head
+            if f"<loc>{url}</loc>" in sm or f"({url}index.md)" in llms or 'content="noindex,follow"' not in h:
+                problems.append(f"{p['slug']}: marked noindex but is in the sitemap or llms.txt, or its head does not say noindex")
+        else:
+            if f"<loc>{url}</loc>" not in sm:
+                problems.append(f"{p['slug']}: not in sitemap")
+            if p["slug"] != "index" and f"({url}index.md)" not in llms:      # llms.txt links the Markdown copy of each page
+                problems.append(f"{p['slug']}: not in llms.txt")
+            if 'content="noindex' in h:
+                problems.append(f"{p['slug']}: its head says noindex but the page is not marked noindex")
         if 'name="viewport"' not in h or f'rel="canonical" href="{url}"' not in h:
             problems.append(f"{p['slug']}: viewport or canonical missing")
         if h.count("<h1>") != 1:
@@ -251,11 +277,17 @@ if "--built" in sys.argv:
             if not crumbs or len(crumbs["itemListElement"]) < 2 or crumbs["itemListElement"][-1].get("item") != url \
                     or any(not i.get("name") or not i.get("item") for i in crumbs["itemListElement"]):
                 problems.append(f"{p['slug']}: BreadcrumbList JSON-LD missing or does not end at this page")
-        # internal links: question pages under every page; on a provider page each section's question page and its pair pages
-        if p["slug"] != "index":
-            for q in pages:
-                if q["type"] == "question" and not q.get("pair") and q["slug"] != p["slug"] and f'href="{build.BASE}{q["slug"]}/"' not in h:
-                    problems.append(f"{p['slug']}: does not link the question page {q['slug']}")
+        # internal links (changed 2026-12-05 after the outside audit: every page used to carry all 74 question pages).
+        # A page carries at most build.RELATED_MAX links under it; every indexable page must be linked from the home page
+        # and from at least 3 other pages (counted once, below the loop); on a provider page each section's question
+        # page and its pair pages.
+        INBOUND.setdefault(p["slug"], set())
+        for u in set(re.findall(rf'href="{re.escape(build.BASE)}([a-z0-9-]+)/"', h)):
+            if u != p["slug"]:
+                INBOUND.setdefault(u, set()).add(p["slug"])
+        under = sum(len(re.findall("<a ", m)) for m in re.findall(r'<nav class="more".*?</nav>', h, re.S))
+        if under > build.RELATED_MAX + 2:
+            problems.append(f"{p['slug']}: {under} links in the block under the page ({build.RELATED_MAX} at most, plus the link to the full list)")
         if p["type"] == "provider":
             want = {s for ss in build.QUESTION_FOR.values() for s in ss if s in slugs}
             want |= {s for s, ab in build.PAIRS.items() if p["provider"] in ab}
@@ -285,13 +317,20 @@ if "--built" in sys.argv:
         if (docs / forbidden).exists():
             problems.append(f"docs/{forbidden} must not be published")
 
+if "--built" in sys.argv:
+    home_links = INBOUND  # {page: the pages that link it}
+    for p in pages:
+        if p["slug"] in ("index", "404") or p.get("notfound") or build.is_noindex(p):
+            continue
+        frm = home_links.get(p["slug"], set())
+        if "index" not in frm:
+            problems.append(f"{p['slug']}: the home page does not link it")
+        if len(frm - {"index"}) < 3:
+            problems.append(f"{p['slug']}: linked from only {len(frm - {'index'})} pages besides the home page (3 at least)")
 print(f"{len(pages)} pages checked, {len(problems)} problems")
 for x in problems:
     print(" -", x)
 long_titles = sorted(((len(p["title"]), p["slug"]) for p in pages if len(p.get("title", "")) > 75), reverse=True)
 if long_titles:
     print(f"note: {len(long_titles)} page titles (the h1) are over 75 characters; search results get their shorter seo_title")
-if same_but_name:
-    print(f"note: {sum(len(v) for v in same_but_name)} provider descriptions differ only by the provider's name: "
-          + "; ".join(", ".join(v) for v in same_but_name))
 sys.exit(1 if problems else 0)

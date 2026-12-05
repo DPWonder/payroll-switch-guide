@@ -83,23 +83,11 @@ Help articles still use the old plan names (Payroll Core, Premium, Elite); the p
 
 ## What QuickBooks Payroll charges, as its pricing page showed on December 5, 2026
 
-- Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months)
-- Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months)
-- Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months)
-
-Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
-
-70% off the base price for 3 months, banner "SALE EXTENDED ... Ends 12/07". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
-
-No annual contract, cancel anytime. The regular base prices are the first figure on each plan card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
-
-Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
-
-Workers' Comp Payment Service, for a workers' comp policy through NEXT, has its own monthly fee, currently $5, added to the Intuit invoice. It needs an active paid Workforce plan. That insurance is not offered in OH, ND, WA or WY. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months) Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-QuickBooks Payroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
+Every plan and price line QuickBooks Payroll's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
 
 ## Any offer QuickBooks Payroll states for new or switching customers
 
@@ -113,25 +101,11 @@ End date: banner says "Ends 12/07" (no year shown). Fine print gives no date and
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave QuickBooks Payroll: what its own pages say
-
-**How to cancel.** QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
-
-Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
-
-**Notice and fees.** Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
-
-Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 5, 2026.
-
-**Your records afterwards.** QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
-
-**Who files after you leave.** Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
-
-If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
-
 ## Cancelling QuickBooks Payroll
 
-What QuickBooks Payroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
+
+Everything QuickBooks Payroll's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ## Switching between QuickBooks Payroll and one other provider
 

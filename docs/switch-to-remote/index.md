@@ -101,24 +101,11 @@ No page about switching to the US PEO specifically was found; the PEO product pa
 
 ## What Remote charges, as its pricing page showed on December 5, 2026
 
-- Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity.
-- Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included.
-- Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity.
-- Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee.
-- Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company.
-- Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor.
-
-Source: [remote.com/pricing](https://remote.com/pricing), read December 5, 2026.
-
-FAQ: no setup, onboarding or platform fees on any plan. No standard deposit, but Remote may in some circumstances require a refundable reserve payment, disclosed during onboarding. Source: [remote.com/pricing](https://remote.com/pricing), read December 5, 2026.
-
-PEO FAQ says the $99 per employee per month is the administration fee; healthcare premiums, workers' compensation and state unemployment costs are billed separately at cost. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 5, 2026.
-
-Global Payroll page repeats 'Starting at $19 employee per month', calls it flat per-employee-per-month pricing with no onboarding fees, and says it can be self-serve or fully managed. No US-specific price or tier table is shown. Source: [remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll), read December 5, 2026.
+Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Remote's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/)
+Every plan and price line Remote's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/)
 
 ## Any offer Remote states for new or switching customers
 
@@ -132,27 +119,11 @@ Startup discount runs 12 months from signing up and agreeing to the Terms of Ser
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Remote: what its own pages say
-
-**How to cancel.** Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
-
-Help article on cancelling a Remote contract (shown as updated over 1 year ago) is written for employees hired through Remote: all must be off-boarded, Remote processes final salary and payslip, confirms by email and issues the final invoice. It gives no steps for payroll-only customers. Source: [support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract), read December 5, 2026.
-
-**Notice and fees.** Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
-
-General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
-
-**Your records afterwards.** A company account can be deleted only if nobody invited to it has logged in. Where an employee was hired, Remote says it cannot delete all personal data; it archives the profile and erases data in line with the statutory requirements of the worker's jurisdiction. Source: [support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account), read December 5, 2026.
-
-Not stated: the Payroll Services terms do not say how long payroll records or tax forms stay available after the service ends. They say using the platform does not relieve the customer of its own legal duty to keep payroll records. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
-
-**Who files after you leave.** Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
-
-Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
-
 ## Cancelling Remote
 
-What Remote's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/)
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
+
+Everything Remote's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/)
 
 ## Who should not switch now
 

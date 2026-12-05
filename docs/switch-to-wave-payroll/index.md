@@ -71,18 +71,11 @@ All businesses start on Form 941 with a semi-weekly IRS deposit frequency; a bus
 
 ## What Wave Payroll charges, as its pricing page showed on December 5, 2026
 
-- US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)
-- Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it.
-
-Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
-
-Prices apply to new payroll customers who signed up after April 2, 2025. Since then the US price is the same in all states, as tax service now covers all 50 states. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
-
-Billed on the first day of each month: the current month's base fee plus the previous month's employee and contractor fees. The first bill has only the base fee; activating in the last 10 days of a month gives a pro-rated first base fee. Sales tax is charged where required. An active employee counts even if not paid that period. Source: [support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing), read December 4, 2026.
+US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Wave Payroll's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/)
+Every plan and price line Wave Payroll's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/)
 
 ## Any offer Wave Payroll states for new or switching customers
 
@@ -92,27 +85,11 @@ The trial starts when the first payroll is approved (the FAQ says 'Upon processi
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Wave Payroll: what its own pages say
-
-**How to cancel.** Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
-
-Instead of cancelling, payroll can be paused on a limited-access subscription for up to 6 months at a time; when it ends, the full-access fee is charged again. Source: [support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription), read December 4, 2026.
-
-**Notice and fees.** No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
-
-**Your records afterwards.** At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
-
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
-
-**Who files after you leave.** Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 4, 2026.
-
-Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 4, 2026.
-
-If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 4, 2026.
-
 ## Cancelling Wave Payroll
 
-What Wave Payroll's own pages say about cancelling, notice, fees and records afterwards is on [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/)
+No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
+
+Everything Wave Payroll's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/)
 
 ## Switching between Wave Payroll and one other provider
 

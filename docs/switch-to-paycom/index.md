@@ -61,15 +61,11 @@ Article: an EIN change (acquisition/restructuring), not a provider change, cause
 
 ## What Paycom charges, as its pricing page showed on December 5, 2026
 
-- No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees.
-
-Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 5, 2026.
-
-Get a quote only. FAQ: one-time implementation fee included in quote; no third-party integrations required. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 5, 2026.
+No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Paycom's price on a page of its own, with its offers and the fees its pages state outside the plan price, is on [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/)
+Every plan and price line Paycom's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/)
 
 ## Any offer Paycom states for new or switching customers
 
