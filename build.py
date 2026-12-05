@@ -893,7 +893,8 @@ def counts():
     return {"n": len(PROVIDERS), "priced": len(priced), "unpriced": len(PROVIDERS) - len(priced), "cutoff": len(cut),
             "timed": len(timed), "offers": len(offers), "mid": len(mid), "w2": len(w2),
             "names": ", ".join(p["name"] for p in PROVIDERS),
-            "day": long(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else ""}
+            "day": long(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else "",
+            "year": max(read_day(p["slug"]) for p in PROVIDERS)[:4] if PROVIDERS else ""}
 
 
 def expand(body, pages_by_type):
@@ -1063,6 +1064,8 @@ def all_pages():
             pg["cta"] = cost_cta(next(p for p in PROVIDERS if p["slug"] == pg["cost"]))
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
+        if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
+            pg["seo_title"] = expand(pg["seo_title"], by_type)
     SITE_PAGES[:] = hand + prov
     HOME_IDS.clear()                # the home page's section anchors, for the breadcrumb's middle step
     HOME_IDS.update(i for pg in hand if pg["slug"] == "index" for i in re.findall(r'id="([^"]+)"', to_html(pg["body"])))

@@ -7,7 +7,7 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 
 ## Read every day
 
-- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md): Each payroll provider's published plan prices, read from its own pricing page every day, with the date, a link, and every earlier reading kept.
+- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md): Small business payroll software pricing per month on December 4, 2026: what Gusto, ADP, Paychex, QuickBooks Payroll, OnPay and others show on their own pages.
 - [Is there a free data file of payroll provider prices, offers and switch times?](https://payrollswitchguide.com/payroll-switching-data/index.md): Free CSV files of what US payroll providers' own pages state about switch time, setup cost, offers and prices, each row dated and linked.
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/index.md): Offers each payroll provider states on its own page for new or switching customers, with its terms and end date, read and dated.
 - [All provider readings (CSV)](https://payrollswitchguide.com/data/provider-facts.csv): one row per fact, with the provider's page and the date read.
