@@ -55,3 +55,10 @@ except Exception as e:
     print("IndexNow ping failed:", e)
 PY
 
+# Brave (the search behind Claude) takes pages only by hand, so publishing does it: the new pages and the ones whose
+# title or description changed since Brave last got them, 8 at most, in the background, 100 s apart, through the line.
+B=$(python3 owner/tools/weak_spots.py brave-pending --max 8 --queue 2>/dev/null || true)
+if [ -n "$B" ]; then
+  nohup sh owner/tools/brave_submit_run.sh $B >> "$HOME/Products/_work/payroll-switch/brave-queue.out" 2>&1 &
+  echo "Brave: $(echo "$B" | wc -l | tr -d ' ') pages queued in the background (owner/brave-submit.log)."
+fi

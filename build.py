@@ -196,11 +196,21 @@ def referral_links_md():
 
 def earns_today_md():
     if not any(v.get("approved") for v in LINKS.values()):
-        return ('As of December 2, 2026, this site earns nothing. Every link to a payroll provider on it is a plain link to '
+        return ('Today this site earns nothing. Every link to a payroll provider on it is a plain link to '
                 'that provider\'s own public page, and each button says so: "This is not a referral link."')
     return ("Some provider buttons on this site are referral links. Each one is listed below, with the program and what the "
             "site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link "
             'to the provider\'s own page and says so: "This is not a referral link."')
+
+
+def earns_short_md():
+    """The same fact as earns_today_md(), for a page that has no list of the links below it."""
+    if not any(v.get("approved") for v in LINKS.values()):
+        return ("Today this site earns nothing. Every link to a payroll provider on it is a plain link to that provider's "
+                'own public page, and each button says so: "This is not a referral link."')
+    return ("Some provider buttons on this site are referral links. Each one says so beside the button, with the program and "
+            "what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page "
+            'and says so: "This is not a referral link."')
 
 
 def cta_for(p):
@@ -1052,7 +1062,7 @@ def all_pages():
         if pg["slug"] == "index" and PAIRS and "{{list:pairs}}" not in pg["body"]:
             # B: the home page lists the switch-from-<a>-to-<b> pages in their own group, right after the questions
             pg["body"] = pg["body"].replace("{{list:questions}}", "{{list:questions}}\n\n## " + PAIR_HEAD + " {#pairs}\n\n{{list:pairs}}", 1)
-        pg["body"] = pg["body"].replace("{{referral_links}}", referral_links_md()).replace("{{earns_today}}", earns_today_md())
+        pg["body"] = pg["body"].replace("{{referral_links}}", referral_links_md()).replace("{{earns_today}}", earns_today_md()).replace("{{earns_short}}", earns_short_md())
         pg["body"] = expand(pg["body"], by_type)
         if pg.get("pair"):          # the joining provider's button: its approved referral link from links.json, else its own page
             pg["cta"] = cta_for(next(p for p in PROVIDERS if p["slug"] == pg["pair"][1]))
@@ -1064,6 +1074,10 @@ def all_pages():
             pg["body"] = with_pair_table(pg["body"], pg["vs"], sides=("", ""))
         if pg.get("cost"):          # J: the provider's approved, disclosed referral link, else its own pricing page
             pg["cta"] = cost_cta(next(p for p in PROVIDERS if p["slug"] == pg["cost"]))
+        if pg["slug"].endswith("-payroll-fees") or pg["slug"].endswith("-fees"):   # M: a fees page carries its provider's button too
+            fp = next((p for p in PROVIDERS if pg["slug"] in (f"{p['slug']}-fees", f"{p['slug']}-payroll-fees")), None)
+            if fp:
+                pg["cta"] = cost_cta(fp)
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed

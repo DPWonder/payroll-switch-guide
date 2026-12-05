@@ -59,7 +59,7 @@ It depends on the provider. On {{n:day}}, {{n:timed}} of the {{n:n}} providers r
 
 ### Does this site earn money from the providers it lists?
 
-Not today. Every provider link on this site is a plain link, labelled as not a referral link. If that changes, the link is disclosed beside the button with what the site earns. See [how this site earns](/disclosure/).
+{{earns_short}} See [how this site earns](/disclosure/).
 
 ## Sources
 

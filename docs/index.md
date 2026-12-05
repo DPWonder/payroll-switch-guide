@@ -183,7 +183,7 @@ It depends on the provider. On December 5, 2026, 18 of the 18 providers read sta
 
 ### Does this site earn money from the providers it lists?
 
-Not today. Every provider link on this site is a plain link, labelled as not a referral link. If that changes, the link is disclosed beside the button with what the site earns. See [how this site earns](https://payrollswitchguide.com/disclosure/).
+Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
 
 ## Sources
 

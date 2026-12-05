@@ -29,7 +29,7 @@ No offer for new or switching customers was shown on the pages read for: Justwor
 
 ## Links on this page
 
-Every provider link on this site today is a plain link to the provider's own page. None is a referral link, and this site earns nothing if you use one. If that changes, the link is disclosed beside the button with what the site earns. See [how this site earns](https://payrollswitchguide.com/disclosure/).
+The provider links in the table on this page are plain links to each provider's own page, and none is a referral link. Other pages of this site carry referral links, each disclosed beside its button: Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
 
 ## Before you take an offer
 
@@ -50,7 +50,7 @@ Where a provider states an end date, it is shown in the table with a link to the
 
 ### Does this site get paid when I take an offer?
 
-No. Every provider link on this site today is a plain link, not a referral link. If a referral link is ever added, it is disclosed beside the button with what the site earns.
+The links in the table on this page are plain links, not referral links. Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
 
 ## Sources
 

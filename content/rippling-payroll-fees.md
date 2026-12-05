@@ -7,7 +7,7 @@ dated: reading
 checked: 2026-12-04
 description: What Rippling's own pages say it charges outside the plan price: setup, add-ons, year-end forms and fees at the end. Dated and linked.
 ---
-On {{pday:rippling,pricing_note}}, Rippling's own pages said its Implementation Manager's help is free of charge, that running payroll more often or in more than one state has no extra charge, and that printing and mailing W-2s or 1099s costs a small fee whose amount is not shown ([Rippling's pricing page]({{purl:rippling,pricing_note}})).
+On {{pday:rippling,pricing_note}}, Rippling's own pages said its Implementation Manager's help is free of charge, that running payroll more often or in more than one state has no extra charge, and that printing and mailing W-2s or 1099s costs a small fee whose amount is not shown ([Rippling's small business page](https://www.rippling.com/solutions/small-businesses) and [its payroll page](https://www.rippling.com/products/payroll)).
 
 This page lists what Rippling's own public pages say it charges outside its plan price: setup, add-ons, year-end forms and anything at the end. Each line has the day it was read and a link to the page it came from. Where a page gave no amount, or was silent, this page says so. It works out no total for a business and does not say whether a fee is high or low. The fees a business pays are the ones in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

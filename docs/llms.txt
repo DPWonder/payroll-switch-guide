@@ -161,7 +161,7 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 ## About this site
 
 - [About Payroll Switch Guide](https://payrollswitchguide.com/about/index.md): A small independent site that reads what each payroll provider's own pages say about switching to it, and dates and links every fact.
-- [How this site earns, and what every link is](https://payrollswitchguide.com/disclosure/index.md): Payroll Switch Guide earns nothing today. If a provider's referral link is ever added, it is named beside the button with what the site earns.
+- [How this site earns, and what every link is](https://payrollswitchguide.com/disclosure/index.md): How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/index.md): Every provider fact on Payroll Switch Guide is read from that provider's own public page, dated and linked. Here is the method and its limits.
 
 ## Optional

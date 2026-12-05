@@ -4,7 +4,7 @@ seo_title: How Payroll Switch Guide earns, and what every link is
 slug: disclosure
 type: site
 checked: 2026-12-02
-description: Payroll Switch Guide earns nothing today. If a provider's referral link is ever added, it is named beside the button with what the site earns.
+description: How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.
 ---
 {{earns_today}}
 

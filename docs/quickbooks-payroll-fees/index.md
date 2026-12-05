@@ -80,4 +80,6 @@ Every line from QuickBooks Payroll above links the page of QuickBooks Payroll's 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 
+[Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
+
 This page is information, not tax, legal or payroll advice.

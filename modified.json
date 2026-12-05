@@ -8,8 +8,8 @@
   "modified": "2026-12-04T22:33:36-08:00"
  },
  "adp-payroll-fees": {
-  "hash": "5e90f18d019ab4cf93f4723a966ab1c0",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "a441d432aa331d0b9a75a38981ea570d",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "can-i-switch-payroll-providers-mid-year": {
   "hash": "7aedb3e0b5b4c7dd94d3823d0da8607f",
@@ -80,8 +80,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "disclosure": {
-  "hash": "4315642d3eee8bdf744d3b4387a585e8",
-  "modified": "2026-12-04T16:28:54-08:00"
+  "hash": "a861f31341a1a392211dab5b3e03a11a",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "do-i-need-a-new-form-8655-when-i-switch-payroll-providers": {
   "hash": "e49fb0051dbde27840459f4e5154b60e",
@@ -108,8 +108,8 @@
   "modified": "2026-12-04T22:33:36-08:00"
  },
  "gusto-payroll-fees": {
-  "hash": "1fb3cda6fd29275d867a427fd17e8b0f",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "ac8a6c9ec57c0a11907ca2517bd6eb6d",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "how-do-i-pay-employees": {
   "hash": "8c90050820e731a1ec42317dbd1db7ed",
@@ -144,8 +144,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "4b78d4adbdcd685345afd70b1c0d18ff",
-  "modified": "2026-12-05T04:24:18-08:00"
+  "hash": "e44ccdfa74e9c8dee9b932297a90c70f",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "f22fd1386addbddc04cfe0436391a5b0",
@@ -156,8 +156,8 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "offers": {
-  "hash": "72a62a6ac375ec0c15b68080015be928",
-  "modified": "2026-12-05T04:22:46-08:00"
+  "hash": "88f19cbc19c84905a8229221a29909b6",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "5c8b69cd6a3f5347bf83b9b98b51f9ef",
@@ -208,8 +208,8 @@
   "modified": "2026-12-05T04:22:46-08:00"
  },
  "quickbooks-payroll-fees": {
-  "hash": "68e8b4b3e63c1971d8cd9ad57cba1a71",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "b21dfd1ec15a22fede4422d2bde9d0a3",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "remote-payroll-cost": {
   "hash": "7b6a4f3727af2464056a34a159bdba79",
@@ -220,40 +220,40 @@
   "modified": "2026-12-04T22:33:36-08:00"
  },
  "rippling-payroll-fees": {
-  "hash": "3d26967fcac47558426abb3e034bbf27",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "1a260792894e4b5ade92a6242ba3f912",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-adp": {
-  "hash": "f30b28a280b73c71adc86793dadc0724",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "2526fe3a835afdd69c0f4bbe5b922f6f",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-deel": {
-  "hash": "4e131c2cbad9b553b4189f7ca62fe1e9",
-  "modified": "2026-12-04T16:36:08-08:00"
+  "hash": "1e35fefa246296f647f125e1d0a240b0",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-gusto": {
-  "hash": "1a2837bc506ac819a7633dfd2ed70803",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "9bb791a523f40bd2464bf9fa1924aa20",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-justworks": {
-  "hash": "f9419934cedb3212e30a0250ac210e78",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "5254c4abb78660f3838d683949f25421",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-onpay": {
-  "hash": "fcd51c1d1561be742f7b18874e26b8b9",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "cbf6108ca3fa2ba551af8b8523646eda",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-paychex": {
-  "hash": "3e9cd91bb38bb4dc72537dbd27211d3c",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "1bae06feb448024c860deb5baf4846ea",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-paylocity": {
-  "hash": "c52f3ef1e70925a2b2dfeca513e14bd1",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "1fe3e00b4df6959d658143bff5907cf9",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-quickbooks-payroll": {
-  "hash": "e1c62e5ad1b6f2d2bd69dc650b23ea53",
-  "modified": "2026-12-05T04:22:46-08:00"
+  "hash": "241575a3cb94429fe54ccae7281d0212",
+  "modified": "2026-12-05T05:48:49-08:00"
  },
  "social-security-wage-base-2027": {
   "hash": "c4be2f66bcf29563f19d54a75186c838",

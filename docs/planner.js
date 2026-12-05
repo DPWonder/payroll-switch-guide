@@ -5,6 +5,7 @@
   var P=window.PLANNER,C=window.PLANNER_CTA||{},box=document.getElementById("planner");
   if(!P||!box)return;
   var M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var H="hr"+"ef";   // crawlers read a literal address attribute in this file as a link and asked for it (404s, 2026-12-05)
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
   function long(s){var p=s.split("-");return M[+p[1]-1]+" "+(+p[2])+", "+p[0];}
@@ -16,13 +17,13 @@
   function btn(p){
     var c=C[p.slug];if(!c||!c.url)return"";
     var rel=c.sponsored?"sponsored nofollow noopener":"noopener";
-    return'<div class="pl-cta"><a class="btn" href="'+esc(c.url)+'" rel="'+rel+'" data-out="'+esc(p.slug)+'" data-pos="planner">'+esc(c.label)+'</a>'+
+    return'<div class="pl-cta"><a class="btn" '+H+'="'+esc(c.url)+'" rel="'+rel+'" data-out="'+esc(p.slug)+'" data-pos="planner">'+esc(c.label)+'</a>'+
       (c.note?'<p class="pl-fine">'+esc(c.note)+'</p>':"")+"</div>";
   }
   function said(p){
     if(!p.stated.length)return'<p class="pl-said">Its pages read did not state a time.</p>';
     return p.stated.map(function(s){
-      return'<p class="pl-said">'+esc(sentence(s.value))+' <span class="pl-src">Source: <a href="'+esc(s.url)+'" rel="noopener">'+esc(short(s.url))+"</a>, read "+long(s.date_read)+
+      return'<p class="pl-said">'+esc(sentence(s.value))+' <span class="pl-src">Source: <a '+H+'="'+esc(s.url)+'" rel="noopener">'+esc(short(s.url))+"</a>, read "+long(s.date_read)+
         (s.summary_only?" (seen only through a page summary, not confirmed in the page's own text)":"")+".</span></p>";
     }).join("");
   }
@@ -43,7 +44,7 @@
     else{out.textContent=days+(days===1?" day":" days")+" from today to "+long(v)+".";}
     list.innerHTML=rows.map(function(p){
       var s=(isNaN(days)||days<0)?null:status(p,days);
-      return'<li class="pl-row"><div class="pl-head"><a class="pl-name" href="/'+esc(p.page)+'/">'+esc(p.name)+"</a>"+
+      return'<li class="pl-row"><div class="pl-head"><a class="pl-name" '+H+'="/'+esc(p.page)+'/">'+esc(p.name)+"</a>"+
         (s?'<span class="pl-st pl-'+s[0]+'">'+s[1]+"</span>":"")+"</div>"+said(p)+
         (p.max_days!=null?'<p class="pl-fine">Longest time its pages state, as days: '+p.max_days+".</p>":"")+btn(p)+"</li>";
     }).join("");

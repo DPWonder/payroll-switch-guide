@@ -82,6 +82,10 @@ for p in build.PROVIDERS:
                 problems.append(f"providers.json {p['slug']}: figure {num!r} in its description is not in its readings")
 
 approved = {v["url"] for v in build.LINKS.values() if v.get("approved")}
+# Outside audit, 2026-12-05: three live pages still said "every link is a plain link" a day after the first referral link
+# went live. Once any link is approved, a page that says the site has none, or earns nothing, fails the check.
+STALE_EARNS = re.compile(r"earns nothing today|Every provider link on this site[^.]{0,40}plain link|None is a referral link, and this site|"
+                         r"Not today\. Every provider link|As of December 2, 2026, this site earns nothing", re.I)
 
 # what a search result shows: the <title> and the description. No two pages may share either, and none may be cut.
 head_titles, descriptions = {}, {}
@@ -118,6 +122,10 @@ for p in pages:
         bad("unexpanded {{token}}")
     if re.search(r"^[-*] *$", body, re.M):
         bad("empty bullet (a token pointing at a reading that does not exist?)")
+    if approved:
+        m = STALE_EARNS.search(body + "\n" + p.get("description", ""))
+        if m:
+            bad(f"says the site has no referral link or earns nothing, but links.json has an approved one: {m.group(0)!r}")
     main = body.split("## Sources")[0]
     text = re.sub(r"\]\([^)]*\)", "]", main)
     # what a provider's own page said is a reading, shown under "its page said"; the word rules are for OUR words only

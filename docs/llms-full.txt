@@ -187,7 +187,7 @@ It depends on the provider. On December 5, 2026, 18 of the 18 providers read sta
 
 ### Does this site earn money from the providers it lists?
 
-Not today. Every provider link on this site is a plain link, labelled as not a referral link. If that changes, the link is disclosed beside the button with what the site earns. See [how this site earns](https://payrollswitchguide.com/disclosure/).
+Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
 
 ## Sources
 
@@ -620,7 +620,7 @@ No offer for new or switching customers was shown on the pages read for: Justwor
 
 ## Links on this page
 
-Every provider link on this site today is a plain link to the provider's own page. None is a referral link, and this site earns nothing if you use one. If that changes, the link is disclosed beside the button with what the site earns. See [how this site earns](https://payrollswitchguide.com/disclosure/).
+The provider links in the table on this page are plain links to each provider's own page, and none is a referral link. Other pages of this site carry referral links, each disclosed beside its button: Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
 
 ## Before you take an offer
 
@@ -641,7 +641,7 @@ Where a provider states an end date, it is shown in the table with a link to the
 
 ### Does this site get paid when I take an offer?
 
-No. Every provider link on this site today is a plain link, not a referral link. If a referral link is ever added, it is disclosed beside the button with what the site earns.
+The links in the table on this page are plain links, not referral links. Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
 
 ## Sources
 
@@ -732,6 +732,8 @@ Every line from ADP above links the page of ADP's it was read from. The pages re
 - [ADP: adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) (read December 2, 2026)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+
+[Open ADP's own pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages). This is not a referral link. This site earns nothing if you use it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -3234,6 +3236,8 @@ Every line from Gusto above links the page of Gusto's it was read from. The page
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 
+[Open Gusto's own pricing page](https://gusto.com/product/pricing). This is not a referral link. This site earns nothing if you use it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -4554,6 +4558,8 @@ Every line from QuickBooks Payroll above links the page of QuickBooks Payroll's 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 
+[Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -4563,7 +4569,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-payroll-fees/
 Checked: 2026-12-05
 
-On December 5, 2026, Rippling's own pages said its Implementation Manager's help is free of charge, that running payroll more often or in more than one state has no extra charge, and that printing and mailing W-2s or 1099s costs a small fee whose amount is not shown ([Rippling's pricing page](https://www.rippling.com/pricing)).
+On December 5, 2026, Rippling's own pages said its Implementation Manager's help is free of charge, that running payroll more often or in more than one state has no extra charge, and that printing and mailing W-2s or 1099s costs a small fee whose amount is not shown ([Rippling's small business page](https://www.rippling.com/solutions/small-businesses) and [its payroll page](https://www.rippling.com/products/payroll)).
 
 This page lists what Rippling's own public pages say it charges outside its plan price: setup, add-ons, year-end forms and anything at the end. Each line has the day it was read and a link to the page it came from. Where a page gave no amount, or was silent, this page says so. It works out no total for a business and does not say whether a fee is high or low. The fees a business pays are the ones in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -4639,6 +4645,8 @@ Every line from Rippling above links the page of Rippling's it was read from. Th
 - [Rippling: rippling.com/implementation](https://www.rippling.com/implementation) (read December 5, 2026)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+
+[Open Rippling's payroll page (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -11130,7 +11138,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-adp/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -11312,7 +11320,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-deel/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Deel's own [pricing page](https://www.deel.com/pricing/), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Deel's own [pricing page](https://www.deel.com/pricing/), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -11504,7 +11512,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-gusto/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Gusto's own [pricing page](https://gusto.com/product/pricing), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Gusto's own [pricing page](https://gusto.com/product/pricing), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -11696,7 +11704,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-justworks/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Justworks's own [pricing page](https://www.justworks.com/pricing), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Justworks's own [pricing page](https://www.justworks.com/pricing), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -11884,7 +11892,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-onpay/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -12088,7 +12096,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-paychex/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -12268,7 +12276,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-paylocity/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Paylocity's own [pricing page](https://www.paylocity.com/who-we-serve/company-size/small/), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and Paylocity's own [pricing page](https://www.paylocity.com/who-we-serve/company-size/small/), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -12448,7 +12456,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/
 Checked: 2026-12-05
 
-On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On December 5, 2026, this site read Rippling's own [pricing page](https://www.rippling.com/pricing) and QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

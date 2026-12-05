@@ -6,7 +6,7 @@ dated: reading
 checked: 2026-12-04
 description: Rippling and ADP side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
 ---
-On {{pday:rippling,plan}}, this site read Rippling's own [pricing page]({{purl:rippling,plan}}) and ADP's own [pricing page]({{purl:adp,plan}}), along with each one's pages on switching and cancelling (plain links, not referral links). This page puts what those pages say next to each other, topic by topic, and stops there.
+On {{pday:rippling,plan}}, this site read Rippling's own [pricing page]({{purl:rippling,plan}}) and ADP's own [pricing page]({{purl:adp,plan}}), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
