@@ -9,11 +9,11 @@ So leaving a PEO is not like moving between two payroll services. With a payroll
 
 ## Whose number the filings were under while you were in the PEO
 
-On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 4, 2026.
+On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
 
-Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 4, 2026.
+Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
 
-W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 4, 2026.
+W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 5, 2026.
 
 A payroll service works differently:
 
@@ -30,11 +30,11 @@ Whether your PEO is certified (a CPEO) changes who is liable; the difference is 
 
 - Justworks' help article on moving from its PEO to a payroll provider, read December 2, 2026, said the business must register state withholding and unemployment accounts under its own EIN, buy its own workers' compensation, and re-enter its data, because it cannot be carried over ([Justworks, Moving From a PEO to a Payroll Provider](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider)).
 
-Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 4, 2026.
+Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 5, 2026.
 
-PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 4, 2026.
+PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 5, 2026.
 
-Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 4, 2026.
+Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 5, 2026.
 
 ## State unemployment accounts
 

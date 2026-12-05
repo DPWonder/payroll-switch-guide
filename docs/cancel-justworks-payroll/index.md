@@ -1,7 +1,7 @@
 # How do I cancel Justworks Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-justworks-payroll/
-Checked: 2026-12-04
+Checked: 2026-12-05
 
 On December 4, 2026, Justworks's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 4, 2026.
 

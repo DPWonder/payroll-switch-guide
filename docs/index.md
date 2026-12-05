@@ -1,9 +1,9 @@
 # What does each payroll provider say about switching to it?
 
 Source: https://payrollswitchguide.com/
-Checked: 2026-12-04
+Checked: 2026-12-05
 
-On December 4, 2026, 12 of the 18 payroll providers this site reads showed a monthly price on their own public pages, 18 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 5, 2026, 12 of the 18 payroll providers this site reads showed a monthly price on their own public pages, 18 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -59,6 +59,8 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
+- [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
+- [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
 - [What fees does QuickBooks Payroll charge on top of its plan price?](https://payrollswitchguide.com/quickbooks-payroll-fees/)
 - [What fees does Rippling charge on top of its plan price?](https://payrollswitchguide.com/rippling-payroll-fees/)
@@ -172,11 +174,11 @@ A switch is not always the right move this month. Each provider page lists the c
 
 ### Can I switch payroll providers at any time of year?
 
-Of the 18 providers read on December 4, 2026, 17 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Of the 18 providers read on December 5, 2026, 17 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 4, 2026, 18 of the 18 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+It depends on the provider. On December 5, 2026, 18 of the 18 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ### Does this site earn money from the providers it lists?
 

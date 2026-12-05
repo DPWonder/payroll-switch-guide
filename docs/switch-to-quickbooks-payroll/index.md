@@ -1,9 +1,9 @@
 # How do I switch to QuickBooks Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
-Checked: 2026-12-04
+Checked: 2026-12-05
 
-On December 4, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
+On December 5, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
 
 **How long a switch takes, from QuickBooks Payroll's own pages:** No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Every reading on timing, with its link, is under "How long QuickBooks Payroll says a switch takes" below.
 
@@ -45,7 +45,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 ## Who does the setup, and what QuickBooks Payroll says it costs
 
-Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
 Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 4, 2026.
 
@@ -77,23 +77,23 @@ The same reading for every provider this site reads, on one page: [Who files the
 
 Pay history can be edited only until a paycheck has been created; after that the customer must contact support. In the import route, tax matching locks once you continue. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 4, 2026.
 
-Fine print: automated tax payments and filings cover federal and state only; local taxes need the user to print and upload forms; Workforce Payroll (lowest plan) has no local tax payments or filings. E-services enrollment required. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Fine print: automated tax payments and filings cover federal and state only; local taxes need the user to print and upload forms; Workforce Payroll (lowest plan) has no local tax payments or filings. E-services enrollment required. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
 Help articles still use the old plan names (Payroll Core, Premium, Elite); the pricing page now sells Workforce Payroll, Workforce Premium, Workforce Elite. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 4, 2026.
 
-## What QuickBooks Payroll charges, as its pricing page showed on December 4, 2026
+## What QuickBooks Payroll charges, as its pricing page showed on December 5, 2026
 
 - Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months)
 - Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months)
 - Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months)
 
-Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
-70% off the base price for 3 months, banner "Ends 12/04". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+70% off the base price for 3 months, banner "SALE EXTENDED ... Ends 12/07". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
-No annual contract, cancel anytime. The regular base prices are the first figure on each plan card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+No annual contract, cancel anytime. The regular base prices are the first figure on each plan card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
-Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
 Workers' Comp Payment Service, for a workers' comp policy through NEXT, has its own monthly fee, currently $5, added to the Intuit invoice. It needs an active paid Workforce plan. That insurance is not offered in OH, ND, WA or WY. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
 
@@ -103,13 +103,13 @@ QuickBooks Payroll's price on a page of its own, with its offers and the fees it
 
 ## Any offer QuickBooks Payroll states for new or switching customers
 
-"Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
-Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
-Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
-End date: banner says "Ends 12/04". Fine print gives no date and says Intuit may modify or end the offer at any time. Free trial likewise excludes per-employee, per-contractor and state tax filing fees and auto-charges at the end. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+End date: banner says "Ends 12/07" (no year shown). Fine print gives no date and says Intuit may modify or terminate the offer at any time. Free trial likewise excludes per-employee, per-contractor and state tax filing fees and auto-charges at the end. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -121,7 +121,7 @@ Only the Master Administrator or Company Administrator sees the cancel option; i
 
 **Notice and fees.** Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
 
-Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 4, 2026.
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 5, 2026.
 
 **Your records afterwards.** QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
 
@@ -159,15 +159,15 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ### How long does it take to switch to QuickBooks Payroll?
 
-QuickBooks Payroll's own page, read December 4, 2026, said: No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run.
+QuickBooks Payroll's own page, read December 5, 2026, said: No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run.
 
 ### What does QuickBooks Payroll need from my old payroll provider?
 
-QuickBooks Payroll's own page, read December 4, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
+QuickBooks Payroll's own page, read December 5, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
 
 ### Can I switch to QuickBooks Payroll in the middle of the year?
 
-QuickBooks Payroll's own page, read December 4, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
+QuickBooks Payroll's own page, read December 5, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
 
 ## Sources
 
@@ -176,9 +176,9 @@ QuickBooks Payroll's own page, read December 4, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US) (read December 4, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/) (read December 4, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/di...](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US) (read December 4, 2026)
-- [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 4, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 5, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) (read December 4, 2026)
-- [QuickBooks Payroll: intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/) (read December 4, 2026)
+- [QuickBooks Payroll: intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

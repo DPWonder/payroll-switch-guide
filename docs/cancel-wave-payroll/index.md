@@ -1,7 +1,7 @@
 # How do I cancel Wave Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-wave-payroll/
-Checked: 2026-12-04
+Checked: 2026-12-05
 
 On December 4, 2026, Wave Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
 
@@ -29,7 +29,7 @@ The notice and any fee that apply to a business are the ones in its own Wave Pay
 
 At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
 
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 4, 2026.
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
 
 The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -87,7 +87,7 @@ What Wave Payroll's own pages said about records and forms after a customer canc
 
 At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
 
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 4, 2026.
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
 
 What Wave Payroll's own pages said about who files after a customer leaves:
 

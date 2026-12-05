@@ -1,9 +1,9 @@
 # How do I switch to TriNet, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-trinet/
-Checked: 2026-12-04
+Checked: 2026-12-05
 
-On December 4, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
+On December 5, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
 
 **How long a switch takes, from TriNet's own pages:** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Every reading on timing, with its link, is under "How long TriNet says a switch takes" below.
 
@@ -11,71 +11,71 @@ Everything below is what TriNet's own public pages said on the date shown, each 
 
 ## The steps TriNet describes
 
-Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 4, 2026.
+Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 5, 2026.
 
 ## What TriNet says it needs from your old provider
 
-Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 4, 2026.
+Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long TriNet says a switch takes
 
-Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 4, 2026.
+Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether TriNet brings over your payroll history
 
-TriNet's pages read on December 4, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 5, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what TriNet says it costs
 
-Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 4, 2026.
+Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date TriNet states
 
-TriNet's pages read on December 4, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 5, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to TriNet mid-year or mid-quarter
 
-TriNet's pages read on December 4, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 5, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to TriNet
 
-On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 4, 2026.
+On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
 
-Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 4, 2026.
+Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
 
-W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 4, 2026.
+W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things TriNet's pages say about switching
 
-Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 4, 2026.
+Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 5, 2026.
 
-PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 4, 2026.
+PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 5, 2026.
 
-Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 4, 2026.
+Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 5, 2026.
 
-## What TriNet charges, as its pricing page showed on December 4, 2026
+## What TriNet charges, as its pricing page showed on December 5, 2026
 
 - No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.
 
-Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 4, 2026.
+Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
 
-Quote via 3-step process; price depends on size, industry, location and services. Benefits premiums and payroll taxes are outside the PEPM fee. TriNet requires a minimum worksite employee count (number not stated on pricing page). Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 4, 2026.
+Quote via 3-step process; price depends on size, industry, location and services. Benefits premiums and payroll taxes are outside the PEPM fee. TriNet requires a minimum worksite employee count (number not stated on pricing page). Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
 
-HR Plus (ASO) page shows no prices. Source: [trinet.com/hr-plus](https://www.trinet.com/hr-plus), read December 4, 2026.
+HR Plus (ASO) page shows no prices. Source: [trinet.com/hr-plus](https://www.trinet.com/hr-plus), read December 5, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -83,7 +83,7 @@ TriNet's price on a page of its own, with its offers and the fees its pages stat
 
 ## Any offer TriNet states for new or switching customers
 
-Not stated: no customer offer found. (A referrer promotion runs Nov 16 - Dec 4, 2026: $200 Visa gift card instead of $100 for a completed first meeting.) Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 4, 2026.
+Not stated: no customer offer found. The referrals page still shows a referrer promotion dated November 16 to December 4, 2026 (a $200 Visa gift card instead of $100 for a completed first meeting); that period ended on December 4, 2026. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -98,27 +98,27 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ### How long does it take to switch to TriNet?
 
-TriNet's own page, read December 4, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
+TriNet's own page, read December 5, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
 
 ### What does TriNet charge per month?
 
-On December 4, 2026, TriNet's pricing page showed: No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.
+On December 5, 2026, TriNet's pricing page showed: No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.
 
 ### Who files the W-2s after I switch to TriNet?
 
-TriNet's own page, read December 4, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
+TriNet's own page, read December 5, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
 
 ## Sources
 
-- [TriNet: trinet.com/payroll](https://www.trinet.com/payroll) (read December 4, 2026)
-- [TriNet: trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation) (read December 4, 2026)
-- [TriNet: trinet.com/peo/pricing](https://www.trinet.com/peo/pricing) (read December 4, 2026)
-- [TriNet: trinet.com/faqs](https://www.trinet.com/faqs) (read December 4, 2026)
-- [TriNet: trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one) (read December 4, 2026)
-- [TriNet: trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters) (read December 4, 2026)
-- [TriNet: trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs) (read December 4, 2026)
-- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 4, 2026)
-- [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 4, 2026)
+- [TriNet: trinet.com/payroll](https://www.trinet.com/payroll) (read December 5, 2026)
+- [TriNet: trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation) (read December 5, 2026)
+- [TriNet: trinet.com/peo/pricing](https://www.trinet.com/peo/pricing) (read December 5, 2026)
+- [TriNet: trinet.com/faqs](https://www.trinet.com/faqs) (read December 5, 2026)
+- [TriNet: trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one) (read December 5, 2026)
+- [TriNet: trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters) (read December 5, 2026)
+- [TriNet: trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs) (read December 5, 2026)
+- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 5, 2026)
+- [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

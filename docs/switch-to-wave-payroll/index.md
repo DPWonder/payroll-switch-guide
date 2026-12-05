@@ -1,9 +1,9 @@
 # How do I switch to Wave Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-wave-payroll/
-Checked: 2026-12-04
+Checked: 2026-12-05
 
-On December 4, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
+On December 5, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
 
 **How long a switch takes, from Wave Payroll's own pages:** After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Every reading on timing, with its link, is under "How long Wave Payroll says a switch takes" below.
 
@@ -25,7 +25,7 @@ The same reading for every provider this site reads, on one page: [What reports 
 
 After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 4, 2026.
 
-Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
@@ -39,7 +39,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 ## Who does the setup, and what Wave Payroll says it costs
 
-The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -69,14 +69,14 @@ Wave partners with Check to provide US payroll and tax services; using Wave payr
 
 All businesses start on Form 941 with a semi-weekly IRS deposit frequency; a business that files Form 944 or deposits on another schedule asks Support to change its profile once payroll is active. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 4, 2026.
 
-## What Wave Payroll charges, as its pricing page showed on December 4, 2026
+## What Wave Payroll charges, as its pricing page showed on December 5, 2026
 
 - US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)
 - Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it.
 
-Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 
-Prices apply to new payroll customers who signed up after April 2, 2025. Since then the US price is the same in all states, as tax service now covers all 50 states. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+Prices apply to new payroll customers who signed up after April 2, 2025. Since then the US price is the same in all states, as tax service now covers all 50 states. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 
 Billed on the first day of each month: the current month's base fee plus the previous month's employee and contractor fees. The first bill has only the base fee; activating in the last 10 days of a month gives a pro-rated first base fee. Sales tax is charged where required. An active employee counts even if not paid that period. Source: [support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing), read December 4, 2026.
 
@@ -86,9 +86,9 @@ Wave Payroll's price on a page of its own, with its offers and the fees its page
 
 ## Any offer Wave Payroll states for new or switching customers
 
-Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
 
-The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 4, 2026.
+The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -102,7 +102,7 @@ Instead of cancelling, payroll can be paused on a limited-access subscription fo
 
 **Your records afterwards.** At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 4, 2026.
 
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 4, 2026.
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
 
 **Who files after you leave.** Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 4, 2026.
 
@@ -132,25 +132,25 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ### How long does it take to switch to Wave Payroll?
 
-Wave Payroll's own page, read December 4, 2026, said: After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'.
+Wave Payroll's own page, read December 5, 2026, said: After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'.
 
 ### What does Wave Payroll need from my old payroll provider?
 
-Wave Payroll's own page, read December 4, 2026, said: Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year.
+Wave Payroll's own page, read December 5, 2026, said: Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year.
 
 ### Can I switch to Wave Payroll in the middle of the year?
 
-Wave Payroll's own page, read December 4, 2026, said: Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support.
+Wave Payroll's own page, read December 5, 2026, said: Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support.
 
 ## Sources
 
-- [Wave Payroll: waveapps.com/payroll](https://www.waveapps.com/payroll) (read December 4, 2026)
+- [Wave Payroll: waveapps.com/payroll](https://www.waveapps.com/payroll) (read December 5, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) (read December 4, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36231224334228--US...](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history) (read December 4, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360054849152-Payro...](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) (read December 4, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave) (read December 4, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36227758687124-Fre...](https://support.waveapps.com/hc/en-us/articles/36227758687124-Frequently-asked-questions-about-our-Check-payroll-partnership) (read December 4, 2026)
-- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 4, 2026)
+- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 5, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 4, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 4, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription) (read December 4, 2026)
