@@ -117,6 +117,7 @@ Paycor's own page, read December 5, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/paychex-acquisition](https://www.paycor.com/paychex-acquisition/) (read December 5, 2026)
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 5, 2026)
 - [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 5, 2026)
+- [Paycor: paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

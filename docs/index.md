@@ -129,6 +129,7 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 - [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)
 - [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/)
 - [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)
+- [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/)
 - [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 - [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
 - [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)

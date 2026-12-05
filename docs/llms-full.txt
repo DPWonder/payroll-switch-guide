@@ -133,6 +133,7 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 - [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)
 - [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/)
 - [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)
+- [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/)
 - [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 - [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
 - [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)
@@ -5038,6 +5039,78 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# What is payroll software?
+
+Source: https://payrollswitchguide.com/what-is-payroll-software/
+Checked: 2026-12-05
+
+On December 2, 2026, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
+
+Payroll software works out each person's pay and the taxes held back from it, pays people, and, on most plans, deposits and files payroll taxes for the employer. Below is what 12 providers' own product pages said their payroll does, in their terms. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What is payroll software?
+
+Most product pages read describe the same core: calculate pay and withholding, pay by direct deposit or check, file and deposit federal, state and local payroll taxes, and produce W-2s and 1099s. Some plans leave tax filing to the employer: Patriot's Basic Payroll and SurePayroll's No Tax Filing plan say so on their pricing pages.
+
+## What each provider's page said its payroll does
+
+In alphabetical order; this is a list, not a ranking. Six providers' product pages (ADP, Gusto, Justworks, Paylocity, QuickBooks Payroll and Toast) could not be read on December 5, 2026 and are not listed.
+
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex Flex runs payroll in a couple of clicks, calculates pay and flags issues before it is due; calculates, withholds and files federal, state and local taxes; W-2s and 1099s; direct deposit, stubs and checks; employee self-service; add time, benefits or HR later. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 5, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** HR changes (new hires, raises, benefit deductions) flow into payroll; press run and it calculates and files federal, state and local payroll taxes; compares pay runs to catch errors; approval permissions; self-service for stubs and tax forms; keeps W-2s/1099s on each profile. Source: [rippling.com/products/payroll](https://www.rippling.com/products/payroll), read December 5, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-what_the_software_does">Rippling's own page (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Unlimited pay runs, also from a phone; handles federal, state and local taxes incl. Forms 941/940, calculations guaranteed; W-2 staff and 1099 contractors in one run, 50 states + DC; garnishments; PTO accrual; direct deposit; employee portal for stubs and W-2s; QuickBooks/Xero sync. Source: [onpay.com/payroll/software](https://onpay.com/payroll/software/), read December 5, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Unlimited pay runs, no commitment; imports Square timecards, tracks commissions; files and pays federal and state payroll taxes at no added charge, multi-state too; contractor-only plan files Form 1099-NEC; two-day payroll and instant payments; QuickBooks Online and benefits sync. Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 5, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Enter or import hours; pay by check or free 4-day/2-day direct deposit; unlimited payrolls with tax calculations. Full Service adds federal, state and local tax filing and deposits and year-end W-2 filings at no extra cost. Employee portal: paychecks, W-2s/1099s, new-hire self-onboarding. Source: [patriotsoftware.com/payroll](https://www.patriotsoftware.com/payroll/), read December 5, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Run payroll from a phone; Full Service files and deposits federal, state and local payroll taxes; pays W-2 employees and 1099 contractors; unlimited runs, free 2-day direct deposit; can run on a schedule; stubs, filings and reports online 24/7. No Tax Filing plan leaves taxes to you. Source: [surepayroll.com](https://www.surepayroll.com/), read December 5, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Runs US payroll monthly, semi-monthly or bi-weekly plus off-cycle; recalculates after late edits; calculates and files payroll taxes in all 50 states; files and hands out W-2s; new-hire and termination filings; digital I-9; help registering in new states; integrations. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 5, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Page is global, not US-only: gross-to-net pay per country in local currency, tax filings and statutory contributions remitted per country, off-cycle runs, variance review before approval, HRIS/time sync, reports; self-serve or managed. For the US it points to its PEO (50 states). Source: [remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll), read December 5, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Automates payroll in one system; handles tax filing and W-2/1099 processing; alerts on missing tax IDs or bad addresses, suggests tax setup by address; direct deposit or Paycor Visa card; earned wage access; garnishments; self-service for stubs, W-2s, benefits; managed option. Source: [paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/), read December 5, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Payroll fed from time, time-off and pay-change data; debits, deposits and files payroll taxes incl. Forms 941/940 even mid-quarter, one W-2 per employee; garnishments; direct deposit, pay cards and daily pay; general ledger reports for import; employee self-service. Source: [paycom.com/software/payroll](https://www.paycom.com/software/payroll/), read December 5, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Online payroll with direct deposit, pay cards, e-pay stubs and electronic W-2s; calculates, withholds and can file federal, state and local taxes, multi-state too; W-2 preparation and delivery; unemployment tax help; contractor payments; employee app; QuickBooks sync. Via PEO or HR Plus. Source: [trinet.com/payroll](https://www.trinet.com/payroll), read December 5, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Pays employees and contractors; makes W-2 and 1099 forms; its tax service pays and files state and federal payroll taxes automatically; direct deposit; posts payroll journal entries to Wave bookkeeping; employees log in for pay stubs and W-2s and update bank details. Page also has a Canada version. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
+
+Providers whose pages did not state this when read: Gusto, ADP, QuickBooks Payroll, Justworks, Paylocity, Toast Payroll.
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+## What stays the employer's job
+
+If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+
+Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+
+Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. This page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+
+## Who should not switch now
+
+- An employer that has not checked whether its plan files taxes or leaves filing to the employer: the two kinds of plan are described above.
+- An employer partway through a quarter that has not asked its accountant who files that quarter's returns.
+- An employer under a contract with a notice period at its current provider.
+
+## Quick answers
+
+### Does payroll software file my payroll taxes?
+
+On most plans read, yes; some plans, such as Patriot's Basic Payroll and SurePayroll's No Tax Filing plan, leave filing and deposits to the employer. Either way the IRS says the employer stays responsible.
+
+### Is payroll software the same as a PEO?
+
+No. A payroll provider works under the employer's own EIN; a PEO is a different arrangement. TriNet's page says it offers payroll through its PEO or HR Plus, and Remote's page points US employers to its PEO.
+
+### What does payroll software cost?
+
+What each provider publishes is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Sources
+
+- [IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS, outsourcing payroll and third-party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
+- [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # What payroll taxes does an employer pay?
 
 Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
@@ -8969,6 +9042,7 @@ OnPay's own page, read December 5, 2026, said: Switch page says switching works 
 - [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 4, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) (read December 4, 2026)
 - [OnPay: onpay.com/terms-of-service](https://onpay.com/terms-of-service/) (read December 5, 2026)
+- [OnPay: onpay.com/payroll/software](https://onpay.com/payroll/software/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -9797,6 +9871,7 @@ SurePayroll's own page, read December 5, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 5, 2026)
 - [SurePayroll: surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use) (read December 5, 2026)
 - [SurePayroll: secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf) (read December 4, 2026)
+- [SurePayroll: surepayroll.com](https://www.surepayroll.com/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -10484,6 +10559,7 @@ Paycor's own page, read December 5, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/paychex-acquisition](https://www.paycor.com/paychex-acquisition/) (read December 5, 2026)
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 5, 2026)
 - [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 5, 2026)
+- [Paycor: paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -10599,6 +10675,7 @@ Paycom's own page, read December 5, 2026, said: Midyear switches called routine;
 - [Paycom: paycom.com/implementation](https://www.paycom.com/implementation/) (read December 5, 2026)
 - [Paycom: paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) (read December 5, 2026)
 - [Paycom: paycom.com/pricing](https://www.paycom.com/pricing/) (read December 5, 2026)
+- [Paycom: paycom.com/software/payroll](https://www.paycom.com/software/payroll/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
