@@ -54,7 +54,7 @@ The customer does the setup in Square Dashboard and supplies the prior payroll h
 
 Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 4, 2026.
 
-2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 3, 2026.
+2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 4, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -84,7 +84,7 @@ The customer does the setup in Square Dashboard and supplies the prior payroll h
 
 Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 4, 2026.
 
-2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 3, 2026.
+2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 4, 2026.
 
 ### Is there a free trial or discount on Square Payroll right now?
 
@@ -111,7 +111,7 @@ Every line from Square Payroll above links the page of Square Payroll's it was r
 - [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 4, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate) (read December 4, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 4, 2026)
-- [Square Payroll: community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859) (read December 3, 2026)
+- [Square Payroll: community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859) (read December 4, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 

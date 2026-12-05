@@ -2,6 +2,7 @@
 title: When are payroll tax deposits, Form 941 and W-2s due?
 slug: when-are-payroll-tax-deposits-and-forms-due
 type: question
+group: basics
 checked: 2026-12-04
 description: Federal deposit schedules and the due dates of Form 941, Form 944, Form 940 and Forms W-2 for 2026 wages, as IRS pages state them.
 ---

@@ -196,7 +196,7 @@ Gusto's own page, read December 4, 2026, said: Allowed at any time. Prior provid
 - [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) (read December 4, 2026)
 - [Gusto: support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
 

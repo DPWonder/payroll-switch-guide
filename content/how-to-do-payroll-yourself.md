@@ -2,6 +2,7 @@
 title: How do I do payroll myself for a small business?
 slug: how-to-do-payroll-yourself
 type: question
+group: basics
 checked: 2026-12-04
 description: The steps IRS, USCIS and SBA pages list for an employer running its own payroll: EIN, Form W-4, Form I-9, withholding, deposits, Form 941 and W-2s.
 ---

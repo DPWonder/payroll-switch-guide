@@ -38,7 +38,7 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 These lines are outside the plan prices above. Each is what a page of Paycor's said on the day shown.
 
-Businesses with 50 or more employees get a custom quote. The page offers a sales line and a request-a-quote button. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 3, 2026.
+The under-50 page does not say what businesses with 50 or more employees pay. It gives a sales line for questions (855-565-3291), a second number to learn more or purchase a plan (513-338-0399) and a Schedule a Meeting button. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 4, 2026.
 
 ## Setup and implementation: who does it, and what Paycor says it costs
 

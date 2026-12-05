@@ -133,7 +133,7 @@ Toast Payroll's own page, read December 4, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: pos.toasttab.com/terms-of-service](https://pos.toasttab.com/terms-of-service) (read December 3, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 4, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Toast Payroll's own page about switching](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding). This is not a referral link. This site earns nothing if you use it.
 

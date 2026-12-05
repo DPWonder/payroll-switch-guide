@@ -2,6 +2,7 @@
 title: How much are payroll taxes?
 slug: how-much-are-payroll-taxes
 type: question
+group: basics
 checked: 2026-12-04
 description: Social security, Medicare and federal unemployment tax rates and wage bases by year, exactly as IRS and SSA pages published them.
 ---

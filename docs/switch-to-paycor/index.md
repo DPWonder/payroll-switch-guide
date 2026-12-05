@@ -74,7 +74,7 @@ Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-p
 
 No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 4, 2026.
 
-Businesses with 50 or more employees get a custom quote. The page offers a sales line and a request-a-quote button. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 3, 2026.
+The under-50 page does not say what businesses with 50 or more employees pay. It gives a sales line for questions (855-565-3291), a second number to learn more or purchase a plan (513-338-0399) and a Schedule a Meeting button. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 4, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -118,7 +118,7 @@ Paycor's own page, read December 4, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 4, 2026)
 - [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 4, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Paycor's own page about switching](https://www.paycor.com/implementation-onboarding/). This is not a referral link. This site earns nothing if you use it.
 

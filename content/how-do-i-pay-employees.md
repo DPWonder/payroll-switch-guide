@@ -2,6 +2,7 @@
 title: How do I pay employees as a small business?
 slug: how-do-i-pay-employees
 type: question
+group: basics
 checked: 2026-12-04
 description: What IRS pages say an employer does to pay employees: the forms before the first paycheck, what is withheld each payday, and where the tax goes.
 ---

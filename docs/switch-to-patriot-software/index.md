@@ -200,7 +200,7 @@ Patriot Software's own page, read December 4, 2026, said: Switching allowed at a
 - [Patriot Software: patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/) (read December 4, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription) (read December 4, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Patriot Software's own page about switching](https://www.patriotsoftware.com/payroll/). This is not a referral link. This site earns nothing if you use it.
 

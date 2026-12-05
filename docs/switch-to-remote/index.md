@@ -97,7 +97,7 @@ FAQ says Remote can handle a move even while the customer is still under contrac
 
 Help article notes PEO services are available only in the 50 U.S. states and are designed primarily for white-collar, professional work environments. Source: [support.remote.com/peo/client-onboarding/what-is-a-peo-an...](https://support.remote.com/peo/client-onboarding/what-is-a-peo-and-how-does-it-work), read December 4, 2026.
 
-No page about switching to the US PEO specifically was found; the PEO product page and PEO help section say nothing on migration steps, timing or year-to-date history. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 3, 2026.
+No page about switching to the US PEO specifically was found; the PEO product page and PEO help section say nothing on migration steps, timing or year-to-date history. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 4, 2026.
 
 ## What Remote charges, as its pricing page showed on December 4, 2026
 
@@ -192,7 +192,7 @@ Remote's own page, read December 4, 2026, said: Mid-year go-live is supported: Y
 - [Remote: support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract) (read December 4, 2026)
 - [Remote: support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account) (read December 4, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Remote's own page about switching](https://remote.com/global-hr/switching-to-remote-hr). This is not a referral link. This site earns nothing if you use it.
 

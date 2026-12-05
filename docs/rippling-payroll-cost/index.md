@@ -11,7 +11,7 @@ What Rippling's pages say about switching to it is on [How do I switch to Rippli
 
 ## Rippling's plans and prices, in its own terms
 
-**The page read.** https://www.rippling.com/pricing has no plan table. Visitors request a custom quote by form (work email, name, company, headcount band from 1-10 up, headquarters, phone). One starting figure appears in the FAQ. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 4, 2026.
+**The page read.** Rippling's pricing page shows no plan table. Visitors request a custom quote by form (work email, name, company, headcount band from 1-10 up, headquarters, phone). One starting figure appears in the FAQ. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 4, 2026.
 
 | Plan and price, as Rippling's page showed it | Read | Source |
 |---|---|---|

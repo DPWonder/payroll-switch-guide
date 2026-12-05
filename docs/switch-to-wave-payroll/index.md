@@ -59,7 +59,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 Wave pays and files federal withholding and FUTA and files Forms 940, 941 (quarterly filers), 943, 944 (annual filers) and W-2/W-3 with the SSA, plus listed state forms in all 50 states. It does not support household employers (Schedule H). Source: [support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave), read December 4, 2026.
 
-Payroll page (US details): Wave transfers tax payments and files with the state tax agency and the IRS 'excluding 1099 filings', and generates W-2, W-3 and 1099-NEC. Its December checklist says Wave submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 3, 2026.
+Payroll page (US details): Wave transfers tax payments and files with the state tax agency and the IRS 'excluding 1099 filings', and generates W-2, W-3 and 1099-NEC. Its December checklist says Wave submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -157,7 +157,7 @@ Wave Payroll's own page, read December 4, 2026, said: Mid-year: enter the year's
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription) (read December 4, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave) (read December 4, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Wave Payroll's own page about switching](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
 

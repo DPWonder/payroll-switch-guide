@@ -2,6 +2,7 @@
 title: What is a PEO?
 slug: what-is-a-peo
 type: question
+group: basics
 checked: 2026-12-04
 description: How IRS pages describe a professional employer organization (PEO), what a certified PEO (CPEO) is, and who stays liable for the payroll taxes.
 ---

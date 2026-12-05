@@ -34,6 +34,8 @@ What it counts: which pages are opened, the site or search that led here, the ki
 
 The one-question form: since December 4, 2026 the foot of every page links to a form made with [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform) that asks what the page did not answer. It asks for no name and no email address. What is typed there, and the address of the page the link was pressed on, go to a spreadsheet that only this site's team reads. The form is a Google page, so [Google's privacy policy](https://policies.google.com/privacy) applies to a visit to it.
 
+Cloudflare: since December 4, 2026 every page of this site is delivered through Cloudflare, a network company that sits between your browser and the site's host. To deliver a page it handles the request itself; [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/) says the information processed may include IP addresses and traffic routing data. Its reports also show this site's team which search and AI crawlers read which pages. On December 4, 2026 a page of this site set no Cloudflare cookie in a browser; the cookies Cloudflare can set for sites that use its bot or rate-limit products are on [its own list](https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/). It places no ads here.
+
 How to turn it off: switch on "Do Not Track" or Global Privacy Control in your browser and this site does not load the counter at all. Google's own [opt-out add-on](https://tools.google.com/dlpage/gaoptout) and any content blocker also stop it. Every page reads the same with the counter off.
 
 This page is information, not tax, legal or payroll advice.

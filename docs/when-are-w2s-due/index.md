@@ -1,0 +1,85 @@
+# When are W-2s due for 2026 wages?
+
+Source: https://payrollswitchguide.com/when-are-w2s-due/
+Checked: 2026-12-04
+
+On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
+
+There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on December 4, 2026. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## The two W-2 deadlines for 2026 wages
+
+| Copy | Goes to | Due |
+|---|---|---|
+| Copy A with Form W-3 | Social Security Administration | February 1, 2027, on paper or electronically |
+| Copies B, C and 2 | Each employee | February 1, 2027; a properly addressed form mailed on or before that date meets it |
+
+The readings behind the table:
+
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The IRS due-dates page groups the returns: Form 941 each quarter, due April 30, July 31, Oct. 31 and Jan. 31; and, due Jan. 31 each year, Forms W-2 with Form W-3 to the SSA, Forms W-2 to employees, Form 940 and Form 944. A date on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
+
+The IRS due-dates page gives January 31 as the yearly date and moves a date that falls on a Saturday, Sunday or legal holiday to the next business day; the 2026 instructions print February 1, 2027.
+
+## Who has to file a Form W-2
+
+- For 2026, file Form W-2 for each employee from whom any income, social security or Medicare tax was withheld, or who was paid $2,000 or more in wages even with no withholding. Anyone who must file Form W-2 must also file Form W-3. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## When an employee left before the end of the year
+
+- If employment ends before December 31, 2026, the W-2 may be given any time after that but no later than February 1, 2027. If the employee asks for it, give it within 30 days of the request or of the final wage payment, whichever is later. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## Extensions are not automatic
+
+- Extensions are not automatic. Filing with SSA: one 30-day extension via Form 8809, only for extraordinary circumstances. Furnishing to employees: Form 15397, generally no more than 15 days, up to 30 if the need is clearly shown. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## Who has to file electronically
+
+- E-filing is required when the Forms W-2 plus the listed information returns (Form 1099 series, 1095-B, 1095-C, 1098 and others) to be filed in a calendar year total at least 10; then all of them must be e-filed. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Employers complete a Form W-2 for each employee, file it with the SSA electronically or by mail, and give copies to the employee. An employer that e-files Forms W-2 with the SSA does not file a separate Form W-3: SSA's W-2 online service creates an electronic one. Source: [IRS, irs.gov/taxtopics/tc752](https://www.irs.gov/taxtopics/tc752).
+- Pub. 15 says SSA's free e-file service (Business Services Online, at SSA.gov/employer) lets an employer create Forms W-2 online by typing in the wage information, submit them to the SSA and print copies for employees and state or local governments; Form W-3 is created from them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Copies the employer keeps
+
+- The W-2 instructions say to keep a copy of Form W-3 and of each Form W-2 Copy A for at least 4 years, and to keep for 4 years any employee copies of Form W-2 that could not be delivered. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## When the payroll provider changed during the year
+
+The IRS pages read give the same due date whoever prepares the forms. What they say about two forms for one employee:
+
+- An employer may issue more than one Form W-2 to an employee if necessary. A second form repeats boxes a to f and shows only items not on the first. The same federal tax data must not be reported to SSA on more than one Copy A. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+Which provider issues the forms after a switch is in each provider's own words on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) The employee's side is on [My employer switched payroll companies: will I get two W-2s?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/) The other federal due dates are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+## Who should not switch now
+
+The IRS pages read give no later W-2 date for an employer that is changing payroll providers. So the official pages point to these cases:
+
+- An employer changing providers in December or January that has no written answer on which provider files the 2026 Forms W-2 due February 1, 2027.
+- An employer that would lose access to the old provider's system before it has saved the year's wage and tax reports. What to save is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### What is the W-2 deadline in 2027?
+
+February 1, 2027, for wages paid in 2026. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, give that date for filing with the Social Security Administration, on paper or electronically, and for furnishing Copies B, C and 2 to employees.
+
+### Can an employer get an extension to file W-2s?
+
+Not automatically. The 2026 instructions, read on December 4, 2026, allow one 30-day extension to file with the Social Security Administration, requested on Form 8809 and only for extraordinary circumstances. More time to give employees their copies is requested on Form 15397 and is generally no more than 15 days.
+
+### When does a former employee get a W-2?
+
+By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 4, 2026, say an employer may give the form any time after employment ends, and that when the employee asks for it the employer gives it within 30 days of the request or of the final wage payment, whichever is later.
+
+## Sources
+
+- [IRS: General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
+- [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
+- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.

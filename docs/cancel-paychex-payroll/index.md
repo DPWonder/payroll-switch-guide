@@ -15,7 +15,7 @@ What Paychex's pages say about switching to it, with its prices, is on [How do I
 
 ## How Paychex says to cancel
 
-Not stated: no page with steps for cancelling Paychex payroll was found on paychex.com. Its switching page has a general answer on ending a payroll contract (review your terms, a charge may apply if you end before the contract ends, contact the company) that is not written about leaving Paychex. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 2, 2026.
+Not stated: no page with steps for cancelling Paychex payroll was found on paychex.com. Its switching page has a general answer on ending a payroll contract (review your terms, a charge may apply if you end before the contract ends, contact the company) that is not written about leaving Paychex. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 4, 2026.
 
 ## Notice and fees Paychex states
 
@@ -27,7 +27,7 @@ The notice and any fee that apply to a business are the ones in its own Paychex 
 
 ## Your records and your employees' access after you cancel Paychex
 
-Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 2, 2026.
+Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 4, 2026.
 
 The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -35,7 +35,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 4, 2026.
 
-Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 2, 2026.
+Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 4, 2026.
 
 What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 
@@ -84,13 +84,13 @@ Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the 
 
 What Paychex's own pages said about records and forms after a customer cancels:
 
-Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 2, 2026.
+Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 4, 2026.
 
 What Paychex's own pages said about who files after a customer leaves:
 
 Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 4, 2026.
 
-Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 2, 2026.
+Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 4, 2026.
 
 ### How much notice does Paychex ask for?
 

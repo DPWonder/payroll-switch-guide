@@ -68,16 +68,16 @@
   "modified": "2026-12-04T07:59:32-08:00"
  },
  "deel-payroll-cost": {
-  "hash": "8d1c2388a561fd5ea587ea23f83a988e",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "66804683bb3cc9922b73fac08a933178",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "difference-between-a-payroll-provider-a-peo-and-a-cpeo": {
   "hash": "09bf36997ffbb74d29375fc790417796",
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "disclosure": {
-  "hash": "fd8ac90f99886b1b47240590a90e6220",
-  "modified": "2026-12-04T16:11:21-08:00"
+  "hash": "4315642d3eee8bdf744d3b4387a585e8",
+  "modified": "2026-12-04T16:28:54-08:00"
  },
  "do-i-need-a-new-form-8655-when-i-switch-payroll-providers": {
   "hash": "e49fb0051dbde27840459f4e5154b60e",
@@ -111,6 +111,10 @@
   "hash": "76f5007c5e08f0c4ac510a8f5d988541",
   "modified": "2026-12-04T13:08:46-08:00"
  },
+ "how-long-to-keep-payroll-records": {
+  "hash": "f8e95494d77044a8f8f2ba6bc19dd78c",
+  "modified": "2026-12-04T16:28:54-08:00"
+ },
  "how-much-are-payroll-taxes": {
   "hash": "eda82455b3228d0bea204986f6235822",
   "modified": "2026-12-04T15:30:44-08:00"
@@ -132,8 +136,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "5cf961df258306b76c36bb894add72e0",
-  "modified": "2026-12-04T15:58:11-08:00"
+  "hash": "c76e7e766d073091e0e3391aa16749bc",
+  "modified": "2026-12-04T16:28:54-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "bb3eb47340a2e78a618d30da07513291",
@@ -144,16 +148,16 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "offers": {
-  "hash": "0df53623f50afb05a03bbd518545ddd1",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "4902dd4e4de2205ff0ece07237b89424",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "5c8b69cd6a3f5347bf83b9b98b51f9ef",
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "patriot-payroll-cost": {
-  "hash": "b6fbc386c7bb6516c3bb425ef38fc812",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "79def2d389c4c425d10bad59e6bcfa67",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "paychex-payroll-cost": {
   "hash": "9d2f3c293f309969905ba6d68fa8b748",
@@ -164,24 +168,24 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "paycor-payroll-cost": {
-  "hash": "bd2e5af29f1b92940902da1f322c7f66",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "bee44dc3f4c81531b5f49a414e1f2acb",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "paylocity-payroll-cost": {
   "hash": "264448a9e7aabc5c00db9913f26bf746",
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "payroll-prices-today": {
-  "hash": "03260d1e8a16b8145fc79aedf55211d3",
-  "modified": "2026-12-04T16:00:18-08:00"
+  "hash": "31a95be316e82ce6d6634815130c4a18",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "payroll-provider-switching-checklist": {
   "hash": "9c6b1341b782cd7035ca46054b15c43b",
   "modified": "2026-12-04T13:08:46-08:00"
  },
  "payroll-switching-data": {
-  "hash": "ed4d2fe02015de19abb77d27639567ac",
-  "modified": "2026-12-04T13:08:46-08:00"
+  "hash": "5be5a76a2f28a0336e380633c1b7db30",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "quickbooks-payroll-cost": {
   "hash": "c3854d9a68c60da364b7078f40d3a750",
@@ -192,16 +196,16 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "rippling-payroll-cost": {
-  "hash": "d63246443c62447ac133f9bb8366945d",
-  "modified": "2026-12-04T15:13:56-08:00"
+  "hash": "a5216c346aa190486bb13145ce0c937d",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "rippling-vs-adp": {
   "hash": "f30b28a280b73c71adc86793dadc0724",
   "modified": "2026-12-04T10:51:17-08:00"
  },
  "rippling-vs-deel": {
-  "hash": "a66caa980afcae0a0be2bc240450d02e",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "4e131c2cbad9b553b4189f7ca62fe1e9",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "rippling-vs-gusto": {
   "hash": "1a2837bc506ac819a7633dfd2ed70803",
@@ -226,6 +230,10 @@
  "rippling-vs-quickbooks-payroll": {
   "hash": "98ff15efd8f7ec60feab1a036ec57822",
   "modified": "2026-12-04T10:51:17-08:00"
+ },
+ "social-security-wage-base-2027": {
+  "hash": "c4be2f66bcf29563f19d54a75186c838",
+  "modified": "2026-12-04T16:28:54-08:00"
  },
  "square-payroll-cost": {
   "hash": "3832ad0bce53c0f1aa004c85aaf7b7b6",
@@ -268,8 +276,8 @@
   "modified": "2026-12-04T10:51:17-08:00"
  },
  "switch-from-deel-to-rippling": {
-  "hash": "667faa875eb77e3fa2ffd5da04cae580",
-  "modified": "2026-12-04T10:51:17-08:00"
+  "hash": "8ef469ea96d06a5255ad80b4b384bd65",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "switch-from-gusto-to-adp": {
   "hash": "9c396d7a1272743f3a73ce7641f6500d",
@@ -388,8 +396,8 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "switch-to-deel": {
-  "hash": "b3750beb4962a7b93c1d019bee41a086",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "3f59296f8e6b07032da95c16e4fae37c",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "switch-to-gusto": {
   "hash": "bd6e5f3a88d0a2621ab612649d0e7b82",
@@ -416,8 +424,8 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "switch-to-paycor": {
-  "hash": "dc15e337315627d5c0c46813776c6d6e",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "13a9b557935cadb92d66b21666b80b27",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "switch-to-paylocity": {
   "hash": "bfe83e0a91eec0ed6d891eb3b5c082e6",
@@ -436,8 +444,8 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "switch-to-square-payroll": {
-  "hash": "33be745fa739bfd9410c67559f5587a1",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "2eeb08ee2882ca7f11727174252010d9",
+  "modified": "2026-12-04T16:36:08-08:00"
  },
  "switch-to-surepayroll": {
   "hash": "44e4564704264152a3fae7cb2b00a571",
@@ -475,6 +483,10 @@
   "hash": "484cf1ffd9ecc97ba16d23789e4288e0",
   "modified": "2026-12-04T15:30:44-08:00"
  },
+ "what-is-futa-tax": {
+  "hash": "ee86de2e7b9a6c74ab48ad2920942b3f",
+  "modified": "2026-12-04T16:28:54-08:00"
+ },
  "what-payroll-taxes-does-an-employer-pay": {
   "hash": "d1aba60eea7e983456624b43e24771a8",
   "modified": "2026-12-04T15:30:44-08:00"
@@ -487,6 +499,10 @@
   "hash": "4bcc18ba816ac11e8af500e9773870e2",
   "modified": "2026-12-04T15:30:44-08:00"
  },
+ "when-are-w2s-due": {
+  "hash": "dd3b20bba2cc6d21e24f3e74715ab09a",
+  "modified": "2026-12-04T16:28:54-08:00"
+ },
  "when-to-switch-payroll-to-start-january-1": {
   "hash": "c926da163ca7cb220ce285c3c4dc0c38",
   "modified": "2026-12-04T13:08:46-08:00"
@@ -496,7 +512,7 @@
   "modified": "2026-12-04T13:08:46-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {
-  "hash": "b7f077887a06249c8e7f5534a972a9c0",
-  "modified": "2026-12-04T13:08:46-08:00"
+  "hash": "cc4485f846982a0394cd40b6dd0dab75",
+  "modified": "2026-12-04T16:36:08-08:00"
  }
 }

@@ -21,6 +21,12 @@ Each page answers: how do I switch to this provider, and what does it need from 
 
 {{list:questions}}
 
+## Payroll basics {#basics}
+
+What IRS, SSA and other government pages say about paying employees, payroll taxes and due dates.
+
+{{list:basics}}
+
 ## Prices and offers, read every day
 
 - [What do payroll providers charge per month today?](/payroll-prices-today/) Every published plan price, with each day's reading kept.

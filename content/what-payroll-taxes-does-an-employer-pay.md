@@ -2,6 +2,7 @@
 title: What payroll taxes does an employer pay?
 slug: what-payroll-taxes-does-an-employer-pay
 type: question
+group: basics
 checked: 2026-12-04
 description: The federal payroll taxes an employer pays itself and the ones it withholds from pay, with the 2026 rates and wage bases stated on IRS pages.
 ---

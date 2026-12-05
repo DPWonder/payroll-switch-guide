@@ -67,7 +67,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 Product page FAQ: Deel generates W-2s, files them with the tax authorities (usually IRS and Social Security Administration) and distributes them to employees at year-end; it also files payroll taxes in all 50 states. Who files for wages paid by the old provider: not stated. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 4, 2026.
 
-Not stated. Help centre searched for who files W-2s or quarterly forms after a switch: not stated. It only shows where a client downloads quarterly tax forms in the platform (Payroll > Tax documents). Source: [help.letsdeel.com/hc/en-gb/articles/34061267169553-Access...](https://help.letsdeel.com/hc/en-gb/articles/34061267169553-Access-and-Download-Quarterly-Tax-Forms), read December 3, 2026.
+Not stated. Help centre searched for who files W-2s or quarterly forms after a switch: not stated. It only shows where a client downloads quarterly tax forms in the platform (Payroll > Tax documents). Source: [help.letsdeel.com/hc/en-gb/articles/34061267169553-Access...](https://help.letsdeel.com/hc/en-gb/articles/34061267169553-Access-and-Download-Quarterly-Tax-Forms), read December 4, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -91,7 +91,7 @@ Help centre: a US Payroll client can ask Deel Support for a year-to-date (YTD) r
 
 Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 4, 2026.
 
-Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees. No self-signup button: each plan's button is 'Book a demo'. The bundle with HR ($22) is priced below standalone US payroll ($29). Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees. No self-signup button: each plan's button is 'Book a demo'. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 4, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -99,7 +99,7 @@ Deel's price on a page of its own, with its offers and the fees its pages state 
 
 ## Any offer Deel states for new or switching customers
 
-The pricing page PEO card says Deel PEO is 3 months free for a limited time. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 4, 2026.
 
 Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 4, 2026.
 
@@ -111,7 +111,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 **How to cancel.** Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 4, 2026.
 
-Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 2, 2026.
+Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 4, 2026.
 
 **Your records afterwards.** Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 4, 2026.
 
@@ -161,16 +161,16 @@ Deel's own page, read December 4, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/) (read December 4, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/52166402743569-White-...](https://help.letsdeel.com/hc/en-gb/articles/52166402743569-White-Glove-Implementation) (read December 4, 2026)
 - [Deel: deel.com/blog/payroll-data-migration](https://www.deel.com/blog/payroll-data-migration/) (read December 4, 2026)
-- [Deel: help.letsdeel.com/hc/en-gb/articles/34061267169553-Access...](https://help.letsdeel.com/hc/en-gb/articles/34061267169553-Access-and-Download-Quarterly-Tax-Forms) (read December 3, 2026)
+- [Deel: help.letsdeel.com/hc/en-gb/articles/34061267169553-Access...](https://help.letsdeel.com/hc/en-gb/articles/34061267169553-Access-and-Download-Quarterly-Tax-Forms) (read December 4, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding...](https://help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding-your-employees-to-Deel-Payroll-US) (read December 4, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report) (read December 4, 2026)
-- [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 3, 2026)
+- [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 4, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 4, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 4, 2026)
 - [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 4, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 4, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Deel's own page about switching](https://www.deel.com/blog/switching-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 

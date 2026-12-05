@@ -235,6 +235,8 @@ PAIR_HEAD = "Switching from one provider to another"
 VS = {}          # slug of a <a>-vs-<b> page -> (provider a, provider b): two providers side by side, no direction
 COSTS = {}       # slug of a <provider>-payroll-cost page -> that provider's slug; filled by all_pages()
 COST_HEAD = "What one provider charges"
+BASICS = set()   # slugs of the payroll-basics pages (frontmatter `group: basics`): their own group on the home page, under every page and in llms.txt
+BASICS_HEAD = "Payroll basics"
 
 
 def see_also(field):
@@ -911,7 +913,10 @@ def expand(body, pages_by_type):
             return provider_list()
         if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", [])
-                             if (q["slug"] in PAIRS or q["slug"] in VS) == (arg == "pairs") and q["slug"] not in COSTS)
+                             if (q["slug"] in PAIRS or q["slug"] in VS) == (arg == "pairs") and q["slug"] not in COSTS
+                             and (arg == "pairs" or q["slug"] not in BASICS))
+        if kind == "list" and arg == "basics":                    # L: the payroll-basics pages are their own list
+            return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in BASICS)
         if kind == "list" and arg == "costs":                     # J: the <provider>-payroll-cost pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in COSTS)
         if kind == "list" and arg == "starts":                    # K: each priced provider's first dollar line, A to Z
@@ -1014,7 +1019,11 @@ def all_pages():
     PAIRS.clear()
     VS.clear()
     COSTS.clear()
+    BASICS.clear()
     for pg in hand:
+        if pg.get("group") == "basics":
+            BASICS.add(pg["slug"])
+            pg.setdefault("crumb", BASICS_HEAD)
         if "{{" not in pg["title"]:
             HAND[pg["slug"]] = pg["title"]
         if cost_of(pg["slug"]):     # J: one provider's price on its own page
@@ -1121,7 +1130,7 @@ def crumb_trail(pg):
     """[(name, address or None)] from the home page to this page. The middle step is the home-page section that lists
     the page, linked only when the home page really has that section."""
     kind = pg.get("type", "site")
-    anchor = "pairs" if pg.get("pair") else "costs" if pg.get("cost") else SECTION_ANCHOR.get(kind)
+    anchor = "pairs" if pg.get("pair") else "costs" if pg.get("cost") else "basics" if pg["slug"] in BASICS else SECTION_ANCHOR.get(kind)
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     return [("Home", SITE), (pg.get("crumb") or EYEBROW.get(kind, "This site"), f"{SITE}#{anchor}" if anchor in HOME_IDS else None),
             (pg["title"], url)]
@@ -1203,11 +1212,14 @@ QUESTION_GROUPS = [
     ("Taxes and forms", r"w-?2|941|940|8655|1099|tax|wage-base|form-"),
     ("Leaving a provider", r"^cancel-|when-i-leave-|^leaving-|-leaving-"),
     ("What one provider charges", r"-payroll-cost$"),        # J: the <provider>-payroll-cost pages
+    (BASICS_HEAD, None),                                     # L: pages with frontmatter `group: basics`
 ]
 
 
 def question_group(slug):
-    for label, pat in reversed(QUESTION_GROUPS):        # most specific first: leaving, then taxes, then the rest
+    if slug in BASICS:
+        return BASICS_HEAD
+    for label, pat in reversed(QUESTION_GROUPS[:-1]):   # most specific first: leaving, then taxes, then the rest
         if pat and re.search(pat, slug):
             return label
     return QUESTION_GROUPS[0][0]
@@ -1470,7 +1482,11 @@ def main():
     L += [f"- [All provider readings (CSV)]({SITE}data/provider-facts.csv): one row per fact, with the provider's page and the date read.",
           f"- [Price history (CSV)]({SITE}data/pricing-history.csv): each provider's published plan prices, one reading a day.",
           f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.", "", "## Questions about switching payroll", ""]
-    L += [item(p) for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost"))]
+    L += [item(p) for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost") or p["slug"] in BASICS)]
+    basics = [p for p in by.get("question", []) if p["slug"] in BASICS]
+    if basics:          # L: the payroll-basics pages (IRS, SSA and other government pages) in their own group
+        L += ["", f"## {BASICS_HEAD}", ""]
+        L += [item(p) for p in basics]
     costs = [p for p in by.get("question", []) if p.get("cost")]
     if costs:           # J: one provider's price on its own page, in their own group
         L += ["", f"## {COST_HEAD}", ""]
