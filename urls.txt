@@ -1,5 +1,6 @@
 https://payrollswitchguide.com/about/
 https://payrollswitchguide.com/adp-payroll-cost/
+https://payrollswitchguide.com/adp-payroll-fees/
 https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/
 https://payrollswitchguide.com/cancel-adp-payroll/
 https://payrollswitchguide.com/cancel-deel-payroll/
@@ -24,6 +25,7 @@ https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch
 https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/
 https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
 https://payrollswitchguide.com/gusto-payroll-cost/
+https://payrollswitchguide.com/gusto-payroll-fees/
 https://payrollswitchguide.com/how-do-i-pay-employees/
 https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
 https://payrollswitchguide.com/how-long-to-keep-payroll-records/
@@ -46,8 +48,10 @@ https://payrollswitchguide.com/payroll-prices-today/
 https://payrollswitchguide.com/payroll-provider-switching-checklist/
 https://payrollswitchguide.com/payroll-switching-data/
 https://payrollswitchguide.com/quickbooks-payroll-cost/
+https://payrollswitchguide.com/quickbooks-payroll-fees/
 https://payrollswitchguide.com/remote-payroll-cost/
 https://payrollswitchguide.com/rippling-payroll-cost/
+https://payrollswitchguide.com/rippling-payroll-fees/
 https://payrollswitchguide.com/rippling-vs-adp/
 https://payrollswitchguide.com/rippling-vs-deel/
 https://payrollswitchguide.com/rippling-vs-gusto/

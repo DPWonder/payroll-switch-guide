@@ -36,6 +36,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 
 ## Questions about switching {#questions}
 
+- [What fees does ADP charge on top of its plan price?](https://payrollswitchguide.com/adp-payroll-fees/)
 - [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 - [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
 - [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
@@ -57,11 +58,14 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 - [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 - [My employer switched payroll and I have two W-2s. Is that right?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/)
+- [What fees does Gusto charge on top of its plan price?](https://payrollswitchguide.com/gusto-payroll-fees/)
 - [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
+- [What fees does QuickBooks Payroll charge on top of its plan price?](https://payrollswitchguide.com/quickbooks-payroll-fees/)
+- [What fees does Rippling charge on top of its plan price?](https://payrollswitchguide.com/rippling-payroll-fees/)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
 - [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
 - [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
@@ -635,6 +639,90 @@ No. Every provider link on this site today is a plain link, not a referral link.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What fees does ADP charge on top of its plan price?
+
+Source: https://payrollswitchguide.com/adp-payroll-fees/
+Checked: 2026-12-04
+
+On December 2, 2026, ADP's own pages named charges outside its package price for W-2 and 1099 forms, for off-cycle payrolls and for year-end tax filings for contractors, and stated no setup, implementation or migration fee ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages)).
+
+This page lists what ADP's own public pages say it charges outside its plan price: setup, add-ons, year-end forms and anything at the end. Each line has the day it was read and a link to the page it came from. Where a page gave no amount, or was silent, this page says so. It works out no total for a business and does not say whether a fee is high or low. The fees a business pays are the ones in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+ADP's plan prices, read every day, are on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/).
+
+## Add-ons, extra fees and terms ADP names outside its plan price
+
+FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026.
+
+Contractor payment bundle: a monthly base price plus a per-contractor fee; fees also apply for year-end tax filings. No amounts shown. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026.
+
+## Does ADP charge a setup or implementation fee?
+
+What ADP's own pages said about who does the setup and what it costs:
+
+ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026.
+
+Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+
+What every provider's pages say on this is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## Fees and notice at the end, when a customer leaves ADP
+
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 4, 2026.
+
+The notice and any fee that apply to a business are the ones in its own ADP agreement. How ADP says to cancel is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+
+## Who should not switch now
+
+- An employer that has only the published fees above and no written quote from ADP. A published fee is what a page showed on the day it was read; what a business pays is in its own quote or agreement.
+- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
+- An employer whose next payday is closer than the time ADP's pages state for a switch. What ADP's pages said about timing is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/)
+- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Does ADP charge a setup fee?
+
+What ADP's own pages said about who does the setup and what it costs:
+
+ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026.
+
+Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+
+### Is there a fee to cancel ADP?
+
+What ADP's own pages said about notice and fees at the end:
+
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 4, 2026.
+
+### What is ADP's plan price before these fees?
+
+No line read from ADP's pages on December 4, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+
+Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 4, 2026.
+
+Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 4, 2026.
+
+Complete Payroll & HR+: no price shown, get a quote. Adds HR HelpDesk, employee handbook wizard, salary benchmarks, HR forms and documents, HR training and toolkits. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 4, 2026.
+
+HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (CareerPlug), learning management system, sexual harassment prevention training, legal assistance from Upnetic Legal Services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 4, 2026.
+
+## Sources
+
+Every line from ADP above links the page of ADP's it was read from. The pages read for its prices:
+
+- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 4, 2026)
+- [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 4, 2026)
+- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) (read December 2, 2026)
+- [ADP: adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) (read December 2, 2026)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 
 This page is information, not tax, legal or payroll advice.
 
@@ -3044,6 +3132,103 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# What fees does Gusto charge on top of its plan price?
+
+Source: https://payrollswitchguide.com/gusto-payroll-fees/
+Checked: 2026-12-04
+
+On December 4, 2026, Gusto's own pages said account setup is free, listed priced add-ons outside its plans (Priority Support, next-day, same-day and instant pay, Time & Attendance Plus, a health broker integration and state tax registration), and named fees for tax filings a customer asks Gusto to keep making after cancelling; the setup and cancelling lines were read on December 2, 2026 ([Gusto's pricing page](https://gusto.com/product/pricing)).
+
+This page lists what Gusto's own public pages say it charges outside its plan price: setup, add-ons, year-end forms and anything at the end. Each line has the day it was read and a link to the page it came from. Where a page gave no amount, or was silent, this page says so. It works out no total for a business and does not say whether a fee is high or low. The fees a business pays are the ones in its own quote or agreement with Gusto, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Gusto's plan prices, read every day, are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/).
+
+## Add-ons, extra fees and terms Gusto names outside its plan price
+
+Month-to-month, no contract, cancel anytime. Unlimited payroll runs. Charged only for active employees; US contractors billed per person only in months they are paid. Downgrades take effect on the first of the next month. Priority Support add-on $30/mo + $3/mo per person. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 4, 2026.
+
+Gusto's ADP switching guide (published Jul 21, 2026) lists different figures from its pricing page: Simple $49 + $6, Plus $80 + $12, Premium $180 + $22 per person. The switching page says prices start at $56/month, which matches the pricing page ($49 + $7). Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 2, 2026.
+
+Add-ons with stated prices include: next-day pay on Simple $15/mo + 3/mo per person; same-day pay $90 per payroll; instant pay $100 per payroll; Time & Attendance Plus $6/mo per person on Simple; health broker integration $6/mo per eligible employee; state tax registration varies by state. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 4, 2026.
+
+## Does Gusto charge a setup or implementation fee?
+
+What Gusto's own pages said about who does the setup and what it costs:
+
+Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+
+Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 3, 2026.
+
+Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
+
+What every provider's pages say on this is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## Fees and notice at the end, when a customer leaves Gusto
+
+No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Gusto agreement. How Gusto says to cancel is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+
+## Who should not switch now
+
+- An employer that has only the published fees above and no written quote from Gusto. A published fee is what a page showed on the day it was read; what a business pays is in its own quote or agreement.
+- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
+- An employer whose next payday is closer than the time Gusto's pages state for a switch. What Gusto's pages said about timing is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/)
+- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Does Gusto charge a setup fee?
+
+What Gusto's own pages said about who does the setup and what it costs:
+
+Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+
+Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 3, 2026.
+
+Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
+
+### Is there a fee to cancel Gusto?
+
+What Gusto's own pages said about notice and fees at the end:
+
+No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+### What is Gusto's plan price before these fees?
+
+These are the lines on Gusto's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+
+Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 4, 2026.
+
+Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 4, 2026.
+
+Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 4, 2026.
+
+Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 4, 2026.
+
+## Sources
+
+Every line from Gusto above links the page of Gusto's it was read from. The pages read for its prices:
+
+- [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing) (read December 4, 2026)
+- [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) (read December 4, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp) (read December 2, 2026)
+- [Gusto: gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration) (read December 4, 2026)
+- [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 2, 2026)
+- [Gusto: gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms) (read December 2, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers) (read December 2, 2026)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # How do I pay employees as a small business?
 
 Source: https://payrollswitchguide.com/how-do-i-pay-employees/
@@ -4064,6 +4249,178 @@ Every provider's list above links the provider's own page it was read from.
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What fees does QuickBooks Payroll charge on top of its plan price?
+
+Source: https://payrollswitchguide.com/quickbooks-payroll-fees/
+Checked: 2026-12-04
+
+On December 4, 2026, Intuit's own pages showed no separate setup fee for QuickBooks Payroll, named state tax filing fees, background checks, benefits administration and a workers' comp payment service as charges outside the plan price, and stated a fee for year-end filings or W-2s requested when cancelling ([Intuit's QuickBooks Payroll pricing page](https://quickbooks.intuit.com/payroll/pricing/)).
+
+This page lists what QuickBooks Payroll's own public pages say it charges outside its plan price: setup, add-ons, year-end forms and anything at the end. Each line has the day it was read and a link to the page it came from. Where a page gave no amount, or was silent, this page says so. It works out no total for a business and does not say whether a fee is high or low. The fees a business pays are the ones in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+QuickBooks Payroll's plan prices, read every day, are on [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/). What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/).
+
+## Add-ons, extra fees and terms QuickBooks Payroll names outside its plan price
+
+No annual contract, cancel anytime. The regular base prices are the first figure on each plan card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+Other charges named: background checks from $29.99 per report; benefits administration has additional fees. Tax penalty protection up to $25,000 a year is Elite only. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+Workers' Comp Payment Service, for a workers' comp policy through NEXT, has its own monthly fee, currently $5, added to the Intuit invoice. It needs an active paid Workforce plan. That insurance is not offered in OH, ND, WA or WY. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+## Does QuickBooks Payroll charge a setup or implementation fee?
+
+What QuickBooks Payroll's own pages said about who does the setup and what it costs:
+
+Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 4, 2026.
+
+What every provider's pages say on this is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## Fees and notice at the end, when a customer leaves QuickBooks Payroll
+
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
+
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 4, 2026.
+
+The notice and any fee that apply to a business are the ones in its own QuickBooks Payroll agreement. How QuickBooks Payroll says to cancel is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+
+## Who should not switch now
+
+- An employer that has only the published fees above and no written quote from QuickBooks Payroll. A published fee is what a page showed on the day it was read; what a business pays is in its own quote or agreement.
+- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
+- An employer whose next payday is closer than the time QuickBooks Payroll's pages state for a switch. What QuickBooks Payroll's pages said about timing is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/)
+- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Does QuickBooks Payroll charge a setup fee?
+
+What QuickBooks Payroll's own pages said about who does the setup and what it costs:
+
+Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 4, 2026.
+
+### Is there a fee to cancel QuickBooks Payroll?
+
+What QuickBooks Payroll's own pages said about notice and fees at the end:
+
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 4, 2026.
+
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 4, 2026.
+
+### What is QuickBooks Payroll's plan price before these fees?
+
+These are the lines on QuickBooks Payroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+
+Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 4, 2026.
+
+## Sources
+
+Every line from QuickBooks Payroll above links the page of QuickBooks Payroll's it was read from. The pages read for its prices:
+
+- [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 4, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US) (read December 4, 2026)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What fees does Rippling charge on top of its plan price?
+
+Source: https://payrollswitchguide.com/rippling-payroll-fees/
+Checked: 2026-12-04
+
+On December 4, 2026, Rippling's own pages said its Implementation Manager's help is free of charge, that running payroll more often or in more than one state has no extra charge, and that printing and mailing W-2s or 1099s costs a small fee whose amount is not shown ([Rippling's pricing page](https://www.rippling.com/pricing)).
+
+This page lists what Rippling's own public pages say it charges outside its plan price: setup, add-ons, year-end forms and anything at the end. Each line has the day it was read and a link to the page it came from. Where a page gave no amount, or was silent, this page says so. It works out no total for a business and does not say whether a fee is high or low. The fees a business pays are the ones in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Rippling's plan prices, read every day, are on [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). What Rippling's pages say about switching to it is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/).
+
+## Add-ons, extra fees and terms Rippling names outside its plan price
+
+Rippling Payroll price depends on number of employees and products selected; quote only. Most products are per employee per month and some carry a monthly base fee. Partner pricing exists for brokers and accountants. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 4, 2026.
+
+Payroll can be processed as often as needed at no extra charge. Source: [rippling.com/products/payroll](https://www.rippling.com/products/payroll), read December 4, 2026.
+
+No extra charge for running payroll in multiple states; no minimum headcount; you pay only for products turned on. Printing and mailing W-2s or 1099s costs a small fee (amount not stated). Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 4, 2026.
+
+Startup programme: eligible US VC-backed startups get free access to Rippling for 6 months, depending on funding status and stage. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 4, 2026.
+
+## Does Rippling charge a setup or implementation fee?
+
+What Rippling's own pages said about who does the setup and what it costs:
+
+A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 4, 2026.
+
+Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 4, 2026.
+
+What every provider's pages say on this is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## Fees and notice at the end, when a customer leaves Rippling
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Rippling agreement. How Rippling says to cancel is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+
+## Who should not switch now
+
+- An employer that has only the published fees above and no written quote from Rippling. A published fee is what a page showed on the day it was read; what a business pays is in its own quote or agreement.
+- An employer that has not read its current provider's agreement for the notice it has to give and anything charged at the end.
+- An employer whose next payday is closer than the time Rippling's pages state for a switch. What Rippling's pages said about timing is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
+- An employer in the middle of a quarter that has not agreed with both providers, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Does Rippling charge a setup fee?
+
+What Rippling's own pages said about who does the setup and what it costs:
+
+A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 4, 2026.
+
+Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 4, 2026.
+
+### Is there a fee to cancel Rippling?
+
+What Rippling's own pages said about notice and fees at the end:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 2, 2026.
+
+### What is Rippling's plan price before these fees?
+
+These are the lines on Rippling's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 4, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 4, 2026.
+
+## Sources
+
+Every line from Rippling above links the page of Rippling's it was read from. The pages read for its prices:
+
+- [Rippling: rippling.com/pricing](https://www.rippling.com/pricing) (read December 4, 2026)
+- [Rippling: rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses) (read December 4, 2026)
+- [Rippling: rippling.com/products/payroll](https://www.rippling.com/products/payroll) (read December 4, 2026)
+- [Rippling: rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling) (read December 4, 2026)
+- [Rippling: rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack) (read December 4, 2026)
+- [Rippling: rippling.com/implementation](https://www.rippling.com/implementation) (read December 4, 2026)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 
 This page is information, not tax, legal or payroll advice.
 
@@ -5182,7 +5539,7 @@ On December 4, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/
 
 This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). What its pages say it charges outside the plan price is on [What fees does ADP charge on top of its plan price?](https://payrollswitchguide.com/adp-payroll-fees/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## ADP's plans and prices, in its own terms
 
@@ -5415,7 +5772,7 @@ On December 4, 2026, Gusto's own [pricing page](https://gusto.com/product/pricin
 
 This page states what Gusto's own public pages show about its price, in Gusto's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Gusto, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). What its pages say it charges outside the plan price is on [What fees does Gusto charge on top of its plan price?](https://payrollswitchguide.com/gusto-payroll-fees/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Gusto's plans and prices, in its own terms
 
@@ -6348,7 +6705,7 @@ On December 4, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.
 
 This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). What its pages say it charges outside the plan price is on [What fees does QuickBooks Payroll charge on top of its plan price?](https://payrollswitchguide.com/quickbooks-payroll-fees/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## QuickBooks Payroll's plans and prices, in its own terms
 
@@ -6589,7 +6946,7 @@ On December 4, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 This page states what Rippling's own public pages show about its price, in Rippling's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Rippling's pages say about switching to it is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What Rippling's pages say about switching to it is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/). What its pages say it charges outside the plan price is on [What fees does Rippling charge on top of its plan price?](https://payrollswitchguide.com/rippling-payroll-fees/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Rippling's plans and prices, in its own terms
 

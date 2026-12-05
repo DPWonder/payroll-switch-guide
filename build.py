@@ -641,6 +641,9 @@ def cost_links(p):
     cancel = next((c for c in (f"cancel-{slug}-payroll", f"cancel-{slug}") if c in HAND), None)
     if cancel:
         out += f" What its pages say about cancelling, notice and fees at the end is on [{HAND[cancel]}](/{cancel}/)."
+    fees = f"{slug}-fees" if slug.endswith("-payroll") else f"{slug}-payroll-fees"
+    if fees in HAND:                # M: the fees page (owner/tools/make_fees.py), where one exists
+        out += f" What its pages say it charges outside the plan price is on [{HAND[fees]}](/{fees}/)."
     if "payroll-prices-today" in HAND:
         out += (f" The published prices of every provider this site reads, read every day, are on "
                 f"[{HAND['payroll-prices-today']}](/payroll-prices-today/)")
@@ -1211,7 +1214,7 @@ QUESTION_GROUPS = [
     ("Before you switch", None),
     ("Taxes and forms", r"w-?2|941|940|8655|1099|tax|wage-base|form-"),
     ("Leaving a provider", r"^cancel-|when-i-leave-|^leaving-|-leaving-"),
-    ("What one provider charges", r"-payroll-cost$"),        # J: the <provider>-payroll-cost pages
+    ("What one provider charges", r"-payroll-(cost|fees)$"), # J: the <provider>-payroll-cost pages; M: the -payroll-fees pages
     (BASICS_HEAD, None),                                     # L: pages with frontmatter `group: basics`
 ]
 

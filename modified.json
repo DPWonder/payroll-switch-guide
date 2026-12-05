@@ -4,8 +4,12 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "919e706ff838f81feb2bc59e0112ccf5",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "26a75db5a5894c0edaee2356e37a2ebf",
+  "modified": "2026-12-04T18:34:24-08:00"
+ },
+ "adp-payroll-fees": {
+  "hash": "5e90f18d019ab4cf93f4723a966ab1c0",
+  "modified": "2026-12-04T18:34:24-08:00"
  },
  "can-i-switch-payroll-providers-mid-year": {
   "hash": "7aedb3e0b5b4c7dd94d3823d0da8607f",
@@ -100,8 +104,12 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "2eca4f9e1a78a23c77b8c7b482a7b636",
-  "modified": "2026-12-04T15:11:45-08:00"
+  "hash": "c8935fddd27ce085799e19193d069a31",
+  "modified": "2026-12-04T18:34:24-08:00"
+ },
+ "gusto-payroll-fees": {
+  "hash": "1fb3cda6fd29275d867a427fd17e8b0f",
+  "modified": "2026-12-04T18:34:24-08:00"
  },
  "how-do-i-pay-employees": {
   "hash": "8c90050820e731a1ec42317dbd1db7ed",
@@ -136,8 +144,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "c76e7e766d073091e0e3391aa16749bc",
-  "modified": "2026-12-04T16:28:54-08:00"
+  "hash": "d536aa83008450343dd64ffa9b1198a6",
+  "modified": "2026-12-04T18:34:24-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "bb3eb47340a2e78a618d30da07513291",
@@ -188,16 +196,24 @@
   "modified": "2026-12-04T16:36:08-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "c3854d9a68c60da364b7078f40d3a750",
-  "modified": "2026-12-04T15:13:56-08:00"
+  "hash": "82af3afc91435943bef24cf15a31568f",
+  "modified": "2026-12-04T18:34:24-08:00"
+ },
+ "quickbooks-payroll-fees": {
+  "hash": "68e8b4b3e63c1971d8cd9ad57cba1a71",
+  "modified": "2026-12-04T18:34:24-08:00"
  },
  "remote-payroll-cost": {
   "hash": "7b6a4f3727af2464056a34a159bdba79",
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "rippling-payroll-cost": {
-  "hash": "a5216c346aa190486bb13145ce0c937d",
-  "modified": "2026-12-04T16:36:08-08:00"
+  "hash": "650b262fd4d428b215829b10a95ab53c",
+  "modified": "2026-12-04T18:34:24-08:00"
+ },
+ "rippling-payroll-fees": {
+  "hash": "3d26967fcac47558426abb3e034bbf27",
+  "modified": "2026-12-04T18:34:24-08:00"
  },
  "rippling-vs-adp": {
   "hash": "f30b28a280b73c71adc86793dadc0724",
