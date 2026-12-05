@@ -1400,7 +1400,12 @@ def slim_vs(body, a, b):
     both = [f"[{HAND[s]}](/{s}/)" for s in ("payroll-prices-today", "offers") if s in HAND]
     if both:
         lines.append("- Every provider this site reads, on one page: " + " and ".join(both))
-    where = (f"## Where every reading for {pa['name']} and {pb['name']} is\n\n"
+    # the one-question box, in the page itself on vs pages (afternoon review, 2026-12-05: search visitors land here and
+    # only 2 of 14 visits that day scrolled at all, so the footer box was not seen)
+    ask = (f"{ASK_FORM}?usp=pp_url&entry.368672093=" + urllib.parse.quote(f"{SITE}{a}-vs-{b}/", safe=""))
+    where = (f"**One question: what did this page not answer about {pa['name']} or {pb['name']}?** "
+             f"[Tell us in one line]({ask}) (a Google form; no name or email asked).\n\n"
+             f"## Where every reading for {pa['name']} and {pb['name']} is\n\n"
              f"The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:\n\n"
              + "\n".join(lines) + "\n\n")
     out, placed = [], False

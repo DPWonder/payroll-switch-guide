@@ -9,6 +9,8 @@ Each statement has the date it was read and a link to the page it came from. Whe
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). A switch between the two, step by step from their own pages, is on [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/).
 
+**One question: what did this page not answer about Rippling or Deel?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-deel%2F) (a Google form; no name or email asked).
+
 
 ## Rippling and Deel side by side, from their own pages
 
