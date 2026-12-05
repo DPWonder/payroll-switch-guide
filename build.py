@@ -7,6 +7,7 @@ provider's own page and the day it was read; build.py never invents a value.
 """
 import csv
 import hashlib
+import urllib.parse
 import html
 import json
 import re
@@ -1225,6 +1226,9 @@ def questions_block(items, label="Questions about switching"):
             f'{groups}</nav>\n')
 
 
+ASK_FORM = "https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform"
+
+
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = planner_html(to_html(pg["body"]))
@@ -1236,6 +1240,8 @@ def page_html(pg, published, modified=None):
     full_title = head_title(pg)          # A: a shorter <title> for search; the <h1> below keeps the full question
     e = html.escape
     md_url = f"{url}index.md"
+    # the one-question box (owner review, 2026-12-04): a Google form owned by team@; the second field arrives filled with this page's address
+    ask_url = ASK_FORM if nf else f"{ASK_FORM}?usp=pp_url&amp;entry.368672093={urllib.parse.quote(url, safe='')}"
     kind = pg.get("type", "site")
     home = pg["slug"] == "index"
     wide = kind in ("tracker", "offers")
@@ -1312,7 +1318,7 @@ def page_html(pg, published, modified=None):
 <div><p class="eyebrow">Read every day</p><ul><li><a href="{BASE}payroll-prices-today/">Prices today</a></li><li><a href="{BASE}offers/">Offers</a></li><li><a href="{BASE}#providers">Provider pages</a></li><li><a href="{BASE}#questions">Questions</a></li></ul></div>
 <div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li>{md_link}</ul></div>
 </div>
-<p class="colophon">Found a mistake, or a question this site does not answer? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/{REPO}/issues" rel="noopener">open an issue</a>, with the page address. <a href="{BASE}">Home</a></p>
+<p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="{ask_url}" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/{REPO}/issues" rel="noopener">open an issue</a>, with the page address. <a href="{BASE}">Home</a></p>
 </div></footer>
 </body>
 </html>

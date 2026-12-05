@@ -249,6 +249,8 @@ What it stores: two cookies in your browser, `_ga` and one whose name starts wit
 
 What it counts: which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, and presses on a button that leads to a provider's own site.
 
+The one-question form: since December 4, 2026 the foot of every page links to a form made with [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform) that asks what the page did not answer. It asks for no name and no email address. What is typed there, and the address of the page the link was pressed on, go to a spreadsheet that only this site's team reads. The form is a Google page, so [Google's privacy policy](https://policies.google.com/privacy) applies to a visit to it.
+
 How to turn it off: switch on "Do Not Track" or Global Privacy Control in your browser and this site does not load the counter at all. Google's own [opt-out add-on](https://tools.google.com/dlpage/gaoptout) and any content blocker also stop it. Every page reads the same with the counter off.
 
 This page is information, not tax, legal or payroll advice.
