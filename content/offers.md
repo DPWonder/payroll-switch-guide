@@ -1,11 +1,11 @@
 ---
 title: Which payroll providers have an offer for new or switching customers?
-seo_title: Which payroll providers have an offer for switchers?
+seo_title: What payroll switch promotions run in {{n:month}}?
 slug: offers
 type: offers
 dated: reading
 checked: 2026-12-02
-description: Offers each payroll provider states on its own page for new or switching customers, with its terms and end date, read and dated.
+description: Payroll switch promotions in {{n:month}}: the free months, trials and discounts ADP, Gusto, OnPay, Patriot, Paylocity and others state on their own pages.
 ---
 On {{n:day}}, {{n:offers}} of the {{n:n}} payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 

@@ -894,7 +894,9 @@ def counts():
             "timed": len(timed), "offers": len(offers), "mid": len(mid), "w2": len(w2),
             "names": ", ".join(p["name"] for p in PROVIDERS),
             "day": long(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else "",
-            "year": max(read_day(p["slug"]) for p in PROVIDERS)[:4] if PROVIDERS else ""}
+            "year": max(read_day(p["slug"]) for p in PROVIDERS)[:4] if PROVIDERS else "",
+            # "December 2026": the month and year of the newest reading, for search titles and descriptions of dated pages
+            "month": re.sub(r" \d+,", "", long(max(read_day(p["slug"]) for p in PROVIDERS))) if PROVIDERS else ""}
 
 
 def expand(body, pages_by_type):

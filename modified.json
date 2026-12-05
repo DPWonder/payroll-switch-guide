@@ -4,8 +4,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "26a75db5a5894c0edaee2356e37a2ebf",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "6ca533998851c58a658476a448c0fcc9",
+  "modified": "2026-12-04T22:33:36-08:00"
  },
  "adp-payroll-fees": {
   "hash": "5e90f18d019ab4cf93f4723a966ab1c0",
@@ -104,8 +104,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "c8935fddd27ce085799e19193d069a31",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "4425b79ccce66b9dd2b8d6666f02915f",
+  "modified": "2026-12-04T22:33:36-08:00"
  },
  "gusto-payroll-fees": {
   "hash": "1fb3cda6fd29275d867a427fd17e8b0f",
@@ -156,8 +156,8 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "offers": {
-  "hash": "4902dd4e4de2205ff0ece07237b89424",
-  "modified": "2026-12-04T16:36:08-08:00"
+  "hash": "5b702e89ed8b8d00a4dde26517d32fc1",
+  "modified": "2026-12-04T22:33:36-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "5c8b69cd6a3f5347bf83b9b98b51f9ef",
@@ -196,8 +196,8 @@
   "modified": "2026-12-04T16:36:08-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "82af3afc91435943bef24cf15a31568f",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "8665451ff29fefda22f2096380038bd2",
+  "modified": "2026-12-04T22:33:36-08:00"
  },
  "quickbooks-payroll-fees": {
   "hash": "68e8b4b3e63c1971d8cd9ad57cba1a71",
@@ -208,8 +208,8 @@
   "modified": "2026-12-04T15:11:45-08:00"
  },
  "rippling-payroll-cost": {
-  "hash": "650b262fd4d428b215829b10a95ab53c",
-  "modified": "2026-12-04T18:34:24-08:00"
+  "hash": "17ad7462af79fad856d5d50baede4cde",
+  "modified": "2026-12-04T22:33:36-08:00"
  },
  "rippling-payroll-fees": {
   "hash": "3d26967fcac47558426abb3e034bbf27",

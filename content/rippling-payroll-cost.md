@@ -1,11 +1,11 @@
 ---
 title: How much does Rippling cost per month?
-seo_title: How much does Rippling payroll cost? Pricing, plans and fees
+seo_title: Rippling pricing {{n:year}}: how much does it cost per month?
 slug: rippling-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What Rippling's own pages showed about its price on {{pday:rippling,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Rippling pricing per month in {{n:year}}: what Rippling's own pages showed on {{pday:rippling,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:rippling,lead}}
 

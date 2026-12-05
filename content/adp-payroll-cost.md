@@ -1,11 +1,11 @@
 ---
 title: How much does ADP cost per month?
-seo_title: How much does ADP payroll cost? Pricing, plans and fees
+seo_title: ADP payroll pricing {{n:year}}: how much does it cost per month?
 slug: adp-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What ADP's own pages showed about its price on {{pday:adp,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: ADP pricing per month in {{n:year}}: what ADP's own pages showed on {{pday:adp,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:adp,lead}}
 
