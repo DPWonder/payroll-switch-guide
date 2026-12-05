@@ -6,7 +6,9 @@ dated: reading
 checked: 2026-12-02
 description: What Gusto's own pages say about leaving it, and what Rippling's own pages say about switching to it: notice, records, setup, timing and W-2s.
 ---
-On {{pday:gusto,leaving_how_to_cancel}}, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:gusto,leaving_how_to_cancel}}
+On {{pday:rippling,from_gusto}}, Rippling's own page comparing itself with Gusto said this about a move from Gusto to Rippling ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:rippling,from_gusto}}
+
+Gusto's own pages said this about how a customer cancels, read {{pday:gusto,leaving_how_to_cancel}}: {{pfacts:gusto,leaving_how_to_cancel}}
 
 This page puts two sets of statements side by side and stops there: what Gusto's own public pages say about leaving Gusto, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
