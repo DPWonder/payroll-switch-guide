@@ -4,9 +4,9 @@ slug: how-long-does-it-take-to-switch-payroll-providers
 type: question
 dated: reading
 checked: 2026-12-02
-description: "Payroll providers' own pages state switching times from 2 days (ADP, some customers) to three months (Paycom). Each one's wording, dated and linked."
+description: Payroll providers' own pages state switching times from 2 days (ADP, some customers) to three months (Paycom). Each one's wording, dated and linked.
 ---
-On {{n:day}}, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read {{pday:adp,time_stated}}), and Paycom's implementation page said most organizations are implemented within three months (read {{pday:paycom,time_stated}}). For small businesses, Gusto's switching page said less than seven days (read {{pday:gusto,time_stated}}) and Rippling's said 1-3 weeks for most (read {{pday:rippling,time_stated}}). {{n:timed}} of the {{n:n}} providers this site reads stated a time; each one's own words are listed below.
+On {{n:day}}, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read {{pday:adp,time_stated}}), and Paycom's implementation page said most organizations are implemented within three months (read {{pday:paycom,time_stated}}). For small businesses, Gusto's switching page said less than seven days (read {{pday:gusto,time_stated}}) and Rippling's said 1-3 weeks for most (read {{pday:rippling,time_stated}}). Each of the {{n:n}} providers this site reads is listed below in its own words; several gave no overall time.
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
@@ -43,7 +43,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On {{n:day}}, {{n:timed}} of the {{n:n}} providers read stated a time on their own pages, from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
+It depends on the provider. On {{n:day}}, the times in this site's readings of the {{n:n}} providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
 
 ### What slows a payroll switch down?
 
