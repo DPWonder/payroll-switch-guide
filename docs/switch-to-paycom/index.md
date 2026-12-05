@@ -73,6 +73,16 @@ Paycom's pages read on December 5, 2026 did not state this. Ask Paycom directly 
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+## If you later leave Paycom: what its own pages say
+
+**Your records afterwards.** Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), read December 5, 2026.
+
+Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them; the privacy page showed no policy text. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 5, 2026.
+
+**Who files after you leave.** For current clients only: Paycom says it handles quarterly Forms 941 and annual Forms 940, including for a client that starts mid-quarter. The page says nothing about who files once a client has left. Source: [paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/), read December 5, 2026.
+
+Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 5, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycom states for a switch. Its page said: Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data.
@@ -101,6 +111,10 @@ Paycom's own page, read December 5, 2026, said: Midyear switches called routine;
 - [Paycom: paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) (read December 5, 2026)
 - [Paycom: paycom.com/pricing](https://www.paycom.com/pricing/) (read December 5, 2026)
 - [Paycom: paycom.com/software/payroll](https://www.paycom.com/software/payroll/) (read December 5, 2026)
+- [Paycom: paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/) (read December 5, 2026)
+- [Paycom: investors.paycom.com](https://investors.paycom.com/) (read December 5, 2026)
+- [Paycom: paycom.com/about/login-help](https://www.paycom.com/about/login-help/) (read December 5, 2026)
+- [Paycom: paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

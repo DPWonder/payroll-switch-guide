@@ -89,11 +89,11 @@ This could not be read from Toast Payroll's pages on December 5, 2026 (the page 
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Toast Payroll: what its own pages say
+## Cancelling Toast Payroll
 
-**Your records afterwards.** Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 5, 2026.
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 5, 2026.
 
-Former employees get W-2s by signing in to Toast Payroll or the MyToast app. If a prior-year W-2 is missing, the W-2 article says the company may have ended its Toast Payroll contract that year, and its new provider then issues that W-2. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+Everything Toast Payroll's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/)
 
 ## Who should not switch now
 
@@ -129,8 +129,11 @@ Toast Payroll's own page, read December 5, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Quarter-End...](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist) (read December 5, 2026)
 - [Toast Payroll: pos.toasttab.com/products/payroll](https://pos.toasttab.com/products/payroll) (read December 3, 2026)
 - [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 3, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 3, 2026)
-- [Toast Payroll: pos.toasttab.com/terms-of-service](https://pos.toasttab.com/terms-of-service) (read December 3, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 5, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)

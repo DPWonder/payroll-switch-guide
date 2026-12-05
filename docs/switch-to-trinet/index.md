@@ -81,6 +81,12 @@ Not stated: no customer offer found. The referrals page still shows a referrer p
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+## Cancelling TriNet
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Everything TriNet's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time TriNet states for a switch. Its page said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
@@ -113,6 +119,9 @@ TriNet's own page, read December 5, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs) (read December 5, 2026)
 - [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 5, 2026)
 - [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 5, 2026)
+- [TriNet: trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement) (read December 5, 2026)
+- [TriNet: trinet.com/legal/msa](https://www.trinet.com/legal/msa) (read December 5, 2026)
+- [TriNet: trinet.com/support](https://www.trinet.com/support) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

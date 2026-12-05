@@ -44,12 +44,15 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
 - [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
 - [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
 - [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
 - [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 - [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/)
 - [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
 - [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
 - [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
+- [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/)
+- [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
 - [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/)
 - [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
 - [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
@@ -1554,6 +1557,119 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# How do I cancel Paycor payroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-paycor-payroll/
+Checked: 2026-12-05
+
+On December 5, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+This page states what Paycor's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Paycor agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Paycor publishes its General Terms and Conditions as a document on its own site, and the readings below are from it. The guide to its account closure form, which the terms point to, could not be read. A customer's own Order can change these terms, so the Order is the document to read beside them.
+
+What Paycor's pages say about switching to it, with its prices, is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/).
+
+## How Paycor says to cancel
+
+General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+## Notice and fees Paycor states
+
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Paycor agreement.
+
+## Your records and your employees' access after you cancel Paycor
+
+Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave Paycor
+
+On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- Paycor's terms ask for written notice ahead of the end date, given through its account closure form. The length is under "Notice and fees Paycor states" above.
+- The terms said fees run through the termination date and are not prorated.
+- The terms said information and reports can be downloaded before the termination date, and give a period of reporting access after it. The period is under the records heading above.
+- The terms said Paycor is not responsible for further payroll tax deposits or filings once the agreement ends, and that it may prepare outstanding tax forms and W-2s on request where the client has paid for that.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in Paycor, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own Paycor agreement for the notice it has to give and anything charged at the end. What Paycor's public pages said is under "Notice and fees Paycor states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paycor. What Paycor's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel Paycor?
+
+What Paycor's own pages said about notice and fees:
+
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+### Can I still get W-2s after cancelling Paycor?
+
+What Paycor's own pages said about records and forms after a customer cancels:
+
+Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+What Paycor's own pages said about who files after a customer leaves:
+
+On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+### How much notice does Paycor ask for?
+
+Paycor's pages put notice and fees together, so the readings are the same ones:
+
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+The notice that binds a business is the one in its own Paycor agreement, which this site has not read.
+
+## Sources
+
+Every statement from Paycor above links the page of Paycor's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # How do I cancel Paylocity payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
@@ -2250,6 +2366,250 @@ The notice that binds a business is the one in its own SurePayroll agreement, wh
 ## Sources
 
 Every statement from SurePayroll above links the page of SurePayroll's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel Toast Payroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-toast-payroll/
+Checked: 2026-12-05
+
+On December 5, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 5, 2026.
+
+This page states what Toast Payroll's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Toast Payroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Toast's readable help articles describe ending the Toast contract as a whole and do not name Toast Payroll on its own. Its cancellation article and its Merchant Agreement could not be read. A customer's own order and Merchant Agreement are the documents to read.
+
+What Toast Payroll's pages say about switching to it, with its prices, is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/).
+
+## How Toast Payroll says to cancel
+
+To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 5, 2026.
+
+## Notice and fees Toast Payroll states
+
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 5, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Toast Payroll agreement.
+
+## Your records and your employees' access after you cancel Toast Payroll
+
+Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 5, 2026.
+
+Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 5, 2026.
+
+Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 5, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave Toast Payroll
+
+Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- Toast's article said telling Toast of an intention to leave is not enough: its own cancellation process has to be completed, ahead of the renewal date.
+- The article said the order and Merchant Agreement renew automatically for a further period unless notice is given. The period and the notice are under "Notice and fees Toast Payroll states" above.
+- Toast's year-end article said that when a company ended its Toast Payroll contract during the year, the new provider produces that year's W-2s.
+- No readable Toast page said how long a closed account's payroll records are kept, so the readings give no date to plan a download around.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in Toast Payroll, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own Toast Payroll agreement for the notice it has to give and anything charged at the end. What Toast Payroll's public pages said is under "Notice and fees Toast Payroll states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Toast Payroll. What Toast Payroll's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel Toast Payroll?
+
+What Toast Payroll's own pages said about notice and fees:
+
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 5, 2026.
+
+### Can I still get W-2s after cancelling Toast Payroll?
+
+What Toast Payroll's own pages said about records and forms after a customer cancels:
+
+Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 5, 2026.
+
+Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 5, 2026.
+
+Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 5, 2026.
+
+What Toast Payroll's own pages said about who files after a customer leaves:
+
+Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+
+### How much notice does Toast Payroll ask for?
+
+Toast Payroll's pages put notice and fees together, so the readings are the same ones:
+
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 5, 2026.
+
+The notice that binds a business is the one in its own Toast Payroll agreement, which this site has not read.
+
+## Sources
+
+Every statement from Toast Payroll above links the page of Toast Payroll's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel TriNet, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-trinet-payroll/
+Checked: 2026-12-05
+
+On December 5, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+This page states what TriNet's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own TriNet agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so.
+
+What TriNet's pages say about switching to it, with its prices, is on [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/).
+
+## How TriNet says to cancel
+
+HR Platform and HR Plus (not the PEO): the Master Subscription Agreement says to tell TriNet of non-renewal at least 30 days before the monthly or annual renewal date, through TriNet's notices page. Otherwise it says services are not cancelable. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 5, 2026.
+
+## Notice and fees TriNet states
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
+
+The notice and any fee that apply to a business are the ones in its own TriNet agreement.
+
+## Your records and your employees' access after you cancel TriNet
+
+HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 5, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave TriNet
+
+TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- TriNet's PEO contract is not public. Its own pricing FAQ said to check a PEO contract for renewal terms and cancellation windows.
+- TriNet's FAQ said federal payroll taxes and W-2s in its PEO go under TriNet's name and tax ID, and did not say what happens for the quarter or the year in which a client leaves.
+- For HR Platform and HR Plus, the Master Subscription Agreement ties non-renewal to notice ahead of the renewal date, and gives a window after termination for asking for an export. Both are under the headings above.
+- For HR Platform and HR Plus payroll, the agreement said year-end filings and W-2s are handed over only after the fees owed are paid.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in TriNet, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own TriNet agreement for the notice it has to give and anything charged at the end. What TriNet's public pages said is under "Notice and fees TriNet states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of TriNet. What TriNet's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel TriNet?
+
+What TriNet's own pages said about notice and fees:
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
+
+### Can I still get W-2s after cancelling TriNet?
+
+What TriNet's own pages said about records and forms after a customer cancels:
+
+HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 5, 2026.
+
+What TriNet's own pages said about who files after a customer leaves:
+
+TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+### How much notice does TriNet ask for?
+
+TriNet's pages put notice and fees together, so the readings are the same ones:
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 5, 2026.
+
+The notice that binds a business is the one in its own TriNet agreement, which this site has not read.
+
+## Sources
+
+Every statement from TriNet above links the page of TriNet's it was read from.
 
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
 - [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
@@ -3248,10 +3608,11 @@ Each line below is from that provider's own page, with the day it was read. A pr
 - **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 5, 2026.
 - **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. While a US payroll client: a year-to-date report (all payroll detail from the start of the year, including employees terminated that year) is requested from Support, which sends it back for review. The article does not say whether this is available after leaving. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 5, 2026.
 - **[Remote](https://payrollswitchguide.com/switch-to-remote/):** A company account can be deleted only if nobody invited to it has logged in. Where an employee was hired, Remote says it cannot delete all personal data; it archives the profile and erases data in line with the statutory requirements of the worker's jurisdiction. Source: [support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account), read December 5, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), read December 5, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Former employees get W-2s by signing in to Toast Payroll or the MyToast app. If a prior-year W-2 is missing, the W-2 article says the company may have ended its Toast Payroll contract that year, and its new provider then issues that W-2. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
-
-Providers whose pages did not state this when read: Paycor, Paycom, TriNet.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 5, 2026.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
@@ -5277,10 +5638,11 @@ This is the old provider's side of the same question, from each provider's own p
 - **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 5, 2026.
 - **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 5, 2026.
 - **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** For current clients only: Paycom says it handles quarterly Forms 941 and annual Forms 940, including for a client that starts mid-quarter. The page says nothing about who files once a client has left. Source: [paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/), read December 5, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/faqs](https://www.trinet.com/faqs), [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 5, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Not stated: no readable Toast page says who files the quarter's returns or the year's W-2s after a customer stops using Toast Payroll. Source: [support.toasttab.com/en/article/Toast-Payroll-Manage-Payr...](https://support.toasttab.com/en/article/Toast-Payroll-Manage-Payroll-Taxes), read December 5, 2026.
-
-Providers whose pages did not state this when read: Paycor, Paycom, TriNet.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
@@ -6290,7 +6652,7 @@ On December 5, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pr
 
 This page states what Paycor's own public pages show about its price, in Paycor's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycor, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Paycor's pages say about switching to it is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What Paycor's pages say about switching to it is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paycor's plans and prices, in its own terms
 
@@ -7062,7 +7424,7 @@ On December 3, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com
 
 This page states what Toast Payroll's own public pages show about its price, in Toast Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Toast Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Toast Payroll's pages say about switching to it is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What Toast Payroll's pages say about switching to it is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Toast Payroll's plans and prices, in its own terms
 
@@ -7140,7 +7502,7 @@ On December 5, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pric
 
 This page states what TriNet's own public pages show about its price, in TriNet's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with TriNet, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What TriNet's pages say about switching to it is on [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What TriNet's pages say about switching to it is on [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## TriNet's plans and prices, in its own terms
 
@@ -9638,6 +10000,12 @@ Marked "Some Restrictions Apply"; no end date or full terms are shown on the pag
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+## Cancelling Paycor
+
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+Everything Paycor's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycor states for a switch. Its page said: No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months.
@@ -9668,6 +10036,8 @@ Paycor's own page, read December 5, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 5, 2026)
 - [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 5, 2026)
 - [Paycor: paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/) (read December 5, 2026)
+- [Paycor: paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (read December 5, 2026)
+- [Paycor: support.paycor.com/s/article/Paycor-Account-Closure-Form-...](https://support.paycor.com/s/article/Paycor-Account-Closure-Form-A-Customer-s-Guide) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -9752,6 +10122,16 @@ Paycom's pages read on December 5, 2026 did not state this. Ask Paycom directly 
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+## If you later leave Paycom: what its own pages say
+
+**Your records afterwards.** Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), read December 5, 2026.
+
+Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them; the privacy page showed no policy text. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 5, 2026.
+
+**Who files after you leave.** For current clients only: Paycom says it handles quarterly Forms 941 and annual Forms 940, including for a client that starts mid-quarter. The page says nothing about who files once a client has left. Source: [paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/), read December 5, 2026.
+
+Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 5, 2026.
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycom states for a switch. Its page said: Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data.
@@ -9780,6 +10160,10 @@ Paycom's own page, read December 5, 2026, said: Midyear switches called routine;
 - [Paycom: paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) (read December 5, 2026)
 - [Paycom: paycom.com/pricing](https://www.paycom.com/pricing/) (read December 5, 2026)
 - [Paycom: paycom.com/software/payroll](https://www.paycom.com/software/payroll/) (read December 5, 2026)
+- [Paycom: paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/) (read December 5, 2026)
+- [Paycom: investors.paycom.com](https://investors.paycom.com/) (read December 5, 2026)
+- [Paycom: paycom.com/about/login-help](https://www.paycom.com/about/login-help/) (read December 5, 2026)
+- [Paycom: paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -9872,6 +10256,12 @@ Not stated: no customer offer found. The referrals page still shows a referrer p
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+## Cancelling TriNet
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 5, 2026.
+
+Everything TriNet's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time TriNet states for a switch. Its page said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
@@ -9904,6 +10294,9 @@ TriNet's own page, read December 5, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs) (read December 5, 2026)
 - [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 5, 2026)
 - [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 5, 2026)
+- [TriNet: trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement) (read December 5, 2026)
+- [TriNet: trinet.com/legal/msa](https://www.trinet.com/legal/msa) (read December 5, 2026)
+- [TriNet: trinet.com/support](https://www.trinet.com/support) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -10148,11 +10541,11 @@ This could not be read from Toast Payroll's pages on December 5, 2026 (the page 
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-## If you later leave Toast Payroll: what its own pages say
+## Cancelling Toast Payroll
 
-**Your records afterwards.** Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 5, 2026.
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 5, 2026.
 
-Former employees get W-2s by signing in to Toast Payroll or the MyToast app. If a prior-year W-2 is missing, the W-2 article says the company may have ended its Toast Payroll contract that year, and its new provider then issues that W-2. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+Everything Toast Payroll's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/)
 
 ## Who should not switch now
 
@@ -10188,8 +10581,11 @@ Toast Payroll's own page, read December 5, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Quarter-End...](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist) (read December 5, 2026)
 - [Toast Payroll: pos.toasttab.com/products/payroll](https://pos.toasttab.com/products/payroll) (read December 3, 2026)
 - [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 3, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 3, 2026)
-- [Toast Payroll: pos.toasttab.com/terms-of-service](https://pos.toasttab.com/terms-of-service) (read December 3, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 5, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)

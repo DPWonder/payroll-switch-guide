@@ -79,6 +79,12 @@ Marked "Some Restrictions Apply"; no end date or full terms are shown on the pag
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+## Cancelling Paycor
+
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+
+Everything Paycor's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycor states for a switch. Its page said: No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months.
@@ -109,6 +115,8 @@ Paycor's own page, read December 5, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 5, 2026)
 - [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 5, 2026)
 - [Paycor: paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/) (read December 5, 2026)
+- [Paycor: paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (read December 5, 2026)
+- [Paycor: support.paycor.com/s/article/Paycor-Account-Closure-Form-...](https://support.paycor.com/s/article/Paycor-Account-Closure-Form-A-Customer-s-Guide) (read December 5, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

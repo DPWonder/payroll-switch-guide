@@ -43,6 +43,10 @@
   "hash": "53520e92effab39f5a6aaa75b1a64acb",
   "modified": "2026-12-05T06:13:52-08:00"
  },
+ "cancel-paycor-payroll": {
+  "hash": "da96343b973808cb2ebeb211532708cd",
+  "modified": "2026-12-05T08:05:14-08:00"
+ },
  "cancel-paylocity-payroll": {
   "hash": "c1d1c5425dc6e0edc68bb001fa111b8c",
   "modified": "2026-12-05T06:13:52-08:00"
@@ -66,6 +70,14 @@
  "cancel-surepayroll-payroll": {
   "hash": "55b430cc957327368a01e171d62d5051",
   "modified": "2026-12-05T06:13:52-08:00"
+ },
+ "cancel-toast-payroll": {
+  "hash": "bf2fa2cc00cf6de26ac1f4c0f24470bf",
+  "modified": "2026-12-05T08:05:14-08:00"
+ },
+ "cancel-trinet-payroll": {
+  "hash": "3372638e61c4898e1f00084f76075525",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "cancel-wave-payroll": {
   "hash": "0cf10f1662bf9212cf132fceb42ea15f",
@@ -120,8 +132,8 @@
   "modified": "2026-12-05T06:36:34-08:00"
  },
  "how-long-to-keep-payroll-records": {
-  "hash": "f8e95494d77044a8f8f2ba6bc19dd78c",
-  "modified": "2026-12-04T16:28:54-08:00"
+  "hash": "082e2a4b05c48be14f0aa19fde0ce93b",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "how-much-are-payroll-taxes": {
   "hash": "eda82455b3228d0bea204986f6235822",
@@ -144,8 +156,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "4e23b275e93e42a44b0333de2107b7ab",
-  "modified": "2026-12-05T07:59:21-08:00"
+  "hash": "ac7c3480fa9344d99c10f00b9ca5671d",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "f22fd1386addbddc04cfe0436391a5b0",
@@ -176,8 +188,8 @@
   "modified": "2026-12-05T06:21:26-08:00"
  },
  "paycor-payroll-cost": {
-  "hash": "7cca47e0a4ee11bde65b95087a435e9e",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "a768249766dae65c48a43d0771b12ecb",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "paylocity-payroll-cost": {
   "hash": "ca64c164fa7ca75618352a1443c70e2d",
@@ -444,12 +456,12 @@
   "modified": "2026-12-05T06:21:26-08:00"
  },
  "switch-to-paycom": {
-  "hash": "be0e9bd439c007a94d65655e4c4e4d02",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "82c061bd8344f5cda460df49f2bd8bf2",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "switch-to-paycor": {
-  "hash": "64e0bf26ff1d5fbc5e501ccb9285f807",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "4e8895c1941d2d7f5fb8efb121367106",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "switch-to-paylocity": {
   "hash": "81ae12de2b5bcb5230ee5c692632636f",
@@ -476,24 +488,24 @@
   "modified": "2026-12-05T06:21:26-08:00"
  },
  "switch-to-toast-payroll": {
-  "hash": "8d7e0fd858954c2eeff66eea296edece",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "1118ce49b6b27515fe5035c8219563c5",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "switch-to-trinet": {
-  "hash": "ff37d3c3cc3b9e77cb9f1179fb3ece85",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "2b31b0414ed8fcb9fc9914cdeb315144",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "switch-to-wave-payroll": {
   "hash": "42d9068209fcde6efd5a00b1f19007c5",
   "modified": "2026-12-05T06:21:26-08:00"
  },
  "toast-payroll-cost": {
-  "hash": "35c097bf2fba22c3be31a3b9c62490fc",
-  "modified": "2026-12-05T06:50:32-08:00"
+  "hash": "5f058512edc9c98fa558894627e79c3a",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "trinet-payroll-cost": {
-  "hash": "a4044af5c5933740a141e85381556c9b",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "d69c3dfaf0f40d627f2de922b41ac7bc",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "wave-payroll-cost": {
   "hash": "b6cd2a2d5ad18ea5928e61096d0f291a",
@@ -536,8 +548,8 @@
   "modified": "2026-12-04T13:08:46-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
-  "hash": "10099101baffba146e05e22764549eef",
-  "modified": "2026-12-04T13:08:46-08:00"
+  "hash": "4976645ed235e646a3665bf432780aeb",
+  "modified": "2026-12-05T08:05:14-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {
   "hash": "cc4485f846982a0394cd40b6dd0dab75",
