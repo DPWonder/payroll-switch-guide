@@ -1,7 +1,7 @@
 # How much does OnPay cost per month?
 
 Source: https://payrollswitchguide.com/onpay-payroll-cost/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 

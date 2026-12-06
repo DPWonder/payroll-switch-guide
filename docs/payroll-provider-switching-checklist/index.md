@@ -1,9 +1,9 @@
 # What is on a payroll provider switching checklist?
 
 Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
-On December 5, 2026, this site read the own public pages of 18 payroll providers for the steps each one lists for switching to it, and the lists are on this page side by side, each in the provider's own order with a link to its page ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 6, 2026, this site read the own public pages of 18 payroll providers for the steps each one lists for switching to it, and the lists are on this page side by side, each in the provider's own order with a link to its page ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 No two lists are the same. Some are a provider's general guide to changing payroll companies, and some are the screens of its own setup. This page does not merge them into one list of its own and does not say whose list suits a business. It shows the steps that turn up on more than one list, then every list in full, then the IRS lines that hold whichever provider is involved. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

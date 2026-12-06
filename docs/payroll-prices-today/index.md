@@ -1,15 +1,15 @@
 # What do payroll providers charge per month today?
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
-On December 5, 2026, 12 of the 18 payroll providers this site reads showed a dollar price on their own public pages and 6 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 5, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 5, 2026); ADP (read December 4, 2026) and Paylocity (read December 5, 2026) showed no price ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 6, 2026, 13 of the 18 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 5, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 5, 2026); ADP (read December 4, 2026) and Paylocity (read December 5, 2026) showed no price ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On December 5, 2026, 12 of the 18 payroll providers this site reads published a dollar price and 6 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
+On December 6, 2026, 13 of the 18 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
 
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 - **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 5, 2026.
@@ -22,8 +22,9 @@ On December 5, 2026, 12 of the 18 payroll providers this site reads published a 
 - **[Rippling](https://payrollswitchguide.com/rippling-payroll-cost/):** Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026.
 - **[Square Payroll](https://payrollswitchguide.com/square-payroll-cost/):** Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 5, 2026.
 - **[SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/):** Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/toast-payroll-cost/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 6, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026.
-- **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, Toast Payroll, TriNet.
+- **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
 
 ## Published plans and prices
 
@@ -91,7 +92,7 @@ On December 5, 2026, 12 of the 18 payroll providers this site reads published a 
 | [TriNet](https://payrollswitchguide.com/switch-to-trinet/) | No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. | December 5, 2026 | [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing) |
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) | December 5, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 5, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
-| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Help article: a monthly software fee is charged once a month, on the payroll with the first check date of the month. It is the higher of a monthly minimum (per pay group), a per-employee-per-month rate times active employees, or a base fee plus that rate, whichever the contract uses. Its worked examples use sample figures, not a price list. Other fees listed (contract may override): $20 shipping per package; $25 per direct deposit reversal; $5 per printed W-2; $100 a month for a missing EIN; $30 a month SaaS sales tax where applicable; $250 per wage or SSN/name amendment; insufficient funds 2% or $300 minimum; $25 per stop payment. | December 5, 2026 | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) |
+| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. | December 6, 2026 | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) |
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
@@ -121,8 +122,9 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** 70% off the base price for 3 months, banner "SALE EXTENDED ... Ends 12/07". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 5, 2026.
 - **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 5, 2026.
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 5, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 6, 2026.
 
-Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll, Toast Payroll.
+Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll.
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -160,7 +162,7 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 ### Which payroll providers publish their prices?
 
-On December 5, 2026, 12 of the 18 providers read showed a dollar price on their own public pages; 6 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
+On December 6, 2026, 13 of the 18 providers read showed a dollar price on their own public pages; 5 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
 
 ### How often are these prices read?
 

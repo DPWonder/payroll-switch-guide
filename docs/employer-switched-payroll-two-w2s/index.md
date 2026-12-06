@@ -1,7 +1,7 @@
 # My employer switched payroll and I have two W-2s. Is that right?
 
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 2, 2026, the IRS instructions for Forms W-2 and W-3 said that an employer may issue more than one Form W-2 to an employee if necessary, and that the same federal tax data must not be reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 

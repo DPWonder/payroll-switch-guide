@@ -1,9 +1,9 @@
 # Which payroll providers have an offer for new or switching customers?
 
 Source: https://payrollswitchguide.com/offers/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
-On December 5, 2026, 13 of the 18 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 6, 2026, 14 of the 18 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
@@ -24,8 +24,9 @@ Only offers a provider states on its own page are listed, in the provider's own 
 | [Remote](https://payrollswitchguide.com/switch-to-remote/) | Remote says it will reimburse up to $500 per employee to help offset switching costs. | Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. | [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 5, 2026 |
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. | Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. | [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 5, 2026 |
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Payroll page: 'Try payroll software free for 30 days.'. | The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. | [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 5, 2026 |
+| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'. | A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 6, 2026 |
 
-No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet, Toast Payroll.
+No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet.
 
 ## Links on this page
 
@@ -42,7 +43,7 @@ The provider links in the table on this page are plain links to each provider's 
 
 ### Do payroll providers give free months for switching?
 
-On December 5, 2026, 13 of the 18 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
+On December 6, 2026, 14 of the 18 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
 
 ### When do these offers end?
 

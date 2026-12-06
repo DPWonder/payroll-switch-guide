@@ -1,7 +1,7 @@
 # How do I cancel TriNet, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-trinet-payroll/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 5, 2026.
 

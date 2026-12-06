@@ -1,7 +1,7 @@
 # How much does SurePayroll cost per month?
 
 Source: https://payrollswitchguide.com/surepayroll-payroll-cost/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, SurePayroll's own [pricing page](https://www.surepayroll.com/pricing) showed these prices: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. (That line is from [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 5, 2026.) All 4 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
 

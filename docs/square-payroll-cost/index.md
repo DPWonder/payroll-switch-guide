@@ -1,7 +1,7 @@
 # How much does Square Payroll cost per month?
 
 Source: https://payrollswitchguide.com/square-payroll-cost/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Square Payroll's own [pricing page](https://squareup.com/us/en/payroll/pricing) showed these prices: Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown).
 

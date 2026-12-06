@@ -1,7 +1,7 @@
 # How much does Patriot Software cost per month?
 
 Source: https://payrollswitchguide.com/patriot-payroll-cost/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
 

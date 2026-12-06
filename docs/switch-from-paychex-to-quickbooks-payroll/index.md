@@ -1,7 +1,7 @@
 # How do I switch from Paychex to QuickBooks Payroll?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
 

@@ -1,7 +1,7 @@
 # Rippling vs Paychex: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paychex/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Paychex's own [page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 5, 2026, said this: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 5, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paychex's [own page](https://www.paychex.com/payroll/switch-payroll-companies) said, on December 5, 2026: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. The links in this paragraph are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
 

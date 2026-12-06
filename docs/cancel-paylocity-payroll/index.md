@@ -1,7 +1,7 @@
 # How do I cancel Paylocity payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 5, 2026.
 

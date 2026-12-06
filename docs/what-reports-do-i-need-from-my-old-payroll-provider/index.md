@@ -1,9 +1,9 @@
 # What reports do I need from my old payroll provider to switch?
 
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
-On December 5, 2026, the 18 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 6, 2026, the 18 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -70,7 +70,7 @@ The new provider's list is not the only reason to pull reports. Several provider
 
 ### What does a new payroll provider need from my old one?
 
-By the providers' own lists read on December 5, 2026: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. Each provider's own list is on this page with a link to its source.
+By the providers' own lists read on December 6, 2026: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. Each provider's own list is on this page with a link to its source.
 
 ### Do I need payroll records for employees who have already left?
 

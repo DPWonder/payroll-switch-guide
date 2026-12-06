@@ -1,7 +1,7 @@
 # Who files Form 941 for the quarter I switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 2, 2026, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)).
 

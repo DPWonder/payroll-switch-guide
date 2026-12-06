@@ -1,7 +1,7 @@
 # How do I cancel Remote Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-remote-payroll/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Remote's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 5, 2026.
 

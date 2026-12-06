@@ -1,7 +1,7 @@
 # Rippling vs Gusto: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-gusto/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Gusto's own [pricing page](https://gusto.com/product/pricing), read December 5, 2026, said this: Simple: $49/month base + $7/month per person (basic payroll in one state). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 5, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Gusto's [own page](https://gusto.com/product/solutions/switch-providers) said, on December 3, 2026: Headline says less than seven days, and 'ready to go by your next payroll cycle'. The links in this paragraph are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
 

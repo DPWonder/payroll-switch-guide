@@ -1,7 +1,7 @@
 # How do I cancel Patriot payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-patriot-payroll/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Patriot Software's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account, at any time: Settings > Manage Subscription > Add or Cancel Software, click the active product, pick a reason, answer the follow-up questions and Save Changes. Enter every payroll you still need first; after cancelling, no more payrolls can be entered. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 5, 2026.
 

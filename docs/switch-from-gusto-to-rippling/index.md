@@ -1,7 +1,7 @@
 # How do I switch from Gusto to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-gusto-to-rippling/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Rippling's own page comparing itself with Gusto said this about a move from Gusto to Rippling ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Asked how long a move from Gusto to Rippling takes, Rippling's comparison page says most companies migrate quickly with the help of a Rippling implementation manager, and that Rippling imports historical data, configures payroll and benefits, connects integrations and runs a parallel payroll for accuracy. It states no number of days or weeks there. Source: [rippling.com/compare/rippling-vs-gusto](https://www.rippling.com/compare/rippling-vs-gusto), read December 5, 2026.
 

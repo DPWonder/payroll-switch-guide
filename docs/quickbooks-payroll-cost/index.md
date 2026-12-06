@@ -1,7 +1,7 @@
 # How much does QuickBooks Payroll cost per month?
 
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months).
 

@@ -1,7 +1,7 @@
 # Rippling vs Justworks: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-justworks/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
 On December 5, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Justworks's own [pricing page](https://www.justworks.com/pricing), read December 5, 2026, said this: Payroll: $50/month base fee + $8/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 5, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Justworks's [own page](https://www.justworks.com/platform/payroll) said, on December 2, 2026: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. The links in this paragraph are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
 

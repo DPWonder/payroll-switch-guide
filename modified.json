@@ -156,8 +156,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "ac7c3480fa9344d99c10f00b9ca5671d",
-  "modified": "2026-12-05T08:05:14-08:00"
+  "hash": "e1be9f43e19ad072c08be54e2363c0f3",
+  "modified": "2026-12-06T06:57:01-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "f22fd1386addbddc04cfe0436391a5b0",
@@ -168,8 +168,8 @@
   "modified": "2026-12-05T22:34:12-08:00"
  },
  "offers": {
-  "hash": "88f19cbc19c84905a8229221a29909b6",
-  "modified": "2026-12-05T05:48:49-08:00"
+  "hash": "f152c3c35d81402b91c0078778e5aa61",
+  "modified": "2026-12-06T06:57:01-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "a01fe6f990f0d4bc9c89ab38ddf76143",
@@ -188,32 +188,32 @@
   "modified": "2026-12-05T22:34:12-08:00"
  },
  "paycor-payroll-cost": {
-  "hash": "98a253c96641c2edffd3034850a29cb0",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "af754f664d29e7c4c68d08624e021f2f",
+  "modified": "2026-12-06T06:57:01-08:00"
  },
  "paylocity-payroll-cost": {
   "hash": "ec7b6dd9c5eadf8341489e7ef801d13a",
   "modified": "2026-12-05T22:34:12-08:00"
  },
  "payroll-cost-for-one-employee": {
-  "hash": "6050d5294bb0fb996d1ae84325872535",
-  "modified": "2026-12-05T04:22:46-08:00"
+  "hash": "8791c8b5e7acd40e489e92897403672d",
+  "modified": "2026-12-06T06:57:16-08:00"
  },
  "payroll-price-changes-this-week": {
   "hash": "06c244906b04db073b31089d56b7b052",
   "modified": "2026-12-05T04:22:53-08:00"
  },
  "payroll-prices-today": {
-  "hash": "6a0e768062777ffa1e0f69d280434930",
-  "modified": "2026-12-05T07:59:21-08:00"
+  "hash": "bfbbd9879420e37c17ea853002de0c6d",
+  "modified": "2026-12-06T06:57:16-08:00"
  },
  "payroll-provider-switching-checklist": {
   "hash": "9c6b1341b782cd7035ca46054b15c43b",
   "modified": "2026-12-04T13:08:46-08:00"
  },
  "payroll-switching-data": {
-  "hash": "d3019f2a60bf8312c3901c68147781ee",
-  "modified": "2026-12-05T07:59:21-08:00"
+  "hash": "4cf8ab5441f06ce6cc7098736cf97a60",
+  "modified": "2026-12-06T06:57:01-08:00"
  },
  "quickbooks-payroll-cost": {
   "hash": "941a539aa27e434d3860ed7067184667",
@@ -488,8 +488,8 @@
   "modified": "2026-12-05T06:21:26-08:00"
  },
  "switch-to-toast-payroll": {
-  "hash": "1118ce49b6b27515fe5035c8219563c5",
-  "modified": "2026-12-05T08:05:14-08:00"
+  "hash": "2895b0d359650dc46b183e7d1424e5f0",
+  "modified": "2026-12-06T06:57:16-08:00"
  },
  "switch-to-trinet": {
   "hash": "2b31b0414ed8fcb9fc9914cdeb315144",
@@ -500,8 +500,8 @@
   "modified": "2026-12-05T06:21:26-08:00"
  },
  "toast-payroll-cost": {
-  "hash": "768476dc0d27ef2105a12025f8527ae2",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "2ee271b9ad6a835e916d937af28b990b",
+  "modified": "2026-12-06T06:57:16-08:00"
  },
  "trinet-payroll-cost": {
   "hash": "9e98612eaafcf5ba4c86f780805fab7f",

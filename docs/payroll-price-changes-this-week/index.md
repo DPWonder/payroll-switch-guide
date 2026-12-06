@@ -1,9 +1,9 @@
 # What changed in payroll prices and offers this week?
 
 Source: https://payrollswitchguide.com/payroll-price-changes-this-week/
-Checked: 2026-12-05
+Checked: 2026-12-06
 
-On December 5, 2026, QuickBooks Payroll's sale banner read "SALE EXTENDED" with "Ends 12/07", and SurePayroll's pricing page showed its No Tax Filing plan next to Full Service ([QuickBooks pricing page](https://quickbooks.intuit.com/payroll/pricing/), [SurePayroll pricing page](https://www.surepayroll.com/pricing)).
+On December 6, 2026, QuickBooks Payroll's sale banner read "SALE EXTENDED" with "Ends 12/07", and SurePayroll's pricing page showed its No Tax Filing plan next to Full Service ([QuickBooks pricing page](https://quickbooks.intuit.com/payroll/pricing/), [SurePayroll pricing page](https://www.surepayroll.com/pricing)).
 
 This site reads the public pricing and offer pages of 18 US payroll providers and writes down each change it sees, with the date it was read. A change here means the provider's page said something different from the reading before; it does not mean the price you are quoted will match. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
