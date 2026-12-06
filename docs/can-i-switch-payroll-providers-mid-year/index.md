@@ -87,9 +87,9 @@ None of the provider pages read on December 6, 2026 said it is not allowed, and 
 
 A payroll service provider files under your own employer identification number, and the IRS applies the annual wage base employer by employer, so the new provider needs your year-to-date wages to carry on correctly. Moving to or from a PEO can be different; ask the PEO and your accountant.
 
-### What does the new provider need for a mid-year switch?
+### What changes if I switch who runs my paychecks in the middle of the year?
 
-Year-to-date pay history for everyone paid this year. What each provider asks for, and whether its staff enter it for you, is listed on this page with a link to each provider's own page.
+The new provider needs year-to-date pay history for everyone paid this year, so it can carry on the year's wage bases, and the two providers have to agree who files the quarter you switch in. What each provider asks for, and whether its staff enter it for you, is listed on this page with a link to each provider's own page.
 
 ## Sources
 

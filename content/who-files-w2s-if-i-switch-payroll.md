@@ -44,7 +44,7 @@ A professional employer organization (PEO) is a different case, because it may r
 
 ## Quick answers
 
-### Who is responsible for W-2s after switching payroll providers?
+### If I move to a new payroll company after tax filing mistakes, who is responsible for my W-2s?
 
 The employer. The IRS instructions say using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and the Social Security Administration correctly and on time. Which provider prepares them depends on your contracts and on when you switch.
 
