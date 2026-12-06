@@ -4,9 +4,11 @@ slug: switch-from-quickbooks-payroll-to-rippling
 type: question
 dated: reading
 checked: 2026-12-02
-description: What QuickBooks Payroll's own pages say about leaving it, and what Rippling's own pages say about switching to it: notice, records, setup, timing and W-2s.
+description: Moving from QuickBooks Payroll to Rippling: what Rippling's own pages say about importing payroll history, and what QuickBooks says about cancelling, dated.
 ---
-On {{pday:quickbooks-payroll,leaving_how_to_cancel}}, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:quickbooks-payroll,leaving_how_to_cancel}}
+On {{pday:rippling,history_migration}}, Rippling's own pages said this about moving payroll history over from another provider such as QuickBooks Payroll ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:rippling,history_migration}}
+
+QuickBooks Payroll's own pages said this about how a customer cancels, read {{pday:quickbooks-payroll,leaving_how_to_cancel}}: {{pfacts:quickbooks-payroll,leaving_how_to_cancel}}
 
 This page puts two sets of statements side by side and stops there: what QuickBooks Payroll's own public pages say about leaving QuickBooks Payroll, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own QuickBooks Payroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
