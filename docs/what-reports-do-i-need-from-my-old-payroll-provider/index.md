@@ -68,9 +68,9 @@ The new provider's list is not the only reason to pull reports. Several provider
 
 ## Quick answers
 
-### What does a new payroll provider need from my old one?
+### I have 8 employees and want to stop using QuickBooks for paychecks. What do I need to move everything over?
 
-By the providers' own lists read on December 6, 2026: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. Each provider's own list is on this page with a link to its source.
+On December 4, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 6, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ### Do I need payroll records for employees who have already left?
 

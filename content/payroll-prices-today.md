@@ -50,9 +50,9 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 On {{n:day}}, {{n:priced}} of the {{n:n}} providers read showed a dollar price on their own public pages; {{n:unpriced}} asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
 
-### How often are these prices read?
+### What does it cost each month to have a company run paychecks for 5 employees?
 
-Once a day. Each reading is dated, and earlier readings are kept in a public file, so a change in a published price can be seen.
+This site does not work out a total for any business. On {{n:day}}, {{n:priced}} of the {{n:n}} providers read published a dollar price, and most first plan lines in the list above were written as a monthly base fee plus a monthly fee per employee or per person paid, so the figure for 5 employees depends on both parts and on what the plan includes. The prices are read once a day, each reading is dated, and earlier readings are kept in a public file. Ask the provider for a written quote.
 
 ### Do these prices include tax filing and year-end forms?
 
