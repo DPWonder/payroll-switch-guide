@@ -1655,11 +1655,22 @@ def questions_block(items, label="Questions about switching", flat=False):
 ASK_FORM = "https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform"
 
 
+def yes_no_html(url):
+    """O, 2026-12-06 review: a one-press answer under the top buttons (the footer line was not reached: 2 of 14 visits
+    scrolled on 12-05). Each link opens the form with the page and the answer filled in; the reader still presses Send,
+    so a crawler following a link records nothing."""
+    q = lambda a: (f"{ASK_FORM}?usp=pp_url&amp;entry.368672093={urllib.parse.quote(url, safe='')}"
+                   f"&amp;entry.226594696={urllib.parse.quote(a, safe='')}")
+    return (f'<p class="note ask">Did this page answer your question? <a href="{q("Yes, it answered my question.")}" '
+            f'rel="noopener nofollow">Yes</a> · <a href="{q("No. What it did not answer: ")}" rel="noopener nofollow">No, '
+            f'it missed something</a> (a Google form with your answer filled in; press Send. No name or email asked.)</p>')
+
+
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = planner_html(to_html(pg["body"]))
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
-        body = body.replace("</p>", "</p>\n" + cta_html(pg["cta"], "top") + cta_html(pg.get("cta2"), "top"), 1)
+        body = body.replace("</p>", "</p>\n" + cta_html(pg["cta"], "top") + cta_html(pg.get("cta2"), "top") + yes_no_html(url), 1)
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
