@@ -20,7 +20,11 @@ What Justworks's pages say about switching to it is on [How do I switch to Justw
 | PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). | December 5, 2026 | [justworks.com/pricing](https://www.justworks.com/pricing) |
 | EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan). | December 5, 2026 | [justworks.com/pricing](https://www.justworks.com/pricing) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has Justworks's published price changed?
+
+This site has read Justworks's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Justworks's pages changed between those readings.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Justworks states
 

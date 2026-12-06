@@ -584,7 +584,7 @@ def who_should_not(p):
 # page's own words are fixed; everything about the provider is a {{cost:<provider-slug>,<part>}} token made here from
 # its public pricing, offer and setup rows on every build, so a price that is re-read changes the page with no hand
 # edit. No part works out a total, ranks or compares: each shows the provider's own lines, the page and the day read.
-COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
+COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "price_of_other_product", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
                "who_does_setup_and_cost")
 PER_PERSON = re.compile(r"\bper[- ](?:\w+[- ])?(?:employee|person|worker|user|member|head)\b"
                         r"|/ ?(?:employee|person|worker|user)\b|\bPEPM\b", re.I)
@@ -638,8 +638,14 @@ def cost_lead(p):
     if r:                           # its pages were read and stated plans or a pricing page, with no dollar figure
         asks = any(re.search(r"(?<!\bno )\bquote\b", x["value"], re.I)
                    for f in ("pricing_page", "plan", "pricing_note") for x in public_rows(slug, f))
-        return (f"On {long(r['date_read'])}, {n}'s own [pricing page]({r['url']}) showed no dollar price for any plan"
-                f"{'; it asks for a quote' if asks else ''}. What the page showed, as read: {said(r)}")
+        out = (f"On {long(r['date_read'])}, {n}'s own [pricing page]({r['url']}) showed no dollar price for any plan"
+               f"{'; it asks for a quote' if asks else ''}.")
+        others = public_rows(slug, "price_of_other_product")   # a separate product of its own whose page does show a price
+        if others:
+            out += (f" {('One other ' + n + ' product showed') if len(others) == 1 else ('Other ' + n + ' products showed')}"
+                    f" a price on {n}'s own pages: "
+                    + " ".join(f"{said(o)} (That line is from {src(o)}, read {long(o['date_read'])}.)" for o in others))
+        return out + f" What the pricing page showed, as read: {said(r)}"
     quiet = [x for f in ("pricing_page", "plan") for x in public_rows(slug, f, False) if x["url"].startswith("http")]
     if quiet and all(x["value"].lower().startswith("could not be read") for x in quiet):
         r = quiet[0]
@@ -683,7 +689,36 @@ def cost_plans(p):
     for r in plans:
         note = " (Seen only through a page summary, not confirmed in the page's own text.)" if r.get("read_method") == "webfetch" else ""
         lines.append(f"| {md_cell(said(r))}{note} | {long(r['date_read'])} | {src(r)} |")
-    return "\n\n".join(out + ["\n".join(lines)])
+    out.append("\n".join(lines))
+    others = public_rows(slug, "price_of_other_product")
+    if others:
+        out.append(f"**Other {n} products with a price on {n}'s own pages.** These are separate products, not the plans above.")
+        out += [sourced(r) for r in others]
+    return "\n\n".join(out)
+
+
+def cost_changes(p):
+    """What changed in this provider's published price or offer between two daily readings, newest first, from
+    research/price-changes.csv; or the plain statement that nothing changed, with the first and newest reading days."""
+    n, slug = p["name"], p["slug"]
+    path = ROOT / "research" / "pricing-history.csv"
+    days = []
+    if path.exists():
+        with path.open(newline="") as f:
+            days = sorted({r["date"] for r in csv.DictReader(f) if r["provider"] == slug})
+    if not days:
+        return f"This site has no daily reading of {n}'s price yet."
+    out = []
+    log = ROOT / "research" / "price-changes.csv"
+    if log.exists():
+        with log.open(newline="") as f:
+            out = [f"- {long(r['date'])}: {r['change']}" for r in reversed(list(csv.DictReader(f))) if r["provider"] == slug]
+    span = (f"This site has read {n}'s pages on {len(days)} days, from {long(days[0])} to {long(days[-1])}, and keeps each "
+            f"day's lines in the [price history (CSV)]({SITE}data/pricing-history.csv).")
+    if not out:
+        return f"{span} No plan price or offer line it read from {n}'s pages changed between those readings."
+    return (f"{span} Between two readings, these lines changed (newest first); each is what the page showed or stopped "
+            f"showing, with no view on the change:\n\n" + "\n".join(out[:20]))
 
 
 def plan_names(p):
@@ -784,7 +819,7 @@ def starts_list():
     return "\n".join(out)
 
 
-COST_PARTS = {"lead": cost_lead, "links": cost_links, "plans": cost_plans, "planheading": cost_planheading, "offers": cost_offers, "notes": cost_notes,
+COST_PARTS = {"lead": cost_lead, "changes": cost_changes, "links": cost_links, "plans": cost_plans, "planheading": cost_planheading, "offers": cost_offers, "notes": cost_notes,
               "setup": cost_setup, "per": cost_per, "sources": cost_sources}
 
 
@@ -1481,6 +1516,11 @@ def own_description(pg):
     if pg.get("cost"):
         s = pg["cost"]
         say = price_say(s)
+        others = public_rows(s, "price_of_other_product", True)
+        if others and "$" not in say:      # its plans page shows no price, a separate product of its own does
+            o = re.split(r"(?<=[.!?])\s", sentence(others[0]["value"]))[0]
+            plan_day = long(first_row(s, "plan", "pricing_note")["date_read"])
+            return clip(f"{name(s)} pricing: its plans page showed no price on {plan_day}. Read {long(others[0]['date_read'])}: {o}", 160)
         return clip(f"{name(s)} pricing on {long(first_row(s, 'plan', 'pricing_note')['date_read'])}: {say}", 160) if say else None
     if pg.get("pair"):
         a, b = pg["pair"]

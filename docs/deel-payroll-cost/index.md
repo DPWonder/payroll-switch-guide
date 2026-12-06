@@ -23,7 +23,18 @@ What Deel's pages say about switching to it is on [How do I switch to Deel, and 
 | Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). | December 3, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
 | Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. | December 3, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has Deel's published price changed?
+
+This site has read Deel's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+
+- December 5, 2026: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
+- December 5, 2026: no longer shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
+- December 4, 2026: now shown (offer): Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.
+- December 4, 2026: no longer shown (offer): Through an existing user's referral link, a new customer gets $500 in Prepaid Billing Credits once it qualifies. This is the only stated new-customer benefit that can apply to US Payroll.
+- December 3, 2026: now shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
+- December 3, 2026: no longer shown (offer): Site-wide banner: 'Special Offer: Get 3 months free of PEO*'. It is for Deel PEO (co-employment), not for Deel Payroll - US. No offer for new or switching US Payroll customers is stated on the pricing or US payroll pages.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Deel states
 

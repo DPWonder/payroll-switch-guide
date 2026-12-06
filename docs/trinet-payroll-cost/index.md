@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/trinet-payroll-cost/
 Checked: 2026-12-05
 
-On December 5, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pricing) showed no dollar price for any plan; it asks for a quote. What the page showed, as read: PEO pricing page: flat per-employee-per-month (PEPM) admin fee, never a percent of payroll; 'Get My Quote'.
+On December 5, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pricing) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: PEO pricing page: flat per-employee-per-month (PEPM) admin fee, never a percent of payroll; 'Get My Quote'.
 
 This page states what TriNet's own public pages show about its price, in TriNet's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with TriNet, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -17,7 +17,11 @@ What TriNet's pages say about switching to it is on [How do I switch to TriNet, 
 |---|---|---|
 | No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. | December 5, 2026 | [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has TriNet's published price changed?
+
+This site has read TriNet's pages on 3 days, from December 3, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from TriNet's pages changed between those readings.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer TriNet states
 

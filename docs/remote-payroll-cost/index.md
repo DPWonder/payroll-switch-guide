@@ -22,7 +22,11 @@ What Remote's pages say about switching to it is on [How do I switch to Remote, 
 | Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company. | December 5, 2026 | [remote.com/pricing](https://remote.com/pricing) |
 | Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor. | December 5, 2026 | [remote.com/pricing](https://remote.com/pricing) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has Remote's published price changed?
+
+This site has read Remote's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Remote's pages changed between those readings.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Remote states
 

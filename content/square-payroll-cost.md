@@ -17,7 +17,11 @@ This page states what Square Payroll's own public pages show about its price, in
 
 {{cost:square-payroll,plans}}
 
-A published price can change. Each day's reading is kept in the [price history (CSV)]({{site}}data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](/payroll-prices-today/)
+## How has Square Payroll's published price changed?
+
+{{cost:square-payroll,changes}}
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## Any limited-time price or offer Square Payroll states
 

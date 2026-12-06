@@ -18,7 +18,13 @@ What Patriot Software's pages say about switching to it is on [How do I switch t
 | Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. | December 5, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
 | Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. | December 5, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has Patriot Software's published price changed?
+
+This site has read Patriot Software's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+
+- December 3, 2026: now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Patriot Software states
 

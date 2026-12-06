@@ -18,7 +18,11 @@ What Square Payroll's pages say about switching to it is on [How do I switch to 
 | Full-service payroll: $35/month base + $6/month per person paid. | December 5, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
 | Contractor-only payroll: $6/month per person paid (no base fee shown). | December 5, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has Square Payroll's published price changed?
+
+This site has read Square Payroll's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Square Payroll's pages changed between those readings.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Square Payroll states
 

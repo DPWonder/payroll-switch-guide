@@ -25,7 +25,11 @@ What OnPay's pages say about switching to it is on [How do I switch to OnPay, an
 | Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. | December 5, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
 | Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. | December 5, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has OnPay's published price changed?
+
+This site has read OnPay's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from OnPay's pages changed between those readings.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer OnPay states
 

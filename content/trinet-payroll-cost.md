@@ -17,7 +17,11 @@ This page states what TriNet's own public pages show about its price, in TriNet'
 
 {{cost:trinet,plans}}
 
-A published price can change. Each day's reading is kept in the [price history (CSV)]({{site}}data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](/payroll-prices-today/)
+## How has TriNet's published price changed?
+
+{{cost:trinet,changes}}
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## Any limited-time price or offer TriNet states
 

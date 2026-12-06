@@ -20,7 +20,11 @@ What Paychex's pages say about switching to it is on [How do I switch to Paychex
 | Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. | December 5, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
 | Complete (described as premium services): no price shown, button 'Request Pricing'. | December 5, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has Paychex's published price changed?
+
+This site has read Paychex's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paychex's pages changed between those readings.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paychex states
 

@@ -20,7 +20,17 @@ What SurePayroll's pages say about switching to it is on [How do I switch to Sur
 | No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. | December 5, 2026 | [surepayroll.com/switch](https://www.surepayroll.com/switch) |
 | Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page. | December 5, 2026 | [surepayroll.com/switch](https://www.surepayroll.com/switch) |
 
-A published price can change. Each day's reading is kept in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv), and a change between two readings is listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+## How has SurePayroll's published price changed?
+
+This site has read SurePayroll's pages on 4 days, from December 2, 2026 to December 5, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+
+- December 5, 2026: now shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
+- December 5, 2026: no longer shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Shown on the switch page; the main pricing page shows only Full Service and Full Service + SureHR.
+- December 4, 2026: now shown (plan): Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.
+- December 4, 2026: now shown (offer): Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.
+- December 4, 2026: no longer shown (offer): Site banner: 'GET 9 MONTHS FREE. START BY 12/31.' Page says 'Switch by Dec. 31 and get 9 months FREE': every alternating month is free during the first 18 months, with no commitment and cancel anytime. Links to the disclaimer page for terms.
+
+Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer SurePayroll states
 
