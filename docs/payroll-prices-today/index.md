@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-06
 
-On December 6, 2026, 13 of the 18 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 6, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 6, 2026); ADP (read December 6, 2026) and Paylocity (read December 6, 2026) showed no price ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 6, 2026, 13 of the 18 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 6, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 6, 2026); ADP's payroll plans (read December 6, 2026) and Paylocity (read December 6, 2026) showed no price, while ADP's separate payroll app, Roll by ADP, showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 6, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
