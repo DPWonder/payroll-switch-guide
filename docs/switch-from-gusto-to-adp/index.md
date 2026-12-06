@@ -101,4 +101,6 @@ Every statement from Gusto and ADP above links the provider's own page it was re
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? Gusto to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

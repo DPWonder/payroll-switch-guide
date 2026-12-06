@@ -95,4 +95,6 @@ Every statement from ADP and Patriot Software above links the provider's own pag
 
 [Open Patriot Software's own page about switching](https://www.patriotsoftware.com/payroll/). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

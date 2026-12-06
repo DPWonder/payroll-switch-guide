@@ -99,4 +99,6 @@ Every statement from ADP and OnPay above links the provider's own page it was re
 
 [Open OnPay's own page about switching](https://onpay.com/payroll/software/switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

@@ -11863,6 +11863,8 @@ Every statement from ADP and Gusto above links the provider's own page it was re
 
 [Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -11980,6 +11982,8 @@ Every statement from ADP and Justworks above links the provider's own page it wa
 
 [Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -12088,6 +12092,8 @@ Every statement from ADP and QuickBooks Payroll above links the provider's own p
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -12316,6 +12322,8 @@ Every statement from Gusto and Justworks above links the provider's own page it 
 
 [Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? Gusto to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -12428,6 +12436,8 @@ Every statement from Gusto and QuickBooks Payroll above links the provider's own
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? Gusto to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -12656,6 +12666,8 @@ Every statement from Paychex and Gusto above links the provider's own page it wa
 
 [Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? Paychex to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -12768,6 +12780,8 @@ Every statement from Paychex and QuickBooks Payroll above links the provider's o
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? Paychex to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -12997,6 +13011,8 @@ Every statement from QuickBooks Payroll and Gusto above links the provider's own
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? QuickBooks Payroll to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 

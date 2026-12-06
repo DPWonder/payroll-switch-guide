@@ -1163,6 +1163,17 @@ def all_pages():
         pg["body"] = expand(pg["body"], by_type)
         if pg.get("pair"):          # the joining provider's button: its approved referral link from links.json, else its own page
             pg["cta"] = cta_for(next(p for p in PROVIDERS if p["slug"] == pg["pair"][1]))
+            # N, 2026-12-06 review: when the joining provider has no approved link, the reader leaving <a> may still be
+            # choosing, so a second button opens this site's <a>-to-<approved> page (a page here, not a referral link;
+            # that page carries the disclosed button). Counted apart as data-out "<approved>-pair".
+            pa = next(p for p in PROVIDERS if p["slug"] == pg["pair"][0])
+            for ap in (p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")):
+                other = f"switch-from-{pa['slug']}-to-{ap['slug']}"
+                if pg["cta"] and not pg["cta"]["sponsored"] and ap["slug"] not in pg["pair"] and other in {h["slug"] for h in hand}:
+                    pg["cta2"] = {"url": f"{SITE}{other}/", "label": f"Still choosing? {pa['name']} to {ap['name']}, from their own pages",
+                                  "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
+                                  "sponsored": False, "key": f"{ap['slug']}-pair"}
+                    break
         # H, changed 2026-12-05: a switch-from-<a>-to-<b> page carries its own ordered table (handoff_md), not the
         # same-topic table, which stays on the <a>-vs-<b> pages.
         if pg.get("vs"):            # an <a>-vs-<b> page: the same table with no direction; the button of whichever of the
