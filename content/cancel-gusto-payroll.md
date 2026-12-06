@@ -10,7 +10,7 @@ On {{pday:gusto,leaving_how_to_cancel}}, Gusto's own pages said this about how a
 
 This page states what Gusto's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Gusto's pages say about switching to it, with its prices, is on [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/). Moves from Gusto to a named provider are on: [How do I switch from Gusto to ADP?](/switch-from-gusto-to-adp/), [How do I switch from Gusto to QuickBooks Payroll?](/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](/switch-from-gusto-to-rippling/), [How do I switch from Gusto to OnPay?](/switch-from-gusto-to-onpay/).
+What Gusto's pages say about switching to it, with its prices, is on [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/). What Gusto's own pages show about its price, read every day, is on [How much does Gusto cost per month?](/gusto-payroll-cost/). Moves from Gusto to a named provider are on: [How do I switch from Gusto to ADP?](/switch-from-gusto-to-adp/), [How do I switch from Gusto to QuickBooks Payroll?](/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](/switch-from-gusto-to-rippling/), [How do I switch from Gusto to OnPay?](/switch-from-gusto-to-onpay/).
 
 ## How Gusto says to cancel
 

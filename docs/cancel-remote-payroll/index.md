@@ -11,7 +11,7 @@ This page states what Remote's own public pages say about cancelling its payroll
 
 Remote's pages cover payroll customers, its PEO, and employees hired through Remote. Each reading below names the service it is about. Amounts tied to ending an Order Form are not on the terms page; the reading says they would be in the customer's own Order Form.
 
-What Remote's pages say about switching to it, with its prices, is on [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/).
+What Remote's pages say about switching to it, with its prices, is on [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). What Remote's own pages show about its price, read every day, is on [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/).
 
 ## How Remote says to cancel
 

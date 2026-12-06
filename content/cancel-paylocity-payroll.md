@@ -12,7 +12,7 @@ This page states what Paylocity's own public pages say about cancelling its payr
 
 Paylocity's public pages did not state most of what this page looks for: no steps for ending the service, no notice period, and nothing on who files after a client leaves. Its Service Specific Terms point to a Subscription Services Agreement that was not found on a public page. For a customer, its own signed agreement is the document to read.
 
-What Paylocity's pages say about switching to it, with its prices, is on [How do I switch to Paylocity, and what does it need from my old provider?](/switch-to-paylocity/).
+What Paylocity's pages say about switching to it, with its prices, is on [How do I switch to Paylocity, and what does it need from my old provider?](/switch-to-paylocity/). What Paylocity's own pages show about its price, read every day, is on [How much does Paylocity cost per month?](/paylocity-payroll-cost/).
 
 ## How Paylocity says to cancel
 

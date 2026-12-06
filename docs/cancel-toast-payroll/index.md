@@ -9,7 +9,7 @@ This page states what Toast Payroll's own public pages say about cancelling its 
 
 Toast's readable help articles describe ending the Toast contract as a whole and do not name Toast Payroll on its own. Its cancellation article and its Merchant Agreement could not be read. A customer's own order and Merchant Agreement are the documents to read.
 
-What Toast Payroll's pages say about switching to it, with its prices, is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/).
+What Toast Payroll's pages say about switching to it, with its prices, is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). What Toast Payroll's own pages show about its price, read every day, is on [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/).
 
 ## How Toast Payroll says to cancel
 

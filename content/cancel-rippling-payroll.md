@@ -12,7 +12,7 @@ This page states what Rippling's own public pages say about cancelling its payro
 
 Rippling's terms treat two things separately: deactivating the account in the product, and ending the agreement. The readings below say which is which. The length of a customer's term and the amounts it owes are on its own Order Form, which is not public.
 
-What Rippling's pages say about switching to it, with its prices, is on [How do I switch to Rippling, and what does it need from my old provider?](/switch-to-rippling/). The move from Rippling to Gusto is on [How do I switch from Rippling to Gusto?](/switch-from-rippling-to-gusto/).
+What Rippling's pages say about switching to it, with its prices, is on [How do I switch to Rippling, and what does it need from my old provider?](/switch-to-rippling/). What Rippling's own pages show about its price, read every day, is on [How much does Rippling cost per month?](/rippling-payroll-cost/). The move from Rippling to Gusto is on [How do I switch from Rippling to Gusto?](/switch-from-rippling-to-gusto/).
 
 ## How Rippling says to cancel
 

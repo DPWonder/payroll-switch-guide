@@ -10,7 +10,7 @@ On {{pday:onpay,leaving_how_to_cancel}}, OnPay's own pages said this about how a
 
 This page states what OnPay's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own OnPay agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What OnPay's pages say about switching to it, with its prices, is on [How do I switch to OnPay, and what does it need from my old provider?](/switch-to-onpay/).
+What OnPay's pages say about switching to it, with its prices, is on [How do I switch to OnPay, and what does it need from my old provider?](/switch-to-onpay/). What OnPay's own pages show about its price, read every day, is on [How much does OnPay cost per month?](/onpay-payroll-cost/).
 
 ## How OnPay says to cancel
 

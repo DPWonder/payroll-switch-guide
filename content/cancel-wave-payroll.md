@@ -12,7 +12,7 @@ This page states what Wave Payroll's own public pages say about cancelling its p
 
 Wave's help articles gave the steps, and one of them says the month a customer cancels in decides which tax payments and filings Wave still makes. That matters most for an employer leaving at a quarter's end or at the end of the year. The sections below give each reading with its date.
 
-What Wave Payroll's pages say about switching to it, with its prices, is on [How do I switch to Wave Payroll, and what does it need from my old provider?](/switch-to-wave-payroll/).
+What Wave Payroll's pages say about switching to it, with its prices, is on [How do I switch to Wave Payroll, and what does it need from my old provider?](/switch-to-wave-payroll/). What Wave Payroll's own pages show about its price, read every day, is on [How much does Wave Payroll cost per month?](/wave-payroll-cost/).
 
 ## How Wave Payroll says to cancel
 

@@ -584,7 +584,7 @@ def who_should_not(p):
 # page's own words are fixed; everything about the provider is a {{cost:<provider-slug>,<part>}} token made here from
 # its public pricing, offer and setup rows on every build, so a price that is re-read changes the page with no hand
 # edit. No part works out a total, ranks or compares: each shows the provider's own lines, the page and the day read.
-COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "price_of_other_product", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
+COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "price_of_other_product", "price_in_page_code", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
                "who_does_setup_and_cost")
 PER_PERSON = re.compile(r"\bper[- ](?:\w+[- ])?(?:employee|person|worker|user|member|head)\b"
                         r"|/ ?(?:employee|person|worker|user)\b|\bPEPM\b", re.I)
@@ -645,6 +645,10 @@ def cost_lead(p):
             out += (f" {('One other ' + n + ' product showed') if len(others) == 1 else ('Other ' + n + ' products showed')}"
                     f" a price on {n}'s own pages: "
                     + " ".join(f"{said(o)} (That line is from {src(o)}, read {long(o['date_read'])}.)" for o in others))
+        coded = public_rows(slug, "price_in_page_code")       # figures in the page's own code that its plan cards do not display
+        if coded:
+            out += (f" The code of {n}'s own page held dollar figures that the page did not display beside its plans: "
+                    + " ".join(f"{said(o)} (That line is from {src(o)}, read {long(o['date_read'])}.)" for o in coded))
         return out + f" What the pricing page showed, as read: {said(r)}"
     quiet = [x for f in ("pricing_page", "plan") for x in public_rows(slug, f, False) if x["url"].startswith("http")]
     if quiet and all(x["value"].lower().startswith("could not be read") for x in quiet):
@@ -694,6 +698,12 @@ def cost_plans(p):
     if others:
         out.append(f"**Other {n} products with a price on {n}'s own pages.** These are separate products, not the plans above.")
         out += [sourced(r) for r in others]
+    coded = public_rows(slug, "price_in_page_code")
+    if coded:
+        out.append(f"**Figures in the page's code that the page did not display.** {n}'s page, as sent to any reader, held "
+                   f"these dollar figures in parts that were not displayed beside the plans above. They are copied as written "
+                   f"there; the price a business pays is the one in its own quote from {n}.")
+        out += [sourced(r) for r in coded]
     return "\n\n".join(out)
 
 
@@ -1521,6 +1531,10 @@ def own_description(pg):
             o = re.split(r"(?<=[.!?])\s", sentence(others[0]["value"]))[0]
             plan_day = long(first_row(s, "plan", "pricing_note")["date_read"])
             return clip(f"{name(s)} pricing: its plans page showed no price on {plan_day}. Read {long(others[0]['date_read'])}: {o}", 160)
+        coded = public_rows(s, "price_in_page_code", True)
+        if coded and "$" not in say:       # its plan cards display no price, the page's own code holds figures
+            o = re.split(r"(?<=[.!?])\s", sentence(coded[0]["value"]))[0]
+            return clip(f"{name(s)} pricing, read {long(coded[0]['date_read'])}: no price displayed on its plan cards. In the page's code: {o}", 160)
         return clip(f"{name(s)} pricing on {long(first_row(s, 'plan', 'pricing_note')['date_read'])}: {say}", 160) if say else None
     if pg.get("pair"):
         a, b = pg["pair"]

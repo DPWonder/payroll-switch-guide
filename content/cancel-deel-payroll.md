@@ -12,7 +12,7 @@ This page states what Deel's own public pages say about cancelling its payroll s
 
 Deel's public help pages cover closing a whole organization account. No article was found on ending Deel Payroll for a US entity alone, and Deel's Payroll Terms of Service could not be read. Notice, fees and who files afterwards were not stated on the pages that could be read, so a customer's own agreement with Deel is the document to read.
 
-What Deel's pages say about switching to it, with its prices, is on [How do I switch to Deel, and what does it need from my old provider?](/switch-to-deel/).
+What Deel's pages say about switching to it, with its prices, is on [How do I switch to Deel, and what does it need from my old provider?](/switch-to-deel/). What Deel's own pages show about its price, read every day, is on [How much does Deel cost per month?](/deel-payroll-cost/).
 
 ## How Deel says to cancel
 

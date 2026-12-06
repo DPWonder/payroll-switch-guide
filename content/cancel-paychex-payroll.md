@@ -12,7 +12,7 @@ This page states what Paychex's own public pages say about cancelling its payrol
 
 Paychex's public pages did not state most of what this page looks for. No page with steps for cancelling Paychex payroll was found. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](/switch-from-paychex-to-gusto/), [How do I switch from Paychex to ADP?](/switch-from-paychex-to-adp/), [How do I switch from Paychex to QuickBooks Payroll?](/switch-from-paychex-to-quickbooks-payroll/).
+What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](/switch-from-paychex-to-gusto/), [How do I switch from Paychex to ADP?](/switch-from-paychex-to-adp/), [How do I switch from Paychex to QuickBooks Payroll?](/switch-from-paychex-to-quickbooks-payroll/).
 
 ## How Paychex says to cancel
 

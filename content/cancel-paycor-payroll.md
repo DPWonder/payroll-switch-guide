@@ -12,7 +12,7 @@ This page states what Paycor's own public pages say about cancelling its payroll
 
 Paycor publishes its General Terms and Conditions as a document on its own site, and the readings below are from it. The guide to its account closure form, which the terms point to, could not be read. A customer's own Order can change these terms, so the Order is the document to read beside them.
 
-What Paycor's pages say about switching to it, with its prices, is on [How do I switch to Paycor, and what does it need from my old provider?](/switch-to-paycor/).
+What Paycor's pages say about switching to it, with its prices, is on [How do I switch to Paycor, and what does it need from my old provider?](/switch-to-paycor/). What Paycor's own pages show about its price, read every day, is on [How much does Paycor cost per month?](/paycor-payroll-cost/).
 
 ## How Paycor says to cancel
 
