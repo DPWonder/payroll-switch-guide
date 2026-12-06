@@ -4,8 +4,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "2a2a28ccb600e288fe68b8ce01982289",
-  "modified": "2026-12-05T22:34:53-08:00"
+  "hash": "85be426cd23135c49998c2d889f3e660",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "adp-payroll-fees": {
   "hash": "a441d432aa331d0b9a75a38981ea570d",
@@ -84,8 +84,8 @@
   "modified": "2026-12-06T06:51:18-08:00"
  },
  "deel-payroll-cost": {
-  "hash": "815e10466e309fc9e0d86aa6c1ce4fbb",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "fa4a8d1724c11480af5a108b1ad18124",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "difference-between-a-payroll-provider-a-peo-and-a-cpeo": {
   "hash": "09bf36997ffbb74d29375fc790417796",
@@ -116,8 +116,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "5a2f5b1cb4a7e1dbf8bee5aff4dffe89",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "96883eea0281f0b378107607e082b269",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "gusto-payroll-fees": {
   "hash": "ac8a6c9ec57c0a11907ca2517bd6eb6d",
@@ -156,48 +156,52 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "e1be9f43e19ad072c08be54e2363c0f3",
-  "modified": "2026-12-06T06:57:01-08:00"
+  "hash": "efcce7bf622b3afeb408371dd0954c80",
+  "modified": "2026-12-06T08:03:24-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "f22fd1386addbddc04cfe0436391a5b0",
   "modified": "2026-12-05T04:22:46-08:00"
  },
  "justworks-payroll-cost": {
-  "hash": "e8e26c13db30cef77b23675ee393c571",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "b981770de1ed73d3e5efed0fba83f776",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "offers": {
   "hash": "f152c3c35d81402b91c0078778e5aa61",
   "modified": "2026-12-06T06:57:01-08:00"
  },
  "onpay-payroll-cost": {
-  "hash": "a01fe6f990f0d4bc9c89ab38ddf76143",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "6ef7727eb3774acf35906b8d321ef0ca",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "patriot-payroll-cost": {
-  "hash": "ed283359592f3b7418c23a260b9e9f97",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "2e4e8ca8a60c007a3a34bd4fdf043a2a",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "paychex-payroll-cost": {
-  "hash": "2f50405985900d699901da21aea8d29d",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "e0452ac7d897077c6ef3889736f385ab",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "paycom-payroll-cost": {
-  "hash": "dd9cfd61aea24c1b953d24f5287d1156",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "6fb02468abbebd25a394357485918f62",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "paycor-payroll-cost": {
-  "hash": "af754f664d29e7c4c68d08624e021f2f",
-  "modified": "2026-12-06T06:57:01-08:00"
+  "hash": "0b2d4a8a960f188a093a3a94930eb641",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "paylocity-payroll-cost": {
-  "hash": "ec7b6dd9c5eadf8341489e7ef801d13a",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "25cce4ebe11c712084a6c263bc9b0c46",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "payroll-cost-for-one-employee": {
   "hash": "8791c8b5e7acd40e489e92897403672d",
   "modified": "2026-12-06T06:57:16-08:00"
+ },
+ "payroll-cost-for-s-corp-owner": {
+  "hash": "71f3386169832c806fe41160bf4656f3",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "payroll-price-changes-this-week": {
   "hash": "06c244906b04db073b31089d56b7b052",
@@ -216,20 +220,20 @@
   "modified": "2026-12-06T06:57:01-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "941a539aa27e434d3860ed7067184667",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "703cef23b60218dfd06f164a9ec96c4b",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "quickbooks-payroll-fees": {
   "hash": "b21dfd1ec15a22fede4422d2bde9d0a3",
   "modified": "2026-12-05T05:48:49-08:00"
  },
  "remote-payroll-cost": {
-  "hash": "f1eb48a426cb11ffe1a09007688f45fa",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "77e7c951f890418287c07789ff6b05d4",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "rippling-payroll-cost": {
-  "hash": "ec2d1087c6dffb61b66e722ec4e87230",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "f08426879b821533bf09ea814ce1a34b",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "rippling-payroll-fees": {
   "hash": "1a260792894e4b5ade92a6242ba3f912",
@@ -267,17 +271,21 @@
   "hash": "bdb39e1d85c4d91af285058b129ef9ae",
   "modified": "2026-12-05T14:01:24-08:00"
  },
+ "roll-by-adp-cost": {
+  "hash": "15cfd55579542c11ca81390e87637c7d",
+  "modified": "2026-12-06T08:03:24-08:00"
+ },
  "social-security-wage-base-2027": {
   "hash": "c4be2f66bcf29563f19d54a75186c838",
   "modified": "2026-12-04T16:28:54-08:00"
  },
  "square-payroll-cost": {
-  "hash": "35ae0de182fbb4045925f9bfef60e6d6",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "4084ce5e739d8a38236b6744af15e27a",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "surepayroll-payroll-cost": {
-  "hash": "193b791cf03d0c566dd49a59fc0d4c62",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "decd55ec8f26dc22e7652b8919ae7aa0",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "switch-from-adp-to-gusto": {
   "hash": "6934b42e75cbe714ac81fb13a9d9fd88",
@@ -428,8 +436,8 @@
   "modified": "2026-12-04T13:08:46-08:00"
  },
  "switch-to-adp": {
-  "hash": "e5067f2af12a3ff6b6a29713dcc806e6",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "eec7ad4c708a7a35baa08f182c3b7d8d",
+  "modified": "2026-12-06T08:03:24-08:00"
  },
  "switch-to-deel": {
   "hash": "429adbc379394a96efc71e7f7352c9fc",
@@ -504,12 +512,12 @@
   "modified": "2026-12-06T06:57:16-08:00"
  },
  "trinet-payroll-cost": {
-  "hash": "9e98612eaafcf5ba4c86f780805fab7f",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "b9840573656446625a541b61c844adcb",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "wave-payroll-cost": {
-  "hash": "798564e1522f77e90ff449d403ff94a5",
-  "modified": "2026-12-05T22:34:12-08:00"
+  "hash": "dedc467ba6fafb940c3eaee3b7b7c65a",
+  "modified": "2026-12-06T08:03:44-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
   "hash": "f045d120c9dcada55e98174058ce1f50",

@@ -3,9 +3,9 @@
 Source: https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/
 Checked: 2026-12-06
 
-On December 5, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+On December 6, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
 
-Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 5, 2026.
+Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 6, 2026.
 
 This page puts two sets of statements side by side and stops there: what SurePayroll's own public pages say about leaving SurePayroll, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own SurePayroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -17,15 +17,15 @@ The first four rows are what SurePayroll's own pages say about leaving it. The r
 
 | Step | Whose page | What it said |
 |---|---|---|
-| Cancel SurePayroll | SurePayroll | Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026) |
-| Notice and fees to leave SurePayroll | SurePayroll | Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026) |
-| Your SurePayroll records after you leave | SurePayroll | Not stated on SurePayroll's pages read December 5, 2026. |
-| Who files after you leave SurePayroll | SurePayroll | Not stated on SurePayroll's pages read December 5, 2026. |
-| What Rippling asks for | Rippling | New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. ([rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026) 3 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
-| How long Rippling says a switch takes | Rippling | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 5, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
-| Who does the setup at Rippling, and what it costs | Rippling | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
-| This year's pay history at Rippling | Rippling | Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 5, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
-| W-2s and tax forms after a switch to Rippling | Rippling | Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| Cancel SurePayroll | SurePayroll | Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026) |
+| Notice and fees to leave SurePayroll | SurePayroll | Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026) |
+| Your SurePayroll records after you leave | SurePayroll | Not stated on SurePayroll's pages read December 6, 2026. |
+| Who files after you leave SurePayroll | SurePayroll | Not stated on SurePayroll's pages read December 6, 2026. |
+| What Rippling asks for | Rippling | New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. ([rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 6, 2026) 3 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| How long Rippling says a switch takes | Rippling | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 6, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| Who does the setup at Rippling, and what it costs | Rippling | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 6, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| This year's pay history at Rippling | Rippling | Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 6, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
+| W-2s and tax forms after a switch to Rippling | Rippling | Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 6, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 
 - Everything SurePayroll's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
 - Every step Rippling's own pages describe, and everything they say Rippling needs: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
@@ -58,31 +58,31 @@ The IRS lines on the authorization form, W-2s and keeping records are on [Do I n
 
 What SurePayroll's own pages said about notice and fees:
 
-Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
 
 ### How long does Rippling say a switch from another provider takes?
 
 What Rippling's own pages said about timing:
 
-Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 5, 2026.
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 6, 2026.
 
-Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026.
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 6, 2026.
 
-Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 5, 2026.
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 6, 2026.
 
 ### Who files the W-2s and tax forms after a switch from SurePayroll to Rippling?
 
 What SurePayroll's own pages said about filing after a customer leaves:
 
-Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
 
 What Rippling's own pages said about W-2s and tax forms after a switch to it:
 
-Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 5, 2026.
+Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 6, 2026.
 
-If you start with the new vendor on Jan. 1, it will have everything it needs to file both quarterly and year-end taxes. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 5, 2026.
+If you start with the new vendor on Jan. 1, it will have everything it needs to file both quarterly and year-end taxes. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 6, 2026.
 
-Payroll split across two systems in January fragments W-2s and year-to-date tax records across providers. Blog advises confirming quarter-end and year-end filing responsibilities with the vendor in writing. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 5, 2026.
+Payroll split across two systems in January fragments W-2s and year-to-date tax records across providers. Blog advises confirming quarter-end and year-end filing responsibilities with the vendor in writing. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 6, 2026.
 
 ## Sources
 

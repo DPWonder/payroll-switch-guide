@@ -37,13 +37,13 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 These lines are outside the plan prices above. Each is what a page of Toast Payroll's said on the day shown.
 
-Help article: a monthly software fee is charged once a month, on the payroll with the first check date of the month. It is the higher of a monthly minimum (per pay group), a per-employee-per-month rate times active employees, or a base fee plus that rate, whichever the contract uses. Its worked examples use sample figures, not a price list. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 5, 2026.
+Help article: a monthly software fee is charged once a month, on the payroll with the first check date of the month. It is the higher of a monthly minimum (per pay group), a per-employee-per-month rate times active employees, or a base fee plus that rate, whichever the contract uses. Its worked examples use sample figures, not a price list. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 6, 2026.
 
-Other fees listed (contract may override): $20 shipping per package; $25 per direct deposit reversal; $5 per printed W-2; $100 a month for a missing EIN; $30 a month SaaS sales tax where applicable; $250 per wage or SSN/name amendment; insufficient funds 2% or $300 minimum; $25 per stop payment. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 5, 2026.
+Other fees listed (contract may override): $20 shipping per package; $25 per direct deposit reversal; $5 per printed W-2; $100 a month for a missing EIN; $30 a month SaaS sales tax where applicable; $250 per wage or SSN/name amendment; insufficient funds 2% or $300 minimum; $25 per stop payment. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 6, 2026.
 
 ## Setup and implementation: who does it, and what Toast Payroll says it costs
 
-The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 5, 2026.
+The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 6, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -59,7 +59,7 @@ POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New
 
 What Toast Payroll's own pages said about who does the setup and what it costs:
 
-The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 5, 2026.
+The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 6, 2026.
 
 ### Is there a free trial or discount on Toast Payroll right now?
 
@@ -76,8 +76,8 @@ What Toast Payroll's own pages showed on the day they were read. An offer can en
 Every line from Toast Payroll above links the page of Toast Payroll's it was read from. The pages read:
 
 - [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 6, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) (read December 5, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) (read December 6, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) (read December 6, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 

@@ -27,23 +27,23 @@ Forms Gusto says it files: federal, state and local payroll tax forms including 
 
 ### Justworks
 
-PEO: employees who switch during the year get two W-2s: one from the previous provider for the first part of the year and one from Justworks for the rest. Source: [help.justworks.com/hc/en-us/articles/360004473152-Employe...](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes), read December 5, 2026.
+PEO: employees who switch during the year get two W-2s: one from the previous provider for the first part of the year and one from Justworks for the rest. Source: [help.justworks.com/hc/en-us/articles/360004473152-Employe...](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes), read December 6, 2026.
 
-PEO: same two-W-2 statement; the page adds that the two forms together show the full year's wages and withholdings. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 5, 2026.
+PEO: same two-W-2 statement; the page adds that the two forms together show the full year's wages and withholdings. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 6, 2026.
 
-PEO: for a company that joined part-way through the year, Justworks files W-2s, 1099s, 940, 941 and state returns only for its own period; the earlier part of the year is left to the previous provider. Source: [help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026), read December 5, 2026.
+PEO: for a company that joined part-way through the year, Justworks files W-2s, 1099s, 940, 941 and state returns only for its own period; the earlier part of the year is left to the previous provider. Source: [help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026), read December 6, 2026.
 
-PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 deadline; W-3 and 1096 also sent by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 5, 2026.
+PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 deadline; W-3 and 1096 also sent by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 6, 2026.
 
-Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 5, 2026.
+Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 6, 2026.
 
 ### SurePayroll
 
-If the old provider ran every payroll of the year, confirm it does that year's tax filings and W-2s; the new provider covers forms from the first January payroll. If the new provider runs payroll before year-end with full year-to-date data, it can produce one full-year W-2 per employee. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 5, 2026.
+If the old provider ran every payroll of the year, confirm it does that year's tax filings and W-2s; the new provider covers forms from the first January payroll. If the new provider runs payroll before year-end with full year-to-date data, it can produce one full-year W-2 per employee. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 6, 2026.
 
-Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. Deposit records and year-to-date totals must be carried over so year-end forms come out right. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 5, 2026.
+Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. Deposit records and year-to-date totals must be carried over so year-end forms come out right. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 6, 2026.
 
-SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
 
 What every provider's pages say about year-end forms is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 
