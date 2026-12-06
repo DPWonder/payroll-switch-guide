@@ -60,7 +60,7 @@ Standard: the customer does Gusto's step-by-step onboarding with help from its t
 
 Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
 
-Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
+Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -86,7 +86,7 @@ Standard: the customer does Gusto's step-by-step onboarding with help from its t
 
 Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
 
-Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
+Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
 ### Is there a free trial or discount on Gusto right now?
 
@@ -116,7 +116,7 @@ Every line from Gusto above links the page of Gusto's it was read from. The page
 - [Gusto: gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration) (read December 6, 2026)
 - [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 2, 2026)
 - [Gusto: gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms) (read December 6, 2026)
-- [Gusto: gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers) (read December 2, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers) (read December 6, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 

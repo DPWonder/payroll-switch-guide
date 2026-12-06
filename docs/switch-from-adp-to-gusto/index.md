@@ -19,9 +19,9 @@ Automated import needs two reports from the old provider (employee data, payroll
 
 Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
 
-Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
+Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
-Per-old-provider guides, all under gusto.com/resources/guides/switch-payroll-providers/ : /adp, /paychex, /quickbooks, /bamboo-hr (also linked as /bamboohr), /trinet, /rippling. Also /checklist (migration checklist) and /cancel-adp (how to cancel ADP). Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 2, 2026.
+Per-old-provider guides, all under gusto.com/resources/guides/switch-payroll-providers/ : /adp, /paychex, /quickbooks, /bamboo-hr (also linked as /bamboohr), /trinet, /rippling. Also /checklist (migration checklist) and /cancel-adp (how to cancel ADP). Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
 ## The switch from ADP to Gusto in order, from their own pages
 

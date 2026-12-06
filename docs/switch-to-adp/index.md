@@ -13,7 +13,7 @@ Everything below is what ADP's own public pages said on the date shown, each wit
 
 3 steps: (1) share a few details, ADP tells you which forms and documents to provide; (2) implementation experts guide you through the transition; (3) ADP confirms you are ready, then 24/7 payroll support once live. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 6, 2026.
 
-4 steps: sign up and set up your account; add employee and payroll information (upload or enter recent payroll history); review and confirm tax settings, pay schedules and employee details; run the first payroll. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+4 steps: sign up and set up your account; add employee and payroll information (upload or enter recent payroll history); review and confirm tax settings, pay schedules and employee details; run the first payroll. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 6, 2026.
 
 ## What ADP says it needs from your old provider
 
@@ -51,7 +51,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ## Starting on January 1: any cutoff or date ADP states
 
-Not stated: no January 1 cutoff or year-end deadline. Article says there is no single best time; a start-of-year or start-of-quarter switch has less history to carry over and may need fewer inputs. Only dated item is the offer deadline. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Not stated: no January 1 cutoff or year-end deadline. Article says there is no single best time; a start-of-year or start-of-quarter switch has less history to carry over and may need fewer inputs. Only dated item is the offer deadline. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 6, 2026.
 
 Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 2, 2026.
 
@@ -146,7 +146,7 @@ ADP's own page, read December 6, 2026, said: ADP says it can support a move at a
 ## Sources
 
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) (read December 6, 2026)
-- [ADP: adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) (read December 2, 2026)
+- [ADP: adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) (read December 6, 2026)
 - [ADP: adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp) (read December 2, 2026)
 - [ADP: info.adp.com/lp=11737](https://info.adp.com/lp=11737) (read December 6, 2026)
 - [ADP: adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp) (read December 6, 2026)
