@@ -584,7 +584,7 @@ def who_should_not(p):
 # page's own words are fixed; everything about the provider is a {{cost:<provider-slug>,<part>}} token made here from
 # its public pricing, offer and setup rows on every build, so a price that is re-read changes the page with no hand
 # edit. No part works out a total, ranks or compares: each shows the provider's own lines, the page and the day read.
-COST_FIELDS = ("pricing_page", "plan", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
+COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
                "who_does_setup_and_cost")
 PER_PERSON = re.compile(r"\bper[- ](?:\w+[- ])?(?:employee|person|worker|user|member|head)\b"
                         r"|/ ?(?:employee|person|worker|user)\b|\bPEPM\b", re.I)
@@ -627,6 +627,9 @@ def cost_lead(p):
                            else f" (That line is from {src(r)}, read {long(r['date_read'])}.)") for r in shown]
         out = (f"On {long(first['date_read'])}, {n}'s own [{what}]({first['url']}) showed "
                f"{'this price' if len(shown) == 1 else 'these prices'}: {' '.join(bits)}")
+        for o in public_rows(slug, "plan_on_other_page"):   # the same plans at other figures on a second page of its own
+            out += (f" A second {n} page showed other figures for the same plans: {said(o)} "
+                    f"(That line is from {src(o)}, read {long(o['date_read'])}.)")
         if len(plans) > len(shown):
             out += (f" All {len(plans)} lines read from {n}'s pages about its plans and prices are in the table below, "
                     f"each with the day it was read.")
