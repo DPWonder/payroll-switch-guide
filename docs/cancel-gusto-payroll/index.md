@@ -7,6 +7,29 @@ On December 2, 2026, Gusto's own pages said this about how a customer cancels ([
 
 You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
 
+## Cancelling Gusto in order, as Gusto's article puts it
+
+These steps are from [Gusto's help article on cancelling](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026. Gusto's own screens are the ones to follow.
+
+1. Wait until no payroll is in progress. The article said an account cannot be cancelled while a payroll is submitted with a check date of today or later.
+2. Turn off Payroll on AutoPilot.
+3. As an admin with the right permission, open Plan & billing and choose Cancel account.
+4. Pick a reason for cancelling.
+5. Choose how taxes are handled after you leave (the table below says what each choice means).
+6. Type the company name and tick the acknowledgements. The article said cancelling takes effect at once.
+
+The article said there is no option to pause a subscription, and that where an accountant or partner bills the account, only that firm can cancel it.
+
+## What leaving Gusto costs, in Gusto's words
+
+| What happens | What Gusto's article said |
+|---|---|
+| A fee or notice for cancelling | None stated; plans are month to month ([Gusto's article](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) |
+| The last month's bill | Billed after the month; the final invoice comes the month after. Cancelling after the fifth of the month, or after running payroll that month, means the full month is charged ([Gusto's article](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) |
+| Reason chosen: switching to a new payroll provider | No fees; Gusto refunds the outstanding tax balance, stops future tax payments and filings, and the new provider handles them ([Gusto's article on switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026) |
+| Gusto keeps paying and filing taxes after you cancel | $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099 ([Gusto's article](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) |
+| Records after cancelling | Admins can still view company forms, reports, employee information and past payrolls, and employees can still sign in for paystubs and forms; no end date given ([Gusto's article](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) |
+
 This page states what Gusto's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Gusto's pages say about switching to it, with its prices, is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What Gusto's own pages show about its price, read every day, is on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: How do I switch from Gusto to ADP?, [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), How do I switch from Gusto to OnPay?.

@@ -7,6 +7,26 @@ On December 7, 2026, QuickBooks Payroll's own pages said this about how a custom
 
 Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
+## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
+
+These steps are for QuickBooks Workforce, the online payroll, from [Intuit's help article on cancelling payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. The same article has separate steps for QuickBooks Desktop Payroll, which this site has not read.
+
+1. Run and process the final payroll, and print the reports you need.
+2. If you pay or file your own payroll taxes, pay any outstanding tax deposits and file any outstanding quarterly or annual forms first.
+3. Sign in as the Master Administrator or Company Administrator; the article said only they see the cancel option. Where QuickBooks was bought through an accountant, the accountant cancels.
+4. Go to Settings, then Subscriptions and billing, find the Payroll section and select Cancel.
+5. Fill out the online cancelation form. The article said it cannot be edited or changed once submitted.
+6. With full service payroll, wait for Intuit's emails: the article said one comes within 3 business days once Intuit has reviewed the request, and another when the cancelation is complete. Keep the bank account open until the remaining tax liabilities are debited.
+
+## What leaving QuickBooks Payroll costs, in Intuit's words
+
+| What happens | What Intuit's pages said |
+|---|---|
+| A fee or notice for cancelling | No notice period and no cancellation fee stated in the article ([Intuit's article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026) |
+| Intuit prepares year-end filings and W-2s | Only on request, $150.00, for Workforce Payroll, Premium or Elite ([Intuit's article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026) |
+| A refund | Ending the subscription does not entitle you to any refund; you pay all fees for what was used ([Intuit's QuickBooks terms](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026) |
+| Payroll data after cancelling | Access until one year after the cancel date; the article says to export and save copies of reports, and does not mention employee access ([Intuit's article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026) |
+
 This page states what QuickBooks Payroll's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own QuickBooks Payroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What QuickBooks Payroll's pages say about switching to it, with its prices, is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What QuickBooks Payroll's own pages show about its price, read every day, is on [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/). The move from QuickBooks Payroll to Gusto is on [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/).
@@ -93,15 +113,15 @@ Full service (Intuit pays and files your taxes): tax liabilities, including annu
 
 If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
-### How much notice does QuickBooks Payroll ask for?
+### How do I cancel QuickBooks Payroll?
 
-QuickBooks Payroll's pages put notice and fees together, so the readings are the same ones:
+What QuickBooks Payroll's own pages said about how a customer cancels:
 
-Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
-Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
+Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
-The notice that binds a business is the one in its own QuickBooks Payroll agreement, which this site has not read.
+The same steps, in order, are under "Cancelling QuickBooks Payroll in order" above. The notice that binds a business is the one in its own QuickBooks Payroll agreement, which this site has not read.
 
 ## Sources
 

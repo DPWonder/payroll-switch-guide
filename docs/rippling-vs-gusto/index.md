@@ -7,6 +7,17 @@ On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
 
+**Price, plan by plan, as each one's own page listed it.** Rippling's [pricing page](https://www.rippling.com/pricing) shows no plan table and asks for a quote; the figure below is from its [small-business page](https://www.rippling.com/solutions/small-businesses). Nothing here is added up or ranked.
+
+| Provider and plan | Base fee a month | Per person a month | Read on the provider's page |
+|---|---|---|---|
+| Gusto Simple (basic payroll in one state) | $49 | $7 | [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026 |
+| Gusto Plus (multi-state payroll, time tracking, next-day pay) | $99 | $12 | [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026 |
+| Gusto Premium (named advisor, HR guidance, same-day and instant pay) | $179 | $22 | [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026 |
+| Rippling (no named plans; "starting at") | $40 | $8 per user | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+
+Rippling's page said its final cost depends on the other products added. Both sides' readings, every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step from their own pages, is on [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and How do I switch from Rippling to Gusto?.

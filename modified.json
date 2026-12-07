@@ -28,8 +28,8 @@
   "modified": "2026-12-07T14:13:26-08:00"
  },
  "cancel-gusto-payroll": {
-  "hash": "8b37d5c2a4ac3a77f31f6486b235bb3f",
-  "modified": "2026-12-07T14:13:26-08:00"
+  "hash": "ddccc65e7aac665fcc3a4d3c4cb6489d",
+  "modified": "2026-12-07T14:58:35-08:00"
  },
  "cancel-justworks-payroll": {
   "hash": "1530f59ee42943cfb43cbaa525d6fec2",
@@ -56,8 +56,8 @@
   "modified": "2026-12-07T14:13:26-08:00"
  },
  "cancel-quickbooks-payroll": {
-  "hash": "d7621feceb9b448f847b77c92e9c5df2",
-  "modified": "2026-12-07T14:13:26-08:00"
+  "hash": "d53d82260a4341824d4a2e4d64398bc8",
+  "modified": "2026-12-07T14:58:35-08:00"
  },
  "cancel-remote-payroll": {
   "hash": "1e7ae6042d56d616d4b5a2e61601942e",
@@ -272,8 +272,8 @@
   "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-gusto": {
-  "hash": "153fba7a599513a84b72d442d0b6894b",
-  "modified": "2026-12-07T14:15:57-08:00"
+  "hash": "fe08d104ba2d876874a429c41440fff8",
+  "modified": "2026-12-07T14:58:35-08:00"
  },
  "rippling-vs-justworks": {
   "hash": "134e22501c495a400fc9a06c9f60f2cd",
