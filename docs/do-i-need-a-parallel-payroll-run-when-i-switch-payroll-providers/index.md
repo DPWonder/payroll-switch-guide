@@ -1,9 +1,9 @@
 # Do I need a parallel payroll run when I switch payroll providers?
 
 Source: https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/
-Checked: 2026-12-06
+Checked: 2026-12-07
 
-On December 6, 2026, this site's readings of 18 payroll providers' own public pages showed 9 mentioning a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 9 did not mention one, and no IRS page this site has read required or mentioned one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, this site's readings of 18 payroll providers' own public pages showed 9 mentioning a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 9 did not mention one, and no IRS page this site has read required or mentioned one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -19,14 +19,14 @@ The first seven were first read on December 2, 2026; the date of each provider's
 - [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): its [Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/) listed test payroll runs and dual maintenance of the old system as parts of a managed setup service. The price was not stated.
 - [Deel](https://payrollswitchguide.com/switch-to-deel/): a [Deel blog post](https://www.deel.com/blog/switching-payroll-companies/) listed a parallel run among Deel's own steps, after a data audit and before go-live. Its [Parallel Payroll help article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll) is written for its Global Payroll implementation and was not said to apply to US self-serve; it asks for a gross-to-net report and payslips from the current payroll system.
 
-- [Paycor](https://payrollswitchguide.com/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read December 6, 2026).
-- [Paycom](https://payrollswitchguide.com/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read December 6, 2026).
+- [Paycor](https://payrollswitchguide.com/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read December 7, 2026).
+- [Paycom](https://payrollswitchguide.com/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read December 7, 2026).
 
 Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll. That does not mean they do not offer one; ask the provider.
 
 ## Running live payroll in two systems at once
 
-Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading (read December 6, 2026): [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
+Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading (read December 7, 2026): [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
 
 The IRS readings this site holds do not mention a test or parallel payroll. Two of them are about reporting the same wages only once:
 
@@ -52,7 +52,7 @@ Remote's implementation article describes it as processing the month before go-l
 
 ### Which payroll providers mention a test payroll before the first live one?
 
-On December 6, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll and Toast Payroll did not mention one.
+On December 7, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll and Toast Payroll did not mention one.
 
 ### Can I run live payroll with both providers at the same time as a test?
 

@@ -1,9 +1,9 @@
 # How do I switch to Gusto, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-gusto/
-Checked: 2026-12-06
+Checked: 2026-12-07
 
-On December 6, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
+On December 7, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
 
 **How long a switch takes, from Gusto's own pages:** Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Every reading on timing, with its link, is under "How long Gusto says a switch takes" below.
 
@@ -11,7 +11,7 @@ Everything below is what Gusto's own public pages said on the date shown, each w
 
 ## The steps Gusto describes
 
-Three steps on the switching page: 1) start Gusto's step-by-step onboarding, which says what forms and information each step needs; 2) lean on its team for benefits, deductions, PTO and integrations; 3) Gusto confirms setup is complete, then you run payroll in the next cycle. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 6, 2026.
+Three steps on the switching page: 1) start Gusto's step-by-step onboarding, which says what forms and information each step needs; 2) lean on its team for benefits, deductions, PTO and integrations; 3) Gusto confirms setup is complete, then you run payroll in the next cycle. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026.
 
 Gusto's general guide gives 8 steps: choose switch date and owner; gather payroll, employee and tax records; configure the new system; document the tax-filing handoff; verify migrated data; run a test or parallel payroll; notify employees; run first payroll and close the old account. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
@@ -19,7 +19,7 @@ Gusto's general guide gives 8 steps: choose switch date and owner; gather payrol
 
 For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026.
 
-Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
 Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
 
@@ -27,11 +27,11 @@ The same reading for every provider this site reads, on one page: [What reports 
 
 ## How long Gusto says a switch takes
 
-Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 6, 2026.
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
-Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 6, 2026.
+Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
@@ -45,9 +45,9 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 ## Who does the setup, and what Gusto says it costs
 
-Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
-Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
+Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
 Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
@@ -55,7 +55,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ## Starting on January 1: any cutoff or date Gusto states
 
-Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
+Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
 Not stated in the help centre: no hard sign-up cutoff for a January 1 start (the end-of-year article is for existing customers). Its guide says the first check date of a calendar year is often simplest, but year-end is busy so setup must begin early. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
@@ -81,13 +81,13 @@ The same reading for every provider this site reads, on one page: [Who files the
 
 Per-old-provider guides, all under gusto.com/resources/guides/switch-payroll-providers/ : /adp, /paychex, /quickbooks, /bamboo-hr (also linked as /bamboohr), /trinet, /rippling. Also /checklist (migration checklist) and /cancel-adp (how to cancel ADP). Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
-Gusto's guides warn not to run the same live payroll through both providers: a parallel run should compare draft calculations only. They also say to export records before the old account closes and keep employment tax records at least 4 years. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 6, 2026.
+Gusto's guides warn not to run the same live payroll through both providers: a parallel run should compare draft calculations only. They also say to export records before the old account closes and keep employment tax records at least 4 years. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 
 The migration checklist guide (18 min read, three phases: prepare, migrate, verify and go live) states no number of days or weeks. It repeats that Gusto files from the quarter of the first Gusto check date and prepares year-end forms when given full prior data. Source: [gusto.com/resources/guides/switch-payroll-providers/check...](https://gusto.com/resources/guides/switch-payroll-providers/checklist), read December 6, 2026.
 
-## What Gusto charges, as its pricing page showed on December 6, 2026
+## What Gusto charges, as its pricing page showed on December 7, 2026
 
-Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 6, 2026.
+Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -95,17 +95,17 @@ Every plan and price line Gusto's pages showed, with its offers and the fees its
 
 ## Any offer Gusto states for new or switching customers
 
-Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
+Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
-No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 6, 2026.
+No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 
 New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 2, 2026.
 
-Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
+Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
-The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 6, 2026.
+The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 7, 2026.
 
-What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 6, 2026.
+What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -139,29 +139,29 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ### How long does it take to switch to Gusto?
 
-Gusto's own page, read December 6, 2026, said: Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate.
+Gusto's own page, read December 7, 2026, said: Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate.
 
 ### What does Gusto need from my old payroll provider?
 
-Gusto's own page, read December 6, 2026, said: For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter.
+Gusto's own page, read December 7, 2026, said: For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter.
 
 ### Can I switch to Gusto in the middle of the year?
 
-Gusto's own page, read December 6, 2026, said: Allowed at any time. Prior provider files completed quarters; Gusto files from the quarter containing the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Example given: join May 7, old provider files Q1, Gusto files Q2. If you switch mid-quarter, the old provider should refund state/local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter; Gusto then collects and pays them. For prior quarters Gusto did not handle it can only debit FUTA, and it cannot amend filings it did not make.
+Gusto's own page, read December 7, 2026, said: Allowed at any time. Prior provider files completed quarters; Gusto files from the quarter containing the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Example given: join May 7, old provider files Q1, Gusto files Q2. If you switch mid-quarter, the old provider should refund state/local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter; Gusto then collects and pays them. For prior quarters Gusto did not handle it can only debit FUTA, and it cannot amend filings it did not make.
 
 ## Sources
 
-- [Gusto: gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers) (read December 3, 2026)
+- [Gusto: gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers) (read December 7, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers) (read December 6, 2026)
 - [Gusto: support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins) (read December 2, 2026)
-- [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing) (read December 2, 2026)
+- [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing) (read December 7, 2026)
 - [Gusto: support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants) (read December 2, 2026)
-- [Gusto: gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration) (read December 6, 2026)
-- [Gusto: gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp) (read December 6, 2026)
+- [Gusto: gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration) (read December 7, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp) (read December 7, 2026)
 - [Gusto: support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto) (read December 6, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/check...](https://gusto.com/resources/guides/switch-payroll-providers/checklist) (read December 6, 2026)
 - [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 2, 2026)
-- [Gusto: gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms) (read December 6, 2026)
+- [Gusto: gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms) (read December 7, 2026)
 - [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) (read December 6, 2026)
 - [Gusto: support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins) (read December 2, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)

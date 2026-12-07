@@ -1,11 +1,11 @@
 # How do I cancel Square Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-square-payroll/
-Checked: 2026-12-06
+Checked: 2026-12-07
 
-On December 6, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+On December 7, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
-Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
 This page states what Square Payroll's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Square Payroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -15,31 +15,31 @@ What Square Payroll's pages say about switching to it, with its prices, is on [H
 
 ## How Square Payroll says to cancel
 
-In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
-Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
 ## Notice and fees Square Payroll states
 
-General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 6, 2026.
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
 
-Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
 The notice and any fee that apply to a business are the ones in its own Square Payroll agreement.
 
 ## Your records and your employees' access after you cancel Square Payroll
 
-General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 6, 2026.
+General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
 
-Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 6, 2026.
+Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 7, 2026.
 
 The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Square Payroll
 
-Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
-Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 6, 2026.
+Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
 
 What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 
@@ -80,31 +80,31 @@ Each line repeats something in the readings above. None of it is advice.
 
 What Square Payroll's own pages said about notice and fees:
 
-General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 6, 2026.
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
 
-Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
 ### Can I still get W-2s after cancelling Square Payroll?
 
 What Square Payroll's own pages said about records and forms after a customer cancels:
 
-General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 6, 2026.
+General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
 
-Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 6, 2026.
+Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 7, 2026.
 
 What Square Payroll's own pages said about who files after a customer leaves:
 
-Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
-Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 6, 2026.
+Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
 
 ### How much notice does Square Payroll ask for?
 
 Square Payroll's pages put notice and fees together, so the readings are the same ones:
 
-General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 6, 2026.
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
 
-Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 6, 2026.
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
 The notice that binds a business is the one in its own Square Payroll agreement, which this site has not read.
 

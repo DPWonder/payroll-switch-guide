@@ -1,11 +1,11 @@
 # How do I cancel Deel Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-deel-payroll/
-Checked: 2026-12-06
+Checked: 2026-12-07
 
-On December 6, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+On December 7, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
-Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
 This page states what Deel's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Deel agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -15,29 +15,29 @@ What Deel's pages say about switching to it, with its prices, is on [How do I sw
 
 ## How Deel says to cancel
 
-Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
-Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
 ## Notice and fees Deel states
 
-This could not be read from Deel's pages on December 6, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
 The notice and any fee that apply to a business are the ones in its own Deel agreement.
 
 ## Your records and your employees' access after you cancel Deel
 
-Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 6, 2026.
+Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 7, 2026.
 
-While a US payroll client: a year-to-date report (all payroll detail from the start of the year, including employees terminated that year) is requested from Support, which sends it back for review. The article does not say whether this is available after leaving. Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 6, 2026.
+While a US payroll client: a year-to-date report (all payroll detail from the start of the year, including employees terminated that year) is requested from Support, which sends it back for review. The article does not say whether this is available after leaving. Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 7, 2026.
 
-Not stated: the article on closing the organization account does not say whether admins can still reach payroll records or tax forms afterwards, or for how long. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+Not stated: the article on closing the organization account does not say whether admins can still reach payroll records or tax forms afterwards, or for how long. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
 The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Deel
 
-Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
 What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 
@@ -78,27 +78,27 @@ Each line repeats something in the readings above. None of it is advice.
 
 What Deel's own pages said about notice and fees:
 
-This could not be read from Deel's pages on December 6, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
 ### Can I still get W-2s after cancelling Deel?
 
 What Deel's own pages said about records and forms after a customer cancels:
 
-Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 6, 2026.
+Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 7, 2026.
 
-While a US payroll client: a year-to-date report (all payroll detail from the start of the year, including employees terminated that year) is requested from Support, which sends it back for review. The article does not say whether this is available after leaving. Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 6, 2026.
+While a US payroll client: a year-to-date report (all payroll detail from the start of the year, including employees terminated that year) is requested from Support, which sends it back for review. The article does not say whether this is available after leaving. Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 7, 2026.
 
-Not stated: the article on closing the organization account does not say whether admins can still reach payroll records or tax forms afterwards, or for how long. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+Not stated: the article on closing the organization account does not say whether admins can still reach payroll records or tax forms afterwards, or for how long. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
 What Deel's own pages said about who files after a customer leaves:
 
-Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 6, 2026.
+Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
 ### How much notice does Deel ask for?
 
 Deel's pages put notice and fees together, so the readings are the same ones:
 
-This could not be read from Deel's pages on December 6, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
 The notice that binds a business is the one in its own Deel agreement, which this site has not read.
 

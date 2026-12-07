@@ -1,7 +1,7 @@
 # What does payroll cost for an S corp owner paying only themselves?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
-Checked: 2026-12-06
+Checked: 2026-12-07
 
 On December 6, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 18 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
@@ -17,9 +17,9 @@ Gusto's team plans and its other fees are on [How much does Gusto cost per month
 
 ## What does ADP publish for an owner paying only themselves?
 
-ADP for One is ADP's payroll for one employee, described as built for S corps and solopreneurs. Its page says packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 6, 2026.
+ADP for One is ADP's payroll for one employee, described as built for S corps and solopreneurs. Its page says packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.
 
-The ADP for One page says the owner pays themselves in minutes with taxes automatically deducted and filed, with 24/7 payroll support. Its buttons are 'Get Pricing' and 'Compare Packages'; no other dollar figure for a package is shown. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 6, 2026.
+The ADP for One page says the owner pays themselves in minutes with taxes automatically deducted and filed, with 24/7 payroll support. Its buttons are 'Get Pricing' and 'Compare Packages'; no other dollar figure for a package is shown. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.
 
 ADP's other products and what its pages showed about price are on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/) and [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
 

@@ -1,15 +1,15 @@
 # How much does Roll by ADP cost per month?
 
 Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-06
+Checked: 2026-12-07
 
-On December 6, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
+On December 7, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
 
 Roll by ADP is a separate payroll app from ADP's RUN packages for small businesses; on the same day ADP's page for RUN showed no dollar price, which is covered on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). This page states what Roll's own pricing page, terms page and FAQ said, each line with the day it was read and its source. It works out no total and does not set one ADP product against another. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## How much does Roll by ADP cost per month?
 
-Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other plan or tier is shown. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 6, 2026.
+Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other plan or tier is shown. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.
 
 Roll by ADP's terms call the $59 a month a base fee for the whole company, and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 6, 2026.
 
@@ -31,7 +31,7 @@ Roll's FAQ says there is no annual contract, and that 30 days' notice is require
 
 ## What does the price cover?
 
-The pricing page lists what the one price covers, including: unlimited payroll runs, taxes calculated, deducted and paid, W-2 and 1099 workers, payroll in all 50 states, direct deposit or company check, new hire reporting and garnishments. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 6, 2026.
+The pricing page lists what the one price covers, including: unlimited payroll runs, taxes calculated, deducted and paid, W-2 and 1099 workers, payroll in all 50 states, direct deposit or company check, new hire reporting and garnishments. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.
 
 Roll's FAQ says it calculates payroll taxes each pay period, files them and remits payment, files W-2s and 1099-NEC, and can be used by a company that has only contractors. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
 
