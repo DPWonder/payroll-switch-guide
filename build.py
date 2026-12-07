@@ -1077,6 +1077,14 @@ def expand(body, pages_by_type):
         if kind == "official":
             key, _, i = arg.partition(",")
             return official_line(key, int(i or 0))
+        if kind == "oday":
+            # {{oday:<question>,<i>}}: the day that official row was read, so an opening's date follows the reading
+            # instead of being typed. A missing row stops the build rather than printing a wrong date.
+            key, _, i = arg.partition(",")
+            r = official(key.strip(), int(i or 0))
+            if not r:
+                raise SystemExit(f"{m.group(0)}: no such row in research/official.csv")
+            return long(r["date_read"])
         if kind in ("pfacts", "pday", "purl"):
             # ONE provider: {{pfacts:<provider-slug>,<field>}} is its readings for one field, written as on its own page
             # (each row with its source and date, or the plain "did not state this"); {{pday:<provider-slug>,<field>}} is

@@ -7,7 +7,7 @@ dated: reading
 checked: 2026-12-02
 description: What the IRS instructions and payroll providers' own pages say about an employee getting two Forms W-2 after an employer changes payroll providers.
 ---
-On December 2, 2026, the IRS instructions for Forms W-2 and W-3 said that an employer may issue more than one Form W-2 to an employee if necessary, and that the same federal tax data must not be reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
+On {{oday:w2_multiple_forms,0}}, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history; their own words are below.
 
 So two Forms W-2 from one employer can be correct in a year the employer changed payroll providers. What the two forms must not do is report the same wages twice. This page is for the employee holding the two forms. It lists what the IRS pages say and what payroll providers' own pages say they issue after a switch, each with a link. It cannot say whether the two forms in your hand are right. The employer that issued them can. This page is information, not tax, legal or payroll advice; ask a tax preparer about your own return.
 
@@ -21,7 +21,7 @@ So two Forms W-2 from one employer can be correct in a year the employer changed
 
 ## One form or two: what payroll providers' own pages say
 
-Providers' own pages describe two outcomes after an employer switches during the year. In one, the new provider is given the year's pay history and prepares one Form W-2 for the whole year. In the other, each provider prepares a Form W-2 for the wages it paid, and the employee gets two forms that together show the year. Three providers whose pages speak to this directly are below, in their own words.
+Providers' own pages describe two outcomes after an employer switches during the year. In one, the new provider is given the year's pay history and prepares one Form W-2 for the whole year. In the other, each provider prepares a Form W-2 for the wages it paid, and the employee gets two forms that together show the year. Eight providers whose pages speak to this are below, A to Z, in their own words, each with the date it was read and a link.
 
 ### Gusto
 
@@ -30,6 +30,26 @@ Providers' own pages describe two outcomes after an employer switches during the
 ### Justworks
 
 {{pfacts:justworks,w2_and_tax_forms}}
+
+### OnPay
+
+{{pfacts:onpay,w2_and_tax_forms}}
+
+### Patriot Software
+
+{{pfacts:patriot,w2_and_tax_forms}}
+
+### Paycom
+
+{{pfacts:paycom,w2_and_tax_forms}}
+
+### Rippling
+
+{{pfacts:rippling,w2_and_tax_forms}}
+
+### Square Payroll
+
+{{pfacts:square-payroll,w2_and_tax_forms}}
 
 ### SurePayroll
 
@@ -43,6 +63,10 @@ A professional employer organization (PEO) can pay wages and report them under i
 
 - {{official:one_941_per_quarter,1}}
 - {{official:section_3504,0}}
+
+What one PEO's own pages say about the name and number on the W-2s it issues:
+
+{{pfacts:trinet,w2_and_tax_forms}}
 
 More on the difference is on [What is the difference between a payroll provider, a PEO and a CPEO?](/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
 
