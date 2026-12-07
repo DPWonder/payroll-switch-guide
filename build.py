@@ -1193,10 +1193,33 @@ def all_pages():
         pg["description"] = own_description(pg) or pg["description"]
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
             pg["seo_title"] = expand(pg["seo_title"], by_type)
+    # Outside audit round 4 (2026-12-06): an indexable page sends no link to a noindex page, so crawlers spend their
+    # visits on the pages in search. Hand-written sentences and generated lists are both cleaned here, after every
+    # page's noindex is known; check.py --built fails a page that still does it.
+    noidx = {pg["slug"] for pg in hand + prov if is_noindex(pg)}
+    for pg in hand + prov:
+        if is_noindex(pg):
+            continue
+        pg["body"] = drop_noindex_links(pg["body"], noidx)
+        if pg.get("cta2") and pg["cta2"]["url"].rstrip("/").rsplit("/", 1)[-1] in noidx:
+            del pg["cta2"]
     SITE_PAGES[:] = hand + prov
-    HOME_IDS.clear()                # the home page's section anchors, for the breadcrumb's middle step
+    HOME_IDS.clear()               # the home page's section anchors, for the breadcrumb's middle step
     HOME_IDS.update(i for pg in hand if pg["slug"] == "index" for i in re.findall(r'id="([^"]+)"', to_html(pg["body"])))
     return hand + prov
+
+
+def drop_noindex_links(md, noidx):
+    """Take every link to a noindex page out of one page's Markdown: a list line that is only that link goes; a sentence
+    whose one link is that page ("... is on [T](/x/).") goes; any other such link becomes its plain words."""
+    if not noidx:
+        return md
+    alt = "|".join(re.escape(s) for s in sorted(noidx))
+    link = rf"\[([^\]]*)\]\((?:{re.escape(SITE)}|/)(?:{alt})/\)"
+    md = re.sub(rf"(?m)^[ \t]*[-*][ \t]+{link}[ \t]*\n?", "", md)
+    md = re.sub(rf"(?<=[.!?] )[^.!?\[\]\n]*{link}[^.!?\[\]\n]*[.!?](?: |(?=\n)|$)", "", md)
+    md = re.sub(rf"(?m)^[^.!?\[\]\n]*{link}[^.!?\[\]\n]*[.!?] ?", "", md)
+    return re.sub(link, r"\1", md)
 
 
 # ---------------------------------------------------------------- html

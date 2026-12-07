@@ -114,10 +114,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
 - [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/)
 - [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
-- [How do I switch from QuickBooks Payroll to ADP?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-adp/)
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
-- [How do I switch from QuickBooks Payroll to OnPay?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-onpay/)
-- [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
 - [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
 

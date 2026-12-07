@@ -11,7 +11,7 @@ You cannot cancel while a payroll is in progress (submitted, with a check date o
 
 This page puts two sets of statements side by side and stops there: what Gusto's own public pages say about leaving Gusto, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). The move in the other direction is on [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). 
 
 ## The switch from Gusto to Rippling in order, from their own pages
 

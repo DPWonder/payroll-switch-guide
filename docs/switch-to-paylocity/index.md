@@ -107,9 +107,6 @@ Everything Paylocity's own pages say about cancelling, notice, fees, records aft
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from ADP to Paylocity?](https://payrollswitchguide.com/switch-from-adp-to-paylocity/)
-- [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
-- [How do I switch from Paylocity to Rippling?](https://payrollswitchguide.com/switch-from-paylocity-to-rippling/)
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
 
 ## Who should not switch now

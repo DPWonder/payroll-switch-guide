@@ -107,7 +107,6 @@ Everything Deel's own pages say about cancelling, notice, fees, records afterwar
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/)
 - [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
 
 ## Who should not switch now

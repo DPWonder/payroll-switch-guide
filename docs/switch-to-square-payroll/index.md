@@ -131,7 +131,6 @@ Everything Square Payroll's own pages say about cancelling, notice, fees, record
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Square Payroll to Rippling?](https://payrollswitchguide.com/switch-from-square-payroll-to-rippling/)
 
 ## Who should not switch now
 

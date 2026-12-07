@@ -121,8 +121,6 @@ Everything Patriot Software's own pages say about cancelling, notice, fees, reco
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
-- [How do I switch from Patriot Software to Rippling?](https://payrollswitchguide.com/switch-from-patriot-software-to-rippling/)
 
 ## Who should not switch now
 

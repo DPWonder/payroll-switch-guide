@@ -16,16 +16,16 @@
   "modified": "2026-12-06T10:54:54-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "413b488bf0aff0fabcf624f314d7e308",
-  "modified": "2026-12-06T06:51:18-08:00"
+  "hash": "1dbf037e2b770a72d9141fbe4ef777cb",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "cancel-deel-payroll": {
   "hash": "4b96e0bd746392e1176703aee3eb4165",
   "modified": "2026-12-06T06:51:18-08:00"
  },
  "cancel-gusto-payroll": {
-  "hash": "9b72a48c4cf7f641b579d004eea61ff9",
-  "modified": "2026-12-06T06:51:18-08:00"
+  "hash": "8bdf899fbdb5511d589c86257c20086b",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "cancel-justworks-payroll": {
   "hash": "10a74a55e6237af72e8bceed65ba78d7",
@@ -40,8 +40,8 @@
   "modified": "2026-12-06T06:51:18-08:00"
  },
  "cancel-paychex-payroll": {
-  "hash": "b9ae4aee07d23f23c039d3ef5db10a7a",
-  "modified": "2026-12-06T06:51:18-08:00"
+  "hash": "8027c30aa36507e1f70b0e1ae11a87e6",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "cancel-paycor-payroll": {
   "hash": "b8f3da79a55717ea7de5c80e447728f1",
@@ -60,8 +60,8 @@
   "modified": "2026-12-06T06:51:18-08:00"
  },
  "cancel-rippling-payroll": {
-  "hash": "6d962f79a23aba778ce52082e4c0bc53",
-  "modified": "2026-12-06T06:51:18-08:00"
+  "hash": "4087836fde07234ffb3444f750d304a4",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "cancel-square-payroll": {
   "hash": "759c1d1c4472ce587dd41d0816ce986d",
@@ -240,32 +240,32 @@
   "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-adp": {
-  "hash": "edbcdbe4f98abc26501f903a48168352",
-  "modified": "2026-12-05T14:01:24-08:00"
+  "hash": "d7efb077b42c079622eaf3bf2122c437",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "rippling-vs-deel": {
-  "hash": "5306d68701e3f1c746bf0603d0983b3a",
-  "modified": "2026-12-05T14:01:24-08:00"
+  "hash": "590e67f1ea3c5be3b9f8e19f5fc2d99d",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "rippling-vs-gusto": {
-  "hash": "5708b787c74ae4e08a37d646adb1a459",
-  "modified": "2026-12-05T14:01:24-08:00"
+  "hash": "383edf0ababe0ae3b47f221f32c76f0d",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "rippling-vs-justworks": {
-  "hash": "c412ede186244709ea4f0f3a6ba1c33d",
-  "modified": "2026-12-05T14:01:24-08:00"
+  "hash": "58f1bb0305e8971cf02b86173fd6e93e",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "rippling-vs-onpay": {
-  "hash": "a3e46973b476a247e122ed360f83e818",
-  "modified": "2026-12-05T14:01:24-08:00"
+  "hash": "00937bdb78181849a8cced436fd7fc62",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "rippling-vs-paychex": {
   "hash": "614094d2212f8a838115039fcc61b954",
   "modified": "2026-12-05T14:01:24-08:00"
  },
  "rippling-vs-paylocity": {
-  "hash": "6021de81beed0040f8532d66218cebc1",
-  "modified": "2026-12-05T14:01:24-08:00"
+  "hash": "58f834aebf00112270ae7e6270f99a09",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "rippling-vs-quickbooks-payroll": {
   "hash": "bdb39e1d85c4d91af285058b129ef9ae",
@@ -288,8 +288,8 @@
   "modified": "2026-12-06T08:03:44-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "762c4d87556e21e383fac945a220692f",
-  "modified": "2026-12-06T13:51:18-08:00"
+  "hash": "a27d1bfb5af73ecc1c46964a94e4e34b",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-from-adp-to-justworks": {
   "hash": "a38f58288f749c2cb9674bc8acc7a5c6",
@@ -312,12 +312,12 @@
   "modified": "2026-12-06T13:51:18-08:00"
  },
  "switch-from-adp-to-quickbooks-payroll": {
-  "hash": "f4c9f6a9a29502ceb60e380a68e474c1",
-  "modified": "2026-12-06T13:51:18-08:00"
+  "hash": "533db374f230895cdd6e613d9095a828",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-from-adp-to-rippling": {
-  "hash": "9216e1a4ba0f68b75b34c70822b50af0",
-  "modified": "2026-12-05T14:33:34-08:00"
+  "hash": "3300fdc651188b15744d253234efd48e",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-from-deel-to-rippling": {
   "hash": "dd8fabae7a8bc4683ec8ad49cf9cf337",
@@ -344,8 +344,8 @@
   "modified": "2026-12-06T13:51:18-08:00"
  },
  "switch-from-gusto-to-rippling": {
-  "hash": "610d1d001cad2d62b6a8ce1cc1874498",
-  "modified": "2026-12-05T14:33:34-08:00"
+  "hash": "71a19291ff34027035db15dfc6dba192",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-from-justworks-to-rippling": {
   "hash": "741bb1883f8d4169c4abf1349050084e",
@@ -364,8 +364,8 @@
   "modified": "2026-12-06T13:51:18-08:00"
  },
  "switch-from-paychex-to-gusto": {
-  "hash": "79a15f4a81a3d51b98791e7dd32ab719",
-  "modified": "2026-12-06T13:51:18-08:00"
+  "hash": "637a0d5dfb101435601724d23eb8dd9d",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-from-paychex-to-onpay": {
   "hash": "cd3c81bcbd7bb16002412f743adab603",
@@ -376,8 +376,8 @@
   "modified": "2026-12-06T13:51:18-08:00"
  },
  "switch-from-paychex-to-quickbooks-payroll": {
-  "hash": "713019e88989b87de5d50764a62c56db",
-  "modified": "2026-12-06T13:51:18-08:00"
+  "hash": "b37541112cbd6669215da117e70cdc1f",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-from-paychex-to-rippling": {
   "hash": "069c8e7d7ae40965704be6553608fda1",
@@ -436,32 +436,32 @@
   "modified": "2026-12-04T13:08:46-08:00"
  },
  "switch-to-adp": {
-  "hash": "eec7ad4c708a7a35baa08f182c3b7d8d",
-  "modified": "2026-12-06T08:03:24-08:00"
+  "hash": "66caa2ec5b1367027331e9269c11b27d",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-deel": {
-  "hash": "429adbc379394a96efc71e7f7352c9fc",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "c74c0b7960ad05e549b0a364148d5260",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-gusto": {
-  "hash": "156b8584b96fe8b3b88f22050539ede4",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "733d24e35c991537550dd876ae6816d8",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-justworks": {
-  "hash": "f31ce7e0a47a0d45c7595f1801940203",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "ea1bfbecd7cfc281655db617d5a4bfb3",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-onpay": {
-  "hash": "e9708e1133280d88dbcd6191e12547b8",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "3618ee0a22f4bd972ce5b5ad1d1a66b9",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-patriot-software": {
-  "hash": "44dafd69a70cbe07ec01adf6fc019d52",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "e9eb708a50c9bdf0268afdaa6e8a0c1c",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-paychex": {
-  "hash": "2ecd6b30715064484fdad6e56e432084",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "be06d9e574e5b88b2800f6f6c5172020",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-paycom": {
   "hash": "82c061bd8344f5cda460df49f2bd8bf2",
@@ -472,24 +472,24 @@
   "modified": "2026-12-05T08:05:14-08:00"
  },
  "switch-to-paylocity": {
-  "hash": "81ae12de2b5bcb5230ee5c692632636f",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "789cd93df7ccea8601f05c4bb5855720",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-quickbooks-payroll": {
-  "hash": "e08e925d911206156e068280e9be3dda",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "5d2bd0bda435ffa2c6ae92b952e66199",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-remote": {
   "hash": "265ff4eebf04e5a084222281ed8fd1fd",
   "modified": "2026-12-05T06:21:26-08:00"
  },
  "switch-to-rippling": {
-  "hash": "e899797734d02c739b2d99364980d6f6",
-  "modified": "2026-12-05T14:33:34-08:00"
+  "hash": "240177cb83cc18b72bd2bf7bc1760247",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-square-payroll": {
-  "hash": "1a45434eb8100cf4e7719547f1423dbf",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "ce51bcc25df45913382aceaf654b4092",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "switch-to-surepayroll": {
   "hash": "2a8fafb11bd7b36338d959f401d1045b",
@@ -504,8 +504,8 @@
   "modified": "2026-12-05T08:05:14-08:00"
  },
  "switch-to-wave-payroll": {
-  "hash": "42d9068209fcde6efd5a00b1f19007c5",
-  "modified": "2026-12-05T06:21:26-08:00"
+  "hash": "b9032579724ada45e14350dd5b83fec7",
+  "modified": "2026-12-06T16:02:51-08:00"
  },
  "toast-payroll-cost": {
   "hash": "2ee271b9ad6a835e916d937af28b990b",
@@ -552,15 +552,15 @@
   "modified": "2026-12-04T16:28:54-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "c926da163ca7cb220ce285c3c4dc0c38",
-  "modified": "2026-12-04T13:08:46-08:00"
+  "hash": "2c7daa987c03a3181e939f452cb7ec22",
+  "modified": "2026-12-06T16:03:14-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
   "hash": "8043c344c24792d1cb3dd3e802523d18",
   "modified": "2026-12-05T14:33:34-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {
-  "hash": "ee52e9e9732832820343cc2c8c06693c",
-  "modified": "2026-12-06T10:54:54-08:00"
+  "hash": "9e4f4869a6e2181cb3251317ff4334d0",
+  "modified": "2026-12-06T16:03:14-08:00"
  }
 }

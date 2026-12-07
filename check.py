@@ -288,9 +288,14 @@ if "--built" in sys.argv:
         under = sum(len(re.findall("<a ", m)) for m in re.findall(r'<nav class="more".*?</nav>', h, re.S))
         if under > build.RELATED_MAX + 2:
             problems.append(f"{p['slug']}: {under} links in the block under the page ({build.RELATED_MAX} at most, plus the link to the full list)")
+        # Outside audit round 4 (2026-12-06): an indexable page links no noindex page (build.drop_noindex_links).
+        NOIDX = {q["slug"] for q in pages if build.is_noindex(q)}
+        if not build.is_noindex(p):
+            for u in sorted(set(re.findall(rf'href="{re.escape(build.BASE)}([a-z0-9-]+)/"', h)) & NOIDX):
+                problems.append(f"{p['slug']}: links the noindex page {u}")
         if p["type"] == "provider":
-            want = {s for ss in build.QUESTION_FOR.values() for s in ss if s in slugs}
-            want |= {s for s, ab in build.PAIRS.items() if p["provider"] in ab}
+            want = {s for ss in build.QUESTION_FOR.values() for s in ss if s in slugs and s not in NOIDX}
+            want |= {s for s, ab in build.PAIRS.items() if p["provider"] in ab and s not in NOIDX}
             for s in sorted(want):
                 if f'href="{build.BASE}{s}/"' not in h.split('<nav class="more"')[0]:
                     problems.append(f"{p['slug']}: its sections do not link {s}")

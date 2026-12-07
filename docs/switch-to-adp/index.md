@@ -107,16 +107,8 @@ Everything ADP's own pages say about cancelling, notice, fees, records afterward
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/)
-- [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/)
-- [How do I switch from QuickBooks Payroll to ADP?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-adp/)
-- [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/)
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
-- [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/)
-- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
-- [How do I switch from ADP to Paychex?](https://payrollswitchguide.com/switch-from-adp-to-paychex/)
-- [How do I switch from ADP to Paylocity?](https://payrollswitchguide.com/switch-from-adp-to-paylocity/)
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
 - [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/)

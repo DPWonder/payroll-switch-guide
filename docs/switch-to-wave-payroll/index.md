@@ -95,7 +95,6 @@ Everything Wave Payroll's own pages say about cancelling, notice, fees, records 
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Wave Payroll to Rippling?](https://payrollswitchguide.com/switch-from-wave-payroll-to-rippling/)
 
 ## Who should not switch now
 

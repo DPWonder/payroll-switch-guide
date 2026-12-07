@@ -712,7 +712,7 @@ This page states what ADP's own public pages say about cancelling its payroll se
 
 ADP's public pages gave terms, not steps. No step-by-step cancellation page was found, and the RUN terms did not say who files the quarter's returns or the year's W-2s after a client leaves. The sections below say so where it applies.
 
-What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), [How do I switch from ADP to Paychex?](https://payrollswitchguide.com/switch-from-adp-to-paychex/), [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/), [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/), [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
+What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/), How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
 ## How ADP says to cancel
 
@@ -952,7 +952,7 @@ You cannot cancel while a payroll is in progress (submitted, with a check date o
 
 This page states what Gusto's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Gusto's pages say about switching to it, with its prices, is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What Gusto's own pages show about its price, read every day, is on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/), [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), [How do I switch from Gusto to OnPay?](https://payrollswitchguide.com/switch-from-gusto-to-onpay/).
+What Gusto's pages say about switching to it, with its prices, is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What Gusto's own pages show about its price, read every day, is on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: How do I switch from Gusto to ADP?, [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), How do I switch from Gusto to OnPay?.
 
 ## How Gusto says to cancel
 
@@ -1456,7 +1456,7 @@ This page states what Paychex's own public pages say about cancelling its payrol
 
 Paychex's public pages did not state most of what this page looks for. No page with steps for cancelling Paychex payroll was found. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/), [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/).
+What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/).
 
 ## How Paychex says to cancel
 
@@ -2050,7 +2050,7 @@ This page states what Rippling's own public pages say about cancelling its payro
 
 Rippling's terms treat two things separately: deactivating the account in the product, and ending the agreement. The readings below say which is which. The length of a customer's term and the amounts it owes are on its own Order Form, which is not public.
 
-What Rippling's pages say about switching to it, with its prices, is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). What Rippling's own pages show about its price, read every day, is on [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). The move from Rippling to Gusto is on [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/).
+What Rippling's pages say about switching to it, with its prices, is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). What Rippling's own pages show about its price, read every day, is on [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). 
 
 ## How Rippling says to cancel
 
@@ -5587,9 +5587,9 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-06
 
-On December 6, 2026, 5 of the 18 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the December 2, 2026 readings, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 6, 2026, 5 of the 18 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the December 6, 2026 reading, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
-So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
+So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
 ## Dates and cutoffs the providers state
 
@@ -5830,7 +5830,7 @@ Checked: 2026-12-06
 
 On December 2, 2026, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 
-So the legal answer is: you, the employer, whoever prepares the forms. The practical answer depends on what your old provider's contract says it still does after you leave, and on what the new provider says it takes on. This page lists what each provider's own pages said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+So the legal answer is: you, the employer, whoever prepares the forms. The practical answer depends on what your old provider's contract says it still does after you leave, and on what the new provider says it takes on. This page lists what each provider's own pages said, with links; for setup times before a January start, see the [switch planner](https://payrollswitchguide.com/switch-planner/). It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What the IRS says
 
@@ -8043,11 +8043,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
-- [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/)
-- [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/)
 - [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
-- [How do I switch from Gusto to OnPay?](https://payrollswitchguide.com/switch-from-gusto-to-onpay/)
-- [How do I switch from Gusto to Paychex?](https://payrollswitchguide.com/switch-from-gusto-to-paychex/)
 - [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
 - [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
@@ -8207,16 +8203,8 @@ Everything ADP's own pages say about cancelling, notice, fees, records afterward
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/)
-- [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/)
-- [How do I switch from QuickBooks Payroll to ADP?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-adp/)
-- [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/)
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
-- [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/)
-- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
-- [How do I switch from ADP to Paychex?](https://payrollswitchguide.com/switch-from-adp-to-paychex/)
-- [How do I switch from ADP to Paylocity?](https://payrollswitchguide.com/switch-from-adp-to-paylocity/)
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
 - [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/)
@@ -8380,13 +8368,7 @@ Everything Paychex's own pages say about cancelling, notice, fees, records after
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from ADP to Paychex?](https://payrollswitchguide.com/switch-from-adp-to-paychex/)
-- [How do I switch from Gusto to Paychex?](https://payrollswitchguide.com/switch-from-gusto-to-paychex/)
-- [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/)
-- [How do I switch from Paychex to ADP?](https://payrollswitchguide.com/switch-from-paychex-to-adp/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
-- [How do I switch from Paychex to OnPay?](https://payrollswitchguide.com/switch-from-paychex-to-onpay/)
-- [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
 - [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
 - [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
 - [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
@@ -8551,10 +8533,7 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
 - [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/)
 - [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
-- [How do I switch from QuickBooks Payroll to ADP?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-adp/)
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
-- [How do I switch from QuickBooks Payroll to OnPay?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-onpay/)
-- [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
 - [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
 
@@ -8729,20 +8708,10 @@ Everything Rippling's own pages say about cancelling, notice, fees, records afte
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
-- [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
-- [How do I switch from Justworks to Rippling?](https://payrollswitchguide.com/switch-from-justworks-to-rippling/)
-- [How do I switch from OnPay to Rippling?](https://payrollswitchguide.com/switch-from-onpay-to-rippling/)
-- [How do I switch from Patriot Software to Rippling?](https://payrollswitchguide.com/switch-from-patriot-software-to-rippling/)
 - [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
-- [How do I switch from Paylocity to Rippling?](https://payrollswitchguide.com/switch-from-paylocity-to-rippling/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
-- [How do I switch from Square Payroll to Rippling?](https://payrollswitchguide.com/switch-from-square-payroll-to-rippling/)
 - [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
-- [How do I switch from Wave Payroll to Rippling?](https://payrollswitchguide.com/switch-from-wave-payroll-to-rippling/)
-- [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/)
-- [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/)
-- [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/)
 - [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/)
 - [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
 - [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
@@ -8921,11 +8890,6 @@ Everything OnPay's own pages say about cancelling, notice, fees, records afterwa
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from ADP to OnPay?](https://payrollswitchguide.com/switch-from-adp-to-onpay/)
-- [How do I switch from Gusto to OnPay?](https://payrollswitchguide.com/switch-from-gusto-to-onpay/)
-- [How do I switch from Paychex to OnPay?](https://payrollswitchguide.com/switch-from-paychex-to-onpay/)
-- [How do I switch from QuickBooks Payroll to OnPay?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-onpay/)
-- [How do I switch from OnPay to Rippling?](https://payrollswitchguide.com/switch-from-onpay-to-rippling/)
 - [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/)
 
 ## Who should not switch now
@@ -9118,8 +9082,6 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
 - [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
-- [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/)
-- [How do I switch from Justworks to Rippling?](https://payrollswitchguide.com/switch-from-justworks-to-rippling/)
 - [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
 
 ## Who should not switch now
@@ -9309,7 +9271,6 @@ Everything Square Payroll's own pages say about cancelling, notice, fees, record
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Square Payroll to Rippling?](https://payrollswitchguide.com/switch-from-square-payroll-to-rippling/)
 
 ## Who should not switch now
 
@@ -9482,8 +9443,6 @@ Everything Patriot Software's own pages say about cancelling, notice, fees, reco
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
-- [How do I switch from Patriot Software to Rippling?](https://payrollswitchguide.com/switch-from-patriot-software-to-rippling/)
 
 ## Who should not switch now
 
@@ -9807,9 +9766,6 @@ Everything Paylocity's own pages say about cancelling, notice, fees, records aft
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from ADP to Paylocity?](https://payrollswitchguide.com/switch-from-adp-to-paylocity/)
-- [How do I switch from Paychex to Paylocity?](https://payrollswitchguide.com/switch-from-paychex-to-paylocity/)
-- [How do I switch from Paylocity to Rippling?](https://payrollswitchguide.com/switch-from-paylocity-to-rippling/)
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
 
 ## Who should not switch now
@@ -9968,7 +9924,6 @@ Everything Deel's own pages say about cancelling, notice, fees, records afterwar
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/)
 - [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
 
 ## Who should not switch now
@@ -10676,7 +10631,6 @@ Everything Wave Payroll's own pages say about cancelling, notice, fees, records 
 
 Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
 
-- [How do I switch from Wave Payroll to Rippling?](https://payrollswitchguide.com/switch-from-wave-payroll-to-rippling/)
 
 ## Who should not switch now
 
@@ -10875,7 +10829,7 @@ On December 6, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). A switch between the two, step by step from their own pages, is on [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/) and [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). A switch between the two, step by step from their own pages, is on [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/) and How do I switch from Rippling to ADP?.
 
 **One question: what did this page not answer about Rippling or ADP?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-adp%2F) (a Google form; no name or email asked).
 
@@ -10984,7 +10938,7 @@ On December 6, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). A switch between the two, step by step from their own pages, is on [How do I switch from Deel to Rippling?](https://payrollswitchguide.com/switch-from-deel-to-rippling/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). 
 
 **One question: what did this page not answer about Rippling or Deel?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-deel%2F) (a Google form; no name or email asked).
 
@@ -11097,7 +11051,7 @@ On December 6, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step from their own pages, is on [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step from their own pages, is on [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and How do I switch from Rippling to Gusto?.
 
 **One question: what did this page not answer about Rippling or Gusto?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-gusto%2F) (a Google form; no name or email asked).
 
@@ -11208,7 +11162,7 @@ On December 6, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). A switch between the two, step by step from their own pages, is on [How do I switch from Justworks to Rippling?](https://payrollswitchguide.com/switch-from-justworks-to-rippling/) and [How do I switch from Rippling to Justworks?](https://payrollswitchguide.com/switch-from-rippling-to-justworks/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). A switch between the two, step by step from their own pages, is on How do I switch from Justworks to Rippling? and How do I switch from Rippling to Justworks?.
 
 **One question: what did this page not answer about Rippling or Justworks?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-justworks%2F) (a Google form; no name or email asked).
 
@@ -11319,7 +11273,7 @@ On December 6, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). A switch between the two, step by step from their own pages, is on [How do I switch from OnPay to Rippling?](https://payrollswitchguide.com/switch-from-onpay-to-rippling/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). 
 
 **One question: what did this page not answer about Rippling or OnPay?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-onpay%2F) (a Google form; no name or email asked).
 
@@ -11547,7 +11501,7 @@ On December 6, 2026, Rippling's own [pricing page](https://www.rippling.com/pric
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). A switch between the two, step by step from their own pages, is on [How do I switch from Paylocity to Rippling?](https://payrollswitchguide.com/switch-from-paylocity-to-rippling/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). 
 
 **One question: what did this page not answer about Rippling or Paylocity?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-paylocity%2F) (a Google form; no name or email asked).
 
@@ -11763,7 +11717,7 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what Gusto's own public pages say about switching to Gusto. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). The move in the other direction is on [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/).
+Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
 
 ## What Gusto's own pages say about coming from ADP
 
@@ -11999,7 +11953,7 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what QuickBooks Payroll's own public pages say about switching to QuickBooks Payroll. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). The move in the other direction is on [How do I switch from QuickBooks Payroll to ADP?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-adp/).
+Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
 
 ## What QuickBooks Payroll's own pages say about coming from ADP
 
@@ -12110,7 +12064,7 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). The move in the other direction is on [How do I switch from Rippling to ADP?](https://payrollswitchguide.com/switch-from-rippling-to-adp/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
 
 ## The switch from ADP to Rippling in order, from their own pages
 
@@ -12456,7 +12410,7 @@ You cannot cancel while a payroll is in progress (submitted, with a check date o
 
 This page puts two sets of statements side by side and stops there: what Gusto's own public pages say about leaving Gusto, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). The move in the other direction is on [How do I switch from Rippling to Gusto?](https://payrollswitchguide.com/switch-from-rippling-to-gusto/).
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). 
 
 ## The switch from Gusto to Rippling in order, from their own pages
 
@@ -12568,7 +12522,7 @@ This page puts two sets of statements side by side and stops there: what Paychex
 
 Paychex's public pages did not state most of the leaving side. No page with steps for cancelling Paychex payroll was found, and the payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). The move in the other direction is on [How do I switch from Gusto to Paychex?](https://payrollswitchguide.com/switch-from-gusto-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
+Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
 
 ## What Gusto's own pages say about coming from Paychex
 
@@ -12685,7 +12639,7 @@ This page puts two sets of statements side by side and stops there: what Paychex
 
 Paychex's public pages did not state most of the leaving side. No page with steps for cancelling Paychex payroll was found, and the payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). The move in the other direction is on [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
+Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
 
 ## What QuickBooks Payroll's own pages say about coming from Paychex
 

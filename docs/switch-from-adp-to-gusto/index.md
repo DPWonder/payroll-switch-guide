@@ -9,7 +9,7 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what Gusto's own public pages say about switching to Gusto. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). The move in the other direction is on [How do I switch from Gusto to ADP?](https://payrollswitchguide.com/switch-from-gusto-to-adp/).
+Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
 
 ## What Gusto's own pages say about coming from ADP
 
