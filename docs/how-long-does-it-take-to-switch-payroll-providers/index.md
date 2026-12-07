@@ -7,6 +7,27 @@ On December 7, 2026, the switching and setup times in this site's readings of pa
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
+## How long each stage of a payroll switch takes, in the providers' own figures
+
+No page read here times every stage; each row gives the times the pages that name that stage put on it.
+
+| Stage | Time stated | Source, read |
+|---|---|---|
+| Pull reports from the old provider | Patriot's guide: data gathering 2-5 business days. Justworks (payroll-only): history reports due 6-15 business days before the first payroll | [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), December 7, 2026; [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), December 7, 2026 |
+| Import the data and set up | Gusto's offer page: data import on Day 3-5. Patriot's guide: import and setup 3-7 business days | [Gusto](https://gusto.com/go/limited-time-migration), December 7, 2026; [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), December 7, 2026 |
+| Verify the payroll bank account | QuickBooks Payroll: a test debit can take up to two business days to appear. Justworks: two small deposits within 24-48 business hours | [QuickBooks](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), [Justworks](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), December 7, 2026 |
+| Test payroll and review | Gusto's offer page: Day 7-10, setup and review with test payrolls. Patriot's guide: payroll test 1-3 business days | [Gusto](https://gusto.com/go/limited-time-migration), December 7, 2026; [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), December 7, 2026 |
+| First live payroll | Gusto's offer page: Day 14, ready. Rippling: small businesses live for their first scheduled pay run in as fast as two weeks. Patriot's guide: the next scheduled payroll | [Gusto](https://gusto.com/go/limited-time-migration), [Rippling](https://www.rippling.com/implementation), December 7, 2026 |
+| Your own EFTPS access (optional) | IRS: new enrollments can take up to five business days | [IRS](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system), December 2, 2026 |
+
+## Small businesses and larger setups, where a provider's page separates them
+
+| Provider | Small business | Larger or more complex setups | Source, read |
+|---|---|---|---|
+| ADP | Some customers are up and running within 2 days | Switching mid-year or mid-quarter may take a few weeks | [ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), December 7, 2026; [ADP](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), December 2, 2026 |
+| Deel | As little as 10 days (small and mid-size companies) | Enterprises: one to three months per entity | [Deel](https://www.deel.com/blog/switching-payroll-companies/), December 7, 2026 |
+| Rippling | Most take 1-3 weeks to set up | A structured plan; its blog lays out eight weeks to a Jan. 1 go-live | [Rippling](https://www.rippling.com/solutions/small-businesses), [Rippling blog](https://www.rippling.com/blog/hr-system-switch-survival-guide), December 7, 2026 |
+
 ## The time each provider states
 
 - **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.

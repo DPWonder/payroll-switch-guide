@@ -9,6 +9,22 @@ description: ADP pricing per month in {{n:year}}: what ADP's own pages showed on
 ---
 {{cost:adp,lead}}
 
+## How much does ADP payroll cost per month, product by product?
+
+ADP sells more than one payroll product, and its own pages price each one differently:
+
+| ADP product | Price on ADP's own page | Source, read |
+|---|---|---|
+| RUN Powered by ADP (1-49 employees): Essential Payroll, Enhanced Payroll, Complete Payroll & HR+, HR Pro Payroll & HR | No dollar price for any of the four packages; each has a "Get Pricing" button | [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read {{pday:adp,pricing_page}} |
+| Roll by ADP, ADP's separate payroll app | $59 per month plus $7 per employee. Roll's terms call the $59 a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month | [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read {{pday:adp,roll_price}}; [Roll's terms](https://www.rollbyadp.com/en/terms), read December 6, 2026 |
+| ADP for One, payroll for one employee | Packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month | [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read {{pday:adp,owner_only_plan}} |
+
+What ADP's own pages say changes the amount:
+
+- How often payroll runs, how many people are paid and which tools are added; off-cycle payroll fees rise with how often they are run; W-2 and 1099 forms carry an additional fee ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
+- Paying contractors: a separate bundle with a monthly base price plus a per-contractor fee, and fees for year-end tax filings; no amounts shown ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026).
+- On Roll by ADP, same-day direct deposit or instant transfer carries a per-transaction fee; the FAQ gives no amount ([Roll's FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026).
+
 This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 {{cost:adp,links}}

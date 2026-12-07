@@ -3641,6 +3641,27 @@ On December 7, 2026, the switching and setup times in this site's readings of pa
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
+## How long each stage of a payroll switch takes, in the providers' own figures
+
+No page read here times every stage; each row gives the times the pages that name that stage put on it.
+
+| Stage | Time stated | Source, read |
+|---|---|---|
+| Pull reports from the old provider | Patriot's guide: data gathering 2-5 business days. Justworks (payroll-only): history reports due 6-15 business days before the first payroll | [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), December 7, 2026; [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), December 7, 2026 |
+| Import the data and set up | Gusto's offer page: data import on Day 3-5. Patriot's guide: import and setup 3-7 business days | [Gusto](https://gusto.com/go/limited-time-migration), December 7, 2026; [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), December 7, 2026 |
+| Verify the payroll bank account | QuickBooks Payroll: a test debit can take up to two business days to appear. Justworks: two small deposits within 24-48 business hours | [QuickBooks](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), [Justworks](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), December 7, 2026 |
+| Test payroll and review | Gusto's offer page: Day 7-10, setup and review with test payrolls. Patriot's guide: payroll test 1-3 business days | [Gusto](https://gusto.com/go/limited-time-migration), December 7, 2026; [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), December 7, 2026 |
+| First live payroll | Gusto's offer page: Day 14, ready. Rippling: small businesses live for their first scheduled pay run in as fast as two weeks. Patriot's guide: the next scheduled payroll | [Gusto](https://gusto.com/go/limited-time-migration), [Rippling](https://www.rippling.com/implementation), December 7, 2026 |
+| Your own EFTPS access (optional) | IRS: new enrollments can take up to five business days | [IRS](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system), December 2, 2026 |
+
+## Small businesses and larger setups, where a provider's page separates them
+
+| Provider | Small business | Larger or more complex setups | Source, read |
+|---|---|---|---|
+| ADP | Some customers are up and running within 2 days | Switching mid-year or mid-quarter may take a few weeks | [ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), December 7, 2026; [ADP](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), December 2, 2026 |
+| Deel | As little as 10 days (small and mid-size companies) | Enterprises: one to three months per entity | [Deel](https://www.deel.com/blog/switching-payroll-companies/), December 7, 2026 |
+| Rippling | Most take 1-3 weeks to set up | A structured plan; its blog lays out eight weeks to a Jan. 1 go-live | [Rippling](https://www.rippling.com/solutions/small-businesses), [Rippling blog](https://www.rippling.com/blog/hr-system-switch-survival-guide), December 7, 2026 |
+
 ## The time each provider states
 
 - **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
@@ -6954,6 +6975,22 @@ Checked: 2026-12-07
 
 On December 7, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) showed no dollar price for any plan; it asks for a quote. Other ADP products showed a price on ADP's own pages: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. (That line is from [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.) ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. (That line is from [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.) What the pricing page showed, as read: Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales).
 
+## How much does ADP payroll cost per month, product by product?
+
+ADP sells more than one payroll product, and its own pages price each one differently:
+
+| ADP product | Price on ADP's own page | Source, read |
+|---|---|---|
+| RUN Powered by ADP (1-49 employees): Essential Payroll, Enhanced Payroll, Complete Payroll & HR+, HR Pro Payroll & HR | No dollar price for any of the four packages; each has a "Get Pricing" button | [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026 |
+| Roll by ADP, ADP's separate payroll app | $59 per month plus $7 per employee. Roll's terms call the $59 a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month | [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026; [Roll's terms](https://www.rollbyadp.com/en/terms), read December 6, 2026 |
+| ADP for One, payroll for one employee | Packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month | [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026 |
+
+What ADP's own pages say changes the amount:
+
+- How often payroll runs, how many people are paid and which tools are added; off-cycle payroll fees rise with how often they are run; W-2 and 1099 forms carry an additional fee ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
+- Paying contractors: a separate bundle with a monthly base price plus a per-contractor fee, and fees for year-end tax filings; no amounts shown ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026).
+- On Roll by ADP, same-day direct deposit or instant transfer carries a per-transaction fee; the FAQ gives no amount ([Roll's FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026).
+
 This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
@@ -8498,6 +8535,20 @@ Source: https://payrollswitchguide.com/rippling-payroll-cost/
 Checked: 2026-12-07
 
 On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) showed these prices: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. (That line is from [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.)
+
+## How much does Rippling cost per month, line by line on its own pages?
+
+| What the price is made of | What Rippling's own page said | Source, read |
+|---|---|---|
+| Per-employee price | Plans start at $8 per employee per month (pricing page); small business plans start at $8 per user per month for payroll (small-business page) | [rippling.com/pricing](https://www.rippling.com/pricing), [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+| Monthly base fee | $40 per month on the small-business page; the pricing page says there is a monthly base fee but does not show the amount | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+| Named plans | None; the pricing page shows no plan table and asks for a custom quote by form | [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026 |
+| What changes the total | The number of employees and the products chosen; most products are per employee per month and some carry a monthly base fee | [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026 |
+| Running payroll more often | No extra charge | [rippling.com/products/payroll](https://www.rippling.com/products/payroll), read December 7, 2026 |
+| Employees in more than one state | No extra charge; no minimum headcount; you pay only for products turned on | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+| Printing and mailing W-2s or 1099s | A small fee; the amount is not stated | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+| Setup for a small business | An Implementation Manager guides the data import, benefits and first payroll run, free of charge; a consultative implementation service for complex needs has no stated price | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+| Contract term | The term on the customer's Order Form; it renews automatically for the same length or twelve months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty days before it ends | [Rippling's customer terms](https://app.rippling.com/legal), read December 7, 2026 |
 
 This page states what Rippling's own public pages show about its price, in Rippling's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

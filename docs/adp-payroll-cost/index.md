@@ -5,6 +5,22 @@ Checked: 2026-12-07
 
 On December 7, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) showed no dollar price for any plan; it asks for a quote. Other ADP products showed a price on ADP's own pages: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. (That line is from [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.) ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. (That line is from [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.) What the pricing page showed, as read: Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales).
 
+## How much does ADP payroll cost per month, product by product?
+
+ADP sells more than one payroll product, and its own pages price each one differently:
+
+| ADP product | Price on ADP's own page | Source, read |
+|---|---|---|
+| RUN Powered by ADP (1-49 employees): Essential Payroll, Enhanced Payroll, Complete Payroll & HR+, HR Pro Payroll & HR | No dollar price for any of the four packages; each has a "Get Pricing" button | [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026 |
+| Roll by ADP, ADP's separate payroll app | $59 per month plus $7 per employee. Roll's terms call the $59 a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month | [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026; [Roll's terms](https://www.rollbyadp.com/en/terms), read December 6, 2026 |
+| ADP for One, payroll for one employee | Packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month | [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026 |
+
+What ADP's own pages say changes the amount:
+
+- How often payroll runs, how many people are paid and which tools are added; off-cycle payroll fees rise with how often they are run; W-2 and 1099 forms carry an additional fee ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
+- Paying contractors: a separate bundle with a monthly base price plus a per-contractor fee, and fees for year-end tax filings; no amounts shown ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026).
+- On Roll by ADP, same-day direct deposit or instant transfer carries a per-transaction fee; the FAQ gives no amount ([Roll's FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026).
+
 This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)

@@ -10,6 +10,27 @@ On {{n:day}}, the switching and setup times in this site's readings of payroll p
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
+## How long each stage of a payroll switch takes, in the providers' own figures
+
+No page read here times every stage; each row gives the times the pages that name that stage put on it.
+
+| Stage | Time stated | Source, read |
+|---|---|---|
+| Pull reports from the old provider | Patriot's guide: data gathering 2-5 business days. Justworks (payroll-only): history reports due 6-15 business days before the first payroll | [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), {{pday:patriot,time_stated}}; [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), December 7, 2026 |
+| Import the data and set up | Gusto's offer page: data import on Day 3-5. Patriot's guide: import and setup 3-7 business days | [Gusto](https://gusto.com/go/limited-time-migration), December 7, 2026; [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), {{pday:patriot,time_stated}} |
+| Verify the payroll bank account | QuickBooks Payroll: a test debit can take up to two business days to appear. Justworks: two small deposits within 24-48 business hours | [QuickBooks](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), [Justworks](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), December 7, 2026 |
+| Test payroll and review | Gusto's offer page: Day 7-10, setup and review with test payrolls. Patriot's guide: payroll test 1-3 business days | [Gusto](https://gusto.com/go/limited-time-migration), December 7, 2026; [Patriot](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), {{pday:patriot,time_stated}} |
+| First live payroll | Gusto's offer page: Day 14, ready. Rippling: small businesses live for their first scheduled pay run in as fast as two weeks. Patriot's guide: the next scheduled payroll | [Gusto](https://gusto.com/go/limited-time-migration), [Rippling](https://www.rippling.com/implementation), December 7, 2026 |
+| Your own EFTPS access (optional) | IRS: new enrollments can take up to five business days | [IRS](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system), {{oday:eftps_enroll,0}} |
+
+## Small businesses and larger setups, where a provider's page separates them
+
+| Provider | Small business | Larger or more complex setups | Source, read |
+|---|---|---|---|
+| ADP | Some customers are up and running within 2 days | Switching mid-year or mid-quarter may take a few weeks | [ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), December 7, 2026; [ADP](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), December 2, 2026 |
+| Deel | As little as 10 days (small and mid-size companies) | Enterprises: one to three months per entity | [Deel](https://www.deel.com/blog/switching-payroll-companies/), December 7, 2026 |
+| Rippling | Most take 1-3 weeks to set up | A structured plan; its blog lays out eight weeks to a Jan. 1 go-live | [Rippling](https://www.rippling.com/solutions/small-businesses), [Rippling blog](https://www.rippling.com/blog/hr-system-switch-survival-guide), December 7, 2026 |
+
 ## The time each provider states
 
 {{facts:time_stated}}
