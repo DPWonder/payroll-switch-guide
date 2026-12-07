@@ -65,6 +65,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 - [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
+- [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 - [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
 - [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
