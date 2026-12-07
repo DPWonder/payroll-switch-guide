@@ -61,6 +61,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/)
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
+- [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/)
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)

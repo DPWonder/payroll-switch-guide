@@ -35,6 +35,8 @@ Justworks' help article on pricing says the PEO admin fee is charged monthly for
 - **Justworks:** admin fees are billed monthly unless the first 12 months are paid up front. Source: [Justworks help: payments and fees](https://help.justworks.com/hc/en-us/articles/360004431292-Payments-and-Fees), read December 7, 2026.
 - **Deel:** its pricing page's conditions credit three months of PEO Platform Fees at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026; early termination means paying full list price for the whole Order Form, and Deel may withdraw the offer at any time. Source: [Deel: pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
+What the IRS and four PEOs' own pages say about moving from one PEO to another, including notice and the year's W-2s, is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+
 ## The IRS on PEO fees and on joining in January
 
 - The IRS describes professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs. Source: [IRS, irs.gov/tax-professionals/certified-professional-employer...](https://www.irs.gov/tax-professionals/certified-professional-employer-organization).

@@ -144,8 +144,8 @@
   "modified": "2026-12-04T15:30:44-08:00"
  },
  "how-much-does-a-peo-cost": {
-  "hash": "c5aa8b6480cd367830a53b6ed019f08c",
-  "modified": "2026-12-07T14:13:08-08:00"
+  "hash": "dd88a6788e55b1e1bf78fbc4db784943",
+  "modified": "2026-12-07T14:48:17-08:00"
  },
  "how-to-check-payroll-taxes-were-paid-when-switching-providers": {
   "hash": "f6013c928ed1218a647cbb0b5bfd373a",
@@ -159,13 +159,17 @@
   "hash": "4f923385db0f865ed1d9ba1c8e884e09",
   "modified": "2026-12-02T20:10:21-08:00"
  },
+ "how-to-switch-peo-providers": {
+  "hash": "c8cf1b911bb7892d90b1ff4afa654c68",
+  "modified": "2026-12-07T14:48:17-08:00"
+ },
  "how-we-check-facts": {
   "hash": "38466ce6f74513fd29907d671c5b1ee9",
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "38ed140bd2f6c72055b484295d9a3f24",
-  "modified": "2026-12-07T14:13:08-08:00"
+  "hash": "abf51080cfac871e447e73ed3de6f40f",
+  "modified": "2026-12-07T14:48:17-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "c361a1f31e878409b5abbd4df6a955fd",
@@ -548,12 +552,12 @@
   "modified": "2026-12-07T07:56:19-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
-  "hash": "f045d120c9dcada55e98174058ce1f50",
-  "modified": "2026-12-03T09:55:24-08:00"
+  "hash": "d03011fc2be1bbfceb027e7a786afb87",
+  "modified": "2026-12-07T14:48:17-08:00"
  },
  "what-is-a-peo": {
-  "hash": "d59fb4283a83a3847e91800acbbd43c4",
-  "modified": "2026-12-07T14:13:26-08:00"
+  "hash": "95b2c73be519c757417ec30fe3f5c200",
+  "modified": "2026-12-07T14:48:17-08:00"
  },
  "what-is-futa-tax": {
   "hash": "ee86de2e7b9a6c74ab48ad2920942b3f",

@@ -53,7 +53,7 @@ The IRS pages read say only that PEOs are usually paid a fee based on payroll co
 ## Who should not switch now
 
 - An employer that does not know whether the PEO it is about to join is a certified one. The IRS publishes the list of CPEOs, and the liability for the taxes differs between the two kinds.
-- An employer joining or leaving a PEO part-way through a year that has not asked what happens to the wage bases already counted and to the Forms W-2. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](/do-wage-bases-restart-when-i-join-or-leave-a-peo/) and [What happens to payroll taxes and W-2s when I leave a PEO?](/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
+- An employer joining or leaving a PEO part-way through a year that has not asked what happens to the wage bases already counted and to the Forms W-2. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](/do-wage-bases-restart-when-i-join-or-leave-a-peo/) and [What happens to payroll taxes and W-2s when I leave a PEO?](/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/) Moving straight from one PEO to another is on [How do I switch PEO providers?](/how-to-switch-peo-providers/)
 - An employer that counts on seeing its deposits in its own EFTPS account and is moving to a CPEO. The IRS page for CPEO customers says they cannot view the CPEO's deposits there.
 - Anyone unsure what a change does to their own filings: ask your accountant first.
 

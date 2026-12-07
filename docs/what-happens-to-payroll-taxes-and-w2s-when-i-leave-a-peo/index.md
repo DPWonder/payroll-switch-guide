@@ -36,6 +36,8 @@ PEO cost guide: leaving a PEO early can bring termination fees depending on cont
 
 Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 
+When the move is to another PEO rather than to a payroll provider, what the IRS and four PEOs' pages say is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+
 ## State unemployment accounts
 
 In one state read so far, the agency's own handbook described the step:
