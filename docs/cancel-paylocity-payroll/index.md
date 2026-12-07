@@ -21,7 +21,7 @@ Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee:
 
 Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Paylocity agreement.
+The notice and any fee that apply to a business are the ones in its own Paylocity agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paylocity
 

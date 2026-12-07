@@ -25,7 +25,7 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own ADP agreement.
+The notice and any fee that apply to a business are the ones in its own ADP agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel ADP
 

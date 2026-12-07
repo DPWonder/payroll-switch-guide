@@ -23,7 +23,7 @@ A customer can deactivate its Rippling account at any time with the tools in the
 
 At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Rippling agreement.
+The notice and any fee that apply to a business are the ones in its own Rippling agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Rippling
 

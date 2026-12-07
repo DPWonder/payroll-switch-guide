@@ -23,7 +23,7 @@ Not stated: the public Terms of Use (effective June 5, 2026) cover use of the we
 
 Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own SurePayroll agreement.
+The notice and any fee that apply to a business are the ones in its own SurePayroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel SurePayroll
 

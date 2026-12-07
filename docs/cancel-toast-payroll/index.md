@@ -19,7 +19,7 @@ To cancel and stop renewal, contact Toast at least 30 days before the renewal da
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Toast Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own Toast Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Toast Payroll
 

@@ -25,7 +25,7 @@ General Terms (last updated October 27, 2026): you can end the terms by deactiva
 
 Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Square Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own Square Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Square Payroll
 

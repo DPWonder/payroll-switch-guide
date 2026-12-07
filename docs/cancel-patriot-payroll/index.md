@@ -25,7 +25,7 @@ If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charge
 
 Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Patriot Software agreement.
+The notice and any fee that apply to a business are the ones in its own Patriot Software agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Patriot Software
 

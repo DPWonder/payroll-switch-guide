@@ -1,0 +1,65 @@
+---
+title: How much notice do I have to give to cancel my payroll provider, and is there a contract?
+seo_title: How much notice do payroll providers need to cancel?
+slug: payroll-provider-cancellation-notice
+type: question
+dated: reading
+checked: 2026-12-07
+description: The notice period and contract terms 19 payroll providers' own pages and terms state for cancelling: 90, 60 or 30 days, or none named. Dated and linked.
+---
+On December 7, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026).
+
+A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
+
+What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page, listed on [What is on a payroll provider switching checklist?](/payroll-provider-switching-checklist/) For a January 1 start see [When do I have to switch payroll to start on January 1?](/when-to-switch-payroll-to-start-january-1/)
+
+## Notice periods named on the providers' own pages
+
+- **90 days before the service ends:** Remote, for Payroll Services. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+- **60 days:** Paycor's General Terms (effective May 2025) ask for sixty days' advance written notice unless the customer's agreement says otherwise. Source: [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+- **30 days:** ADP RUN's terms (at least 30 days' prior written notice); Roll by ADP's FAQ (30 days' notice to cancel); and Paychex's 2026 annual report, which says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. Sources: [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026; [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026; [Paychex: 2026 annual report (PDF)](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
+- **30 days before a term renews:** Rippling (notice of non-renewal before the subscription term ends), Toast (its order and Merchant Agreement renew for one-year periods after the first term; stated for the POS contract) and TriNet's HR Platform and HR Plus (not the PEO). Sources: [Rippling: legal terms](https://app.rippling.com/legal), [Toast support: terms of service](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) and [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 7, 2026.
+- **Set in the customer's own papers:** Paychex HR PEO (the written notice set in the signature packet). TriNet's PEO contract, Paylocity's Subscription Services Agreement and Paycom's client agreement were not on a public page; Deel's payroll terms could not be read.
+- **No notice period named on the pages read:** Gusto, OnPay, Patriot Software, Wave Payroll, Square Payroll, SurePayroll, QuickBooks Payroll, Justworks Payroll and Buddy Punch.
+
+## Contract or month to month
+
+- **No long-term or annual contract, in the provider's own words:** ADP RUN (its pricing FAQ: no long-term contract, cancel at any time), Roll by ADP (no annual contract), Gusto (month-to-month, no contract), QuickBooks Payroll (no annual contract), Square Payroll (no commitment or long-term contract), Patriot Software (month-to-month, no contract) and SurePayroll (cancel anytime). Paychex's plan comparison page says "No long-term commitment" ([Paychex: compare payroll solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026).
+- **A term that renews:** Toast (one-year periods after the first term, for the POS contract), TriNet HR Platform and HR Plus (a first term of 12 months unless the order says otherwise) and Rippling (a subscription term on an Order Form whose amounts are not public).
+- **A minimum term tied to an offer:** Rippling's Startup Stack offer sets an 18-month minimum contract for 1 to 50 full-time staff and 24 months for larger companies; Deel's PEO offer needs a PEO Order Form of at least two years. Sources: [Rippling: Startup Stack terms](https://www.rippling.com/terms/startupstack) and [Deel: pricing](https://www.deel.com/pricing/), read December 7, 2026.
+
+Every current offer with its terms is on [Which payroll providers have an offer for new or switching customers?](/offers/)
+
+## What each provider's own pages said about notice and fees
+
+{{facts:leaving_notice_or_fees}}
+
+## Who should not switch now
+
+- An employer that has not found its own signed agreement or order form with the old provider. Several providers above say the notice period, the term or the fees are set there, not on a public page.
+- An employer whose old contract renews on a fixed date and has not checked whether the non-renewal notice window has already passed.
+- An employer that has given notice but has not agreed with the old provider, in writing, the last payroll it will run and who files the year's W-2s and fourth-quarter returns. What each provider says about that is on [Who files the W-2s if I switch payroll in December or January?](/who-files-w2s-if-i-switch-payroll/)
+- Anyone unsure what their own contract requires: ask your accountant or a lawyer first.
+
+## Quick answers
+
+### Do I have to give notice to cancel ADP payroll?
+
+ADP RUN's terms, read December 7, 2026, ask for at least 30 days' prior written notice and name no early termination or cancellation fee, while ADP's pricing FAQ says there is no long-term contract. Roll by ADP's FAQ also says 30 days' notice is required to cancel. Both pages are linked above.
+
+### Does Rippling have a minimum contract?
+
+Rippling's terms, read December 7, 2026, ask for at least 30 days' written notice of non-renewal before the subscription term ends; the amounts on a customer's Order Form are not public. Its Startup Stack offer terms set an 18-month minimum contract for 1 to 50 full-time staff and 24 months for larger companies.
+
+### Is Gusto an annual contract?
+
+No. Gusto's pricing page, read December 7, 2026, says plans are month-to-month with no contract and can be cancelled anytime. Its help article on cancelling, read December 2, 2026, names no notice period, but says a company that cancels after the fifth of the month, or after running payroll that month, is charged for the full month.
+
+## Sources
+
+- [Remote: terms of service](https://remote.com/policy/terms-of-service)
+- [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos)
+- [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)
+- [Rippling: legal terms](https://app.rippling.com/legal)
+- [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
+- [Every provider reading, with the page it came from (CSV)]({{site}}data/provider-facts.csv)

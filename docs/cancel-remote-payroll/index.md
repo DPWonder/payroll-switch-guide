@@ -25,7 +25,7 @@ Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll S
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Remote agreement.
+The notice and any fee that apply to a business are the ones in its own Remote agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Remote
 

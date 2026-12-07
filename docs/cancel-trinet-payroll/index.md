@@ -25,7 +25,7 @@ HR Platform and HR Plus (not the PEO): first term is 12 months unless the order 
 
 Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own TriNet agreement.
+The notice and any fee that apply to a business are the ones in its own TriNet agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel TriNet
 

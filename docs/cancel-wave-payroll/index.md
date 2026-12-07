@@ -23,7 +23,7 @@ Instead of cancelling, payroll can be paused on a limited-access subscription fo
 
 No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Wave Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own Wave Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Wave Payroll
 

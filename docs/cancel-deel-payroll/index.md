@@ -23,7 +23,7 @@ Not stated: no help-centre article was found on ending Deel Payroll - US alone w
 
 This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
-The notice and any fee that apply to a business are the ones in its own Deel agreement.
+The notice and any fee that apply to a business are the ones in its own Deel agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Deel
 

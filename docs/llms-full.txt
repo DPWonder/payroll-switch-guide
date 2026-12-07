@@ -62,12 +62,15 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 - [My employer switched payroll and I have two W-2s. Is that right?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/)
 - [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+- [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/)
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
+- [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/)
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
 - [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 - [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
+- [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
 - [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 - [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
@@ -757,7 +760,7 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own ADP agreement.
+The notice and any fee that apply to a business are the ones in its own ADP agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel ADP
 
@@ -882,7 +885,7 @@ Not stated: no help-centre article was found on ending Deel Payroll - US alone w
 
 This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
 
-The notice and any fee that apply to a business are the ones in its own Deel agreement.
+The notice and any fee that apply to a business are the ones in its own Deel agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Deel
 
@@ -1001,7 +1004,7 @@ No notice period or cancellation fee is stated; plans are month-to-month. Billin
 
 If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Gusto agreement.
+The notice and any fee that apply to a business are the ones in its own Gusto agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Gusto
 
@@ -1120,7 +1123,7 @@ Justworks Payroll: email support@payroll.justworks.com. The team asks for the re
 
 Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Justworks agreement.
+The notice and any fee that apply to a business are the ones in its own Justworks agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Justworks
 
@@ -1243,7 +1246,7 @@ Terms of Service (updated December 3, 2026): no notice period for the customer a
 
 Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own OnPay agreement.
+The notice and any fee that apply to a business are the ones in its own OnPay agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel OnPay
 
@@ -1368,7 +1371,7 @@ If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charge
 
 Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Patriot Software agreement.
+The notice and any fee that apply to a business are the ones in its own Patriot Software agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Patriot Software
 
@@ -1503,7 +1506,7 @@ Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer 
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Paychex agreement.
+The notice and any fee that apply to a business are the ones in its own Paychex agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paychex
 
@@ -1622,7 +1625,7 @@ General Terms (effective May 2025): sixty (60) days advance written notice, unle
 
 If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Paycor agreement.
+The notice and any fee that apply to a business are the ones in its own Paycor agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paycor
 
@@ -1735,7 +1738,7 @@ Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee:
 
 Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Paylocity agreement.
+The notice and any fee that apply to a business are the ones in its own Paylocity agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paylocity
 
@@ -1854,7 +1857,7 @@ Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to pre
 
 Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own QuickBooks Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own QuickBooks Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel QuickBooks Payroll
 
@@ -1978,7 +1981,7 @@ Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll S
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Remote agreement.
+The notice and any fee that apply to a business are the ones in its own Remote agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Remote
 
@@ -2101,7 +2104,7 @@ A customer can deactivate its Rippling account at any time with the tools in the
 
 At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Rippling agreement.
+The notice and any fee that apply to a business are the ones in its own Rippling agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Rippling
 
@@ -2214,7 +2217,7 @@ General Terms (last updated October 27, 2026): you can end the terms by deactiva
 
 Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Square Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own Square Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Square Payroll
 
@@ -2337,7 +2340,7 @@ Not stated: the public Terms of Use (effective June 5, 2026) cover use of the we
 
 Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own SurePayroll agreement.
+The notice and any fee that apply to a business are the ones in its own SurePayroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel SurePayroll
 
@@ -2445,7 +2448,7 @@ To cancel and stop renewal, contact Toast at least 30 days before the renewal da
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Toast Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own Toast Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Toast Payroll
 
@@ -2566,7 +2569,7 @@ HR Platform and HR Plus (not the PEO): first term is 12 months unless the order 
 
 Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own TriNet agreement.
+The notice and any fee that apply to a business are the ones in its own TriNet agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel TriNet
 
@@ -2693,7 +2696,7 @@ Instead of cancelling, payroll can be paused on a limited-access subscription fo
 
 No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Wave Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own Wave Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Wave Payroll
 
@@ -3842,6 +3845,85 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# How much does a PEO cost per employee per month?
+
+Source: https://payrollswitchguide.com/how-much-does-a-peo-cost/
+Checked: 2026-12-07
+
+On December 7, 2026, Justworks' pricing page listed its PEO at $79 per employee per month (PEO Basic) and $124 (PEO Plus), with no base fee, and Remote's pricing page listed its US PEO starting at $99 per employee per month ([Justworks: pricing](https://www.justworks.com/pricing), [Remote: pricing](https://remote.com/pricing), read December 7, 2026).
+
+The IRS describes professional employer organizations (PEOs) as taking on payroll administration and tax reporting duties for their business clients, "usually for a fee based on payroll costs", and gives no price ([IRS: Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization), read December 4, 2026). Of the PEOs this site reads, three publish a monthly price per employee on their own pages, one says it quotes only, and the rest were not read for a PEO price. This page lists what each provider's own page said, with the date read and a link. It does not work out a total for any business, and it is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+What a PEO is, and how it differs from a payroll provider, is on [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/) and [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+
+## Published PEO prices
+
+- **Justworks:** PEO Basic $79 per employee per month, no base fee; PEO Plus $124 per employee per month, no base fee (adds medical, dental and vision administration, HSA/FSA). Its FAQ says these prices "start at" those figures, and that part-time employees (29 or fewer expected hours a week) cost $79 each on both PEO plans. Source: [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026 (FAQ read December 5, 2026).
+- **Remote (US PEO):** starting at $99 per employee per month, billed in USD, with a U.S. bank account required. Source: [Remote: pricing](https://remote.com/pricing), read December 7, 2026.
+- **Deel:** PEO Starter $125 per employee per month, without PEO-sponsored health benefits; PEO Pro $139 per employee per month. Deel's bundles of its HR software with the PEO are listed from $110 to $147 per employee per month. Source: [Deel: pricing](https://www.deel.com/pricing/), read December 3, 2026.
+- **TriNet:** no list price. Its pricing page says it does not publish standard list pricing and charges a flat fee per employee per month set in a quote, never a percent of payroll. Source: [TriNet: PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **Paychex, ADP and Rippling:** this site has no reading of a published PEO price from any of them. Their payroll prices, where published, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## What the per-employee fee leaves out
+
+- **Remote:** its PEO FAQ says the $99 is the administration fee, and that healthcare premiums, workers' compensation and state unemployment costs are billed separately at cost. Source: [Remote: PEO](https://remote.com/global-hr/professional-employer-organization), read December 7, 2026.
+- **TriNet:** benefits premiums and payroll taxes are outside the per-employee fee; the price depends on size, industry, location and services, and TriNet requires a minimum number of worksite employees (the number is not stated on the pricing page). Source: [TriNet: PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **Justworks:** EPLI, statutory disability and commuter benefits are bundled into the admin fee. Add-ons are priced on top: dedicated HR consulting $30 per employee per month (PEO only), US-based contractors $8 per paid contractor per month, and health insurance reimbursements through CHOICE $25 per enrolled employee per month. Sources: [Justworks help: payments and fees](https://help.justworks.com/hc/en-us/articles/360004431292-Payments-and-Fees) and [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
+- **Deel:** PEO Starter does not include PEO-sponsored health benefits. Source: [Deel: pricing](https://www.deel.com/pricing/), read December 3, 2026.
+
+## Who counts as an employee on the bill
+
+Justworks' help article on pricing says the PEO admin fee is charged monthly for each active employee, each employee paid that month and each unpaid owner. Benefits-eligible part-timers (30 or more hours) are charged at the full-time rate, other part-timers and paid interns at the Basic rate, and contractors and vendors per one paid in the month. Its pricing page adds that PEO customers are billed on the fifth of each month for every employee with active status, including those on leave. Sources: [Justworks help: pricing](https://help.justworks.com/hc/en-us/articles/360004481791-Pricing) and [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+## Contracts, terms and December offers
+
+- **TriNet:** its PEO pricing FAQ says most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [TriNet: PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **Paychex HR PEO:** a transition fee applies unless the written notice in the signature packet is given, and leaving before a term ends brings an early termination fee per employee per remaining day. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+- **Justworks:** admin fees are billed monthly unless the first 12 months are paid up front. Source: [Justworks help: payments and fees](https://help.justworks.com/hc/en-us/articles/360004431292-Payments-and-Fees), read December 7, 2026.
+- **Deel:** its pricing page's conditions credit three months of PEO Platform Fees at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026; early termination means paying full list price for the whole Order Form, and Deel may withdraw the offer at any time. Source: [Deel: pricing](https://www.deel.com/pricing/), read December 7, 2026.
+
+## The IRS on PEO fees and on joining in January
+
+- The IRS describes professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs. Source: [IRS, irs.gov/tax-professionals/certified-professional-employer...](https://www.irs.gov/tax-professionals/certified-professional-employer-organization).
+- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- Not stated. No IRS page read says in plain terms whether wage bases restart on joining or leaving a non-certified PEO. Pub. 15 says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+What the readings say about wage bases when a business joins or leaves a PEO mid-year is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+
+## Who should not switch now
+
+- An employer that has a per-employee price but no written list of what is billed on top: benefits premiums, workers' compensation, state unemployment and add-ons are outside the fee at some of the PEOs above.
+- An employer leaving a PEO before its term ends that has not read the early termination and transition terms in its own agreement. What happens to taxes and W-2s on leaving is on [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
+- An employer joining mid-year that has not asked whether the PEO is certified (a CPEO) and how its wage bases carry over.
+- Anyone unsure what a PEO changes in their own filings: ask your accountant first.
+
+## Quick answers
+
+### How much does a PEO cost per employee?
+
+On the PEO pages read December 3 to 7, 2026: Justworks $79 (PEO Basic) or $124 (PEO Plus), Remote from $99, and Deel $125 (PEO Starter) or $139 (PEO Pro) per employee per month. TriNet quotes each business and publishes no list price. Benefits premiums and some taxes are billed on top at Remote and TriNet.
+
+### Is a PEO priced as a percent of payroll?
+
+The IRS describes PEOs as usually paid a fee based on payroll costs. The four PEO pricing pages read here (Justworks, Remote, Deel and TriNet) describe a fee per employee per month instead, and TriNet's says its fee is never a percent of payroll. What a given contract uses is in that contract.
+
+### Does the PEO fee include health insurance?
+
+Not the premiums, at the PEOs that say so: Remote bills healthcare premiums separately at cost, and TriNet says benefits premiums are outside its fee. Justworks PEO Plus adds medical, dental and vision administration, and Deel's PEO Starter does not include PEO-sponsored health benefits.
+
+## Sources
+
+- [Justworks: pricing](https://www.justworks.com/pricing)
+- [Remote: pricing](https://remote.com/pricing)
+- [Deel: pricing](https://www.deel.com/pricing/)
+- [TriNet: PEO pricing](https://www.trinet.com/peo/pricing)
+- [IRS: Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # How do I check my payroll taxes were paid when I switch providers?
 
 Source: https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/
@@ -4359,6 +4441,75 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# What do payroll providers charge to pay only 1099 contractors?
+
+Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
+Checked: 2026-12-07
+
+On December 7, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026).
+
+Several providers' pages tie contractor pay to a year-end form, Form 1099-NEC, which is why the question comes up most in December and January. The providers this site reads price contractors in three ways: a plan only for contractors, a per-contractor fee inside an ordinary payroll plan, or an add-on. This page lists what each provider's own page said, with the date read and a link. It does not work out a total for any business, and it is information, not tax, legal or payroll advice; whether a worker is a contractor or an employee is a question for your accountant.
+
+## Plans built for contractors
+
+- **Square Payroll, contractor-only payroll:** $6 a month per person paid, no base fee shown. Its product page says the contractor-only plan files Form 1099-NEC. Sources: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing) and [Square Payroll](https://squareup.com/us/en/payroll), read December 7, 2026.
+- **Remote, Contractor Management:** starting at $29 per contractor per month, charged only for contractors active that month, no base fee. Contractor Management Plus starts at $99 per contractor per month. Remote's pages are global, not US-only. Source: [Remote: pricing](https://remote.com/pricing), read December 7, 2026.
+- **ADP, contractor payment bundle:** a monthly base price plus a per-contractor fee, with fees also for year-end tax filings; no amounts shown. Source: [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+## Payroll plans that charge per contractor paid
+
+- **Roll by ADP:** its terms call the $59 a month a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll that month; its FAQ says Roll can be used by a company that has only contractors. Sources: [Roll by ADP: terms](https://www.rollbyadp.com/en/terms) and [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
+- **Wave Payroll:** $40 base fee + $6 per active employee + $6 per independent contractor paid, a month. Source: [Wave: payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+- **Patriot Software, Basic Payroll:** $17 a month base + $4 per worker paid, employees and contractors; the customer files its own payroll taxes, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+- **OnPay:** the per-worker fee is charged once a month for each employee or contractor included in at least one pay run, even at $0 pay; year-end W-2s and 1099s are included. Its one base plan is $49 a month + $6 per worker. Sources: [OnPay help: account and billing FAQ](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) and [OnPay: pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+- **Gusto:** US contractors are billed per person only in months they are paid. Its plan prices are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/) Source: [Gusto: pricing](https://gusto.com/product/pricing), read December 7, 2026.
+- **Justworks Payroll:** US-based contractors are an add-on at $8 a month per paid contractor, only in months paid. Source: [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+## Who files the 1099-NEC
+
+- **Square Payroll:** generates a Form W-2 or 1099-NEC for each employee or contractor paid in the past year. Source: [Square help: federal tax filings](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 7, 2026.
+- **Roll by ADP:** files W-2s and 1099-NEC. Source: [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
+- **Gusto:** after a switch Gusto issues all year-end forms, 1099-NECs included, covering both providers, provided complete year-to-date data is entered. Source: [Gusto help: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
+- **Patriot Software:** 1099 e-filing must be started by the customer. Its switching guide says to decide in writing which provider files the final quarter's returns and which issues the W-2s, W-3 and 1099s. Sources: [Patriot help: payroll tax filing service](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service) and [Patriot Software: switching payroll companies](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
+- **Wave Payroll:** its payroll page says it files with the IRS "excluding 1099 filings" and generates 1099-NEC forms, while its December checklist says it submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [Wave: payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+- **SurePayroll:** prepares, provides and files W-2 and 1099-NEC forms, billed once a year: $50 base fee plus $5 per form. Source: [SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+What each provider charges to print and mail 1099 copies is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## Who should not switch now
+
+- An employer that also pays W-2 employees, or will soon: Square's contractor-only plan leaves out automated federal and state tax payments and filings, which are full-service only.
+- An employer switching in December or January that has not agreed with both providers, in writing, which one files the 2026 Form 1099-NEC for each contractor.
+- An employer that cannot get each contractor's payments for the year from the old provider.
+- Anyone unsure whether a worker is a contractor or an employee: ask your accountant first.
+
+## Quick answers
+
+### Can I use payroll software just to pay contractors?
+
+Yes, at some providers. On December 7, 2026, Square Payroll listed a contractor-only plan at $6 a month per person paid, and Remote's Contractor Management started at $29 per contractor per month. Roll by ADP's FAQ says it can be used by a company that has only contractors, at its regular $59 base plus $7 per person paid.
+
+### Does Gusto file 1099s for contractors?
+
+Gusto's pricing page, read December 2, 2026, lists Form 1099 among the forms it files, and its switching article says that after a switch it issues all year-end forms, 1099-NECs included. US contractors are billed per person only in months they are paid. Both Gusto pages are linked on this page.
+
+### Who files the 1099-NEC if I switch payroll providers in January?
+
+It depends on what the two providers agree. Gusto says it issues the year-end forms covering both providers when complete year-to-date data is entered; Patriot Software's switching guide says to decide in writing which provider issues the W-2s, W-3 and 1099s, to avoid duplicate filings.
+
+## Sources
+
+- [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing)
+- [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs)
+- [Wave: payroll](https://www.waveapps.com/payroll)
+- [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/)
+- [Gusto help: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # What do payroll providers charge for one employee?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
@@ -4632,6 +4783,95 @@ Each morning. The date beside every fact is the day the page was read.
 - [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
 - [Gusto switching offer](https://gusto.com/go/limited-time-migration)
 - [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How much notice do I have to give to cancel my payroll provider, and is there a contract?
+
+Source: https://payrollswitchguide.com/payroll-provider-cancellation-notice/
+Checked: 2026-12-07
+
+On December 7, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026).
+
+A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
+
+What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page, listed on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/) For a January 1 start see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+## Notice periods named on the providers' own pages
+
+- **90 days before the service ends:** Remote, for Payroll Services. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+- **60 days:** Paycor's General Terms (effective May 2025) ask for sixty days' advance written notice unless the customer's agreement says otherwise. Source: [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+- **30 days:** ADP RUN's terms (at least 30 days' prior written notice); Roll by ADP's FAQ (30 days' notice to cancel); and Paychex's 2026 annual report, which says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. Sources: [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026; [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026; [Paychex: 2026 annual report (PDF)](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
+- **30 days before a term renews:** Rippling (notice of non-renewal before the subscription term ends), Toast (its order and Merchant Agreement renew for one-year periods after the first term; stated for the POS contract) and TriNet's HR Platform and HR Plus (not the PEO). Sources: [Rippling: legal terms](https://app.rippling.com/legal), [Toast support: terms of service](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) and [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 7, 2026.
+- **Set in the customer's own papers:** Paychex HR PEO (the written notice set in the signature packet). TriNet's PEO contract, Paylocity's Subscription Services Agreement and Paycom's client agreement were not on a public page; Deel's payroll terms could not be read.
+- **No notice period named on the pages read:** Gusto, OnPay, Patriot Software, Wave Payroll, Square Payroll, SurePayroll, QuickBooks Payroll, Justworks Payroll and Buddy Punch.
+
+## Contract or month to month
+
+- **No long-term or annual contract, in the provider's own words:** ADP RUN (its pricing FAQ: no long-term contract, cancel at any time), Roll by ADP (no annual contract), Gusto (month-to-month, no contract), QuickBooks Payroll (no annual contract), Square Payroll (no commitment or long-term contract), Patriot Software (month-to-month, no contract) and SurePayroll (cancel anytime). Paychex's plan comparison page says "No long-term commitment" ([Paychex: compare payroll solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026).
+- **A term that renews:** Toast (one-year periods after the first term, for the POS contract), TriNet HR Platform and HR Plus (a first term of 12 months unless the order says otherwise) and Rippling (a subscription term on an Order Form whose amounts are not public).
+- **A minimum term tied to an offer:** Rippling's Startup Stack offer sets an 18-month minimum contract for 1 to 50 full-time staff and 24 months for larger companies; Deel's PEO offer needs a PEO Order Form of at least two years. Sources: [Rippling: Startup Stack terms](https://www.rippling.com/terms/startupstack) and [Deel: pricing](https://www.deel.com/pricing/), read December 7, 2026.
+
+Every current offer with its terms is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What each provider's own pages said about notice and fees
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 5, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-leaving_notice_or_fees">Rippling's own page (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Month-to-month, no contract and no cancellation fee. Billing is in arrears: cancel mid-month and you pay only for the days the product was active, on an invoice dated the first of the following month. No notice period is stated. If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charges the existing base price for each additional month upfront; through year-end, the rest of the year's balance is billed upfront. If it is refunding tax collections, it shows the refund amount. Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 7, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-leaving_notice_or_fees">Buddy Punch's own page (referral link)</a>
+
+Providers whose pages did not state this when read: Deel.
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+## Who should not switch now
+
+- An employer that has not found its own signed agreement or order form with the old provider. Several providers above say the notice period, the term or the fees are set there, not on a public page.
+- An employer whose old contract renews on a fixed date and has not checked whether the non-renewal notice window has already passed.
+- An employer that has given notice but has not agreed with the old provider, in writing, the last payroll it will run and who files the year's W-2s and fourth-quarter returns. What each provider says about that is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- Anyone unsure what their own contract requires: ask your accountant or a lawyer first.
+
+## Quick answers
+
+### Do I have to give notice to cancel ADP payroll?
+
+ADP RUN's terms, read December 7, 2026, ask for at least 30 days' prior written notice and name no early termination or cancellation fee, while ADP's pricing FAQ says there is no long-term contract. Roll by ADP's FAQ also says 30 days' notice is required to cancel. Both pages are linked above.
+
+### Does Rippling have a minimum contract?
+
+Rippling's terms, read December 7, 2026, ask for at least 30 days' written notice of non-renewal before the subscription term ends; the amounts on a customer's Order Form are not public. Its Startup Stack offer terms set an 18-month minimum contract for 1 to 50 full-time staff and 24 months for larger companies.
+
+### Is Gusto an annual contract?
+
+No. Gusto's pricing page, read December 7, 2026, says plans are month-to-month with no contract and can be cancelled anytime. Its help article on cancelling, read December 2, 2026, names no notice period, but says a company that cancels after the fifth of the month, or after running payroll that month, is charged for the full month.
+
+## Sources
+
+- [Remote: terms of service](https://remote.com/policy/terms-of-service)
+- [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos)
+- [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)
+- [Rippling: legal terms](https://app.rippling.com/legal)
+- [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.
 
@@ -5315,7 +5555,7 @@ Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), sect
 
 ## What a PEO costs
 
-The IRS pages read say only that PEOs are usually paid a fee based on payroll costs; they give no price. What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+The IRS pages read say only that PEOs are usually paid a fee based on payroll costs; they give no price. The per-employee prices that Justworks, Remote and Deel publish for their PEOs are on [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/) What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Who should not switch now
 

@@ -23,7 +23,7 @@ Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer 
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Paychex agreement.
+The notice and any fee that apply to a business are the ones in its own Paychex agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paychex
 

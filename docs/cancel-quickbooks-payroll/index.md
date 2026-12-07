@@ -23,7 +23,7 @@ Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to pre
 
 Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own QuickBooks Payroll agreement.
+The notice and any fee that apply to a business are the ones in its own QuickBooks Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel QuickBooks Payroll
 

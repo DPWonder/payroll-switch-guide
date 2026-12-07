@@ -23,7 +23,7 @@ Terms of Service (updated December 3, 2026): no notice period for the customer a
 
 Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own OnPay agreement.
+The notice and any fee that apply to a business are the ones in its own OnPay agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel OnPay
 

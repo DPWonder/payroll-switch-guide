@@ -45,7 +45,7 @@ Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), sect
 
 ## What a PEO costs
 
-The IRS pages read say only that PEOs are usually paid a fee based on payroll costs; they give no price. What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+The IRS pages read say only that PEOs are usually paid a fee based on payroll costs; they give no price. The per-employee prices that Justworks, Remote and Deel publish for their PEOs are on [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/) What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Who should not switch now
 
