@@ -149,9 +149,9 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ## Quick answers
 
-### How long does it take to switch to Justworks?
+### How do I sign up for Justworks?
 
-Justworks's own page, read December 7, 2026, said: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours.
+Justworks's own page, read December 7, 2026, said: PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. PEO after sign-up: add bank account, set exemption status and pay frequency, invite employees, pick benefits, cancel old providers, then on start date send a YTD payroll report and join a payroll overview call before first payroll. Payroll-only: 3 phases: create account; enrol (company details, team, tax info, bank, workers' comp, review pricing, sign Customer Service Agreement); onboard (bank, signatory ID check and signed documents, tax contact, pay schedule, state tax info, payroll history reports).
 
 ### How do we move from Paycom to Justworks?
 

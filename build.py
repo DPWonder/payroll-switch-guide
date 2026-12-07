@@ -216,6 +216,8 @@ QUICK = [
 # (heading, leaving slug). Only where the joining provider's own pages name no such pair (no pair page earns indexing).
 SEARCHED_AS = {
     ("justworks", "data_needed"): ("How do we move from Paycom to Justworks?", "paycom", None),
+    # Search Console 12-07: "justworks signup" 4 impressions at position 6, no heading in those words
+    ("justworks", "time_stated"): ("How do I sign up for Justworks?", None, "steps"),
     # the slot's answer comes from another field when the searched words ask that field's question
     ("deel", "data_needed"): ("How do I import historical payroll data into Deel from a previous provider?", None, "history_migration"),
 }
