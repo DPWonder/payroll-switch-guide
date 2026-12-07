@@ -123,9 +123,9 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 Deel's own page, read December 6, 2026, said: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days.
 
-### What does Deel need from my old payroll provider?
+### How do I import historical payroll data into Deel from a previous provider?
 
-Deel's own page, read December 6, 2026, said: Help centre US setup names: entity details (legal name, address), state tax registration details for each state, employee data (CSV bulk upload or manual entry), and a CSV of payroll data from the previous provider. No fuller document list is given for US payroll. Parallel Payroll article (written for Global Payroll implementation; not said to apply to US self-serve) asks for a gross-to-net (G2N) report and payslips from the current payroll system.
+Deel's own page, read December 6, 2026, said: US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation Manager from a CSV of the previous provider's payroll data; the client confirms the tax amount due. Year-to-date is not named in that step. Cost of this step: not stated. Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost.
 
 ### Can I switch to Deel in the middle of the year?
 

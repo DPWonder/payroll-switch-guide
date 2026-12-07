@@ -175,6 +175,33 @@ QUICK = [
 ]
 
 
+# A question strangers typed into Google (Search Console), used word for word as a quick-answer heading on the page
+# that ranks for it, with what the provider being left says about leaving. (joining slug, QUICK field) ->
+# (heading, leaving slug). Only where the joining provider's own pages name no such pair (no pair page earns indexing).
+SEARCHED_AS = {
+    ("justworks", "data_needed"): ("How do we move from Paycom to Justworks?", "paycom", None),
+    # the slot's answer comes from another field when the searched words ask that field's question
+    ("deel", "data_needed"): ("How do I import historical payroll data into Deel from a previous provider?", None, "history_migration"),
+}
+
+
+def leaving_said(slug):
+    """What a provider's own pages said about cancelling, from its leaving rows, dated; 'did not state' when none."""
+    p = next((x for x in PROVIDERS if x["slug"] == slug), None)
+    if not p:
+        raise SystemExit(f"SEARCHED_AS: no provider {slug}")
+    n = p["name"]
+    stated = rows(slug, "leaving_how_to_cancel", True) + rows(slug, "leaving_notice_or_fees", True)
+    every = rows(slug, "leaving_how_to_cancel") + rows(slug, "leaving_notice_or_fees")
+    if not every:
+        raise SystemExit(f"SEARCHED_AS: {slug} has no leaving rows")
+    d = long(max(r["date_read"] for r in every))
+    if stated:
+        return f"On leaving, {n}'s own page, read {d}, said: " + " ".join(sentence(r["value"]) for r in stated[:2])
+    return (f"{n}'s own pages, read {d}, did not state how to cancel or what notice it asks; ask {n} directly "
+            f"([{n} on this site](/switch-to-{slug}/)).")
+
+
 def official(key, i=0):
     r = OFFICIAL.get(key, [])
     return r[i] if len(r) > i else None
@@ -453,13 +480,20 @@ def provider_page(p):
         if (f, q) not in picked:
             picked.append((f, q))
     for f, q in picked:
-        b.append(f"### {q.format(n=n)}")
+        heard = SEARCHED_AS.get((slug, f))
+        if heard and heard[2]:
+            if not rows(slug, heard[2], True):
+                raise SystemExit(f"SEARCHED_AS: {slug} states nothing for {heard[2]}")
+            f = heard[2]
+        b.append(f"### {heard[0] if heard else q.format(n=n)}")
         if f == "plan" and rows(slug, f, True):
             a = f"On {day}, {n}'s pricing page showed: " + " ".join(sentence(r["value"]) for r in rows(slug, f, True))
         elif rows(slug, f, True):
             a = f"{n}'s own page, read {day}, said: {one_line(p, f)}"
         else:
             a = f"{n}'s pages read on {day} did not state this. Ask {n} directly, and ask your accountant about your own case."
+        if heard and heard[1]:
+            a += " " + leaving_said(heard[1])
         b.append(a)
     # sources
     b.append("## Sources")
