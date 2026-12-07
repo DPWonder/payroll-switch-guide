@@ -1074,7 +1074,7 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/) Every federal year-end date for 2026 wages, by date, is on [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
 
 ## Before you cancel
 
@@ -2614,7 +2614,7 @@ HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for 
 
 This page states what TriNet's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own TriNet agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so.
+TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so. What IRS pages and four PEOs' own pages, TriNet's among them, say about moving from one PEO to another is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 
 What TriNet's pages say about switching to it, with its prices, is on [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). What TriNet's own pages show about its price, read every day, is on [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
 
@@ -2903,6 +2903,8 @@ Moving between two payroll service providers or reporting agents keeps the emplo
 - Wage bases. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 - Seeing the deposits. A payroll service provider deposits under the employer's own EIN. The CPEO reading above says customers cannot see the CPEO's deposits in EFTPS. More is on [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - The authorization. A reporting agent is named on Form 8655. What a new form does to the old agent's authority is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+What IRS pages and four PEOs' own pages say about moving from one PEO to another is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 
 ## What providers' own pages said about which kind they are
 
@@ -3265,7 +3267,7 @@ The CPEO regulation uses the words predecessor and successor. On the IRS pages r
 
 - If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
-So when a PEO pays wages under its own number for part of a year, the year can end with two Forms W-2 for one employee, one from each payer. Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+So when a PEO pays wages under its own number for part of a year, the year can end with two Forms W-2 for one employee, one from each payer. Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/) A move straight from one PEO to another, in the words of IRS pages and four PEOs' own pages, is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 
 ## What two PEO providers' own pages said
 
@@ -4116,7 +4118,7 @@ None of the official pages read treats doing payroll yourself as a separate set 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
-The rates and wage bases for each year are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/) What happens on payday is on [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/)
+The rates and wage bases for each year are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/) What happens on payday is on [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/) Which federal taxes the employer pays itself, and which it withholds from pay, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## Step 4: deposit the taxes
 
@@ -5004,7 +5006,7 @@ On December 7, 2026, Remote's terms asked for 90 days' prior written notice to e
 
 A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
 
-What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page, listed on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/) For a January 1 start see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page, listed on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/) For a January 1 start see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) Gusto's and QuickBooks Payroll's cancel steps, in the order their own help articles give them, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/) and [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ## Notice periods named on the providers' own pages
 
@@ -5254,8 +5256,8 @@ The fee for year-end forms is easy to miss because it is rarely on the plan card
 
 This is the case that matters when switching in the last weeks of the year.
 
-- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If the reason is switching to a new payroll provider, Gusto's article says no fees apply. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If the reason is switching to a new payroll provider, Gusto's article says no fees apply. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. Intuit's cancel steps, in order, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 - **Buddy Punch:** $300 for "tax returns filed for employers no longer using the service", charged if payroll ends before year-end and Buddy Punch must still file year-end taxes. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
 - **Patriot Software:** if Patriot keeps handling taxes after you cancel Full Service Payroll, it charges the existing base price for each further month upfront, and through year-end the rest of the year is billed upfront. Source: [Patriot help: cancel an account](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
 - **Paychex (HR PEO only):** if the client is not active through December 31, Paychex may charge a W-2 fee for each W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
@@ -5535,6 +5537,8 @@ The readings behind the table:
 Medicare tax has no wage base, and a further tax starts at a fixed amount of pay:
 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+Which federal taxes the employer pays itself and which it withholds from pay, with the 2026 rates, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## When an employee passes the base during the year
 
@@ -5944,6 +5948,8 @@ The readings behind the table:
 - For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+
+FUTA next to the employer's share of social security and Medicare tax, in one table, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## Which employers owe FUTA tax
 
@@ -6419,6 +6425,8 @@ The readings behind the table:
 
 The IRS due-dates page gives January 31 as the yearly date and moves a date that falls on a Saturday, Sunday or legal holiday to the next business day; the 2026 instructions print February 1, 2027.
 
+The other federal year-end dates for 2026 wages, for Forms 941, 940 and 944, are in one table on [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
+
 ## Who has to file a Form W-2
 
 - For 2026, file Form W-2 for each employee from whom any income, social security or Medicare tax was withheld, or who was paid $2,000 or more in wages even with no withholding. Anyone who must file Form W-2 must also file Form W-3. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -6543,7 +6551,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 
 ## The dates that do not move
 
-These come from the IRS, not from any provider, and they apply whoever runs your payroll.
+These come from the IRS, not from any provider, and they apply whoever runs your payroll. Each one, by date, with the other federal year-end checks for 2026 wages, is on [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
 
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).

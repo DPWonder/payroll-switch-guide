@@ -162,8 +162,8 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 27 KB.
 - [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 3 pages, 62 KB.
 - [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 12 pages, 198 KB.
-- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 174 KB.
-- [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 11 pages, 195 KB.
+- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 175 KB.
+- [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 11 pages, 196 KB.
 - [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 8 pages, 172 KB.
 - [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 2 pages, 56 KB.
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 12 pages, 152 KB.

@@ -23,6 +23,8 @@ The readings behind the table:
 - The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 
+FUTA next to the employer's share of social security and Medicare tax, in one table, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+
 ## Which employers owe FUTA tax
 
 - General test for 2026: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2025 or 2026, or had one or more employees for at least some part of a day in 20 or more different weeks of 2025 or of 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).

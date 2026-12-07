@@ -174,8 +174,8 @@ The fee for year-end forms is easy to miss because it is rarely on the plan card
 
 This is the case that matters when switching in the last weeks of the year.
 
-- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If the reason is switching to a new payroll provider, Gusto's article says no fees apply. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If the reason is switching to a new payroll provider, Gusto's article says no fees apply. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. Intuit's cancel steps, in order, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 - **Buddy Punch:** $300 for "tax returns filed for employers no longer using the service", charged if payroll ends before year-end and Buddy Punch must still file year-end taxes. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
 - **Patriot Software:** if Patriot keeps handling taxes after you cancel Full Service Payroll, it charges the existing base price for each further month upfront, and through year-end the rest of the year is billed upfront. Source: [Patriot help: cancel an account](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
 - **Paychex (HR PEO only):** if the client is not active through December 31, Paychex may charge a W-2 fee for each W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
@@ -721,7 +721,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 
 ## The dates that do not move
 
-These come from the IRS, not from any provider, and they apply whoever runs your payroll.
+These come from the IRS, not from any provider, and they apply whoever runs your payroll. Each one, by date, with the other federal year-end checks for 2026 wages, is on [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
 
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).

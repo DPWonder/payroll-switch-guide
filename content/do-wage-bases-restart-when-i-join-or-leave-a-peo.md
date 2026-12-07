@@ -51,7 +51,7 @@ The CPEO regulation uses the words predecessor and successor. On the IRS pages r
 
 - {{official:one_941_per_quarter,1}}
 
-So when a PEO pays wages under its own number for part of a year, the year can end with two Forms W-2 for one employee, one from each payer. Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+So when a PEO pays wages under its own number for part of a year, the year can end with two Forms W-2 for one employee, one from each payer. Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](/difference-between-a-payroll-provider-a-peo-and-a-cpeo/) A move straight from one PEO to another, in the words of IRS pages and four PEOs' own pages, is on [How do I switch PEO providers?](/how-to-switch-peo-providers/)
 
 ## What two PEO providers' own pages said
 

@@ -33,7 +33,7 @@ None of the official pages read treats doing payroll yourself as a separate set 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
-The rates and wage bases for each year are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/) What happens on payday is on [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/)
+The rates and wage bases for each year are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/) What happens on payday is on [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/) Which federal taxes the employer pays itself, and which it withholds from pay, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## Step 4: deposit the taxes
 

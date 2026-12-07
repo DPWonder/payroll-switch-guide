@@ -68,7 +68,7 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - {{official:form_8655_change_agent,0}}
 - {{official:records_keep,0}}
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/) Every federal year-end date for 2026 wages, by date, is on [What is on a payroll year-end checklist for 2026?](/payroll-year-end-checklist/)
 
 ## Before you cancel
 

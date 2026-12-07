@@ -58,7 +58,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 
 ## The dates that do not move
 
-These come from the IRS, not from any provider, and they apply whoever runs your payroll.
+These come from the IRS, not from any provider, and they apply whoever runs your payroll. Each one, by date, with the other federal year-end checks for 2026 wages, is on [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
 
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).

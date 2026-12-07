@@ -32,6 +32,8 @@ Medicare tax has no wage base, and a further tax starts at a fixed amount of pay
 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
+Which federal taxes the employer pays itself and which it withholds from pay, with the 2026 rates, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+
 ## When an employee passes the base during the year
 
 - Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).

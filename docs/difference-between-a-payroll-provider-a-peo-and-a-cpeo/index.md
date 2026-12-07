@@ -48,6 +48,8 @@ Moving between two payroll service providers or reporting agents keeps the emplo
 - Seeing the deposits. A payroll service provider deposits under the employer's own EIN. The CPEO reading above says customers cannot see the CPEO's deposits in EFTPS. More is on [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - The authorization. A reporting agent is named on Form 8655. What a new form does to the old agent's authority is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
+What IRS pages and four PEOs' own pages say about moving from one PEO to another is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+
 ## What providers' own pages said about which kind they are
 
 On December 2, 2026:

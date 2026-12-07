@@ -10,7 +10,7 @@ On {{pday:trinet,leaving_who_files_after}}, TriNet's own pages said this about w
 
 This page states what TriNet's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own TriNet agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so.
+TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so. What IRS pages and four PEOs' own pages, TriNet's among them, say about moving from one PEO to another is on [How do I switch PEO providers?](/how-to-switch-peo-providers/)
 
 What TriNet's pages say about switching to it, with its prices, is on [How do I switch to TriNet, and what does it need from my old provider?](/switch-to-trinet/). What TriNet's own pages show about its price, read every day, is on [How much does TriNet cost per month?](/trinet-payroll-cost/).
 

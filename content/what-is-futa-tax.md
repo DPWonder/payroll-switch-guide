@@ -26,6 +26,8 @@ The readings behind the table:
 - {{official:futa_tax,0}}
 - {{official:employer_tax_rates,3}}
 
+FUTA next to the employer's share of social security and Medicare tax, in one table, is on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
+
 ## Which employers owe FUTA tax
 
 - {{official:futa_tax,1}}

@@ -21,7 +21,7 @@ So for most providers there is no published sign-up deadline. What their pages g
 
 ## The dates that do not move
 
-These come from the IRS, not from any provider, and they apply whoever runs your payroll.
+These come from the IRS, not from any provider, and they apply whoever runs your payroll. Each one, by date, with the other federal year-end checks for 2026 wages, is on [What is on a payroll year-end checklist for 2026?](/payroll-year-end-checklist/)
 
 - {{official:w2_due_date_2026,0}}
 - {{official:w2_due_date_2026,1}}

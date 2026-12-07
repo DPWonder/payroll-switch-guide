@@ -30,6 +30,8 @@ The readings behind the table:
 
 The IRS due-dates page gives January 31 as the yearly date and moves a date that falls on a Saturday, Sunday or legal holiday to the next business day; the 2026 instructions print February 1, 2027.
 
+The other federal year-end dates for 2026 wages, for Forms 941, 940 and 944, are in one table on [What is on a payroll year-end checklist for 2026?](/payroll-year-end-checklist/)
+
 ## Who has to file a Form W-2
 
 - {{official:w2_who_must_file,0}}

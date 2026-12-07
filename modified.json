@@ -28,8 +28,8 @@
   "modified": "2026-12-07T14:13:26-08:00"
  },
  "cancel-gusto-payroll": {
-  "hash": "ddccc65e7aac665fcc3a4d3c4cb6489d",
-  "modified": "2026-12-07T14:58:35-08:00"
+  "hash": "0e7e66e67478fabe78607ba740a8e3d3",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "cancel-justworks-payroll": {
   "hash": "1530f59ee42943cfb43cbaa525d6fec2",
@@ -80,8 +80,8 @@
   "modified": "2026-12-07T14:13:26-08:00"
  },
  "cancel-trinet-payroll": {
-  "hash": "bf8aef4822ea4229d5fa7b8c24755cfd",
-  "modified": "2026-12-07T14:13:26-08:00"
+  "hash": "fb38732b4249aeff5a43837d5313baa5",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "cancel-wave-payroll": {
   "hash": "ed7f13b0ec689e1efd7ba35c43b6538d",
@@ -92,8 +92,8 @@
   "modified": "2026-12-07T07:56:19-08:00"
  },
  "difference-between-a-payroll-provider-a-peo-and-a-cpeo": {
-  "hash": "09bf36997ffbb74d29375fc790417796",
-  "modified": "2026-12-02T20:10:21-08:00"
+  "hash": "2f673b0f6f78f6ee1726aedab713c944",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "disclosure": {
   "hash": "7a8f3aa2596c2a38629cf9d7a1b4ef01",
@@ -112,8 +112,8 @@
   "modified": "2026-12-07T11:52:52-08:00"
  },
  "do-wage-bases-restart-when-i-join-or-leave-a-peo": {
-  "hash": "5ae9c29598f94d79875d7a050ef88cdb",
-  "modified": "2026-12-02T20:10:21-08:00"
+  "hash": "53547308b9d45913dda86eb7de170e4e",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "employer-switched-payroll-two-w2s": {
   "hash": "2d18e765f0adc79dcb2ca4d332750d5a",
@@ -152,8 +152,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "how-to-do-payroll-yourself": {
-  "hash": "dafeb6580042521cbc3ee263b4f953b6",
-  "modified": "2026-12-04T15:30:44-08:00"
+  "hash": "2bf06fbe2e33a0b32b2e7c420f0393e6",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "how-to-give-a-new-payroll-provider-access-to-state-tax-accounts": {
   "hash": "4f923385db0f865ed1d9ba1c8e884e09",
@@ -228,8 +228,8 @@
   "modified": "2026-12-07T14:46:17-08:00"
  },
  "payroll-provider-cancellation-notice": {
-  "hash": "f6d8009b84ffeda4179e9acb0c7422d9",
-  "modified": "2026-12-07T14:13:08-08:00"
+  "hash": "ac59c3b0b96fdb6e305939881b1eaab3",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "payroll-provider-switching-checklist": {
   "hash": "cc7bd2bdde720191f82eecb9afaa80b9",
@@ -240,8 +240,8 @@
   "modified": "2026-12-07T13:29:00-08:00"
  },
  "payroll-w2-1099-fees": {
-  "hash": "32c1cdd6e3da2cbd27edd62f7ae84227",
-  "modified": "2026-12-07T11:52:40-08:00"
+  "hash": "754c979831cf9dd5f14c10adc4cd657e",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "payroll-year-end-checklist": {
   "hash": "5d3227060f09209969df0e7b46f123aa",
@@ -304,8 +304,8 @@
   "modified": "2026-12-06T08:03:24-08:00"
  },
  "social-security-wage-base-2027": {
-  "hash": "c4be2f66bcf29563f19d54a75186c838",
-  "modified": "2026-12-04T16:28:54-08:00"
+  "hash": "e4896db9e2ce121a0b4e5c92efb69b7a",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "square-payroll-cost": {
   "hash": "377629d1f6112da626ee54058db01b26",
@@ -564,8 +564,8 @@
   "modified": "2026-12-07T14:48:17-08:00"
  },
  "what-is-futa-tax": {
-  "hash": "ee86de2e7b9a6c74ab48ad2920942b3f",
-  "modified": "2026-12-04T16:28:54-08:00"
+  "hash": "edf5abb9b43a63e18ce2f00a992e2e1f",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "what-is-payroll-software": {
   "hash": "715331b2aa51bdc4136c7b28b59fe477",
@@ -584,12 +584,12 @@
   "modified": "2026-12-04T15:30:44-08:00"
  },
  "when-are-w2s-due": {
-  "hash": "af5862395d40ab769b31ecb97b6ad08a",
-  "modified": "2026-12-07T15:03:06-08:00"
+  "hash": "1cc23fe97ef264275ed4ca77d2e4c24d",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "68fc25f3437ec4e9479112b97f9f783a",
-  "modified": "2026-12-07T15:03:06-08:00"
+  "hash": "307a1090b51b15aaca9830f3fdab9f7c",
+  "modified": "2026-12-07T15:12:02-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
   "hash": "54dc5f0b10fa7144ff173ca96941626e",
