@@ -1,12 +1,13 @@
 ---
 title: When do I have to switch payroll to start on January 1?
+seo_title: Is there a deadline to switch payroll for January 1?
 slug: when-to-switch-payroll-to-start-january-1
 type: question
 dated: reading
 checked: 2026-12-02
-description: Gusto's offer page names December 11, 2026 for free migration help; most providers state a setup time, not a cutoff. Each provider's page, dated.
+description: On {{n:day}}, {{n:cutoff}} of {{n:n}} payroll providers stated a date for a January 1 start; the rest gave a setup time to count back from the first January payday.
 ---
-On {{n:day}}, {{n:cutoff}} of the {{n:n}} payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the {{pday:gusto,jan1_cutoff}} reading, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, {{n:cutoff}} of the {{n:n}} payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. Each provider's own wording is listed below with its source and the day it was read ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 

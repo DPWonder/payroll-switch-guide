@@ -75,11 +75,13 @@ for p in build.PROVIDERS:
                 problems.append(f"providers.json {p['slug']}: figure {num!r} in its lead is not in its readings")
         if p.get("lead_url") and p["lead_url"] not in mine:
             problems.append(f"providers.json {p['slug']}: lead_url is not a page in its readings")
-    if p.get("description"):
+    for key in ("description", "seo_title"):
+        if not p.get(key):
+            continue
         mine = " ".join(r["value"] + " " + r["url"] + " " + build.long(r["date_read"]) for rs in build.FACTS[p["slug"]].values() for r in rs).replace("–", "-")
-        for num in re.findall(r"\$?\d[\d,.-]*\d|\d", p["description"].replace("–", "-")):
+        for num in re.findall(r"\$?\d[\d,.-]*\d|\d", p[key].replace("–", "-")):
             if num.rstrip(".,") not in mine:
-                problems.append(f"providers.json {p['slug']}: figure {num!r} in its description is not in its readings")
+                problems.append(f"providers.json {p['slug']}: figure {num!r} in its {key} is not in its readings")
 
 approved = {v["url"] for v in build.LINKS.values() if v.get("approved")}
 # Outside audit, 2026-12-05: three live pages still said "every link is a plain link" a day after the first referral link

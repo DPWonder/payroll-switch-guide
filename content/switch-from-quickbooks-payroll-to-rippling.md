@@ -4,7 +4,8 @@ slug: switch-from-quickbooks-payroll-to-rippling
 type: question
 dated: reading
 checked: 2026-12-02
-description: Moving from QuickBooks Payroll to Rippling: what Rippling's own pages say about importing payroll history, and what QuickBooks says about cancelling, dated.
+description: Leaving QuickBooks Payroll: no notice period stated, and $150.00 if Intuit prepares year-end filings. Joining Rippling: live in as fast as two weeks.
+keep_description: true
 ---
 On {{pday:rippling,history_migration}}, Rippling's own pages said this about moving payroll history over from another provider such as QuickBooks Payroll ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:rippling,history_migration}}
 

@@ -1,18 +1,19 @@
 ---
 title: When are W-2s due for 2026 wages?
+seo_title: When will I get my W-2 for 2026? By February 1, 2027
 slug: when-are-w2s-due
 type: question
 group: basics
 checked: 2026-12-04
-description: The dates 2026 Forms W-2 are due to the Social Security Administration and to employees, the extension rules and the e-file rule, as IRS pages state them.
+description: The IRS says employers must furnish 2026 W-2s by February 1, 2027; a form mailed by then counts, so it may arrive a few days later. Read December 4, 2026.
 ---
 On {{oday:w2_due_date_2026,0}}, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
-There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on December 4, 2026. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on {{oday:w2_due_date_2026,0}}. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## When do we get our W-2 for 2026?
 
-By February 1, 2027. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, say employers must generally furnish employees' copies of the 2026 Form W-2 by that date, and that a properly addressed form mailed on or before it meets the requirement, so a mailed copy can arrive a few days after February 1. An employee who left during 2026 gets the form by the same date, or within 30 days of asking for it, as set out below. The form comes from the employer, or from the payroll provider the employer uses; when the employer changed providers during the year, see "When the payroll provider changed during the year" below.
+By February 1, 2027. The IRS General Instructions for Forms W-2 and W-3 (2026), read on {{oday:w2_due_date_2026,0}}, say employers must generally furnish employees' copies of the 2026 Form W-2 by that date, and that a properly addressed form mailed on or before it meets the requirement, so a mailed copy can arrive a few days after February 1. An employee who left during 2026 gets the form by the same date, or within 30 days of asking for it, as set out below. The form comes from the employer, or from the payroll provider the employer uses; when the employer changed providers during the year, see "When the payroll provider changed during the year" below.
 
 ## The two W-2 deadlines for 2026 wages
 
@@ -71,15 +72,15 @@ The IRS pages read give no later W-2 date for an employer that is changing payro
 
 ### What is the W-2 deadline in 2027?
 
-February 1, 2027, for wages paid in 2026. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, give that date for filing with the Social Security Administration, on paper or electronically, and for furnishing Copies B, C and 2 to employees.
+February 1, 2027, for wages paid in 2026. The IRS General Instructions for Forms W-2 and W-3 (2026), read on {{oday:w2_due_date_2026,0}}, give that date for filing with the Social Security Administration, on paper or electronically, and for furnishing Copies B, C and 2 to employees.
 
 ### Can an employer get an extension to file W-2s?
 
-Not automatically. The 2026 instructions, read on December 4, 2026, allow one 30-day extension to file with the Social Security Administration, requested on Form 8809 and only for extraordinary circumstances. More time to give employees their copies is requested on Form 15397 and is generally no more than 15 days.
+Not automatically. The 2026 instructions, read on {{oday:w2_due_date_2026,0}}, allow one 30-day extension to file with the Social Security Administration, requested on Form 8809 and only for extraordinary circumstances. More time to give employees their copies is requested on Form 15397 and is generally no more than 15 days.
 
 ### When does a former employee get a W-2?
 
-By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 4, 2026, say an employer may give the form any time after employment ends, and that when the employee asks for it the employer gives it within 30 days of the request or of the final wage payment, whichever is later.
+By February 1, 2027 for 2026 wages. The 2026 instructions, read on {{oday:w2_due_date_2026,0}}, say an employer may give the form any time after employment ends, and that when the employee asks for it the employer gives it within 30 days of the request or of the final wage payment, whichever is later.
 
 ## Sources
 

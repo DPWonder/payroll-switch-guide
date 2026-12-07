@@ -9,7 +9,7 @@ What changes mid-year is the paperwork: the new provider needs the pay history f
 
 ## What changes with the switch date, in the providers' words
 
-What providers' own pages said, read on December 7, 2026 (Gusto's on December 6), about starting with a new provider on each kind of date.
+What providers' own pages said, read on December 7, 2026 (Gusto's on December 6, 2026), about starting with a new provider on each kind of date.
 
 | Switch date | What the providers' pages say | Whose page |
 |---|---|---|

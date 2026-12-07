@@ -6,7 +6,9 @@ dated: reading
 checked: 2026-12-05
 description: Every change this site saw this week in the plan prices and offers that {{n:n}} US payroll providers publish, plus the offers that have an end date coming up.
 ---
-On {{n:day}}, QuickBooks Payroll's sale banner read "SALE EXTENDED" with "Ends 12/07", and SurePayroll's pricing page showed its No Tax Filing plan next to Full Service ([QuickBooks pricing page]({{purl:quickbooks-payroll,current_offer}}), [SurePayroll pricing page]({{purl:surepayroll,plan}})).
+On {{n:day}}, this site read the pricing and offer pages of {{n:n}} US payroll providers and logged each change it saw, newest first, with the day it was read ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)). The newest change in the log:
+
+{{changes:1}}
 
 This site reads the public pricing and offer pages of {{n:n}} US payroll providers and writes down each change it sees, with the date it was read. A change here means the provider's page said something different from the reading before; it does not mean the price you are quoted will match. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

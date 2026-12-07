@@ -636,7 +636,7 @@ What changes mid-year is the paperwork: the new provider needs the pay history f
 
 ## What changes with the switch date, in the providers' words
 
-What providers' own pages said, read on December 7, 2026 (Gusto's on December 6), about starting with a new provider on each kind of date.
+What providers' own pages said, read on December 7, 2026 (Gusto's on December 6, 2026), about starting with a new provider on each kind of date.
 
 | Switch date | What the providers' pages say | Whose page |
 |---|---|---|
@@ -4850,7 +4850,9 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-price-changes-this-week/
 Checked: 2026-12-07
 
-On December 7, 2026, QuickBooks Payroll's sale banner read "SALE EXTENDED" with "Ends 12/07", and SurePayroll's pricing page showed its No Tax Filing plan next to Full Service ([QuickBooks pricing page](https://quickbooks.intuit.com/payroll/pricing/), [SurePayroll pricing page](https://www.surepayroll.com/pricing)).
+On December 7, 2026, this site read the pricing and offer pages of 19 US payroll providers and logged each change it saw, newest first, with the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The newest change in the log:
+
+- December 5, 2026: Deel: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
 
 This site reads the public pricing and offer pages of 19 US payroll providers and writes down each change it sees, with the date it was read. A change here means the provider's page said something different from the reading before; it does not mean the price you are quoted will match. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -6466,7 +6468,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-07
 
-On December 7, 2026, 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the December 7, 2026 reading, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. Each provider's own wording is listed below with its source and the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 

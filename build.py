@@ -134,10 +134,18 @@ def ended(r):
     return e is not None and e < TODAY
 
 
+OFFER_URLS = {s: ({r["url"] for f in OFFER_FIELDS for r in d.get(f, [])},
+                  {offer_end(r["value"], r.get("date_read")) for f in OFFER_FIELDS for r in d.get(f, [])} - {None})
+              for s, d in FACTS.items()}
+
+
 def rows(slug, field, stated_only=False):
     out = FACTS.get(slug, {}).get(field, [])
     if field in OFFER_FIELDS:   # an offer past the end date its own row states is no longer shown as current
         out = [r for r in out if not ended(r)]
+    else:   # a row read from an offer's own page that repeats that offer's end date ends with the offer
+        urls, ends = OFFER_URLS.get(slug, (set(), set()))
+        out = [r for r in out if not (r["url"] in urls and ended(r) and offer_end(r["value"], r.get("date_read")) in ends)]
     return [r for r in out if not silent(r["value"])] if stated_only else out
 
 
@@ -563,6 +571,8 @@ TITLE_KEEP = ("jan1_cutoff", "data_needed", "time_stated", "steps")     # which 
 def provider_seo_title(p):
     """'How do I switch to Gusto? Records, timing, Jan. 1 start': the question, then only the topics this provider's own
     pages state, so two providers' titles differ by more than the name wherever their readings differ."""
+    if p.get("seo_title"):      # titles helper 12-07: the owner's own, in providers.json, in the searcher's words;
+        return p["seo_title"]   # check.py holds its figures to the readings, as it does the lead and description
     head = f"How do I switch to {p['name']}?"
 
     def tail(fields):
@@ -1360,7 +1370,8 @@ def all_pages():
                     break
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
-        pg["description"] = own_description(pg) or pg["description"]
+        if not pg.get("keep_description"):    # titles helper 12-07: a page may keep its hand-written description
+            pg["description"] = own_description(pg) or pg["description"]
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
             pg["seo_title"] = expand(pg["seo_title"], by_type)
     # T, press helper 2026-12-07: a switch-to-<x> page whose provider has no approved link had one button, to <x>'s own
