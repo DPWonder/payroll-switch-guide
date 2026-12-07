@@ -44,7 +44,7 @@ A payroll service provider files under your own employer identification number, 
 
 ### Can I switch payroll providers in the middle of a quarter?
 
-None of the provider pages read on {{n:day}} said it is not allowed, and {{n:mid}} of {{n:n}} described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it.
+None of the provider pages read on {{n:day}} said it is not allowed, and {{n:mid}} of {{n:n}} described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it. For a start in January, February or March 2027, what each provider's pages say is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](/switch-payroll-providers-in-first-quarter/)
 
 ### Do my employees' tax wage bases restart if I switch mid-year?
 

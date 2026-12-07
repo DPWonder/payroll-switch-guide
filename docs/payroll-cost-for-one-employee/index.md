@@ -27,6 +27,8 @@ Each priced provider's first published plan line, in alphabetical order (a list,
 - **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
 
+An owner paying only themselves through an S corporation is a narrower case; the owner-only plans Gusto and ADP publish are on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
+
 ## Every published plan
 
 - **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Simple: $49/month base + $7/month per person (basic payroll in one state) Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE') Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay) Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 7, 2026.

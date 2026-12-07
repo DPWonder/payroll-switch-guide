@@ -33,7 +33,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 

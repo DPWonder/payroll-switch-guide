@@ -27,7 +27,7 @@ So the legal answer is: you, the employer, whoever prepares the forms. The pract
 
 ## Switch for January 1, or switch in December?
 
-If the old provider pays the last wages of 2026 and the new provider pays the first wages of 2027, the year belongs to one provider and the question is only whether the old one still files after you cancel. Ask it, in writing, before you give notice: some contracts charge for year-end forms, and some stop filing when the account closes.
+If the old provider pays the last wages of 2026 and the new provider pays the first wages of 2027, the year belongs to one provider and the question is only whether the old one still files after you cancel. Ask it, in writing, before you give notice: some contracts charge for year-end forms, and some stop filing when the account closes. What each provider's own pages say about those charges is on [Do payroll providers charge for year-end W-2s and 1099s?](/payroll-w2-1099-fees/)
 
 If the new provider runs any December payroll, the 2026 wages are split between two systems. The IRS says the same federal tax data must not be reported twice, so one of two things has to happen: the new provider loads the year's history and prepares one W-2 per employee, or each provider prepares a W-2 for the wages it paid. Which one applies is in the provider lists above and in your contracts.
 

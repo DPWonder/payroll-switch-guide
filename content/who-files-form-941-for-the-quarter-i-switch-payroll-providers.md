@@ -79,7 +79,7 @@ The IRS instructions read on December 2, 2026 do not say: they do not discuss tw
 
 ### When is Form 941 due for the quarter of a switch?
 
-{{official:form_941_due,0}} The dates go by the quarter, whichever provider prepares the return.
+{{official:form_941_due,0}} The dates go by the quarter, whichever provider prepares the return. For a switch that starts after January 1, 2027, what each provider says about the first quarter is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](/switch-payroll-providers-in-first-quarter/)
 
 ## Sources
 

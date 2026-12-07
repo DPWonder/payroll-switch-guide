@@ -37,7 +37,7 @@ Justworks Payroll files under your company's own EIN, and you decide: whether Ju
 
 Not stated for Justworks PEO: the help centre articles found on leaving cover Justworks Payroll's filings and record access for all employers, and none says who files the quarter's returns or the year's W-2s when a PEO customer leaves. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 

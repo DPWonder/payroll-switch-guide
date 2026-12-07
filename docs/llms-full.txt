@@ -296,7 +296,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-07
 
-On December 7, 2026, 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, Roll by ADP, showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 7, 2026, 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures, which add a provider's listed base fee to its per-person fee for 5, 10 and 25 people where it lists both; plans differ in what they include, and a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
@@ -707,7 +707,7 @@ A payroll service provider files under your own employer identification number, 
 
 ### Can I switch payroll providers in the middle of a quarter?
 
-None of the provider pages read on December 7, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it.
+None of the provider pages read on December 7, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it. For a start in January, February or March 2027, what each provider's pages say is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 
 ### Do my employees' tax wage bases restart if I switch mid-year?
 
@@ -745,6 +745,8 @@ ADP's public pages gave terms, not steps. No step-by-step cancellation page was 
 
 What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/), How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
+ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
+
 ## How ADP says to cancel
 
 RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
@@ -773,7 +775,7 @@ If ADP ends the services, the client at once becomes solely responsible for all 
 
 Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -896,7 +898,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1015,7 +1017,7 @@ Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly 
 
 Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1136,7 +1138,7 @@ Justworks Payroll files under your company's own EIN, and you decide: whether Ju
 
 Not stated for Justworks PEO: the help centre articles found on leaving cover Justworks Payroll's filings and record access for all employers, and none says who files the quarter's returns or the year's W-2s when a PEO customer leaves. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1257,7 +1259,7 @@ You choose when cancelling: the questionnaire asks how you want OnPay to handle 
 
 Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1386,7 +1388,7 @@ Patriot may not file W-2s for you, depending on your cancellation date; you gene
 
 Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1515,7 +1517,7 @@ Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service e
 
 Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1632,7 +1634,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1747,7 +1749,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1866,7 +1868,7 @@ Full service (Intuit pays and files your taxes): tax liabilities, including annu
 
 If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -1992,7 +1994,7 @@ Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, inc
 
 Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -2111,7 +2113,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -2228,7 +2230,7 @@ Not stated: the help article does not say who files the quarter's returns or the
 
 Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -2347,7 +2349,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -2459,7 +2461,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -2582,7 +2584,7 @@ TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s
 
 HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -2709,7 +2711,7 @@ Cancel in February, March, May, June, August, September, November or December: W
 
 If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
@@ -4236,6 +4238,8 @@ In alphabetical order; this is a list, not a ranking.
 
 The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
+Buddy Punch's plans, its payroll price and its fees for leaving are on [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/), and its switching steps on [How do I switch to Buddy Punch?](https://payrollswitchguide.com/switch-to-buddy-punch/)
+
 ### OnPay
 
 First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026.
@@ -4383,6 +4387,8 @@ Each priced provider's first published plan line, in alphabetical order (a list,
 - **[Toast Payroll](https://payrollswitchguide.com/toast-payroll-cost/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
+
+An owner paying only themselves through an S corporation is a narrower case; the owner-only plans Gusto and ADP publish are on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 
 ## Every published plan
 
@@ -5961,6 +5967,8 @@ These come from the IRS, not from any provider, and they apply whoever runs your
 
 A January 1 start usually means the old provider handles the last payroll of the year and the forms for it, and the new provider starts with the first payroll of the new year. Whether your old provider still files the fourth-quarter return and the W-2s after you cancel depends on your contract with it, so ask it in writing before you give notice.
 
+If the first January payday is too close for that, what each provider's pages say about starting later in the quarter is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
+
 ## Why the first January payday matters more than January 1
 
 Payroll is reported by the date wages are paid. A switch "for January 1" is really a switch for your first check date in January. Before that date the new provider needs your company and tax account details, your employees set up, and your bank account verified. One more fact from the IRS for employers setting up their own access to check deposits:
@@ -6123,7 +6131,7 @@ The IRS instructions read on December 2, 2026 do not say: they do not discuss tw
 
 ### When is Form 941 due for the quarter of a switch?
 
-Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). The dates go by the quarter, whichever provider prepares the return.
+Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). The dates go by the quarter, whichever provider prepares the return. For a switch that starts after January 1, 2027, what each provider says about the first quarter is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 
 ## Sources
 
@@ -6185,7 +6193,7 @@ Referral link beside Buddy Punch: This is a referral link. If your business beco
 
 ## Switch for January 1, or switch in December?
 
-If the old provider pays the last wages of 2026 and the new provider pays the first wages of 2027, the year belongs to one provider and the question is only whether the old one still files after you cancel. Ask it, in writing, before you give notice: some contracts charge for year-end forms, and some stop filing when the account closes.
+If the old provider pays the last wages of 2026 and the new provider pays the first wages of 2027, the year belongs to one provider and the question is only whether the old one still files after you cancel. Ask it, in writing, before you give notice: some contracts charge for year-end forms, and some stop filing when the account closes. What each provider's own pages say about those charges is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 If the new provider runs any December payroll, the 2026 wages are split between two systems. The IRS says the same federal tax data must not be reported twice, so one of two things has to happen: the new provider loads the year's history and prepares one W-2 per employee, or each provider prepares a W-2 for the wages it paid. Which one applies is in the provider lists above and in your contracts.
 
@@ -6253,6 +6261,8 @@ What ADP's pages say about switching to it is on [How do I switch to ADP, and wh
 Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.
 
 ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.
+
+What Roll by ADP's own pages say about its price, how it is billed and whether there is a contract is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/). ADP's package for an owner paying only themselves is on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 
 ## How has ADP's published price changed?
 
@@ -6608,6 +6618,8 @@ What Gusto's pages say about switching to it is on [How do I switch to Gusto, an
 | Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). | December 7, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing) |
 | Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). | December 7, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing) |
 | Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan). | December 6, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) |
+
+Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only package, is on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 
 ## How has Gusto's published price changed?
 

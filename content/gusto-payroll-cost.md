@@ -17,6 +17,8 @@ This page states what Gusto's own public pages show about its price, in Gusto's 
 
 {{cost:gusto,plans}}
 
+Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only package, is on [What does payroll cost for an S corp owner paying only themselves?](/payroll-cost-for-s-corp-owner/)
+
 ## How has Gusto's published price changed?
 
 {{cost:gusto,changes}}

@@ -23,6 +23,8 @@ In alphabetical order; this is a list, not a ranking.
 
 {{pfacts:buddy-punch,offer_terms}}
 
+Buddy Punch's plans, its payroll price and its fees for leaving are on [How much does Buddy Punch cost per month?](/buddy-punch-payroll-cost/), and its switching steps on [How do I switch to Buddy Punch?](/switch-to-buddy-punch/)
+
 ### OnPay
 
 {{pfacts:onpay,current_offer}}

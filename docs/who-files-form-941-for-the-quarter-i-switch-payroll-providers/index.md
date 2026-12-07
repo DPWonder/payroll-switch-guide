@@ -118,7 +118,7 @@ The IRS instructions read on December 2, 2026 do not say: they do not discuss tw
 
 ### When is Form 941 due for the quarter of a switch?
 
-Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). The dates go by the quarter, whichever provider prepares the return.
+Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). The dates go by the quarter, whichever provider prepares the return. For a switch that starts after January 1, 2027, what each provider says about the first quarter is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 
 ## Sources
 

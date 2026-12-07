@@ -30,6 +30,8 @@ These come from the IRS, not from any provider, and they apply whoever runs your
 
 A January 1 start usually means the old provider handles the last payroll of the year and the forms for it, and the new provider starts with the first payroll of the new year. Whether your old provider still files the fourth-quarter return and the W-2s after you cancel depends on your contract with it, so ask it in writing before you give notice.
 
+If the first January payday is too close for that, what each provider's pages say about starting later in the quarter is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](/switch-payroll-providers-in-first-quarter/)
+
 ## Why the first January payday matters more than January 1
 
 Payroll is reported by the date wages are paid. A switch "for January 1" is really a switch for your first check date in January. Before that date the new provider needs your company and tax account details, your employees set up, and your bank account verified. One more fact from the IRS for employers setting up their own access to check deposits:

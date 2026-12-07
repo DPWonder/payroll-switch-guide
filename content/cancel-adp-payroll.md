@@ -15,6 +15,8 @@ ADP's public pages gave terms, not steps. No step-by-step cancellation page was 
 
 What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](/switch-from-adp-to-gusto/), [How do I switch from ADP to Paychex?](/switch-from-adp-to-paychex/), [How do I switch from ADP to QuickBooks Payroll?](/switch-from-adp-to-quickbooks-payroll/), [How do I switch from ADP to OnPay?](/switch-from-adp-to-onpay/), [How do I switch from ADP to Rippling?](/switch-from-adp-to-rippling/).
 
+ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](/roll-by-adp-cost/)
+
 ## How ADP says to cancel
 
 {{pfacts:adp,leaving_how_to_cancel}}
@@ -35,7 +37,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 {{pfacts:adp,leaving_who_files_after}}
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](/who-files-w2s-if-i-switch-payroll/)
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 

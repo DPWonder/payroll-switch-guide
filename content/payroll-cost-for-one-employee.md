@@ -16,6 +16,8 @@ Each priced provider's first published plan line, in alphabetical order (a list,
 
 {{list:starts}}
 
+An owner paying only themselves through an S corporation is a narrower case; the owner-only plans Gusto and ADP publish are on [What does payroll cost for an S corp owner paying only themselves?](/payroll-cost-for-s-corp-owner/)
+
 ## Every published plan
 
 {{facts:plan}}
