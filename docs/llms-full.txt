@@ -5800,6 +5800,10 @@ On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) s
 
 There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on December 4, 2026. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+## When do we get our W-2 for 2026?
+
+By February 1, 2027. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, say employers must generally furnish employees' copies of the 2026 Form W-2 by that date, and that a properly addressed form mailed on or before it meets the requirement, so a mailed copy can arrive a few days after February 1. An employee who left during 2026 gets the form by the same date, or within 30 days of asking for it, as set out below. The form comes from the employer, or from the payroll provider the employer uses; when the employer changed providers during the year, see "When the payroll provider changed during the year" below.
+
 ## The two W-2 deadlines for 2026 wages
 
 | Copy | Goes to | Due |
