@@ -31,6 +31,8 @@ So there are two groups: taxes the employer pays on top of the wages, and taxes 
 - {{official:futa_tax,0}}
 - {{official:futa_tax,1}}
 
+A family that employs a nanny or other household employee has its own thresholds and reports on Schedule H; those are on [How does nanny payroll work in 2026?](/nanny-payroll/)
+
 ## Taxes the employer withholds from pay and passes on
 
 - {{official:each_payday,2}}

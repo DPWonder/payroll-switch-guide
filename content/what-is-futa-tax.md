@@ -32,6 +32,8 @@ FUTA next to the employer's share of social security and Medicare tax, in one ta
 
 - {{official:futa_tax,1}}
 
+The household employer test, cash wages of $1,000 or more in any calendar quarter of 2025 or 2026, is on [How does nanny payroll work in 2026?](/nanny-payroll/)
+
 ## Credit reduction states
 
 - {{official:futa_wage_base,1}}

@@ -74,6 +74,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/index.md): How long IRS and USCIS pages say to keep employment tax records, Forms W-2 and Forms I-9, and what each provider says about records after cancelling.
 - [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/index.md): Social security, Medicare and federal unemployment tax rates and wage bases by year, exactly as IRS and SSA pages published them.
 - [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/index.md): The steps IRS, USCIS and SBA pages list for an employer running its own payroll: EIN, Form W-4, Form I-9, withholding, deposits, Form 941 and W-2s.
+- [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/index.md): Nanny payroll for 2026 on IRS pages: social security and Medicare from $3,000 in cash wages, FUTA from $1,000 a quarter, W-2 and Schedule H dates.
 - [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/index.md): The federal payroll year-end dates and checks for 2026 wages on IRS and SSA pages: W-2s, Forms 941, 940 and 944, the 2027 wage base and records.
 - [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/index.md): The Social Security wage base for 2027 from SSA's notice, the bases for 2023 to 2026 from IRS Publication 15, and the rule once pay passes the base.
 - [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/index.md): How IRS pages describe a professional employer organization (PEO), what a certified PEO (CPEO) is, and who stays liable for the payroll taxes.
@@ -166,7 +167,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 11 pages, 196 KB.
 - [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 8 pages, 172 KB.
 - [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 2 pages, 56 KB.
-- [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 12 pages, 152 KB.
+- [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 170 KB.
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 14 pages, 197 KB.
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 5 pages, 55 KB.
 - [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 191 KB.

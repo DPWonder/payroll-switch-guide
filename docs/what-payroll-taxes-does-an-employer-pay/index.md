@@ -27,6 +27,8 @@ So there are two groups: taxes the employer pays on top of the wages, and taxes 
 - The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
 - General test for 2026: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2025 or 2026, or had one or more employees for at least some part of a day in 20 or more different weeks of 2025 or of 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
+A family that employs a nanny or other household employee has its own thresholds and reports on Schedule H; those are on [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/)
+
 ## Taxes the employer withholds from pay and passes on
 
 - Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).

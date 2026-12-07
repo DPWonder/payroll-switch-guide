@@ -168,8 +168,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "9f5c4ed6e175424deaf30432ffbabf63",
-  "modified": "2026-12-07T15:00:32-08:00"
+  "hash": "07415ede218fa0369d9ce16032930804",
+  "modified": "2026-12-07T15:13:31-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "c361a1f31e878409b5abbd4df6a955fd",
@@ -178,6 +178,10 @@
  "justworks-payroll-cost": {
   "hash": "70ab32e751b4a03a8fcaeecd8a82b10c",
   "modified": "2026-12-07T07:56:19-08:00"
+ },
+ "nanny-payroll": {
+  "hash": "54e96919c64756d9979d6620f85e3edf",
+  "modified": "2026-12-07T15:13:31-08:00"
  },
  "offers": {
   "hash": "391f6f1e7dee88563549368e9c5f7050",
@@ -564,16 +568,16 @@
   "modified": "2026-12-07T14:48:17-08:00"
  },
  "what-is-futa-tax": {
-  "hash": "edf5abb9b43a63e18ce2f00a992e2e1f",
-  "modified": "2026-12-07T15:12:02-08:00"
+  "hash": "4d7ef06db7f5803a72a4bead404c514c",
+  "modified": "2026-12-07T15:13:31-08:00"
  },
  "what-is-payroll-software": {
   "hash": "715331b2aa51bdc4136c7b28b59fe477",
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "what-payroll-taxes-does-an-employer-pay": {
-  "hash": "be7957d6ae5f6dda143affec4eeab460",
-  "modified": "2026-12-07T15:00:32-08:00"
+  "hash": "0193e8e8b0c976f763e374deb6d70d37",
+  "modified": "2026-12-07T15:13:31-08:00"
  },
  "what-reports-do-i-need-from-my-old-payroll-provider": {
   "hash": "8440be1f183e187baf8c1aab0aba7302",

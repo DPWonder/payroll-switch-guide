@@ -29,6 +29,8 @@ FUTA next to the employer's share of social security and Medicare tax, in one ta
 
 - General test for 2026: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2025 or 2026, or had one or more employees for at least some part of a day in 20 or more different weeks of 2025 or of 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
+The household employer test, cash wages of $1,000 or more in any calendar quarter of 2025 or 2026, is on [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/)
+
 ## Credit reduction states
 
 - For tax year 2026, California is the only FUTA credit reduction state: employers with wages under California unemployment law check line 2 and complete Schedule A (Form 940), and may owe more FUTA tax. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
