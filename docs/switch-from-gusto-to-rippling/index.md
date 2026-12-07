@@ -13,6 +13,18 @@ This page puts two sets of statements side by side and stops there: what Gusto's
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). 
 
+## Gusto to Rippling, in order, from both providers' own pages
+
+In short: Gusto's help article has a cancel option for exactly this case, "switching to a new payroll provider", with no fees, and Rippling's comparison page says Rippling imports the history and runs a parallel payroll. The order below puts those statements together; each step names the page it comes from.
+
+1. **Set up Rippling while Gusto still runs payroll.** Rippling's page comparing itself with Gusto says an implementation manager imports historical data, configures payroll and benefits, connects integrations and runs a parallel payroll for accuracy ([Rippling: Rippling vs Gusto](https://www.rippling.com/compare/rippling-vs-gusto), read December 7, 2026).
+2. **Pick the quarter Rippling takes over.** Gusto's article says that when switching you share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Rippling's switching guide calls the start of a year or of a quarter the simplest time, and says using more than one provider inside one quarter makes filing messier ([Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026; [Rippling: switching payroll providers](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026).
+3. **Run the last Gusto payroll, then turn off Payroll on AutoPilot.** Gusto says you cannot cancel while a payroll is in progress; cancel after its check date has passed. Cancelling after the fifth of the month, or after running payroll that month, means the full month is charged.
+4. **Cancel Gusto and pick "switching to a new payroll provider".** Gusto's article says no fees apply, the outstanding tax balance is refunded, and Gusto stops future tax payments and filings so the new provider handles them.
+5. **Keep your Gusto records.** After cancelling, admins can still view past payrolls, reports and forms, and employees can still sign in for paystubs; the article gives no end date.
+
+Not stated on the pages read: how Rippling reaches the Gusto history. Rippling's 2021 guide for leaving Intuit Online Payroll says to add setup@rippling.com as an admin or send the payroll detail reports ([Rippling: Intuit switch guide, PDF](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf)); no Rippling page read says the same for Gusto, so ask Rippling.
+
 ## The switch from Gusto to Rippling in order, from their own pages
 
 The first four rows are what Gusto's own pages say about leaving it. The rest are what Rippling's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
@@ -65,15 +77,9 @@ No notice period or cancellation fee is stated; plans are month-to-month. Billin
 
 If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
 
-### How long does Rippling say a switch from another provider takes?
+### Can I switch from Gusto to Rippling in the middle of the year?
 
-What Rippling's own pages said about timing:
-
-Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
-
-Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
-
-Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+Gusto's cancel article has an option for a mid-year switch to a new provider: you share Gusto's year-to-date reports, confirm the quarter the new provider takes over, and Gusto stops its filings with no fees. Rippling's switching guide says the start of a year or of a quarter is simplest and that a mid-year change can cause complications. Both pages are linked in the steps above.
 
 ### Who files the W-2s and tax forms after a switch from Gusto to Rippling?
 
