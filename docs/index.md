@@ -111,6 +111,7 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 - [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 - [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
 - [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+- [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
 - [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)
 - [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/)
 - [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)

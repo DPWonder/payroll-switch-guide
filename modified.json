@@ -168,8 +168,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "abf51080cfac871e447e73ed3de6f40f",
-  "modified": "2026-12-07T14:48:17-08:00"
+  "hash": "9f5c4ed6e175424deaf30432ffbabf63",
+  "modified": "2026-12-07T15:00:32-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "c361a1f31e878409b5abbd4df6a955fd",
@@ -242,6 +242,10 @@
  "payroll-w2-1099-fees": {
   "hash": "32c1cdd6e3da2cbd27edd62f7ae84227",
   "modified": "2026-12-07T11:52:40-08:00"
+ },
+ "payroll-year-end-checklist": {
+  "hash": "5d3227060f09209969df0e7b46f123aa",
+  "modified": "2026-12-07T15:00:32-08:00"
  },
  "quickbooks-payroll-cost": {
   "hash": "943af2d0a84ec09429b3764029c672c2",
@@ -568,8 +572,8 @@
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "what-payroll-taxes-does-an-employer-pay": {
-  "hash": "d1aba60eea7e983456624b43e24771a8",
-  "modified": "2026-12-04T15:30:44-08:00"
+  "hash": "be7957d6ae5f6dda143affec4eeab460",
+  "modified": "2026-12-07T15:00:32-08:00"
  },
  "what-reports-do-i-need-from-my-old-payroll-provider": {
   "hash": "8440be1f183e187baf8c1aab0aba7302",

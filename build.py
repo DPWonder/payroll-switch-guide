@@ -1430,6 +1430,11 @@ def to_html(md):
     h = markdown.markdown(md, extensions=["tables", "sane_lists", "attr_list", "toc"])
     h = h.replace('href="/', f'href="{BASE}')
     h = h.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
+    # T, tech helper 2026-12-07: header cells say what they head, so a reader or an answer engine can pair each cell with
+    # its column and its row (WCAG H63). The first cell of every body row (the provider, the step, the form) is its row header.
+    h = re.sub(r"<thead>.*?</thead>", lambda m: re.sub(r"<th(?=[ >])", '<th scope="col"', m.group(0)), h, flags=re.S)
+    h = re.sub(r"(<tbody>.*?</tbody>)", lambda m: re.sub(r"<tr>\s*<td([^>]*)>(.*?)</td>", r'<tr>\n<th scope="row"\1>\2</th>',
+                                                       m.group(1), flags=re.S), h, flags=re.S)
     h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', h)
     return h
 
@@ -1503,6 +1508,15 @@ def crumb_trail(pg):
             (pg["title"], url)]
 
 
+def page_provider_names(pg):
+    """The providers a page is about: its provider, pair, vs or cost provider, or the one a cancel-<x> page leaves."""
+    slugs = [pg.get("provider"), pg.get("cost"), *(pg.get("pair") or ()), *(pg.get("vs") or ())]
+    if pg["slug"].startswith("cancel-"):
+        slugs.append(next((p["slug"] for p in PROVIDERS if pg["slug"] in (f"cancel-{p['slug']}-payroll", f"cancel-{p['slug']}")), None))
+    by = {p["slug"]: p["name"] for p in PROVIDERS}
+    return list(dict.fromkeys(by[x] for x in slugs if x in by))
+
+
 def json_ld(pg, url, published, modified):
     """C. Structured data (audit item 6). One block per Google documentation page, each a plain object:
     - home page, WebSite: https://developers.google.com/search/docs/appearance/site-names
@@ -1542,9 +1556,23 @@ def json_ld(pg, url, published, modified):
                               "https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices",
                               "https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts"],
                    "keywords": ["payroll", "payroll providers", "switching payroll", "payroll prices", "small business"],
-                   "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}data/{n}"}
-                                    for n in ("switch-times-offers-prices.csv", "provider-facts.csv", "pricing-history.csv",
-                                              "price-changes.csv", "official.csv")]})
+                   "datePublished": stamp(published),
+                   "distribution": [{"@type": "DataDownload", "name": n, "encodingFormat": t, "contentUrl": f"{SITE}data/{n}"}
+                                    for n, t in (("switch-times-offers-prices.csv", "text/csv"), ("provider-facts.csv", "text/csv"),
+                                                 ("pricing-history.csv", "text/csv"), ("price-changes.csv", "text/csv"),
+                                                 ("official.csv", "text/csv"), ("prices-by-provider.json", "application/json"),
+                                                 ("offers-today.json", "application/json"))]})
+    if pg["slug"] != "index":
+        # T, tech helper 2026-12-07: the page itself. dateModified moves only when the words change (G); lastReviewed is
+        # the visible "Checked" date, so the machine dates and the date a reader sees say the same thing.
+        ld.append({"@context": ctx, "@type": "WebPage", "@id": url, "url": url, "name": pg["title"],
+                   "description": pg["description"], "inLanguage": "en",
+                   "isPartOf": {"@type": "WebSite", "@id": f"{SITE}#website", "name": NAME, "url": SITE},
+                   "datePublished": stamp(published), "dateModified": stamp(modified),
+                   "lastReviewed": pg["checked"], "reviewedBy": who})
+        names = page_provider_names(pg)
+        if names:       # the providers the page is about, by the name their own pages use; nothing else is claimed
+            ld[0]["about"] = [{"@type": "Organization", "name": n} for n in names]
     pairs = faq_pairs(pg["body"])
     if pairs:
         ld.append({"@context": ctx, "@type": "FAQPage", "mainEntity": [
@@ -1939,6 +1967,8 @@ def page_html(pg, published, modified=None):
     og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
     md_link = "" if nf else f'<li><a href="{md_url}">This page as Markdown</a></li>'
     og_alt = f"{NAME}. {STRAP}"
+    art_dates = "" if (home or nf) else (f'<meta property="article:published_time" content="{stamp(published)}">\n'
+                                         f'<meta property="article:modified_time" content="{stamp(modified or published)}">\n')
     layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
     newest = counts()["day"]
     return f"""<!doctype html>
@@ -1951,7 +1981,7 @@ def page_html(pg, published, modified=None):
 {robots}{self_links}<meta property="og:type" content="{'website' if home else 'article'}">
 <meta property="og:title" content="{e(pg['title'])}">
 <meta property="og:description" content="{e(pg['description'])}">
-{og_url}<meta property="og:site_name" content="{e(NAME)}">
+{og_url}{art_dates}<meta property="og:site_name" content="{e(NAME)}">
 <meta property="og:image" content="{SITE}{OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">

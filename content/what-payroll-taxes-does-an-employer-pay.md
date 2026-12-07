@@ -1,12 +1,25 @@
 ---
 title: What payroll taxes does an employer pay?
+seo_title: Employer payroll taxes 2026: how much does an employer pay?
 slug: what-payroll-taxes-does-an-employer-pay
 type: question
 group: basics
 checked: 2026-12-04
-description: The federal payroll taxes an employer pays itself and the ones it withholds from pay, with the 2026 rates and wage bases stated on IRS pages.
+description: Employer payroll taxes for 2026 on IRS pages: 6.2% social security up to $184,500, 1.45% Medicare, 6.0% FUTA on $7,000 (0.6% after state credit).
 ---
-On December 4, 2026, IRS pages said an employer itself pays its share of social security tax (6.2% of wages up to $184,500 per employee in 2026), its share of Medicare tax (1.45% of all wages) and federal unemployment (FUTA) tax (6.0% of the first $7,000 paid to each employee, or 0.6% after the maximum state credit), and withholds federal income tax and the employee's matching shares from pay ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On {{oday:employer_tax_rates,0}}, IRS Publication 15 (2026) said an employer pays 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)). It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
+
+## How much is the employer payroll tax?
+
+| Federal tax, 2026 | Employer pays | On which wages | Also withheld from the employee? |
+|---|---|---|---|
+| Social security | 6.2% | Each employee's wages up to $184,500 | Yes, 6.2% |
+| Medicare | 1.45% | All wages; no wage base limit | Yes, 1.45% |
+| Additional Medicare Tax | No employer share | Wages above $200,000 in a calendar year | Yes, 0.9% |
+| Federal unemployment (FUTA) | 6.0%, or 0.6% after the maximum 5.4% state credit | The first $7,000 paid to each employee in the year | No |
+| Federal income tax | No employer share | Figured from each employee's Form W-4 | Yes |
+
+Source for every rate and wage base: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), read {{oday:employer_tax_rates,0}}; the FUTA credit rule is also on [IRS, Topic no. 759](https://www.irs.gov/taxtopics/tc759) and who pays which tax on [IRS, Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes). For 2027 the social security wage base is $192,300, in [SSA's notice in the Federal Register of October 26, 2026](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027); the IRS pages read on {{oday:employer_tax_rates_2027,0}} gave no 2027 rates. State unemployment tax comes on top: Publication 15 says most employers pay both a federal and a state unemployment tax, and the federal pages read give no state rates. The IRS pages give rates, not one dollar total per employee, and this page does not add one up.
 
 So there are two groups: taxes the employer pays on top of the wages, and taxes it takes out of the wages and passes on. This page lists each one with the IRS page that states it, read on December 4, 2026. It covers federal taxes; for state taxes it gives only what the federal pages said. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -24,17 +37,9 @@ So there are two groups: taxes the employer pays on top of the wages, and taxes 
 - {{official:each_payday,1}}
 - {{official:employer_tax_rates,1}}
 
-## Side by side
+## Other years
 
-| Federal tax | Paid by the employer | Withheld from the employee | Source |
-|---|---|---|---|
-| Federal income tax | No | Yes, based on Form W-4 | [IRS, Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes) |
-| Social security tax | Yes, 6.2% | Yes, 6.2% | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
-| Medicare tax | Yes, 1.45% | Yes, 1.45% | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
-| Additional Medicare Tax | No employer share | Yes, 0.9% on wages above $200,000 in a calendar year | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
-| Federal unemployment (FUTA) tax | Yes, 6.0% on the first $7,000; 0.6% after the maximum state credit | No | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15) |
-
-Rates are the 2026 rates, read on December 4, 2026. The rates and wage bases for other years are on [How much are payroll taxes?](/how-much-are-payroll-taxes/)
+The rates and wage bases for other years are on [How much are payroll taxes?](/how-much-are-payroll-taxes/)
 
 ## State payroll taxes
 
@@ -75,9 +80,9 @@ On the IRS pages read on December 4, 2026, the federal taxes an employer pays it
 
 IRS Publication 15 (2026), read on December 4, 2026, gives the same rate for each side: social security tax is 6.2% each for the employer and the employee (12.4% total) and Medicare tax is 1.45% each (2.9% total). The 0.9% Additional Medicare Tax on wages above $200,000 is imposed only on the employee; there is no employer share.
 
-### Do employees pay federal unemployment (FUTA) tax?
+### How much does an employer pay in payroll taxes per employee?
 
-No. The IRS page on understanding employment taxes, read on December 4, 2026, says the employer pays FUTA tax only from its own funds and that employees do not pay it or have it withheld from their pay.
+IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federal share for each employee as 6.2% social security tax on that employee's wages up to $184,500, 1.45% Medicare tax on all of that employee's wages, and 6.0% FUTA tax on the first $7,000 paid to that employee in the year, or 0.6% after the maximum 5.4% credit for state unemployment tax. State unemployment tax is separate and set by each state.
 
 ## Sources
 
