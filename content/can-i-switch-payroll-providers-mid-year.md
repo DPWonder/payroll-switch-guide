@@ -10,13 +10,30 @@ On {{n:day}}, the pages read said yes: {{n:mid}} of the {{n:n}} payroll provider
 
 What changes mid-year is the paperwork: the new provider needs the pay history for the year so far, and you and both providers have to agree who files each return. This page lists what each provider said and what the IRS says. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+## What changes with the switch date, in the providers' words
+
+What providers' own pages said, read on December 7, 2026 (Gusto's on December 6), about starting with a new provider on each kind of date.
+
+| Switch date | What the providers' pages say | Whose page |
+|---|---|---|
+| January 1 | If you start with the new vendor on Jan. 1, it will have everything it needs to file both quarterly and year-end taxes. Rippling calls the start of a new year the simplest time. | [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers) |
+| January 1 | Quarter-end or year-end may be more convenient because of business tax filing deadlines; Paychex adds that you can switch at any point in the year. ADP says it can support a move at any time of year, though some people prefer to wait for a new quarter or a new year. | [Paychex](https://www.paychex.com/payroll/switch-payroll-companies), [ADP](https://info.adp.com/lp=11737) |
+| First day of a quarter | A quarter boundary (April 1, July 1, October 1) gives one provider the full quarter. | [Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) |
+| First day of a quarter | At the end of a quarter the new provider processes and files the new quarter's taxes, but the year's history still has to be transferred. | [Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) |
+| First day of a quarter | Joining at the start of a quarter: upload year-to-date reports now and the quarterly returns when available. | [Justworks Payroll](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports) |
+| First day of a quarter | OnPay's guide calls the start of a quarter cleaner. QuickBooks' blog names the start of the calendar year or of a quarter, and calls mid-year more complicated but possible. Rippling names the start of a new quarter alongside the start of a new year. | [OnPay](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), [QuickBooks Payroll](https://quickbooks.intuit.com/r/payroll/switching-providers/), [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers) |
+| Mid-quarter | One return covers the quarter. Gusto: only one provider may file a given quarter, and Gusto files from the quarter that holds its first check date (join May 7: the old provider files Q1, Gusto files Q2). Paychex: the business files one Form 941 for the whole quarter, so a mid-quarter switch needs extra care. | [Gusto](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), [Paychex](https://www.paychex.com/articles/payroll-taxes/form-8655) |
+| Mid-quarter | Filing is split, so who files is agreed. Paycom: decide in writing who files the 941. OnPay's guide: the old and new providers each handle part of the tax work. | [Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), [OnPay](https://onpay.com/insights/switch-payroll-software-mid-year-guide/) |
+| Mid-quarter | The quarter's taxes move to the new provider. OnPay makes the current quarter's unemployment filing. Justworks Payroll asks for a wire for FUTA, SUI and other quarterly taxes already collected that quarter. Toast Payroll debits FUTA and SUTA within two weeks of the first payroll. Square's blog says to have the old provider refund quarterly taxes collected but not submitted, and the new provider collects and submits them again. | [OnPay](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), [Justworks Payroll](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), [Square Payroll](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers) |
+| Mid-quarter | More records for the open quarter. SurePayroll: quarter-to-date totals as well as year-to-date. QuickBooks Payroll: per-payday company totals for the current quarter. Paycor: a parallel run and extra reconciliation time. | [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [Paycor](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) |
+
 ## What each provider says about a mid-year or mid-quarter switch
 
 {{facts:mid_year_mid_quarter}}
 
-## What each provider says about bringing over this year's pay history
+## Bringing over this year's pay history
 
-{{facts:history_migration}}
+What each provider asks for from the old provider is on [What reports do I need from my old payroll provider?](/what-reports-do-i-need-from-my-old-payroll-provider/), and whether its staff enter the history for you is on each provider's own page on this site.
 
 ## What the IRS says that applies to any mid-year switch
 
@@ -52,7 +69,7 @@ A payroll service provider files under your own employer identification number, 
 
 ### What changes if I switch who runs my paychecks in the middle of the year?
 
-The new provider needs year-to-date pay history for everyone paid this year, so it can carry on the year's wage bases, and the two providers have to agree who files the quarter you switch in. What each provider asks for, and whether its staff enter it for you, is listed on this page with a link to each provider's own page.
+The new provider needs year-to-date pay history for everyone paid this year, so it can carry on the year's wage bases, and the two providers have to agree who files the quarter you switch in. What each provider asks for, and whether its staff enter it for you, is on [What reports do I need from my old payroll provider?](/what-reports-do-i-need-from-my-old-payroll-provider/).
 
 ## Sources
 
