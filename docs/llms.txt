@@ -13,6 +13,9 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 - [All provider readings (CSV)](https://payrollswitchguide.com/data/provider-facts.csv): one row per fact, with the provider's page and the date read.
 - [Price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv): each provider's published plan prices, one reading a day.
 - [Official facts (CSV)](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state pages say, with links.
+- [Price and offer changes (RSS)](https://payrollswitchguide.com/feed.xml): one item each time a provider's own page shows a new price or offer, dated.
+- [Prices by provider (JSON)](https://payrollswitchguide.com/data/prices-by-provider.json): each provider's published plan prices as its own page showed them, with the date read and the link.
+- [Offers today (JSON)](https://payrollswitchguide.com/data/offers-today.json): each offer for new or switching customers a provider's own page stated, with terms, date read and link.
 
 ## Questions about switching payroll
 

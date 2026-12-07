@@ -1794,7 +1794,8 @@ def page_html(pg, published, modified=None):
     sec = f'<a href="{BASE}#{sec_url.split("#")[1]}">{e(sec_name)}</a>' if sec_url else e(sec_name)
     eyebrow = "" if home else f'<p class="eyebrow crumb"><a href="{BASE}">Home</a><span aria-hidden="true"> / </span>{sec}</p>'
     self_links = "" if nf else (f'<link rel="canonical" href="{url}">\n'
-                                f'<link rel="alternate" type="text/markdown" href="{md_url}">\n')
+                                f'<link rel="alternate" type="text/markdown" href="{md_url}">\n'
+                                f'<link rel="alternate" type="application/rss+xml" title="{e(NAME)}: price and offer changes" href="{SITE}feed.xml">\n')
     robots = ('<meta name="robots" content="noindex">\n' if nf else
               '<meta name="robots" content="noindex,follow">\n' if is_noindex(pg) else "")
     og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
@@ -1913,6 +1914,71 @@ def last_published(on_disk):
         return dict(on_disk)
 
 
+def write_feeds(pages, data):
+    """Traffic plan item 7 (12-07): /feed.xml of price and offer changes (research/price-changes.csv), plus
+    /data/prices-by-provider.json and /data/offers-today.json, every value copied from a provider row with its date and link."""
+    from email.utils import format_datetime
+    live = {p["slug"] for p in pages}
+    names = {p["slug"]: p["name"] for p in ALL_PROVIDERS}
+
+    def page_for(slug):
+        cs = cost_slug(slug)
+        return f"{SITE}{cs}/" if cs in live else f"{SITE}payroll-prices-today/"
+
+    def src_of(slug):
+        pg = (rows(slug, "pricing_page") or [None])[0]
+        return pg["url"] if pg and pg["url"].startswith("http") else None
+
+    changes = []
+    log = ROOT / "research" / "price-changes.csv"
+    if log.exists():
+        with log.open(newline="") as f:
+            changes = list(csv.DictReader(f))
+    items = []
+    for i, r in reversed(list(enumerate(changes))):
+        nm = names.get(r["provider"], r["provider"])
+        when = datetime.combine(date.fromisoformat(r["date"]), datetime.min.time(), ZoneInfo("America/Los_Angeles"))
+        head = r["change"].split(":", 1)[0]
+        m = re.fullmatch(r"(now shown|no longer shown) \((offer|plan)\)", head.strip())
+        if m:
+            head = f"{'an offer' if m[2] == 'offer' else 'a plan price'} {m[1]} on its own page"
+        link = page_for(r["provider"])
+        src_url = src_of(r["provider"])
+        desc = f"Read {long(r['date'])}. {r['change']}" + (f" Source: {src_url}" if src_url else "")
+        guid = hashlib.sha1(f"{r['date']}|{r['provider']}|{r['change']}".encode()).hexdigest()[:16]
+        items.append(f"<item><title>{html.escape(f'{nm}: {head}')}</title><link>{html.escape(link)}</link>"
+                     f"<guid isPermaLink=\"false\">{guid}</guid><pubDate>{format_datetime(when)}</pubDate>"
+                     f"<description>{html.escape(desc)}</description></item>")
+        if len(items) >= 50:
+            break
+    newest = max((r["date"] for r in changes), default=date.today().isoformat())
+    built = format_datetime(datetime.combine(date.fromisoformat(newest), datetime.min.time(), ZoneInfo("America/Los_Angeles")))
+    (OUT / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="utf-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+        f"<title>{html.escape(NAME)}: payroll price and offer changes</title><link>{SITE}payroll-price-changes-this-week/</link>"
+        f'<atom:link href="{SITE}feed.xml" rel="self" type="application/rss+xml"/>'
+        "<description>Each time a US payroll provider's own page shows a new price or a new offer, read daily. Information, not advice.</description>"
+        f"<language>en-us</language><lastBuildDate>{built}</lastBuildDate>" + "".join(items) + "</channel></rss>\n")
+
+    def row(r):
+        return {"value": r["value"], "date_read": r["date_read"], "source_url": r["url"]}
+    prices, offers = [], []
+    for p in PROVIDERS:
+        s = p["slug"]
+        plans = rows(s, "plan", True)
+        prices.append({"provider": p["name"], "page": page_for(s), "plans": [row(r) for r in plans],
+                       "note": None if plans else (one_line(p, "pricing_note") or "No price was shown on the pages read."),
+                       "pricing_page": src_of(s)})
+        st = rows(s, "current_offer", True)
+        if st:
+            offers.append({"provider": p["name"], "page": page_for(s), "offers": [row(r) for r in st],
+                           "terms": [row(r) for r in rows(s, "offer_terms", True)]})
+    meta = {"source": f"{NAME} ({SITE})", "license": "CC-BY-4.0", "newest_reading": counts()["day"],
+            "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice."}
+    (data / "prices-by-provider.json").write_text(json.dumps({**meta, "page": f"{SITE}payroll-prices-today/", "providers": prices}, ensure_ascii=False, indent=1) + "\n")
+    (data / "offers-today.json").write_text(json.dumps({**meta, "page": f"{SITE}offers/", "providers": offers}, ensure_ascii=False, indent=1) + "\n")
+
+
 def main():
     pub_path, mod_path = ROOT / "published.json", ROOT / "modified.json"
     published = json.loads(pub_path.read_text()) if pub_path.exists() else {}
@@ -2008,6 +2074,7 @@ def main():
             for r in rs:
                 if not silent(r["fact"]):
                     w.writerow([r["date_read"], r["agency"], r["question"], r["fact"], r["url"]])
+    write_feeds(pages, data)
     # llms.txt
     c = counts()
     by = {}
@@ -2027,7 +2094,11 @@ def main():
         L.append(item(p))
     L += [f"- [All provider readings (CSV)]({SITE}data/provider-facts.csv): one row per fact, with the provider's page and the date read.",
           f"- [Price history (CSV)]({SITE}data/pricing-history.csv): each provider's published plan prices, one reading a day.",
-          f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.", "", "## Questions about switching payroll", ""]
+          f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.",
+          f"- [Price and offer changes (RSS)]({SITE}feed.xml): one item each time a provider's own page shows a new price or offer, dated.",
+          f"- [Prices by provider (JSON)]({SITE}data/prices-by-provider.json): each provider's published plan prices as its own page showed them, with the date read and the link.",
+          f"- [Offers today (JSON)]({SITE}data/offers-today.json): each offer for new or switching customers a provider's own page stated, with terms, date read and link.",
+          "", "## Questions about switching payroll", ""]
     L += [item(p) for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost") or p["slug"] in BASICS)]
     basics = [p for p in by.get("question", []) if p["slug"] in BASICS]
     if basics:          # L: the payroll-basics pages (IRS, SSA and other government pages) in their own group
