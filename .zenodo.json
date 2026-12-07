@@ -1,0 +1,13 @@
+{
+  "upload_type": "dataset",
+  "title": "US Payroll Provider Switching Facts and Prices (daily)",
+  "creators": [{"name": "Payroll Switch Guide"}],
+  "description": "<p>Daily readings of what 19 US payroll providers' own public pages state about switching to them: setup and switch time, what they need from the old provider, mid-year and mid-quarter switches, W-2 and quarterly filings, offers for new or switching customers, published plan prices and leaving terms. It also holds what IRS, SSA and state agency pages say about switching payroll. Every row carries the provider's or agency's own words in short, the source URL and the date the page was read.</p><p>Files (in docs/data/): provider-facts.csv (every reading), switch-times-offers-prices.csv (the most-asked facts), pricing-history.csv and price-changes.csv (daily price and offer history), official.csv (government readings), prices-by-provider.json and offers-today.json.</p><p>The live, daily-updated copy is at https://payrollswitchguide.com/payroll-switching-data/ . Each Zenodo version is a dated snapshot. Not a ranking, and not tax, legal or payroll advice.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["payroll", "payroll providers", "small business", "pricing", "price history", "switching payroll", "United States", "IRS Form 941", "W-2"],
+  "related_identifiers": [
+    {"identifier": "https://payrollswitchguide.com/payroll-switching-data/", "relation": "isSupplementTo", "resource_type": "other"},
+    {"identifier": "https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices", "relation": "isVariantFormOf", "resource_type": "dataset"}
+  ]
+}
