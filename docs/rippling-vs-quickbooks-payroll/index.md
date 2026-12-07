@@ -3,7 +3,9 @@
 Source: https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/
 Checked: 2026-12-07
 
-On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026, said this: Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. The links in this paragraph are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026, said this: Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
 
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

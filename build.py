@@ -1644,8 +1644,10 @@ def vs_opening(pa, pb):
         r, t = timed(p)
         if r:
             out += f" On timing, {p['name']}'s [own page]({r['url']}) said, on {long(r['date_read'])}: {end(t)}"
-    return out + (" The links in this paragraph are plain links, not referral links; a provider button on this page that is a "
-                  "referral link says so beside it. The table below puts every topic side by side, and this page stops there.")
+    # R, press helper 2026-12-07: the button sits after the first paragraph, and the line right above it was method talk.
+    # The facts now end the first paragraph; the method sentences move to their own paragraph, below the button.
+    return out + ("\n\nThe links in the paragraph above are plain links, not referral links; a provider button on this page that "
+                  "is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.")
 
 
 def slim_vs(body, a, b):

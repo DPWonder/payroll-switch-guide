@@ -260,36 +260,36 @@
   "modified": "2026-12-05T05:48:49-08:00"
  },
  "rippling-vs-adp": {
-  "hash": "d7efb077b42c079622eaf3bf2122c437",
-  "modified": "2026-12-06T16:02:51-08:00"
+  "hash": "9230b8dc045e41a682146f7dc8516936",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-deel": {
-  "hash": "590e67f1ea3c5be3b9f8e19f5fc2d99d",
-  "modified": "2026-12-06T16:02:51-08:00"
+  "hash": "99021ec9bc0e3bede2f885d63d3ff1db",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-gusto": {
-  "hash": "383edf0ababe0ae3b47f221f32c76f0d",
-  "modified": "2026-12-06T16:02:51-08:00"
+  "hash": "153fba7a599513a84b72d442d0b6894b",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-justworks": {
-  "hash": "58f1bb0305e8971cf02b86173fd6e93e",
-  "modified": "2026-12-06T16:02:51-08:00"
+  "hash": "134e22501c495a400fc9a06c9f60f2cd",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-onpay": {
-  "hash": "00937bdb78181849a8cced436fd7fc62",
-  "modified": "2026-12-06T16:02:51-08:00"
+  "hash": "32da2340c386e5707ad463fa05941a8d",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-paychex": {
-  "hash": "aaa7c1dca6a545c4b501c65dfcddb1de",
-  "modified": "2026-12-07T14:10:48-08:00"
+  "hash": "db1d03ee31ecae06787af1fd143ecb7c",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-paylocity": {
-  "hash": "58f834aebf00112270ae7e6270f99a09",
-  "modified": "2026-12-06T16:02:51-08:00"
+  "hash": "baaf3e89ea597e11b8eb896cba703cab",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "rippling-vs-quickbooks-payroll": {
-  "hash": "bdb39e1d85c4d91af285058b129ef9ae",
-  "modified": "2026-12-05T14:01:24-08:00"
+  "hash": "3f7767dadc5eeb3447617f9133133350",
+  "modified": "2026-12-07T14:15:57-08:00"
  },
  "roll-by-adp-cost": {
   "hash": "15cfd55579542c11ca81390e87637c7d",
