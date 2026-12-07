@@ -757,7 +757,8 @@ def cost_changes(p):
     if log.exists():
         with log.open(newline="") as f:
             out = [f"- {long(r['date'])}: {r['change']}" for r in reversed(list(csv.DictReader(f))) if r["provider"] == slug]
-    span = (f"This site has read {n}'s pages on {len(days)} days, from {long(days[0])} to {long(days[-1])}, and keeps each "
+    when = (f"on {len(days)} days, from {long(days[0])} to {long(days[-1])}" if len(days) > 1 else f"once, on {long(days[0])}")
+    span = (f"This site has read {n}'s pages {when}, and keeps each "
             f"day's lines in the [price history (CSV)]({SITE}data/pricing-history.csv).")
     if not out:
         return f"{span} No plan price or offer line it read from {n}'s pages changed between those readings."

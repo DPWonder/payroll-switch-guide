@@ -11,7 +11,7 @@ For one employee, that means the base fee and one per-employee fee, plus anythin
 
 Each priced provider's first published plan line, in alphabetical order (a list, not a ranking), with its source and the day it was read:
 
-- **Buddy Punch:** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 - **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 - **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.

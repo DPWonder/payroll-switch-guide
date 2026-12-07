@@ -124,6 +124,7 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 Each page gives one provider's plans, prices, offers and extra fees as its own pages showed them, with the day they were read.
 
 - [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/)
+- [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/)
 - [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
 - [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
 - [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)

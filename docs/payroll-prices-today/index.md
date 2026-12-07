@@ -11,7 +11,7 @@ The table gives each plan and its price in the provider's own terms, read on the
 
 On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
 
-- **Buddy Punch:** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 - **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 - **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
@@ -139,6 +139,7 @@ Offers for new or switching customers, with their terms and end dates, are on [W
 Each page below gives one provider's plans, prices, offers and extra fees as its own pages showed them, with the day they were read.
 
 - [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/)
+- [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/)
 - [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
 - [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
 - [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)

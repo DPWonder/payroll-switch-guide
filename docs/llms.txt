@@ -77,6 +77,7 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 ## What one provider charges
 
 - [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/index.md): ADP pricing: its plans page showed no price on December 7, 2026. Read December 7, 2026: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per…
+- [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/index.md): Buddy Punch pricing on December 7, 2026: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month.
 - [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/index.md): Deel pricing on December 3, 2026: Deel Payroll: US: $29 per employee per month (self-service).
 - [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/index.md): Gusto pricing on December 7, 2026: Simple: $49/month base + $7/month per person (basic payroll in one state)
 - [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/index.md): Justworks pricing on December 7, 2026: Payroll: $50/month base fee + $8/month per employee.
