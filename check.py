@@ -205,6 +205,15 @@ for p in pages:
             if abs(float(tot.replace(",", "")) - (b + e * int(k))) > 0.001:
                 bad(f"listed-rate sum is wrong: {k} people ${tot} (base ${m.group(1)} + ${m.group(2)} each)")
             sums.add("$" + tot.replace(",", ""))
+    # the same sums as table rows ({{table:listed}}): | ... | $B base + $P per person | $T | $T | $T | ... (5, 10, 25 people)
+    for m in re.finditer(r"\| \$([\d,]+(?:\.\d\d)?) base \+ \$([\d,]+(?:\.\d\d)?) per person \|((?: \$[\d,]+(?:\.\d\d)? \|){3})", main):
+        b, e = float(m.group(1).replace(",", "")), float(m.group(2).replace(",", ""))
+        if f"${m.group(1)}/month base" not in readings_norm or f"${m.group(2)}" not in readings_norm:
+            bad(f"listed-rate row uses a fee that is not a reading: {m.group(0)[:60]}")
+        for k, tot in zip(build.LISTED_SIZES, re.findall(r"\$([\d,]+(?:\.\d\d)?)", m.group(3))):
+            if abs(float(tot.replace(",", "")) - (b + e * k)) > 0.001:
+                bad(f"listed-rate row sum is wrong: {k} people ${tot} (base ${m.group(1)} + ${m.group(2)} each)")
+            sums.add("$" + tot.replace(",", ""))
     if "listed base and per-person fee only; taxes, add-ons, state fees and offers are not included" not in main and sums:
         bad("listed-rate lines without their label")
     if p["type"] != "provider":            # provider pages are generated from the readings, so their figures are readings

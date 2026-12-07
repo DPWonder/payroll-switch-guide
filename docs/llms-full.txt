@@ -298,7 +298,7 @@ Checked: 2026-12-07
 
 On December 7, 2026, 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, Roll by ADP, showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
-The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
+The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures, which add a provider's listed base fee to its per-person fee for 5, 10 and 25 people where it lists both; plans differ in what they include, and a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
@@ -319,6 +319,29 @@ On December 7, 2026, 14 of the 19 payroll providers this site reads published a 
 - **[Toast Payroll](https://payrollswitchguide.com/toast-payroll-cost/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
+
+## How much is payroll for 5, 10 or 25 people at the listed rate?
+
+Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people, each row from the provider's own pricing page on the day shown. Providers are in alphabetical order. A plan priced "starting at", by quote, for one person or for contractors only is left out.
+
+| Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
+|---|---|---|---|---|---|
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 7, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 7, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 7, 2026](https://gusto.com/product/pricing) |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 7, 2026](https://www.justworks.com/pricing) |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 7, 2026](https://onpay.com/payroll/software/costs-pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 7, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 7, 2026](https://www.patriotsoftware.com/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Payroll | $50 base + $7 per person | $85 | $120 | $225 | [December 7, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Premium | $88 base + $13 per person | $153 | $218 | $413 | [December 7, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Elite | $134 base + $17 per person | $219 | $304 | $559 | [December 7, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/): Full-service payroll | $35 base + $6 per person | $65 | $95 | $185 | [December 7, 2026](https://squareup.com/us/en/payroll/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 7, 2026](https://www.surepayroll.com/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 7, 2026](https://www.surepayroll.com/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 7, 2026](https://www.surepayroll.com/switch) |
+
+These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ## Published plans and prices
 
@@ -397,6 +420,8 @@ Referral link beside Buddy Punch: This is a referral link. If your business beco
 
 ## What changed since the last reading
 
+The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)](https://payrollswitchguide.com/data/price-changes.csv), and the week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
+
 - December 5, 2026: Deel: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
 - December 5, 2026: Deel: no longer shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
 - December 5, 2026: SurePayroll: now shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
@@ -405,16 +430,6 @@ Referral link beside Buddy Punch: This is a referral link. If your business beco
 - December 5, 2026: QuickBooks Payroll: no longer shown (offer): "Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 - December 4, 2026: Deel: now shown (offer): Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.
 - December 4, 2026: Deel: no longer shown (offer): Through an existing user's referral link, a new customer gets $500 in Prepaid Billing Credits once it qualifies. This is the only stated new-customer benefit that can apply to US Payroll.
-- December 4, 2026: SurePayroll: now shown (plan): Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.
-- December 4, 2026: SurePayroll: now shown (offer): Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.
-- December 4, 2026: SurePayroll: no longer shown (offer): Site banner: 'GET 9 MONTHS FREE. START BY 12/31.' Page says 'Switch by Dec. 31 and get 9 months FREE': every alternating month is free during the first 18 months, with no commitment and cancel anytime. Links to the disclaimer page for terms.
-- December 4, 2026: ADP: now shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026.
-- December 4, 2026: ADP: no longer shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (21 days left on 2026-12-03) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
-- December 3, 2026: Deel: now shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
-- December 3, 2026: Deel: no longer shown (offer): Site-wide banner: 'Special Offer: Get 3 months free of PEO*'. It is for Deel PEO (co-employment), not for Deel Payroll - US. No offer for new or switching US Payroll customers is stated on the pricing or US payroll pages.
-- December 3, 2026: Patriot Software: now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.
-- December 3, 2026: ADP: now shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (21 days left on 2026-12-03) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
-- December 3, 2026: ADP: no longer shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (22 days left on 2026-12-02) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
 
 ## Limited-time prices the providers state
 
@@ -453,10 +468,9 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 ## How to read this table
 
-- "Base" is a monthly fee for the account. "Per employee" or "per person" is charged for each person paid.
+- "Base" is a monthly fee for the account; "per employee" or "per person" is charged for each person paid.
 - A provider with no dollar figure publishes none; this site does not estimate one.
-- Fees outside the monthly price, such as year-end forms, extra states, setup or history entry, are on each provider's own page and in its row on that provider's page here.
-- Every reading is kept, so a price that changes shows up under "What changed": [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv).
+- Fees outside the monthly price, such as year-end forms, are on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/) and each provider's cost page.
 
 ## Quick answers
 
@@ -466,7 +480,7 @@ On December 7, 2026, 14 of the 19 providers read showed a dollar price on their 
 
 ### What does it cost each month to have a company run paychecks for 5 employees?
 
-This site does not work out a total for any business. On December 7, 2026, 14 of the 19 providers read published a dollar price, and most first plan lines in the list above were written as a monthly base fee plus a monthly fee per employee or per person paid, so the figure for 5 employees depends on both parts and on what the plan includes. The prices are read once a day, each reading is dated, and earlier readings are kept in a public file. Ask the provider for a written quote.
+For the plans whose providers list a monthly base fee plus a fee per person, the table "How much is payroll for 5, 10 or 25 people at the listed rate?" above adds the two for 5 people, each row dated and linked to the provider's pricing page. Those totals leave out taxes, add-ons, state fees and offers, and the price a business pays is the one in its own quote.
 
 ### Do these prices include tax filing and year-end forms?
 

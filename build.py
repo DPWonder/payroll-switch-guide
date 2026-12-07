@@ -859,6 +859,24 @@ def listed_rate_md(p):
               f"offers are not included, and the price a business pays is the one in its own quote or agreement.")
 
 
+def listed_table():
+    """{{table:listed}} on /payroll-prices-today/: every plan line in the strict base + per-person form (listed_rates), as
+    one compact table, providers A to Z (a list, not a ranking), plans in each provider's own order. check.py redoes
+    every sum from the base and per-person fee in the same row."""
+    rows = []
+    for p in sorted(PROVIDERS, key=lambda x: x["name"].lower()):
+        name = f"[{p['name']}](/{cost_slug(p['slug'])}/)" if cost_slug(p["slug"]) in HAND else p["name"]
+        for r, plan, b, e, tot in listed_rates(p["slug"]):
+            rows.append(f"| {name}: {plan} | {money(b)} base + {money(e)} per person | "
+                        + " | ".join(money(x) for _, x in tot) + f" | [{long(r['date_read'])}]({r['url']}) |")
+    if not rows:
+        return "No provider's plan line read today lists a monthly base fee plus a per-person fee."
+    return ("| Provider: plan | Listed rate | " + " | ".join(f"{k} people" for k in LISTED_SIZES) + " | Read on the provider's page |\n"
+            + "|---" * (len(LISTED_SIZES) + 3) + "|\n" + "\n".join(rows)
+            + "\n\nThese totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and "
+              "offers are not included, and the price a business pays is the one in its own quote or agreement.")
+
+
 def cost_per(p):
     """The provider's own lines that name a fee per employee, per person or per worker (its formula, never a total);
     where none does, that is said and its plan lines are shown as they are."""
@@ -1019,8 +1037,8 @@ def offer_table():
     return out
 
 
-def history_changes():
-    """Changes between the two newest readings in research/pricing-history.csv, as Markdown."""
+def history_changes(limit=40):
+    """Changes between the two newest readings in research/pricing-history.csv, as Markdown ({{changes:N}}: the newest N)."""
     path = ROOT / "research" / "pricing-history.csv"
     if not path.exists():
         return "This is the first reading, so there is no change to report yet."
@@ -1038,7 +1056,7 @@ def history_changes():
                 out.append(f"- {long(r['date'])}: {names.get(r['provider'], r['provider'])}: {r['change']}")
     if not out:
         return f"No price shown by any provider changed between the first reading ({long(days[0])}) and the newest ({long(days[-1])}); {len(days)} readings so far."
-    return "\n".join(out[:40])
+    return "\n".join(out[:limit])
 
 
 def provider_list():
@@ -1074,6 +1092,8 @@ def expand(body, pages_by_type):
         kind, _, arg = m.group(1).partition(":")
         if kind == "table" and arg == "prices":
             return price_table()
+        if kind == "table" and arg == "listed":
+            return listed_table()
         if kind == "table" and arg == "offers":
             return offer_table()
         if kind == "table":
@@ -1083,7 +1103,7 @@ def expand(body, pages_by_type):
         if kind == "stated":
             return field_facts(arg, False)
         if kind == "changes":
-            return history_changes()
+            return history_changes(int(arg) if arg.isdigit() else 40)
         if kind == "list" and arg == "providers":
             return provider_list()
         if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list
