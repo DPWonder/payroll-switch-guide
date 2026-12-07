@@ -1466,7 +1466,8 @@ def json_ld(pg, url, published, modified):
                    "identifier": "https://doi.org/10.5281/zenodo.24948452",   # Zenodo concept DOI (all versions), 2026-12-07
                    "sameAs": ["https://doi.org/10.5281/zenodo.24948452",
                               "https://zenodo.org/records/24948453",
-                              "https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices"],
+                              "https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices",
+                              "https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts"],
                    "keywords": ["payroll", "payroll providers", "switching payroll", "payroll prices", "small business"],
                    "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}data/{n}"}
                                     for n in ("switch-times-offers-prices.csv", "provider-facts.csv", "pricing-history.csv",
