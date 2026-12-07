@@ -1,11 +1,11 @@
 ---
 title: How much does Paycom cost per month?
-seo_title: How much does Paycom payroll cost? Pricing, plans and fees
+seo_title: Paycom pricing {{n:year}}: how much does it cost per month?
 slug: paycom-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What Paycom's own pages showed about its price on {{pday:paycom,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Paycom pricing per month in {{n:year}}: what Paycom's own pages showed on {{pday:paycom,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:paycom,lead}}
 

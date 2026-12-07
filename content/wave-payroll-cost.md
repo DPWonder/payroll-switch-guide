@@ -1,11 +1,11 @@
 ---
 title: How much does Wave Payroll cost per month?
-seo_title: How much does Wave Payroll cost? Pricing, plans and fees
+seo_title: Wave Payroll pricing {{n:year}}: how much does it cost per month?
 slug: wave-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What Wave Payroll's own pages showed about its price on {{pday:wave-payroll,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Wave Payroll pricing per month in {{n:year}}: what Wave Payroll's own pages showed on {{pday:wave-payroll,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:wave-payroll,lead}}
 

@@ -1,11 +1,11 @@
 ---
 title: How much does Square Payroll cost per month?
-seo_title: How much does Square Payroll cost? Pricing, plans and fees
+seo_title: Square Payroll pricing {{n:year}}: what does it cost a month?
 slug: square-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What Square Payroll's own pages showed about its price on {{pday:square-payroll,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Square Payroll pricing per month in {{n:year}}: what its own pages showed on {{pday:square-payroll,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:square-payroll,lead}}
 

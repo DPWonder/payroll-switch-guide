@@ -1,11 +1,11 @@
 ---
 title: How much does Paycor cost per month?
-seo_title: How much does Paycor payroll cost? Pricing, plans and fees
+seo_title: Paycor pricing {{n:year}}: how much does it cost per month?
 slug: paycor-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What Paycor's own pages showed about its price on {{pday:paycor,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Paycor pricing per month in {{n:year}}: what Paycor's own pages showed on {{pday:paycor,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:paycor,lead}}
 

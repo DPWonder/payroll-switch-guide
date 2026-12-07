@@ -1,11 +1,11 @@
 ---
 title: How much does Deel cost per month?
-seo_title: How much does Deel payroll cost? Pricing, plans and fees
+seo_title: Deel payroll pricing {{n:year}}: how much does it cost per month?
 slug: deel-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What Deel's own pages showed about its price on {{pday:deel,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Deel pricing per month in {{n:year}}: what Deel's own pages showed on {{pday:deel,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:deel,lead}}
 

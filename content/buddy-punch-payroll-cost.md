@@ -1,11 +1,11 @@
 ---
 title: How much does Buddy Punch cost per month?
-seo_title: How much does Buddy Punch cost? Pricing, plans and fees
+seo_title: Buddy Punch pricing {{n:year}}: how much does it cost per month?
 slug: buddy-punch-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-07
-description: What Buddy Punch's own pages showed about its price on {{pday:buddy-punch,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Buddy Punch pricing per month in {{n:year}}: what Buddy Punch's own pages showed on {{pday:buddy-punch,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:buddy-punch,lead}}
 

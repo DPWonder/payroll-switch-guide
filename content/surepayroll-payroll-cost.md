@@ -1,11 +1,11 @@
 ---
 title: How much does SurePayroll cost per month?
-seo_title: How much does SurePayroll cost? Pricing, plans and fees
+seo_title: SurePayroll pricing {{n:year}}: how much does it cost per month?
 slug: surepayroll-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What SurePayroll's own pages showed about its price on {{pday:surepayroll,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: SurePayroll pricing per month in {{n:year}}: what SurePayroll's own pages showed on {{pday:surepayroll,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:surepayroll,lead}}
 

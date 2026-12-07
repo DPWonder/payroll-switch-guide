@@ -1,11 +1,11 @@
 ---
 title: How much does Paylocity cost per month?
-seo_title: How much does Paylocity cost? Pricing, plans and fees
+seo_title: Paylocity pricing {{n:year}}: how much does it cost per month?
 slug: paylocity-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What Paylocity's own pages showed about its price on {{pday:paylocity,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: Paylocity pricing per month in {{n:year}}: what Paylocity's own pages showed on {{pday:paylocity,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:paylocity,lead}}
 

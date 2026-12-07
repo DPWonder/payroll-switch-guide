@@ -53,9 +53,9 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 ## Quick answers
 
-### Which payroll providers publish their prices?
+### How much does payroll cost per employee?
 
-On {{n:day}}, {{n:priced}} of the {{n:n}} providers read showed a dollar price on their own public pages; {{n:unpriced}} asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
+On {{n:day}}, {{range:listed}}, the per-person fee on top of the base fee.
 
 ### What does it cost each month to have a company run paychecks for 5 employees?
 

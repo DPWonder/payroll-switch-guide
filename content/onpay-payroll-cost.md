@@ -1,11 +1,11 @@
 ---
 title: How much does OnPay cost per month?
-seo_title: How much does OnPay payroll cost? Pricing, plans and fees
+seo_title: OnPay payroll pricing {{n:year}}: how much does it cost per month?
 slug: onpay-payroll-cost
 type: question
 dated: reading
 checked: 2026-12-04
-description: What OnPay's own pages showed about its price on {{pday:onpay,plan}}: plans, any offer and the fees outside the plan price. Dated and linked.
+description: OnPay pricing per month in {{n:year}}: what OnPay's own pages showed on {{pday:onpay,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:onpay,lead}}
 
