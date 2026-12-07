@@ -5915,7 +5915,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) showed no dollar price for any plan; it asks for a quote. Other ADP products showed a price on ADP's own pages: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. (That line is from [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 6, 2026.) ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. (That line is from [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 6, 2026.) What the pricing page showed, as read: Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales).
 
-This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6039,7 +6039,7 @@ Checked: 2026-12-06
 
 On December 3, 2026, Deel's own [pricing page](https://www.deel.com/pricing/) showed these prices: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 6, 2026.) Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 6, 2026.) All 7 lines read from Deel's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Deel's own public pages show about its price, in Deel's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Deel, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Deel's own public pages show about its price, in Deel's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Deel, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Deel's pages say about switching to it is on [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6160,7 +6160,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Gusto's own [pricing page](https://gusto.com/product/pricing) showed these prices: Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 6, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Gusto's own public pages show about its price, in Gusto's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Gusto, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Gusto's own public pages show about its price, in Gusto's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Gusto, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6223,7 +6223,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does Gusto cost per employee?
 
-These are the lines on Gusto's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on Gusto's own pages that name a fee per employee, per person or per worker, as read.
 
 Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 6, 2026.
 
@@ -6232,6 +6232,14 @@ Plus: $99/month base + $12/month per person (multi-state payroll, time tracking,
 Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 6, 2026.
 
 Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 6, 2026.
+
+At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
+
+- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 6, 2026.
+- **Plus** ($99 base + $12 per person): 5 people $159, 10 people $219, 25 people $399 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 6, 2026.
+- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 6, 2026.
+
+These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does Gusto charge a setup fee?
 
@@ -6288,7 +6296,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Justworks's own [pricing page](https://www.justworks.com/pricing) showed these prices: Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). All 4 lines read from Justworks's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Justworks's own public pages show about its price, in Justworks's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Justworks, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Justworks's own public pages show about its price, in Justworks's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Justworks, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Justworks's pages say about switching to it is on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6359,7 +6367,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does Justworks cost per employee?
 
-These are the lines on Justworks's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on Justworks's own pages that name a fee per employee, per person or per worker, as read.
 
 Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
 
@@ -6368,6 +6376,12 @@ PEO Basic: $79/month per employee, no base fee. Source: [justworks.com/pricing](
 PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
 
 EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan). Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
+
+At the listed rate, Justworks's listed base fee plus its per-person fee comes to:
+
+- **Payroll** ($50 base + $8 per person): 5 people $90, 10 people $130, 25 people $250 a month. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
+
+These lines add up Justworks's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does Justworks charge a setup fee?
 
@@ -6423,7 +6437,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what OnPay's own public pages show about its price, in OnPay's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with OnPay, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what OnPay's own public pages show about its price, in OnPay's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with OnPay, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What OnPay's pages say about switching to it is on [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6481,7 +6495,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does OnPay cost per employee?
 
-These are the lines on OnPay's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on OnPay's own pages that name a fee per employee, per person or per worker, as read.
 
 Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
 
@@ -6498,6 +6512,12 @@ Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month ba
 Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
 
 Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
+
+At the listed rate, OnPay's listed base fee plus its per-person fee comes to:
+
+- **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
+
+These lines add up OnPay's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does OnPay charge a setup fee?
 
@@ -6542,7 +6562,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
 
-This page states what Patriot Software's own public pages show about its price, in Patriot Software's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Patriot Software, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Patriot Software's own public pages show about its price, in Patriot Software's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Patriot Software, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Patriot Software's pages say about switching to it is on [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6599,11 +6619,18 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does Patriot Software cost per employee?
 
-These are the lines on Patriot Software's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on Patriot Software's own pages that name a fee per employee, per person or per worker, as read.
 
 Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 6, 2026.
 
 Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 6, 2026.
+
+At the listed rate, Patriot Software's listed base fee plus its per-person fee comes to:
+
+- **Basic Payroll** ($17 base + $4 per person): 5 people $37, 10 people $57, 25 people $117 a month. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 6, 2026.
+- **Full Service Payroll** ($37 base + $5 per person): 5 people $62, 10 people $87, 25 people $162 a month. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 6, 2026.
+
+These lines add up Patriot Software's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does Patriot Software charge a setup fee?
 
@@ -6651,7 +6678,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed this price: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. All 4 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Paychex's own public pages show about its price, in Paychex's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paychex, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Paychex's own public pages show about its price, in Paychex's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paychex, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Paychex's pages say about switching to it is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6765,7 +6792,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Paycom's own [pricing page](https://www.paycom.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Pricing page: 'One price for your entire workforce'; request a meeting for a customized quote.
 
-This page states what Paycom's own public pages show about its price, in Paycom's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycom, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Paycom's own public pages show about its price, in Paycom's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycom, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Paycom's pages say about switching to it is on [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6846,7 +6873,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pricing/) showed no dollar price for any plan; it asks for a quote. The code of Paycor's own page held dollar figures that the page did not display beside its plans: Basic: $99 a month plus $5 per employee per month. Essential: $149 a month plus $7 per employee per month. COR: $199 a month plus $8 per employee per month. These figures are in the page's plan comparison table, which carries '50% OFF!' labels and which the page's own stylesheet keeps from display; a browser read the same morning showed the four plan cards with no dollar figure. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 6, 2026.) Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus $6 per employee per month. Complete: $199 monthly plus $7 per employee per month. These figures are on plan cards in the page's HTML under 'Success! 1 Month Free Payroll No Setup Fees', a part held for after the page's request form; the same cards list setup fees of $59, $99 and $199, each beside 'Fee Waived'. The two parts of the page's code do not give the same per-employee figure for Essential or the same name and figure for the $199 plan. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 6, 2026.) What the pricing page showed, as read: Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page.
 
-This page states what Paycor's own public pages show about its price, in Paycor's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycor, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Paycor's own public pages show about its price, in Paycor's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycor, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Paycor's pages say about switching to it is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6950,7 +6977,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Paylocity's own [pricing page](https://www.paylocity.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: No prices shown. Page lists product areas and has Get Pricing and Request Pricing buttons that open a demo/quote form. No dollar figure appears anywhere on the page.
 
-This page states what Paylocity's own public pages show about its price, in Paylocity's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paylocity, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Paylocity's own public pages show about its price, in Paylocity's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paylocity, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Paylocity's pages say about switching to it is on [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7069,7 +7096,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months).
 
-This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7128,13 +7155,21 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does QuickBooks Payroll cost per employee?
 
-These are the lines on QuickBooks Payroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on QuickBooks Payroll's own pages that name a fee per employee, per person or per worker, as read.
 
 Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
 
 Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
 
 Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
+
+At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee comes to:
+
+- **Workforce Payroll** ($50 base + $7 per person): 5 people $85, 10 people $120, 25 people $225 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
+- **Workforce Premium** ($88 base + $13 per person): 5 people $153, 10 people $218, 25 people $413 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
+- **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
+
+These lines add up QuickBooks Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does QuickBooks Payroll charge a setup fee?
 
@@ -7180,7 +7215,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 6 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Remote's own public pages show about its price, in Remote's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Remote, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Remote's own public pages show about its price, in Remote's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Remote, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Remote's pages say about switching to it is on [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7305,7 +7340,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) showed these prices: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. (That line is from [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 6, 2026.)
 
-This page states what Rippling's own public pages show about its price, in Rippling's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Rippling's own public pages show about its price, in Rippling's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Rippling's pages say about switching to it is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7420,7 +7455,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Square Payroll's own [pricing page](https://squareup.com/us/en/payroll/pricing) showed these prices: Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown).
 
-This page states what Square Payroll's own public pages show about its price, in Square Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Square Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Square Payroll's own public pages show about its price, in Square Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Square Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Square Payroll's pages say about switching to it is on [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7481,11 +7516,17 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does Square Payroll cost per employee?
 
-These are the lines on Square Payroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on Square Payroll's own pages that name a fee per employee, per person or per worker, as read.
 
 Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 6, 2026.
 
 Contractor-only payroll: $6/month per person paid (no base fee shown). Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 6, 2026.
+
+At the listed rate, Square Payroll's listed base fee plus its per-person fee comes to:
+
+- **Full-service payroll** ($35 base + $6 per person): 5 people $65, 10 people $95, 25 people $185 a month. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 6, 2026.
+
+These lines add up Square Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does Square Payroll charge a setup fee?
 
@@ -7539,7 +7580,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, SurePayroll's own [pricing page](https://www.surepayroll.com/pricing) showed these prices: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. (That line is from [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 6, 2026.) All 4 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what SurePayroll's own public pages show about its price, in SurePayroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with SurePayroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what SurePayroll's own public pages show about its price, in SurePayroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with SurePayroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What SurePayroll's pages say about switching to it is on [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7604,13 +7645,21 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does SurePayroll cost per employee?
 
-These are the lines on SurePayroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on SurePayroll's own pages that name a fee per employee, per person or per worker, as read.
 
 Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
 
 Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
 
 No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 6, 2026.
+
+At the listed rate, SurePayroll's listed base fee plus its per-person fee comes to:
+
+- **Full Service** ($29 base + $7 per person): 5 people $64, 10 people $99, 25 people $204 a month. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
+- **Full Service payroll + SureHR** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 6, 2026.
+- **No Tax Filing** ($20 base + $4 per person): 5 people $40, 10 people $60, 25 people $120 a month. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 6, 2026.
+
+These lines add up SurePayroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does SurePayroll charge a setup fee?
 
@@ -7661,7 +7710,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com/pricing) showed this price: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract.
 
-This page states what Toast Payroll's own public pages show about its price, in Toast Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Toast Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Toast Payroll's own public pages show about its price, in Toast Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Toast Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Toast Payroll's pages say about switching to it is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7750,7 +7799,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pricing) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: PEO pricing page: flat per-employee-per-month (PEPM) admin fee, never a percent of payroll; 'Get My Quote'.
 
-This page states what TriNet's own public pages show about its price, in TriNet's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with TriNet, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what TriNet's own public pages show about its price, in TriNet's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with TriNet, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What TriNet's pages say about switching to it is on [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -7835,7 +7884,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 6, 2026.)
 
-This page states what Wave Payroll's own public pages show about its price, in Wave Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Wave Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Wave Payroll's own public pages show about its price, in Wave Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Wave Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Wave Payroll's pages say about switching to it is on [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

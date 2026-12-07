@@ -5,7 +5,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, Justworks's own [pricing page](https://www.justworks.com/pricing) showed these prices: Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). All 4 lines read from Justworks's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Justworks's own public pages show about its price, in Justworks's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Justworks, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Justworks's own public pages show about its price, in Justworks's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Justworks, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What Justworks's pages say about switching to it is on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -76,7 +76,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does Justworks cost per employee?
 
-These are the lines on Justworks's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on Justworks's own pages that name a fee per employee, per person or per worker, as read.
 
 Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
 
@@ -85,6 +85,12 @@ PEO Basic: $79/month per employee, no base fee. Source: [justworks.com/pricing](
 PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
 
 EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan). Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
+
+At the listed rate, Justworks's listed base fee plus its per-person fee comes to:
+
+- **Payroll** ($50 base + $8 per person): 5 people $90, 10 people $130, 25 people $250 a month. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 6, 2026.
+
+These lines add up Justworks's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does Justworks charge a setup fee?
 

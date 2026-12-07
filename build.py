@@ -583,7 +583,7 @@ def who_should_not(p):
 # J. <provider>-payroll-cost ("How much does <Provider> cost per month?"), written by owner/tools/make_cost.py. The
 # page's own words are fixed; everything about the provider is a {{cost:<provider-slug>,<part>}} token made here from
 # its public pricing, offer and setup rows on every build, so a price that is re-read changes the page with no hand
-# edit. No part works out a total, ranks or compares: each shows the provider's own lines, the page and the day read.
+# edit. No part ranks or compares, and the only totals are the labelled 'At the listed rate' lines (listed_rate_md).
 COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "price_of_other_product", "price_in_page_code", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
                "who_does_setup_and_cost")
 PER_PERSON = re.compile(r"\bper[- ](?:\w+[- ])?(?:employee|person|worker|user|member|head)\b"
@@ -787,6 +787,43 @@ def cost_setup(p):
     return "\n\n".join(out)
 
 
+# "At the listed rate" (agreed with the outside reviewer 2026-12-06, plan item 5): only a plan line that reads exactly
+# "<Plan>: $B/month base + $P per person/employee/worker" gets three totals, B + P x 5, 10 and 25 people. A quote-only,
+# "starting at", sale, solo or contractor-only line gets none. check.py recomputes every figure from the readings.
+LISTED_RATE = re.compile(r"^(?P<plan>[^:$]{2,70}): \$(?P<base>\d+(?:\.\d\d)?)/month base(?: fee)? \+ "
+                         r"\$(?P<per>\d+(?:\.\d\d)?)(?:/month)? per (?:person|employee|worker)\b")
+LISTED_SIZES = (5, 10, 25)
+
+
+def money(x):
+    return f"${x:,.2f}".replace(".00", "")
+
+
+def listed_rates(slug):
+    """[(row, plan, base, per, [(people, total)...])] for each plan line in the strict base + per-person form."""
+    out = []
+    for r in public_rows(slug, "plan"):
+        m = LISTED_RATE.match(r["value"])
+        if not m or re.search(r"\b(?:solo|contractor|bundle)", m["plan"], re.I) or "not a team plan" in r["value"]:
+            continue
+        b, e = float(m["base"]), float(m["per"])
+        out.append((r, m["plan"].split(" (")[0].strip(), b, e, [(k, b + e * k) for k in LISTED_SIZES]))
+    return out
+
+
+def listed_rate_md(p):
+    """The labelled arithmetic lines, or '' when the provider lists no plan as a base fee plus a per-person fee."""
+    lr = listed_rates(p["slug"])
+    if not lr:
+        return ""
+    lines = [f"- **{plan}** ({money(b)} base + {money(e)} per person): "
+             + ", ".join(f"{k} people {money(t)}" for k, t in tot) + f" a month. Source: {src(r)}, read {long(r['date_read'])}."
+             for r, plan, b, e, tot in lr]
+    return (f"At the listed rate, {p['name']}'s listed base fee plus its per-person fee comes to:\n\n" + "\n".join(lines)
+            + f"\n\nThese lines add up {p['name']}'s listed base and per-person fee only; taxes, add-ons, state fees and "
+              f"offers are not included, and the price a business pays is the one in its own quote or agreement.")
+
+
 def cost_per(p):
     """The provider's own lines that name a fee per employee, per person or per worker (its formula, never a total);
     where none does, that is said and its plan lines are shown as they are."""
@@ -794,8 +831,10 @@ def cost_per(p):
     for f in ("plan", "pricing_note"):
         hits = [r for r in public_rows(slug, f) if PER_PERSON.search(r["value"])]
         if hits:
-            return (f"These are the lines on {n}'s own pages that name a fee per employee, per person or per worker, as read. "
-                    f"This site works out no total from them.\n\n" + "\n\n".join(sourced(r) for r in hits))
+            lr = listed_rate_md(p) if f == "plan" else ""
+            return (f"These are the lines on {n}'s own pages that name a fee per employee, per person or per worker, as read."
+                    + ("" if lr else " This site works out no total from them.") + "\n\n" + "\n\n".join(sourced(r) for r in hits)
+                    + ("\n\n" + lr if lr else ""))
     return (f"No line read from {n}'s pages on {long(read_day(slug))} named a fee per employee, per person or per worker. "
             f"What its pages showed for its plans:\n\n" + fact_paragraphs(p, "plan"))
 

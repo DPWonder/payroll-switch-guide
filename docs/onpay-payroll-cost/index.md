@@ -5,7 +5,7 @@ Checked: 2026-12-06
 
 On December 6, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what OnPay's own public pages show about its price, in OnPay's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for a business of any size and does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with OnPay, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what OnPay's own public pages show about its price, in OnPay's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with OnPay, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What OnPay's pages say about switching to it is on [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -63,7 +63,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does OnPay cost per employee?
 
-These are the lines on OnPay's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on OnPay's own pages that name a fee per employee, per person or per worker, as read.
 
 Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
 
@@ -80,6 +80,12 @@ Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month ba
 Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
 
 Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
+
+At the listed rate, OnPay's listed base fee plus its per-person fee comes to:
+
+- **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 6, 2026.
+
+These lines add up OnPay's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does OnPay charge a setup fee?
 

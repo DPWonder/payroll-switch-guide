@@ -194,8 +194,23 @@ for p in pages:
         bad(f"{n} quick answers (3 needed)")
     if p["title"] != "" and p["type"] in ("provider", "question", "tracker", "offers") and not p["title"].rstrip().endswith("?"):
         bad("title is not the searcher's question")
+    # "At the listed rate" lines (plan item 5, 2026-12-06): check.py redoes each sum itself. The base and per-person
+    # fee must be a reading, every "N people $T" must equal base + fee x N, and only those totals are let through.
+    sums = set()
+    for m in re.finditer(r"\(\$(\d+(?:\.\d\d)?) base \+ \$(\d+(?:\.\d\d)?) per person\): ([^\n]*?) a month\.", main):
+        b, e = float(m.group(1)), float(m.group(2))
+        if f"${m.group(1)}/month base" not in readings_norm or f"${m.group(2)}" not in readings_norm:
+            bad(f"listed-rate line uses a fee that is not a reading: {m.group(0)[:60]}")
+        for k, tot in re.findall(r"(\d+) people \$([\d,]+(?:\.\d\d)?)", m.group(3)):
+            if abs(float(tot.replace(",", "")) - (b + e * int(k))) > 0.001:
+                bad(f"listed-rate sum is wrong: {k} people ${tot} (base ${m.group(1)} + ${m.group(2)} each)")
+            sums.add("$" + tot.replace(",", ""))
+    if "listed base and per-person fee only; taxes, add-ons, state fees and offers are not included" not in main and sums:
+        bad("listed-rate lines without their label")
     if p["type"] != "provider":            # provider pages are generated from the readings, so their figures are readings
         for m in re.finditer(r"\$\d[\d,]*(?:\.\d+)?", main):
+            if m.group(0).replace(",", "") in sums:
+                continue
             if m.group(0).replace(",", "") not in readings_norm:
                 bad(f"dollar figure {m.group(0)} is not in any reading")
     c = p.get("cta")
