@@ -54,6 +54,12 @@ Signing the form does not hand over the duty. The IRS pages say:
 
 How to look at the deposits yourself is on [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 
+What Rippling's own pages say it does with the old provider's year-to-date payroll data: Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026.
+
+Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 7, 2026. How a switch to Rippling runs, in its own words, is on [How do I switch to Rippling?](https://payrollswitchguide.com/switch-to-rippling/)
+
 ## Who should not switch now
 
 - An employer that does not know which period the new provider will write on its Form 8655, and so which provider files the return for the quarter of the switch.

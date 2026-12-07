@@ -5,11 +5,11 @@ Checked: 2026-12-07
 
 On December 7, 2026, 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
-The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures, which add a provider's listed base fee to its per-person fee for 5, 10 and 25 people where it lists both; plans differ in what they include, and a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
+The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures; a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
+On December 7, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. 14 of the 19 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
 
 - **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
@@ -29,7 +29,7 @@ On December 7, 2026, 14 of the 19 payroll providers this site reads published a 
 
 ## How much is payroll for 5, 10 or 25 people at the listed rate?
 
-Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people, each row from the provider's own pricing page on the day shown. Providers are in alphabetical order. A plan priced "starting at", by quote, for one person or for contractors only is left out.
+Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people, each row from the provider's own pricing page on the day shown. A plan priced "starting at", by quote, for one person or for contractors only is left out.
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|

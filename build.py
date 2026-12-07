@@ -913,6 +913,21 @@ def listed_table():
               "offers are not included, and the price a business pays is the one in its own quote or agreement.")
 
 
+def listed_range():
+    """{{range:listed}} (cite-gap helper 2026-12-07: every page the engines cite for "how much does a payroll service
+    cost" opens with a dollar range). The lowest and highest listed base fee and per-person fee across the same plan
+    lines as {{table:listed}}; each end is a reading, nothing is added up, and no provider is named, so it ranks none."""
+    lr = [(r, b, e) for p in PROVIDERS for r, _, b, e, _ in listed_rates(p["slug"])]
+    if not lr:
+        return "No provider's plan line read today lists a monthly base fee plus a per-person fee."
+    n = len({r["provider"] for r, _, _ in lr})
+    bs, es = sorted(b for _, b, _ in lr), sorted(e for _, _, e in lr)
+    day = long(max(r["date_read"] for r, _, _ in lr))
+    return (f"the plans that {n} payroll providers list on their own pricing pages as a monthly base fee plus a fee per "
+            f"person paid ran from {money(bs[0])} to {money(bs[-1])} a month in base fees and from {money(es[0])} to "
+            f"{money(es[-1])} per person")
+
+
 def cost_per(p):
     """The provider's own lines that name a fee per employee, per person or per worker (its formula, never a total);
     where none does, that is said and its plan lines are shown as they are."""
@@ -1130,6 +1145,8 @@ def expand(body, pages_by_type):
             return price_table()
         if kind == "table" and arg == "listed":
             return listed_table()
+        if kind == "range" and arg == "listed":
+            return listed_range()
         if kind == "table" and arg == "offers":
             return offer_table()
         if kind == "table":

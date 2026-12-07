@@ -56,6 +56,8 @@ Signing the form does not hand over the duty. The IRS pages say:
 
 How to look at the deposits yourself is on [How do I check my payroll taxes were paid when I switch providers?](/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 
+What Rippling's own pages say it does with the old provider's year-to-date payroll data: {{pfacts:rippling,history_migration}} How a switch to Rippling runs, in its own words, is on [How do I switch to Rippling?](/switch-to-rippling/)
+
 ## Who should not switch now
 
 - An employer that does not know which period the new provider will write on its Form 8655, and so which provider files the return for the quarter of the switch.
