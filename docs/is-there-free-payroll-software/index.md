@@ -1,19 +1,25 @@
 # Is there free payroll software?
 
 Source: https://payrollswitchguide.com/is-there-free-payroll-software/
-Checked: 2026-12-04
+Checked: 2026-12-07
 
-On December 4, 2026, none of the 12 payroll providers that publish a price, out of the 18 this site reads, showed a free plan in this site's latest readings; four of them (OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
-Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 18 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Is there free payroll software?
 
-Among the providers read, a free plan with no end: none shown. Six providers showed no dollar price at all (ADP, Paycom, Paycor, Paylocity, TriNet, and Toast, whose pricing page could not be read), so their pages show neither a price nor a free plan. What the other 12 charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Among the providers read, a free plan with no end: none shown. 5 providers showed no dollar price at all (ADP, Paycom, Paycor, Paylocity and TriNet), so their pages show neither a price nor a free plan. What the other 14 charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Payroll providers with a free trial or a free first month
 
 In alphabetical order; this is a list, not a ranking.
+
+### Buddy Punch
+
+14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
 ### OnPay
 
@@ -108,11 +114,11 @@ An employer can run payroll itself and file with the IRS directly. What the IRS 
 
 ### Is there payroll software that is free forever?
 
-Among the 18 providers this site reads, none showed a free plan with no end in the readings of December 4, 2026. Twelve publish a monthly price and six showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 7, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
 
 ### Which payroll providers have a free trial?
 
-In the readings of December 4, 2026, OnPay stated a free first month, Patriot 30 days free, QuickBooks Payroll a free 30-day trial of the monthly base price, and Wave a 30-day free trial of its payroll software. Each provider's terms are quoted above with a link to its page.
+In the latest readings, Buddy Punch stated 14 days free with no credit card required (December 7, 2026), OnPay stated a free first month, Patriot 30 days free, QuickBooks Payroll a free 30-day trial of the monthly base price, and Wave a 30-day free trial of its payroll software. Each provider's terms are quoted above with a link to its page.
 
 ### What does a free month of payroll usually leave out?
 
@@ -120,6 +126,7 @@ It depends on the provider's terms. In the readings above, QuickBooks Payroll's 
 
 ## Sources
 
+- [Buddy Punch: pricing](https://buddypunch.com/pricing/)
 - [OnPay: offer page](https://onpay.com/get-started/)
 - [Patriot: pricing](https://www.patriotsoftware.com/pricing/)
 - [QuickBooks Payroll: pricing](https://quickbooks.intuit.com/payroll/pricing/)
@@ -127,6 +134,6 @@ It depends on the provider's terms. In the readings above, QuickBooks Payroll's 
 - [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
 - [Paylocity: offer page](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/)
 - [SurePayroll: offer terms](https://www.surepayroll.com/legal/disclaimer)
-- [Every reading for all 18 providers (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Every reading for all 19 providers (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

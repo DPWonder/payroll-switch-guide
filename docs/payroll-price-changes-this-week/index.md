@@ -5,7 +5,7 @@ Checked: 2026-12-07
 
 On December 7, 2026, QuickBooks Payroll's sale banner read "SALE EXTENDED" with "Ends 12/07", and SurePayroll's pricing page showed its No Tax Filing plan next to Full Service ([QuickBooks pricing page](https://quickbooks.intuit.com/payroll/pricing/), [SurePayroll pricing page](https://www.surepayroll.com/pricing)).
 
-This site reads the public pricing and offer pages of 18 US payroll providers and writes down each change it sees, with the date it was read. A change here means the provider's page said something different from the reading before; it does not mean the price you are quoted will match. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This site reads the public pricing and offer pages of 19 US payroll providers and writes down each change it sees, with the date it was read. A change here means the provider's page said something different from the reading before; it does not mean the price you are quoted will match. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What changed in payroll prices and offers this week?
 

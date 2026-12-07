@@ -29,7 +29,7 @@ For a January 1 start see [When do I have to switch payroll to start on January 
 
 ## Who should not switch now
 
-- An employer that has not agreed with both providers, in writing, which one files the first-quarter Form 941 and the state returns for that quarter.
+- An employer that has not agreed with both providers, in writing, which one files the first-quarter Form 941 and the state returns for that quarter. What each provider's own page says about who files the quarter of a switch is on [Who files Form 941 for the quarter I switch payroll providers?](/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 - An employer that cannot get pay reports from the old provider for every payroll run since January 1, including people who have left.
 - An employer with an open tax notice or a correction in progress with the old provider, which may need the old provider to fix an earlier quarter.
 - An employer with a year-end filing from the old provider still outstanding.
