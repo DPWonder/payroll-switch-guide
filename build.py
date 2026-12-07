@@ -2161,6 +2161,8 @@ def main():
     L += [f"- [All provider readings (CSV)]({SITE}data/provider-facts.csv): one row per fact, with the provider's page and the date read.",
           f"- [Price history (CSV)]({SITE}data/pricing-history.csv): each provider's published plan prices, one reading a day.",
           f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.",
+          f"- [Switch times, offers and prices (CSV)]({SITE}data/switch-times-offers-prices.csv): each provider's stated switch or setup time, offer and price in one table, dated and linked.",
+          f"- [Price changes (CSV)]({SITE}data/price-changes.csv): every change in a published price or offer since the reading before.",
           f"- [Price and offer changes (RSS)]({SITE}feed.xml): one item each time a provider's own page shows a new price or offer, dated.",
           f"- [Prices by provider (JSON)]({SITE}data/prices-by-provider.json): each provider's published plan prices as its own page showed them, with the date read and the link.",
           f"- [Offers today (JSON)]({SITE}data/offers-today.json): each offer for new or switching customers a provider's own page stated, with terms, date read and link.",
