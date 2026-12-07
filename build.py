@@ -1827,6 +1827,7 @@ def page_html(pg, published, modified=None):
 <meta name="twitter:image" content="{SITE}{OG_IMAGE}">
 <meta name="theme-color" content="#fbf9f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="{BASE}favicon.ico" sizes="48x48">
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{BASE}{FONT}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{BASE}style.css?v={CSS_V}">
@@ -2031,7 +2032,8 @@ def main():
     mod_path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     shutil.copy(ROOT / "style.css", OUT / "style.css")
     shutil.copy(ROOT / "planner.js", OUT / "planner.js")
-    for name in (OG_IMAGE, LOGO):               # D: the link-preview image and the square logo
+    for name in (OG_IMAGE, LOGO, "favicon.ico"):  # D: the link-preview image, the square logo, and /favicon.ico
+                                                  # (16/32/48 px from logo.png; crawlers ask for it, 12-07 it was a 404)
         shutil.copy(ROOT / name, OUT / name)
     shutil.copytree(ROOT / "fonts", OUT / "fonts")
     (OUT / "favicon.svg").write_text(FAVICON)
