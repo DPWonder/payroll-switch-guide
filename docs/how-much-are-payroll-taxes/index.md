@@ -1,11 +1,11 @@
 # How much are payroll taxes?
 
 Source: https://payrollswitchguide.com/how-much-are-payroll-taxes/
-Checked: 2026-12-04
+Checked: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 said that for 2026 social security tax is 6.2% each for the employer and the employee on wages up to $184,500, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
-The tables below give each federal rate and wage base as the IRS and SSA pages printed it, with the year it applies to. Nothing here is worked out for a particular business, and federal income tax withholding has no single rate: it is figured from each employee's Form W-4. Every figure was read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+The tables below give each federal rate and wage base as the IRS and SSA pages printed it, with the year it applies to. Nothing here is worked out for a particular business, and federal income tax withholding has no single rate: it is figured from each employee's Form W-4. Every rate and wage base was read on December 4, 2026; the rules for nonprofit employers were read on December 7, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Federal payroll tax rates for 2026
 
@@ -51,6 +51,13 @@ The IRS pages read list each rate separately and print the employer-plus-employe
 
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 
+For nonprofit employers, IRS Publication 15-A (2026), section 3, read on December 7, 2026, gives these rules:
+
+- Pub. 15-A (2026), section 3: "Many nonprofit organizations are exempt from federal income tax. Although they don't have to pay federal income tax themselves, they must still withhold federal income tax from the pay of their employees". Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Pub. 15-A (2026), section 3: "Wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes unless" the organization pays an employee "less than $100 in a calendar year", or it is a church or church-controlled organization that has filed Form 8274 to elect exemption from social security and Medicare taxes. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Pub. 15-A (2026), section 3: "An organization that is exempt from federal income tax under section 501(c)(3) of the Internal Revenue Code is also exempt from FUTA tax. This exemption can't be waived." It is subject to FUTA tax when it pays wages to employees on behalf of a non-section 501(c)(3) organization, for example as a section 3504 agent or a common paymaster. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Pub. 15-A (2026), section 3: nonprofit organizations that aren't section 501(c)(3) organizations "aren't exempt from withholding federal income, social security, or Medicare tax from their employees' pay, or from paying FUTA tax." Two special rules apply: wages under $100 in a calendar year are not subject to social security and Medicare taxes, and wages under $50 in a calendar quarter are not subject to FUTA tax for that quarter. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+
 More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Who should not switch now
@@ -70,14 +77,15 @@ IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federa
 
 The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). For 2027 it is $192,300, in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
 
-### What is the FUTA tax rate?
+### Do nonprofits pay payroll taxes?
 
-IRS Publication 15 (2026), read on December 4, 2026, says the FUTA tax rate for 2026 is 6.0% on the first $7,000 paid to each employee during the year. An employer entitled to the maximum 5.4% credit for state unemployment tax pays 0.6%. Only the employer pays FUTA tax; it is not withheld from wages.
+IRS Publication 15-A (2026), read on December 7, 2026, says wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes, unless an employee is paid less than $100 in a calendar year or the organization is a church or church-controlled organization that has filed Form 8274 to elect exemption. A section 501(c)(3) organization is exempt from FUTA tax. Nonprofits that are not section 501(c)(3) organizations are not exempt from social security, Medicare or FUTA tax, apart from two small-wage rules, and the publication says exempt organizations must still withhold federal income tax from their employees' pay. More on FUTA is on [What is FUTA tax?](https://payrollswitchguide.com/what-is-futa-tax/)
 
 ## Sources
 
 - [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
+- [IRS: Publication 15-A (2026), Employer's Supplemental Tax Guide, section 3](https://www.irs.gov/publications/p15a)
 - [IRS: Topic no. 759, Form 940 and FUTA tax](https://www.irs.gov/taxtopics/tc759)
 - [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
 - [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)

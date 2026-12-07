@@ -1,11 +1,11 @@
 # When are payroll tax deposits, Form 941 and W-2s due?
 
 Source: https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/
-Checked: 2026-12-04
+Checked: 2026-12-07
 
 On December 4, 2026, IRS pages said monthly schedule depositors deposit payroll taxes by the 15th day of the following month and semiweekly schedule depositors by the following Wednesday or Friday, Form 941 is due April 30, July 31, October 31 and January 31, and 2026 Forms W-2 are due to the Social Security Administration and to employees by February 1, 2027 ([IRS, Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates); [IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
-Deposits and returns run on separate calendars: the deposit moves the money, the return reports it. This page gives both as the IRS pages state them, read on December 4, 2026. They are federal dates; for state rules Publication 15 says to contact the state or local tax department. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Deposits and returns run on separate calendars: the deposit moves the money, the return reports it. This page gives both as the IRS pages state them, read on December 4, 2026; the IRS calendar for 2027 was read on December 7, 2026. They are federal dates; for state rules Publication 15 says to contact the state or local tax department. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Deposits of withheld income tax, social security and Medicare taxes
 
@@ -53,6 +53,31 @@ The readings behind the table:
 
 The IRS due-dates page gives January 31 as the yearly date and says a date on a Saturday, Sunday or legal holiday moves to the next business day; the 2026 form instructions print February 1, 2027 and February 10, 2027.
 
+## Payroll tax calendar for 2027: Form 941, Form 940 and W-2 dates
+
+IRS Publication 509 (2027), Tax Calendars, read on December 7, 2026, prints these employer dates for 2027. The IRS says its calendars already make the adjustments for Saturdays, Sundays and legal holidays; no date here is worked out by this site.
+
+| Date in 2027 | What the IRS calendar lists | Later date if the tax was deposited timely, properly and in full |
+|---|---|---|
+| February 1 | Form 941 for the fourth quarter of 2026; Form 940 for 2026; Form 944 for 2026 (certain small employers); Forms W-2 for 2026 to employees; Form W-3 with Copy A of every 2026 Form W-2 | February 10 for Forms 941, 940 and 944 |
+| April 30 | Form 941 for the first quarter of 2027; FUTA tax owed through March, if more than $500, deposited | May 10 for Form 941 |
+| August 2 | Form 941 for the second quarter of 2027; FUTA tax owed through June, if more than $500, deposited | August 10 for Form 941 |
+| November 1 | Form 941 for the third quarter of 2027; FUTA tax owed through September, if more than $500, deposited | November 10 for Form 941 |
+
+Monthly schedule depositors' dates in the same calendar: January 15, February 16, March 15, April 15, May 17, June 15, July 15, August 16, September 15, October 15, November 15 and December 15, each for the payments made in the month before. Semiweekly schedule depositors use Table 2 of the publication instead. The 2027 calendar lists no Form 941 date for the fourth quarter of 2027.
+
+**Legal holidays in 2027 that move a due date:** January 1, January 18, February 15, April 16, May 31, June 18, July 5, September 6, October 11, November 11, November 25, December 24 and December 31, the legal holidays of the District of Columbia as Publication 509 lists them.
+
+Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/pub/irs-pdf/p509.pdf), Employer's Tax Calendar (the PDF the IRS posted still carries a "Draft" header on each page), and the [web version](https://www.irs.gov/publications/p509), read December 7, 2026. The readings behind the table:
+
+- Pub. 509 (2027), Employer's Tax Calendar: file Form 941 for the fourth quarter of 2026 by February 1, 2027; for the first quarter of 2027 by April 30; for the second quarter of 2027 by August 2; and for the third quarter of 2027 by November 1. Each entry says that if the tax for the quarter was deposited "timely, properly, and in full", the return may be filed by February 10, May 10, August 10 or November 10. The 2027 calendar lists no Form 941 date for the fourth quarter of 2027. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
+- Pub. 509 (2027), Employer's Tax Calendar, February 1, 2027, all employers: "Give your employees their copies of Form W-2 for 2026" and "File Form W-3, Transmittal of Wage and Tax Statements, along with Copy A of all the Forms W-2 you issued for 2026." The same day: "File Form 940 for 2026", and certain small employers file Form 944 for 2026; for both, an employer that deposited the tax for the year "timely, properly, and in full" has until February 10. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
+- Pub. 509 (2027), Employer's Tax Calendar: "If the monthly deposit rule applies, deposit the tax" (social security, Medicare and withheld income tax) on January 15 for payments made in December 2026, then on February 16, March 15, April 15, May 17, June 15, July 15, August 16, September 15, October 15, November 15 and December 15, 2027, each for the payments made in the month before. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
+- Pub. 509 (2027), Employer's Tax Calendar, federal unemployment (FUTA) tax: "Deposit the tax owed through March if more than $500" by April 30, 2027; the tax owed through June by August 2; and the tax owed through September by November 1. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
+- Pub. 509 (2027): "The calendars provided in this publication make the adjustments for Saturdays, Sundays, and legal holidays." A semiweekly schedule depositor uses Table 2 near the end of the publication for its deposit dates, but "if you accumulate $100,000 or more of taxes on any day during a deposit period, you must deposit the tax by the next business day instead of the date shown in Table 2". Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
+- Pub. 509 (2027), "Legal holidays occurring in 2027": January 1, January 18, February 15, April 16 (District of Columbia Emancipation Day), May 31, June 18 (Juneteenth, observed), July 5 (Independence Day, observed), September 6, October 11, November 11, November 25, December 24 (Christmas Day, observed) and December 31 (New Year's Day 2028, observed). "The term 'legal holiday' means any legal holiday in the District of Columbia". Source: [IRS, irs.gov/publications/p509](https://www.irs.gov/publications/p509).
+- Pub. 509 (2027): a due date on a Saturday, Sunday or legal holiday is met by acting on the next day that is not one. A statewide legal holiday delays a due date for filing a return only if the IRS office where the return is filed is in that state, and "A statewide legal holiday doesn't delay a due date for making a federal tax deposit". Source: [IRS, irs.gov/publications/p509](https://www.irs.gov/publications/p509).
+
 ## How a deposit is made, and by what time
 
 - All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
@@ -64,7 +89,7 @@ The IRS due-dates page gives January 31 as the yearly date and says a date on a 
 
 ## What the pages do not give
 
-The pages read give no deposit or filing dates for state income tax withholding or state unemployment tax; Publication 15 says to contact the state or local tax department. The Form 941 instructions print no dated calendar for 2027: they give the four dates and the next-business-day rule.
+The pages read give no deposit or filing dates for state income tax withholding or state unemployment tax; Publication 15 says to contact the state or local tax department. The Form 941 instructions print no dated calendar for 2027: they give the four dates and the next-business-day rule. The dated 2027 calendar above comes from Publication 509 (2027); its web version gives the legal holidays but not the dated entries, which are in the PDF.
 
 What happens on each payday is on [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/) What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -86,13 +111,14 @@ IRS Publication 15 (2026), read on December 4, 2026, gives two schedules. A mont
 
 Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
-### What is the W-2 deadline for 2026 wages?
+### What are the Form 941 due dates for 2027?
 
-February 1, 2027. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, give that date both for filing 2026 Forms W-2 and W-3 with the Social Security Administration, on paper or electronically, and for furnishing Copies B, C and 2 to employees.
+IRS Publication 509 (2027), read on December 7, 2026, lists Form 941 due on February 1, 2027 for the fourth quarter of 2026, April 30, 2027 for the first quarter of 2027, August 2, 2027 for the second quarter and November 1, 2027 for the third quarter. An employer that deposited the quarter's tax timely, properly and in full has until February 10, May 10, August 10 and November 10. The 2027 calendar lists no Form 941 date for the fourth quarter of 2027.
 
 ## Sources
 
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
+- [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509) and its [PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf)
 - [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 757, Forms 941 and 944 deposit requirements](https://www.irs.gov/taxtopics/tc757)
 - [IRS: Topic no. 758, Form 941 and Form 944](https://www.irs.gov/taxtopics/tc758)

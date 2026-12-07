@@ -81,7 +81,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/index.md): The federal unemployment (FUTA) tax rate, wage base, state credit, deposit rule and Form 940 due date for 2026, as IRS pages state them.
 - [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/index.md): What payroll software does, in 12 US payroll providers' own words, and what the IRS says stays the employer's job when a provider runs payroll.
 - [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/index.md): Employer payroll taxes for 2026 on IRS pages: 6.2% social security up to $184,500, 1.45% Medicare, 6.0% FUTA on $7,000 (0.6% after state credit).
-- [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/index.md): Federal deposit schedules and the due dates of Form 941, Form 944, Form 940 and Forms W-2 for 2026 wages, as IRS pages state them.
+- [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/index.md): Federal deposit schedules, the due dates of Forms 941, 944, 940 and W-2 for 2026 wages, and the IRS payroll tax calendar for 2027, as IRS pages state them.
 - [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/index.md): The IRS says employers must furnish 2026 W-2s by February 1, 2027; a form mailed by then counts, so it may arrive a few days later. Read December 4, 2026.
 
 ## What one provider charges
@@ -167,7 +167,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 178 KB.
 - [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 9 pages, 193 KB.
 - [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 2 pages, 56 KB.
-- [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 170 KB.
+- [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 178 KB.
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 13 pages, 186 KB.
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 6 pages, 71 KB.
 - [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 191 KB.
