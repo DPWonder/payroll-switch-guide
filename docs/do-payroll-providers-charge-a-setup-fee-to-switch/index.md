@@ -3,9 +3,35 @@
 Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
 Checked: 2026-12-07
 
-On December 7, 2026, this site's readings of 19 payroll providers' own public pages showed 8 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote and Wave Payroll. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, some payroll providers' own pages said they charge no setup fee and some named one: this site's readings of 19 providers' public pages showed 9 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote, Wave Payroll and Buddy Punch. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
+
+## Setup fee by provider, as each one's own page states it
+
+One line per provider, A to Z, with the page and the day it was read. "Not stated" means the pages read gave no setup fee either way; ask that provider for a written quote.
+
+| Provider | What its own page says about a setup fee | Source, read |
+|---|---|---|
+| [ADP](https://payrollswitchguide.com/switch-to-adp/) | Not stated. Its cost FAQ says costs vary with payroll frequency, headcount and services; its implementation experts guide the move | [ADP: switching to ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026 |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | No setup fees (pricing page FAQ) | [Buddy Punch pricing](https://buddypunch.com/pricing/), read December 7, 2026 |
+| [Deel](https://payrollswitchguide.com/switch-to-deel/) | Not stated. Deel's Payroll Implementation Manager imports prior-provider payroll data | [Deel US payroll](https://www.deel.com/solutions/payroll/us/), read December 7, 2026 |
+| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | "Free account setup" (pricing page); no extra fees for setup (switching page). State tax registration is a separately priced service | [Gusto pricing](https://gusto.com/product/pricing), read December 7, 2026; [Gusto's switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026 |
+| [Justworks](https://payrollswitchguide.com/switch-to-justworks/) | No additional fees to get set up (pricing page). Payroll-only: state tax account registration for an extra fee, amount not stated | [Justworks pricing](https://www.justworks.com/pricing), read December 7, 2026 |
+| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | Account setup and data migration at no charge; no implementation fees listed | [OnPay pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026 |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | No setup fees; free payroll setup assistance on both payroll plans | [Patriot pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026 |
+| [Paychex](https://payrollswitchguide.com/switch-to-paychex/) | Not stated. Implementation specialists set up the account and process the first few payrolls | [Paychex: switch payroll companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026 |
+| [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | A one-time implementation fee, included in the quote; no amount shown | [Paycom pricing](https://www.paycom.com/pricing/), read December 7, 2026 |
+| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | No setup fee amount shown on the under-50 plan cards | [Paycor's switching article](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026 |
+| [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/) | Its new-client promotion terms list implementation fees and setup fees among charges the free month does not cover; no amounts, and not said to apply to every client | [Paylocity promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026 |
+| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | No separate setup fee shown. On Workforce Elite a payroll expert completes setup | [QuickBooks Payroll pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026 |
+| [Remote](https://payrollswitchguide.com/switch-to-remote/) | No setup or onboarding fees (pricing FAQ); its Terms of Service name a flat one-time Implementation Fee per entity, amount not on that page | [Remote pricing](https://remote.com/pricing) and [Terms of Service](https://remote.com/policy/terms-of-service), read December 7, 2026 |
+| [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | Implementation Manager guidance free of charge; a consultative implementation service for complex needs, price not stated | [Rippling for small businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | No setup, onboarding or migration fee shown on the pricing page; live support for account setup included on both plans | [Square Payroll pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026 |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Setup specialists at no charge; "Free onboarding support" on the plan card | [SurePayroll's switching article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) and [pricing](https://www.surepayroll.com/pricing), read December 7, 2026 |
+| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Not stated in the help articles read | [Toast Payroll onboarding](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026 |
+| [TriNet](https://payrollswitchguide.com/switch-to-trinet/) | Not stated for TriNet; its pricing FAQ says many PEOs charge a one-time onboarding or implementation fee | [TriNet PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026 |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | "No set-up fees" (payroll page) | [Wave Payroll](https://www.waveapps.com/payroll), read December 7, 2026 |
 
 ## What each provider says about setup and its cost
 
@@ -62,7 +88,7 @@ A free setup does not move any duty to the provider. The IRS pages say:
 
 ### Is there a fee to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, 8 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
+It depends on the provider. On December 7, 2026, 9 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
 
 ### Do payroll providers charge to move my payroll history over?
 

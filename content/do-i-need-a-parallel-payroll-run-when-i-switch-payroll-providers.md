@@ -7,9 +7,25 @@ checked: 2026-12-05
 dated: reading
 description: What payroll providers' own pages say about a test, practice or parallel payroll before the first live one, and about paying through two systems at once.
 ---
-On {{n:day}}, this site's readings of {{n:n}} payroll providers' own public pages showed 9 mentioning a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 9 did not mention one, and no IRS page this site has read required or mentioned one ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the {{n:n}} payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## When to run it and what it compares, provider by provider
+
+Each line is that provider's own wording, with the page and the day it was read. Nothing here is added up or ranked.
+
+| Provider | What its page calls it | When its page puts it | What is compared, or what it needs | Source, read |
+|---|---|---|---|---|
+| [Gusto](/switch-to-gusto/) | A test or parallel payroll | Step 6 of 8: after verifying the migrated data, before telling employees. Its offer page shows "Day 7-10 setup and review with test payrolls" | Draft calculations only, not the same live payroll through both providers | [Gusto's guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026; [offer page](https://gusto.com/go/limited-time-migration), read December 7, 2026 |
+| [Patriot Software](/switch-to-patriot-software/) | A test (mock) payroll; a practice payroll | Last step of the setup wizard, after the tax takeover date; the blog's timeline gives the payroll test 1-3 business days | Avoid running payroll in both systems | [Patriot's getting-started article](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll) and [blog guide](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read {{pday:patriot,steps}} |
+| [SurePayroll](/switch-to-surepayroll/) | An off-cycle test payroll | Before the first live payroll; cut over at the start of a pay period, not mid-cycle | Nothing extra charged for additional (off-cycle) runs | [SurePayroll's switching article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 7, 2026 |
+| [Rippling](/switch-to-rippling/) | A full parallel payroll (two is better) | About four weeks before go-live, with a final parallel run at three weeks out | Not stated on the blog | [Rippling blog](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026 |
+| [Remote](/switch-to-remote/) | A parallel run, test run or simulation | Go-live during the tax year: the month before go-live, alongside the current provider. Go-live at the start of the tax year: a test run on a sample payroll from the previous year | The results are compared; no payments are made in the parallel run | [Remote's implementation article](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read {{pday:remote,history_migration}} |
+| [Deel](/switch-to-deel/) | A parallel run | After a data audit, before go-live | A gross-to-net report and payslips from the current system (its Global Payroll article; not said to apply to US self-serve) | [Deel blog](https://www.deel.com/blog/switching-payroll-companies/) and [Parallel Payroll article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll), read {{pday:deel,steps}} |
+| [Paycor](/switch-to-paycor/) | A parallel payroll; a comparison payroll run | Between gathering data and going live; a mid-quarter switch needs a parallel run and extra reconciliation time | Its implementation team handles parallel processing | [Paycor's article](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) and [implementation page](https://www.paycor.com/implementation-onboarding/), read {{pday:paycor,mid_year_mid_quarter}} |
+| [Paycom](/switch-to-paycom/) | Scenario testing, then a parallel payroll run | Steps 6 and 7 of 11, before training and the first live payroll | Not stated in the step list | [Paycom's conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read {{pday:paycom,steps}} |
+| [Paylocity](/switch-to-paylocity/) | Test payroll runs, with dual maintenance of the old system | Part of its Elevate Implementation managed setup service | Price not stated | [Paylocity's Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 7, 2026 |
 
 ## What each provider's own pages said
 
@@ -26,7 +42,7 @@ The first seven were first read on December 2, 2026; the date of each provider's
 - [Paycor](/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read {{pday:paycor,steps}}).
 - [Paycom](/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read {{pday:paycom,steps}}).
 
-Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll. That does not mean they do not offer one; ask the provider.
+Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll, Buddy Punch. That does not mean they do not offer one; ask the provider.
 
 ## Running live payroll in two systems at once
 
@@ -54,9 +70,9 @@ A parallel run compares the new system's figures with the old provider's figures
 
 Remote's implementation article describes it as processing the month before go-live alongside the current provider and comparing the results, with no payments made. Gusto's guides say a parallel run should compare draft calculations only.
 
-### Which payroll providers mention a test payroll before the first live one?
+### Is a parallel payroll run required, and which providers mention one?
 
-On {{n:day}}, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll and Toast Payroll did not mention one.
+No IRS page this site has read requires one. On {{n:day}}, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
 
 ### Can I run live payroll with both providers at the same time as a test?
 
