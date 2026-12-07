@@ -11,6 +11,16 @@ On {{oday:w2_multiple_forms,0}}, the IRS instructions for Forms W-2 and W-3 said
 
 So two Forms W-2 from one employer can be correct in a year the employer changed payroll providers. What the two forms must not do is report the same wages twice. This page is for the employee holding the two forms. It lists what the IRS pages say and what payroll providers' own pages say they issue after a switch, each with a link. It cannot say whether the two forms in your hand are right. The employer that issued them can. This page is information, not tax, legal or payroll advice; ask a tax preparer about your own return.
 
+## What the two forms show, and what the readings say
+
+Each row points to a reading further down. It cannot say whether the two forms in your hand are right; the employer that issued them can. None of it is advice.
+
+| What the two forms show | What the readings below say |
+|---|---|
+| The same employer number in box b, each form covering different paydays | The IRS instructions allow more than one Form W-2 to an employee, as long as the same federal tax data is not reported on more than one Copy A. See "What the IRS says about more than one Form W-2". |
+| A different employer number in box b on one of the forms | A professional employer organization (PEO) can pay wages and report them under its own number, while a payroll service reports under the employer's. See "When one of the forms comes from a PEO". |
+| The same paydays on both forms | Those wages would be reported twice, which the IRS line says must not happen. The IRS names the correction, a Form W-2c, and says the employer stays responsible for correct Forms W-2 even when a provider prepares them, so the employer is the one to ask. |
+
 ## What the IRS says about more than one Form W-2
 
 - {{official:w2_multiple_forms,0}}
@@ -92,14 +102,6 @@ The IRS treats too much Social Security tax withheld differently depending on wh
 - {{official:excess_ss_withheld,1}}
 
 Which of the two applies when the forms show different employer numbers is a question for a tax preparer.
-
-## What to look at on the two forms
-
-Each line points back to a reading above. None of it is advice.
-
-- Box b on each form. The IRS line above says it must show the employer's own number. Where one form shows a different number, the lines above about a PEO or another third-party payer are the ones to read.
-- The wages on each form. Two forms that each cover a different part of the year do not report the same wages twice. Two forms that both include the same paydays would report those wages twice, which is what the IRS line above says must not happen.
-- Who can fix a wrong form. The IRS lines above name the correction, a Form W-2c, and say the employer stays responsible for correct Forms W-2 even when a payroll provider prepares them. So the employer is the one to ask.
 
 ## Where the older form and pay stubs are
 

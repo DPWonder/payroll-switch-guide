@@ -6,22 +6,20 @@ dated: reading
 checked: 2026-12-02
 description: The steps each payroll provider's own pages list for switching to it, side by side with links, and the IRS lines that apply to every switch.
 ---
-On {{n:day}}, this site read the own public pages of {{n:n}} payroll providers for the steps each one lists for switching to it, and the lists are on this page side by side, each in the provider's own order with a link to its page ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, eight steps turned up on more than one of the {{n:n}} payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
-No two lists are the same. Some are a provider's general guide to changing payroll companies, and some are the screens of its own setup. This page does not merge them into one list of its own and does not say whose list suits a business. It shows the steps that turn up on more than one list, then every list in full, then the IRS lines that hold whichever provider is involved. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+| # | Step | Providers whose own list names it |
+|---|---|---|
+| 1 | Set the date of the switch | Gusto, Paychex, Deel |
+| 2 | Read the current contract and tell the old provider | Paylocity, SurePayroll, Rippling, Paychex, Patriot Software, QuickBooks Payroll |
+| 3 | Gather payroll, employee and tax records from the old system | Gusto, Rippling, SurePayroll, Patriot Software, Paychex |
+| 4 | Set up the new account and put in this year's pay history | ADP, QuickBooks Payroll, Square Payroll, OnPay |
+| 5 | Settle which provider files which tax returns, and sign the new provider's authorization to file | Gusto, Paylocity, Paychex, Patriot Software, Square Payroll |
+| 6 | Run a test, practice or parallel payroll | Gusto, Patriot Software, SurePayroll, Deel, Remote |
+| 7 | Tell employees | Gusto, Rippling, Paychex, SurePayroll, Paylocity, QuickBooks Payroll, Deel |
+| 8 | Run the first payroll and check it, and close the old account | Gusto, Rippling, Paylocity, QuickBooks Payroll, Square Payroll |
 
-## Steps that turn up on more than one provider's list
-
-Each line names the providers whose lists, shown in full further down, include the step.
-
-- Set the date of the switch. On the lists of Gusto, Paychex and Deel.
-- Read the current contract and tell the old provider. One or both are on the lists of Paylocity, SurePayroll, Rippling, Paychex, Patriot Software and QuickBooks Payroll.
-- Gather payroll, employee and tax records from the old system. On the lists of Gusto, Rippling, SurePayroll, Patriot Software and Paychex.
-- Set up the new account and put in this year's pay history. On the lists of ADP, QuickBooks Payroll, Square Payroll and OnPay.
-- Settle which provider files which tax returns, and sign the new provider's authorization to file. One or both are on the lists of Gusto, Paylocity, Paychex, Patriot Software and Square Payroll.
-- Run a test, practice or parallel payroll. On the lists of Gusto, Patriot Software, SurePayroll, Deel and Remote.
-- Tell employees. On the lists of Gusto, Rippling, Paychex, SurePayroll, Paylocity, QuickBooks Payroll and Deel.
-- Run the first payroll and check it, and close the old account. One or both are on the lists of Gusto, Rippling, Paylocity, QuickBooks Payroll and Square Payroll.
+Where a row names a provider, that provider's own list, shown in full below with a link to its page, includes the step (in rows 2, 5 and 8, one or both parts). No two lists are the same: some are a provider's general guide to changing payroll companies, and some are the screens of its own setup. This page does not say whose list suits a business. Below the table are every list in full and the IRS lines that hold whichever provider is involved. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Each provider's own list of steps
 
