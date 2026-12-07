@@ -405,7 +405,19 @@
     }
    ],
    "note": null,
-   "pricing_page": "https://www.paycor.com/plans-pricing/"
+   "pricing_page": "https://www.paycor.com/plans-pricing/",
+   "in_page_code_not_displayed": [
+    {
+     "value": "Basic: $99 a month plus $5 per employee per month. Essential: $149 a month plus $7 per employee per month. COR: $199 a month plus $8 per employee per month. These figures are in the page's plan comparison table, which carries '50% OFF!' labels and which the page's own stylesheet keeps from display; a browser read the same morning showed the four plan cards with no dollar figure",
+     "date_read": "2026-12-07",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    },
+    {
+     "value": "Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus $6 per employee per month. Complete: $199 monthly plus $7 per employee per month. These figures are on plan cards in the page's HTML under 'Success! 1 Month Free Payroll No Setup Fees', a part held for after the page's request form; the same cards list setup fees of $59, $99 and $199, each beside 'Fee Waived'. The two parts of the page's code do not give the same per-employee figure for Essential or the same name and figure for the $199 plan",
+     "date_read": "2026-12-07",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    }
+   ]
   },
   {
    "provider": "Paycom",

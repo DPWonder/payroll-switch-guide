@@ -1991,9 +1991,13 @@ def write_feeds(pages, data):
     for p in PROVIDERS:
         s = p["slug"]
         plans = rows(s, "plan", True)
-        prices.append({"provider": p["name"], "page": page_for(s), "plans": [row(r) for r in plans],
-                       "note": None if plans else (one_line(p, "pricing_note") or "No price was shown on the pages read."),
-                       "pricing_page": src_of(s)})
+        entry = {"provider": p["name"], "page": page_for(s), "plans": [row(r) for r in plans],
+                 "note": None if plans else (one_line(p, "pricing_note") or "No price was shown on the pages read."),
+                 "pricing_page": src_of(s)}
+        coded = rows(s, "price_in_page_code", True)
+        if coded:   # figures in the provider's own page code that its plan cards do not display to a visitor
+            entry["in_page_code_not_displayed"] = [row(r) for r in coded]
+        prices.append(entry)
         st = rows(s, "current_offer", True)
         if st:
             offers.append({"provider": p["name"], "page": page_for(s), "offers": [row(r) for r in st],
