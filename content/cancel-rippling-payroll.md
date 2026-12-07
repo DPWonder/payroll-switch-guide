@@ -1,10 +1,12 @@
 ---
 title: How do I cancel Rippling payroll, and is there a fee?
+seo_title: How do I cancel Rippling? 30 days' notice before renewal
 slug: cancel-rippling-payroll
 type: question
 dated: reading
 checked: 2026-12-02
-description: What Rippling's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
+description: Rippling's terms, read {{pday:rippling,leaving_notice_or_fees}}: written notice at least 30 days before the term ends, or it renews. Deactivating the account does not end it.
+keep_description: true
 ---
 On {{pday:rippling,leaving_how_to_cancel}}, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:rippling,leaving_how_to_cancel}}
 

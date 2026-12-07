@@ -1,10 +1,12 @@
 ---
 title: How do I switch from QuickBooks Payroll to Paychex?
+seo_title: Leaving QuickBooks Payroll for Paychex? No notice period
 slug: switch-from-quickbooks-payroll-to-paychex
 type: question
 dated: reading
 checked: 2026-12-02
-description: What QuickBooks Payroll's own pages say about leaving it, and what Paychex's own pages say about switching to it: notice, records, setup, timing and W-2s.
+description: Leaving QuickBooks Payroll, read {{pday:quickbooks-payroll,leaving_notice_or_fees}}: no notice period; $150.00 if Intuit prepares year-end filings. Paychex: two business days to a few weeks.
+keep_description: true
 ---
 On {{pday:quickbooks-payroll,leaving_how_to_cancel}}, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:quickbooks-payroll,leaving_how_to_cancel}}
 

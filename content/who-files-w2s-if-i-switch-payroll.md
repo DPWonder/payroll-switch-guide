@@ -1,11 +1,11 @@
 ---
 title: Who files the W-2s if I switch payroll in December or January?
-seo_title: Who files the W-2s if I switch payroll at year-end?
+seo_title: Who files W-2s if I switch payroll? Due Feb. 1, 2027
 slug: who-files-w2s-if-i-switch-payroll
 type: question
 dated: reading
 checked: 2026-12-02
-description: The IRS says 2026 W-2s are due by February 1, 2027, and the employer stays responsible. What each payroll provider's pages say it files after you leave.
+description: IRS, read {{oday:w2_multiple_forms,0}}: one employee may get two W-2s, but the same wages must not be reported twice. What each provider says it files once you leave.
 ---
 On {{oday:w2_due_date_2026,0}}, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 

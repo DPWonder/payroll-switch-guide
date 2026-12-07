@@ -25,7 +25,9 @@
   "page": "switch-to-paychex",
   "lead_label": "page about switching payroll companies",
   "lead_url": "https://www.paychex.com/payroll/switch-payroll-companies",
-  "lead": "that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider."
+  "lead": "that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.",
+  "seo_title": "How do I switch to Paychex? Its staff run the first payrolls",
+  "description": "Paychex's pages, read December 7, 2026: sign a service agreement, give company, employee, tax and bank details; its specialists run the first few payrolls."
  },
  {
   "slug": "quickbooks-payroll",
@@ -87,7 +89,9 @@
   "page": "switch-to-surepayroll",
   "lead_label": "page about switching",
   "lead_url": "https://www.surepayroll.com/switch",
-  "lead": "that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports."
+  "lead": "that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.",
+  "seo_title": "How do I switch to SurePayroll? 5 steps, history at no cost",
+  "description": "SurePayroll's switch page, read December 7, 2026: five steps, from picking a plan to running payroll, with its staff moving your payroll history at no cost."
  },
  {
   "slug": "paylocity",
@@ -103,7 +107,9 @@
   "page": "switch-to-deel",
   "lead_label": "help article on US payroll setup",
   "lead_url": "https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account",
-  "lead": "that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports."
+  "lead": "that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.",
+  "seo_title": "How do I switch to Deel and import old payroll data? A CSV",
+  "description": "Deel's help centre, read December 7, 2026: its Payroll Implementation Manager imports a CSV of the old provider's payroll data; you confirm the tax due."
  },
  {
   "slug": "remote",

@@ -1,10 +1,12 @@
 ---
 title: How do I cancel Patriot payroll, and is there a fee?
+seo_title: How do I cancel Patriot payroll? No contract, no cancel fee
 slug: cancel-patriot-payroll
 type: question
 dated: reading
 checked: 2026-12-02
-description: What Patriot Software's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
+description: Patriot's help centre, read {{pday:patriot,leaving_notice_or_fees}}: cancel any time in the account; billed in arrears, a mid-month cancel pays only for the days it was active.
+keep_description: true
 ---
 On {{pday:patriot,leaving_how_to_cancel}}, Patriot Software's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:patriot,leaving_how_to_cancel}}
 

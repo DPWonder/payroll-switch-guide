@@ -1,10 +1,12 @@
 ---
 title: How do I cancel Justworks Payroll, and is there a fee?
+seo_title: How do I cancel Justworks Payroll? Email; $200 if it files
 slug: cancel-justworks-payroll
 type: question
 dated: reading
 checked: 2026-12-02
-description: What Justworks's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
+description: Justworks Payroll's help centre, read {{pday:justworks,leaving_notice_or_fees}}: email support@payroll.justworks.com to close; a one-time $200 fee if it completes your tax returns.
+keep_description: true
 ---
 On {{pday:justworks,leaving_how_to_cancel}}, Justworks's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:justworks,leaving_how_to_cancel}}
 
