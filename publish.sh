@@ -62,3 +62,6 @@ if [ -n "$B" ]; then
   nohup sh owner/tools/brave_submit_run.sh $B >> "$HOME/Products/_work/payroll-switch/brave-queue.out" 2>&1 &
   echo "Brave: $(echo "$B" | wc -l | tr -d ' ') pages queued in the background (owner/brave-submit.log)."
 fi
+
+# Hugging Face dataset copy: pushes docs/data only when it changed; skips quietly until the Keychain holds a token.
+.venv/bin/python owner/tools/hf_push.py --quiet || true
