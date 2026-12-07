@@ -1,0 +1,1161 @@
+# Payroll Switch Guide: Questions about switching payroll (part 3 of 5)
+
+> What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
+
+The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# How long does it take to switch payroll providers?
+
+Source: https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
+Checked: 2026-12-07
+
+On December 7, 2026, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 7, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 7, 2026). For small businesses, Gusto's switching page said less than seven days (read December 7, 2026) and Rippling's said 1-3 weeks for most (read December 7, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
+
+The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
+
+## The time each provider states
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/di...](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/implementation](https://www.rippling.com/implementation), [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-time_stated">Rippling's own page (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. During setup OnPay recommends choosing a first check date at least one week away, to give its team time to set the account up. Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), [help.onpay.com/hc/en-us/articles/360048243172-Getting-the...](https://help.onpay.com/hc/en-us/articles/360048243172-Getting-the-most-out-of-OnPay-right-away), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 2, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Source: [squareup.com/help/us/en/article/6456-two-day-payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Source: [paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 7, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), [deel.com/resources/guide-to-switching-payroll-providers](https://www.deel.com/resources/guide-to-switching-payroll-providers/), read December 7, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Marketing page says payroll will be running 'in weeks, not months'. Its FAQ gives a range only for EOR switches: a few weeks to a couple of months. No figure specific to US payroll or the US PEO. Bank account verification by test transactions 'may take a couple of days'. No overall timeline is given in this US article. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 7, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data. Source: [paycom.com/implementation](https://www.paycom.com/implementation/), read December 7, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant. Source: [support.toasttab.com/en/article/Remote-Onsite-Onboarding-...](https://support.toasttab.com/en/article/Remote-Onsite-Onboarding-Guide), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+## What each provider says it needs from you first
+
+How fast a switch goes depends mostly on how fast these arrive.
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), [gusto.com/product/pricing](https://gusto.com/product/pricing), [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-data_needed">Rippling's own page (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Customer provides: business and tax details (IDs and rates), authorisation for OnPay to handle tax filings, a bank account for payroll, and prior payroll reports if switching mid-year. State withholding ID, unemployment ID and SUI rate for each state. Some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney. Per worker: legal name, SSN or EIN (ITIN for contractors), birth date, home address, worksite, hire date, pay, department, federal and state withholding elections. The old provider's employee report (e.g. Master Control, Employee Summary) usually holds this. FEIN, a state tax ID for each state obligation, Form 8655 signed by an owner or officer so OnPay can file and deposit taxes, payroll bank account, owner/officer ID and contact details, pay schedule, at least one worksite; payroll history reports if staff were already paid this calendar year. General guide list: staff list with SSNs and addresses, W-4s, garnishments, deductions, current-year Form 941 copies, bank details, tax IDs, state unemployment rates, year-to-date payroll summary by employee and by quarter, accrual balances. Tip: have it ready about 30 days before. Source: [onpay.com/year-end](https://onpay.com/year-end/), [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), [help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-e...](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), [help.onpay.com/hc/en-us/articles/115002804503-Onboarding-...](https://help.onpay.com/hc/en-us/articles/115002804503-Onboarding-Center), [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 7, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Help centre US setup names: entity details (legal name, address), state tax registration details for each state, employee data (CSV bulk upload or manual entry), and a CSV of payroll data from the previous provider. No fuller document list is given for US payroll. Parallel Payroll article (written for Global Payroll implementation; not said to apply to US self-serve) asks for a gross-to-net (G2N) report and payslips from the current payroll system. Source: [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), [help.letsdeel.com/hc/en-gb/articles/19981685889425-Parall...](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll), read December 7, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide), [support.remote.com/payroll/client-onboarding/what-type-of...](https://support.remote.com/payroll/client-onboarding/what-type-of-information-should-i-prepare-before-starting-payroll-implementation-with-remote), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history). Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. "Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), [docs.buddypunch.com/en/articles/8240863-required-payroll-...](https://docs.buddypunch.com/en/articles/8240863-required-payroll-onboarding-documents), [docs.buddypunch.com/en/articles/12333586-california-tax-r...](https://docs.buddypunch.com/en/articles/12333586-california-tax-registration), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-data_needed">Buddy Punch's own page (referral link)</a>
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+## Who does the setup
+
+Whether the provider's staff or you do the setup changes how long it takes. What each provider says about who does it, and whether it charges for it, is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## What sets the pace that is not the provider
+
+- Your current contract's notice period. Several providers' own pages say to read it before you set a date.
+- Bank account verification with the new provider.
+- State tax account numbers and rates, which the new provider needs before it can file.
+- Your own access to federal tax deposits, if you want to check them yourself: EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
+- Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Who should not switch now
+
+- An employer whose next payday is closer than the time its new provider states above.
+- An employer that has not yet pulled the reports the new provider asks for.
+- An employer that has not agreed in writing who files the returns for the quarter of the switch.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How long does it take to switch payroll providers?
+
+It depends on the provider. On December 7, 2026, the times in this site's readings of the 19 providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
+
+### What slows a payroll switch down?
+
+By the providers' own pages: missing year-to-date pay history, state tax account details, bank verification, and the notice period in your current contract.
+
+### Can I run payroll with both providers while I switch?
+
+That is a question for the two providers and your accountant. The IRS instructions say to file Form 941 only once for each quarter, so the same payroll must not be paid or reported through both systems.
+
+## Sources
+
+- [IRS: EFTPS, the Electronic Federal Tax Payment System](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How much does a PEO cost per employee per month?
+
+Source: https://payrollswitchguide.com/how-much-does-a-peo-cost/
+Checked: 2026-12-07
+
+On December 7, 2026, Justworks' pricing page listed its PEO at $79 per employee per month (PEO Basic) and $124 (PEO Plus), with no base fee, and Remote's pricing page listed its US PEO starting at $99 per employee per month ([Justworks: pricing](https://www.justworks.com/pricing), [Remote: pricing](https://remote.com/pricing), read December 7, 2026).
+
+The IRS describes professional employer organizations (PEOs) as taking on payroll administration and tax reporting duties for their business clients, "usually for a fee based on payroll costs", and gives no price ([IRS: Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization), read December 4, 2026). Of the PEOs this site reads, three publish a monthly price per employee on their own pages, one says it quotes only, and the rest were not read for a PEO price. This page lists what each provider's own page said, with the date read and a link. It does not work out a total for any business, and it is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+What a PEO is, and how it differs from a payroll provider, is on [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/) and [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+
+## Published PEO prices
+
+- **Justworks:** PEO Basic $79 per employee per month, no base fee; PEO Plus $124 per employee per month, no base fee (adds medical, dental and vision administration, HSA/FSA). Its FAQ says these prices "start at" those figures, and that part-time employees (29 or fewer expected hours a week) cost $79 each on both PEO plans. Source: [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026 (FAQ read December 5, 2026).
+- **Remote (US PEO):** starting at $99 per employee per month, billed in USD, with a U.S. bank account required. Source: [Remote: pricing](https://remote.com/pricing), read December 7, 2026.
+- **Deel:** PEO Starter $125 per employee per month, without PEO-sponsored health benefits; PEO Pro $139 per employee per month. Deel's bundles of its HR software with the PEO are listed from $110 to $147 per employee per month. Source: [Deel: pricing](https://www.deel.com/pricing/), read December 3, 2026.
+- **TriNet:** no list price. Its pricing page says it does not publish standard list pricing and charges a flat fee per employee per month set in a quote, never a percent of payroll. Source: [TriNet: PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **Paychex, ADP and Rippling:** this site has no reading of a published PEO price from any of them. Their payroll prices, where published, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## What the per-employee fee leaves out
+
+- **Remote:** its PEO FAQ says the $99 is the administration fee, and that healthcare premiums, workers' compensation and state unemployment costs are billed separately at cost. Source: [Remote: PEO](https://remote.com/global-hr/professional-employer-organization), read December 7, 2026.
+- **TriNet:** benefits premiums and payroll taxes are outside the per-employee fee; the price depends on size, industry, location and services, and TriNet requires a minimum number of worksite employees (the number is not stated on the pricing page). Source: [TriNet: PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **Justworks:** EPLI, statutory disability and commuter benefits are bundled into the admin fee. Add-ons are priced on top: dedicated HR consulting $30 per employee per month (PEO only), US-based contractors $8 per paid contractor per month, and health insurance reimbursements through CHOICE $25 per enrolled employee per month. Sources: [Justworks help: payments and fees](https://help.justworks.com/hc/en-us/articles/360004431292-Payments-and-Fees) and [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
+- **Deel:** PEO Starter does not include PEO-sponsored health benefits. Source: [Deel: pricing](https://www.deel.com/pricing/), read December 3, 2026.
+
+## Who counts as an employee on the bill
+
+Justworks' help article on pricing says the PEO admin fee is charged monthly for each active employee, each employee paid that month and each unpaid owner. Benefits-eligible part-timers (30 or more hours) are charged at the full-time rate, other part-timers and paid interns at the Basic rate, and contractors and vendors per one paid in the month. Its pricing page adds that PEO customers are billed on the fifth of each month for every employee with active status, including those on leave. Sources: [Justworks help: pricing](https://help.justworks.com/hc/en-us/articles/360004481791-Pricing) and [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+## Contracts, terms and December offers
+
+- **TriNet:** its PEO pricing FAQ says most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [TriNet: PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **Paychex HR PEO:** a transition fee applies unless the written notice in the signature packet is given, and leaving before a term ends brings an early termination fee per employee per remaining day. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+- **Justworks:** admin fees are billed monthly unless the first 12 months are paid up front. Source: [Justworks help: payments and fees](https://help.justworks.com/hc/en-us/articles/360004431292-Payments-and-Fees), read December 7, 2026.
+- **Deel:** its pricing page's conditions credit three months of PEO Platform Fees at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026; early termination means paying full list price for the whole Order Form, and Deel may withdraw the offer at any time. Source: [Deel: pricing](https://www.deel.com/pricing/), read December 7, 2026.
+
+What the IRS and four PEOs' own pages say about moving from one PEO to another, including notice and the year's W-2s, is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+
+## The IRS on PEO fees and on joining in January
+
+- The IRS describes professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs. Source: [IRS, irs.gov/tax-professionals/certified-professional-employer...](https://www.irs.gov/tax-professionals/certified-professional-employer-organization).
+- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- Not stated. No IRS page read says in plain terms whether wage bases restart on joining or leaving a non-certified PEO. Pub. 15 says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+What the readings say about wage bases when a business joins or leaves a PEO mid-year is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+
+## Who should not switch now
+
+- An employer that has a per-employee price but no written list of what is billed on top: benefits premiums, workers' compensation, state unemployment and add-ons are outside the fee at some of the PEOs above.
+- An employer leaving a PEO before its term ends that has not read the early termination and transition terms in its own agreement. What happens to taxes and W-2s on leaving is on [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
+- An employer joining mid-year that has not asked whether the PEO is certified (a CPEO) and how its wage bases carry over.
+- Anyone unsure what a PEO changes in their own filings: ask your accountant first.
+
+## Quick answers
+
+### How much does a PEO cost per employee?
+
+On the PEO pages read December 3 to 7, 2026: Justworks $79 (PEO Basic) or $124 (PEO Plus), Remote from $99, and Deel $125 (PEO Starter) or $139 (PEO Pro) per employee per month. TriNet quotes each business and publishes no list price. Benefits premiums and some taxes are billed on top at Remote and TriNet.
+
+### Is a PEO priced as a percent of payroll?
+
+The IRS describes PEOs as usually paid a fee based on payroll costs. The four PEO pricing pages read here (Justworks, Remote, Deel and TriNet) describe a fee per employee per month instead, and TriNet's says its fee is never a percent of payroll. What a given contract uses is in that contract.
+
+### Does the PEO fee include health insurance?
+
+Not the premiums, at the PEOs that say so: Remote bills healthcare premiums separately at cost, and TriNet says benefits premiums are outside its fee. Justworks PEO Plus adds medical, dental and vision administration, and Deel's PEO Starter does not include PEO-sponsored health benefits.
+
+## Sources
+
+- [Justworks: pricing](https://www.justworks.com/pricing)
+- [Remote: pricing](https://remote.com/pricing)
+- [Deel: pricing](https://www.deel.com/pricing/)
+- [TriNet: PEO pricing](https://www.trinet.com/peo/pricing)
+- [IRS: Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I check my payroll taxes were paid when I switch providers?
+
+Source: https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/
+Checked: 2026-12-02
+
+On December 2, 2026, the IRS page on outsourcing payroll duties said employers should make sure their payroll provider uses EFTPS, register for their own EFTPS PIN, and use it to check periodically that payments are made ([IRS, Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)).
+
+In a switch, one provider stops making your tax deposits and another starts. The IRS pages below say the employer stays responsible for every deposit on both sides of that date, and that the employer can look at the deposits itself. This page lists what those pages said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## How the IRS says to check deposits yourself
+
+EFTPS is the Electronic Federal Tax Payment System, where federal tax deposits are made.
+
+- Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. This page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+- When a third party enrolls an employer in EFTPS, the employer receives an Inquiry PIN and should activate and use it to monitor that required deposits are made. A reporting agent must use EFTPS for deposits. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
+- Tax Tip 2023-65 (May 10, 2023) names three trusted provider types: CPEO, reporting agent (Form 8655) and section 3504 agent (Form 2678). It urges employers to enroll in EFTPS, and to call 800-829-4933 about bills or notices tied to third-party payments. Source: [IRS, irs.gov/newsroom/picking-the-right-third-party-payroll-se...](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses).
+
+The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on.
+
+## Why it stays the employer's job
+
+- Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+- If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+- If the third party does not pay, IRS may charge penalties and interest to the employer's account. The employer owes all tax, penalties and interest, and may also be held personally liable for certain unpaid federal taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+## Deposits do not pause for a switch
+
+The due dates come from the IRS deposit schedule, not from either provider's setup calendar.
+
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+So the question to settle with both providers, in writing, is which one makes the deposit for each payday around the switch. Several providers' own lists ask a switching employer for a record of the tax deposits already made this year; each list is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Keep the IRS writing to you
+
+A notice about a missed deposit goes to the address the IRS has on file. The IRS pages say:
+
+- IRS strongly suggests the employer not change its IRS address of record to the payroll provider's address, because IRS writes to the address of record and the employer could miss notices about its own account. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+- Pub. 15 repeats the advice to keep the employer's own address as the address of record and names Form 8822-B as the form to update a business address. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## If you are moving to or from a PEO
+
+A professional employer organization (PEO) may deposit under its own employer identification number, so the employer's own view can be different. The IRS pages say:
+
+- A CPEO is generally solely liable for employment taxes on pay it remits to work site employees; CPEO and customer may both be liable for non-worksite employees. Form 8973 tells IRS a contract started or ended. Customers cannot see the CPEO's deposits in EFTPS. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
+- A section 3504 agent (Form 2678) files aggregate returns under the agent's own EIN and assumes liability along with the employer for social security, Medicare and withheld income tax; IRS can collect from either. PSPs and reporting agents use the client's EIN. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+## Who should not switch now
+
+- An employer that has no EFTPS access of its own and so cannot see what the old provider has deposited this year.
+- An employer that has not been told, in writing, the last deposit the old provider will make and the first deposit the new provider will make.
+- An employer whose own records show a late or missing deposit that nobody has explained. The IRS page calls a first missed or late payment a red flag.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Can I see the tax deposits my payroll provider makes for me?
+
+The IRS says to register for your own EFTPS PIN and use it to check that payments are made. A payroll service provider deposits under the employer's own employer identification number. The IRS page for customers of a certified PEO says they cannot see the CPEO's deposits in EFTPS.
+
+### How long does it take to enroll in EFTPS?
+
+The IRS's EFTPS page, read on December 2, 2026, said new enrollments can take up to five business days. EFTPS is a free U.S. Treasury system.
+
+### Who owes the tax if a payroll provider misses a deposit during a switch?
+
+The employer. The IRS pages say that if a third party does not pay, the employer owes all tax, penalties and interest, and that using a payroll service provider does not relieve the employer of its duties.
+
+## Sources
+
+- [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
+- [IRS: EFTPS, the Electronic Federal Tax Payment System](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system)
+- [IRS: Outsourcing payroll and third party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I give a new payroll provider access to my state tax accounts?
+
+Source: https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/
+Checked: 2026-12-02
+
+On December 2, 2026, the agency pages read for 15 states showed no single way to give a payroll provider access to a state tax account. In some, the employer grants access in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer ([every state reading, with the agency's page linked](https://payrollswitchguide.com/data/official.csv)).
+
+Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## California
+
+- An employer cannot itself grant a payroll agent online access in e-Services for Business. EDD verifies the agent first, then sends the employer a letter saying a third party was granted access. The employer can cancel access online (Manage Third Party Access). Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
+- Power of Attorney Declaration (DE 48) can be filed online: log in, Show More (Account Management panel), Power of Attorney. 'Specific Declaration' assigns an agent for payroll tax matters; 'General Authorization' also covers UI and payroll tax mailings. Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
+
+So in California, online access is not something the employer switches on. The EDD verifies the agent and then tells the employer by letter. The employer can cancel an agent's access online.
+
+## New York
+
+- Form POA-1 appoints an individual (not a firm or business) and can be limited to tax types and periods; it is created in the Online Services account (Services, Power of Attorney). The Tax Department does not accept IRS Form 2848 or 8821, or Labor's Form IA 900. Source: [NY Tax Dept, tax.ny.gov/poa](https://www.tax.ny.gov/poa/).
+- For unemployment insurance, a third-party representative submits POA form IA900 for each employer client, unless it already has a Payroll Agent Agreement. The basic agreement lets Labor release the UI rate and employer registration number to the payroll agent. Source: [NY Dept of Labor, dol.ny.gov/bizserve/ui/register/tpr](https://dol.ny.gov/bizserve/ui/register/tpr).
+
+These readings come from two New York agencies, and each names its own form. The Tax Department reading says it does not accept the Department of Labor's form.
+
+## Texas
+
+- Form C-42 authorises an individual or service company to represent the employer before TWC. It is submitted online in Unemployment Tax Services (Account Info tab, Third Party Authorization, signed by DocuSign) by an owner, partner or officer. Form C-43 revokes it. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/forms/c-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42).
+- TWC says a new Texas Unemployment System (TxUS) will replace current systems, go-live date still being finalised. Employers using an agent will need a new TWC Agent ID from the agent and then add the agent themselves. Existing C-42s: not stated. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/texas-unemploymen...](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement).
+
+The two Texas readings were seen only through a page summary, not confirmed in the page's own text. Open the Texas Workforce Commission pages linked above before relying on them.
+
+## Twelve more states
+
+These readings are from each state agency's own pages and forms, read in the page's own text on December 2, 2026. They cover the points each agency states; where an agency's page was silent on a point, nothing is listed for it.
+
+### Colorado
+
+- An employer grants a tax professional access in Revenue Online under Manage My Profile, Grant Third Party Access; each side needs its own Revenue Online account. To remove it: Manage My Profile, More, Manage Third Party Access, the third party's username, Manage Account Access, Cancel Access. Source: [CO Dept of Revenue, tax.colorado.gov/training/third-party-access](https://tax.colorado.gov/training/third-party-access).
+- As of January 1, 2021 the Department no longer accepts IRS Form 2848. It accepts the Colorado Tax Information Authorization or Power of Attorney form (DR 0145). Source: [CO Dept of Revenue, tax.colorado.gov/training/third-party-access](https://tax.colorado.gov/training/third-party-access).
+- For unemployment insurance, only the employer can assign a TPA to its MyUI Employer+ account: Account Maintenance, Third Party Administrator (TPA) authorization, New, then the TPA ID, start and end dates and roles. A TPA may send a request for the employer to approve or deny. One TPA per role at a time. Source: [CO CDLE, cdle.colorado.gov/ui/employers/account-management/resourc...](https://cdle.colorado.gov/ui/employers/account-management/resources/manage-tpa-relationships).
+- TPA start dates must be the first day of a calendar quarter and end dates the last day of one. If a TPA relationship changes mid-quarter, CDLE says it is the employer's responsibility to make sure all role changes, wages and payments are made on time in the system. Source: [CO CDLE, cdle.colorado.gov/ui/employers/account-management/resourc...](https://cdle.colorado.gov/ui/employers/account-management/resources/manage-tpa-relationships).
+
+### Florida
+
+- An agent that files or pays reemployment tax for clients sends the Department an Application for Agent Registration (Form RTS-9) and a Power of Attorney (Form DR-835) for each client, and gets an agent ID number. It registers a new client at least 48 hours before filing a report. Source: [FL Dept of Revenue, floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx](https://floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx).
+- A reemployment tax agent must notify the Department within 30 days when it no longer represents an employer. Agents add, delete or change clients with Form RTS-9, the Agent/Client Change Form (Form RTS-10) or the e-File and e-Pay Enrollment System. Source: [FL Dept of Revenue, floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx](https://floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx).
+- Section 4 of Form DR-835 appoints a reemployment tax (formerly unemployment tax) agent on a continuing basis and asks for the agent's seven-digit agent number. The power of attorney stays in effect until revoked. A newer one revokes an older one only if the Section 7 box is checked and a copy attached. Source: [FL Dept of Revenue, floridarevenue.com/Forms_library/current/dr835.pdf](https://floridarevenue.com/Forms_library/current/dr835.pdf).
+
+### Georgia
+
+- Form RD-1063, Reporting Agent Authorization, lets a business name a company as reporting agent to sign and file returns and make deposits and payments. It is submitted through Georgia Tax Center (GTC) or to the Department employee handling the inquiry. Authority extends to the agent's employees. Source: [GA Dept of Revenue, dor.georgia.gov/taxes/power-attorney-third-party-authoriz...](https://dor.georgia.gov/taxes/power-attorney-third-party-authorization-tax).
+- Authority on Form RD-1063 lasts until revoked by the taxpayer or the agent. A new RD-1063 revokes the prior agent from the period shown on the new form. To revoke without a new one, upload the old form to GTC with 'REVOKE' written on top. The taxpayer stays responsible for timely filing and payment. Source: [GA Dept of Revenue, dor.georgia.gov/document/document-document/rd-1063reporti...](https://dor.georgia.gov/document/document-document/rd-1063reportingauthorizationformpdf/download).
+- For unemployment insurance (UI) tax, an employer appoints an agent with a GDOL Power of Attorney form (one version covers UI taxes and claims, a limited one UI taxes only), sent to the UI Legal Section. GDOL does not accept power of attorney forms from the IRS or the Georgia Department of Revenue. Source: [GA Dept of Labor, dol.georgia.gov/power-attorney-information](https://dol.georgia.gov/power-attorney-information).
+
+### Illinois
+
+- Third-party access lets a preparer with its own MyTax Illinois logon reach a taxpayer's accounts. The master logon allows or revokes it under Manage my Profile, More, Access, 'Manage third party access'; the preparer asks with 'Add Access to an Existing Tax Account'. Not available for IDES accounts. Source: [IL Dept of Revenue, tax.illinois.gov/programs/mytax/help/using-mytax-illinois...](https://tax.illinois.gov/programs/mytax/help/using-mytax-illinois.html).
+- For unemployment insurance, IDES advises payroll services and anyone filing reports or payments for employers to register as a Service Bureau: a letter on company letterhead plus power of attorney documents for each company, on combined form LE-10 and UI-1M, sent to Des.UItax@illinois.gov. Source: [IL IDES, ides.illinois.gov/employer-resources/tax-employer-informa...](https://ides.illinois.gov/employer-resources/tax-employer-information.html).
+- Form LE-10/UI-1M authorises a Service Bureau or Third Party Administrator to act for the employer until the appointment is terminated. The employer checks 'Employer Contribution Report (UI-3/40)' to allow access to its MyTax UI account. Assessment and refund notices still go to the employer. Source: [IL IDES, ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_...](https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/LE-10_UI-1M.pdf).
+
+### Massachusetts
+
+- The third party starts the request in MassTaxConnect (Manage My Profile, More, Request to Manage Other Taxpayer's Accounts). The taxpayer approves or denies it under View Access Requests from Third Parties, or on a printed client authorization form, and picks the access type. Source: [MA DOR, mass.gov/info-details/third-party-access-to-masstaxconnec...](https://www.mass.gov/info-details/third-party-access-to-masstaxconnect-faqs).
+- A taxpayer can revoke a third party's access at any time under Manage My Profile, More, Manage Third Party Access. DOR says a taxpayer that ends a relationship with a third party should cancel its access. A cancellation cannot be undone; the third party has to request access again. Source: [MA DOR, mass.gov/info-details/third-party-access-to-masstaxconnec...](https://www.mass.gov/info-details/third-party-access-to-masstaxconnect-faqs).
+- For unemployment insurance, a TPA uploads a power of attorney form or requests access to the employer's account in Unemployment Services for Employers; the employer approves requests in its Action center. The employer can also grant access under Access Management, 'Manage third party administrator access'. Source: [MA DUA, mass.gov/how-to/request-access-as-a-third-party-administr...](https://www.mass.gov/how-to/request-access-as-a-third-party-administrator-tpa).
+- On DUA's power of attorney form the employer acknowledges it is 'ultimately responsible' for complying with the unemployment insurance law; a TPA's failure to act does not relieve it of interest, fines or penalties. A new form revokes earlier ones for the same matters and periods. Source: [MA DUA, mass.gov/doc/power-of-attorney-and-declaration-of-represe...](https://www.mass.gov/doc/power-of-attorney-and-declaration-of-representative-third-party-administrator-or-employer-agent/download).
+
+### Michigan
+
+- Treasury tells payroll service providers that no authorization is required to file sales, use and withholding tax returns, make payments or send income record forms electronically. The provider creates its own user profile in Michigan Treasury Online (MTO). Source: [MI Treasury, michigan.gov/taxes/business-taxes/payroll-service-provide...](https://www.michigan.gov/taxes/business-taxes/payroll-service-providers/how-to-file).
+- Form 151, Authorized Representative Declaration (Power of Attorney), must be on file before Treasury will discuss tax filing matters with someone other than the taxpayer. One form per taxpayer. Source: [MI Treasury, michigan.gov/taxes/business-taxes/payroll-service-provide...](https://www.michigan.gov/taxes/business-taxes/payroll-service-providers/how-to-pay).
+- Form 151 can name an entity or an individual as representative. With no expiration date it is effective until revoked; Part 2 of the same form revokes a current representative. It is sent through Michigan Treasury Online, by email, by mail or by fax. Source: [MI Treasury, michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/A...](https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/All-Years/151_11-21.pdf?rev=4f011dbaee3a4697a89f47888fda8f49&hash=9783170BF930EBA480F18D8124207470).
+- In MiUI, an employer links a third-party administrator (TPA) for unemployment tax under Account Maintenance, Maintain Third-Party Administrator (TPA) Authorization, New: TPA ID, begin date, optional end date, then roles. Two TPAs cannot hold Edit or Submit access for the same role at once. Source: [MI UIA, michigan.gov/leo/-/media/Project/Websites/leo/Documents/U...](https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/UIA/Publications/MiUI-University/TPA-Assignment-Association-QRG.pdf?rev=4c737af076ec4ee4983d9abcd1a32174).
+
+### New Jersey
+
+- The person who creates the Employer Access account is its administrator, and only the administrator can grant or remove other users such as a payroll service or accountant. NJDOL advises an employer that uses a third-party administrator (TPA) to register first, then grant the TPA access. Source: [NJ Dept of Labor, nj.gov/labor/ea/employer-services/register-update/employe...](https://www.nj.gov/labor/ea/employer-services/register-update/employeraccess.shtml).
+- Registering for Employer Access takes a 4-digit Authorization Code from NJDOL. Without it, the code can be obtained during registration by giving the amount on Line 8 of the prior quarter's Form NJ-927, or NJDOL can mail it to the employer's address on file. Source: [NJ Dept of Labor, nj.gov/labor/ea/employer-services/register-update/employe...](https://www.nj.gov/labor/ea/employer-services/register-update/employeraccess.shtml).
+- Form M-5008-R (Appointment of Taxpayer Representative) is not required when someone merely prepares a report or return for the taxpayer. Filing one revokes earlier appointments for the same matters and periods unless the Section 6 box is checked. The taxpayer remains responsible for its tax obligations. Source: [NJ Division of Taxation, nj.gov/treasury/taxation/pdf/other_forms/misc/m5008r.pdf](https://www.nj.gov/treasury/taxation/pdf/other_forms/misc/m5008r.pdf).
+
+### North Carolina
+
+- For unemployment tax, an employer links its account to an agent in NCSUITS (Quick Actions, Agent Assignment) and chooses the agent's roles; approval gives access instantly. One agent per role at most. On changing payroll companies, DES says an employer 'may remove an agent from their account at any time'. Source: [NC DES, des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs](https://www.des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs).
+- An agent asking to be linked to an employer uploads a Power of Attorney and Declaration of Representative form, one per employer, and waits for DES approval. DES says agents can file reports and payments in bulk for an employer without being linked. Source: [NC DES, des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs](https://www.des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs).
+- Form GEN-58 names an individual to represent a taxpayer before the Department. It can be completed online and signed by DocuSign, or signed and then uploaded, mailed or faxed. NCDOR says authorizing someone as power of attorney 'does not relieve you of your tax obligations'. Source: [NC Dept of Revenue, ncdor.gov/taxes-forms/power-attorney/power-attorney-and-d...](https://www.ncdor.gov/taxes-forms/power-attorney/power-attorney-and-declaration-representative-gen-58).
+- A taxpayer revokes a power of attorney with Form GEN-58R, or a copy of its Form GEN-58 re-signed and dated with 'Revoke' written across the top, or a signed written statement. A power of attorney is in effect until the Department receives notice of revocation. Source: [NC Dept of Revenue, ncdor.gov/taxes-forms/power-attorney/frequently-asked-que...](https://www.ncdor.gov/taxes-forms/power-attorney/frequently-asked-questions-about-power-attorney-gen-58).
+
+### Ohio
+
+- Form WT 8655 (Withholding Tax Payroll Service Company Authorization and Release) gives a reporting agent limited power of attorney to sign and file withholding returns and make deposits, until the taxpayer revokes it or the agent ends it. It revokes earlier authorizations for the same periods unless a box is checked. Source: [OH Dept of Taxation, dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/emplo...](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/employer_withholding/generic/wth_wt8655.pdf).
+- On Form WT 8655 the employer acknowledges that the agreement 'does not relieve me, as the taxpayer, of the responsibility to ensure that all tax returns are filed and that all deposits and payments are made'. Source: [OH Dept of Taxation, dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/emplo...](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/employer_withholding/generic/wth_wt8655.pdf).
+- For unemployment tax, an agent getting online access in The SOURCE needs its Agent ID, the Employer ID of a client 'for which you have established written authorization', that client's FEIN, and either gross wages for the most recently filed quarter or the amount of the client's last payment. Source: [OH ODJFS, dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/TheSOU...](https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/TheSOURCE/pdf/AgentCredentialing.pdf).
+
+### Pennsylvania
+
+- For unemployment compensation tax, the employer and its Third Party Administrator (TPA) must document their relationship in the UC Management System (UCMS). The employer assigns the TPA's 10-digit identifier to its account; the TPA logs in and accepts. L&I calls this the 'handshake'. Source: [PA Dept of Labor & Industry, pa.gov/agencies/dli/resources/for-employers-and-educators...](https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/using-a-tax-or-payroll-service).
+- In UCMS the employer goes to Employer Profile, Manage Representatives, Add New Representative, and enters the TPA's 10-digit number, an effective date (today or later) and a service function. Only one active TPA per service function: adding a new one automatically ends the old one. Source: [PA Dept of Labor & Industry, pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/ucts...](https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/ucts/ucms-associating-tpa-representative-for-employer-account.pdf).
+- For state taxes filed in myPATH, the Department's guide for new businesses says a business can 'add and remove third party access for preparers or bookkeepers' under account maintenance. The menu steps are not stated in that guide. Source: [PA Dept of Revenue, pa.gov/content/dam/copapwp-pagov/en/revenue/documents/for...](https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/businessregistration/documents/rev-588.pdf).
+
+### Virginia
+
+- Form PAR 101 is not required for a payroll service provider to discuss routine issues, such as a return it filed or a payment it made for the business, once Virginia Tax can verify the person and the relationship. PAR 101 names a person, not a business, and can also revoke a prior power of attorney. Source: [VA Tax, tax.virginia.gov/power-attorney-and-tax-information-autho...](https://www.tax.virginia.gov/power-attorney-and-tax-information-authorization).
+- For unemployment tax, payroll processors, CPAs and TPAs that use Employer Self Service (ESS) for an employer each create their own ID.me account. The employer sends an access invitation through ESS to the exact email on that ID.me account. One third-party profile links to at most 250 employer accounts. Source: [VA VEC, vec.virginia.gov/sites/default/files/documents/VEC-FAQs_A...](https://www.vec.virginia.gov/sites/default/files/documents/VEC-FAQs_Accessing-ESS-Using-ID-me.pdf).
+- In ESS the account owner selects Manage Users, then Invite New User, enters the invitee's email address and picks a role (full or partial access). Invitations expire after 30 days. Third-party administrators cannot access an employer account without an invitation. Source: [VA VEC, vec.virginia.gov/sites/default/files/documents/VEC-Job-Ai...](https://www.vec.virginia.gov/sites/default/files/documents/VEC-Job-Aid_Accessing-ESS-Using-ID-me.pdf).
+
+### Washington
+
+- An employer that uses a third-party administrator (TPA) signs a power of attorney form and submits it to ESD. ESD's handbook says the employer is 'still responsible for ensuring they accurately fulfill the unemployment program reporting requirements'. Wages are reported under the business's own account. Source: [WA ESD, esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/d...](https://esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/download?inline=).
+- A TPA that ends its relationship with an employer must tell ESD in writing the date it stopped representing the employer. The employer can also email uifiles@esd.wa.gov when a TPA or professional employer organization no longer represents it. Source: [WA ESD, esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/d...](https://esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/download?inline=).
+- On the Power of Attorney for Unemployment Insurance form the employer picks what its representative may handle: tax reports and amendments, tax payments and billing statements, electronic access, audits. The authorizations stay in effect until the employer revokes them in writing. Source: [WA ESD, esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download](https://esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download).
+- For Paid Family and Medical Leave, an employer that uses an employer agent or TPA needs an approved Power of Attorney on file. From its employer account it can start one with the agent, or approve the agent's request to link to the account. Source: [WA Paid Leave, paidleave.wa.gov/manage-your-employer-account](https://paidleave.wa.gov/manage-your-employer-account/).
+
+## What the federal form covers
+
+- Form 8655 does not revoke any Form 2848 or Form 8821 already in effect. Line 19 can also authorise the agent to sign and file related state or local returns. By signing, the taxpayer accepts it stays responsible and may enroll in EFTPS to view deposits. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+
+Line 19 is on the federal form. The state readings above describe steps the state agencies set for themselves. More on the federal form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## What providers' own pages said about state accounts
+
+On December 2, 2026:
+
+- [OnPay](https://payrollswitchguide.com/switch-to-onpay/): its [article on switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay) said some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney.
+- [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/): its [sign-up article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) listed authorizing Square as Reporting Agent, plus a Power of Attorney if the state requires it.
+- [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/): its [article on tax service setup](https://help.patriotsoftware.com/en/articles/15483045-learn-how-to-set-up-your-payroll-tax-service-in-the-full-service-setup-wizard) listed completing IRS Form 8655 and any third-party access permissions.
+- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [US payroll implementation article](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said the authorized signatory signs payroll tax authorizations and any state forms in Remote.
+- [Justworks](https://payrollswitchguide.com/switch-to-justworks/), for its PEO: its [onboarding guide](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide) said to close state withholding tax accounts once Justworks has taken over filings, and that California employers must keep their California tax accounts open and give the details to onboarding. Its [article on moving from a PEO to a payroll provider](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) said a company leaving a PEO for payroll-only registers state withholding and unemployment accounts under its own EIN.
+
+For any other provider, and any other state, ask the provider which state forms or online steps it needs. What each provider asks for at setup is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Ending the old provider's access
+
+Of the first three states above, the California and Texas readings name a way to end an agent's authority: Manage Third Party Access in California's e-Services for Business, and Form C-43 in Texas. The New York readings do not say how an appointment ends. For the twelve other states, each agency's own wording on removing or changing an agent is in its section above, where the agency states it. On the federal side:
+
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+
+## Who should not switch now
+
+- An employer whose new provider has not said which forms or online steps it needs in each state where the employer has employees.
+- An employer whose old provider can still act on a state tax account, with no agreement on who ends that and when.
+- A Texas employer that uses an agent and has not asked it about the new Agent ID the Texas Workforce Commission describes for its coming system.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Can I add a payroll agent to my California EDD account myself?
+
+No, according to the EDD's FAQ read on December 2, 2026: an employer cannot itself grant a payroll agent online access in e-Services for Business. The EDD verifies the agent first and then sends the employer a letter. The employer can cancel access online.
+
+### Does New York accept IRS Form 2848 as a power of attorney?
+
+The New York Tax Department's page read on December 2, 2026 said it does not accept IRS Form 2848 or 8821, or the Department of Labor's Form IA 900. Its own Form POA-1 appoints an individual, not a firm or business.
+
+### How do I end an old payroll provider's authority in Texas?
+
+The Texas Workforce Commission reading says Form C-43 revokes a Form C-42 authorization. That reading was seen through a page summary, so open the commission's page to confirm.
+
+## Sources
+
+- [California EDD: e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)
+- [New York Tax Department: Power of attorney](https://www.tax.ny.gov/poa/)
+- [New York Department of Labor: third-party representatives](https://dol.ny.gov/bizserve/ui/register/tpr)
+- [Texas Workforce Commission: Form C-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42)
+- [Texas Workforce Commission: Texas Unemployment System (TxUS) announcement](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I switch PEO providers?
+
+Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
+Checked: 2026-12-07
+
+On December 7, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
+
+A switch from one professional employer organization (PEO) to another is not like a switch between two payroll services. With a payroll service, the returns go under your own employer identification number (EIN). In many cases a PEO files the federal returns and W-2s for your workers under its own EIN, as the IRS lines and TriNet's pages below say, so a move between PEOs means one PEO's number for part of the year and another's for the rest. This page lists what IRS pages and four PEOs' own pages said about that move, each with the page it came from and the day it was read. It does not say which PEO suits a business, and it is information, not tax, legal or payroll advice; ask your accountant and both PEOs about your own contract.
+
+What a PEO is, and how a certified PEO (CPEO) differs from a payroll provider, is on [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/) and [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/) What each PEO charges is on [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/)
+
+## What the IRS says changes when you move between PEOs
+
+- If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Under a CPEO contract the CPEO pays wages to the customer's workers and is responsible for withholding, reporting and paying federal employment taxes on those wages. A CPEO files aggregate returns using the CPEO's own EIN, and Form 8973 tells the IRS when a contract starts or ends. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Pub. 15 names non-certified PEOs as an example of other third-party payers that file an aggregate Form 941. They must complete Schedule R when they have clients claiming an employment tax credit. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A CPEO is generally solely liable for employment taxes on pay it remits to work site employees; CPEO and customer may both be liable for non-worksite employees. Form 8973 tells IRS a contract started or ended. Customers cannot see the CPEO's deposits in EFTPS. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
+
+So each PEO files for the wages it paid, under its own number. The IRS pages read do not describe a move straight from one PEO to another as a single case; the lines above apply to each PEO in turn.
+
+## Social Security and FUTA wage bases when you change PEOs
+
+- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- No carry-over for a covered employee who is not a work site employee at any time in the calendar quarter the CPEO contract starts or ends. For that employee the CPEO starts a new annual wage base and withholding threshold. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- Not stated. No IRS page read says in plain terms whether wage bases restart on joining or leaving a non-certified PEO. Pub. 15 says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+The carry-over rule above is written for certified PEOs. Whether the PEO you are leaving and the one you are joining are certified is on the IRS list of CPEOs. More on this, for joining and leaving, is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+
+What Justworks's PEO pages say it does with the year-to-date figures a business brings from its old PEO is under "Justworks PEO" below.
+
+## Leaving the old PEO: what PEOs' own pages say
+
+The notice, term and fees that apply to your business are in your own PEO agreement, which this site has not read. Paychex and Remote publish PEO terms of service; TriNet's pages say its PEO contract is not on its public pages.
+
+### TriNet
+
+TriNet's own PEO contract is not on its public pages; its PEO pricing FAQ, read December 7, 2026, said to check the contract for renewal terms and cancellation windows ([TriNet: PEO pricing](https://www.trinet.com/peo/pricing)). Its FAQ did not say what happens to the returns for the quarter or year in which a client leaves ([TriNet: FAQs](https://www.trinet.com/faqs)).
+
+Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 7, 2026.
+
+PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 7, 2026.
+
+Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
+
+### Paychex HR PEO
+
+Paychex's HR PEO terms of service (the version effective October 7, 2026), read December 7, 2026, said the PEO can be ended on the last day of a Term with the written notice set in the client's signature packet. A transition fee applies unless that notice is given, and leaving before a Term ends brings an early termination fee per employee per remaining day. After the PEO service ends, Paychex still reports federal employment taxes for the wages it issued that year and the client is responsible for everything after; if the client is not active through December 31, Paychex may charge a fee per W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms).
+
+### Remote (US PEO)
+
+Remote's terms of service, read December 7, 2026, said that when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. They said the PEO agrees to cooperate with moving payroll to a new vendor, and that additional fees may apply. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service).
+
+### Justworks PEO
+
+Justworks's help centre, read December 7, 2026, did not say who files the quarter's returns or the year's W-2s when a PEO customer leaves. It said that after the relationship ends, admins can still see employee documents in the platform until the April 30 after the termination date, and to download payroll records, employee documents, W-2s, 1099s and benefits information in that window. Source: [Justworks help: records after termination](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks).
+
+What the IRS and two PEOs' pages say about state accounts, Form 941 and W-2s on leaving a PEO is on [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
+
+## Joining the new PEO: what PEOs' own pages say
+
+### TriNet
+
+Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
+
+On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+
+Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+
+W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 7, 2026.
+
+### Justworks PEO
+
+Justworks sells a PEO and, separately, a payroll-only product. These lines are from its PEO help articles, read December 7, 2026; the payroll-only lines are on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/)
+
+- **Steps:** create a trial account; complete the application (workers' comp application, optional health quote); verify the company bank account; at "Complete Enrollment" pick a start date (the 1st or 16th) and sign the customer service agreement; an onboarding associate then helps to the first payroll. Source: [Justworks help: PEO enrollment and onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs).
+- **Leaving the old providers:** end the old payroll, EPLI and health providers as of the day before the confirmed start date, and workers' comp as of the start date; some providers need a number of days' notice. Source: the same FAQ.
+- **What it needs from the old provider:** a year-to-date payroll report per employee, with Social Security, Medicare and unemployment withholdings and work state(s), for January 1 to the Justworks start date, in PDF, CSV or Excel. Its help article names the report to pull from several old providers, TriNet's Payroll Register (YTD), Extensis and Insperity among them. Source: [Justworks help: YTD reports for PEO onboarding](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding).
+- **Time:** expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished; start dates are the 1st or 16th of a month only. Source: [Justworks help: PEO enrollment and onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs).
+- **Year-to-date figures and mid-quarter moves:** Justworks uses the YTD report to track FICA, FUTA and wage base limits so tax already paid is not charged twice; without it the company cannot recover overpaid employer taxes. Joining mid-quarter in "client reporting" states, it files an amendment to the previous provider's return, and in some states the unemployment (SUI) wage base may continue instead of resetting. Source: [Justworks help: YTD reports for PEO onboarding](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding).
+- **Wages before the start date:** these cannot be paid through Justworks; the company arranges them separately. Source: [Justworks help: PEO enrollment and onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs).
+
+### Remote (US PEO)
+
+Remote's PEO page, read December 7, 2026, said benefits run through the PEO's pooled plans, so an existing broker relationship ends on joining, and that leaving a PEO later involves notice periods, recovering your own state accounts, COBRA continuity and the 401(k). It lists federal, state and local tax filings and state tax registration as included, and says nothing about who files for the part of the year before a switch. No Remote page about switching to its US PEO specifically was found. Source: [Remote: PEO](https://remote.com/global-hr/professional-employer-organization).
+
+### Deel
+
+Deel's pages read by this site gave PEO prices but no steps, timing or year-to-date handling for a business joining its PEO from another one; its switching steps are for Deel Payroll in the US, on [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/)
+
+Every reading for each of these providers is on its own page: [TriNet](https://payrollswitchguide.com/switch-to-trinet/), [Justworks](https://payrollswitchguide.com/switch-to-justworks/), [Remote](https://payrollswitchguide.com/switch-to-remote/) and [Paychex](https://payrollswitchguide.com/switch-to-paychex/). The reports each provider asks for are together on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer that has not read its current PEO agreement for the notice it must give, the date its term ends and any early-termination or transition fee. TriNet's and Paychex's pages above say such fees exist at some PEOs.
+- An employer whose health plan runs through the PEO it is leaving, until the new PEO's coverage start date is settled. Remote's FAQ, shown above, says benefits run through the PEO's pooled plans, and [Justworks's enrollment FAQ](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) says a missed health enrolment deadline moves coverage to the 1st of the following month.
+- An employer that does not know whether each of the two PEOs is certified (a CPEO). The IRS carry-over rule for wage bases above is written for certified PEOs.
+- An employer that has not yet saved a year-to-date payroll report and its W-2 and tax records from the PEO it is leaving, before its access ends.
+- An employer moving in the middle of a quarter that has not agreed with both PEOs, in writing, which one files what for that quarter and which W-2s each will issue.
+- Anyone unsure what the move does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### How long does it take to switch PEO providers?
+
+TriNet's article on PEO implementation, read December 7, 2026, gave an example plan of around 8 weeks and said each organization is different. Justworks's PEO help article said expedited enrollment can be completed in 2-3 weeks, with start dates on the 1st or 16th of a month only. Your current PEO agreement's notice period also sets the date.
+
+### Do Social Security and FUTA wage bases restart when I change PEOs?
+
+The IRS regulation for certified PEOs, read December 2, 2026, says that when a contract starts the customer is treated as predecessor and the CPEO as successor, so wages already paid that year carry over, and that the roles reverse when the contract ends. For a PEO that is not certified, no IRS page this site read gives a plain answer.
+
+### Do employees get two W-2s if we change PEOs mid-year?
+
+The IRS Form 941 instructions say that when a CPEO or another third-party payer and the employer each paid wages in a year, each issues Forms W-2 for the wages it paid. Justworks's help centre says employees of a business that joins its PEO during the year get two W-2s, one from the previous provider and one from Justworks.
+
+## Sources
+
+Every statement from a PEO above links the provider's own page it was read from.
+
+- [TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)
+- [Justworks help: Employees and Taxes](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes)
+- [Justworks help: Enrollment and Onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs)
+- [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms)
+- [Remote: terms of service](https://remote.com/policy/terms-of-service)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Internal Revenue Bulletin 2019-24 (CPEO regulation)](https://www.irs.gov/irb/2019-24_IRB)
+- [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Is there free payroll software?
+
+Source: https://payrollswitchguide.com/is-there-free-payroll-software/
+Checked: 2026-12-07
+
+On December 7, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Is there free payroll software?
+
+Among the providers read, a free plan with no end: none shown. 5 providers showed no dollar price at all (ADP, Paycom, Paycor, Paylocity and TriNet), so their pages show neither a price nor a free plan. What the other 14 charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Payroll providers with a free trial or a free first month
+
+In alphabetical order; this is a list, not a ranking.
+
+### Buddy Punch
+
+14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+Buddy Punch's plans, its payroll price and its fees for leaving are on [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/), and its switching steps on [How do I switch to Buddy Punch?](https://payrollswitchguide.com/switch-to-buddy-punch/)
+
+### OnPay
+
+First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026.
+
+The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026.
+
+Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 7, 2026.
+
+### Patriot
+
+30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+
+A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
+
+No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+
+Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
+
+### QuickBooks Payroll
+
+Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
+
+Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+End date: banner says "Ends 12/07" (no year shown). Fine print gives no date and says Intuit may modify or terminate the offer at any time. Free trial likewise excludes per-employee, per-contractor and state tax filing fees and auto-charges at the end. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+### Wave Payroll
+
+Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+
+The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+
+## Payroll providers that stated free months for new customers
+
+In alphabetical order. Each has conditions; the provider's terms page is linked in each reading.
+
+### ADP
+
+Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+"6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+### Paylocity
+
+Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 7, 2026.
+
+Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+### SurePayroll
+
+'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+
+Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+## Free offers limited to certain customers
+
+Some providers stated a free period only for one group or one product, such as startups, referred clients or a PEO. Those are in the full table on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/), with every provider that stated no offer.
+
+## Doing payroll without software
+
+An employer can run payroll itself and file with the IRS directly. What the IRS pages say that takes is on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+
+## Who should not switch now
+
+- An employer whose first payday with the new provider would fall after the offer's end date. The end date in each reading above is the provider's own; several are in December 2026.
+- An employer that has not read what the free period leaves out. Several terms above exclude per-employee fees, tax filing fees, setup or year-end forms.
+- An employer under a contract with a notice period at its current provider. What each provider's pages said about leaving is on its cancel page, listed on the [home page](https://payrollswitchguide.com/).
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Is there payroll software that is free forever?
+
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 7, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+
+### Which payroll providers have a free trial?
+
+In the latest readings, Buddy Punch stated 14 days free with no credit card required (December 7, 2026), OnPay stated a free first month, Patriot 30 days free, QuickBooks Payroll a free 30-day trial of the monthly base price, and Wave a 30-day free trial of its payroll software. Each provider's terms are quoted above with a link to its page.
+
+### What does a free month of payroll usually leave out?
+
+It depends on the provider's terms. In the readings above, QuickBooks Payroll's trial excludes per-employee, per-contractor and state tax filing fees, Paylocity's free month does not cover implementation, setup or tax filing fees, and ADP's free months exclude off-cycle and delivery fees. Each terms page is linked in its reading.
+
+## Sources
+
+- [Buddy Punch: pricing](https://buddypunch.com/pricing/)
+- [OnPay: offer page](https://onpay.com/get-started/)
+- [Patriot: pricing](https://www.patriotsoftware.com/pricing/)
+- [QuickBooks Payroll: pricing](https://quickbooks.intuit.com/payroll/pricing/)
+- [Wave: payroll](https://www.waveapps.com/payroll)
+- [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
+- [Paylocity: offer page](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/)
+- [SurePayroll: offer terms](https://www.surepayroll.com/legal/disclaimer)
+- [Every reading for all 19 providers (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What do payroll providers charge to pay only 1099 contractors?
+
+Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
+Checked: 2026-12-07
+
+On December 7, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026).
+
+Several providers' pages tie contractor pay to a year-end form, Form 1099-NEC, which is why the question comes up most in December and January. The providers this site reads price contractors in three ways: a plan only for contractors, a per-contractor fee inside an ordinary payroll plan, or an add-on. This page lists what each provider's own page said, with the date read and a link. It does not work out a total for any business, and it is information, not tax, legal or payroll advice; whether a worker is a contractor or an employee is a question for your accountant.
+
+## Plans built for contractors
+
+- **Square Payroll, contractor-only payroll:** $6 a month per person paid, no base fee shown. Its product page says the contractor-only plan files Form 1099-NEC. Sources: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing) and [Square Payroll](https://squareup.com/us/en/payroll), read December 7, 2026.
+- **Remote, Contractor Management:** starting at $29 per contractor per month, charged only for contractors active that month, no base fee. Contractor Management Plus starts at $99 per contractor per month. Remote's pages are global, not US-only. Source: [Remote: pricing](https://remote.com/pricing), read December 7, 2026.
+- **ADP, contractor payment bundle:** a monthly base price plus a per-contractor fee, with fees also for year-end tax filings; no amounts shown. Source: [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+## Payroll plans that charge per contractor paid
+
+- **Roll by ADP:** its terms call the $59 a month a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll that month; its FAQ says Roll can be used by a company that has only contractors. Sources: [Roll by ADP: terms](https://www.rollbyadp.com/en/terms) and [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
+- **Wave Payroll:** $40 base fee + $6 per active employee + $6 per independent contractor paid, a month. Source: [Wave: payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+- **Patriot Software, Basic Payroll:** $17 a month base + $4 per worker paid, employees and contractors; the customer files its own payroll taxes, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+- **OnPay:** the per-worker fee is charged once a month for each employee or contractor included in at least one pay run, even at $0 pay; year-end W-2s and 1099s are included. Its one base plan is $49 a month + $6 per worker. Sources: [OnPay help: account and billing FAQ](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) and [OnPay: pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+- **Gusto:** US contractors are billed per person only in months they are paid. Its plan prices are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/) Source: [Gusto: pricing](https://gusto.com/product/pricing), read December 7, 2026.
+- **Justworks Payroll:** US-based contractors are an add-on at $8 a month per paid contractor, only in months paid. Source: [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+## Who files the 1099-NEC
+
+- **Square Payroll:** generates a Form W-2 or 1099-NEC for each employee or contractor paid in the past year. Source: [Square help: federal tax filings](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 7, 2026.
+- **Roll by ADP:** files W-2s and 1099-NEC. Source: [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
+- **Gusto:** after a switch Gusto issues all year-end forms, 1099-NECs included, covering both providers, provided complete year-to-date data is entered. Source: [Gusto help: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
+- **Patriot Software:** 1099 e-filing must be started by the customer. Its switching guide says to decide in writing which provider files the final quarter's returns and which issues the W-2s, W-3 and 1099s. Sources: [Patriot help: payroll tax filing service](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service) and [Patriot Software: switching payroll companies](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
+- **Wave Payroll:** its payroll page says it files with the IRS "excluding 1099 filings" and generates 1099-NEC forms, while its December checklist says it submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [Wave: payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+- **SurePayroll:** prepares, provides and files W-2 and 1099-NEC forms, billed once a year: $50 base fee plus $5 per form. Source: [SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+What each provider charges to print and mail 1099 copies is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## Who should not switch now
+
+- An employer that also pays W-2 employees, or will soon: Square's contractor-only plan leaves out automated federal and state tax payments and filings, which are full-service only.
+- An employer switching in December or January that has not agreed with both providers, in writing, which one files the 2026 Form 1099-NEC for each contractor.
+- An employer that cannot get each contractor's payments for the year from the old provider.
+- Anyone unsure whether a worker is a contractor or an employee: ask your accountant first.
+
+## Quick answers
+
+### Can I use payroll software just to pay contractors?
+
+Yes, at some providers. On December 7, 2026, Square Payroll listed a contractor-only plan at $6 a month per person paid, and Remote's Contractor Management started at $29 per contractor per month. Roll by ADP's FAQ says it can be used by a company that has only contractors, at its regular $59 base plus $7 per person paid.
+
+### Does Gusto file 1099s for contractors?
+
+Gusto's pricing page, read December 2, 2026, lists Form 1099 among the forms it files, and its switching article says that after a switch it issues all year-end forms, 1099-NECs included. US contractors are billed per person only in months they are paid. Both Gusto pages are linked on this page.
+
+### Who files the 1099-NEC if I switch payroll providers in January?
+
+It depends on what the two providers agree. Gusto says it issues the year-end forms covering both providers when complete year-to-date data is entered; Patriot Software's switching guide says to decide in writing which provider issues the W-2s, W-3 and 1099s, to avoid duplicate filings.
+
+## Sources
+
+- [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing)
+- [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs)
+- [Wave: payroll](https://www.waveapps.com/payroll)
+- [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/)
+- [Gusto help: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What do payroll providers charge for one employee?
+
+Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
+Checked: 2026-12-07
+
+On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What do payroll providers charge for one employee?
+
+Each priced provider's first published plan line, in alphabetical order (a list, not a ranking), with its source and the day it was read:
+
+- **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+- **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+- **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
+- **[OnPay](https://payrollswitchguide.com/onpay-payroll-cost/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/):** Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/paychex-payroll-cost/):** The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/):** Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+- **[Remote](https://payrollswitchguide.com/remote-payroll-cost/):** Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/rippling-payroll-cost/):** Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/square-payroll-cost/):** Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/):** Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/toast-payroll-cost/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+- **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
+
+An owner paying only themselves through an S corporation is a narrower case; the owner-only plans Gusto and ADP publish are on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
+
+## Every published plan
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Simple: $49/month base + $7/month per person (basic payroll in one state) Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE') Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay) Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 7, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9. Complete Payroll & HR+: no price shown, get a quote. Adds HR HelpDesk, employee handbook wizard, salary benchmarks, HR forms and documents, HR training and toolkits. HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (CareerPlug), learning management system, sexual harassment prevention training, legal assistance from Upnetic Legal Services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. Complete (described as premium services): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months) Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months) Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months) Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/pricing](https://www.rippling.com/pricing), [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-plan">Rippling's own page (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. Compliance Resources add-on: + $10/month base (no per-worker fee shown) Live HR Support add-on: + $65/month base (no per-worker fee shown) Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only. Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA) EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan) Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown) Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Enrich (Payroll + HR + Time + General Ledger), marked Most Popular: price not shown, Get Started opens a pop-up, not a price. Elite (Payroll + HR + Time + Talent + Compliance + Expense): price not shown, Get Started opens a pop-up, not a price. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools. PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity. Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. Source: [deel.com/pricing](https://www.deel.com/pricing/), [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 3, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee. Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company. Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Basic: no price shown on the plan card; pricing is given through the request form. Essential: no price shown on the plan card; pricing is given through the request form. Cor: no price shown on the plan card; pricing is given through the request form. Complete +ASO: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-plan">Buddy Punch's own page (referral link)</a>
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+## Who should not switch now
+
+- An employer that has only compared the base fee: per-employee, contractor and state filing fees are listed separately on several pages above.
+- An employer under a contract with a notice period at its current provider.
+- An employer partway through a quarter that has not asked its accountant who files that quarter's returns.
+
+## Quick answers
+
+### Is the base fee the whole cost for one employee?
+
+Not on most pages read: most add a per-employee fee, and some list other fees separately. Each line above is the provider's own wording.
+
+### Why are some providers missing?
+
+Some providers publish no dollar price and give a quote instead. They are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+### When was each price read?
+
+The date beside each line is the day that provider's page was read.
+
+## Sources
+
+- [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Gusto pricing page](https://gusto.com/product/pricing)
+- [QuickBooks Payroll pricing page](https://quickbooks.intuit.com/payroll/pricing/)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What does payroll cost for an S corp owner paying only themselves?
+
+Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
+Checked: 2026-12-07
+
+On December 6, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
+
+The pages read for the other providers named no owner-only plan (a provider may have one on a page this site has not read); what each publishes for a business paying one person is on [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/). This page gives each line as the provider wrote it, with the day it was read and its source, and the IRS's own words on why an S corporation owner who works in the business is paid wages. It works out no total and says nothing about what salary to pay. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What does Gusto publish for an owner paying only themselves?
+
+Gusto's pricing page has a 'Pay Myself' tab with one plan, Solo: $49/mo plus $7/mo per person, described as for solopreneurs needing payroll, S corp compliance support and the option to pay contractors. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 6, 2026.
+
+The Solo card lists compliant self-pay with automatic tax filing, a reasonable salary calculator, S corp election and compliance, and access to a solo 401(k), health benefits, bill pay and invoicing, and contractor payments. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 6, 2026.
+
+Gusto's team plans and its other fees are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+
+## What does ADP publish for an owner paying only themselves?
+
+ADP for One is ADP's payroll for one employee, described as built for S corps and solopreneurs. Its page says packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.
+
+The ADP for One page says the owner pays themselves in minutes with taxes automatically deducted and filed, with 24/7 payroll support. Its buttons are 'Get Pricing' and 'Compare Packages'; no other dollar figure for a package is shown. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.
+
+ADP's other products and what its pages showed about price are on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/) and [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
+
+## What does the IRS say about paying an S corp owner?
+
+- The IRS says corporate officers count as employees for FICA, FUTA and federal income tax withholding: when an officer performs a service for the corporation and receives or is entitled to payment, that payment is wages. Being a shareholder too does not change this. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers).
+- The IRS says an officer who performs no services, or only minor services, and is not entitled to compensation would not be considered an employee. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers).
+- The IRS says an S corporation must pay reasonable compensation to a shareholder-employee for the services provided before non-wage distributions may be made to that person, and that it has authority to reclassify distributions as wages subject to employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
+- Factors the IRS lists for reasonable compensation include training and experience, duties and responsibilities, time and effort devoted to the business, and what comparable businesses pay for similar services. The page gives no dollar amount for a reasonable salary. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
+
+## Who should not switch now
+
+- An owner who has not asked an accountant what a reasonable wage is for the work they do: the IRS pages above give factors, not an amount.
+- An owner partway through a quarter who has not asked who files that quarter's Form 941.
+- An owner under a contract with a notice period at the current provider.
+
+## Quick answers
+
+### Does an S corp owner have to be on payroll?
+
+The IRS says a corporate officer who performs services for the corporation and receives or is entitled to payment is an employee, and that payment is wages. It says an officer who performs no services, or only minor ones, and is not entitled to compensation would not be considered an employee.
+
+### Which payroll providers publish a plan for one owner?
+
+On the day this page was read, Gusto (Solo) and ADP (ADP for One) did. Each line above is the provider's own wording, with its source.
+
+### How much should an S corp owner pay themselves?
+
+This site does not say. The IRS lists factors such as duties, time devoted to the business and what comparable businesses pay; ask your accountant about your own case.
+
+## Sources
+
+- [Gusto pricing page, Pay Myself tab](https://gusto.com/product/pricing#tab-pay-myself)
+- [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee)
+- [IRS, S corporation employees, shareholders and corporate officers](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers)
+- [IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What changed in payroll prices and offers this week?
+
+Source: https://payrollswitchguide.com/payroll-price-changes-this-week/
+Checked: 2026-12-07
+
+On December 7, 2026, this site read the pricing and offer pages of 19 US payroll providers and logged each change it saw, newest first, with the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The newest change in the log:
+
+- December 5, 2026: Deel: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
+
+This site reads the public pricing and offer pages of 19 US payroll providers and writes down each change it sees, with the date it was read. A change here means the provider's page said something different from the reading before; it does not mean the price you are quoted will match. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What changed in payroll prices and offers this week?
+
+Newest first. Each line is what the page showed on the reading date, in the provider's own terms.
+
+- December 5, 2026: Deel: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
+- December 5, 2026: Deel: no longer shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
+- December 5, 2026: SurePayroll: now shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
+- December 5, 2026: SurePayroll: no longer shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Shown on the switch page; the main pricing page shows only Full Service and Full Service + SureHR.
+- December 5, 2026: QuickBooks Payroll: now shown (offer): Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
+- December 5, 2026: QuickBooks Payroll: no longer shown (offer): "Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
+- December 4, 2026: Deel: now shown (offer): Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.
+- December 4, 2026: Deel: no longer shown (offer): Through an existing user's referral link, a new customer gets $500 in Prepaid Billing Credits once it qualifies. This is the only stated new-customer benefit that can apply to US Payroll.
+- December 4, 2026: SurePayroll: now shown (plan): Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.
+- December 4, 2026: SurePayroll: now shown (offer): Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.
+- December 4, 2026: SurePayroll: no longer shown (offer): Site banner: 'GET 9 MONTHS FREE. START BY 12/31.' Page says 'Switch by Dec. 31 and get 9 months FREE': every alternating month is free during the first 18 months, with no commitment and cancel anytime. Links to the disclaimer page for terms.
+- December 4, 2026: ADP: now shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026.
+- December 4, 2026: ADP: no longer shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (21 days left on 2026-12-03) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
+- December 3, 2026: Deel: now shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
+- December 3, 2026: Deel: no longer shown (offer): Site-wide banner: 'Special Offer: Get 3 months free of PEO*'. It is for Deel PEO (co-employment), not for Deel Payroll - US. No offer for new or switching US Payroll customers is stated on the pricing or US payroll pages.
+- December 3, 2026: Patriot Software: now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.
+- December 3, 2026: ADP: now shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (21 days left on 2026-12-03) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
+- December 3, 2026: ADP: no longer shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (22 days left on 2026-12-02) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
+
+## Offers with an end date coming up
+
+In alphabetical order; this is a list, not a ranking. Each offer has conditions, and the terms are the provider's.
+
+### ADP
+
+Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+"6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+### Gusto
+
+Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+
+No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
+
+New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 2, 2026.
+
+Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+
+The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 7, 2026.
+
+What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+
+### Paylocity
+
+Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 7, 2026.
+
+Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+
+### QuickBooks Payroll
+
+Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
+
+Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+End date: banner says "Ends 12/07" (no year shown). Fine print gives no date and says Intuit may modify or terminate the offer at any time. Free trial likewise excludes per-employee, per-contractor and state tax filing fees and auto-charges at the end. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+### SurePayroll
+
+'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+
+Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+
+## Who should not switch now
+
+- A business partway through a quarter that has not checked who files that quarter's Form 941: an offer's end date is not a reason to split a quarter between two providers without your accountant.
+- A business whose current contract has a notice period or an early-ending fee it has not read.
+- A business that would qualify for an offer only by changing its plan, its payment method or its headcount band.
+
+## Quick answers
+
+### Do these changes mean my price changed?
+
+No. These lines are what each provider's public page said on the reading date. A provider's quote or your own contract can differ.
+
+### Does an offer's end date mean I must sign by then?
+
+Each offer states its own terms: some need an account created by the date, some a first payroll run by the date, some a talk with sales. The terms are above, in the provider's words.
+
+### How often are these pages read?
+
+Each morning. The date beside every fact is the day the page was read.
+
+## Sources
+
+- [QuickBooks Payroll pricing page](https://quickbooks.intuit.com/payroll/pricing/)
+- [SurePayroll pricing page](https://www.surepayroll.com/pricing)
+- [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
+- [Gusto switching offer](https://gusto.com/go/limited-time-migration)
+- [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How much notice do I have to give to cancel my payroll provider, and is there a contract?
+
+Source: https://payrollswitchguide.com/payroll-provider-cancellation-notice/
+Checked: 2026-12-07
+
+On December 7, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026).
+
+A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
+
+What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page, listed on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/) For a January 1 start see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+## Notice periods named on the providers' own pages
+
+- **90 days before the service ends:** Remote, for Payroll Services. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+- **60 days:** Paycor's General Terms (effective May 2025) ask for sixty days' advance written notice unless the customer's agreement says otherwise. Source: [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+- **30 days:** ADP RUN's terms (at least 30 days' prior written notice); Roll by ADP's FAQ (30 days' notice to cancel); and Paychex's 2026 annual report, which says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. Sources: [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026; [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026; [Paychex: 2026 annual report (PDF)](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
+- **30 days before a term renews:** Rippling (notice of non-renewal before the subscription term ends), Toast (its order and Merchant Agreement renew for one-year periods after the first term; stated for the POS contract) and TriNet's HR Platform and HR Plus (not the PEO). Sources: [Rippling: legal terms](https://app.rippling.com/legal), [Toast support: terms of service](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) and [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 7, 2026.
+- **Set in the customer's own papers:** Paychex HR PEO (the written notice set in the signature packet). TriNet's PEO contract, Paylocity's Subscription Services Agreement and Paycom's client agreement were not on a public page; Deel's payroll terms could not be read.
+- **No notice period named on the pages read:** Gusto, OnPay, Patriot Software, Wave Payroll, Square Payroll, SurePayroll, QuickBooks Payroll, Justworks Payroll and Buddy Punch.
+
+## Contract or month to month
+
+- **No long-term or annual contract, in the provider's own words:** ADP RUN (its pricing FAQ: no long-term contract, cancel at any time), Roll by ADP (no annual contract), Gusto (month-to-month, no contract), QuickBooks Payroll (no annual contract), Square Payroll (no commitment or long-term contract), Patriot Software (month-to-month, no contract) and SurePayroll (cancel anytime). Paychex's plan comparison page says "No long-term commitment" ([Paychex: compare payroll solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026).
+- **A term that renews:** Toast (one-year periods after the first term, for the POS contract), TriNet HR Platform and HR Plus (a first term of 12 months unless the order says otherwise) and Rippling (a subscription term on an Order Form whose amounts are not public).
+- **A minimum term tied to an offer:** Rippling's Startup Stack offer sets an 18-month minimum contract for 1 to 50 full-time staff and 24 months for larger companies; Deel's PEO offer needs a PEO Order Form of at least two years. Sources: [Rippling: Startup Stack terms](https://www.rippling.com/terms/startupstack) and [Deel: pricing](https://www.deel.com/pricing/), read December 7, 2026.
+
+Every current offer with its terms is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What each provider's own pages said about notice and fees
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 5, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-leaving_notice_or_fees">Rippling's own page (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Month-to-month, no contract and no cancellation fee. Billing is in arrears: cancel mid-month and you pay only for the days the product was active, on an invoice dated the first of the following month. No notice period is stated. If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charges the existing base price for each additional month upfront; through year-end, the rest of the year's balance is billed upfront. If it is refunding tax collections, it shows the refund amount. Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 7, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-leaving_notice_or_fees">Buddy Punch's own page (referral link)</a>
+
+Providers whose pages did not state this when read: Deel.
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+## Who should not switch now
+
+- An employer that has not found its own signed agreement or order form with the old provider. Several providers above say the notice period, the term or the fees are set there, not on a public page.
+- An employer whose old contract renews on a fixed date and has not checked whether the non-renewal notice window has already passed.
+- An employer that has given notice but has not agreed with the old provider, in writing, the last payroll it will run and who files the year's W-2s and fourth-quarter returns. What each provider says about that is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- Anyone unsure what their own contract requires: ask your accountant or a lawyer first.
+
+## Quick answers
+
+### Do I have to give notice to cancel ADP payroll?
+
+ADP RUN's terms, read December 7, 2026, ask for at least 30 days' prior written notice and name no early termination or cancellation fee, while ADP's pricing FAQ says there is no long-term contract. Roll by ADP's FAQ also says 30 days' notice is required to cancel. Both pages are linked above.
+
+### Does Rippling have a minimum contract?
+
+Rippling's terms, read December 7, 2026, ask for at least 30 days' written notice of non-renewal before the subscription term ends; the amounts on a customer's Order Form are not public. Its Startup Stack offer terms set an 18-month minimum contract for 1 to 50 full-time staff and 24 months for larger companies.
+
+### Is Gusto an annual contract?
+
+No. Gusto's pricing page, read December 7, 2026, says plans are month-to-month with no contract and can be cancelled anytime. Its help article on cancelling, read December 2, 2026, names no notice period, but says a company that cancels after the fifth of the month, or after running payroll that month, is charged for the full month.
+
+## Sources
+
+- [Remote: terms of service](https://remote.com/policy/terms-of-service)
+- [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos)
+- [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)
+- [Rippling: legal terms](https://app.rippling.com/legal)
+- [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.

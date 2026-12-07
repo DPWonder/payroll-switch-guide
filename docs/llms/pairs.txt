@@ -1,0 +1,1263 @@
+# Payroll Switch Guide: Switching from one provider to another (part 1 of 2)
+
+> What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
+
+The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# Rippling vs ADP: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-adp/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). ADP's own [page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026, said this: Essential Payroll: no price shown, get a quote. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, ADP's [own page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) said, on December 7, 2026: Most businesses can switch in just a few days.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). A switch between the two, step by step from their own pages, is on [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/) and How do I switch from Rippling to ADP?.
+
+**One question: what did this page not answer about Rippling or ADP?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-adp%2F) (a Google form; no name or email asked).
+
+
+## Rippling and ADP side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | ADP |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026) 2 more readings on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. "6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026; [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026) |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026) 2 more readings on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026) 1 more reading on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+
+## Where every reading for Rippling and ADP is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- ADP: [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/); [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/); [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and ADP's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+ADP:
+
+Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+Complete Payroll & HR+: no price shown, get a quote. Adds HR HelpDesk, employee handbook wizard, salary benchmarks, HR forms and documents, HR training and toolkits. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (CareerPlug), learning management system, sexual harassment prevention training, legal assistance from Upnetic Legal Services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+### How long do Rippling and ADP say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+ADP:
+
+Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
+
+Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+
+Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 2, 2026.
+
+### What notice or fee do Rippling and ADP state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+ADP:
+
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+## Sources
+
+Every statement from Rippling and ADP above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open ADP's own pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Rippling vs Deel: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-deel/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Deel's own [pricing page](https://www.deel.com/pricing/), read December 3, 2026, said this: Deel Payroll: US: $29 per employee per month (self-service). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Deel's [own page](https://www.deel.com/blog/switching-payroll-companies/) said, on December 7, 2026: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). 
+
+**One question: what did this page not answer about Rippling or Deel?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-deel%2F) (a Google form; no name or email asked).
+
+
+## Rippling and Deel side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | Deel |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). ([deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026; [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026) 5 more readings on [this site's Deel page](https://payrollswitchguide.com/switch-to-deel/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated. PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. ([deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026) 1 more reading on [this site's Deel page](https://payrollswitchguide.com/switch-to-deel/). |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. ([deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), read December 7, 2026) 1 more reading on [this site's Deel page](https://payrollswitchguide.com/switch-to-deel/). |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Two modes: Self-Serve (customer runs payroll itself) and Managed (a dedicated Deel Payroll Manager handles and oversees payroll). Prior-provider payroll data is imported by Deel's Payroll Implementation Manager. Setup or implementation fee: not stated. ([deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026) 1 more reading on [this site's Deel page](https://payrollswitchguide.com/switch-to-deel/). |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. ([help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026) |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | Could not be read from Deel's pages on December 4, 2026. |
+
+## Where every reading for Rippling and Deel is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- Deel: [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/); [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/); [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and Deel's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Deel:
+
+Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+
+Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.
+
+Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.
+
+Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.
+
+PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+
+Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+
+Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+
+### How long do Rippling and Deel say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+Deel:
+
+Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), read December 7, 2026.
+
+Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days. Source: [deel.com/resources/guide-to-switching-payroll-providers](https://www.deel.com/resources/guide-to-switching-payroll-providers/), read December 7, 2026.
+
+### What notice or fee do Rippling and Deel state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+Deel:
+
+This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+
+## Sources
+
+Every statement from Rippling and Deel above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Rippling vs Gusto: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-gusto/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Gusto's own [pricing page](https://gusto.com/product/pricing), read December 7, 2026, said this: Simple: $49/month base + $7/month per person (basic payroll in one state). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Gusto's [own page](https://gusto.com/product/solutions/switch-providers) said, on December 7, 2026: Headline says less than seven days, and 'ready to go by your next payroll cycle'.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+**Price, plan by plan, as each one's own page listed it.** Rippling's [pricing page](https://www.rippling.com/pricing) shows no plan table and asks for a quote; the figure below is from its [small-business page](https://www.rippling.com/solutions/small-businesses). Nothing here is added up or ranked.
+
+| Provider and plan | Base fee a month | Per person a month | Read on the provider's page |
+|---|---|---|---|
+| Gusto Simple (basic payroll in one state) | $49 | $7 | [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026 |
+| Gusto Plus (multi-state payroll, time tracking, next-day pay) | $99 | $12 | [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026 |
+| Gusto Premium (named advisor, HR guidance, same-day and instant pay) | $179 | $22 | [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026 |
+| Rippling (no named plans; "starting at") | $40 | $8 per user | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+
+Rippling's page said its final cost depends on the other products added. Both sides' readings, every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step from their own pages, is on [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and How do I switch from Rippling to Gusto?.
+
+**One question: what did this page not answer about Rippling or Gusto?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-gusto%2F) (a Google form; no name or email asked).
+
+
+## Rippling and Gusto side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | Gusto |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. ([gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. ([gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) 1 more reading on [this site's page about cancelling Gusto](https://payrollswitchguide.com/cancel-gusto-payroll/). |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) 1 more reading on [this site's page about cancelling Gusto](https://payrollswitchguide.com/cancel-gusto-payroll/). |
+
+## Where every reading for Rippling and Gusto is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- Gusto: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/); [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/); [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and Gusto's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Gusto:
+
+Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+
+Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE') Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+
+Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+
+Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 6, 2026.
+
+### How long do Rippling and Gusto say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+Gusto:
+
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026.
+
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+
+Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
+
+### What notice or fee do Rippling and Gusto state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+Gusto:
+
+No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+## Sources
+
+Every statement from Rippling and Gusto above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open Gusto's own pricing page](https://gusto.com/product/pricing). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Rippling vs Justworks: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-justworks/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Justworks's own [pricing page](https://www.justworks.com/pricing), read December 7, 2026, said this: Payroll: $50/month base fee + $8/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Justworks's [own page](https://www.justworks.com/platform/payroll) said, on December 2, 2026: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). A switch between the two, step by step from their own pages, is on How do I switch from Justworks to Rippling? and How do I switch from Rippling to Justworks?.
+
+**One question: what did this page not answer about Rippling or Justworks?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-justworks%2F) (a Google form; no name or email asked).
+
+
+## Rippling and Justworks side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | Justworks |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. ([justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026) 2 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | Not stated on Justworks's pages read December 7, 2026. |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. ([justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. ([justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. ([help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026) |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. ([help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026) |
+
+## Where every reading for Rippling and Justworks is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- Justworks: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/); [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/); [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and Justworks's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Justworks:
+
+Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+PEO Basic: $79/month per employee, no base fee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA) Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan) Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
+
+### How long do Rippling and Justworks say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+Justworks:
+
+Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026.
+
+PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026.
+
+Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 7, 2026.
+
+Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
+
+### What notice or fee do Rippling and Justworks state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+Justworks:
+
+Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
+
+## Sources
+
+Every statement from Rippling and Justworks above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Rippling vs OnPay: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-onpay/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026, said this: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, OnPay's [own page](https://onpay.com/payroll/software/payroll-software-and-free-setup/) said, on December 7, 2026: Says setup takes a few minutes and that its team can have a customer up and running in a matter of days.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). 
+
+**One question: what did this page not answer about Rippling or OnPay?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-onpay%2F) (a Google form; no name or email asked).
+
+
+## Rippling and OnPay side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | OnPay |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. ([onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026) 7 more readings on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. ([onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026; [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026) |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. ([onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026) 2 more readings on [this site's OnPay page](https://payrollswitchguide.com/switch-to-onpay/). |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. ([onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026) |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. ([help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026) 1 more reading on [this site's page about cancelling OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/). |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. ([onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026) 1 more reading on [this site's page about cancelling OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/). |
+
+## Where every reading for Rippling and OnPay is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- OnPay: [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/); [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/); [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and OnPay's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+OnPay:
+
+Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+HR add-on: + $15/month base and $2/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+Time Tracking add-on: + $15/month base and $4/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+Compliance Resources add-on: + $10/month base (no per-worker fee shown) Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+Live HR Support add-on: + $65/month base (no per-worker fee shown) Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+
+### How long do Rippling and OnPay say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+OnPay:
+
+Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026.
+
+During setup OnPay recommends choosing a first check date at least one week away, to give its team time to set the account up. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 7, 2026.
+
+Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given. Source: [help.onpay.com/hc/en-us/articles/360048243172-Getting-the...](https://help.onpay.com/hc/en-us/articles/360048243172-Getting-the-most-out-of-OnPay-right-away), read December 7, 2026.
+
+### What notice or fee do Rippling and OnPay state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+OnPay:
+
+Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
+
+## Sources
+
+Every statement from Rippling and OnPay above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open OnPay's own pricing page](https://onpay.com/payroll/software/costs-pricing/). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Rippling vs Paychex: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-paychex/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Paychex's own [page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026, said this: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paychex's [own page](https://www.paychex.com/payroll/switch-payroll-companies) said, on December 7, 2026: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). A switch between the two, step by step from their own pages, is on [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/).
+
+**One question: what did this page not answer about Rippling or Paychex?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-paychex%2F) (a Google form; no name or email asked).
+
+
+## Rippling and Paychex side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | Paychex |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026) 2 more readings on [this site's Paychex page](https://payrollswitchguide.com/switch-to-paychex/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. CPA-referral offer: credit is the client's actual first-month fees or $2,500, whichever is less. Guarantee refund is capped at fees paid in the first six months or $5,000, whichever is less; written request by end of month six; client must be ending that service. No end date stated. ([paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 7, 2026) 1 more reading on [this site's Paychex page](https://payrollswitchguide.com/switch-to-paychex/). |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. ([paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026) |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Paychex staff do it: sales representatives help gather the information; implementation specialists set up the account and process the first few payrolls. Any fee for setup or for bringing over history: not stated. ([paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026) 1 more reading on [this site's Paychex page](https://payrollswitchguide.com/switch-to-paychex/). |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | Not stated on Paychex's pages read December 7, 2026. |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. ([investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026) 1 more reading on [this site's page about cancelling Paychex](https://payrollswitchguide.com/cancel-paychex-payroll/). |
+
+## Where every reading for Rippling and Paychex is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- Paychex: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/); [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/); [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and Paychex's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Paychex:
+
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+
+Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+
+Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+
+Complete (described as premium services): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+
+### How long do Rippling and Paychex say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+Paychex:
+
+The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
+
+### What notice or fee do Rippling and Paychex state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+Paychex:
+
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
+
+Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+
+## Sources
+
+Every statement from Rippling and Paychex above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open Paychex's own pricing page](https://www.paychex.com/payroll/compare-payroll-solutions). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Rippling vs Paylocity: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-paylocity/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Paylocity's own [page](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026, said this: Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paylocity's [own page](https://www.paylocity.com/resources/learn/articles/hris-implementation/) said, on December 7, 2026: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). 
+
+**One question: what did this page not answer about Rippling or Paylocity?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-paylocity%2F) (a Google form; no name or email asked).
+
+
+## Rippling and Paylocity side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | Paylocity |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Enrich (Payroll + HR + Time + General Ledger), marked Most Popular: price not shown, Get Started opens a pop-up, not a price. ([paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026) 1 more reading on [this site's Paylocity page](https://payrollswitchguide.com/switch-to-paylocity/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. ([paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 7, 2026; [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026) 1 more reading on [this site's Paylocity page](https://payrollswitchguide.com/switch-to-paylocity/). |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. ([paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 7, 2026) |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. ([paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), read December 4, 2026) 2 more readings on [this site's Paylocity page](https://payrollswitchguide.com/switch-to-paylocity/). |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | Not stated on Paylocity's pages read December 7, 2026. |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. ([paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026) 1 more reading on [this site's page about cancelling Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/). |
+
+## Where every reading for Rippling and Paylocity is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- Paylocity: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/); [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/); [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and Paylocity's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Paylocity:
+
+Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
+
+Enrich (Payroll + HR + Time + General Ledger), marked Most Popular: price not shown, Get Started opens a pop-up, not a price. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
+
+Elite (Payroll + HR + Time + Talent + Compliance + Expense): price not shown, Get Started opens a pop-up, not a price. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
+
+### How long do Rippling and Paylocity say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+Paylocity:
+
+Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Source: [paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 7, 2026.
+
+Not stated in the switching guide. It says only that switching is not hard and is often seamless when planned ahead. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 7, 2026.
+
+### What notice or fee do Rippling and Paylocity state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+Paylocity:
+
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026.
+
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+## Sources
+
+Every statement from Rippling and Paylocity above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open Paylocity's own pricing page](https://www.paylocity.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Rippling vs QuickBooks Payroll: how do their own pages compare?
+
+Source: https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) said this about its price: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026, said this: Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks.
+
+The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+
+Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). A switch between the two, step by step from their own pages, is on [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/).
+
+**One question: what did this page not answer about Rippling or QuickBooks Payroll?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-quickbooks-payroll%2F) (a Google form; no name or email asked).
+
+
+## Rippling and QuickBooks Payroll side by side, from their own pages
+
+Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
+
+| Topic | Rippling | QuickBooks Payroll |
+|---|---|---|
+| Price as its pricing page showed it | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026; [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) | Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). ([quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
+| Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026) | Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. ([quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
+| Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. ([quickbooks.intuit.com/learn-support/en-us/help-article/di...](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), read December 7, 2026) |
+| Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. ([quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
+| How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026) 1 more reading on [this site's page about cancelling QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/). |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026) 1 more reading on [this site's page about cancelling QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/). |
+
+## Where every reading for Rippling and QuickBooks Payroll is
+
+The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+
+- Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- QuickBooks Payroll: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/); [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/); [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+- Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider a business uses.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Quick answers
+
+### What price do Rippling's and QuickBooks Payroll's pricing pages show?
+
+Rippling:
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+QuickBooks Payroll:
+
+Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months) Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months) Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months) Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+### How long do Rippling and QuickBooks Payroll say a switch takes?
+
+Rippling:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+QuickBooks Payroll:
+
+No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/di...](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), read December 7, 2026.
+
+Not stated in either help article or on the pricing page. Blog FAQ only: plan at least one month ahead and finish the first payroll run within the first month. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 7, 2026.
+
+### What notice or fee do Rippling and QuickBooks Payroll state for leaving?
+
+Rippling:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+QuickBooks Payroll:
+
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
+
+## Sources
+
+Every statement from Rippling and QuickBooks Payroll above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+[Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I switch from ADP to Gusto?
+
+Source: https://payrollswitchguide.com/switch-from-adp-to-gusto/
+Checked: 2026-12-07
+
+On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what Gusto's own public pages say about switching to Gusto. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
+
+## What Gusto's own pages say about coming from ADP
+
+These lines are the ones on Gusto's own pages that name ADP. Each has the page it was read from and the day.
+
+Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
+
+Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
+
+Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
+
+Per-old-provider guides, all under gusto.com/resources/guides/switch-payroll-providers/ : /adp, /paychex, /quickbooks, /bamboo-hr (also linked as /bamboohr), /trinet, /rippling. Also /checklist (migration checklist) and /cancel-adp (how to cancel ADP). Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
+
+## The switch from ADP to Gusto in order, from their own pages
+
+The first four rows are what ADP's own pages say about leaving it. The rest are what Gusto's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
+
+| Step | Whose page | What it said |
+|---|---|---|
+| Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| What Gusto asks for | Gusto | For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| How long Gusto says a switch takes | Gusto | Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. ([gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| Who does the setup at Gusto, and what it costs | Gusto | Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| This year's pay history at Gusto | Gusto | Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| W-2s and tax forms after a switch to Gusto | Gusto | After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. ([support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+
+- Everything ADP's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- Every step Gusto's own pages describe, and everything they say Gusto needs: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/)
+- Gusto's plans and prices, in its own terms: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+- The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms for every provider, with the IRS due dates: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- A mid-year switch, for every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers every provider states for new or switching customers: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Who should not switch now
+
+- An employer that has not read its own ADP agreement for any notice it has to give and anything charged at the end. What ADP's public pages said is in the table above.
+- An employer whose next payday is closer than the time Gusto's pages state for a switch, shown above.
+- An employer that has not yet saved its payroll reports and tax forms out of ADP. What ADP's pages said about access after leaving is above.
+- An employer in the middle of a quarter that has not agreed with both ADP and Gusto, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### What notice or fee does ADP state for leaving?
+
+What ADP's own pages said about notice and fees:
+
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+### How long does Gusto say a switch from another provider takes?
+
+What Gusto's own pages said about timing:
+
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026.
+
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+
+Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
+
+### Who files the W-2s and tax forms after a switch from ADP to Gusto?
+
+What ADP's own pages said about filing after a customer leaves:
+
+If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+What Gusto's own pages said about W-2s and tax forms after a switch to it:
+
+After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
+
+Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+
+## Sources
+
+Every statement from ADP and Gusto above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I switch from ADP to Justworks?
+
+Source: https://payrollswitchguide.com/switch-from-adp-to-justworks/
+Checked: 2026-12-07
+
+On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what Justworks's own public pages say about switching to Justworks. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/).
+
+## What Justworks's own pages say about coming from ADP
+
+These lines are the ones on Justworks's own pages that name ADP. Each has the page it was read from and the day.
+
+PEO names the report to pull from each old provider: ADP Master Control Report; Gusto Payroll Journal (Advanced view); Paychex Quarterly plus Year-to-Date Report; TriNet Payroll Register (YTD); QuickBooks Payroll Summary by Employee; also Extensis and Insperity. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 7, 2026.
+
+## The switch from ADP to Justworks in order, from their own pages
+
+The first four rows are what ADP's own pages say about leaving it. The rest are what Justworks's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
+
+| Step | Whose page | What it said |
+|---|---|---|
+| Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| What Justworks asks for | Justworks | PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. ([help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 7, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| How long Justworks says a switch takes | Justworks | Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. ([justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| Who does the setup at Justworks, and what it costs | Justworks | No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. ([justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| This year's pay history at Justworks | Justworks | PEO: customer sends the YTD report; Justworks uses it to track FICA and FUTA and wage base limits so tax already paid is not charged twice. Without it the company cannot recover overpaid employer taxes; employees may still get refunds on their own returns. ([help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 7, 2026) 1 more reading on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| W-2s and tax forms after a switch to Justworks | Justworks | PEO: employees who switch during the year get two W-2s: one from the previous provider for the first part of the year and one from Justworks for the rest. ([help.justworks.com/hc/en-us/articles/360004473152-Employe...](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes), read December 7, 2026) 4 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+
+- Everything ADP's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- Every step Justworks's own pages describe, and everything they say Justworks needs: [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/)
+- Justworks's plans and prices, in its own terms: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
+- The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms for every provider, with the IRS due dates: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- A mid-year switch, for every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers every provider states for new or switching customers: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Who should not switch now
+
+- An employer that has not read its own ADP agreement for any notice it has to give and anything charged at the end. What ADP's public pages said is in the table above.
+- An employer whose next payday is closer than the time Justworks's pages state for a switch, shown above.
+- An employer that has not yet saved its payroll reports and tax forms out of ADP. What ADP's pages said about access after leaving is above.
+- An employer in the middle of a quarter that has not agreed with both ADP and Justworks, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### What notice or fee does ADP state for leaving?
+
+What ADP's own pages said about notice and fees:
+
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+### How long does Justworks say a switch from another provider takes?
+
+What Justworks's own pages said about timing:
+
+Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026.
+
+PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026.
+
+Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 7, 2026.
+
+Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
+
+### Who files the W-2s and tax forms after a switch from ADP to Justworks?
+
+What ADP's own pages said about filing after a customer leaves:
+
+If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+What Justworks's own pages said about W-2s and tax forms after a switch to it:
+
+PEO: employees who switch during the year get two W-2s: one from the previous provider for the first part of the year and one from Justworks for the rest. Source: [help.justworks.com/hc/en-us/articles/360004473152-Employe...](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes), read December 7, 2026.
+
+PEO: same two-W-2 statement; the page adds that the two forms together show the full year's wages and withholdings. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 7, 2026.
+
+PEO: for a company that joined part-way through the year, Justworks files W-2s, 1099s, 940, 941 and state returns only for its own period; the earlier part of the year is left to the previous provider. Source: [help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026), read December 7, 2026.
+
+PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 deadline; W-3 and 1096 also sent by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 7, 2026.
+
+Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
+
+## Sources
+
+Every statement from ADP and Justworks above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I switch from ADP to QuickBooks Payroll?
+
+Source: https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what QuickBooks Payroll's own public pages say about switching to QuickBooks Payroll. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
+
+## What QuickBooks Payroll's own pages say about coming from ADP
+
+These lines are the ones on QuickBooks Payroll's own pages that name ADP. Each has the page it was read from and the day.
+
+For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
+
+From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
+
+## The switch from ADP to QuickBooks Payroll in order, from their own pages
+
+The first four rows are what ADP's own pages say about leaving it. The rest are what QuickBooks Payroll's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
+
+| Step | Whose page | What it said |
+|---|---|---|
+| Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| What QuickBooks Payroll asks for | QuickBooks Payroll | Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 2 more readings on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
+| How long QuickBooks Payroll says a switch takes | QuickBooks Payroll | No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. ([quickbooks.intuit.com/learn-support/en-us/help-article/di...](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), read December 7, 2026) |
+| Who does the setup at QuickBooks Payroll, and what it costs | QuickBooks Payroll | Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. ([quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
+| This year's pay history at QuickBooks Payroll | QuickBooks Payroll | Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
+| W-2s and tax forms after a switch to QuickBooks Payroll | QuickBooks Payroll | Entered pay history goes onto employees' W-2s and other payroll tax forms. Some federal or state annual forms need totals by quarter, taken from the prior provider's quarterly tax liability report. Who files forms for pre-switch quarters: not stated. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
+
+- Everything ADP's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- Every step QuickBooks Payroll's own pages describe, and everything they say QuickBooks Payroll needs: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/)
+- QuickBooks Payroll's plans and prices, in its own terms: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
+- The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms for every provider, with the IRS due dates: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- A mid-year switch, for every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers every provider states for new or switching customers: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Who should not switch now
+
+- An employer that has not read its own ADP agreement for any notice it has to give and anything charged at the end. What ADP's public pages said is in the table above.
+- An employer whose next payday is closer than the time QuickBooks Payroll's pages state for a switch, shown above.
+- An employer that has not yet saved its payroll reports and tax forms out of ADP. What ADP's pages said about access after leaving is above.
+- An employer in the middle of a quarter that has not agreed with both ADP and QuickBooks Payroll, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### What notice or fee does ADP state for leaving?
+
+What ADP's own pages said about notice and fees:
+
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+### How long does QuickBooks Payroll say a switch from another provider takes?
+
+What QuickBooks Payroll's own pages said about timing:
+
+No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/di...](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), read December 7, 2026.
+
+Not stated in either help article or on the pricing page. Blog FAQ only: plan at least one month ahead and finish the first payroll run within the first month. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 7, 2026.
+
+### Who files the W-2s and tax forms after a switch from ADP to QuickBooks Payroll?
+
+What ADP's own pages said about filing after a customer leaves:
+
+If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+What QuickBooks Payroll's own pages said about W-2s and tax forms after a switch to it:
+
+Entered pay history goes onto employees' W-2s and other payroll tax forms. Some federal or state annual forms need totals by quarter, taken from the prior provider's quarterly tax liability report. Who files forms for pre-switch quarters: not stated. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026.
+
+Blog: if the new provider runs the first payroll of the new year it has what it needs to file quarterly and year-end forms. Employees lose access to old paystubs; advises printing a year's worth. Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 7, 2026.
+
+## Sources
+
+Every statement from ADP and QuickBooks Payroll above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
+This page is information, not tax, legal or payroll advice.

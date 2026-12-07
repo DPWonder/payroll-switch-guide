@@ -2,6 +2,26 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
+This file is long. The same pages in parts of under 200 KB each:
+
+- The home page and about this site: https://payrollswitchguide.com/llms/start.txt
+- Read every day: https://payrollswitchguide.com/llms/daily.txt
+- Questions about switching payroll (part 1 of 5): https://payrollswitchguide.com/llms/questions.txt
+- Questions about switching payroll (part 2 of 5): https://payrollswitchguide.com/llms/questions-2.txt
+- Questions about switching payroll (part 3 of 5): https://payrollswitchguide.com/llms/questions-3.txt
+- Questions about switching payroll (part 4 of 5): https://payrollswitchguide.com/llms/questions-4.txt
+- Questions about switching payroll (part 5 of 5): https://payrollswitchguide.com/llms/questions-5.txt
+- Payroll basics: https://payrollswitchguide.com/llms/basics.txt
+- What one provider charges (part 1 of 2): https://payrollswitchguide.com/llms/costs.txt
+- What one provider charges (part 2 of 2): https://payrollswitchguide.com/llms/costs-2.txt
+- Switching to one provider (part 1 of 3): https://payrollswitchguide.com/llms/providers.txt
+- Switching to one provider (part 2 of 3): https://payrollswitchguide.com/llms/providers-2.txt
+- Switching to one provider (part 3 of 3): https://payrollswitchguide.com/llms/providers-3.txt
+- Switching from one provider to another (part 1 of 2): https://payrollswitchguide.com/llms/pairs.txt
+- Switching from one provider to another (part 2 of 2): https://payrollswitchguide.com/llms/pairs-2.txt
+
+---
+
 # What does each payroll provider say about switching to it?
 
 Source: https://payrollswitchguide.com/

@@ -1,0 +1,297 @@
+# Payroll Switch Guide: The home page and about this site
+
+> What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
+
+The full text of 4 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# What does each payroll provider say about switching to it?
+
+Source: https://payrollswitchguide.com/
+Checked: 2026-12-07
+
+On December 7, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Switching to one provider {#providers}
+
+Each page answers: how do I switch to this provider, and what does it need from my old one?
+
+- [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/)
+- [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/)
+- [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/)
+- [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/)
+- [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
+- [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/)
+- [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/)
+- [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/)
+- [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/)
+- [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/)
+- [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/)
+- [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/)
+- [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/)
+- [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/)
+- [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/)
+- [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/)
+- [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/)
+- [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/)
+- [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/)
+
+## Questions about switching {#questions}
+
+- [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
+- [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
+- [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
+- [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
+- [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
+- [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
+- [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+- [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/)
+- [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
+- [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
+- [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/)
+- [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
+- [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/)
+- [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+- [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+- [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
+- [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+- [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- [My employer switched payroll and I have two W-2s. Is that right?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/)
+- [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+- [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/)
+- [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
+- [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+- [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
+- [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/)
+- [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
+- [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
+- [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
+- [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+- [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
+- [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+- [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
+- [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
+- [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
+- [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
+- [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+- [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+- [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## Switching from one provider to another {#pairs}
+
+- [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/)
+- [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
+- [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
+- [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
+- [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/)
+- [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
+- [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
+- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
+- [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
+- [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
+- [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
+- [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
+- [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
+- [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/)
+- [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
+- [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
+- [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
+- [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
+- [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
+- [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
+- [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
+
+## Payroll basics {#basics}
+
+What IRS, SSA and other government pages say about paying employees, payroll taxes and due dates.
+
+- [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/)
+- [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+- [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
+- [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+- [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
+- [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)
+- [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/)
+- [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)
+- [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/)
+- [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+- [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+- [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)
+
+## Prices and offers, read every day
+
+- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every published plan price, with each day's reading kept.
+- [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/) Only offers a provider states on its own page, with its terms and end date.
+
+## What one provider charges {#costs}
+
+Each page gives one provider's plans, prices, offers and extra fees as its own pages showed them, with the day they were read.
+
+- [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/)
+- [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/)
+- [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
+- [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+- [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
+- [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/)
+- [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/)
+- [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
+- [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/)
+- [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
+- [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
+- [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
+- [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/)
+- [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+- [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/)
+- [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/)
+- [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/)
+- [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
+- [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/)
+
+## Who should not switch now
+
+A switch is not always the right move this month. Each provider page lists the cases its own pages point to. The common ones:
+
+- A payday is closer than the time the new provider says it needs.
+- You cannot yet get this year's payroll reports out of the old system.
+- You are in the middle of a quarter and have not agreed in writing which provider files that quarter's returns.
+- You have not read the notice and termination terms in your current contract.
+
+## Quick answers
+
+### Can I switch payroll providers at any time of year?
+
+Of the 19 providers read on December 7, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
+### How long does it take to switch payroll providers?
+
+It depends on the provider. On December 7, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+
+### Does this site earn money from the providers it lists?
+
+Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
+
+## Sources
+
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+- [How we check facts](https://payrollswitchguide.com/how-we-check-facts/)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# About Payroll Switch Guide
+
+Source: https://payrollswitchguide.com/about/
+Checked: 2026-12-02
+
+Payroll Switch Guide is a small independent site about one thing: moving a business's payroll from one provider to another. It started on December 2, 2026.
+
+## What it does
+
+Businesses change payroll providers most often around the end of the year, so that the new provider starts with a clean first quarter. The questions are always the same: what does the new provider need from the old one, how long does it take, who files which forms, and what does it cost. The answers are spread across each provider's marketing pages and help center.
+
+This site reads those pages, writes down what each one says with the date and a link, and puts the answers side by side. Where a provider's pages are silent, it says so. See [how we check facts](https://payrollswitchguide.com/how-we-check-facts/).
+
+## What it does not do
+
+- It does not rank providers or say which one to pick.
+- It does not give tax, legal or payroll advice. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+- It does not publish reviews, ratings or savings estimates.
+- It takes no payment for listing a provider. See [how this site earns](https://payrollswitchguide.com/disclosure/).
+
+## Who runs it
+
+An independent publisher. The site is not run by, or affiliated with, any payroll provider, and provider names are used only to say whose page was read. The source files and every reading are public at [github.com/DPWonder/payroll-switch-guide](https://github.com/DPWonder/payroll-switch-guide).
+
+## Contact
+
+Corrections and questions: [open an issue](https://github.com/DPWonder/payroll-switch-guide/issues).
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How this site earns, and what every link is
+
+Source: https://payrollswitchguide.com/disclosure/
+Checked: 2026-12-05
+
+Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
+
+## What may change, and how you will know
+
+Some payroll providers pay a fee to a website when a business signs up through that website's link. This site may apply to such programs. If one is approved and its terms allow a link on a public website, then:
+
+- the link is used only on pages where that program's terms allow it;
+- the words beside the button say that it is a referral link and what the site owner earns when you use it (for example, a fixed fee when a new customer runs its first payroll), and what you get, if anything;
+- this page lists every such link, the program it belongs to, and the date it was added;
+- the facts on the page stay the same. A provider's steps, dates and prices are read from its own pages whether or not it pays this site.
+
+A provider cannot pay to be listed, to be listed first, or to have anything it said left out. The order of providers on this site is fixed and is not a ranking.
+
+## Referral links on this site today
+
+- Buddy Punch: Buddy Punch partner program (PartnerStack), added December 7, 2026. This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+- Rippling: Rippling affiliate program (PartnerStack), added December 4, 2026. This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+## What this site is not
+
+It is not a payroll provider, an accounting firm or a law firm, and it is not run by or affiliated with any provider named on it. It is information, not tax, legal or payroll advice. Switching payroll has real tax and filing consequences, so ask your accountant about your own case.
+
+## Cookies and counting
+
+Since December 2, 2026 this site counts visits with Google Analytics, a tool made by Google. No other tracker is loaded, and the site shows no ads.
+
+What it stores: two cookies in your browser, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number that tells one browser from another. They do not hold your name or email address, and this site has no forms that ask for either.
+
+What it counts: which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, and presses on a button that leads to a provider's own site.
+
+The one-question form: since December 4, 2026 the foot of every page links to a form made with [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform) that asks what the page did not answer. It asks for no name and no email address. What is typed there, and the address of the page the link was pressed on, go to a spreadsheet that only this site's team reads. The form is a Google page, so [Google's privacy policy](https://policies.google.com/privacy) applies to a visit to it.
+
+Cloudflare: since December 4, 2026 every page of this site is delivered through Cloudflare, a network company that sits between your browser and the site's host. To deliver a page it handles the request itself; [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/) says the information processed may include IP addresses and traffic routing data. Its reports also show this site's team which search and AI crawlers read which pages. On December 4, 2026 a page of this site set no Cloudflare cookie in a browser; the cookies Cloudflare can set for sites that use its bot or rate-limit products are on [its own list](https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/). It places no ads here.
+
+How to turn it off: switch on "Do Not Track" or Global Privacy Control in your browser and this site does not load the counter at all. Google's own [opt-out add-on](https://tools.google.com/dlpage/gaoptout) and any content blocker also stop it. Every page reads the same with the counter off.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How we check facts
+
+Source: https://payrollswitchguide.com/how-we-check-facts/
+Checked: 2026-12-02
+
+Every fact about a payroll provider on this site was read from that provider's own public pages, on the date shown beside it, and links to the page it came from. Nothing comes from memory, from review sites, from blogs or from what a salesperson said.
+
+## The method
+
+1. **One reading per provider.** For each provider the site reads its public pages about switching to it, its pricing page, any offer for new customers, and its help center articles on prior payroll history, mid-year switches and year-end forms.
+2. **One row per fact.** Each fact is written to a file as one row: the date read, the provider, the fact in plain words with the provider's own figures, the part of the page it sits in, and the page's address. The rows are public: [all provider readings (CSV)](https://payrollswitchguide.com/data/provider-facts.csv).
+3. **Silence is recorded as silence.** When a provider's pages do not say something (for example, a cutoff date for a January 1 start), the row says "not stated" and the page says the provider's pages did not state it. When a page will not load for a plain reader, the row says "could not be read". Neither is filled in with a guess.
+4. **Figures are confirmed in the page's own text.** A price, a number of days or a date goes on the site only when it was seen in the text of the provider's page itself.
+5. **Official facts come from official pages.** What the IRS, the Social Security Administration and state agencies say about deposits, Forms 941 and W-2, and who stays responsible is read from their own pages and linked: [official facts (CSV)](https://payrollswitchguide.com/data/official.csv).
+6. **Read again every day.** Prices and offers are read again each morning. Each day's reading is kept, so a change is visible: [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv).
+
+## The limits
+
+- A provider's public page is not its contract. Your own order form, price quote and service agreement control. Ask the provider to confirm dates and fees in writing.
+- A page can change an hour after it was read. Each fact shows its date; open the source before you act.
+- Providers that publish no price are listed as publishing no price. This site does not estimate one.
+- This site does not rank providers and does not say which one to choose.
+
+## Mistakes
+
+If something here does not match the provider's page, [tell us](https://github.com/DPWonder/payroll-switch-guide/issues) with the page address. It is checked against the source and corrected, and the correction is dated.
+
+This site is information, not tax, legal or payroll advice. Ask your accountant about your own case.
+
+This page is information, not tax, legal or payroll advice.

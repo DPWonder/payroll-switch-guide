@@ -320,6 +320,7 @@ COSTS = {}       # slug of a <provider>-payroll-cost page -> that provider's slu
 COST_HEAD = "What one provider charges"
 BASICS = set()   # slugs of the payroll-basics pages (frontmatter `group: basics`): their own group on the home page, under every page and in llms.txt
 BASICS_HEAD = "Payroll basics"
+PART_MAX = 200_000  # M: each llms/*.txt part stays under this many bytes, so an AI fetcher reads it whole
 
 
 def see_also(field):
@@ -2303,11 +2304,45 @@ def main():
         L += [item(p) for p in twos]
     L += ["", "## About this site", ""]
     L += [item(p) for p in by.get("site", [])]
-    L += ["", "## Optional", "", f"- [Every page above in one file]({SITE}llms-full.txt): the Markdown copy of each page, one after another."]
-    (OUT / "llms.txt").write_text("\n".join(L) + "\n")
     full += [p for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost"))] + costs + by.get("provider", []) + twos + by.get("site", [])
     home = [p for p in pages if p["slug"] == "index"]
-    (OUT / "llms-full.txt").write_text(L[0] + "\n\n" + L[2] + "\n\n" + "\n---\n\n".join(md_copy(p) for p in home + by.get("site", []) + [p for p in full if p not in by.get("site", [])]))
+    # M: llms-full.txt passed 2 MB (12-07) and AI fetchers cut long files, so the same pages are also written in parts
+    # under llms/, one per group of llms.txt, each kept under PART_MAX bytes (a group too big for one file goes on in
+    # <group>-2.txt, -3 ...). Every listed page is in exactly one part, in llms-full.txt's order; llms.txt and the top
+    # of llms-full.txt list the parts. The parts are copies of the index.md pages, so they stay out of the sitemap.
+    md = {p["slug"]: md_copy(p) for p in pages if not is_noindex(p)}
+    plain = [p for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost") or p["slug"] in BASICS)]
+    groups = [("start", "The home page and about this site", home + by.get("site", [])),
+              ("daily", "Read every day", by.get("tracker", []) + by.get("offers", [])),
+              ("questions", "Questions about switching payroll", plain), ("basics", BASICS_HEAD, basics),
+              ("costs", COST_HEAD, costs), ("providers", "Switching to one provider", by.get("provider", [])), ("pairs", PAIR_HEAD, twos)]
+    (OUT / "llms").mkdir(exist_ok=True)
+    parts = []                                          # (address, head, pages, bytes)
+    for key, head, gp in groups:
+        chunks = [[]]
+        for p in gp:
+            if chunks[-1] and len("\n---\n\n".join(md[q["slug"]] for q in chunks[-1] + [p]).encode()) > PART_MAX - 2000:
+                chunks.append([])
+            chunks[-1].append(p)
+        chunks = [c for c in chunks if c]
+        for i, c in enumerate(chunks, 1):
+            name = f"llms/{key}.txt" if i == 1 else f"llms/{key}-{i}.txt"
+            of = f" (part {i} of {len(chunks)})" if len(chunks) > 1 else ""
+            text = (f"# {NAME}: {head}{of}\n\n{L[2]}\n\nThe full text of {len(c)} pages, one after another. "
+                    f"Every page: {SITE}llms.txt\n\n" + "\n---\n\n".join(md[p["slug"]] for p in c))
+            (OUT / name).write_text(text)
+            parts.append((f"{SITE}{name}", head + of, c, len(text.encode())))
+    top = "\n".join([f"This file is long. The same pages in parts of under {PART_MAX // 1000} KB each:", ""]
+                    + [f"- {head}: {u}" for u, head, c, n in parts])
+    whole = (L[0] + "\n\n" + L[2] + "\n\n" + top + "\n\n---\n\n"
+             + "\n---\n\n".join(md[p["slug"]] for p in home + by.get("site", []) + [p for p in full if p not in by.get("site", [])]))
+    (OUT / "llms-full.txt").write_text(whole)
+    L[6:6] = [f"The full text of every page is also in {len(parts)} files of under {PART_MAX // 1000} KB each, listed under \"Full text in parts\" below."]
+    L += ["", "## Full text in parts", ""]
+    L += [f"- [{head}]({u}): the Markdown copy of {len(c)} page{'s' * (len(c) > 1)}, {n // 1000} KB." for u, head, c, n in parts]
+    L += ["", "## Optional", "", f"- [Every page above in one file]({SITE}llms-full.txt): the Markdown copy of each page, one after another "
+          f"({len(whole.encode()) / 1e6:.1f} MB; the parts above hold the same pages)."]
+    (OUT / "llms.txt").write_text("\n".join(L) + "\n")
     (OUT / "404.html").write_text(page_html({"slug": "404", "title": "That page is not here", "description": "Page not found.",
                                              "checked": today, "body": f"The address may have changed. [Go to the home page](/) for every provider and question page.",
                                              "cta": None, "crumb": "Not found", "type": "site", "notfound": True}, today))

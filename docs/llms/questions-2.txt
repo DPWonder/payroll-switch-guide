@@ -1,0 +1,1384 @@
+# Payroll Switch Guide: Questions about switching payroll (part 2 of 5)
+
+> What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
+
+The full text of 12 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# How do I cancel Rippling payroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-rippling-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+This page states what Rippling's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Rippling agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Rippling's terms treat two things separately: deactivating the account in the product, and ending the agreement. The readings below say which is which. The length of a customer's term and the amounts it owes are on its own Order Form, which is not public.
+
+What Rippling's pages say about switching to it, with its prices, is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). What Rippling's own pages show about its price, read every day, is on [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). 
+
+## How Rippling says to cancel
+
+Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+## Notice and fees Rippling states
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Rippling agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+
+## Your records and your employees' access after you cancel Rippling
+
+Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave Rippling
+
+From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- Rippling's terms said deactivating the account in the product does not end the agreement: the Order Form keeps applying to the end of the current subscription term.
+- The terms ask for written notice of non-renewal ahead of the end of the term. The length is under "Notice and fees Rippling states" above.
+- The Payroll terms said the customer loses access to account information and historical data on termination, is responsible for downloading all of it first, and that a termination may not be reversible.
+- The Payroll terms said Rippling has no obligation to make further payroll tax filings or payments from the effective time of termination, and did not say who prepares the year's W-2s.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in Rippling, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own Rippling agreement for the notice it has to give and anything charged at the end. What Rippling's public pages said is under "Notice and fees Rippling states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Rippling. What Rippling's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel Rippling?
+
+What Rippling's own pages said about notice and fees:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+### Can I still get W-2s after cancelling Rippling?
+
+What Rippling's own pages said about records and forms after a customer cancels:
+
+Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+
+What Rippling's own pages said about who files after a customer leaves:
+
+From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+
+### How much notice does Rippling ask for?
+
+Rippling's pages put notice and fees together, so the readings are the same ones:
+
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+
+The notice that binds a business is the one in its own Rippling agreement, which this site has not read.
+
+## Sources
+
+Every statement from Rippling above links the page of Rippling's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel Square Payroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-square-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+This page states what Square Payroll's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Square Payroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Square's help article gave the steps. It named no notice period and no cancellation fee, and Square's pages did not say who files after an account is closed. The sections below say so.
+
+What Square Payroll's pages say about switching to it, with its prices, is on [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). What Square Payroll's own pages show about its price, read every day, is on [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/).
+
+## How Square Payroll says to cancel
+
+In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+## Notice and fees Square Payroll states
+
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Square Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+
+## Your records and your employees' access after you cancel Square Payroll
+
+General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+
+Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 7, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave Square Payroll
+
+Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- Square's article said closing a Square Payroll account is irreversible.
+- The article describes a pause as another option, during which Square Payroll keeps filing taxes. Its terms are under "How Square Payroll says to cancel" above.
+- Square's General Terms said that once an account or service is terminated, Square may, but has no obligation to, delete account data, and gave no retention period.
+- Square's pages did not say who files the quarter's returns or the year's W-2s after an account is closed, which leaves that to be settled with Square in writing.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in Square Payroll, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own Square Payroll agreement for the notice it has to give and anything charged at the end. What Square Payroll's public pages said is under "Notice and fees Square Payroll states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Square Payroll. What Square Payroll's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel Square Payroll?
+
+What Square Payroll's own pages said about notice and fees:
+
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+### Can I still get W-2s after cancelling Square Payroll?
+
+What Square Payroll's own pages said about records and forms after a customer cancels:
+
+General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+
+Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 7, 2026.
+
+What Square Payroll's own pages said about who files after a customer leaves:
+
+Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
+
+### How much notice does Square Payroll ask for?
+
+Square Payroll's pages put notice and fees together, so the readings are the same ones:
+
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+
+The notice that binds a business is the one in its own Square Payroll agreement, which this site has not read.
+
+## Sources
+
+Every statement from Square Payroll above links the page of Square Payroll's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel SurePayroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-surepayroll-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+
+This page states what SurePayroll's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own SurePayroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+SurePayroll's public pages said little about cancelling. Its pricing page said "cancel anytime" and gave no method. The Service Agreement that would set a notice period or a fee was not found on a public page, and no public page said how long records stay reachable or who files after a customer cancels. For a customer, its own Service Agreement is the document to read.
+
+What SurePayroll's pages say about switching to it, with its prices, is on [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). What SurePayroll's own pages show about its price, read every day, is on [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/).
+
+## How SurePayroll says to cancel
+
+Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+
+## Notice and fees SurePayroll states
+
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+The notice and any fee that apply to a business are the ones in its own SurePayroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+
+## Your records and your employees' access after you cancel SurePayroll
+
+Not stated: no public SurePayroll page found says how long an employer or its employees can reach pay records, W-2s or reports after the account is cancelled. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave SurePayroll
+
+Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- SurePayroll's pricing page gave no method for cancelling, so the method is a question for SurePayroll.
+- No public SurePayroll page said how long pay records, W-2s or reports stay reachable after the account is cancelled, so the readings give no date to plan a download around.
+- No public SurePayroll page said who files the quarter's returns or the year's W-2s after a customer cancels, which leaves that to be settled with SurePayroll in writing.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in SurePayroll, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own SurePayroll agreement for the notice it has to give and anything charged at the end. What SurePayroll's public pages said is under "Notice and fees SurePayroll states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of SurePayroll. What SurePayroll's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel SurePayroll?
+
+What SurePayroll's own pages said about notice and fees:
+
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+### Can I still get W-2s after cancelling SurePayroll?
+
+What SurePayroll's own pages said about records and forms after a customer cancels:
+
+Not stated: no public SurePayroll page found says how long an employer or its employees can reach pay records, W-2s or reports after the account is cancelled. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+
+What SurePayroll's own pages said about who files after a customer leaves:
+
+Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+### How much notice does SurePayroll ask for?
+
+SurePayroll's pages put notice and fees together, so the readings are the same ones:
+
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+The notice that binds a business is the one in its own SurePayroll agreement, which this site has not read.
+
+## Sources
+
+Every statement from SurePayroll above links the page of SurePayroll's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving SurePayroll? SurePayroll to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel Toast Payroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-toast-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+
+This page states what Toast Payroll's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Toast Payroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Toast's readable help articles describe ending the Toast contract as a whole and do not name Toast Payroll on its own. Its cancellation article and its Merchant Agreement could not be read. A customer's own order and Merchant Agreement are the documents to read.
+
+What Toast Payroll's pages say about switching to it, with its prices, is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). What Toast Payroll's own pages show about its price, read every day, is on [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/).
+
+## How Toast Payroll says to cancel
+
+To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+
+## Notice and fees Toast Payroll states
+
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Toast Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+
+## Your records and your employees' access after you cancel Toast Payroll
+
+Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
+
+Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 7, 2026.
+
+Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 7, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave Toast Payroll
+
+Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- Toast's article said telling Toast of an intention to leave is not enough: its own cancellation process has to be completed, ahead of the renewal date.
+- The article said the order and Merchant Agreement renew automatically for a further period unless notice is given. The period and the notice are under "Notice and fees Toast Payroll states" above.
+- Toast's year-end article said that when a company ended its Toast Payroll contract during the year, the new provider produces that year's W-2s.
+- No readable Toast page said how long a closed account's payroll records are kept, so the readings give no date to plan a download around.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in Toast Payroll, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own Toast Payroll agreement for the notice it has to give and anything charged at the end. What Toast Payroll's public pages said is under "Notice and fees Toast Payroll states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Toast Payroll. What Toast Payroll's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel Toast Payroll?
+
+What Toast Payroll's own pages said about notice and fees:
+
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+
+### Can I still get W-2s after cancelling Toast Payroll?
+
+What Toast Payroll's own pages said about records and forms after a customer cancels:
+
+Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
+
+Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 7, 2026.
+
+Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 7, 2026.
+
+What Toast Payroll's own pages said about who files after a customer leaves:
+
+Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+
+### How much notice does Toast Payroll ask for?
+
+Toast Payroll's pages put notice and fees together, so the readings are the same ones:
+
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+
+The notice that binds a business is the one in its own Toast Payroll agreement, which this site has not read.
+
+## Sources
+
+Every statement from Toast Payroll above links the page of Toast Payroll's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel TriNet, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-trinet-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+This page states what TriNet's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own TriNet agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so.
+
+What TriNet's pages say about switching to it, with its prices, is on [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). What TriNet's own pages show about its price, read every day, is on [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
+
+## How TriNet says to cancel
+
+HR Platform and HR Plus (not the PEO): the Master Subscription Agreement says to tell TriNet of non-renewal at least 30 days before the monthly or annual renewal date, through TriNet's notices page. Otherwise it says services are not cancelable. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 5, 2026.
+
+## Notice and fees TriNet states
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+
+The notice and any fee that apply to a business are the ones in its own TriNet agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+
+## Your records and your employees' access after you cancel TriNet
+
+HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 7, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave TriNet
+
+TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- TriNet's PEO contract is not public. Its own pricing FAQ said to check a PEO contract for renewal terms and cancellation windows.
+- TriNet's FAQ said federal payroll taxes and W-2s in its PEO go under TriNet's name and tax ID, and did not say what happens for the quarter or the year in which a client leaves.
+- For HR Platform and HR Plus, the Master Subscription Agreement ties non-renewal to notice ahead of the renewal date, and gives a window after termination for asking for an export. Both are under the headings above.
+- For HR Platform and HR Plus payroll, the agreement said year-end filings and W-2s are handed over only after the fees owed are paid.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in TriNet, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own TriNet agreement for the notice it has to give and anything charged at the end. What TriNet's public pages said is under "Notice and fees TriNet states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of TriNet. What TriNet's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel TriNet?
+
+What TriNet's own pages said about notice and fees:
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+
+### Can I still get W-2s after cancelling TriNet?
+
+What TriNet's own pages said about records and forms after a customer cancels:
+
+HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 7, 2026.
+
+What TriNet's own pages said about who files after a customer leaves:
+
+TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+### How much notice does TriNet ask for?
+
+TriNet's pages put notice and fees together, so the readings are the same ones:
+
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+
+The notice that binds a business is the one in its own TriNet agreement, which this site has not read.
+
+## Sources
+
+Every statement from TriNet above links the page of TriNet's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel Wave Payroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-wave-payroll/
+Checked: 2026-12-07
+
+On December 7, 2026, Wave Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+
+Instead of cancelling, payroll can be paused on a limited-access subscription for up to 6 months at a time; when it ends, the full-access fee is charged again. Source: [support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription), read December 7, 2026.
+
+This page states what Wave Payroll's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Wave Payroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+Wave's help articles gave the steps, and one of them says the month a customer cancels in decides which tax payments and filings Wave still makes. That matters most for an employer leaving at a quarter's end or at the end of the year. The sections below give each reading with its date.
+
+What Wave Payroll's pages say about switching to it, with its prices, is on [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/). What Wave Payroll's own pages show about its price, read every day, is on [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/).
+
+## How Wave Payroll says to cancel
+
+Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+
+Instead of cancelling, payroll can be paused on a limited-access subscription for up to 6 months at a time; when it ends, the full-access fee is charged again. Source: [support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription), read December 7, 2026.
+
+## Notice and fees Wave Payroll states
+
+No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+
+The notice and any fee that apply to a business are the ones in its own Wave Payroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+
+## Your records and your employees' access after you cancel Wave Payroll
+
+At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+
+The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave Wave Payroll
+
+Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+
+Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+
+If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+
+What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## What the IRS says stays with the employer
+
+These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats something in the readings above. None of it is advice.
+
+- Wave's article said payroll data can no longer be opened at the end of the month a customer cancels, and that tax forms should be downloaded first, which needs an active subscription.
+- Wave's article on ending tax payments said the month of cancelling decides the last payments and filings Wave makes, and that in some months it does not file the quarter-end or year-end forms.
+- Wave describes a paused, limited-access subscription as another option. Its terms are under "How Wave Payroll says to cancel" above.
+- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in Wave Payroll, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own Wave Payroll agreement for the notice it has to give and anything charged at the end. What Wave Payroll's public pages said is under "Notice and fees Wave Payroll states" above.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Wave Payroll. What Wave Payroll's pages said about access after cancelling is above.
+- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is there a fee to cancel Wave Payroll?
+
+What Wave Payroll's own pages said about notice and fees:
+
+No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+
+### Can I still get W-2s after cancelling Wave Payroll?
+
+What Wave Payroll's own pages said about records and forms after a customer cancels:
+
+At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+
+What Wave Payroll's own pages said about who files after a customer leaves:
+
+Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+
+Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+
+If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+
+### How much notice does Wave Payroll ask for?
+
+Wave Payroll's pages put notice and fees together, so the readings are the same ones:
+
+No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+
+The notice that binds a business is the one in its own Wave Payroll agreement, which this site has not read.
+
+## Sources
+
+Every statement from Wave Payroll above links the page of Wave Payroll's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What is the difference between a payroll provider, a PEO and a CPEO?
+
+Source: https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/
+Checked: 2026-12-02
+
+On December 2, 2026, IRS pages said a payroll service provider prepares returns and makes deposits under the client's own employer identification number (EIN) and takes on no liability, and that a certified PEO (CPEO) is generally solely liable for employment taxes on pay it remits to work site employees; they said little about a PEO that is not certified ([every IRS reading, with its page linked](https://payrollswitchguide.com/data/official.csv)).
+
+The IRS pages tell these arrangements apart by two things: whose EIN the returns and deposits go under, and who is liable for the tax. Those two things are what a switch from one kind to another changes. This page lists what the IRS pages said about each kind, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Payroll service provider (PSP)
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+## Reporting agent
+
+- A reporting agent is generally a PSP named on Form 8655. It can sign and e-file Forms 940 and 941 and deposit and pay under the client's EIN, but takes on no liability. To sign and file paper Forms 940 and 941 the employer must give IRS a Form 2848 instead. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form 8655 (Reporting Agent Authorization) lets a reporting agent sign and file certain returns, make deposits and payments for certain returns, receive duplicate IRS notices, and give IRS information for penalty relief decisions. Source: [IRS, irs.gov/forms-pubs/about-form-8655](https://www.irs.gov/forms-pubs/about-form-8655).
+- When a third party enrolls an employer in EFTPS, the employer receives an Inquiry PIN and should activate and use it to monitor that required deposits are made. A reporting agent must use EFTPS for deposits. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Section 3504 agent
+
+- A section 3504 agent (Form 2678) files aggregate returns under the agent's own EIN and assumes liability along with the employer for social security, Medicare and withheld income tax; IRS can collect from either. PSPs and reporting agents use the client's EIN. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form 2678 does not cover FUTA tax on Form 940 unless the employer is a home care service recipient in a government-run program. Agent and employer are jointly liable for the duties the agent is authorised to perform. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Certified PEO (CPEO)
+
+PEO stands for professional employer organization. A CPEO is a certified one.
+
+- A CPEO is generally solely liable for employment taxes on pay it remits to work site employees; CPEO and customer may both be liable for non-worksite employees. Form 8973 tells IRS a contract started or ended. Customers cannot see the CPEO's deposits in EFTPS. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
+- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+
+## PEO that is not certified
+
+- Not stated. No IRS page read says in plain terms whether wage bases restart on joining or leaving a non-certified PEO. Pub. 15 says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+That is the one IRS reading this site holds on a PEO that is not certified, and it says no more than that. The PEO is the one to say, in writing, under whose EIN it reports wages and whether it is a certified PEO.
+
+## The three kinds an IRS tax tip names
+
+- Tax Tip 2023-65 (May 10, 2023) names three trusted provider types: CPEO, reporting agent (Form 8655) and section 3504 agent (Form 2678). It urges employers to enroll in EFTPS, and to call 800-829-4933 about bills or notices tied to third-party payments. Source: [IRS, irs.gov/newsroom/picking-the-right-third-party-payroll-se...](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses).
+
+## What the difference changes in a switch
+
+Moving between two payroll service providers or reporting agents keeps the employer's own EIN on every return. Moving to or from an arrangement that files under its own EIN changes more:
+
+- Returns and Forms W-2. If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Wage bases. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- Seeing the deposits. A payroll service provider deposits under the employer's own EIN. The CPEO reading above says customers cannot see the CPEO's deposits in EFTPS. More is on [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- The authorization. A reporting agent is named on Form 8655. What a new form does to the old agent's authority is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## What providers' own pages said about which kind they are
+
+On December 2, 2026:
+
+- [Paychex](https://payrollswitchguide.com/switch-to-paychex/): its [article on Form 8655](https://www.paychex.com/articles/payroll-taxes/form-8655) said that with Paychex payroll plus Taxpay tax filing, Paychex acts as the IRS reporting agent.
+- [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/): its [sign-up article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) listed authorizing Square as Reporting Agent as a setup step.
+- [OnPay](https://payrollswitchguide.com/switch-to-onpay/): its [Onboarding Center article](https://help.onpay.com/hc/en-us/articles/115002804503-Onboarding-Center) listed a Form 8655 signed by an owner or officer so that OnPay can file and deposit taxes.
+- [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/): its [setup checklist](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll) listed a digital signature on Form 8655 for direct deposit or Full Service.
+- [Justworks](https://payrollswitchguide.com/switch-to-justworks/) sells a PEO and a payroll-only product. Its [end-of-year filings article](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings) said the PEO files Form 940 in the aggregate under Justworks' own EIN. Its [payroll onboarding checklist](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist) said that for the payroll-only product, filings are under the company's own EIN.
+- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [US payroll implementation article](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said US Global Payroll runs payroll on the customer's own US legal entity, FEIN and state tax accounts, that it is not a PEO service, and that the company remains the legal employer. Remote also sells a [US PEO](https://remote.com/global-hr/professional-employer-organization).
+- [Deel](https://payrollswitchguide.com/switch-to-deel/): its [pricing page](https://www.deel.com/pricing/) listed Deel PEO, described as co-employment, as a separate product from Deel Payroll - US.
+
+The readings for the other providers do not record which kind they are. That does not mean they are none of these; ask the provider. None of the readings records whether a PEO named here is a certified one.
+
+## Who should not switch now
+
+- An employer that does not know which kind of arrangement the new provider is offering, and so whose EIN the returns will go under.
+- An employer moving to or from a PEO that has not asked, in writing, whether the PEO is a certified one and which employees it treats as work site employees.
+- An employer that counts on checking deposits in its own EFTPS account and is moving to a CPEO. The IRS page says CPEO customers cannot see the CPEO's deposits there.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Is a PEO the same as a payroll service provider?
+
+Not on the IRS pages read on December 2, 2026. A payroll service provider files and deposits under the client's own EIN and takes on no liability. A certified PEO is generally solely liable for employment taxes on pay it remits to work site employees. On a PEO that is not certified, the one IRS reading this site holds says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer.
+
+### What is a reporting agent?
+
+The IRS page on third party arrangements says a reporting agent is generally a payroll service provider named on Form 8655. It can sign and e-file Forms 940 and 941 and deposit and pay under the client's EIN, and it takes on no liability.
+
+### Who is liable for payroll taxes when I use a CPEO?
+
+The IRS page for CPEO customers says a CPEO is generally solely liable for employment taxes on pay it remits to work site employees, and that the CPEO and the customer may both be liable for non-worksite employees.
+
+## Sources
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Outsourcing payroll and third party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
+- [IRS: Internal Revenue Bulletin 2019-24 (certified PEO rules)](https://www.irs.gov/irb/2019-24_IRB)
+- [IRS: About Form 8655](https://www.irs.gov/forms-pubs/about-form-8655)
+- [IRS: Tax Tip 2023-65, picking a third-party payroll service provider](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Do I need a new Form 8655 when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/
+Checked: 2026-12-02
+
+On December 2, 2026, the IRS's Form 8655, Reporting Agent Authorization, said that filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form, and that the prior agent stays authorized for earlier periods unless that is specifically revoked ([IRS, Form 8655 (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)).
+
+So the form the new provider asks you to sign is also what moves the authority from the old one, from the period written on it. It does not reach back to earlier periods, and state tax agencies keep their own records of who may act for an employer. This page lists what the IRS form and three state agencies said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What Form 8655 does
+
+- Form 8655 (Reporting Agent Authorization) lets a reporting agent sign and file certain returns, make deposits and payments for certain returns, receive duplicate IRS notices, and give IRS information for penalty relief decisions. Source: [IRS, irs.gov/forms-pubs/about-form-8655](https://www.irs.gov/forms-pubs/about-form-8655).
+- A reporting agent is generally a PSP named on Form 8655. It can sign and e-file Forms 940 and 941 and deposit and pay under the client's EIN, but takes on no liability. To sign and file paper Forms 940 and 941 the employer must give IRS a Form 2848 instead. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form 8655 (Rev. January 2024): authority starts with the period entered on lines 15, 16 or 18 and continues indefinitely until the taxpayer or the agent terminates or revokes it. Nothing is authorised for earlier periods. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Form 8655 does not revoke any Form 2848 or Form 8821 already in effect. Line 19 can also authorise the agent to sign and file related state or local returns. By signing, the taxpayer accepts it stays responsible and may enroll in EFTPS to view deposits. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+
+## What happens to the old provider's authority
+
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- To revoke an old agent for past periods too: send IRS a copy of the earlier Form 8655, re-signed under the original signature with REVOKE written across the top, or a signed statement naming the agent. Mail to the RAF Team, Ogden, UT 84404, or fax 855-214-7523. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+
+The period written on the new form is the line between the two providers. For periods before it, the prior agent stays authorized unless you revoke that. Whether it still files or corrects anything for those periods is a matter for your contract with it. Ask both providers, in writing, which period the new form will show.
+
+## Provider pages that name the form
+
+On December 2, 2026, these providers' own pages named Form 8655 or a reporting agent authorization as part of setup:
+
+- [OnPay](https://payrollswitchguide.com/switch-to-onpay/): its [Onboarding Center article](https://help.onpay.com/hc/en-us/articles/115002804503-Onboarding-Center) listed a Form 8655 signed by an owner or officer so that OnPay can file and deposit taxes. Its [article on switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay) said some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney.
+- [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/): its [setup checklist](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll) listed a digital signature on Form 8655 for direct deposit or Full Service.
+- [Paychex](https://payrollswitchguide.com/switch-to-paychex/): its [article on Form 8655](https://www.paychex.com/articles/payroll-taxes/form-8655) said a new Form 8655 makes the new provider the IRS reporting agent from the period written on it, and that the old provider keeps authority for earlier periods unless revoked and may still be needed to correct an earlier quarter's return or answer an IRS notice.
+- [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/): its [sign-up article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) listed authorizing Square as Reporting Agent, plus a Power of Attorney if the state requires it.
+
+The other providers' pages this site read did not name Form 8655. That does not mean they do not use it; ask the provider. What each provider asks for at setup is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## State agencies keep their own records
+
+Form 8655 is a federal form. Its line 19 can cover related state or local returns, as quoted above, but a state agency may also ask for its own form or its own online step before a new provider can act for you there. This site has read three states' pages:
+
+- California: An employer cannot itself grant a payroll agent online access in e-Services for Business. EDD verifies the agent first, then sends the employer a letter saying a third party was granted access. The employer can cancel access online (Manage Third Party Access). Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
+- California: Power of Attorney Declaration (DE 48) can be filed online: log in, Show More (Account Management panel), Power of Attorney. 'Specific Declaration' assigns an agent for payroll tax matters; 'General Authorization' also covers UI and payroll tax mailings. Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
+- New York: Form POA-1 appoints an individual (not a firm or business) and can be limited to tax types and periods; it is created in the Online Services account (Services, Power of Attorney). The Tax Department does not accept IRS Form 2848 or 8821, or Labor's Form IA 900. Source: [NY Tax Dept, tax.ny.gov/poa](https://www.tax.ny.gov/poa/).
+- New York: For unemployment insurance, a third-party representative submits POA form IA900 for each employer client, unless it already has a Payroll Agent Agreement. The basic agreement lets Labor release the UI rate and employer registration number to the payroll agent. Source: [NY Dept of Labor, dol.ny.gov/bizserve/ui/register/tpr](https://dol.ny.gov/bizserve/ui/register/tpr).
+- Texas: Form C-42 authorises an individual or service company to represent the employer before TWC. It is submitted online in Unemployment Tax Services (Account Info tab, Third Party Authorization, signed by DocuSign) by an owner, partner or officer. Form C-43 revokes it. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/forms/c-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42).
+- Texas: TWC says a new Texas Unemployment System (TxUS) will replace current systems, go-live date still being finalised. Employers using an agent will need a new TWC Agent ID from the agent and then add the agent themselves. Existing C-42s: not stated. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/texas-unemploymen...](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement).
+
+Twelve more states' agency pages are quoted on [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/) For any other state, ask the state agency or the new provider what it needs.
+
+## What stays with the employer
+
+Signing the form does not hand over the duty. The IRS pages say:
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- IRS strongly suggests the employer not change its IRS address of record to the payroll provider's address, because IRS writes to the address of record and the employer could miss notices about its own account. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+
+How to look at the deposits yourself is on [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+
+What Rippling's own pages say it does with the old provider's year-to-date payroll data: Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+
+Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026.
+
+Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 7, 2026. How a switch to Rippling runs, in its own words, is on [How do I switch to Rippling?](https://payrollswitchguide.com/switch-to-rippling/)
+
+## Who should not switch now
+
+- An employer that does not know which period the new provider will write on its Form 8655, and so which provider files the return for the quarter of the switch.
+- An employer with an open tax notice or a correction for an earlier quarter that has not asked the old provider whether it will still handle it after the account closes.
+- An employer whose old provider still has access to a state tax account, where nobody has agreed who removes it and when.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Do I have to cancel my old payroll provider's Form 8655?
+
+The IRS form says that filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorized for earlier periods unless that is specifically revoked.
+
+### How do I revoke a reporting agent for past periods?
+
+The IRS form says to send a copy of the earlier Form 8655, re-signed under the original signature with REVOKE written across the top, or a signed statement naming the agent. The mailing address and fax number are on the form.
+
+### Does Form 8655 cover state payroll taxes?
+
+The form says line 19 can also authorize the agent to sign and file related state or local returns. State agencies also keep their own records of who may act for an employer: the California, New York and Texas pages read on December 2, 2026 each describe a state form or online step of their own.
+
+## Sources
+
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: About Form 8655](https://www.irs.gov/forms-pubs/about-form-8655)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
+- [California EDD: e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)
+- [New York Tax Department: Power of attorney](https://www.tax.ny.gov/poa/)
+- [New York Department of Labor: third-party representatives](https://dol.ny.gov/bizserve/ui/register/tpr)
+- [Texas Workforce Commission: Form C-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Do I need a parallel payroll run when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/
+Checked: 2026-12-07
+
+On December 7, 2026, this site's readings of 19 payroll providers' own public pages showed 9 mentioning a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 9 did not mention one, and no IRS page this site has read required or mentioned one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What each provider's own pages said
+
+The first seven were first read on December 2, 2026; the date of each provider's current reading is in the data file linked above.
+
+- [Gusto](https://payrollswitchguide.com/switch-to-gusto/): its [guide to switching payroll providers](https://gusto.com/resources/guides/switch-payroll-providers) listed running a test or parallel payroll as one of its 8 steps, after verifying the migrated data and before notifying employees. Its [guide to switching from ADP](https://gusto.com/resources/guides/switch-payroll-providers/adp) warned not to run the same live payroll through both providers: a parallel run should compare draft calculations only.
+- [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/): its [getting started article](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll) put a test payroll at the end of its setup wizard order and recommended a test (mock) payroll before the first real one. Its [blog guide](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/) listed running a practice payroll and avoiding running payroll in both systems, and its typical timeline gave the payroll test 1-3 business days.
+- [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/): its [article on switching payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) listed running an off-cycle test payroll as a step before the first live payroll, and advised cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. The same article said SurePayroll charges nothing extra for additional (off-cycle) payroll runs.
+- [Rippling](https://payrollswitchguide.com/switch-to-rippling/): a [Rippling blog post](https://www.rippling.com/blog/hr-system-switch-survival-guide) recommended one full parallel payroll (two is better) about four weeks before go-live. Its [switch guide page](https://www.rippling.com/resources/payroll-switch-guide-and-checklist) said the guide covers parallel payroll testing; the guide itself sits behind an email form and was not read.
+- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [article on its payroll implementation process](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote) listed a testing phase (parallel run, test run or simulation). For a go-live during the tax year, it said Remote loads the year's payroll history, then processes the month before go-live alongside the current provider and compares results, and that no payments are made in that parallel run. For a go-live at the start of the tax year, it said Remote does a test run on a sample payroll from the previous year.
+- [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): its [Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/) listed test payroll runs and dual maintenance of the old system as parts of a managed setup service. The price was not stated.
+- [Deel](https://payrollswitchguide.com/switch-to-deel/): a [Deel blog post](https://www.deel.com/blog/switching-payroll-companies/) listed a parallel run among Deel's own steps, after a data audit and before go-live. Its [Parallel Payroll help article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll) is written for its Global Payroll implementation and was not said to apply to US self-serve; it asks for a gross-to-net report and payslips from the current payroll system.
+
+- [Paycor](https://payrollswitchguide.com/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read December 7, 2026).
+- [Paycom](https://payrollswitchguide.com/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read December 7, 2026).
+
+Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll. That does not mean they do not offer one; ask the provider.
+
+## Running live payroll in two systems at once
+
+Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading (read December 7, 2026): [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
+
+The IRS readings this site holds do not mention a test or parallel payroll. Two of them are about reporting the same wages only once:
+
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- An employer may issue more than one Form W-2 to an employee if necessary. A second form repeats boxes a to f and shows only items not on the first. The same federal tax data must not be reported to SSA on more than one Copy A. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## What a comparison needs
+
+A parallel run compares the new system's figures with the old provider's figures for the same pay period, so it needs the old provider's reports for that period. What each provider asks for is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) How long each provider says a switch takes is on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+
+## Who should not switch now
+
+- An employer that plans to pay employees through both providers for the same pay period as its test. Gusto's and Patriot's pages say not to.
+- An employer that cannot get the old provider's reports for the pay period it wants to compare.
+- An employer whose first payday with the new provider leaves no time to compare a test run and fix what it finds.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### What is a parallel payroll run?
+
+Remote's implementation article describes it as processing the month before go-live alongside the current provider and comparing the results, with no payments made. Gusto's guides say a parallel run should compare draft calculations only.
+
+### Which payroll providers mention a test payroll before the first live one?
+
+On December 7, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll and Toast Payroll did not mention one.
+
+### Can I run live payroll with both providers at the same time as a test?
+
+Gusto's guides warn not to run the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. The IRS instructions say to file Form 941 only once for each quarter.
+
+## Sources
+
+- [Gusto: guide to switching payroll providers](https://gusto.com/resources/guides/switch-payroll-providers)
+- [Patriot Software: getting started with payroll](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll)
+- [SurePayroll: how to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
+- [Remote: what the implementation process looks like for payroll](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote)
+- [Rippling: blog post on switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide)
+- [Paycor: switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/)
+- [Paycom: payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Do payroll providers charge a setup fee when I switch?
+
+Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
+Checked: 2026-12-07
+
+On December 7, 2026, this site's readings of 19 payroll providers' own public pages showed 8 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote and Wave Payroll. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
+
+## What each provider says about setup and its cost
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 7, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex staff do it: sales representatives help gather the information; implementation specialists set up the account and process the first few payrolls. Any fee for setup or for bringing over history: not stated. Small-business page says onboarding can be done on your own or with an implementation specialist, whether switching or starting fresh. Cost: not stated. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-who_does_setup_and_cost">Rippling's own page (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. PEO: customer completes application and invites employees; an onboarding associate makes contact within a couple of days of the start date request and guides to first payroll. Setup fee: not stated. Payroll-only: customer enters data itself; a team member walks through onboarding by email or Zoom (onboarding@payroll.justworks.com). Setup fee: not stated. Payroll-only: for an extra fee Justworks will do the company's state tax account registration; the amount is not stated. Source: [justworks.com/pricing](https://www.justworks.com/pricing), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** The customer does the setup in Square Dashboard and supplies the prior payroll history. No setup, onboarding or migration fee is shown on the pricing page; 'Live support for account setup' is listed as Included on both plans. Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. 2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Free payroll setup on request: Patriot will enter employee data and year-to-date payroll information. Sign up for the free trial first, then call 877-968-7147 option 2, email success@patriotsoftware.com or use chat. Otherwise do it yourself in the wizard. Pricing page says no setup fees or other hidden fees; free payroll setup assistance listed as a feature of both payroll plans (help entering employee data and year-to-date payroll information). Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge. The customer enters company, employee, tax ID and bank details and confirms accuracy before going live. Pricing page plan card lists 'Free onboarding support'; its sign-up steps say the customer adds company, employee, bank and tax information, and that onboarding support is always free. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 4, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Two modes: Self-Serve (customer runs payroll itself) and Managed (a dedicated Deel Payroll Manager handles and oversees payroll). Prior-provider payroll data is imported by Deel's Payroll Implementation Manager. Setup or implementation fee: not stated. 'White Glove Implementation': Deel structures and imports employee data, configures the platform, runs a parallel run and supports the first live cycle, for eligible customers via the sales contact. Price not stated. Not US-specific. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), [help.letsdeel.com/hc/en-gb/articles/52166402743569-White-...](https://help.letsdeel.com/hc/en-gb/articles/52166402743569-White-Glove-Implementation), read December 7, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** A dedicated Implementation Specialist runs the project and the first live payroll (hypercare), then hands over to Remote's Payroll Operations team. The customer supplies data and documents and approves each payroll. No cost for this is stated in the article. Pricing FAQ says there are no setup or onboarding fees and the platform is included at no extra cost on every plan. Under US Global Payroll the company stays the legal employer and stays responsible for employment compliance and Form I-9; it must supply accurate data, approve payroll by the deadlines and keep funds in its own bank account for wages and taxes. Terms of Service (last updated August 3, 2026), Payroll Services fees: a flat one-time Implementation Fee for each entity Remote onboards, plus the monthly fee per payroll employee. The amount is not on this page; the pricing page FAQ says there are no setup or onboarding fees. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [remote.com/pricing](https://remote.com/pricing), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor's switching article says its implementation team handles data migration and parallel processing. No setup fee amount is shown on the under-50 plan cards. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Dedicated Paycom implementation team, training of whole company 'at no added cost'; pricing FAQ says a one-time implementation fee is included in the quote and ongoing specialist support is at no cost. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-who_does_setup_and_cost">Buddy Punch's own page (referral link)</a>
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+## Costs a switch can bring that are not a setup fee
+
+The readings above and the providers' other pages point to a few more places where money can come into a switch.
+
+- The monthly price itself. Every published plan price is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+- Entering this year's pay history. Some providers' pages say their staff do it at no charge, and some leave it to the customer. Each provider's wording is above and on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- State tax account registration. Some of the pages quoted above name it as a service with its own price.
+- Leaving the old provider. Several providers' own pages say to read your current contract for a notice period and for any charge for ending early. Where this site has read a provider's own terms for leaving it, they are on that provider's page under "If you later leave".
+- Year-end forms. Several providers' own pages name a charge for W-2 and 1099 forms: a yearly fee, a fee per mailed form, or a fee for filing after you leave. Each one's wording is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/), and who files them after a switch is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- What an offer leaves out. Free months and discounts are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/), each with the terms the provider stated.
+
+## What a setup fee does not change
+
+A free setup does not move any duty to the provider. The IRS pages say:
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- If the third party does not pay, IRS may charge penalties and interest to the employer's account. The employer owes all tax, penalties and interest, and may also be held personally liable for certain unpaid federal taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+
+## Who should not switch now
+
+- An employer that has no written quote from the new provider covering setup, entry of this year's pay history, state registrations and year-end forms.
+- An employer that has not read the notice and termination terms in its current contract.
+- An employer counting on an offer whose terms page it has not read.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Is there a fee to switch payroll providers?
+
+It depends on the provider. On December 7, 2026, 8 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
+
+### Do payroll providers charge to move my payroll history over?
+
+Some providers' own pages say their staff enter this year's pay history at no charge, and some leave the entry to the customer. Each provider's wording is on this page with a link to its source.
+
+### Will my old payroll provider charge me for leaving?
+
+That is set by your contract with it. Several providers' own pages say to read the current contract for a notice period and for any charge for ending early before you set a date.
+
+## Sources
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Do tax wage bases restart when I join or leave a PEO mid-year?
+
+Source: https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/
+Checked: 2026-12-02
+
+On December 2, 2026, the IRS regulation for certified professional employer organizations (CPEOs) said that when an employer enters a CPEO contract for a work site employee, the employer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over, and that the roles reverse when the contract ends ([IRS, Internal Revenue Bulletin 2019-24](https://www.irs.gov/irb/2019-24_IRB)).
+
+So with a certified PEO the bases do not restart for a work site employee, in either direction. For a PEO that is not certified, no IRS page this site has read gives a plain answer, and the general rule is that each employer has its own wage base. This page lists what the IRS and Social Security pages said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## The general rule: each employer has its own wage base
+
+- General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+Whether a base restarts decides whether pay from earlier in the year counts toward it.
+
+Moving between two payroll service providers does not raise the question, because both act under the employer's own number:
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+That case is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
+## Joining or leaving a certified PEO (CPEO)
+
+- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- No carry-over for a covered employee who is not a work site employee at any time in the calendar quarter the CPEO contract starts or ends. For that employee the CPEO starts a new annual wage base and withholding threshold. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- A CPEO is generally solely liable for employment taxes on pay it remits to work site employees; CPEO and customer may both be liable for non-worksite employees. Form 8973 tells IRS a contract started or ended. Customers cannot see the CPEO's deposits in EFTPS. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
+
+Two things in these readings decide the answer for each employee: whether the PEO is a certified one, and whether the employee is a work site employee. "Work site employee" is the regulation's own term, and the CPEO is the one to say, in writing, which employees it treats that way. For a covered employee who is not a work site employee at any time in the quarter the contract starts or ends, the regulation says the CPEO starts a new annual wage base.
+
+## Joining or leaving a PEO that is not certified
+
+- Not stated. No IRS page read says in plain terms whether wage bases restart on joining or leaving a non-certified PEO. Pub. 15 says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A section 3504 agent (Form 2678) files aggregate returns under the agent's own EIN and assumes liability along with the employer for social security, Medicare and withheld income tax; IRS can collect from either. PSPs and reporting agents use the client's EIN. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form 2678 does not cover FUTA tax on Form 940 unless the employer is a home care service recipient in a government-run program. Agent and employer are jointly liable for the duties the agent is authorised to perform. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+So for a PEO that is not certified, the IRS pages read leave the question open. What they do say is whose number the wages are reported under, and the general rule above counts only pay received from the same employer. The PEO is the one to say, in writing, under whose employer identification number it reports wages and whether pay from earlier in the year counts toward each base.
+
+## The predecessor and successor rule
+
+The CPEO regulation uses the words predecessor and successor. On the IRS pages read, those words belong to the rule for a business that is bought during the year:
+
+- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- FUTA: a successor employer may count wages the predecessor paid to continuing employees toward the $7,000 base only if the predecessor was a FUTA employer required to file Form 940. Example: $5,000 by predecessor plus $3,000 gives $1,000 over the base. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
+
+## Forms follow the same line
+
+- If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+So when a PEO pays wages under its own number for part of a year, the year can end with two Forms W-2 for one employee, one from each payer. Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+
+## What two PEO providers' own pages said
+
+On December 2, 2026:
+
+- [Justworks](https://payrollswitchguide.com/switch-to-justworks/): its [article on year-to-date reports for PEO onboarding](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding) said year-to-date data lets Justworks apply wage base limits without double-charging, and that in some states the state unemployment (SUI) wage base may continue instead of resetting. The same article said that without the report the company cannot recover overpaid employer taxes, and that employees may still get refunds on their own returns. Its [article on employees and taxes](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes) said employees who switch during the year get two W-2s: one from the previous provider for the first part of the year and one from Justworks for the rest.
+- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [US PEO page](https://remote.com/global-hr/professional-employer-organization) and PEO help pages said nothing on year-to-date history.
+
+This site's readings do not record whether either company's PEO is a certified one. Ask the PEO.
+
+## State unemployment wage bases
+
+The readings from the IRS and the Social Security Administration on this page are federal. The IRS reading above notes that a state's wage base limit may be different. None of the official readings on this page comes from a state agency, so the only statement here about a state base is the Justworks one: in some states it may continue instead of resetting. Ask the state agency or the PEO about your state.
+
+## Who should not switch now
+
+- An employer moving to or from a PEO in the middle of a year that has not been told, in writing, whether pay from earlier in the year counts toward the social security and FUTA wage bases.
+- An employer that does not know whether the PEO is a certified one. The carry-over rule read here is written for certified PEOs.
+- An employer that cannot give the PEO a year-to-date pay report for every employee paid this year.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Does the Social Security wage base restart when I join a certified PEO mid-year?
+
+Not for a work site employee, under the IRS regulation read on December 2, 2026: the customer is treated as predecessor and the CPEO as successor, so wages already paid that year carry over. For a covered employee who is not a work site employee at any time in the quarter the contract starts or ends, the CPEO starts a new annual wage base.
+
+### Does the FUTA wage base restart when I leave a PEO?
+
+For a certified PEO, the regulation says the roles reverse when the contract ends, so the same carry-over applies for a work site employee. For a PEO that is not certified, no IRS page this site has read says in plain terms whether wage bases restart.
+
+### Do wage bases restart when I switch between two payroll service providers?
+
+A payroll service provider files under the employer's own employer identification number, and the general rule in the IRS's CPEO regulation preamble is that the annual wage base applies employer by employer. So the employer is the same before and after, and the new provider works from the year-to-date wages it is given.
+
+## Sources
+
+- [IRS: Internal Revenue Bulletin 2019-24 (certified PEO rules)](https://www.irs.gov/irb/2019-24_IRB)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
+- [IRS: Instructions for Form 940 (PDF)](https://www.irs.gov/pub/irs-pdf/i940.pdf)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [Social Security Administration: Contribution and benefit base](https://www.ssa.gov/oact/cola/cbb.html)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# My employer switched payroll and I have two W-2s. Is that right?
+
+Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
+Checked: 2026-12-07
+
+On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history; their own words are below.
+
+So two Forms W-2 from one employer can be correct in a year the employer changed payroll providers. What the two forms must not do is report the same wages twice. This page is for the employee holding the two forms. It lists what the IRS pages say and what payroll providers' own pages say they issue after a switch, each with a link. It cannot say whether the two forms in your hand are right. The employer that issued them can. This page is information, not tax, legal or payroll advice; ask a tax preparer about your own return.
+
+## What the two forms show, and what the readings say
+
+Each row points to a reading further down. It cannot say whether the two forms in your hand are right; the employer that issued them can. None of it is advice.
+
+| What the two forms show | What the readings below say |
+|---|---|
+| The same employer number in box b, each form covering different paydays | The IRS instructions allow more than one Form W-2 to an employee, as long as the same federal tax data is not reported on more than one Copy A. See "What the IRS says about more than one Form W-2". |
+| A different employer number in box b on one of the forms | A professional employer organization (PEO) can pay wages and report them under its own number, while a payroll service reports under the employer's. See "When one of the forms comes from a PEO". |
+| The same paydays on both forms | Those wages would be reported twice, which the IRS line says must not happen. The IRS names the correction, a Form W-2c, and says the employer stays responsible for correct Forms W-2 even when a provider prepares them, so the employer is the one to ask. |
+
+## What the IRS says about more than one Form W-2
+
+- An employer may issue more than one Form W-2 to an employee if necessary. A second form repeats boxes a to f and shows only items not on the first. The same federal tax data must not be reported to SSA on more than one Copy A. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Box b must show the employer's own EIN, the same number used on its Forms 941, 943 or 944; the payer name and EIN on Forms W-2 and W-3 should match those returns. A prior owner's EIN must not be used. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- If two Forms W-2 were filed for one employee under the same EIN and year when only one should have been, the fix is one Form W-2c with a Form W-3c. The instructions give a worked example ($20,000 correct, $30,000 wrong) with two ways to enter it. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## One form or two: what payroll providers' own pages say
+
+Providers' own pages describe two outcomes after an employer switches during the year. In one, the new provider is given the year's pay history and prepares one Form W-2 for the whole year. In the other, each provider prepares a Form W-2 for the wages it paid, and the employee gets two forms that together show the year. Eight providers whose pages speak to this are below, A to Z, in their own words, each with the date it was read and a link.
+
+### Gusto
+
+After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
+
+Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+
+### Justworks
+
+PEO: employees who switch during the year get two W-2s: one from the previous provider for the first part of the year and one from Justworks for the rest. Source: [help.justworks.com/hc/en-us/articles/360004473152-Employe...](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes), read December 7, 2026.
+
+PEO: same two-W-2 statement; the page adds that the two forms together show the full year's wages and withholdings. Source: [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), read December 7, 2026.
+
+PEO: for a company that joined part-way through the year, Justworks files W-2s, 1099s, 940, 941 and state returns only for its own period; the earlier part of the year is left to the previous provider. Source: [help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026), read December 7, 2026.
+
+PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 deadline; W-3 and 1096 also sent by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 7, 2026.
+
+Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
+
+### OnPay
+
+OnPay uses the year-to-date wage reports to calculate withholdings, stay within wage bases and process year-end forms and filings. Year-end filings, W-2s and 1099s are included in the base plan. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 7, 2026.
+
+Guide says filings from earlier in the year should be handled by the provider used at that time and tells readers to confirm it. It also says the new provider has no access to W-2s, W-4s or 1099s processed by the former provider, so collect them. Source: [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 7, 2026.
+
+Self-printing W-2s and 1099s is free; OnPay mailing them costs $10 per form. For 2026 forms the article lists delivery options under a January 12, 2027 deadline and says workers must have their forms by February 1, 2027. Source: [help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 7, 2026.
+
+### Patriot Software
+
+Full Service Payroll files 940, 941, W-2 and W-3 data with the agencies each quarter or at year-end at no additional fee, plus state and local filings. Basic Payroll only calculates: the customer deposits and files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+
+Year-end with a mid-year start: Patriot handles all year-end filings incl. W-2/W-3; accuracy depends on the prior payroll data the customer enters. Employees get digital or printed W-2s. 1099 e-filing must be started by the customer. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 7, 2026.
+
+Blog guide: decide in writing which provider files the final quarter's 941 and state returns and which issues W-2/W-3 and 1099s; avoid overlap to prevent duplicate filings. Patriot states no fixed rule of its own for this split. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
+
+### Paycom
+
+Article: employees still get one W-2 for the year; if full YTD migrates, the new provider issues a single complete W-2. Who files the switch-quarter 941 must be decided in writing by both providers. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
+
+### Rippling
+
+Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+If you start with the new vendor on Jan. 1, it will have everything it needs to file both quarterly and year-end taxes. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026.
+
+Payroll split across two systems in January fragments W-2s and year-to-date tax records across providers. Blog advises confirming quarter-end and year-end filing responsibilities with the vendor in writing. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026.
+
+### Square Payroll
+
+Square files W-2s for all employees paid within the current calendar year; former W-2 employees paid this year must be created in Square Payroll so W-2 filings are accurate. Square does not contact employees who no longer work for the business. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 7, 2026.
+
+Blog example of a year-start switch: the previous provider supplies the old year's W-2s, Q4 quarterly filings and annual filings; Square Payroll processes the new year's federal and state tax payments and filings. Source: [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026.
+
+Forms Square handles on full-service: quarterly Form 941; annual Forms 940, 944 and 1099-NEC; Form W-2 and W-3. It generates a Form W-2 or 1099-NEC for each employee or contractor paid in the past year. Federal and state filings and payments at no additional charge. Source: [squareup.com/help/us/en/article/5683-square-payroll-feder...](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 7, 2026.
+
+Amendment Service will not amend tax forms filed before joining Square Payroll or forms filed by a third party. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 7, 2026.
+
+### SurePayroll
+
+If the old provider ran every payroll of the year, confirm it does that year's tax filings and W-2s; the new provider covers forms from the first January payroll. If the new provider runs payroll before year-end with full year-to-date data, it can produce one full-year W-2 per employee. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026.
+
+Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. Deposit records and year-to-date totals must be carried over so year-end forms come out right. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 7, 2026.
+
+SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+What every provider's pages say about year-end forms is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## When one of the forms comes from a PEO
+
+A professional employer organization (PEO) can pay wages and report them under its own employer identification number. A payroll service provider reports under the employer's number.
+
+- If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- A section 3504 agent (Form 2678) files aggregate returns under the agent's own EIN and assumes liability along with the employer for social security, Medicare and withheld income tax; IRS can collect from either. PSPs and reporting agents use the client's EIN. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+What one PEO's own pages say about the name and number on the W-2s it issues:
+
+On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+
+Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+
+W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 7, 2026.
+
+More on the difference is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+
+## When the business itself was bought or sold
+
+That is a different case from a change of payroll provider.
+
+- The W-2 instructions say that if a business is bought or sold during the year, Rev. Proc. 2004-53 explains who must file Forms W-2 and employment tax returns. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Rev. Proc. 2004-53 covers acquisitions only: a successor acquires substantially all the property of a predecessor's trade or business (or a separate unit) and employs its workers in the same calendar year. Standard procedure: each employer reports the wages it paid. Source: [IRS, irs.gov/irb/2004-34_IRB](https://www.irs.gov/irb/2004-34_IRB).
+
+## The Social Security wage base and two forms
+
+- The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
+- General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+
+The employer's side of this is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+
+The IRS treats too much Social Security tax withheld differently depending on whether it was one employer or more than one:
+
+- If any one employer withheld too much Social Security tax, the employee generally cannot claim the excess as a credit against income tax. The employer should adjust the excess; if it does not, the employee can use Form 843, Claim for Refund and Request for Abatement, attaching copies of the year's Forms W-2. Source: [IRS, irs.gov/taxtopics/tc608](https://www.irs.gov/taxtopics/tc608).
+- If an employee had more than one employer in the year and total wages were over the wage base limit, the total Social Security tax withheld may have exceeded the maximum due; the employee may be able to claim the excess as a credit against income tax on the income tax return. The page points to 'Excess Social Security and tier 1 RRTA tax withheld' in the Instructions for Form 1040. Source: [IRS, irs.gov/taxtopics/tc608](https://www.irs.gov/taxtopics/tc608).
+
+Which of the two applies when the forms show different employer numbers is a question for a tax preparer.
+
+## Where the older form and pay stubs are
+
+What each provider's own pages said about employees' access after the employer leaves is on that provider's cancel page, under the records heading:
+
+- [ADP](https://payrollswitchguide.com/cancel-adp-payroll/)
+- [Gusto](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- [Paychex](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- [QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+- [Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- [OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/)
+- [Justworks](https://payrollswitchguide.com/cancel-justworks-payroll/)
+- [Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/)
+- [Patriot Software](https://payrollswitchguide.com/cancel-patriot-payroll/)
+- [SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
+- [Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/)
+- [Deel](https://payrollswitchguide.com/cancel-deel-payroll/)
+- [Remote](https://payrollswitchguide.com/cancel-remote-payroll/)
+
+## Who should not switch now
+
+An employee does not choose when an employer changes payroll providers, so this part is for an employer reading along.
+
+- An employer that would pay part of the year through a new provider without settling, in writing, which provider prepares each employee's Form W-2 and for which wages.
+- An employer that cannot yet give the new provider the year's pay history, where the new provider's pages say a single full-year form depends on it.
+- An employer that has not told its employees whether to expect one form or two.
+- Anyone unsure what a switch does to their own filings: that is a question for an accountant, not for a website.
+
+## Quick answers
+
+### Is it normal to get two W-2s from the same employer after a payroll switch?
+
+The IRS instructions allow more than one form:
+
+An employer may issue more than one Form W-2 to an employee if necessary. A second form repeats boxes a to f and shows only items not on the first. The same federal tax data must not be reported to SSA on more than one Copy A. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+### Why is the employer ID number different on my two W-2s?
+
+The IRS instructions say whose number goes in box b:
+
+Box b must show the employer's own EIN, the same number used on its Forms 941, 943 or 944; the payer name and EIN on Forms W-2 and W-3 should match those returns. A prior owner's EIN must not be used. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+Where a PEO or another third-party payer paid part of the wages:
+
+If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+### What if two W-2s were filed when there should be only one?
+
+The IRS instructions for employers name the correction:
+
+If two Forms W-2 were filed for one employee under the same EIN and year when only one should have been, the fix is one Form W-2c with a Form W-3c. The instructions give a worked example ($20,000 correct, $30,000 wrong) with two ways to enter it. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## Sources
+
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Internal Revenue Bulletin 2004-34 (Rev. Proc. 2004-53)](https://www.irs.gov/irb/2004-34_IRB)
+- [IRS: Internal Revenue Bulletin 2019-24](https://www.irs.gov/irb/2019-24_IRB)
+- [SSA: Contribution and benefit base](https://www.ssa.gov/oact/cola/cbb.html)
+- [IRS: Topic no. 608, Excess Social Security and RRTA tax withheld](https://www.irs.gov/taxtopics/tc608)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
