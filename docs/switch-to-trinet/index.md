@@ -77,7 +77,7 @@ Every plan and price line TriNet's pages showed, with its offers and the fees it
 
 ## Any offer TriNet states for new or switching customers
 
-Not stated: no customer offer found. The referrals page still shows a referrer promotion dated November 16 to December 4, 2026 (a $200 Visa gift card instead of $100 for a completed first meeting); that period ended on December 4, 2026. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 7, 2026.
+TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

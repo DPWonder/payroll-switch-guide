@@ -10,6 +10,7 @@ import hashlib
 import urllib.parse
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -100,8 +101,43 @@ def silent(v):
     return not v or v.strip().lower().startswith(SILENT)
 
 
+OFFER_FIELDS = ("current_offer", "offer_terms", "limited_time_price")
+TODAY = date.fromisoformat(os.environ.get("BUILD_TODAY") or date.today().isoformat())
+_MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                         "september", "october", "november", "december"], 1)}
+_END_MDY = re.compile(r"\b(?:ends?|ending|by|until|through|thru|and|to)\s+(january|february|march|april|may|june|july|"
+                      r"august|september|october|november|december)\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?", re.I)
+_END_NUM = re.compile(r"\bends?\s+(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?", re.I)
+
+
+def offer_end(value, date_read):
+    """The latest end date an offer row states in words ('by December 11, 2026', 'Ends 12/07', 'between ... and
+    January 31, 2027'); a date with no year takes the year it was read. None when no end is stated."""
+    year = int(date_read[:4]) if date_read else TODAY.year
+    found = []
+    for m in _END_MDY.finditer(value):
+        try:
+            found.append(date(int(m[3] or year), _MONTHS[m[1].lower()], int(m[2])))
+        except ValueError:
+            pass
+    for m in _END_NUM.finditer(value):
+        y = int(m[3]) if m[3] else year
+        try:
+            found.append(date(y + 2000 if y < 100 else y, int(m[1]), int(m[2])))
+        except ValueError:
+            pass
+    return max(found) if found else None
+
+
+def ended(r):
+    e = offer_end(r["value"], r.get("date_read"))
+    return e is not None and e < TODAY
+
+
 def rows(slug, field, stated_only=False):
     out = FACTS.get(slug, {}).get(field, [])
+    if field in OFFER_FIELDS:   # an offer past the end date its own row states is no longer shown as current
+        out = [r for r in out if not ended(r)]
     return [r for r in out if not silent(r["value"])] if stated_only else out
 
 
