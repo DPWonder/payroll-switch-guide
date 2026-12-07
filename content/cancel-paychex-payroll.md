@@ -1,5 +1,6 @@
 ---
-title: How do I cancel Paychex payroll, and is there a fee?
+title: What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
+seo_title: What is Paychex's cancellation policy, and is there a fee?
 slug: cancel-paychex-payroll
 type: question
 dated: reading
@@ -12,7 +13,7 @@ This page states what Paychex's own public pages say about cancelling its payrol
 
 Paychex's public pages did not state most of what this page looks for. No page with steps for cancelling Paychex payroll was found. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](/switch-from-paychex-to-gusto/), [How do I switch from Paychex to ADP?](/switch-from-paychex-to-adp/), [How do I switch from Paychex to QuickBooks Payroll?](/switch-from-paychex-to-quickbooks-payroll/).
+What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](/switch-from-paychex-to-gusto/), [How do I switch from Paychex to ADP?](/switch-from-paychex-to-adp/), [How do I switch from Paychex to QuickBooks Payroll?](/switch-from-paychex-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](/switch-from-paychex-to-rippling/), [How do I switch from Paychex to OnPay?](/switch-from-paychex-to-onpay/), [How do I switch from Paychex to Paylocity?](/switch-from-paychex-to-paylocity/).
 
 ## How Paychex says to cancel
 
@@ -69,6 +70,14 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
+### What is Paychex's cancellation policy?
+
+No public Paychex page set out a cancellation policy for payroll customers. What Paychex's own pages said about notice and fees:
+
+{{pfacts:paychex,leaving_notice_or_fees}}
+
+The policy that binds a business is the one in its own Paychex service agreement, which this site has not read.
+
 ### Is there a fee to cancel Paychex?
 
 What Paychex's own pages said about notice and fees:
@@ -84,14 +93,6 @@ What Paychex's own pages said about records and forms after a customer cancels:
 What Paychex's own pages said about who files after a customer leaves:
 
 {{pfacts:paychex,leaving_who_files_after}}
-
-### How much notice does Paychex ask for?
-
-Paychex's pages put notice and fees together, so the readings are the same ones:
-
-{{pfacts:paychex,leaving_notice_or_fees}}
-
-The notice that binds a business is the one in its own Paychex agreement, which this site has not read.
 
 ## Sources
 

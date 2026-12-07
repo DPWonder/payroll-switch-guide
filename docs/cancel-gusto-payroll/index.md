@@ -74,6 +74,14 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
+### How do I cancel my Gusto subscription?
+
+What Gusto's own pages said about how a customer cancels:
+
+An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
 ### Is there a fee to cancel Gusto?
 
 What Gusto's own pages said about notice and fees:
@@ -96,16 +104,6 @@ Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly 
 
 Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
 
-### How much notice does Gusto ask for?
-
-Gusto's pages put notice and fees together, so the readings are the same ones:
-
-No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-The notice that binds a business is the one in its own Gusto agreement, which this site has not read.
-
 ## Sources
 
 Every statement from Gusto above links the page of Gusto's it was read from.
@@ -116,5 +114,7 @@ Every statement from Gusto above links the page of Gusto's it was read from.
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving Gusto? Gusto to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

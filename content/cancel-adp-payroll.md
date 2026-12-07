@@ -1,5 +1,6 @@
 ---
 title: How do I cancel ADP RUN payroll, and is there a fee?
+seo_title: Leaving ADP: how do I cancel RUN, and is there a fee?
 slug: cancel-adp-payroll
 type: question
 dated: reading
@@ -69,7 +70,7 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
-### Is there a fee to cancel ADP?
+### Is there a fee to cancel ADP, or a contract termination fee?
 
 What ADP's own pages said about notice and fees:
 

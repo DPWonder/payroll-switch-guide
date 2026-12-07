@@ -76,7 +76,7 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
-### Is there a fee to cancel ADP?
+### Is there a fee to cancel ADP, or a contract termination fee?
 
 What ADP's own pages said about notice and fees:
 
@@ -116,5 +116,7 @@ Every statement from ADP above links the page of ADP's it was read from.
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving ADP? ADP to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

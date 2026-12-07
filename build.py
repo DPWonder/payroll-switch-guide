@@ -1326,6 +1326,19 @@ def all_pages():
             fp = next((p for p in PROVIDERS if pg["slug"] in (f"{p['slug']}-fees", f"{p['slug']}-payroll-fees")), None)
             if fp:
                 pg["cta"] = cost_cta(fp)
+        # Q, press helper 2026-12-07: a cancel-<x> page (the site's most-seen pages in search) had no button, and the
+        # <x>-to-<approved> page was buried in a list or missing. It now opens that page here under the opening (a page
+        # on this site, not a referral link; that page carries the disclosed button). Counted as "<approved>-pair".
+        cm = re.fullmatch(r"cancel-(.+?)(?:-payroll)?", pg["slug"])
+        px = cm and next((p for p in PROVIDERS if p["slug"] in (cm.group(1), cm.group(1) + "-payroll")), None)
+        if px and not pg.get("cta"):
+            for ap in (p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")):
+                other = f"switch-from-{px['slug']}-to-{ap['slug']}"
+                if ap["slug"] != px["slug"] and other in {h["slug"] for h in hand}:
+                    pg["cta"] = {"url": f"{SITE}{other}/", "label": f"Leaving {px['name']}? {px['name']} to {ap['name']}, in order, from their own pages",
+                                 "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
+                                 "sponsored": False, "key": f"{ap['slug']}-pair"}
+                    break
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
         pg["description"] = own_description(pg) or pg["description"]
@@ -1341,6 +1354,8 @@ def all_pages():
         pg["body"] = drop_noindex_links(pg["body"], noidx)
         if pg.get("cta2") and pg["cta2"]["url"].rstrip("/").rsplit("/", 1)[-1] in noidx:
             del pg["cta2"]
+        if pg.get("cta") and pg["cta"]["key"].endswith("-pair") and pg["cta"]["url"].rstrip("/").rsplit("/", 1)[-1] in noidx:
+            del pg["cta"]
     SITE_PAGES[:] = hand + prov
     HOME_IDS.clear()               # the home page's section anchors, for the breadcrumb's middle step
     HOME_IDS.update(i for pg in hand if pg["slug"] == "index" for i in re.findall(r'id="([^"]+)"', to_html(pg["body"])))

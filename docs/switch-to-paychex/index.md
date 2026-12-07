@@ -105,7 +105,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
 
-Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files is on [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 
 ## Switching between Paychex and one other provider
 

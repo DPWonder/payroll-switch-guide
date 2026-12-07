@@ -30,7 +30,7 @@ Each cell is what that provider's own public page said, with the page linked and
 The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
 
 - Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
-- Paychex: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/); [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/); [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Paychex: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/); [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/); [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What the IRS says stays with the employer

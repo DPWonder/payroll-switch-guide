@@ -67,6 +67,12 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
+### How do I cancel my Gusto subscription?
+
+What Gusto's own pages said about how a customer cancels:
+
+{{pfacts:gusto,leaving_how_to_cancel}}
+
 ### Is there a fee to cancel Gusto?
 
 What Gusto's own pages said about notice and fees:
@@ -82,14 +88,6 @@ What Gusto's own pages said about records and forms after a customer cancels:
 What Gusto's own pages said about who files after a customer leaves:
 
 {{pfacts:gusto,leaving_who_files_after}}
-
-### How much notice does Gusto ask for?
-
-Gusto's pages put notice and fees together, so the readings are the same ones:
-
-{{pfacts:gusto,leaving_notice_or_fees}}
-
-The notice that binds a business is the one in its own Gusto agreement, which this site has not read.
 
 ## Sources
 

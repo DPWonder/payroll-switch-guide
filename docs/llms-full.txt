@@ -44,7 +44,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
 - [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
 - [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
-- [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
 - [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
 - [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
@@ -808,7 +808,7 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
-### Is there a fee to cancel ADP?
+### Is there a fee to cancel ADP, or a contract termination fee?
 
 What ADP's own pages said about notice and fees:
 
@@ -848,6 +848,8 @@ Every statement from ADP above links the page of ADP's it was read from.
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving ADP? ADP to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1048,6 +1050,14 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
+### How do I cancel my Gusto subscription?
+
+What Gusto's own pages said about how a customer cancels:
+
+An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
+You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+
 ### Is there a fee to cancel Gusto?
 
 What Gusto's own pages said about notice and fees:
@@ -1070,16 +1080,6 @@ Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly 
 
 Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
 
-### How much notice does Gusto ask for?
-
-Gusto's pages put notice and fees together, so the readings are the same ones:
-
-No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
-
-The notice that binds a business is the one in its own Gusto agreement, which this site has not read.
-
 ## Sources
 
 Every statement from Gusto above links the page of Gusto's it was read from.
@@ -1090,6 +1090,8 @@ Every statement from Gusto above links the page of Gusto's it was read from.
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving Gusto? Gusto to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1474,7 +1476,7 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
-# How do I cancel Paychex payroll, and is there a fee?
+# What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
 Checked: 2026-12-07
@@ -1487,7 +1489,7 @@ This page states what Paychex's own public pages say about cancelling its payrol
 
 Paychex's public pages did not state most of what this page looks for. No page with steps for cancelling Paychex payroll was found. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/).
+What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
 
 ## How Paychex says to cancel
 
@@ -1548,6 +1550,16 @@ Each line repeats something in the readings above. None of it is advice.
 
 ## Quick answers
 
+### What is Paychex's cancellation policy?
+
+No public Paychex page set out a cancellation policy for payroll customers. What Paychex's own pages said about notice and fees:
+
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
+
+Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+
+The policy that binds a business is the one in its own Paychex service agreement, which this site has not read.
+
 ### Is there a fee to cancel Paychex?
 
 What Paychex's own pages said about notice and fees:
@@ -1568,16 +1580,6 @@ Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service e
 
 Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
 
-### How much notice does Paychex ask for?
-
-Paychex's pages put notice and fees together, so the readings are the same ones:
-
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
-
-The notice that binds a business is the one in its own Paychex agreement, which this site has not read.
-
 ## Sources
 
 Every statement from Paychex above links the page of Paychex's it was read from.
@@ -1588,6 +1590,8 @@ Every statement from Paychex above links the page of Paychex's it was read from.
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving Paychex? Paychex to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1938,6 +1942,8 @@ Every statement from QuickBooks Payroll above links the page of QuickBooks Payro
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving QuickBooks Payroll? QuickBooks Payroll to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -2409,6 +2415,8 @@ Every statement from SurePayroll above links the page of SurePayroll's it was re
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving SurePayroll? SurePayroll to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -7106,7 +7114,7 @@ On December 7, 2026, Paychex's own [pricing page](https://www.paychex.com/payrol
 
 This page states what Paychex's own public pages show about its price, in Paychex's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paychex, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-What Paychex's pages say about switching to it is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What Paychex's pages say about switching to it is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What its pages say about cancelling, notice and fees at the end is on [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paychex's plans and prices, in its own terms: Basic, Foundations, Advanced and Complete
 
@@ -8836,7 +8844,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
 
-Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files is on [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 
 ## Switching between Paychex and one other provider
 
@@ -12046,7 +12054,7 @@ Each cell is what that provider's own public page said, with the page linked and
 The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
 
 - Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
-- Paychex: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/); [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/); [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Paychex: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/); [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/); [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - Every provider this site reads, on one page: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) and [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What the IRS says stays with the employer
@@ -13183,7 +13191,7 @@ The first four rows are what Paychex's own pages say about leaving it. The rest 
 | This year's pay history at Gusto | Gusto | Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
 | W-2s and tax forms after a switch to Gusto | Gusto | After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. ([support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
 
-- Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - Every step Gusto's own pages describe, and everything they say Gusto needs: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/)
 - Gusto's plans and prices, in its own terms: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
 - The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
@@ -13300,7 +13308,7 @@ The first four rows are what Paychex's own pages say about leaving it. The rest 
 | This year's pay history at QuickBooks Payroll | QuickBooks Payroll | Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
 | W-2s and tax forms after a switch to QuickBooks Payroll | QuickBooks Payroll | Entered pay history goes onto employees' W-2s and other payroll tax forms. Some federal or state annual forms need totals by quarter, taken from the prior provider's quarterly tax liability report. Who files forms for pre-switch quarters: not stated. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
 
-- Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - Every step QuickBooks Payroll's own pages describe, and everything they say QuickBooks Payroll needs: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/)
 - QuickBooks Payroll's plans and prices, in its own terms: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
 - The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
@@ -13423,7 +13431,7 @@ The first four rows are what Paychex's own pages say about leaving it. The rest 
 | This year's pay history at Rippling | Rippling | Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 | W-2s and tax forms after a switch to Rippling | Rippling | Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 
-- Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - Every step Rippling's own pages describe, and everything they say Rippling needs: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
 - Rippling's plans and prices, in its own terms: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
 - Paychex and Rippling on the same topics, side by side (price, offer, time, setup, cancelling): [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
