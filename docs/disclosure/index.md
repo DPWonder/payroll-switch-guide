@@ -18,6 +18,7 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 
 ## Referral links on this site today
 
+- Buddy Punch: Buddy Punch partner program (PartnerStack), added December 7, 2026. This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 - Rippling: Rippling affiliate program (PartnerStack), added December 4, 2026. This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 ## What this site is not

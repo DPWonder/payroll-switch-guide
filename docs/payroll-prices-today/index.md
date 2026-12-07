@@ -3,14 +3,15 @@
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-07
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, Roll by ADP, showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 7, 2026, 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, Roll by ADP, showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
+On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
 
+- **Buddy Punch:** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 - **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 - **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
@@ -93,8 +94,13 @@ On December 7, 2026, 13 of the 18 payroll providers this site reads published a 
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) | December 7, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 7, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
 | [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. | December 7, 2026 | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. | December 7, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/)<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="prices">Buddy Punch's own page (referral link)</a> |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Payroll (as shown on the payroll product page): $39/month base + $6/month per user. | December 7, 2026 | [buddypunch.com/payroll](https://buddypunch.com/payroll/) |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. | December 7, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/) |
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What changed since the last reading
 
@@ -124,7 +130,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
 
-Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll.
+Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll, Buddy Punch.
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -162,11 +168,11 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 ### Which payroll providers publish their prices?
 
-On December 7, 2026, 13 of the 18 providers read showed a dollar price on their own public pages; 5 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
+On December 7, 2026, 14 of the 19 providers read showed a dollar price on their own public pages; 5 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
 
 ### What does it cost each month to have a company run paychecks for 5 employees?
 
-This site does not work out a total for any business. On December 7, 2026, 13 of the 18 providers read published a dollar price, and most first plan lines in the list above were written as a monthly base fee plus a monthly fee per employee or per person paid, so the figure for 5 employees depends on both parts and on what the plan includes. The prices are read once a day, each reading is dated, and earlier readings are kept in a public file. Ask the provider for a written quote.
+This site does not work out a total for any business. On December 7, 2026, 14 of the 19 providers read published a dollar price, and most first plan lines in the list above were written as a monthly base fee plus a monthly fee per employee or per person paid, so the figure for 5 employees depends on both parts and on what the plan includes. The prices are read once a day, each reading is dated, and earlier readings are kept in a public file. Ask the provider for a written quote.
 
 ### Do these prices include tax filing and year-end forms?
 

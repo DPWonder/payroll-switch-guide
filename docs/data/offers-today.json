@@ -381,6 +381,24 @@
      "source_url": "https://pos.toasttab.com/pricing"
     }
    ]
+  },
+  {
+   "provider": "Buddy Punch",
+   "page": "https://payrollswitchguide.com/payroll-prices-today/",
+   "offers": [
+    {
+     "value": "14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated.",
+     "date_read": "2026-12-07",
+     "source_url": "https://buddypunch.com/pricing/"
+    }
+   ],
+   "terms": [
+    {
+     "value": "The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one.",
+     "date_read": "2026-12-07",
+     "source_url": "https://buddypunch.com/pricing/"
+    }
+   ]
   }
  ]
 }

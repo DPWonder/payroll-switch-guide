@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/
 Checked: 2026-12-07
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -29,6 +29,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/)
 - [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/)
 - [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/)
+- [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/)
 
 ## Questions about switching {#questions}
 
@@ -154,11 +155,11 @@ A switch is not always the right move this month. Each provider page lists the c
 
 ### Can I switch payroll providers at any time of year?
 
-Of the 18 providers read on December 7, 2026, 17 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Of the 19 providers read on December 7, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, 13 of the 18 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+It depends on the provider. On December 7, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ### Does this site earn money from the providers it lists?
 

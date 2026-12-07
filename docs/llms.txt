@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-Newest reading: December 7, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll.
+Newest reading: December 7, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
 Every page has a Markdown copy at its URL plus index.md. Facts may be quoted with credit: Source: Payroll Switch Guide (https://payrollswitchguide.com/)
 
 ## Read every day
@@ -115,6 +115,7 @@ Every page has a Markdown copy at its URL plus index.md. Facts may be quoted wit
 - [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/index.md): From 12 of TriNet's own pages, read December 7, 2026: steps, stated timing and no published price.
 - [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/index.md): From 12 of Wave Payroll's own pages, read December 7, 2026: steps, records to bring, stated timing, an offer and 2 plan prices.
 - [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/index.md): From 15 of Toast Payroll's own pages, read December 7, 2026: steps, records to bring, stated timing, an offer and 1 plan price.
+- [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/index.md): From 17 of Buddy Punch's own pages, read December 7, 2026: steps, records to bring, no stated timing, an offer and 3 plan prices.
 
 ## Switching from one provider to another
 

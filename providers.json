@@ -142,5 +142,13 @@
   "lead_label": "onboarding guide",
   "lead_url": "https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding",
   "lead": "that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information."
+ },
+ {
+  "slug": "buddy-punch",
+  "name": "Buddy Punch",
+  "page": "switch-to-buddy-punch",
+  "lead_label": "help article on payroll company onboarding",
+  "lead_url": "https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding",
+  "lead": "that payroll setup is done by the customer inside the account: accept partner Check Payroll's terms, enter company details, link the bank account, complete tax setup for each agency and sign filing authorizations before the first payroll. A second Buddy Punch help article says unpaid tax liabilities from payrolls the previous provider ran in the current tax period are debited and paid to the agencies 10 days after the first payday."
  }
 ]

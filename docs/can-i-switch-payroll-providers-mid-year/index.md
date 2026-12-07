@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/
 Checked: 2026-12-07
 
-On December 7, 2026, the pages read said yes: 17 of the 18 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, the pages read said yes: 18 of the 19 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 What changes mid-year is the paperwork: the new provider needs the pay history for the year so far, and you and both providers have to agree who files each return. This page lists what each provider said and what the IRS says. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -26,10 +26,13 @@ What changes mid-year is the paperwork: the new provider needs the pay history f
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Historic Liability Debit: when an employer switches to Buddy Punch Payroll (powered by Check), unpaid tax liabilities from payrolls run by the previous provider that fall in an open period (start date and liability date in the same monthly, quarterly or annual tax period) are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Source: [docs.buddypunch.com/en/articles/6602035-what-is-historic-...](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-mid_year_mid_quarter">Buddy Punch's own page (referral link)</a>
 
 Providers whose pages did not state this when read: TriNet.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What each provider says about bringing over this year's pay history
 
@@ -50,6 +53,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Paycom's team migrates data; its Historical Data service extracts and uploads older HR/payroll records for the client during implementation. Checklist: new provider validates YTD against old registers. Source: [paycom.com/implementation](https://www.paycom.com/implementation/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** If payrolls were run earlier in the calendar year, enter that history during setup; only current year-to-date amounts are needed. Import pay reports or enter them by hand per pay period. Once the first payroll is approved, the history cannot be updated (Support can help with errors). If you answer Yes to having paid people this year, setup cannot be completed without entering the history; the Yes/No choice cannot be changed after Continue. Wave calculates Social Security and Medicare from the other amounts entered. Source: [support.waveapps.com/hc/en-us/articles/36231224334228--US...](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** During onboarding, the Toast Payroll team asks for the prior provider's credentials to export employee-related data and quarterly wage and tax information into Toast Payroll. Switching mid-year: add employees terminated earlier in the year so their year-to-date wages and taxes are in the annual filings such as W-2s; Toast Payroll needs a complete record of all wages paid during the calendar year. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No page read says whether or how payroll history or year-to-date wages from the previous provider are entered or imported. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
 Providers whose pages did not state this when read: TriNet.
 
@@ -81,7 +85,7 @@ A payroll service provider files under your own employer identification number, 
 
 ### Can I switch payroll providers in the middle of a quarter?
 
-None of the provider pages read on December 7, 2026 said it is not allowed, and 17 of 18 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it.
+None of the provider pages read on December 7, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it.
 
 ### Do my employees' tax wage bases restart if I switch mid-year?
 

@@ -463,6 +463,29 @@
    ],
    "note": null,
    "pricing_page": "https://pos.toasttab.com/pricing"
+  },
+  {
+   "provider": "Buddy Punch",
+   "page": "https://payrollswitchguide.com/payroll-prices-today/",
+   "plans": [
+    {
+     "value": "Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month",
+     "date_read": "2026-12-07",
+     "source_url": "https://buddypunch.com/pricing/"
+    },
+    {
+     "value": "Payroll (as shown on the payroll product page): $39/month base + $6/month per user",
+     "date_read": "2026-12-07",
+     "source_url": "https://buddypunch.com/payroll/"
+    },
+    {
+     "value": "Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month",
+     "date_read": "2026-12-07",
+     "source_url": "https://buddypunch.com/pricing/"
+    }
+   ],
+   "note": null,
+   "pricing_page": "https://buddypunch.com/pricing/"
   }
  ]
 }

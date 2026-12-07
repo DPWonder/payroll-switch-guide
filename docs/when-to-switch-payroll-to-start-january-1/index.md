@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-07
 
-On December 7, 2026, 5 of the 18 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the December 7, 2026 reading, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the December 7, 2026 reading, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -26,6 +26,7 @@ So for most providers there is no published sign-up deadline. What their pages g
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** No date stated. Article: Jan. 1 start means no YTD history to migrate but competes with W-2 season; Q4 is 'generally the window to avoid'. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Not stated: no sign-up cutoff for a January 1 start. The payroll page says there is no need to wait for a new quarter or year to start. For Wave customers, December 31, 2026 is listed as the final payday for paydays to count in the original 2026 filings. Source: [support.waveapps.com/hc/en-us/articles/360054849152-Payro...](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Not stated: no sign-up cutoff for a January 1 start was found. For existing Toast Payroll customers, January 6, 2027 is the last day to make changes that affect 2026 Form W-2s. Source: [support.toasttab.com/en/article/Toast-Payroll-The-Complet...](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No cutoff or sign-up date for a January 1 start on any page read. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
 Providers whose pages did not state this when read: TriNet.
 
@@ -51,6 +52,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant. Source: [support.toasttab.com/en/article/Remote-Onsite-Onboarding-...](https://support.toasttab.com/en/article/Remote-Onsite-Onboarding-Guide), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
@@ -85,7 +87,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-On December 7, 2026, 5 of the 18 providers read stated a date or cutoff for a January 1 start on their own pages. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+On December 7, 2026, 5 of the 19 providers read stated a date or cutoff for a January 1 start on their own pages. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 

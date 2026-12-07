@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
 Checked: 2026-12-07
 
-On December 7, 2026, this site's readings of 18 payroll providers' own public pages showed 8 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote and Wave Payroll. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, this site's readings of 19 payroll providers' own public pages showed 8 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote and Wave Payroll. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
 
@@ -27,8 +27,11 @@ A line such as "no setup fee" is the provider's own statement on the day it was 
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-who_does_setup_and_cost">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## Costs a switch can bring that are not a setup fee
 
@@ -59,7 +62,7 @@ A free setup does not move any duty to the provider. The IRS pages say:
 
 ### Is there a fee to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, 8 of the 18 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
+It depends on the provider. On December 7, 2026, 8 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
 
 ### Do payroll providers charge to move my payroll history over?
 

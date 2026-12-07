@@ -7,7 +7,7 @@
 Source: https://payrollswitchguide.com/
 Checked: 2026-12-07
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -33,6 +33,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/)
 - [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/)
 - [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/)
+- [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/)
 
 ## Questions about switching {#questions}
 
@@ -158,11 +159,11 @@ A switch is not always the right move this month. Each provider page lists the c
 
 ### Can I switch payroll providers at any time of year?
 
-Of the 18 providers read on December 7, 2026, 17 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Of the 19 providers read on December 7, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, 13 of the 18 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+It depends on the provider. On December 7, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ### Does this site earn money from the providers it lists?
 
@@ -230,6 +231,7 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 
 ## Referral links on this site today
 
+- Buddy Punch: Buddy Punch partner program (PartnerStack), added December 7, 2026. This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 - Rippling: Rippling affiliate program (PartnerStack), added December 4, 2026. This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 ## What this site is not
@@ -292,14 +294,15 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-07
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, Roll by ADP, showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 7, 2026, 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, Roll by ADP, showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 The table gives each plan and its price in the provider's own terms, read on the date shown. It is not a ranking and it does not work out a total for your business: plans differ in what they include, and several prices are "starting at". This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
+On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first published plan line is below, in alphabetical order (a list, not a ranking), in its own words with its source and the day it was read. These are starting lines, not totals for any business.
 
+- **Buddy Punch:** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 - **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 - **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
@@ -382,8 +385,13 @@ On December 7, 2026, 13 of the 18 payroll providers this site reads published a 
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) | December 7, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 7, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
 | [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. | December 7, 2026 | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. | December 7, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/)<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="prices">Buddy Punch's own page (referral link)</a> |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Payroll (as shown on the payroll product page): $39/month base + $6/month per user. | December 7, 2026 | [buddypunch.com/payroll](https://buddypunch.com/payroll/) |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. | December 7, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/) |
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What changed since the last reading
 
@@ -413,7 +421,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
 
-Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll.
+Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll, Buddy Punch.
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -451,11 +459,11 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 ### Which payroll providers publish their prices?
 
-On December 7, 2026, 13 of the 18 providers read showed a dollar price on their own public pages; 5 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
+On December 7, 2026, 14 of the 19 providers read showed a dollar price on their own public pages; 5 asked the visitor to request a quote. The table on this page shows which is which, with a link to each pricing page.
 
 ### What does it cost each month to have a company run paychecks for 5 employees?
 
-This site does not work out a total for any business. On December 7, 2026, 13 of the 18 providers read published a dollar price, and most first plan lines in the list above were written as a monthly base fee plus a monthly fee per employee or per person paid, so the figure for 5 employees depends on both parts and on what the plan includes. The prices are read once a day, each reading is dated, and earlier readings are kept in a public file. Ask the provider for a written quote.
+This site does not work out a total for any business. On December 7, 2026, 14 of the 19 providers read published a dollar price, and most first plan lines in the list above were written as a monthly base fee plus a monthly fee per employee or per person paid, so the figure for 5 employees depends on both parts and on what the plan includes. The prices are read once a day, each reading is dated, and earlier readings are kept in a public file. Ask the provider for a written quote.
 
 ### Do these prices include tax filing and year-end forms?
 
@@ -476,7 +484,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-switching-data/
 Checked: 2026-12-07
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads stated a switch or setup time on their own public pages, 14 showed an offer for new or switching customers and 13 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
+On December 7, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
 Yes: the readings behind this site are free to download as plain CSV files that open in any spreadsheet. Every row carries the provider's own words in short, the date the page was read and the address of that page, so each figure can be checked at its source. The files are rewritten whenever the pages are read again. They are information, not tax, legal or payroll advice, and they are not a ranking: a provider's own statement is not a measurement, and plans differ in what they include.
 
@@ -534,7 +542,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/offers/
 Checked: 2026-12-07
 
-On December 7, 2026, 14 of the 18 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, 15 of the 19 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
@@ -556,6 +564,7 @@ Only offers a provider states on its own page are listed, in the provider's own 
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. | Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. | [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026 |
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Payroll page: 'Try payroll software free for 30 days.'. | The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. | [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026 |
 | [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'. | A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026 |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. | The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. | [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026 |
 
 No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet.
 
@@ -574,7 +583,7 @@ The provider links in the table on this page are plain links to each provider's 
 
 ### Do payroll providers give free months for switching?
 
-On December 7, 2026, 14 of the 18 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
+On December 7, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
 
 ### When do these offers end?
 
@@ -599,7 +608,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/
 Checked: 2026-12-07
 
-On December 7, 2026, the pages read said yes: 17 of the 18 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, the pages read said yes: 18 of the 19 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 What changes mid-year is the paperwork: the new provider needs the pay history for the year so far, and you and both providers have to agree who files each return. This page lists what each provider said and what the IRS says. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -622,10 +631,13 @@ What changes mid-year is the paperwork: the new provider needs the pay history f
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Historic Liability Debit: when an employer switches to Buddy Punch Payroll (powered by Check), unpaid tax liabilities from payrolls run by the previous provider that fall in an open period (start date and liability date in the same monthly, quarterly or annual tax period) are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Source: [docs.buddypunch.com/en/articles/6602035-what-is-historic-...](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-mid_year_mid_quarter">Buddy Punch's own page (referral link)</a>
 
 Providers whose pages did not state this when read: TriNet.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What each provider says about bringing over this year's pay history
 
@@ -646,6 +658,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Paycom's team migrates data; its Historical Data service extracts and uploads older HR/payroll records for the client during implementation. Checklist: new provider validates YTD against old registers. Source: [paycom.com/implementation](https://www.paycom.com/implementation/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** If payrolls were run earlier in the calendar year, enter that history during setup; only current year-to-date amounts are needed. Import pay reports or enter them by hand per pay period. Once the first payroll is approved, the history cannot be updated (Support can help with errors). If you answer Yes to having paid people this year, setup cannot be completed without entering the history; the Yes/No choice cannot be changed after Continue. Wave calculates Social Security and Medicare from the other amounts entered. Source: [support.waveapps.com/hc/en-us/articles/36231224334228--US...](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** During onboarding, the Toast Payroll team asks for the prior provider's credentials to export employee-related data and quarterly wage and tax information into Toast Payroll. Switching mid-year: add employees terminated earlier in the year so their year-to-date wages and taxes are in the annual filings such as W-2s; Toast Payroll needs a complete record of all wages paid during the calendar year. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No page read says whether or how payroll history or year-to-date wages from the previous provider are entered or imported. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
 Providers whose pages did not state this when read: TriNet.
 
@@ -677,7 +690,7 @@ A payroll service provider files under your own employer identification number, 
 
 ### Can I switch payroll providers in the middle of a quarter?
 
-None of the provider pages read on December 7, 2026 said it is not allowed, and 17 of 18 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it.
+None of the provider pages read on December 7, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it.
 
 ### Do my employees' tax wage bases restart if I switch mid-year?
 
@@ -2948,7 +2961,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/
 Checked: 2026-12-07
 
-On December 7, 2026, this site's readings of 18 payroll providers' own public pages showed 9 mentioning a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 9 did not mention one, and no IRS page this site has read required or mentioned one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, this site's readings of 19 payroll providers' own public pages showed 9 mentioning a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 9 did not mention one, and no IRS page this site has read required or mentioned one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -3025,7 +3038,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
 Checked: 2026-12-07
 
-On December 7, 2026, this site's readings of 18 payroll providers' own public pages showed 8 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote and Wave Payroll. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, this site's readings of 19 payroll providers' own public pages showed 8 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote and Wave Payroll. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
 
@@ -3049,8 +3062,11 @@ A line such as "no setup fee" is the provider's own statement on the day it was 
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-who_does_setup_and_cost">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## Costs a switch can bring that are not a setup fee
 
@@ -3081,7 +3097,7 @@ A free setup does not move any duty to the provider. The IRS pages say:
 
 ### Is there a fee to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, 8 of the 18 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
+It depends on the provider. On December 7, 2026, 8 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
 
 ### Do payroll providers charge to move my payroll history over?
 
@@ -3519,7 +3535,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
 Checked: 2026-12-07
 
-On December 7, 2026, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 7, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 7, 2026). For small businesses, Gusto's switching page said less than seven days (read December 7, 2026) and Rippling's said 1-3 weeks for most (read December 7, 2026). Each of the 18 providers this site reads is listed below in its own words; several gave no overall time.
+On December 7, 2026, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 7, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 7, 2026). For small businesses, Gusto's switching page said less than seven days (read December 7, 2026) and Rippling's said 1-3 weeks for most (read December 7, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
@@ -3543,6 +3559,7 @@ The times below are each provider's own words, not measurements, and several are
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant. Source: [support.toasttab.com/en/article/Remote-Onsite-Onboarding-...](https://support.toasttab.com/en/article/Remote-Onsite-Onboarding-Guide), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
@@ -3568,8 +3585,11 @@ How fast a switch goes depends mostly on how fast these arrive.
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. "Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), [docs.buddypunch.com/en/articles/8240863-required-payroll-...](https://docs.buddypunch.com/en/articles/8240863-required-payroll-onboarding-documents), [docs.buddypunch.com/en/articles/12333586-california-tax-r...](https://docs.buddypunch.com/en/articles/12333586-california-tax-registration), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-data_needed">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## Who does the setup
 
@@ -3594,7 +3614,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, the times in this site's readings of the 18 providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
+It depends on the provider. On December 7, 2026, the times in this site's readings of the 19 providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
 
 ### What slows a payroll switch down?
 
@@ -3665,8 +3685,11 @@ Each line below is from that provider's own page, with the day it was read. A pr
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** After the paid period ends, access is restricted and you cannot view or export your data yourself; account data is kept up to 12 months after cancellation, then deleted (sooner on request). The Terms of Use (updated November 12, 2026) add that the customer may ask Buddy Punch for reasonable help retrieving or exporting data. A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-leaving_record_access_after">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 What to download before the last day with a provider is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -4305,7 +4328,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
 Checked: 2026-12-07
 
-On December 7, 2026, 13 of the 18 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -4313,6 +4336,7 @@ For one employee, that means the base fee and one per-employee fee, plus anythin
 
 Each priced provider's first published plan line, in alphabetical order (a list, not a ranking), with its source and the day it was read:
 
+- **Buddy Punch:** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 - **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 - **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
@@ -4348,8 +4372,11 @@ Each priced provider's first published plan line, in alphabetical order (a list,
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-plan">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## Who should not switch now
 
@@ -4386,7 +4413,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
 Checked: 2026-12-07
 
-On December 6, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 18 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
+On December 6, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
 The pages read for the other providers named no owner-only plan (a provider may have one on a page this site has not read); what each publishes for a business paying one person is on [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/). This page gives each line as the provider wrote it, with the day it was read and its source, and the IRS's own words on why an S corporation owner who works in the business is paid wages. It works out no total and says nothing about what salary to pay. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -4577,7 +4604,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
 Checked: 2026-12-07
 
-On December 7, 2026, this site read the own public pages of 18 payroll providers for the steps each one lists for switching to it, and the lists are on this page side by side, each in the provider's own order with a link to its page ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, this site read the own public pages of 19 payroll providers for the steps each one lists for switching to it, and the lists are on this page side by side, each in the provider's own order with a link to its page ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 No two lists are the same. Some are a provider's general guide to changing payroll companies, and some are the screens of its own setup. This page does not merge them into one list of its own and does not say whose list suits a business. It shows the steps that turn up on more than one list, then every list in full, then the IRS lines that hold whichever provider is involved. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -4614,8 +4641,11 @@ Each line names the providers whose lists, shown in full further down, include t
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** US setup in 10 steps: open the payroll setup page; add a company signatory; agree to Check's payroll terms and authorize direct deposit; enter business details; set a pay schedule; add a payroll and tax funding account; add employees and contractors; fill in the tax profile; enter payroll history; authorize tax payments and filings. Then submit the application for review. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Onboarding in five steps: 1) create the Toast Payroll login from the welcome email; 2) complete the Implementation Dashboard (Tax Information, Locations and Jobs, Payroll); 3) complete the Payroll Setup Checklist; 4) sign up for Toast Classroom; 5) after setup, manage taxes in the Tax Center and confirm direct deposit. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Company onboarding inside the account (Payroll > Company Details > Setup): 1 acknowledge the Terms of Service of partner Check Payroll; 2 organization details; 3 link the company bank account (Plaid, or manual entry verified by a $0 prenote); 4 tax setup for each agency shown (Federal plus states); 5 sign filing authorizations before the first payroll. Each worker gets a payroll profile (Payroll > People > Create Payroll Profile, W-2 or 1099) with hire date, pay type and mailing address, filled from the time-tracking profile where present. An admin finishes tax and bank details, or sends an onboarding email so the worker does it. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), [docs.buddypunch.com/en/articles/6497014-how-to-create-an-...](https://docs.buddypunch.com/en/articles/6497014-how-to-create-an-employee-or-contractor-payroll-profile), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-steps">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What each list leaves to other pages
 
@@ -4892,10 +4922,13 @@ For a January 1 start see [When do I have to switch payroll to start on January 
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Historic Liability Debit: when an employer switches to Buddy Punch Payroll (powered by Check), unpaid tax liabilities from payrolls run by the previous provider that fall in an open period (start date and liability date in the same monthly, quarterly or annual tax period) are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Source: [docs.buddypunch.com/en/articles/6602035-what-is-historic-...](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-mid_year_mid_quarter">Buddy Punch's own page (referral link)</a>
 
 Providers whose pages did not state this when read: TriNet.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What each provider said about January 1
 
@@ -4916,6 +4949,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** No date stated. Article: Jan. 1 start means no YTD history to migrate but competes with W-2 season; Q4 is 'generally the window to avoid'. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Not stated: no sign-up cutoff for a January 1 start. The payroll page says there is no need to wait for a new quarter or year to start. For Wave customers, December 31, 2026 is listed as the final payday for paydays to count in the original 2026 filings. Source: [support.waveapps.com/hc/en-us/articles/360054849152-Payro...](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Not stated: no sign-up cutoff for a January 1 start was found. For existing Toast Payroll customers, January 6, 2027 is the last day to make changes that affect 2026 Form W-2s. Source: [support.toasttab.com/en/article/Toast-Payroll-The-Complet...](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No cutoff or sign-up date for a January 1 start on any page read. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
 Providers whose pages did not state this when read: TriNet.
 
@@ -4963,11 +4997,12 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-planner/
 Checked: 2026-12-07
 
-On December 7, 2026, this site's newest readings held what each of the 18 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Providers are listed in alphabetical order, not by how well their stated time fits. This page is information, not tax, legal or payroll advice.
 
 - **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026. Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026. Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 2, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), read December 7, 2026. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days. Source: [deel.com/resources/guide-to-switching-payroll-providers](https://www.deel.com/resources/guide-to-switching-payroll-providers/), read December 7, 2026.
 - **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026. Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 - **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026. PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 7, 2026. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
@@ -5298,10 +5333,13 @@ In alphabetical order; this is a list, not a ranking. Six providers' product pag
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Payroll fed from time, time-off and pay-change data; debits, deposits and files payroll taxes incl. Forms 941/940 even mid-quarter, one W-2 per employee; garnishments; direct deposit, pay cards and daily pay; general ledger reports for import; employee self-service. Source: [paycom.com/software/payroll](https://www.paycom.com/software/payroll/), read December 7, 2026.
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Online payroll with direct deposit, pay cards, e-pay stubs and electronic W-2s; calculates, withholds and can file federal, state and local taxes, multi-state too; W-2 preparation and delivery; unemployment tax help; contractor payments; employee app; QuickBooks sync. Via PEO or HR Plus. Source: [trinet.com/payroll](https://www.trinet.com/payroll), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Pays employees and contractors; makes W-2 and 1099 forms; its tax service pays and files state and federal payroll taxes automatically; direct deposit; posts payroll journal entries to Wave bookkeeping; employees log in for pay stubs and W-2s and update bank details. Page also has a Canada version. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Payroll built into the Buddy Punch time clock: hours and time off imported from timesheets into the pay run; unlimited payroll runs; direct deposit and electronic paystubs; W-2s and 1099s; automatic payroll tax calculations, deposits and filings in all 50 states, multi-state payroll; employee self-onboarding; deductions, benefits and garnishments; 2-day or 3-day processing. Source: [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-what_the_software_does">Buddy Punch's own page (referral link)</a>
 
 Providers whose pages did not state this when read: Gusto, ADP, QuickBooks Payroll, Justworks, Paylocity, Toast Payroll.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What stays the employer's job
 
@@ -5439,7 +5477,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
 Checked: 2026-12-07
 
-On December 7, 2026, the 18 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -5463,8 +5501,11 @@ The names of the reports differ from one system to the next, and a few providers
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. "Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), [docs.buddypunch.com/en/articles/8240863-required-payroll-...](https://docs.buddypunch.com/en/articles/8240863-required-payroll-onboarding-documents), [docs.buddypunch.com/en/articles/12333586-california-tax-r...](https://docs.buddypunch.com/en/articles/12333586-california-tax-registration), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-data_needed">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## The records that come up again and again
 
@@ -5730,7 +5771,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-07
 
-On December 7, 2026, 5 of the 18 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the December 7, 2026 reading, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 7, 2026, 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. In the December 7, 2026 reading, Gusto's offer page said to speak to its sales team and create an account by December 11, 2026 for free migration support and setup before the new year ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -5753,6 +5794,7 @@ So for most providers there is no published sign-up deadline. What their pages g
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** No date stated. Article: Jan. 1 start means no YTD history to migrate but competes with W-2 season; Q4 is 'generally the window to avoid'. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Not stated: no sign-up cutoff for a January 1 start. The payroll page says there is no need to wait for a new quarter or year to start. For Wave customers, December 31, 2026 is listed as the final payday for paydays to count in the original 2026 filings. Source: [support.waveapps.com/hc/en-us/articles/360054849152-Payro...](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Not stated: no sign-up cutoff for a January 1 start was found. For existing Toast Payroll customers, January 6, 2027 is the last day to make changes that affect 2026 Form W-2s. Source: [support.toasttab.com/en/article/Toast-Payroll-The-Complet...](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No cutoff or sign-up date for a January 1 start on any page read. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
 Providers whose pages did not state this when read: TriNet.
 
@@ -5778,6 +5820,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant. Source: [support.toasttab.com/en/article/Remote-Onsite-Onboarding-...](https://support.toasttab.com/en/article/Remote-Onsite-Onboarding-Guide), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
@@ -5812,7 +5855,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-On December 7, 2026, 5 of the 18 providers read stated a date or cutoff for a January 1 start on their own pages. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+On December 7, 2026, 5 of the 19 providers read stated a date or cutoff for a January 1 start on their own pages. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 
@@ -5885,10 +5928,13 @@ This is the new provider's side: what each one's own pages said about joining it
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Historic Liability Debit: when an employer switches to Buddy Punch Payroll (powered by Check), unpaid tax liabilities from payrolls run by the previous provider that fall in an open period (start date and liability date in the same monthly, quarterly or annual tax period) are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Source: [docs.buddypunch.com/en/articles/6602035-what-is-historic-...](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-mid_year_mid_quarter">Buddy Punch's own page (referral link)</a>
 
 Providers whose pages did not state this when read: TriNet.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## Three more statements about who files
 
@@ -5928,6 +5974,7 @@ This is the old provider's side of the same question, from each provider's own p
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/faqs](https://www.trinet.com/faqs), [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
@@ -6005,8 +6052,11 @@ So the legal answer is: you, the employer, whoever prepares the forms. The pract
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/faqs](https://www.trinet.com/faqs), [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 7, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Wave pays and files federal withholding and FUTA and files Forms 940, 941 (quarterly filers), 943, 944 (annual filers) and W-2/W-3 with the SSA, plus listed state forms in all 50 states. It does not support household employers (Schedule H). Payroll page (US details): Wave transfers tax payments and files with the state tax agency and the IRS 'excluding 1099 filings', and generates W-2, W-3 and 1099-NEC. Its December checklist says Wave submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave), [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Toast Payroll calculates and files employer payroll taxes on the customer's behalf. The Tax Center asks the customer to sign IRS Form 8655, authorizing Toast Payroll as federal reporting agent, and to cancel tax filing services with the previous provider. Once live (after the first payroll run), cancel remaining services with the prior provider; Toast says not doing so can lead to duplicate, inaccurate or incomplete tax filings, and filings that risk rejection, late or missed filings and penalties. Taxes Toast Payroll does not process include Form 943 (agricultural employers), Hawaii TDI, New York SDI and Paid Family Leave, New York workers' compensation, and others on its list; Toast says the list is a general guide, not complete. Source: [support.toasttab.com/en/article/Toast-Payroll-Manage-Payr...](https://support.toasttab.com/en/article/Toast-Payroll-Manage-Payroll-Taxes), [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), [support.toasttab.com/en/article/Toast-Payroll-Taxes-We-Do...](https://support.toasttab.com/en/article/Toast-Payroll-Taxes-We-Do-Not-Process), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** As reporting agent Buddy Punch files federal Forms 940, 941, 943 and 944 and state and local forms for all 50 states and D.C. (listed by state), and files W-2 and 1099-NEC forms at federal, state and local level. As a bulk e-filer it files no W-3; a paper W-3 copy is in the company package. Quarterly filings are posted within two weeks of quarter end, annual within two weeks of year end. W-2s and 1099s are available electronically in each worker's account and the employer account by January 31. Workers who choose mail, and deactivated workers, get a mailed copy. Electronic copies are free; printed and mailed copies are $4.99 per user (fee schedule). Source: [docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch), [docs.buddypunch.com/en/articles/6687531-how-to-access-or-...](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-w2_and_tax_forms">Buddy Punch's own page (referral link)</a>
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## Switch for January 1, or switch in December?
 
@@ -11007,6 +11057,169 @@ Toast Payroll's own page, read December 7, 2026, said: Mid-quarter: confirm how 
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Toast Payroll's own page about switching](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I switch to Buddy Punch, and what does it need from my old provider?
+
+Source: https://payrollswitchguide.com/switch-to-buddy-punch/
+Checked: 2026-12-07
+
+On December 7, 2026, Buddy Punch's own [help article on payroll company onboarding](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding) said that payroll setup is done by the customer inside the account: accept partner Check Payroll's terms, enter company details, link the bank account, complete tax setup for each agency and sign filing authorizations before the first payroll. A second Buddy Punch help article says unpaid tax liabilities from payrolls the previous provider ran in the current tax period are debited and paid to the agencies 10 days after the first payday.
+
+**How long a switch takes:** the Buddy Punch pages read on December 7, 2026 gave no time for a switch. Ask Buddy Punch directly.
+
+Everything below is what Buddy Punch's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+
+## The steps Buddy Punch describes
+
+Company onboarding inside the account (Payroll > Company Details > Setup): 1 acknowledge the Terms of Service of partner Check Payroll; 2 organization details; 3 link the company bank account (Plaid, or manual entry verified by a $0 prenote); 4 tax setup for each agency shown (Federal plus states); 5 sign filing authorizations before the first payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
+
+Each worker gets a payroll profile (Payroll > People > Create Payroll Profile, W-2 or 1099) with hire date, pay type and mailing address, filled from the time-tracking profile where present. An admin finishes tax and bank details, or sends an onboarding email so the worker does it. Source: [docs.buddypunch.com/en/articles/6497014-how-to-create-an-...](https://docs.buddypunch.com/en/articles/6497014-how-to-create-an-employee-or-contractor-payroll-profile), read December 7, 2026.
+
+## What Buddy Punch says it needs from your old provider
+
+Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
+
+"Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. Source: [docs.buddypunch.com/en/articles/8240863-required-payroll-...](https://docs.buddypunch.com/en/articles/8240863-required-payroll-onboarding-documents), read December 7, 2026.
+
+State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number. Source: [docs.buddypunch.com/en/articles/12333586-california-tax-r...](https://docs.buddypunch.com/en/articles/12333586-california-tax-registration), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## How long Buddy Punch says a switch takes
+
+Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+
+## Whether Buddy Punch brings over your payroll history
+
+Not stated. No page read says whether or how payroll history or year-to-date wages from the previous provider are entered or imported. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
+## Who does the setup, and what Buddy Punch says it costs
+
+The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## Starting on January 1: any cutoff or date Buddy Punch states
+
+Not stated. No cutoff or sign-up date for a January 1 start on any page read. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+## Switching to Buddy Punch mid-year or mid-quarter
+
+Historic Liability Debit: when an employer switches to Buddy Punch Payroll (powered by Check), unpaid tax liabilities from payrolls run by the previous provider that fall in an open period (start date and liability date in the same monthly, quarterly or annual tax period) are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Source: [docs.buddypunch.com/en/articles/6602035-what-is-historic-...](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
+## W-2s and quarterly tax forms after a switch to Buddy Punch
+
+As reporting agent Buddy Punch files federal Forms 940, 941, 943 and 944 and state and local forms for all 50 states and D.C. (listed by state), and files W-2 and 1099-NEC forms at federal, state and local level. As a bulk e-filer it files no W-3; a paper W-3 copy is in the company package. Quarterly filings are posted within two weeks of quarter end, annual within two weeks of year end. Source: [docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch), read December 7, 2026.
+
+W-2s and 1099s are available electronically in each worker's account and the employer account by January 31. Workers who choose mail, and deactivated workers, get a mailed copy. Electronic copies are free; printed and mailed copies are $4.99 per user (fee schedule). Source: [docs.buddypunch.com/en/articles/6687531-how-to-access-or-...](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 7, 2026.
+
+Not stated whether Buddy Punch's year-end W-2s include wages paid earlier in the year by the previous provider, or which provider files the quarter in which the switch happens. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## Other things Buddy Punch's pages say about switching
+
+Buddy Punch Payroll is powered by Check (Check Technologies, Inc.). Employers acknowledge the Check Payroll User Service Terms during onboarding, and Buddy Punch's Terms of Use (last updated November 12, 2026) say payroll use is also subject to Check's terms. Source: [buddypunch.com/terms-of-use](https://buddypunch.com/terms-of-use/), read December 7, 2026.
+
+The payroll page says "we'll handle the tax registration process" for multi-state employers, while the state registration help articles (for example California) give steps for the employer to register with the state agency and then enter the number in Buddy Punch. Source: [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 7, 2026.
+
+Payroll must be submitted 2 or 3 business days before payday (excluding weekends and holidays) by 2:00 PM Central; the "How to Run Payroll" article says 3:00 PM Central. 2-day processing may need extra verification, usually covered in onboarding. Source: [docs.buddypunch.com/en/articles/6497063-payroll-frequentl...](https://docs.buddypunch.com/en/articles/6497063-payroll-frequently-asked-questions-faqs), read December 7, 2026.
+
+## What Buddy Punch charges, as its pricing page showed on December 7, 2026
+
+- Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month.
+- Payroll (as shown on the payroll product page): $39/month base + $6/month per user.
+- Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
+
+Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+Two Buddy Punch pages showed different payroll prices on 2026-12-07: the pricing page shows $49/month base + $8 per user per month; the payroll product page shows $39/month base + $6/month per user. The help articles "What's Included in Buddy Punch Payroll?" (updated November 20, 2026) and "Payroll FAQs" (updated July 16, 2026) both state $49 base and $8 per user. Source: [docs.buddypunch.com/en/articles/10318124-what-s-included-...](https://docs.buddypunch.com/en/articles/10318124-what-s-included-in-buddy-punch-payroll), read December 7, 2026.
+
+Pricing FAQ: a per-employee fee plus a base fee each month, paid monthly or annually (annual is discounted); no other setup, termination or hidden fees. Only active employees and managers count; administrators are free. Added employees are bought pro-rated; plan changes are charged or credited pro-rata. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+Payroll fee schedule beyond the subscription: wire funding $25; notification of change $20; failed employee account or payment $20; failed employer funding $150 per return; untimely tax filing not Buddy Punch's fault $250 per filing; amended returns $250; payment reversal attempt $60; mailed W-2/1099 $4.99 per user; next-day pay $3.00 per user per payroll. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+
+Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Any offer Buddy Punch states for new or switching customers
+
+14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
+
+The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## If you later leave Buddy Punch: what its own pages say
+
+**How to cancel.** Subscriptions renew until cancelled. An administrator goes to Settings > Billing on a desktop, clicks Cancel Account, gives feedback, clicks Complete Cancellation, then Confirm & Cancel. No payroll-specific cancellation steps are given. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+
+Monthly plans past the trial can be paused for 1, 2, 3, 6 or 9 months instead (annual plans cannot). Payroll accounts cannot be paused online: clicking Pause Account opens a chat with the Buddy Punch team. Source: [docs.buddypunch.com/en/articles/4857860-how-to-process-a-...](https://docs.buddypunch.com/en/articles/4857860-how-to-process-a-pause-or-seasonal-hold), read December 7, 2026.
+
+**Notice and fees.** No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+
+Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+
+**Your records afterwards.** After the paid period ends, access is restricted and you cannot view or export your data yourself; account data is kept up to 12 months after cancellation, then deleted (sooner on request). The Terms of Use (updated November 12, 2026) add that the customer may ask Buddy Punch for reasonable help retrieving or exporting data. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+
+A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 7, 2026.
+
+## Who should not switch now
+
+- An employer with a payday in the next few days. Buddy Punch's pages read on December 7, 2026 did not state how long a switch takes, so there is no stated time to plan around.
+- An employer that cannot yet get its records out of the old system. Buddy Punch asks for: Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. "Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number.
+- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+
+## Quick answers
+
+### What does Buddy Punch need from my old payroll provider?
+
+Buddy Punch's own page, read December 7, 2026, said: Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. "Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number.
+
+### Can I switch to Buddy Punch in the middle of the year?
+
+Buddy Punch's own page, read December 7, 2026, said: Historic Liability Debit: when an employer switches to Buddy Punch Payroll (powered by Check), unpaid tax liabilities from payrolls run by the previous provider that fall in an open period (start date and liability date in the same monthly, quarterly or annual tax period) are debited from the employer and paid to the agencies, automatically 10 days after the first payday.
+
+### What does Buddy Punch charge per month?
+
+On December 7, 2026, Buddy Punch's pricing page showed: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
+
+## Sources
+
+- [Buddy Punch: buddypunch.com/payroll](https://buddypunch.com/payroll/) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/6497014-how-to-create-an-...](https://docs.buddypunch.com/en/articles/6497014-how-to-create-an-employee-or-contractor-payroll-profile) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/8240863-required-payroll-...](https://docs.buddypunch.com/en/articles/8240863-required-payroll-onboarding-documents) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/12333586-california-tax-r...](https://docs.buddypunch.com/en/articles/12333586-california-tax-registration) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/6602035-what-is-historic-...](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/6687531-how-to-access-or-...](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s) (read December 7, 2026)
+- [Buddy Punch: buddypunch.com/pricing](https://buddypunch.com/pricing/) (read December 7, 2026)
+- [Buddy Punch: buddypunch.com/terms-of-use](https://buddypunch.com/terms-of-use/) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/6497063-payroll-frequentl...](https://docs.buddypunch.com/en/articles/6497063-payroll-frequently-asked-questions-faqs) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/10318124-what-s-included-...](https://docs.buddypunch.com/en/articles/10318124-what-s-included-in-buddy-punch-payroll) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/4857860-how-to-process-a-...](https://docs.buddypunch.com/en/articles/4857860-how-to-process-a-pause-or-seasonal-hold) (read December 7, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention) (read December 7, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+
+[Try Buddy Punch (referral link)](https://try.buddypunch.com/ui71ujjtcioy). This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 This page is information, not tax, legal or payroll advice.
 
