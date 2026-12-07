@@ -496,7 +496,7 @@ Yes: the readings behind this site are free to download as plain CSV files that 
 - [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): what a provider's pricing or offer page showed differently from the reading before.
 - [Official facts (CSV)](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state agency pages say about switching payroll, with links.
 
-The facts may be reused freely with credit to https://payrollswitchguide.com/ (Creative Commons Attribution 4.0). Where a provider's page is silent, the files say so rather than leave the row out.
+The facts may be reused freely with credit to https://payrollswitchguide.com/ (Creative Commons Attribution 4.0). Where a provider's page is silent, the files say so rather than leave the row out. Dated snapshots of the files are archived on [Zenodo, DOI 10.5281/zenodo.24948452](https://doi.org/10.5281/zenodo.24948452), so a citation can point to a fixed copy.
 
 ## Where the same readings are shown as pages
 

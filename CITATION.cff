@@ -8,6 +8,7 @@ authors:
 license: CC-BY-4.0
 url: "https://payrollswitchguide.com/payroll-switching-data/"
 repository-code: "https://github.com/DPWonder/payroll-switch-guide"
+doi: "10.5281/zenodo.24948452"
 date-released: 2026-12-02
 keywords:
   - payroll
