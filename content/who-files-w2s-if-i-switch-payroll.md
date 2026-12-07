@@ -7,7 +7,7 @@ dated: reading
 checked: 2026-12-02
 description: The IRS says 2026 W-2s are due by February 1, 2027, and the employer stays responsible. What each payroll provider's pages say it files after you leave.
 ---
-On December 2, 2026, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
+On {{oday:w2_due_date_2026,0}}, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 
 So the legal answer is: you, the employer, whoever prepares the forms. The practical answer depends on what your old provider's contract says it still does after you leave, and on what the new provider says it takes on. This page lists what each provider's own pages said, with links; for setup times before a January start, see the [switch planner](/switch-planner/). It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

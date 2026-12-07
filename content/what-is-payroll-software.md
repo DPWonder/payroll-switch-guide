@@ -6,7 +6,7 @@ group: basics
 checked: 2026-12-05
 description: What payroll software does, in 12 US payroll providers' own words, and what the IRS says stays the employer's job when a provider runs payroll.
 ---
-On December 2, 2026, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
+On {{oday:employer_stays_liable,3}}, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
 
 Payroll software works out each person's pay and the taxes held back from it, pays people, and, on most plans, deposits and files payroll taxes for the employer. Below is what 12 providers' own product pages said their payroll does, in their terms. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

@@ -6,7 +6,7 @@ group: basics
 checked: 2026-12-04
 description: The dates 2026 Forms W-2 are due to the Social Security Administration and to employees, the extension rules and the e-file rule, as IRS pages state them.
 ---
-On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
+On {{oday:w2_due_date_2026,0}}, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
 There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on December 4, 2026. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

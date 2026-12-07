@@ -5,7 +5,7 @@ type: question
 checked: 2026-12-02
 description: What the IRS's Form 8655 says happens to the old payroll provider's authority when you name a new one, and what three states ask for separately.
 ---
-On December 2, 2026, the IRS's Form 8655, Reporting Agent Authorization, said that filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form, and that the prior agent stays authorized for earlier periods unless that is specifically revoked ([IRS, Form 8655 (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)).
+On {{oday:form_8655_change_agent,0}}, the IRS's Form 8655, Reporting Agent Authorization, said that filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form, and that the prior agent stays authorized for earlier periods unless that is specifically revoked ([IRS, Form 8655 (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)).
 
 So the form the new provider asks you to sign is also what moves the authority from the old one, from the period written on it. It does not reach back to earlier periods, and state tax agencies keep their own records of who may act for an employer. This page lists what the IRS form and three state agencies said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

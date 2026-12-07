@@ -6,7 +6,7 @@ group: basics
 checked: 2026-12-04
 description: How IRS pages describe a professional employer organization (PEO), what a certified PEO (CPEO) is, and who stays liable for the payroll taxes.
 ---
-On December 4, 2026, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
+On {{oday:peo_definition,0}}, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
 
 That is a description of what PEOs do, not a legal definition. The IRS pages define one kind exactly, the certified PEO (CPEO), and say much less about a PEO that is not certified. This page lists what the IRS pages said about each, read on December 4, 2026, and what they left out. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

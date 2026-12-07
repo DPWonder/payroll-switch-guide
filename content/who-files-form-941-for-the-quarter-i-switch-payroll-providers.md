@@ -7,7 +7,7 @@ dated: reading
 checked: 2026-12-02
 description: What the IRS instructions and each payroll provider's own pages say about who files Form 941 when an employer changes providers during a quarter.
 ---
-On December 2, 2026, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)).
+On {{oday:one_941_per_quarter,0}}, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)).
 
 So the IRS does not pick between the old provider and the new one. One return covers the quarter under the employer's own number, and which provider prepares it is settled between the employer and the two providers. Some providers state their own rule on their public pages. This page lists what the IRS and each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

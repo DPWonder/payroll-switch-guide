@@ -6,7 +6,7 @@ type: question
 checked: 2026-12-02
 description: What IRS pages say about the Social Security and FUTA wage bases when an employer joins or leaves a PEO or a certified PEO in the middle of a year.
 ---
-On December 2, 2026, the IRS regulation for certified professional employer organizations (CPEOs) said that when an employer enters a CPEO contract for a work site employee, the employer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over, and that the roles reverse when the contract ends ([IRS, Internal Revenue Bulletin 2019-24](https://www.irs.gov/irb/2019-24_IRB)).
+On {{oday:cpeo_wage_base,0}}, the IRS regulation for certified professional employer organizations (CPEOs) said that when an employer enters a CPEO contract for a work site employee, the employer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over, and that the roles reverse when the contract ends ([IRS, Internal Revenue Bulletin 2019-24](https://www.irs.gov/irb/2019-24_IRB)).
 
 So with a certified PEO the bases do not restart for a work site employee, in either direction. For a PEO that is not certified, no IRS page this site has read gives a plain answer, and the general rule is that each employer has its own wage base. This page lists what the IRS and Social Security pages said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

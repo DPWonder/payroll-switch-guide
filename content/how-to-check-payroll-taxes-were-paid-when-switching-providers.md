@@ -6,7 +6,7 @@ type: question
 checked: 2026-12-02
 description: What the IRS says about checking a payroll provider's tax deposits yourself in EFTPS, and who owes the tax if a deposit is missed during a switch.
 ---
-On December 2, 2026, the IRS page on outsourcing payroll duties said employers should make sure their payroll provider uses EFTPS, register for their own EFTPS PIN, and use it to check periodically that payments are made ([IRS, Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)).
+On {{oday:eftps_verify,0}}, the IRS page on outsourcing payroll duties said employers should make sure their payroll provider uses EFTPS, register for their own EFTPS PIN, and use it to check periodically that payments are made ([IRS, Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)).
 
 In a switch, one provider stops making your tax deposits and another starts. The IRS pages below say the employer stays responsible for every deposit on both sides of that date, and that the employer can look at the deposits itself. This page lists what those pages said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
