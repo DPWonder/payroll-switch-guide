@@ -176,4 +176,6 @@ Square Payroll's own page, read December 7, 2026, said: Sign-up is described as 
 
 [Open Square Payroll's own page about switching](https://squareup.com/us/en/payroll/how-to-switch). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

@@ -189,4 +189,6 @@ Justworks's own page, read December 7, 2026, said: PEO: YTD data lets Justworks 
 
 [Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? Rippling vs Justworks, from their own pages](https://payrollswitchguide.com/rippling-vs-justworks/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

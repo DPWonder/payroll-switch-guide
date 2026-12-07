@@ -155,4 +155,6 @@ ADP's own page, read December 7, 2026, said: ADP says it can support a move at a
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? Rippling vs ADP, from their own pages](https://payrollswitchguide.com/rippling-vs-adp/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

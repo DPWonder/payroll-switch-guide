@@ -1344,6 +1344,33 @@ def all_pages():
         pg["description"] = own_description(pg) or pg["description"]
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
             pg["seo_title"] = expand(pg["seo_title"], by_type)
+    # T, press helper 2026-12-07: a switch-to-<x> page whose provider has no approved link had one button, to <x>'s own
+    # page. A reader there may still be choosing, so a second button opens this site's <approved>-vs-<x> page (else the
+    # switch-to-<approved> page): a page here, not a referral link. Counted as "<approved>-vs" / "<approved>-to".
+    hs = {h["slug"] for h in hand}
+    for pg in prov:
+        if not pg.get("cta") or pg["cta"]["sponsored"] or pg.get("cta2"):
+            continue
+        for ap in (q for q in PROVIDERS if LINKS.get(q["slug"], {}).get("approved") and q["slug"] != pg["provider"]):
+            px = next(q for q in PROVIDERS if q["slug"] == pg["provider"])
+            vs = next((s for s in (f"{ap['slug']}-vs-{px['slug']}", f"{px['slug']}-vs-{ap['slug']}") if s in hs), None)
+            if vs:
+                pg["cta2"] = {"url": f"{SITE}{vs}/", "label": f"Still choosing? {ap['name']} vs {px['name']}, from their own pages",
+                              "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
+                              "sponsored": False, "key": f"{ap['slug']}-vs"}
+            else:
+                pg["cta2"] = {"url": f"{SITE}{ap['page']}/", "label": f"Still choosing? How a switch to {ap['name']} works, from its own pages",
+                              "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
+                              "sponsored": False, "key": f"{ap['slug']}-to"}
+            pg["lead"], pg["lead_on"] = cta_lead(ap), "cta2"
+            break
+    for pg in hand:                 # S: the line above a button that leads to an approved provider
+        keys = [c["key"] for c in (pg.get("cta"), pg.get("cta2")) if c]
+        ap = next((p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")
+                   and (p["slug"] in keys or f"{p['slug']}-pair" in keys)), None)
+        if ap and not pg.get("vs") and not pg.get("cost") and (pg.get("pair") or pg["slug"].startswith("cancel-")):
+            pg["lead"] = cta_lead(ap)
+            pg["lead_on"] = "cta" if pg.get("cta") and pg["cta"]["key"] in (ap["slug"], f"{ap['slug']}-pair") else "cta2"
     # Outside audit round 4 (2026-12-06): an indexable page sends no link to a noindex page, so crawlers spend their
     # visits on the pages in search. Hand-written sentences and generated lists are both cleaned here, after every
     # page's noindex is known; check.py --built fails a page that still does it.
@@ -1386,6 +1413,18 @@ def to_html(md):
     h = h.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
     h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', h)
     return h
+
+
+def cta_lead(ap):
+    """S, press helper 2026-12-07: a page whose button leads to <ap> had nothing about <ap> right above it. One line, in
+    <ap>'s own words, dated and linked: who does the setup, then what it imports from the old provider."""
+    parts = []
+    for f in ("who_does_setup_and_cost", "history_migration"):
+        r = next(iter(public_rows(ap["slug"], f)), None)
+        if r:
+            s = re.split(r"(?<=[.!?])\s", sentence(r["value"]))[0]
+            parts.append(f"{ap['name']}'s own [page]({r['url']}), read {long(r['date_read'])}: {s if s[-1:] in '.!?' else s + '.'}")
+    return " ".join(parts)
 
 
 def cta_html(c, pos):
@@ -1852,7 +1891,9 @@ def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = planner_html(to_html(pg["body"]))
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
-        body = body.replace("</p>", "</p>\n" + cta_html(pg["cta"], "top") + cta_html(pg.get("cta2"), "top") + yes_no_html(url), 1)
+        lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
+        l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
+        body = body.replace("</p>", "</p>\n" + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + yes_no_html(url), 1)
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
