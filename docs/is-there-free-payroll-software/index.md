@@ -91,6 +91,8 @@ Benefit must be written into the order form, quote or agreement. Client must sta
 
 Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
 
+Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
+
 Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
 
 Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.

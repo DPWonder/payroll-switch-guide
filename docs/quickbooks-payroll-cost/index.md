@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
 Checked: 2026-12-07
 
-On December 7, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months).
+On December 7, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee.
 
 This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -15,9 +15,9 @@ What QuickBooks Payroll's pages say about switching to it is on [How do I switch
 
 | Plan and price, as QuickBooks Payroll's page showed it | Read | Source |
 |---|---|---|
-| Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). | December 7, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
-| Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). | December 7, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
-| Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months). | December 7, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
+| Workforce Payroll: $50/month base + $7/month per employee. | December 7, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
+| Workforce Premium: $88/month base + $13/month per employee. | December 7, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
+| Workforce Elite: $134/month base + $17/month per employee. | December 7, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
 
 ## How has QuickBooks Payroll's published price changed?
 
@@ -30,7 +30,7 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 ## Any limited-time price or offer QuickBooks Payroll states
 
-**Limited-time price.** 70% off the base price for 3 months, banner "SALE EXTENDED ... Ends 12/07". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+**Limited-time price.** 70% off the base for 3 months: $15, $26.40 and $40.20 a month; per-employee fees stay $7, $13 and $17. Banner 'SALE EXTENDED ... Ends 12/07' (no year). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
 **Offer for new or switching customers.** Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
@@ -66,11 +66,11 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 These are the lines on QuickBooks Payroll's own pages that name a fee per employee, per person or per worker, as read.
 
-Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
-Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+Workforce Premium: $88/month base + $13/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
-Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+Workforce Elite: $134/month base + $17/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
 At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee comes to:
 
@@ -92,7 +92,7 @@ Import article says help from a payroll expert is offered at no extra cost (book
 
 What QuickBooks Payroll's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** 70% off the base price for 3 months, banner "SALE EXTENDED ... Ends 12/07". Per-employee fees stay at $7, $13 and $17. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+**Limited-time price.** 70% off the base for 3 months: $15, $26.40 and $40.20 a month; per-employee fees stay $7, $13 and $17. Banner 'SALE EXTENDED ... Ends 12/07' (no year). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
 **Offer for new or switching customers.** Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 

@@ -13,6 +13,8 @@ Roll by ADP's pricing page shows one price for every customer: $59 per month plu
 
 Roll by ADP's terms call the $59 a month a base fee for the whole company, and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 6, 2026.
 
+Roll's FAQ answers 'How much does Roll cost?' with: free for the first 3 months, then $59/month + $7/employee. No other price, plan or tier appears in the FAQ or on the pricing page read the same day. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 7, 2026.
+
 ## What do the three free months require?
 
 Roll by ADP: 'Three months free*'. The terms limit it to clients in the United States that have not bought or processed payroll with Roll before. The trial begins when company setup is complete and the terms are accepted. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 6, 2026.

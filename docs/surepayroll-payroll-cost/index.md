@@ -11,7 +11,9 @@ What SurePayroll's pages say about switching to it is on [How do I switch to Sur
 
 ## SurePayroll's plans and prices, in its own terms: Full Service, Full Service payroll + SureHR and Household Payroll
 
-**The page read.** Public small-business pricing page with dollar figures; household pricing is on a separate page (/pricing-household, not read). Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+**The page read.** Public small-business pricing page with dollar figures; household pricing is on a separate page (/pricing-household). Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+
+**The page read.** Household pricing has its own page, 'Nanny and Household Pricing', with dollar figures in the page text. It sells one plan, for household employers only; small-business plans are on a separate tab and page. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
 
 | Plan and price, as SurePayroll's page showed it | Read | Source |
 |---|---|---|
@@ -40,6 +42,8 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
 
+Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
+
 **Terms of the offer.** Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
 
 Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
@@ -57,6 +61,10 @@ Add-ons: accounting software integration $4.99/month; time clock integration fro
 Year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 
 Compare page lists for Full Service: local tax filing $9.99/mo; multiple state tax filing $9.99/mo; accounting integration $4.99/mo; own time clock integration $9.99/mo. No Tax Filing has 4-day processing, upgrade to 2-day $7.99/mo. Source: [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), read December 7, 2026.
+
+Household pricing page, for household employers only: Nanny & Household Payroll, $39 a month including one employee, beside $45 struck through; no fee per extra employee stated. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
+
+The household plan lists: state tax ID registration assistance; federal and state taxes filed and deposited automatically; unlimited payroll runs and free 2-day direct deposit; signature-ready Schedule H; free onboarding assistance; W-2 employees and 1099 contractors; payroll from a phone or on a schedule. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
 
 ## Setup and implementation: who does it, and what SurePayroll says it costs
 
@@ -104,6 +112,8 @@ What SurePayroll's own pages showed on the day they were read. An offer can end 
 
 Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
 
+Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
+
 **Terms of the offer.** Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
 
 Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
@@ -115,6 +125,7 @@ A separate household version has the same shape: 9 free months over 18 and free 
 Every line from SurePayroll above links the page of SurePayroll's it was read from. The pages read:
 
 - [SurePayroll: surepayroll.com/pricing](https://www.surepayroll.com/pricing) (read December 7, 2026)
+- [SurePayroll: surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household) (read December 7, 2026)
 - [SurePayroll: surepayroll.com/switch](https://www.surepayroll.com/switch) (read December 7, 2026)
 - [SurePayroll: surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch) (read December 7, 2026)
 - [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 7, 2026)

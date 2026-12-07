@@ -83,7 +83,7 @@ Help articles still use the old plan names (Payroll Core, Premium, Elite); the p
 
 ## What QuickBooks Payroll charges, as its pricing page showed on December 7, 2026
 
-Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months) Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

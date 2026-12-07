@@ -97,7 +97,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/index.md): Paycom pricing on December 7, 2026: No plans or prices published; 'Core' is the minimum used by all clients, more tools add on.
 - [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/index.md): Paycor pricing, read December 7, 2026: no price displayed on its plan cards. In the page's code: Basic: $99 a month plus $5 per employee per month.
 - [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/index.md): Paylocity pricing on December 7, 2026: Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price.
-- [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/index.md): QuickBooks Payroll pricing on December 7, 2026: Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months)
+- [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/index.md): QuickBooks Payroll pricing on December 7, 2026: Workforce Payroll: $50/month base + $7/month per employee.
 - [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/index.md): Remote pricing on December 7, 2026: Global Payroll: starting at $19 per employee per month, no base fee (platform included).
 - [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/index.md): Rippling pricing on December 7, 2026: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page).
 - [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/index.md): Square Payroll pricing on December 7, 2026: Full-service payroll: $35/month base + $6/month per person paid.
@@ -137,7 +137,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… OnPay: Payroll Essentials (the one base plan): $49/month base +…
 - [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… Paychex: The page-wide line is 'Plans starting at $65/mo + $8 per…
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… Paylocity: Express (Payroll + Employee Experience): price not shown, Get…
-- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee…
+- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee.
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Leaving ADP: At least 30 days prior written notice. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/index.md): Leaving ADP: At least 30 days prior written notice. Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/index.md): Leaving ADP: At least 30 days prior written notice. Joining QuickBooks Payroll: If the bank account cannot be linked instantly, a test debit…
@@ -162,16 +162,16 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 27 KB.
 - [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 3 pages, 62 KB.
-- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 12 pages, 198 KB.
-- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 185 KB.
-- [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 178 KB.
-- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 9 pages, 193 KB.
-- [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 2 pages, 64 KB.
+- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 11 pages, 184 KB.
+- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 177 KB.
+- [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 185 KB.
+- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 9 pages, 179 KB.
+- [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 3 pages, 96 KB.
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 178 KB.
-- [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 13 pages, 186 KB.
-- [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 6 pages, 71 KB.
+- [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 13 pages, 185 KB.
+- [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 6 pages, 73 KB.
 - [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 191 KB.
-- [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 188 KB.
+- [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 189 KB.
 - [Switching to one provider (part 3 of 3)](https://payrollswitchguide.com/llms/providers-3.txt): the Markdown copy of 1 page, 23 KB.
 - [Switching from one provider to another (part 1 of 2)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 188 KB.
 - [Switching from one provider to another (part 2 of 2)](https://payrollswitchguide.com/llms/pairs-2.txt): the Markdown copy of 10 pages, 172 KB.

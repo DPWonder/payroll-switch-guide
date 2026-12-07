@@ -94,17 +94,17 @@
    "page": "https://payrollswitchguide.com/quickbooks-payroll-cost/",
    "plans": [
     {
-     "value": "Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months)",
+     "value": "Workforce Payroll: $50/month base + $7/month per employee",
      "date_read": "2026-12-07",
      "source_url": "https://quickbooks.intuit.com/payroll/pricing/"
     },
     {
-     "value": "Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months)",
+     "value": "Workforce Premium: $88/month base + $13/month per employee",
      "date_read": "2026-12-07",
      "source_url": "https://quickbooks.intuit.com/payroll/pricing/"
     },
     {
-     "value": "Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months)",
+     "value": "Workforce Elite: $134/month base + $17/month per employee",
      "date_read": "2026-12-07",
      "source_url": "https://quickbooks.intuit.com/payroll/pricing/"
     }

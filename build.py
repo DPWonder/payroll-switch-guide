@@ -1011,8 +1011,12 @@ def ref_link(p, pos):
     link = LINKS.get(p["slug"])
     if not (link and link.get("approved")):
         return ""
+    # press2 helper 2026-12-07: the words were "<X>'s own page (referral link)", right under a fact whose own source
+    # link is also <X>'s page, so a reader could not tell which link is the source. It now says what the button on
+    # <X>'s pages says (links.json "label"), so the inline link and the button read the same.
+    words = link.get("label") or f"{p['name']}'s own page (referral link)"
     return (f'<br><a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" data-out="{p["slug"]}" '
-            f'data-pos="{pos}">{html.escape(p["name"])}\'s own page (referral link)</a>')
+            f'data-pos="{pos}">{html.escape(words)}</a>')
 
 
 def ref_notes(slugs):
@@ -1364,11 +1368,20 @@ def all_pages():
         if px and not pg.get("cta"):
             for ap in (p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")):
                 other = f"switch-from-{px['slug']}-to-{ap['slug']}"
-                if ap["slug"] != px["slug"] and other in {h["slug"] for h in hand}:
+                if ap["slug"] != px["slug"] and any(h["slug"] == other and not is_noindex(h) for h in hand):
                     pg["cta"] = {"url": f"{SITE}{other}/", "label": f"Leaving {px['name']}? {px['name']} to {ap['name']}, in order, from their own pages",
                                  "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
                                  "sponsored": False, "key": f"{ap['slug']}-pair"}
                     break
+            # press2 helper 2026-12-07: 11 cancel pages (Justworks, OnPay, Patriot, Square, Deel, Paylocity: 27 impressions
+            # in Search Console 11-09 to 12-07, position 5-16) had no button because their <x>-to-<approved> page is noindex or missing. They now
+            # open the approved provider's own switch-to page here, as the switch-to-<x> pages do (block T). Never on the
+            # approved provider's own cancel page. Counted as "<approved>-to".
+            ap = next((p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")), None)
+            if not pg.get("cta") and ap and ap["slug"] != px["slug"] and ap.get("page"):
+                pg["cta"] = {"url": f"{SITE}{ap['page']}/", "label": f"Leaving {px['name']}? How a switch to {ap['name']} works, from its own pages",
+                             "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
+                             "sponsored": False, "key": f"{ap['slug']}-to"}
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
         if not pg.get("keep_description"):    # titles helper 12-07: a page may keep its hand-written description
@@ -1398,10 +1411,10 @@ def all_pages():
     for pg in hand:                 # S: the line above a button that leads to an approved provider
         keys = [c["key"] for c in (pg.get("cta"), pg.get("cta2")) if c]
         ap = next((p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")
-                   and (p["slug"] in keys or f"{p['slug']}-pair" in keys)), None)
+                   and (p["slug"] in keys or f"{p['slug']}-pair" in keys or f"{p['slug']}-to" in keys)), None)
         if ap and not pg.get("vs") and not pg.get("cost") and (pg.get("pair") or pg["slug"].startswith("cancel-")):
             pg["lead"] = cta_lead(ap)
-            pg["lead_on"] = "cta" if pg.get("cta") and pg["cta"]["key"] in (ap["slug"], f"{ap['slug']}-pair") else "cta2"
+            pg["lead_on"] = "cta" if pg.get("cta") and pg["cta"]["key"] in (ap["slug"], f"{ap['slug']}-pair", f"{ap['slug']}-to") else "cta2"
     # Outside audit round 4 (2026-12-06): an indexable page sends no link to a noindex page, so crawlers spend their
     # visits on the pages in search. Hand-written sentences and generated lists are both cleaned here, after every
     # page's noindex is known; check.py --built fails a page that still does it.
@@ -1946,6 +1959,10 @@ def yes_no_html(url):
             f'it missed something</a> (a Google form with your answer filled in; press Send. No name or email asked.)</p>')
 
 
+AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* side by side|How much does [^<]* cost per month"
+                          r"|[^<]*plans and prices, in its own terms|What [^<]* charges, as its pricing page)")
+
+
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = planner_html(to_html(pg["body"]))
@@ -1953,6 +1970,18 @@ def page_html(pg, published, modified=None):
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
         body = body.replace("</p>", "</p>\n" + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + yes_no_html(url), 1)
+    # press2 helper 2026-12-07: on a page with a referral button, the next button after the top one sat below the
+    # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
+    # The same buttons now also sit where the answer a searcher came for ends (the in-order switch, the side-by-side
+    # table, the price), counted as data-pos "after-answer"; and the end buttons sit above Sources, not under it.
+    if any(c and c["sponsored"] for c in (pg.get("cta"), pg.get("cta2"))):
+        m = AFTER_ANSWER.search(body)
+        n = body.find("<h2", m.end()) if m else -1
+        if n > 0:
+            body = body[:n] + cta_html(pg.get("cta"), "after-answer") + cta_html(pg.get("cta2"), "after-answer") + "\n" + body[n:]
+    end = cta_html(pg.get("cta"), "bottom") + cta_html(pg.get("cta2"), "bottom")
+    if end and '<h2 id="sources">' in body:
+        body, end = body.replace('<h2 id="sources">', end + '\n<h2 id="sources">', 1), ""
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
@@ -2030,7 +2059,7 @@ def page_html(pg, published, modified=None):
 <div class="{layout}">
 <article class="prose">
 {body}
-{cta_html(pg.get('cta'), 'bottom')}{cta_html(pg.get('cta2'), 'bottom')}
+{end}
 <p class="fine">{ADVICE} It reports what each provider's own pages and official government pages said on the date shown. Pages change; open the source before you act, and ask your accountant about your own case.</p>
 </article>
 {rail}
