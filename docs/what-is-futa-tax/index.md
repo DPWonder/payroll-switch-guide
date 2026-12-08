@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/what-is-futa-tax/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 said that for 2026 the federal unemployment (FUTA) tax rate is 6.0% on the first $7,000 paid to each employee in the year, and that with the maximum 5.4% credit for state unemployment tax the rate is 0.6% ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 

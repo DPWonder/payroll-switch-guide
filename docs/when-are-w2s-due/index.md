@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/when-are-w2s-due/
 Checked: 2026-12-04
+Updated: 2026-12-08
 
 On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 

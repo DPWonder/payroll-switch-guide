@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-paycor/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 

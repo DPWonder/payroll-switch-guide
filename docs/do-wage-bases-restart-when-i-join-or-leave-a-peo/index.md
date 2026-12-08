@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/
 Checked: 2026-12-02
+Updated: 2026-12-07
 
 On December 2, 2026, the IRS regulation for certified professional employer organizations (CPEOs) said that when an employer enters a CPEO contract for a work site employee, the employer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over, and that the roles reverse when the contract ends ([IRS, Internal Revenue Bulletin 2019-24](https://www.irs.gov/irb/2019-24_IRB)).
 

@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/
 Checked: 2026-12-02
+Updated: 2026-12-07
 
 On December 2, 2026, IRS pages said a payroll service provider prepares returns and makes deposits under the client's own employer identification number (EIN) and takes on no liability, and that a certified PEO (CPEO) is generally solely liable for employment taxes on pay it remits to work site employees; they said little about a PEO that is not certified ([every IRS reading, with its page linked](https://payrollswitchguide.com/data/official.csv)).
 

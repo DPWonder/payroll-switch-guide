@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-long-to-keep-payroll-records/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 said to keep all records of employment taxes for at least 4 years and to have them available for IRS review ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 

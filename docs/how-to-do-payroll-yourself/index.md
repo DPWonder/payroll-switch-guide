@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 

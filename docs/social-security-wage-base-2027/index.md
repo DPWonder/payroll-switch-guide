@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/social-security-wage-base-2027/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the Social Security Administration's notice in the Federal Register, published October 26, 2026, set the Social Security wage base at $192,300 for pay received in 2027, up from $184,500 for 2026 ([SSA notice, Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)).
 

@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/what-is-a-peo/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
 

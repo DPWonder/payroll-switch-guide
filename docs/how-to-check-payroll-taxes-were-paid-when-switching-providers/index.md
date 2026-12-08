@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/
 Checked: 2026-12-02
+Updated: 2026-12-08
 
 On December 2, 2026, the IRS page on outsourcing payroll duties said employers should make sure their payroll provider uses EFTPS, register for their own EFTPS PIN, and use it to check periodically that payments are made ([IRS, Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)).
 

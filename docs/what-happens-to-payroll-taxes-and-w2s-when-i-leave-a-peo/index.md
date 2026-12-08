@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/
 Checked: 2026-12-03
+Updated: 2026-12-07
 
 On December 3, 2026, TriNet's own FAQ said that while a business is in TriNet's PEO, federal payroll taxes are reported and W-2s are issued under TriNet's name and federal tax ID number, and state unemployment is under TriNet's number in certain states and the business's own number in others ([TriNet, FAQs](https://www.trinet.com/faqs)).
 

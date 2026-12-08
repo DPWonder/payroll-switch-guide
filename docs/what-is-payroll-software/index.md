@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/what-is-payroll-software/
 Checked: 2026-12-05
+Updated: 2026-12-07
 
 On December 2, 2026, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
 

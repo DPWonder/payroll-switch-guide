@@ -251,6 +251,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-05
+Updated: 2026-12-07
 
 Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
@@ -746,6 +747,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2026) did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
 
@@ -3244,6 +3246,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/
 Checked: 2026-12-02
+Updated: 2026-12-07
 
 On December 2, 2026, IRS pages said a payroll service provider prepares returns and makes deposits under the client's own employer identification number (EIN) and takes on no liability, and that a certified PEO (CPEO) is generally solely liable for employment taxes on pay it remits to work site employees; they said little about a PEO that is not certified ([every IRS reading, with its page linked](https://payrollswitchguide.com/data/official.csv)).
 
@@ -3346,6 +3349,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, IRS Publication 15 (2026) said a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -3598,6 +3602,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/
 Checked: 2026-12-02
+Updated: 2026-12-08
 
 On December 2, 2026, the IRS's Form 8655, Reporting Agent Authorization, said that filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form, and that the prior agent stays authorized for earlier periods unless that is specifically revoked ([IRS, Form 8655 (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)).
 
@@ -3901,6 +3906,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/
 Checked: 2026-12-02
+Updated: 2026-12-07
 
 On December 2, 2026, the IRS regulation for certified professional employer organizations (CPEOs) said that when an employer enters a CPEO contract for a work site employee, the employer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over, and that the roles reverse when the contract ends ([IRS, Internal Revenue Bulletin 2019-24](https://www.irs.gov/irb/2019-24_IRB)).
 
@@ -4441,6 +4447,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-long-to-keep-payroll-records/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 said to keep all records of employment taxes for at least 4 years and to have them available for IRS review ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -4710,6 +4717,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/
 Checked: 2026-12-02
+Updated: 2026-12-08
 
 On December 2, 2026, the IRS page on outsourcing payroll duties said employers should make sure their payroll provider uses EFTPS, register for their own EFTPS PIN, and use it to check periodically that payments are made ([IRS, Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)).
 
@@ -4796,6 +4804,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -5345,6 +5354,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 8, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -6611,6 +6621,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/social-security-wage-base-2027/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the Social Security Administration's notice in the Federal Register, published October 26, 2026, set the Social Security wage base at $192,300 for pay received in 2027, up from $184,500 for 2026 ([SSA notice, Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)).
 
@@ -6990,6 +7001,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/
 Checked: 2026-12-03
+Updated: 2026-12-07
 
 On December 3, 2026, TriNet's own FAQ said that while a business is in TriNet's PEO, federal payroll taxes are reported and W-2s are issued under TriNet's name and federal tax ID number, and state unemployment is under TriNet's number in certain states and the business's own number in others ([TriNet, FAQs](https://www.trinet.com/faqs)).
 
@@ -7069,6 +7081,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-a-peo/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
 
@@ -7152,6 +7165,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-futa-tax/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 said that for 2026 the federal unemployment (FUTA) tax rate is 6.0% on the first $7,000 paid to each employee in the year, and that with the maximum 5.4% credit for state unemployment tax the rate is 0.6% ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -7236,6 +7250,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-payroll-software/
 Checked: 2026-12-05
+Updated: 2026-12-07
 
 On December 2, 2026, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
 
@@ -7311,6 +7326,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 (2026) said an employer pays 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)). It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
 
@@ -7661,6 +7677,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/when-are-w2s-due/
 Checked: 2026-12-04
+Updated: 2026-12-08
 
 On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
@@ -12175,6 +12192,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-paylocity/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 
@@ -12335,6 +12353,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-deel/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
@@ -12496,6 +12515,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-remote/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
 
@@ -12671,6 +12691,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-paycor/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 
@@ -12801,6 +12822,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-paycom/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
@@ -12933,6 +12955,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-trinet/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
 
@@ -13068,6 +13091,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-wave-payroll/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
 
@@ -13213,6 +13237,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-toast-payroll/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
 
@@ -13358,6 +13383,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-buddy-punch/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Buddy Punch's own [help article on payroll company onboarding](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding) said that payroll setup is done by the customer inside the account: accept partner Check Payroll's terms, enter company details, link the bank account, complete tax setup for each agency and sign filing authorizations before the first payroll. A second Buddy Punch help article says unpaid tax liabilities from payrolls the previous provider ran in the current tax period are debited and paid to the agencies 10 days after the first payday.
 

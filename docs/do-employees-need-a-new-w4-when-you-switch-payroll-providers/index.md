@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, IRS Publication 15 (2026) said a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 

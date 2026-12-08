@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-paylocity/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 

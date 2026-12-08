@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-buddy-punch/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Buddy Punch's own [help article on payroll company onboarding](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding) said that payroll setup is done by the customer inside the account: accept partner Check Payroll's terms, enter company details, link the bank account, complete tax setup for each agency and sign filing authorizations before the first payroll. A second Buddy Punch help article says unpaid tax liabilities from payrolls the previous provider ran in the current tax period are debited and paid to the agencies 10 days after the first payday.
 

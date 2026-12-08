@@ -2364,7 +2364,7 @@ def page_html(pg, published, modified=None):
 <div class="head">
 {eyebrow}
 <h1>{e(pg['title'])}</h1>
-<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page. <a href="{BASE}how-we-check-facts/">How we check facts</a></p>
+<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page.{updated_html(pg, modified)} <a href="{BASE}how-we-check-facts/">How we check facts</a></p>
 </div>
 {home_strip() if home else ''}
 <div class="{layout}">
@@ -2389,10 +2389,25 @@ def page_html(pg, published, modified=None):
 """
 
 
+def updated_day(pg, modified):
+    """llms8 helper 2026-12-08: the day the page's words last changed (G), when that is after its visible Checked date.
+    26 live pages said "Checked December 4" while their dateModified and sitemap lastmod said December 8 (a build or
+    wording change after the check). The page and its Markdown copy now show that day too, so the date a reader sees
+    and the machine dates agree. The Checked date itself never moves without a re-check."""
+    day = (modified or "")[:10]
+    return day if re.fullmatch(r"\d{4}-\d\d-\d\d", day) and day > pg.get("checked", "") else ""
+
+
+def updated_html(pg, modified):
+    day = updated_day(pg, modified)
+    return f' Page updated <time datetime="{stamp(modified)}">{long(day)}</time>.' if day else ""
+
+
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = re.sub(r"<!--/?(?:planner|calc)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
-    out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n\n{abs_links(body)}\n"
+    up = updated_day(pg, pg.get("modified"))
+    out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
         if c:
             out += f"\n[{c['label']}]({c['url']}). {c['note']}\n"

@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/
 Checked: 2026-12-02
+Updated: 2026-12-08
 
 On December 2, 2026, the IRS's Form 8655, Reporting Agent Authorization, said that filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form, and that the prior agent stays authorized for earlier periods unless that is specifically revoked ([IRS, Form 8655 (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)).
 

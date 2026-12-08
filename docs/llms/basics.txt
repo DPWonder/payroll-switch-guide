@@ -116,6 +116,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-long-to-keep-payroll-records/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 said to keep all records of employment taxes for at least 4 years and to have them available for IRS review ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -304,6 +305,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -671,6 +673,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/social-security-wage-base-2027/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the Social Security Administration's notice in the Federal Register, published October 26, 2026, set the Social Security wage base at $192,300 for pay received in 2027, up from $184,500 for 2026 ([SSA notice, Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)).
 
@@ -757,6 +760,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-a-peo/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
 
@@ -840,6 +844,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-futa-tax/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 said that for 2026 the federal unemployment (FUTA) tax rate is 6.0% on the first $7,000 paid to each employee in the year, and that with the maximum 5.4% credit for state unemployment tax the rate is 0.6% ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -924,6 +929,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-payroll-software/
 Checked: 2026-12-05
+Updated: 2026-12-07
 
 On December 2, 2026, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
 
@@ -999,6 +1005,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
 Checked: 2026-12-04
+Updated: 2026-12-07
 
 On December 4, 2026, IRS Publication 15 (2026) said an employer pays 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)). It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
 
@@ -1233,6 +1240,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/when-are-w2s-due/
 Checked: 2026-12-04
+Updated: 2026-12-08
 
 On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 

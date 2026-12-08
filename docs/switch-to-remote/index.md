@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-remote/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
 

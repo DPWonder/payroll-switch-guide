@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-paycom/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 

@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-wave-payroll/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 7, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
 
