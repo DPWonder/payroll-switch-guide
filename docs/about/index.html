@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=64a23f97">
+<link rel="stylesheet" href="/style.css?v=8c13b536">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "About Payroll Switch Guide", "description": "A small independent site that reads what each payroll provider's own pages say about switching to it, and dates and links every fact.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-02T00:00:00-08:00", "dateModified": "2026-12-02T20:10:21-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/about/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "About Payroll Switch Guide", "item": "https://payrollswitchguide.com/about/"}]}</script>
@@ -43,10 +43,13 @@
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};
   gtag("js",new Date());
-  document.addEventListener("click",function(e){
+  function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
     if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
-  });
+  }
+  document.addEventListener("click",press);
+  /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
+  document.addEventListener("auxclick",function(e){if(e.button===1)press(e);});
 })();
 </script>
 </head>

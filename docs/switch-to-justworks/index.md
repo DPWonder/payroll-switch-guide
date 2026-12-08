@@ -187,7 +187,7 @@ Justworks's own page, read December 7, 2026, said: PEO: YTD data lets Justworks 
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+[Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? Rippling vs Justworks, from their own pages](https://payrollswitchguide.com/rippling-vs-justworks/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 

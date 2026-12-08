@@ -291,11 +291,18 @@ def cta_for(p):
     link = LINKS.get(p["slug"])
     if link and link.get("approved"):
         return {"url": link["url"], "label": link["label"], "note": link["disclosure"], "sponsored": True, "key": p["slug"]}
-    r = (rows(p["slug"], "switch_page", True) or rows(p["slug"], "pricing_page", True) or [None])[0]
+    # moneypath helper 2026-12-08: a switch_page row that says no switching page was found ("No dedicated switching
+    # page on justworks.com. The pricing page ...") gave Justworks, Patriot, QuickBooks Payroll and Deel a button
+    # labelled "page about switching" that opened a pricing, product or blog page. When the first switch_page row
+    # says none was found, the button opens the provider's pricing page and says so.
+    sw = rows(p["slug"], "switch_page", True)
+    sw = [] if sw and re.match(r"No\b", sw[0]["value"]) else sw
+    r = (sw or rows(p["slug"], "pricing_page", True) or [None])[0]
     url = p.get("cta_url") or (r and r["url"])
     if not url:
         return None
-    return {"url": url, "label": f"Open {p['name']}'s own page about switching",
+    what = "page about switching" if (sw or p.get("cta_url")) else "pricing page"
+    return {"url": url, "label": f"Open {p['name']}'s own {what}",
             "note": "This is not a referral link. This site earns nothing if you use it.", "sponsored": False, "key": p["slug"]}
 
 
@@ -2253,7 +2260,9 @@ def page_html(pg, published, modified=None):
     # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
     # The same buttons now also sit where the answer a searcher came for ends (the in-order switch, the side-by-side
     # table, the price), counted as data-pos "after-answer"; and the end buttons sit above Sources, not under it.
-    if any(c and c["sponsored"] for c in (pg.get("cta"), pg.get("cta2"))):
+    # moneypath helper 2026-12-08: the same for a page whose buttons are plain links (switch-to-<x>, <x> cost and
+    # pair pages with no referral link): its next button after the top one sat 10 to 20 phone screens down.
+    if pg.get("cta"):
         m = AFTER_ANSWER.search(body)
         n = body.find("<h2", m.end()) if m else -1
         if n > 0:
@@ -2280,6 +2289,11 @@ def page_html(pg, published, modified=None):
         body = body[:n] + ask_box_html(url) + body[n:] if n >= 0 else body + "\n" + ask_box_html(url)
     wide = kind in ("tracker", "offers")
     rail = "" if (home or wide) else toc_html(body)
+    # moneypath helper 2026-12-08: no page showed a button on its first screen (top button at 672 to 935 px on a
+    # 1366x768 laptop, under the opening paragraph). On wide screens the page's first button, with its note, now heads
+    # the side rail (first screen, and it stays in view with the rail). Counted as data-pos "rail".
+    if rail and pg.get("cta"):
+        rail = rail.replace('<aside class="rail">', '<aside class="rail">' + cta_html(pg["cta"], "rail"), 1)
     if home:        # the provider index: the name set large, the searcher's question under it (same link, same words)
         body = re.sub(r'<li><a href="([^"]+)">(How do I switch to (.+?), and [^<]*)</a></li>',
                       r'<li><a href="\1"><span class="pn">\3</span> <span class="pq">\2</span></a></li>', body)

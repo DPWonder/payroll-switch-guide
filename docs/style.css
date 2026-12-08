@@ -74,6 +74,11 @@ h1{font-size:44px;line-height:1.08;font-weight:400;letter-spacing:-.022em;margin
 .rail li:first-child{border-top:0}
 .rail a{display:block;padding:8px 0;font:13px/1.35 var(--sans);color:var(--soft);text-decoration:none}
 .rail a:hover{color:var(--ink)}
+/* the page's first button at the head of the side rail (moneypath helper, 2026-12-08) */
+.rail .cta{margin:0 0 18px;padding:0 0 16px;border-top:0}
+.rail .cta .btn{display:block;padding:12px 14px 11px;font:700 12px/1.35 var(--sans);color:var(--paper);text-decoration:none}
+.rail .cta .btn:hover{color:#fff}
+.rail .cta .note{font-size:12px;margin-top:10px}
 
 .prose>p:first-child{font-size:22px;line-height:1.48;letter-spacing:-.005em}
 p{margin:0 0 18px}

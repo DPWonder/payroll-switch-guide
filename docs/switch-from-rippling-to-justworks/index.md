@@ -104,6 +104,6 @@ Every statement from Rippling and Justworks above links the provider's own page 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+[Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
 This page is information, not tax, legal or payroll advice.

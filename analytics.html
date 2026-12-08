@@ -8,9 +8,12 @@
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};
   gtag("js",new Date());
-  document.addEventListener("click",function(e){
+  function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
     if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
-  });
+  }
+  document.addEventListener("click",press);
+  /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
+  document.addEventListener("auxclick",function(e){if(e.button===1)press(e);});
 })();
 </script>

@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=64a23f97">
+<link rel="stylesheet" href="/style.css?v=8c13b536">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rippling vs QuickBooks Payroll: how do their own pages compare?", "description": "Rippling: Small-business page: Starting at $8 per user per month, plus a… QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-04T00:00:00-08:00", "dateModified": "2026-12-08T05:07:56-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}, "about": [{"@type": "Organization", "name": "Rippling"}, {"@type": "Organization", "name": "QuickBooks Payroll"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Switching from one provider to another", "item": "https://payrollswitchguide.com/#questions"}, {"@type": "ListItem", "position": 3, "name": "Rippling vs QuickBooks Payroll: how do their own pages compare?", "item": "https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/"}]}</script>
@@ -44,10 +44,13 @@
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};
   gtag("js",new Date());
-  document.addEventListener("click",function(e){
+  function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
     if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
-  });
+  }
+  document.addEventListener("click",press);
+  /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
+  document.addEventListener("auxclick",function(e){if(e.button===1)press(e);});
 })();
 </script>
 </head>
@@ -177,7 +180,7 @@
 
 <p class="fine">Pages change; open the source before you act.</p>
 </article>
-<aside class="rail"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#rippling-and-quickbooks-payroll-side-by-side-from-their-own-pages">Rippling and QuickBooks Payroll side by side, from their own pages</a></li><li><a href="#where-every-reading-for-rippling-and-quickbooks-payroll-is">Where every reading for Rippling and QuickBooks Payroll is</a></li><li><a href="#what-the-irs-says-stays-with-the-employer">What the IRS says stays with the employer</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
+<aside class="rail"><aside class="cta"><a class="btn" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="rail">Request a quote from Rippling (referral link)</a><p class="note">This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling&#x27;s own pages either way.</p></aside><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#rippling-and-quickbooks-payroll-side-by-side-from-their-own-pages">Rippling and QuickBooks Payroll side by side, from their own pages</a></li><li><a href="#where-every-reading-for-rippling-and-quickbooks-payroll-is">Where every reading for Rippling and QuickBooks Payroll is</a></li><li><a href="#what-the-irs-says-stays-with-the-employer">What the IRS says stays with the employer</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
 </div>
 <nav class="more" aria-label="Other pages on Rippling or QuickBooks Payroll"><p class="eyebrow">Other pages on Rippling or QuickBooks Payroll</p><ul><li><a href="/quickbooks-payroll-cost/">How much does QuickBooks Payroll cost per month?</a></li><li><a href="/rippling-payroll-cost/">How much does Rippling cost per month?</a></li><li><a href="/rippling-vs-adp/">Rippling vs ADP: how do their own pages compare?</a></li><li><a href="/rippling-vs-deel/">Rippling vs Deel: how do their own pages compare?</a></li><li><a href="/rippling-vs-gusto/">Rippling vs Gusto: how do their own pages compare?</a></li><li><a href="/rippling-vs-justworks/">Rippling vs Justworks: how do their own pages compare?</a></li><li><a href="/rippling-vs-onpay/">Rippling vs OnPay: how do their own pages compare?</a></li><li><a href="/rippling-vs-paychex/">Rippling vs Paychex: how do their own pages compare?</a></li></ul></nav>
 <nav class="more" aria-label="Before you switch"><p class="eyebrow">Before you switch</p><ul><li><a href="/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/">Can I change my pay schedule when I switch payroll providers?</a></li><li><a href="/can-i-switch-payroll-providers-mid-year/">Can I switch payroll providers mid-year?</a></li><li><a href="/difference-between-a-payroll-provider-a-peo-and-a-cpeo/">What is the difference between a payroll provider, a PEO and a CPEO?</a></li><li><a href="/do-employees-need-a-new-w4-when-you-switch-payroll-providers/">Do employees need a new W-4 when you switch payroll providers?</a></li><li><a href="/#questions">Every question on this site</a></li></ul></nav>

@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=64a23f97">
+<link rel="stylesheet" href="/style.css?v=8c13b536">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How do I cancel Gusto payroll, and is there a fee?", "description": "Cancelling Gusto, from its own pages on December 7, 2026: No notice period or cancellation fee is stated; plans are month-to-month.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-02T00:00:00-08:00", "dateModified": "2026-12-08T05:07:56-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/cancel-gusto-payroll/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}, "about": [{"@type": "Organization", "name": "Gusto"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Questions about switching", "item": "https://payrollswitchguide.com/#questions"}, {"@type": "ListItem", "position": 3, "name": "How do I cancel Gusto payroll, and is there a fee?", "item": "https://payrollswitchguide.com/cancel-gusto-payroll/"}]}</script>
@@ -44,10 +44,13 @@
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};
   gtag("js",new Date());
-  document.addEventListener("click",function(e){
+  function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
     if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
-  });
+  }
+  document.addEventListener("click",press);
+  /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
+  document.addEventListener("auxclick",function(e){if(e.button===1)press(e);});
 })();
 </script>
 </head>
@@ -199,7 +202,7 @@
 
 <p class="fine">Pages change; open the source before you act.</p>
 </article>
-<aside class="rail"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#cancelling-gusto-in-order-as-gustos-article-puts-it">Cancelling Gusto in order, as Gusto's article puts it</a></li><li><a href="#what-leaving-gusto-costs-in-gustos-words">What leaving Gusto costs, in Gusto's words</a></li><li><a href="#how-gusto-says-to-cancel">How Gusto says to cancel</a></li><li><a href="#notice-and-fees-gusto-states">Notice and fees Gusto states</a></li><li><a href="#your-records-and-your-employees-access-after-you-cancel-gusto">Your records and your employees' access after you cancel Gusto</a></li><li><a href="#who-files-the-quarters-returns-and-the-years-w-2s-after-you-leave-gusto">Who files the quarter's returns and the year's W-2s after you leave Gusto</a></li><li><a href="#what-the-irs-says-stays-with-the-employer">What the IRS says stays with the employer</a></li><li><a href="#before-you-cancel">Before you cancel</a></li><li><a href="#who-should-not-switch-now">Who should not switch now</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
+<aside class="rail"><aside class="cta"><a class="btn" href="https://payrollswitchguide.com/switch-from-gusto-to-rippling/" rel="noopener" data-out="rippling-pair" data-pos="rail">Leaving Gusto? Gusto to Rippling, in order, from their own pages</a><p class="note">A page on this site, not a referral link. Its Rippling button is a referral link and says so.</p></aside><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#cancelling-gusto-in-order-as-gustos-article-puts-it">Cancelling Gusto in order, as Gusto's article puts it</a></li><li><a href="#what-leaving-gusto-costs-in-gustos-words">What leaving Gusto costs, in Gusto's words</a></li><li><a href="#how-gusto-says-to-cancel">How Gusto says to cancel</a></li><li><a href="#notice-and-fees-gusto-states">Notice and fees Gusto states</a></li><li><a href="#your-records-and-your-employees-access-after-you-cancel-gusto">Your records and your employees' access after you cancel Gusto</a></li><li><a href="#who-files-the-quarters-returns-and-the-years-w-2s-after-you-leave-gusto">Who files the quarter's returns and the year's W-2s after you leave Gusto</a></li><li><a href="#what-the-irs-says-stays-with-the-employer">What the IRS says stays with the employer</a></li><li><a href="#before-you-cancel">Before you cancel</a></li><li><a href="#who-should-not-switch-now">Who should not switch now</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
 </div>
 <nav class="more" aria-label="Leaving a provider"><p class="eyebrow">Leaving a provider</p><ul><li><a href="/cancel-justworks-payroll/">How do I cancel Justworks Payroll, and is there a fee?</a></li><li><a href="/cancel-onpay-payroll/">How do I cancel OnPay payroll, and is there a fee?</a></li><li><a href="/cancel-patriot-payroll/">How do I cancel Patriot payroll, and is there a fee?</a></li><li><a href="/cancel-paychex-payroll/">What is Paychex&#x27;s cancellation policy, and how do I cancel Paychex payroll?</a></li><li><a href="/cancel-paycor-payroll/">How do I cancel Paycor payroll, and is there a fee?</a></li><li><a href="/cancel-paylocity-payroll/">How do I cancel Paylocity payroll, and is there a fee?</a></li><li><a href="/cancel-quickbooks-payroll/">How do I cancel QuickBooks Payroll, and is there a fee?</a></li><li><a href="/cancel-remote-payroll/">How do I cancel Remote Payroll, and is there a fee?</a></li><li><a href="/cancel-rippling-payroll/">How do I cancel Rippling payroll, and is there a fee?</a></li><li><a href="/cancel-square-payroll/">How do I cancel Square Payroll, and is there a fee?</a></li><li><a href="/cancel-surepayroll-payroll/">How do I cancel SurePayroll, and is there a fee?</a></li><li><a href="/cancel-toast-payroll/">How do I cancel Toast Payroll, and is there a fee?</a></li><li><a href="/#questions">Every question on this site</a></li></ul></nav>
 </main>

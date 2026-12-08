@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=64a23f97">
+<link rel="stylesheet" href="/style.css?v=8c13b536">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How much does TriNet cost per month?", "description": "TriNet pricing on December 7, 2026: No list prices: the pricing page says TriNet does not publish standard list pricing.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-04T00:00:00-08:00", "dateModified": "2026-12-08T05:07:56-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/trinet-payroll-cost/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}, "about": [{"@type": "Organization", "name": "TriNet"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "What one provider charges", "item": "https://payrollswitchguide.com/#costs"}, {"@type": "ListItem", "position": 3, "name": "How much does TriNet cost per month?", "item": "https://payrollswitchguide.com/trinet-payroll-cost/"}]}</script>
@@ -44,10 +44,13 @@
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};
   gtag("js",new Date());
-  document.addEventListener("click",function(e){
+  function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
     if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
-  });
+  }
+  document.addEventListener("click",press);
+  /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
+  document.addEventListener("auxclick",function(e){if(e.button===1)press(e);});
 })();
 </script>
 </head>
@@ -92,6 +95,7 @@
 </tr>
 </tbody>
 </table></div>
+<aside class="cta"><a class="btn" href="https://www.trinet.com/peo/pricing" rel="noopener" data-out="trinet" data-pos="after-answer">Open TriNet&#x27;s own pricing page</a><p class="note">This is not a referral link. This site earns nothing if you use it.</p></aside>
 <h2 id="how-has-trinets-published-price-changed">How has TriNet's published price changed?</h2>
 <p>This site has read TriNet's pages on 5 days, from December 3, 2026 to December 7, 2026, and keeps each day's lines in the <a href="https://payrollswitchguide.com/data/pricing-history.csv" rel="noopener">price history (CSV)</a>. No plan price or offer line it read from TriNet's pages changed between those readings.</p>
 <p>Every provider's changes: <a href="/payroll-prices-today/">What do payroll providers charge per month today?</a></p>
@@ -138,7 +142,7 @@
 
 <p class="fine">Pages change; open the source before you act.</p>
 </article>
-<aside class="rail"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#trinets-plans-and-prices-in-its-own-terms">TriNet's plans and prices, in its own terms</a></li><li><a href="#how-has-trinets-published-price-changed">How has TriNet's published price changed?</a></li><li><a href="#any-limited-time-price-or-offer-trinet-states">Any limited-time price or offer TriNet states</a></li><li><a href="#what-else-trinets-pages-say-about-its-price-add-ons-extra-fees-and-terms">What else TriNet's pages say about its price: add-ons, extra fees and terms</a></li><li><a href="#setup-and-implementation-who-does-it-and-what-trinet-says-it-costs">Setup and implementation: who does it, and what TriNet says it costs</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
+<aside class="rail"><aside class="cta"><a class="btn" href="https://www.trinet.com/peo/pricing" rel="noopener" data-out="trinet" data-pos="rail">Open TriNet&#x27;s own pricing page</a><p class="note">This is not a referral link. This site earns nothing if you use it.</p></aside><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#trinets-plans-and-prices-in-its-own-terms">TriNet's plans and prices, in its own terms</a></li><li><a href="#how-has-trinets-published-price-changed">How has TriNet's published price changed?</a></li><li><a href="#any-limited-time-price-or-offer-trinet-states">Any limited-time price or offer TriNet states</a></li><li><a href="#what-else-trinets-pages-say-about-its-price-add-ons-extra-fees-and-terms">What else TriNet's pages say about its price: add-ons, extra fees and terms</a></li><li><a href="#setup-and-implementation-who-does-it-and-what-trinet-says-it-costs">Setup and implementation: who does it, and what TriNet says it costs</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
 </div>
 <nav class="more" aria-label="What one provider charges"><p class="eyebrow">What one provider charges</p><ul><li><a href="/wave-payroll-cost/">How much does Wave Payroll cost per month?</a></li><li><a href="/adp-payroll-cost/">How much does ADP cost per month?</a></li><li><a href="/buddy-punch-payroll-cost/">How much does Buddy Punch cost per month?</a></li><li><a href="/deel-payroll-cost/">How much does Deel cost per month?</a></li><li><a href="/gusto-payroll-cost/">How much does Gusto cost per month?</a></li><li><a href="/justworks-payroll-cost/">How much does Justworks cost per month?</a></li><li><a href="/onpay-payroll-cost/">How much does OnPay cost per month?</a></li><li><a href="/patriot-payroll-cost/">How much does Patriot Software cost per month?</a></li><li><a href="/paychex-payroll-cost/">How much does Paychex cost per month?</a></li><li><a href="/paycom-payroll-cost/">How much does Paycom cost per month?</a></li><li><a href="/paycor-payroll-cost/">How much does Paycor cost per month?</a></li><li><a href="/paylocity-payroll-cost/">How much does Paylocity cost per month?</a></li><li><a href="/#questions">Every question on this site</a></li></ul></nav>
 </main>

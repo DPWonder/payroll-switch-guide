@@ -10797,7 +10797,7 @@ QuickBooks Payroll's own page, read December 7, 2026, said: Supported. Starting 
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+[Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? Rippling vs QuickBooks Payroll, from their own pages](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -11361,7 +11361,7 @@ Justworks's own page, read December 7, 2026, said: PEO: YTD data lets Justworks 
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+[Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? Rippling vs Justworks, from their own pages](https://payrollswitchguide.com/rippling-vs-justworks/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -11722,7 +11722,7 @@ Patriot Software's own page, read December 7, 2026, said: Switching allowed at a
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open Patriot Software's own page about switching](https://www.patriotsoftware.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+[Open Patriot Software's own pricing page](https://www.patriotsoftware.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -12210,7 +12210,7 @@ Deel's own page, read December 7, 2026, said: Blog: yes, you can switch mid-year
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open Deel's own page about switching](https://www.deel.com/blog/switching-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
+[Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? Rippling vs Deel, from their own pages](https://payrollswitchguide.com/rippling-vs-deel/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -14396,7 +14396,7 @@ Every statement from ADP and Justworks above links the provider's own page it wa
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+[Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -14509,7 +14509,7 @@ Every statement from ADP and QuickBooks Payroll above links the provider's own p
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+[Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? ADP to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -14752,7 +14752,7 @@ Every statement from Gusto and Justworks above links the provider's own page it 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Open Justworks's own page about switching](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+[Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? Gusto to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -14867,7 +14867,7 @@ Every statement from Gusto and QuickBooks Payroll above links the provider's own
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+[Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? Gusto to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
@@ -15217,7 +15217,7 @@ Every statement from Paychex and QuickBooks Payroll above links the provider's o
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Open QuickBooks Payroll's own page about switching](https://quickbooks.intuit.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+[Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? Paychex to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 

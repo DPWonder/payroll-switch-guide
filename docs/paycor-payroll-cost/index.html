@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=64a23f97">
+<link rel="stylesheet" href="/style.css?v=8c13b536">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How much does Paycor cost per month?", "description": "Paycor pricing, read December 7, 2026: no price displayed on its plan cards. In the page's code: Basic: $99 a month plus $5 per employee per month.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-04T00:00:00-08:00", "dateModified": "2026-12-08T05:07:56-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/paycor-payroll-cost/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}, "about": [{"@type": "Organization", "name": "Paycor"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "What one provider charges", "item": "https://payrollswitchguide.com/#costs"}, {"@type": "ListItem", "position": 3, "name": "How much does Paycor cost per month?", "item": "https://payrollswitchguide.com/paycor-payroll-cost/"}]}</script>
@@ -44,10 +44,13 @@
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};
   gtag("js",new Date());
-  document.addEventListener("click",function(e){
+  function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
     if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
-  });
+  }
+  document.addEventListener("click",press);
+  /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
+  document.addEventListener("auxclick",function(e){if(e.button===1)press(e);});
 })();
 </script>
 </head>
@@ -111,6 +114,7 @@
 <p><strong>Figures in the page's code that the page did not display.</strong> Paycor's page, as sent to any reader, held these dollar figures in parts that were not displayed beside the plans above. They are copied as written there; the price a business pays is the one in its own quote from Paycor.</p>
 <p>Basic: $99 a month plus $5 per employee per month. Essential: $149 a month plus $7 per employee per month. COR: $199 a month plus $8 per employee per month. These figures are in the page's plan comparison table, which carries '50% OFF!' labels and which the page's own stylesheet keeps from display; a browser read the same morning showed the four plan cards with no dollar figure. Source: <a href="https://www.paycor.com/plans-pricing/small-business/" rel="noopener">paycor.com/plans-pricing/small-business</a>, read December 7, 2026.</p>
 <p>Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus $6 per employee per month. Complete: $199 monthly plus $7 per employee per month. These figures are on plan cards in the page's HTML under 'Success! 1 Month Free Payroll No Setup Fees', a part held for after the page's request form; the same cards list setup fees of $59, $99 and $199, each beside 'Fee Waived'. The two parts of the page's code do not give the same per-employee figure for Essential or the same name and figure for the $199 plan. Source: <a href="https://www.paycor.com/plans-pricing/small-business/" rel="noopener">paycor.com/plans-pricing/small-business</a>, read December 7, 2026.</p>
+<aside class="cta"><a class="btn" href="https://www.paycor.com/plans-pricing/" rel="noopener" data-out="paycor" data-pos="after-answer">Open Paycor&#x27;s own pricing page</a><p class="note">This is not a referral link. This site earns nothing if you use it.</p></aside>
 <h2 id="how-has-paycors-published-price-changed">How has Paycor's published price changed?</h2>
 <p>This site has read Paycor's pages on 5 days, from December 3, 2026 to December 7, 2026, and keeps each day's lines in the <a href="https://payrollswitchguide.com/data/pricing-history.csv" rel="noopener">price history (CSV)</a>. No plan price or offer line it read from Paycor's pages changed between those readings.</p>
 <p>Every provider's changes: <a href="/payroll-prices-today/">What do payroll providers charge per month today?</a></p>
@@ -162,7 +166,7 @@
 
 <p class="fine">Pages change; open the source before you act.</p>
 </article>
-<aside class="rail"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#paycors-plans-and-prices-in-its-own-terms-basic-essential-cor-and-complete-aso">Paycor's plans and prices, in its own terms: Basic, Essential, Cor and Complete +ASO</a></li><li><a href="#how-has-paycors-published-price-changed">How has Paycor's published price changed?</a></li><li><a href="#any-limited-time-price-or-offer-paycor-states">Any limited-time price or offer Paycor states</a></li><li><a href="#what-else-paycors-pages-say-about-its-price-add-ons-extra-fees-and-terms">What else Paycor's pages say about its price: add-ons, extra fees and terms</a></li><li><a href="#setup-and-implementation-who-does-it-and-what-paycor-says-it-costs">Setup and implementation: who does it, and what Paycor says it costs</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
+<aside class="rail"><aside class="cta"><a class="btn" href="https://www.paycor.com/plans-pricing/" rel="noopener" data-out="paycor" data-pos="rail">Open Paycor&#x27;s own pricing page</a><p class="note">This is not a referral link. This site earns nothing if you use it.</p></aside><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#paycors-plans-and-prices-in-its-own-terms-basic-essential-cor-and-complete-aso">Paycor's plans and prices, in its own terms: Basic, Essential, Cor and Complete +ASO</a></li><li><a href="#how-has-paycors-published-price-changed">How has Paycor's published price changed?</a></li><li><a href="#any-limited-time-price-or-offer-paycor-states">Any limited-time price or offer Paycor states</a></li><li><a href="#what-else-paycors-pages-say-about-its-price-add-ons-extra-fees-and-terms">What else Paycor's pages say about its price: add-ons, extra fees and terms</a></li><li><a href="#setup-and-implementation-who-does-it-and-what-paycor-says-it-costs">Setup and implementation: who does it, and what Paycor says it costs</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
 </div>
 <nav class="more" aria-label="What one provider charges"><p class="eyebrow">What one provider charges</p><ul><li><a href="/paylocity-payroll-cost/">How much does Paylocity cost per month?</a></li><li><a href="/quickbooks-payroll-cost/">How much does QuickBooks Payroll cost per month?</a></li><li><a href="/remote-payroll-cost/">How much does Remote cost per month?</a></li><li><a href="/rippling-payroll-cost/">How much does Rippling cost per month?</a></li><li><a href="/square-payroll-cost/">How much does Square Payroll cost per month?</a></li><li><a href="/surepayroll-payroll-cost/">How much does SurePayroll cost per month?</a></li><li><a href="/toast-payroll-cost/">How much does Toast Payroll cost per month?</a></li><li><a href="/trinet-payroll-cost/">How much does TriNet cost per month?</a></li><li><a href="/wave-payroll-cost/">How much does Wave Payroll cost per month?</a></li><li><a href="/adp-payroll-cost/">How much does ADP cost per month?</a></li><li><a href="/buddy-punch-payroll-cost/">How much does Buddy Punch cost per month?</a></li><li><a href="/deel-payroll-cost/">How much does Deel cost per month?</a></li><li><a href="/#questions">Every question on this site</a></li></ul></nav>
 </main>

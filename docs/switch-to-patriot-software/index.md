@@ -167,7 +167,7 @@ Patriot Software's own page, read December 7, 2026, said: Switching allowed at a
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open Patriot Software's own page about switching](https://www.patriotsoftware.com/payroll/). This is not a referral link. This site earns nothing if you use it.
+[Open Patriot Software's own pricing page](https://www.patriotsoftware.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
 [Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
