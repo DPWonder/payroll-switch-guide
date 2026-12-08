@@ -1230,6 +1230,28 @@ def offer_table():
     return out
 
 
+def offer_ends():
+    """{{list:offer_ends}} (cite-gap6 12-08: the pages cited for "payroll switch promotions this month" name each offer
+    and its end date up top). Each offer still running whose own row states an end date, by that date, in the
+    provider's words, linked and dated; ended() drops it the day after, so nothing typed goes stale."""
+    out = []
+    for p in PROVIDERS:
+        for f in ("current_offer", "limited_time_price"):
+            for r in rows(p["slug"], f, True):
+                e = offer_end(r["value"], r.get("date_read"))
+                if e:
+                    out.append((e, p["name"], r))
+    if not out:
+        return "No offer read today states an end date."
+    seen, lines = set(), []
+    for e, name, r in sorted(out, key=lambda x: (x[0], x[1].lower())):
+        if (name, e) in seen:
+            continue
+        seen.add((name, e))
+        lines.append(f"- **{name}**, ends {long(e.isoformat())}: {md_cell(said(r))} Source: {src(r)}, read {long(r['date_read'])}.")
+    return "Offers whose own page states an end date, by that date (not a ranking):\n\n" + "\n".join(lines)
+
+
 def history_changes(limit=40):
     """Changes between the two newest readings in research/pricing-history.csv, as Markdown ({{changes:N}}: the newest N)."""
     path = ROOT / "research" / "pricing-history.csv"
@@ -1312,6 +1334,8 @@ def expand(body, pages_by_type):
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in BASICS)
         if kind == "list" and arg == "costs":                     # J: the <provider>-payroll-cost pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in COSTS)
+        if kind == "list" and arg == "offer_ends":                # cite-gap6 12-08: running offers by stated end date
+            return offer_ends()
         if kind == "list" and arg == "starts":                    # K: each priced provider's first dollar line, A to Z
             return starts_list()
         if kind == "cost":

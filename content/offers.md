@@ -11,6 +11,10 @@ On {{n:day}}, {{n:offers}} of the {{n:n}} payroll providers this site reads stat
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
+## Which payroll switch offers end soonest?
+
+{{list:offer_ends}}
+
 ## Offers the providers state
 
 {{table:offers}}
