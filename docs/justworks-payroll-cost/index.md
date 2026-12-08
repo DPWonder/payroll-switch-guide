@@ -34,7 +34,7 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** Not an offer, but related: sign-up for the PEO starts with a 'trial account' (terms not given), and new PEO customers may be able to prepay the first year of admin fees; no discount for prepaying is stated. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026.
 
-Not stated (no offer shown, so no terms or end date). Time tracking is described as half off for Payroll users at $8/month per employee, with no end date given. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026.
+Not stated (no offer shown, so no terms or end date). Time tracking is described as half off for Payroll users at $8/month per employee, with no end date given. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 7, 2026.
 
 The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -42,7 +42,7 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 These lines are outside the plan prices above. Each is what a page of Justworks's said on the day shown.
 
-No volume tiers shown. FAQ says PEO pricing 'starts at' $79 (Basic) and $124 (Plus). Part-time employees (29 or fewer expected hours a week) cost $79 each on both PEO Basic and Plus and are not benefits-eligible; $8 each on Payroll. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 5, 2026.
+No volume tiers shown. FAQ says PEO pricing 'starts at' $79 (Basic) and $124 (Plus). Part-time employees (29 or fewer expected hours a week) cost $79 each on both PEO Basic and Plus and are not benefits-eligible; $8 each on Payroll. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
 
 Add-ons: time tracking $8/month per employee; US-based contractors $8/month per paid contractor (only in months paid); international contractors $39/month per paid contractor plus exchange rate fees; dedicated HR consulting $30/month per employee (PEO only). Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
 
@@ -116,7 +116,7 @@ What Justworks's own pages showed on the day they were read. An offer can end or
 
 **Terms of the offer.** Not an offer, but related: sign-up for the PEO starts with a 'trial account' (terms not given), and new PEO customers may be able to prepay the first year of admin fees; no discount for prepaying is stated. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026.
 
-Not stated (no offer shown, so no terms or end date). Time tracking is described as half off for Payroll users at $8/month per employee, with no end date given. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 2, 2026.
+Not stated (no offer shown, so no terms or end date). Time tracking is described as half off for Payroll users at $8/month per employee, with no end date given. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 7, 2026.
 
 ## Sources
 
@@ -128,7 +128,7 @@ Every line from Justworks above links the page of Justworks's it was read from. 
 - [Justworks: help.justworks.com/hc/en-us/articles/26781936949915-Justw...](https://help.justworks.com/hc/en-us/articles/26781936949915-Justworks-Payroll-Time-Tracking-Billing-Admin) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/43711761718555-Advis...](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide) (read December 7, 2026)
-- [Justworks: justworks.com/platform/payroll](https://www.justworks.com/platform/payroll) (read December 2, 2026)
+- [Justworks: justworks.com/platform/payroll](https://www.justworks.com/platform/payroll) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist) (read December 7, 2026)

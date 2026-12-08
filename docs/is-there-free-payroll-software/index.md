@@ -25,7 +25,7 @@ Buddy Punch's plans, its payroll price and its fees for leaving are on [How much
 
 ### OnPay
 
-First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026.
+First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 7, 2026.
 
 The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026.
 
@@ -55,7 +55,7 @@ End date: banner says "Ends 12/07" (no year shown). Fine print gives no date and
 
 Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
-The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
 ## Payroll providers that stated free months for new customers
 
@@ -89,7 +89,7 @@ Benefit must be written into the order form, quote or agreement. Client must sta
 
 'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
 
-Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 
 Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
 

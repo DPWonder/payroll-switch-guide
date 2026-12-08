@@ -30,7 +30,7 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Offer for new or switching customers.** Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
-**Terms of the offer.** The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+**Terms of the offer.** The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
 The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -72,7 +72,7 @@ What Wave Payroll's own pages showed on the day they were read. An offer can end
 
 **Offer for new or switching customers.** Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
-**Terms of the offer.** The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+**Terms of the offer.** The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
 ## Sources
 
@@ -81,7 +81,7 @@ Every line from Wave Payroll above links the page of Wave Payroll's it was read 
 - [Wave Payroll: waveapps.com/payroll](https://www.waveapps.com/payroll) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 7, 2026)
-- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 5, 2026)
+- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 7, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 

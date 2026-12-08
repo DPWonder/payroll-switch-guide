@@ -658,7 +658,7 @@ The reports to save while the account still opens are listed on [What reports do
 
 ## Who files the quarter's returns and the year's W-2s after you leave Toast Payroll
 
-Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 7, 2026.
 
 What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -713,7 +713,7 @@ Not stated: no readable Toast page says how long a closed account's payroll reco
 
 What Toast Payroll's own pages said about who files after a customer leaves:
 
-Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 5, 2026.
+Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 7, 2026.
 
 ### How much notice does Toast Payroll ask for?
 
@@ -759,7 +759,7 @@ What TriNet's pages say about switching to it, with its prices, is on [How do I 
 
 HR Platform and HR Plus (not the PEO): the Master Subscription Agreement says to tell TriNet of non-renewal at least 30 days before the monthly or annual renewal date, through TriNet's notices page. Otherwise it says services are not cancelable. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 
-Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 5, 2026.
+Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 7, 2026.
 
 ## Notice and fees TriNet states
 
@@ -902,7 +902,7 @@ The notice and any fee that apply to a business are the ones in its own Wave Pay
 
 At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
 
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
 The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -960,7 +960,7 @@ What Wave Payroll's own pages said about records and forms after a customer canc
 
 At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
 
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
 What Wave Payroll's own pages said about who files after a customer leaves:
 

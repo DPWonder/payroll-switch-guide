@@ -17,11 +17,11 @@ Gusto's general guide gives 8 steps: choose switch date and owner; gather payrol
 
 ## What Gusto says it needs from your old provider
 
-For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026.
+For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 7, 2026.
 
 Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
-Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
+Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -37,9 +37,9 @@ The same reading for every provider this site reads, on one page: [How long does
 
 ## Whether Gusto brings over your payroll history
 
-Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 2, 2026.
+Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 7, 2026.
 
-Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 2, 2026.
+Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
@@ -65,15 +65,15 @@ The same reading for every provider this site reads, on one page: [When do I hav
 
 Allowed at any time. Prior provider files completed quarters; Gusto files from the quarter containing the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Example given: join May 7, old provider files Q1, Gusto files Q2. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 6, 2026.
 
-If you switch mid-quarter, the old provider should refund state/local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter; Gusto then collects and pays them. For prior quarters Gusto did not handle it can only debit FUTA, and it cannot amend filings it did not make. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
+If you switch mid-quarter, the old provider should refund state/local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter; Gusto then collects and pays them. For prior quarters Gusto did not handle it can only debit FUTA, and it cannot amend filings it did not make. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Gusto
 
-After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
+After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 7, 2026.
 
-Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 2, 2026.
+Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -99,7 +99,7 @@ Free migration support for switching by December 11, 2026. Under 10 employees: F
 
 No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 
-New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 2, 2026.
+New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 7, 2026.
 
 Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
@@ -111,7 +111,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## Cancelling Gusto
 
-No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026.
+No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
 Everything Gusto's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
 
@@ -153,17 +153,17 @@ Gusto's own page, read December 7, 2026, said: Allowed at any time. Prior provid
 
 - [Gusto: gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers) (read December 7, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers) (read December 6, 2026)
-- [Gusto: support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins) (read December 2, 2026)
+- [Gusto: support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins) (read December 7, 2026)
 - [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing) (read December 7, 2026)
-- [Gusto: support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants) (read December 2, 2026)
+- [Gusto: support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants) (read December 7, 2026)
 - [Gusto: gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration) (read December 7, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp) (read December 7, 2026)
 - [Gusto: support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto) (read December 6, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/check...](https://gusto.com/resources/guides/switch-payroll-providers/checklist) (read December 6, 2026)
-- [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 2, 2026)
+- [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 7, 2026)
 - [Gusto: gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms) (read December 7, 2026)
 - [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) (read December 6, 2026)
-- [Gusto: support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins) (read December 2, 2026)
+- [Gusto: support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

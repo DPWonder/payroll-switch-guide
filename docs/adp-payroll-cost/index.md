@@ -73,7 +73,7 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 These lines are outside the plan prices above. Each is what a page of ADP's said on the day shown.
 
-FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026.
+FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 
 Contractor payment bundle: a monthly base price plus a per-contractor fee; fees also apply for year-end tax filings. No amounts shown. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 
@@ -81,7 +81,7 @@ Contractor payment bundle: a monthly base price plus a per-contractor fee; fees 
 
 ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
 
-Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -101,13 +101,13 @@ HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (Caree
 
 ### Does ADP have hidden fees or a setup fee?
 
-Outside the plan price, ADP's own pages said this, each line as read: setup: No setup, implementation or migration fee is stated ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026); year-end forms: W-2 and 1099 forms carry an additional fee ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026); leaving: At least 30 days prior written notice ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026); contract: FAQ: no long-term contract and you can cancel at any time ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026). A fee that is not on ADP's public pages would be in a business's own quote or agreement with ADP, which this site has not read.
+Outside the plan price, ADP's own pages said this, each line as read: setup: No setup, implementation or migration fee is stated ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026); year-end forms: W-2 and 1099 forms carry an additional fee ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026); leaving: At least 30 days prior written notice ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026); contract: FAQ: no long-term contract and you can cancel at any time ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026). A fee that is not on ADP's public pages would be in a business's own quote or agreement with ADP, which this site has not read.
 
 What ADP's own pages said about who does the setup and what it costs:
 
 ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
 
-Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
 ### Is there a free trial or discount on ADP right now?
 
@@ -132,7 +132,7 @@ Every line from ADP above links the page of ADP's it was read from. The pages re
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) (read December 7, 2026)
 - [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 7, 2026)
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) (read December 7, 2026)
-- [ADP: adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) (read December 2, 2026)
+- [ADP: adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) (read December 7, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 

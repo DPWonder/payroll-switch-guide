@@ -81,7 +81,7 @@ Help centre: a US Payroll client can ask Deel Support for a year-to-date (YTD) r
 
 ## What Deel charges, as its pricing page showed on December 7, 2026
 
-Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -99,7 +99,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## Cancelling Deel
 
-Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
+Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026.
 
 Everything Deel's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
 
@@ -146,7 +146,7 @@ Deel's own page, read December 7, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 7, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 7, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 7, 2026)
-- [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 4, 2026)
+- [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 7, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)

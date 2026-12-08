@@ -26,14 +26,14 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/index.md): Who sets how often employees are paid (states, in the DOL payday table), what a new pay frequency changes for federal withholding, and what providers say.
 - [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/index.md): What each payroll provider's own pages say about switching mid-year or mid-quarter, and what the IRS says about one Form 941 per quarter.
 - [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/index.md): Cancelling ADP, from its own pages on December 7, 2026: At least 30 days prior written notice.
-- [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/index.md): Cancelling Deel, from its own pages on December 7, 2026: Closing the whole organization account: an organization admin goes to Organization Settings >…
-- [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/index.md): Cancelling Gusto, from its own pages on December 2, 2026: No notice period or cancellation fee is stated; plans are month-to-month.
+- [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/index.md): Cancelling Deel, from its own pages on December 7, 2026: Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in…
+- [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/index.md): Cancelling Gusto, from its own pages on December 7, 2026: No notice period or cancellation fee is stated; plans are month-to-month.
 - [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/index.md): Justworks Payroll's help centre, read December 7, 2026: email support@payroll.justworks.com to close; a one-time $200 fee if it completes your tax returns.
 - [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/index.md): Cancelling OnPay, from its own pages on December 7, 2026: Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation…
 - [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/index.md): Patriot's help centre, read December 7, 2026: cancel any time in the account; billed in arrears, a mid-month cancel pays only for the days it was active.
-- [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/index.md): Cancelling Paychex, from its own pages on December 5, 2026: Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements…
-- [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/index.md): Cancelling Paycor, from its own pages on December 5, 2026: General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement…
-- [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/index.md): Cancelling Paylocity, from its own pages on December 4, 2026: Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active…
+- [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/index.md): Cancelling Paychex, from its own pages on December 7, 2026: Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements…
+- [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/index.md): Cancelling Paycor, from its own pages on December 7, 2026: General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement…
+- [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/index.md): Cancelling Paylocity, from its own pages on December 7, 2026: Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active…
 - [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/index.md): Cancelling QuickBooks Payroll, from its own pages on December 7, 2026: Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare…
 - [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/index.md): Cancelling Remote, from its own pages on December 7, 2026: Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services.
 - [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/index.md): Rippling's terms, read December 7, 2026: written notice at least 30 days before the term ends, or it renews. Deactivating the account does not end it.
@@ -91,7 +91,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 - [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/index.md): ADP pricing: its plans page showed no price on December 7, 2026. Read December 7, 2026: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per…
 - [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/index.md): Buddy Punch pricing on December 7, 2026: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month.
-- [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/index.md): Deel pricing on December 3, 2026: Deel Payroll: US: $29 per employee per month (self-service).
+- [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/index.md): Deel pricing on December 7, 2026: Deel Payroll: US: $29 per employee per month (self-service).
 - [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/index.md): Gusto pricing on December 7, 2026: Simple: $49/month base + $7/month per person (basic payroll in one state)
 - [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/index.md): Justworks pricing on December 7, 2026: Payroll: $50/month base fee + $8/month per employee.
 - [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/index.md): OnPay pricing on December 7, 2026: Payroll Essentials (the one base plan): $49/month base + $6/month per worker.
@@ -102,7 +102,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/index.md): Paylocity pricing on December 7, 2026: Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price.
 - [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/index.md): QuickBooks Payroll pricing on December 7, 2026: Workforce Payroll: $50/month base + $7/month per employee.
 - [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/index.md): Remote pricing on December 7, 2026: Global Payroll: starting at $19 per employee per month, no base fee (platform included).
-- [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/index.md): Rippling pricing on December 7, 2026: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page).
+- [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/index.md): Rippling pricing on December 7, 2026: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee.
 - [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/index.md): Square Payroll pricing on December 7, 2026: Full-service payroll: $35/month base + $6/month per person paid.
 - [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/index.md): SurePayroll pricing on December 7, 2026: Full Service: $29/month base + $7/month per employee.
 - [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/index.md): Toast Payroll pricing on December 7, 2026: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'.
@@ -133,14 +133,14 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 ## Switching from one provider to another
 
-- [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… ADP: Essential Payroll: no price shown, get a quote.
-- [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… Deel: Deel Payroll: US: $29 per employee per month (self-service).
-- [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… Gusto: Simple: $49/month base + $7/month per person (basic payroll in…
-- [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… Justworks: Payroll: $50/month base fee + $8/month per employee.
-- [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… OnPay: Payroll Essentials (the one base plan): $49/month base +…
-- [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… Paychex: The page-wide line is 'Plans starting at $65/mo + $8 per…
-- [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… Paylocity: Express (Payroll + Employee Experience): price not shown, Get…
-- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/index.md): Rippling: Plans start at $8 per employee per month, with a monthly base… QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee.
+- [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… ADP: Essential Payroll: no price shown, get a quote.
+- [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Deel: Deel Payroll: US: $29 per employee per month (self-service).
+- [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Gusto: Simple: $49/month base + $7/month per person (basic payroll in…
+- [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Justworks: Payroll: $50/month base fee + $8/month per employee.
+- [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… OnPay: Payroll Essentials (the one base plan): $49/month base +…
+- [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Paychex: The page-wide line is 'Plans starting at $65/mo + $8 per…
+- [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Paylocity: Express (Payroll + Employee Experience): price not shown, Get…
+- [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee.
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Leaving ADP: At least 30 days prior written notice. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/index.md): Leaving ADP: At least 30 days prior written notice. Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/index.md): Leaving ADP: At least 30 days prior written notice. Joining QuickBooks Payroll: If the bank account cannot be linked instantly, a test debit…
@@ -164,19 +164,19 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 ## Full text in parts
 
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 27 KB.
-- [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 71 KB.
-- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 11 pages, 181 KB.
+- [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 72 KB.
+- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 11 pages, 183 KB.
 - [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 173 KB.
 - [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 196 KB.
-- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 10 pages, 174 KB.
+- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 10 pages, 175 KB.
 - [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 4 pages, 125 KB.
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 178 KB.
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 12 pages, 186 KB.
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 7 pages, 95 KB.
 - [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 191 KB.
-- [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 189 KB.
+- [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 190 KB.
 - [Switching to one provider (part 3 of 3)](https://payrollswitchguide.com/llms/providers-3.txt): the Markdown copy of 1 page, 23 KB.
-- [Switching from one provider to another (part 1 of 2)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 188 KB.
+- [Switching from one provider to another (part 1 of 2)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 189 KB.
 - [Switching from one provider to another (part 2 of 2)](https://payrollswitchguide.com/llms/pairs-2.txt): the Markdown copy of 10 pages, 172 KB.
 
 ## Optional

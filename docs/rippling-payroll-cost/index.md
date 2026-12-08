@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/rippling-payroll-cost/
 Checked: 2026-12-07
 
-On December 7, 2026, Rippling's own [pricing page](https://www.rippling.com/pricing) showed these prices: Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. (That line is from [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.)
+On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) showed these prices: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. (That line is from [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.)
 
 ## How much does Rippling cost per month, line by line on its own pages?
 
@@ -29,8 +29,8 @@ What Rippling's pages say about switching to it is on [How do I switch to Rippli
 
 | Plan and price, as Rippling's page showed it | Read | Source |
 |---|---|---|
-| No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. | December 7, 2026 | [rippling.com/pricing](https://www.rippling.com/pricing) |
 | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. | December 7, 2026 | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses) |
+| No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. | December 7, 2026 | [rippling.com/pricing](https://www.rippling.com/pricing) |
 
 ## How has Rippling's published price changed?
 
@@ -80,9 +80,9 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 These are the lines on Rippling's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
 
-No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
-
 Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
 
 ### Does Rippling have hidden fees or a setup fee?
 

@@ -17,7 +17,7 @@ What TriNet's pages say about switching to it, with its prices, is on [How do I 
 
 HR Platform and HR Plus (not the PEO): the Master Subscription Agreement says to tell TriNet of non-renewal at least 30 days before the monthly or annual renewal date, through TriNet's notices page. Otherwise it says services are not cancelable. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 
-Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 5, 2026.
+Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 7, 2026.
 
 ## Notice and fees TriNet states
 

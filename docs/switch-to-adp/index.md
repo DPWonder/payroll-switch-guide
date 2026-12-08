@@ -17,7 +17,7 @@ Everything below is what ADP's own public pages said on the date shown, each wit
 
 ## What ADP says it needs from your old provider
 
-Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
 Not stated: page only says ADP will tell you what forms and documents to provide. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
 
@@ -27,15 +27,15 @@ The same reading for every provider this site reads, on one page: [What reports 
 
 Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
 
-Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
-Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 2, 2026.
+Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether ADP brings over your payroll history
 
-Existing payroll and employee data can be carried over through a payroll data migration process. The customer provides prior payroll data (year-to-date wages, taxes, deductions, recent history); ADP support can help add it. Most complete the switch online on their own. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Existing payroll and employee data can be carried over through a payroll data migration process. The customer provides prior payroll data (year-to-date wages, taxes, deductions, recent history); ADP support can help add it. Most complete the switch online on their own. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
 Says ADP helps with all the data transfers and system setup, whether you switch mid-year or at year-end. Year-to-date figures and payroll history are not mentioned by name. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
 
@@ -45,7 +45,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
 
-Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -61,7 +61,7 @@ The same reading for every provider this site reads, on one page: [When do I hav
 
 ADP says it can support a move at any time of year, though some people prefer to wait for a new quarter or a new year; a provider should give a clear list of forms and information needed. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 7, 2026.
 
-You can switch at any point in the year. Mid-year or mid-quarter needs year-to-date wages, taxes and deductions, and recent payroll history, and may take a few weeks. Extra steps if payroll is already processed, tax filings already submitted, or records need reconciling. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+You can switch at any point in the year. Mid-year or mid-quarter needs year-to-date wages, taxes and deductions, and recent payroll history, and may take a few weeks. Extra steps if payroll is already processed, tax filings already submitted, or records need reconciling. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
@@ -69,7 +69,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 RUN product page: generates and e-files W-2 and 1099 year-end forms, and can file federal, state and local payroll taxes with authorisation. Pricing page: ADP creates and delivers W-2 and 1099 forms for an additional fee. Nothing about a switching year. Source: [adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp), read December 7, 2026.
 
-Not stated: neither switching page says who files W-2s or quarterly forms (old provider or ADP) for the part of the year before the switch. The article only says the extra payroll details keep payroll and tax filings accurate after the transition. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 2, 2026.
+Not stated: neither switching page says who files W-2s or quarterly forms (old provider or ADP) for the part of the year before the switch. The article only says the extra payroll details keep payroll and tax filings accurate after the transition. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -139,7 +139,7 @@ ADP's own page, read December 7, 2026, said: ADP says it can support a move at a
 
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) (read December 7, 2026)
 - [ADP: adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) (read December 6, 2026)
-- [ADP: adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp) (read December 2, 2026)
+- [ADP: adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp) (read December 7, 2026)
 - [ADP: info.adp.com/lp=11737](https://info.adp.com/lp=11737) (read December 7, 2026)
 - [ADP: adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp) (read December 7, 2026)
 - [ADP: adpreferralrewards.com/clientterms](https://www.adpreferralrewards.com/clientterms/) (read December 7, 2026)

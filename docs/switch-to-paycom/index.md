@@ -75,6 +75,10 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## If you later leave Paycom: what its own pages say
 
+**Notice and fees.** Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 7, 2026.
+
+Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 7, 2026.
+
 **Your records afterwards.** Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), read December 7, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them; the privacy page showed no policy text. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 7, 2026.
@@ -112,7 +116,7 @@ Paycom's own page, read December 7, 2026, said: Midyear switches called routine;
 - [Paycom: paycom.com/pricing](https://www.paycom.com/pricing/) (read December 7, 2026)
 - [Paycom: paycom.com/software/payroll](https://www.paycom.com/software/payroll/) (read December 7, 2026)
 - [Paycom: paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/) (read December 7, 2026)
-- [Paycom: investors.paycom.com](https://investors.paycom.com/) (read December 5, 2026)
+- [Paycom: s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf) (read December 7, 2026)
 - [Paycom: paycom.com/about/login-help](https://www.paycom.com/about/login-help/) (read December 7, 2026)
 - [Paycom: paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)

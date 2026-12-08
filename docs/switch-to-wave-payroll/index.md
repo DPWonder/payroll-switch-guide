@@ -59,7 +59,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 Wave pays and files federal withholding and FUTA and files Forms 940, 941 (quarterly filers), 943, 944 (annual filers) and W-2/W-3 with the SSA, plus listed state forms in all 50 states. It does not support household employers (Schedule H). Source: [support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
 
-Payroll page (US details): Wave transfers tax payments and files with the state tax agency and the IRS 'excluding 1099 filings', and generates W-2, W-3 and 1099-NEC. Its December checklist says Wave submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+Payroll page (US details): Wave transfers tax payments and files with the state tax agency and the IRS 'excluding 1099 filings', and generates W-2, W-3 and 1099-NEC. Its December checklist says Wave submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -81,7 +81,7 @@ Every plan and price line Wave Payroll's pages showed, with its offers and the f
 
 Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
-The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -126,7 +126,7 @@ Wave Payroll's own page, read December 7, 2026, said: Mid-year: enter the year's
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360054849152-Payro...](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36227758687124-Fre...](https://support.waveapps.com/hc/en-us/articles/36227758687124-Frequently-asked-questions-about-our-Check-payroll-partnership) (read December 7, 2026)
-- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 5, 2026)
+- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription) (read December 7, 2026)

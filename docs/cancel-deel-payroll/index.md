@@ -21,7 +21,7 @@ Not stated: no help-centre article was found on ending Deel Payroll - US alone w
 
 ## Notice and fees Deel states
 
-This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026.
 
 The notice and any fee that apply to a business are the ones in its own Deel agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
@@ -78,7 +78,7 @@ Each line repeats something in the readings above. None of it is advice.
 
 What Deel's own pages said about notice and fees:
 
-This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026.
 
 ### Can I still get W-2s after cancelling Deel?
 
@@ -98,7 +98,7 @@ Not stated: no Deel help-centre article found says who files the quarter's retur
 
 Deel's pages put notice and fees together, so the readings are the same ones:
 
-This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026.
 
 The notice that binds a business is the one in its own Deel agreement, which this site has not read.
 

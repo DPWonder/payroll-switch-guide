@@ -35,7 +35,7 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Limited-time price.** Not stated. None marked as limited-time. Bundle prices are labelled discounted monthly prices with the regular price struck through, but no end date or time limit is shown. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
 
-**Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026.
+**Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 7, 2026.
 
 **Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026.
 
@@ -101,7 +101,7 @@ What OnPay's own pages showed on the day they were read. An offer can end or cha
 
 **Limited-time price.** Not stated. None marked as limited-time. Bundle prices are labelled discounted monthly prices with the regular price struck through, but no end date or time limit is shown. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
 
-**Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026.
+**Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 7, 2026.
 
 **Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026.
 
@@ -114,7 +114,7 @@ Every line from OnPay above links the page of OnPay's it was read from. The page
 - [OnPay: onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) (read December 7, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 7, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 7, 2026)
-- [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 5, 2026)
+- [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 7, 2026)
 - [OnPay: onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/) (read December 7, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)

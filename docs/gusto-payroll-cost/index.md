@@ -48,7 +48,7 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 
-New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 2, 2026.
+New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 7, 2026.
 
 **Terms of the offer.** Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
@@ -64,7 +64,7 @@ These lines are outside the plan prices above. Each is what a page of Gusto's sa
 
 Month-to-month, no contract, cancel anytime. Unlimited payroll runs. Charged only for active employees; US contractors billed per person only in months they are paid. Downgrades take effect on the first of the next month. Priority Support add-on $30/mo + $3/mo per person. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
-Gusto's ADP switching guide (published Jul 21, 2026) lists different figures from its pricing page: Simple $49 + $6, Plus $80 + $12, Premium $180 + $22 per person. The switching page says prices start at $56/month, which matches the pricing page ($49 + $7). Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 2, 2026.
+Gusto's ADP switching guide (published Jul 21, 2026) lists different figures from its pricing page: Simple $49 + $6, Plus $80 + $12, Premium $180 + $22 per person. The switching page says prices start at $56/month, which matches the pricing page ($49 + $7). Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 
 Add-ons with stated prices include: next-day pay on Simple $15/mo + 3/mo per person; same-day pay $90 per payroll; instant pay $100 per payroll; Time & Attendance Plus $6/mo per person on Simple; health broker integration $6/mo per eligible employee; state tax registration varies by state. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
@@ -102,7 +102,7 @@ These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, 
 
 ### Does Gusto have hidden fees or a setup fee?
 
-Outside the plan price, Gusto's own pages said this, each line as read: setup: pricing page says 'Free account setup' and the switching page says no extra fees for setup ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026); add-ons: Priority Support add-on $30/mo + $3/mo per person ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026); year-end forms: If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099 ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026); leaving: No notice period or cancellation fee is stated ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026); contract: Month-to-month, no contract, cancel anytime ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026). A fee that is not on Gusto's public pages would be in a business's own quote or agreement with Gusto, which this site has not read.
+Outside the plan price, Gusto's own pages said this, each line as read: setup: pricing page says 'Free account setup' and the switching page says no extra fees for setup ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026); add-ons: Priority Support add-on $30/mo + $3/mo per person ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026); year-end forms: If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099 ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026); leaving: No notice period or cancellation fee is stated ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026); contract: Month-to-month, no contract, cancel anytime ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026). A fee that is not on Gusto's public pages would be in a business's own quote or agreement with Gusto, which this site has not read.
 
 What Gusto's own pages said about who does the setup and what it costs:
 
@@ -122,7 +122,7 @@ What Gusto's own pages showed on the day they were read. An offer can end or cha
 
 No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
 
-New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 2, 2026.
+New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 7, 2026.
 
 **Terms of the offer.** Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
@@ -138,7 +138,7 @@ Every line from Gusto above links the page of Gusto's it was read from. The page
 - [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) (read December 6, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp) (read December 7, 2026)
 - [Gusto: gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration) (read December 7, 2026)
-- [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 2, 2026)
+- [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 7, 2026)
 - [Gusto: gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms) (read December 7, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers) (read December 6, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)

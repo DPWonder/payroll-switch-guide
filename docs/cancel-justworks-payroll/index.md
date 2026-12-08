@@ -5,6 +5,8 @@ Checked: 2026-12-07
 
 On December 7, 2026, Justworks's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
 
+Justworks' Terms of Use (updated August 28, 2026) say 'The Administrator may close its Customer Account by contacting support@justworks.com.' No notice period or fee is stated there. For Justworks PEO, a help article says the customer service agreement is kept in the account's Documents Center, not on a public page. Source: [justworks.com/terms-of-use](https://www.justworks.com/terms-of-use), read December 7, 2026.
+
 This page states what Justworks's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Justworks agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 Justworks sells two services, Justworks Payroll and Justworks PEO. The readings below say which service they are about, and most are about Justworks Payroll. For Justworks PEO, a help article says the customer service agreement is kept in the account's Documents Center, not on a public page, so a PEO customer's notice and fees are in that document.
@@ -14,6 +16,8 @@ What Justworks's pages say about switching to it, with its prices, is on [How do
 ## How Justworks says to cancel
 
 Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
+
+Justworks' Terms of Use (updated August 28, 2026) say 'The Administrator may close its Customer Account by contacting support@justworks.com.' No notice period or fee is stated there. For Justworks PEO, a help article says the customer service agreement is kept in the account's Documents Center, not on a public page. Source: [justworks.com/terms-of-use](https://www.justworks.com/terms-of-use), read December 7, 2026.
 
 ## Notice and fees Justworks states
 

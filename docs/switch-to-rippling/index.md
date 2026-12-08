@@ -97,7 +97,7 @@ A 2021 Rippling guide for leaving Intuit Online Payroll gives two ways to bring 
 
 ## What Rippling charges, as its pricing page showed on December 7, 2026
 
-No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -175,7 +175,7 @@ Rippling's own page, read December 7, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/pricing](https://www.rippling.com/pricing) (read December 7, 2026)
 - [Rippling: go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf) (read December 7, 2026)
 - [Rippling: rippling.com/blog/switching-hr-software](https://www.rippling.com/blog/switching-hr-software) (read December 7, 2026)
-- [Rippling: help.rippling.com](https://help.rippling.com/) (read December 4, 2026)
+- [Rippling: help.rippling.com](https://help.rippling.com/) (read December 7, 2026)
 - [Rippling: rippling.com/resources/payroll-switch-guide-and-checklist](https://www.rippling.com/resources/payroll-switch-guide-and-checklist) (read December 7, 2026)
 - [Rippling: rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack) (read December 7, 2026)
 - [Rippling: rippling.com/products/payroll](https://www.rippling.com/products/payroll) (read December 7, 2026)

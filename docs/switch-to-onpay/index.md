@@ -87,7 +87,7 @@ The same reading for every provider this site reads, on one page: [Who files the
 
 Billing starts on the 1st or 15th of the first calendar month after enrollment, or after prior wage entry is completed when prior wages had to be entered. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
 
-Employees default to a Single/0 tax election unless they or an admin set otherwise. Employee direct deposits show the employer's company name. The help article on year-to-date payroll details (115002801183) could not be read. Source: [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 4, 2026.
+Employees default to a Single/0 tax election unless they or an admin set otherwise. Employee direct deposits show the employer's company name. The help article on year-to-date payroll details (115002801183) could not be read. Source: [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 7, 2026.
 
 ## What OnPay charges, as its pricing page showed on December 7, 2026
 
@@ -99,7 +99,7 @@ Every plan and price line OnPay's pages showed, with its offers and the fees its
 
 ## Any offer OnPay states for new or switching customers
 
-First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 5, 2026.
+First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 7, 2026.
 
 The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026.
 
@@ -156,7 +156,7 @@ OnPay's own page, read December 7, 2026, said: Switch page says switching works 
 - [OnPay: onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) (read December 7, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) (read December 7, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 7, 2026)
-- [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 5, 2026)
+- [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 7, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 7, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) (read December 7, 2026)
 - [OnPay: onpay.com/terms-of-service](https://onpay.com/terms-of-service/) (read December 7, 2026)

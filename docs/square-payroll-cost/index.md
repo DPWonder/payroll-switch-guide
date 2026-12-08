@@ -32,7 +32,7 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
 
-Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 5, 2026.
+Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 7, 2026.
 
 **Terms of the offer.** Referral free month: programme is by invitation only; referred user must be new to Square Payroll, sign up through the referrer's unique URL, send a payrun to W-2 employees and have a valid FEIN. Square may end the programme at any time. No end date for the free month is stated. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 7, 2026.
 
@@ -100,7 +100,7 @@ What Square Payroll's own pages showed on the day they were read. An offer can e
 
 Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
 
-Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 5, 2026.
+Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 7, 2026.
 
 **Terms of the offer.** Referral free month: programme is by invitation only; referred user must be new to Square Payroll, sign up through the referrer's unique URL, send a payrun to W-2 employees and have a valid FEIN. Square may end the programme at any time. No end date for the free month is stated. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 7, 2026.
 
@@ -112,7 +112,7 @@ Every line from Square Payroll above links the page of Square Payroll's it was r
 
 - [Square Payroll: squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) (read December 7, 2026)
 - [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 7, 2026)
-- [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 5, 2026)
+- [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 7, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate) (read December 7, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 7, 2026)
 - [Square Payroll: community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859) (read December 7, 2026)

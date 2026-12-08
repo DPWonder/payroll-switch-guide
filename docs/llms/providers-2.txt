@@ -278,7 +278,7 @@ Every plan and price line SurePayroll's pages showed, with its offers and the fe
 
 'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
 
-Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 5, 2026.
+Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 
 Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
 
@@ -335,7 +335,7 @@ SurePayroll's own page, read December 7, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 7, 2026)
 - [SurePayroll: surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household) (read December 7, 2026)
 - [SurePayroll: surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use) (read December 7, 2026)
-- [SurePayroll: secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf) (read December 4, 2026)
+- [SurePayroll: secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf) (read December 7, 2026)
 - [SurePayroll: surepayroll.com](https://www.surepayroll.com/) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
@@ -387,7 +387,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 ## Who does the setup, and what Paylocity says it costs
 
-Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), read December 4, 2026.
+Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), read December 7, 2026.
 
 Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. Source: [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 7, 2026.
 
@@ -449,7 +449,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## Cancelling Paylocity
 
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026.
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
 
 Everything Paylocity's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
 
@@ -486,16 +486,16 @@ Paylocity's own page, read December 7, 2026, said: Says you can change at any po
 - [Paylocity: paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) (read December 7, 2026)
 - [Paylocity: paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/) (read December 7, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/) (read December 7, 2026)
-- [Paylocity: paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/) (read December 4, 2026)
+- [Paylocity: paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/) (read December 7, 2026)
 - [Paylocity: paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/) (read December 7, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/) (read December 7, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) (read December 7, 2026)
-- [Paylocity: paylocity.com/resources/learn/guides/hcm-implementation-c...](https://www.paylocity.com/resources/learn/guides/hcm-implementation-checklist/) (read December 4, 2026)
+- [Paylocity: paylocity.com/resources/learn/guides/hcm-implementation-c...](https://www.paylocity.com/resources/learn/guides/hcm-implementation-checklist/) (read December 7, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/) (read December 7, 2026)
 - [Paylocity: paylocity.com/pricing](https://www.paylocity.com/pricing/) (read December 7, 2026)
 - [Paylocity: paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/) (read December 7, 2026)
-- [Paylocity: paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/) (read December 4, 2026)
-- [Paylocity: investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b...](https://investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b7fc-4c8051728881) (read December 3, 2026)
+- [Paylocity: paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/) (read December 7, 2026)
+- [Paylocity: investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b...](https://investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b7fc-4c8051728881) (read December 7, 2026)
 - [Paylocity: paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
@@ -591,7 +591,7 @@ Help centre: a US Payroll client can ask Deel Support for a year-to-date (YTD) r
 
 ## What Deel charges, as its pricing page showed on December 7, 2026
 
-Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
 Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -609,7 +609,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## Cancelling Deel
 
-Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
+Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026.
 
 Everything Deel's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
 
@@ -656,7 +656,7 @@ Deel's own page, read December 7, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 7, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 7, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 7, 2026)
-- [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 4, 2026)
+- [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 7, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
@@ -682,7 +682,7 @@ Everything below is what Remote's own public pages said on the date shown, each 
 
 ## The steps Remote describes
 
-1) Meet a dedicated project manager. 2) Get a personalised transition plan with dates and key steps. 3) Remote shares guides for your team. 4) Add employees one by one or in bulk; they are invited to enter their details. 5) Remote's in-house experts handle taxes, benefits and onboarding rules. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 5, 2026.
+1) Meet a dedicated project manager. 2) Get a personalised transition plan with dates and key steps. 3) Remote shares guides for your team. 4) Add employees individually or in bulk; they are invited to enter their details. 5) Remote's in-house experts handle taxes, benefits and onboarding rules. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
 
 Seven phases: pre-implementation, project launch and planning, kick-off call, data gathering, testing (parallel run, test run or simulation), go-live with a hypercare period, then handover to Payroll Operations. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 7, 2026.
 
@@ -927,7 +927,7 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## Cancelling Paycor
 
-General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
 Everything Paycor's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
 
@@ -961,8 +961,8 @@ Paycor's own page, read December 7, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 7, 2026)
 - [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 7, 2026)
 - [Paycor: paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/) (read December 7, 2026)
-- [Paycor: paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (read December 5, 2026)
-- [Paycor: support.paycor.com/s/article/Paycor-Account-Closure-Form-...](https://support.paycor.com/s/article/Paycor-Account-Closure-Form-A-Customer-s-Guide) (read December 5, 2026)
+- [Paycor: paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (read December 7, 2026)
+- [Paycor: support.paycor.com/s/article/Paycor-Account-Closure-Form-...](https://support.paycor.com/s/article/Paycor-Account-Closure-Form-A-Customer-s-Guide) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1051,6 +1051,10 @@ The same reading for every provider this site reads, on one page: [Which payroll
 
 ## If you later leave Paycom: what its own pages say
 
+**Notice and fees.** Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 7, 2026.
+
+Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 7, 2026.
+
 **Your records afterwards.** Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), read December 7, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them; the privacy page showed no policy text. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 7, 2026.
@@ -1088,7 +1092,7 @@ Paycom's own page, read December 7, 2026, said: Midyear switches called routine;
 - [Paycom: paycom.com/pricing](https://www.paycom.com/pricing/) (read December 7, 2026)
 - [Paycom: paycom.com/software/payroll](https://www.paycom.com/software/payroll/) (read December 7, 2026)
 - [Paycom: paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/) (read December 7, 2026)
-- [Paycom: investors.paycom.com](https://investors.paycom.com/) (read December 5, 2026)
+- [Paycom: s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf) (read December 7, 2026)
 - [Paycom: paycom.com/about/login-help](https://www.paycom.com/about/login-help/) (read December 7, 2026)
 - [Paycom: paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
@@ -1223,7 +1227,7 @@ TriNet's own page, read December 7, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs) (read December 7, 2026)
 - [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 7, 2026)
 - [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 7, 2026)
-- [TriNet: trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement) (read December 5, 2026)
+- [TriNet: trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement) (read December 7, 2026)
 - [TriNet: trinet.com/legal/msa](https://www.trinet.com/legal/msa) (read December 7, 2026)
 - [TriNet: trinet.com/support](https://www.trinet.com/support) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
@@ -1298,7 +1302,7 @@ The same reading for every provider this site reads, on one page: [Can I switch 
 
 Wave pays and files federal withholding and FUTA and files Forms 940, 941 (quarterly filers), 943, 944 (annual filers) and W-2/W-3 with the SSA, plus listed state forms in all 50 states. It does not support household employers (Schedule H). Source: [support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
 
-Payroll page (US details): Wave transfers tax payments and files with the state tax agency and the IRS 'excluding 1099 filings', and generates W-2, W-3 and 1099-NEC. Its December checklist says Wave submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 4, 2026.
+Payroll page (US details): Wave transfers tax payments and files with the state tax agency and the IRS 'excluding 1099 filings', and generates W-2, W-3 and 1099-NEC. Its December checklist says Wave submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -1320,7 +1324,7 @@ Every plan and price line Wave Payroll's pages showed, with its offers and the f
 
 Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
-The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 5, 2026.
+The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
 The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -1365,7 +1369,7 @@ Wave Payroll's own page, read December 7, 2026, said: Mid-year: enter the year's
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360054849152-Payro...](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36227758687124-Fre...](https://support.waveapps.com/hc/en-us/articles/36227758687124-Frequently-asked-questions-about-our-Check-payroll-partnership) (read December 7, 2026)
-- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 5, 2026)
+- [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription) (read December 7, 2026)
@@ -1451,7 +1455,7 @@ The same reading for every provider this site reads, on one page: [Who files the
 
 ## Other things Toast Payroll's pages say about switching
 
-Toast Payroll is for customers in the US only. As of November 2026 it sits inside Toast Web and syncs employee details, jobs and locations with it. Toast does not file taxes for people set up with the 1099 Misc pay type. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 5, 2026.
+Toast Payroll is for customers in the US only. As of November 2026 it sits inside Toast Web and syncs employee details, jobs and locations with it. Toast does not file taxes for people set up with the 1099 Misc pay type. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
 
 Quarter-end deadline: changes to data on quarterly filings must be posted within three business days after the quarter ends; later changes need an amendment, usually with a fee. Source: [support.toasttab.com/en/article/Toast-Payroll-Quarter-End...](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist), read December 7, 2026.
 
@@ -1507,15 +1511,15 @@ Toast Payroll's own page, read December 7, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-The-Complet...](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Manage-Payr...](https://support.toasttab.com/en/article/Toast-Payroll-Manage-Payroll-Taxes) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Taxes-We-Do...](https://support.toasttab.com/en/article/Toast-Payroll-Taxes-We-Do-Not-Process) (read December 7, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Quarter-End...](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist) (read December 7, 2026)
 - [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) (read December 7, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 5, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 5, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 5, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 7, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 7, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

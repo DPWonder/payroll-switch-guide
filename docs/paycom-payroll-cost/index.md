@@ -53,7 +53,7 @@ No plans or prices published; 'Core' is the minimum used by all clients, more to
 
 ### Does Paycom have hidden fees or a setup fee?
 
-Outside the plan price, Paycom's own pages said this, each line as read: setup: Dedicated Paycom implementation team, training of whole company 'at no added cost' ([paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026). A fee that is not on Paycom's public pages would be in a business's own quote or agreement with Paycom, which this site has not read.
+Outside the plan price, Paycom's own pages said this, each line as read: setup: Dedicated Paycom implementation team, training of whole company 'at no added cost' ([paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026); leaving: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination ([s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 7, 2026). A fee that is not on Paycom's public pages would be in a business's own quote or agreement with Paycom, which this site has not read.
 
 What Paycom's own pages said about who does the setup and what it costs:
 

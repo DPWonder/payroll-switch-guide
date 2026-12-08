@@ -48,7 +48,7 @@ Add-ons: Time & Attendance $6/month + $2 per employee; HR Software $6/month + $2
 
 Flat monthly fee plus per-worker fee, unlimited payroll runs, billed in arrears each month. A month with no payroll is charged the base price only. No setup fees. Cards only (Visa, Mastercard, Amex, Discover). 1099 e-filing has nominal fees on Basic. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 
-Accountant partners get 5% to 30% off by client count, and $10 instead of $12 per additional state. The general FAQ page words billing differently: charged "on the first of each month". Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), read December 4, 2026.
+Accountant partners get 5% to 30% off by client count, and $10 instead of $12 per additional state. The general FAQ page words billing differently: charged "on the first of each month". Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), read December 7, 2026.
 
 ## Setup and implementation: who does it, and what Patriot Software says it costs
 
@@ -104,7 +104,7 @@ Fees are charged monthly in arrears after any promotional period (Subscription A
 Every line from Patriot Software above links the page of Patriot Software's it was read from. The pages read:
 
 - [Patriot Software: patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) (read December 7, 2026)
-- [Patriot Software: patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/) (read December 4, 2026)
+- [Patriot Software: patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/) (read December 7, 2026)
 - [Patriot Software: patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/) (read December 7, 2026)
 - [Patriot Software: signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250) (read December 6, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)

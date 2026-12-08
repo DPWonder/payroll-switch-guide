@@ -117,14 +117,14 @@
    "page": "https://payrollswitchguide.com/rippling-payroll-cost/",
    "plans": [
     {
-     "value": "No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote.",
-     "date_read": "2026-12-07",
-     "source_url": "https://www.rippling.com/pricing"
-    },
-    {
      "value": "Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added.",
      "date_read": "2026-12-07",
      "source_url": "https://www.rippling.com/solutions/small-businesses"
+    },
+    {
+     "value": "No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote.",
+     "date_read": "2026-12-07",
+     "source_url": "https://www.rippling.com/pricing"
     }
    ],
    "note": null,
@@ -304,7 +304,7 @@
    "plans": [
     {
      "value": "Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown.",
-     "date_read": "2026-12-03",
+     "date_read": "2026-12-07",
      "source_url": "https://www.deel.com/pricing/"
     },
     {
@@ -324,17 +324,17 @@
     },
     {
      "value": "PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity.",
-     "date_read": "2026-12-03",
+     "date_read": "2026-12-07",
      "source_url": "https://www.deel.com/pricing/"
     },
     {
      "value": "Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included).",
-     "date_read": "2026-12-03",
+     "date_read": "2026-12-07",
      "source_url": "https://www.deel.com/pricing/"
     },
     {
      "value": "Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5.",
-     "date_read": "2026-12-03",
+     "date_read": "2026-12-07",
      "source_url": "https://www.deel.com/pricing/"
     }
    ],

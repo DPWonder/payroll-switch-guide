@@ -18,7 +18,7 @@ The first four rows are what Deel's own pages say about leaving it. The rest are
 | Step | Whose page | What it said |
 |---|---|---|
 | Cancel Deel | Deel | Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. ([help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026) |
-| Notice and fees to leave Deel | Deel | Could not be read from Deel's pages on December 4, 2026. |
+| Notice and fees to leave Deel | Deel | Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. ([deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026) |
 | Your Deel records after you leave | Deel | Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. ([help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 7, 2026) 1 more reading on [this site's page about cancelling Deel](https://payrollswitchguide.com/cancel-deel-payroll/). |
 | Who files after you leave Deel | Deel | Not stated on Deel's pages read December 7, 2026. |
 | What Rippling asks for | Rippling | New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. ([rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026) 3 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
@@ -59,7 +59,7 @@ The IRS lines on the authorization form, W-2s and keeping records are on [Do I n
 
 What Deel's own pages said about notice and fees:
 
-This could not be read from Deel's pages on December 7, 2026 (the page did not load for a plain reader). Ask Deel directly before relying on anything here.
+Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026.
 
 ### How long does Rippling say a switch from another provider takes?
 

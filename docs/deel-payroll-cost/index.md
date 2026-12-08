@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/deel-payroll-cost/
 Checked: 2026-12-07
 
-On December 3, 2026, Deel's own [pricing page](https://www.deel.com/pricing/) showed these prices: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) All 7 lines read from Deel's pages about its plans and prices are in the table below, each with the day it was read.
+On December 7, 2026, Deel's own [pricing page](https://www.deel.com/pricing/) showed these prices: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) All 7 lines read from Deel's pages about its plans and prices are in the table below, each with the day it was read.
 
 This page states what Deel's own public pages show about its price, in Deel's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Deel, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -15,13 +15,13 @@ What Deel's pages say about switching to it is on [How do I switch to Deel, and 
 
 | Plan and price, as Deel's page showed it | Read | Source |
 |---|---|---|
-| Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. | December 3, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
+| Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. | December 7, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
 | Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). | December 7, 2026 | [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/) |
 | Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. | December 7, 2026 | [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/) |
 | Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools. | December 7, 2026 | [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/) |
-| PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity. | December 3, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
-| Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). | December 3, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
-| Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. | December 3, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
+| PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity. | December 7, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
+| Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). | December 7, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
+| Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. | December 7, 2026 | [deel.com/pricing](https://www.deel.com/pricing/) |
 
 ## How has Deel's published price changed?
 
@@ -68,7 +68,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 These are the lines on Deel's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
 
-Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
 Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.
 
@@ -76,15 +76,15 @@ Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core 
 
 Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.
 
-PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
-Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
-Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
+Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
 ### Does Deel have hidden fees or a setup fee?
 
-Outside the plan price, Deel's own pages said this, each line as read: contract: Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees ([deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026). Deel's own page ([deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026) says it has no hidden fees; that is Deel's claim, and this site has not seen a bill from Deel. A fee that is not on Deel's public pages would be in a business's own quote or agreement with Deel, which this site has not read.
+Outside the plan price, Deel's own pages said this, each line as read: leaving: The page states no notice period and no fee figure ([deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026); contract: Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees ([deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026). Deel's own page ([deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026) says it has no hidden fees; that is Deel's claim, and this site has not seen a bill from Deel. A fee that is not on Deel's public pages would be in a business's own quote or agreement with Deel, which this site has not read.
 
 What Deel's own pages said about who does the setup and what it costs:
 
