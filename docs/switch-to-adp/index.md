@@ -79,7 +79,7 @@ Client referral terms list fees from set up, training and "Client conversion" am
 
 ## What ADP charges, as its pricing page showed on December 8, 2026
 
-Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -87,13 +87,13 @@ Every ADP plan, offer and fee outside the plan price: [How much does ADP cost pe
 
 ## Any offer ADP states for new or switching customers
 
-Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 8, 2026.
 
-"6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+"6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 8, 2026.
 
-Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 8, 2026.
 
-Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 8, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -143,13 +143,13 @@ ADP's own page, read December 8, 2026, said: ADP says it can support a move at a
 - [ADP: info.adp.com/lp=11737](https://info.adp.com/lp=11737) (read December 7, 2026)
 - [ADP: adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp) (read December 7, 2026)
 - [ADP: adpreferralrewards.com/clientterms](https://www.adpreferralrewards.com/clientterms/) (read December 7, 2026)
-- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 7, 2026)
-- [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 7, 2026)
-- [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 7, 2026)
-- [ADP: adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) (read December 7, 2026)
+- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 8, 2026)
+- [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 8, 2026)
+- [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 8, 2026)
+- [ADP: adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) (read December 8, 2026)
 - [ADP: ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos) (read December 7, 2026)
-- [ADP: rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms) (read December 6, 2026)
-- [ADP: rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs) (read December 7, 2026)
+- [ADP: rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms) (read December 8, 2026)
+- [ADP: rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

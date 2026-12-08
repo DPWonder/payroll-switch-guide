@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/wave-payroll-cost/
 Checked: 2026-12-08
 
-On December 7, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 7, 2026.)
+On December 8, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 7, 2026.)
 
 Each line below is dated and links the Wave Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Wave Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -11,24 +11,24 @@ Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it ne
 
 ## Wave Payroll's plans and prices, in its own terms: Limited-access payroll subscription
 
-**The page read.** Payroll page has a 'Payroll pricing' section with US and Canada prices; Wave's help centre has a pricing article for the full-access payroll subscription. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+**The page read.** Payroll page has a 'Payroll pricing' section with US and Canada prices; Wave's help centre has a pricing article for the full-access payroll subscription. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 8, 2026.
 
 | Plan and price, as Wave Payroll's page showed it | Read | Source |
 |---|---|---|
-| US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). | December 7, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
+| US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). | December 8, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
 | Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 7, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
 
 ## How has Wave Payroll's published price changed?
 
-This site has read Wave Payroll's pages on 5 days, from December 3, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Wave Payroll's pages changed between those readings.
+This site has read Wave Payroll's pages on 6 days, from December 3, 2026 to December 8, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Wave Payroll's pages changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Wave Payroll states
 
-**Limited-time price.** Not stated: no price on the payroll page is marked as limited-time or introductory. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+**Limited-time price.** Not stated: no price on the payroll page is marked as limited-time or introductory. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 8, 2026.
 
-**Offer for new or switching customers.** Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+**Offer for new or switching customers.** Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 8, 2026.
 
 **Terms of the offer.** The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
@@ -38,7 +38,7 @@ Every provider's offers, terms and end dates: [Which payroll providers have an o
 
 Outside the plan prices above, as Wave Payroll's pages said them:
 
-Prices apply to new payroll customers who signed up after April 2, 2025. Since then the US price is the same in all states, as tax service now covers all 50 states. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+Prices apply to new payroll customers who signed up after April 2, 2025. Since then the US price is the same in all states, as tax service now covers all 50 states. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 8, 2026.
 
 Billed on the first day of each month: the current month's base fee plus the previous month's employee and contractor fees. The first bill has only the base fee; activating in the last 10 days of a month gives a pro-rated first base fee. Sales tax is charged where required. An active employee counts even if not paid that period. Source: [support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing), read December 7, 2026.
 
@@ -54,7 +54,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Wave Payroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
 
-US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 8, 2026.
 
 ### Does Wave Payroll have hidden fees or a setup fee?
 
@@ -68,9 +68,9 @@ The business completes the payroll application itself in Wave; the application i
 
 What Wave Payroll's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Not stated: no price on the payroll page is marked as limited-time or introductory. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+**Limited-time price.** Not stated: no price on the payroll page is marked as limited-time or introductory. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 8, 2026.
 
-**Offer for new or switching customers.** Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+**Offer for new or switching customers.** Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 8, 2026.
 
 **Terms of the offer.** The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
 
@@ -78,7 +78,7 @@ What Wave Payroll's own pages showed on the day they were read. An offer can end
 
 Every line from Wave Payroll above links the page of Wave Payroll's it was read from. The pages read:
 
-- [Wave Payroll: waveapps.com/payroll](https://www.waveapps.com/payroll) (read December 7, 2026)
+- [Wave Payroll: waveapps.com/payroll](https://www.waveapps.com/payroll) (read December 8, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 7, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 7, 2026)
 - [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 7, 2026)

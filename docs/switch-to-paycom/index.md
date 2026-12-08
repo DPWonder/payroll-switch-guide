@@ -1,10 +1,9 @@
 # How do I switch to Paycom, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycom/
-Checked: 2026-12-07
-Updated: 2026-12-08
+Checked: 2026-12-08
 
-On December 7, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
+On December 8, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
 **How long a switch takes, from Paycom's own pages:** Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data. Every reading on timing, with its link, is under "How long Paycom says a switch takes" below.
 
@@ -60,9 +59,9 @@ Every provider on this: [Who files the W-2s if I switch payroll in December or J
 
 Article: an EIN change (acquisition/restructuring), not a provider change, causes two W-2s; state accounts must be assigned in the filing decision. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026.
 
-## What Paycom charges, as its pricing page showed on December 7, 2026
+## What Paycom charges, as its pricing page showed on December 8, 2026
 
-No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
+No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -70,7 +69,7 @@ Every Paycom plan, offer and fee outside the plan price: [How much does Paycom c
 
 ## Any offer Paycom states for new or switching customers
 
-Paycom's pages read on December 7, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+Paycom's pages read on December 8, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -100,15 +99,15 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 ### How long does it take to switch to Paycom?
 
-Paycom's own page, read December 7, 2026, said: Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data.
+Paycom's own page, read December 8, 2026, said: Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data.
 
 ### What does Paycom need from my old payroll provider?
 
-Paycom's own page, read December 7, 2026, said: YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history).
+Paycom's own page, read December 8, 2026, said: YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history).
 
 ### Can I switch to Paycom in the middle of the year?
 
-Paycom's own page, read December 7, 2026, said: Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941.
+Paycom's own page, read December 8, 2026, said: Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941.
 
 ## Sources
 

@@ -93,7 +93,7 @@ Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist
 
 ## What Patriot Software charges, as its pricing page showed on December 8, 2026
 
-Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -101,11 +101,11 @@ Every Patriot Software plan, offer and fee outside the plan price: [How much doe
 
 ## Any offer Patriot Software states for new or switching customers
 
-30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 8, 2026.
 
 A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
 
-No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 8, 2026.
 
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
 

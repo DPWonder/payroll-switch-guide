@@ -87,7 +87,7 @@ The migration checklist guide (18 min read, three phases: prepare, migrate, veri
 
 ## What Gusto charges, as its pricing page showed on December 8, 2026
 
-Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -95,17 +95,17 @@ Every Gusto plan, offer and fee outside the plan price: [How much does Gusto cos
 
 ## Any offer Gusto states for new or switching customers
 
-Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 8, 2026.
 
-No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.
+No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 8, 2026.
 
 New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 7, 2026.
 
-Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 8, 2026.
 
 The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 7, 2026.
 
-What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
+What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 8, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -162,7 +162,7 @@ Gusto's own page, read December 8, 2026, said: Allowed at any time. Prior provid
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/check...](https://gusto.com/resources/guides/switch-payroll-providers/checklist) (read December 6, 2026)
 - [Gusto: gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms) (read December 7, 2026)
 - [Gusto: gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms) (read December 7, 2026)
-- [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) (read December 6, 2026)
+- [Gusto: gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) (read December 8, 2026)
 - [Gusto: support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins) (read December 7, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)

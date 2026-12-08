@@ -107,13 +107,13 @@ Every Rippling plan, offer and fee outside the plan price: [How much does Rippli
 
 Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Source: [rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 7, 2026.
 
-Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026.
+Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 8, 2026.
 
-Must be VC-backed, incorporated in the US, UK, Ireland, Germany or France, and not an existing or previous customer. Submit the form at /lp/startupstack, complete a demo, sign an Order Form within 30 calendar days of the demo. No end date stated; landing FAQ says 'for a limited time'. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026.
+Must be VC-backed, incorporated in the US, UK, Ireland, Germany or France, and not an existing or previous customer. Submit the form at /lp/startupstack, complete a demo, sign an Order Form within 30 calendar days of the demo. No end date stated; landing FAQ says 'for a limited time'. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 8, 2026.
 
-Terms also mention one Theragun or one $100 gift card for US residents who complete a qualifying demo and meet eligibility, and a $50 gift card via a form at rippling.com/overwhelmed. Joining lets Rippling run a case study on the company. Excludes taxes and transaction fees. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026.
+Terms also mention one Theragun or one $100 gift card for US residents who complete a qualifying demo and meet eligibility, and a $50 gift card via a form at rippling.com/overwhelmed. Joining lets Rippling run a case study on the company. Excludes taxes and transaction fees. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 8, 2026.
 
-Startup Stack for 1-50 staff, US only: the Rippling Corporate Card earns 1.75% cash back on eligible purchases for its first 12 months, if at least 75% of eligible card spend goes through it for 6 straight months; otherwise Rippling may revoke it or bill back. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026.
+Startup Stack for 1-50 staff, US only: the Rippling Corporate Card earns 1.75% cash back on eligible purchases for its first 12 months, if at least 75% of eligible card spend goes through it for 6 straight months; otherwise Rippling may revoke it or bill back. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 8, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -177,7 +177,7 @@ Rippling's own page, read December 8, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/blog/switching-hr-software](https://www.rippling.com/blog/switching-hr-software) (read December 7, 2026)
 - [Rippling: help.rippling.com](https://help.rippling.com/) (read December 7, 2026)
 - [Rippling: rippling.com/resources/payroll-switch-guide-and-checklist](https://www.rippling.com/resources/payroll-switch-guide-and-checklist) (read December 7, 2026)
-- [Rippling: rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack) (read December 7, 2026)
+- [Rippling: rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack) (read December 8, 2026)
 - [Rippling: rippling.com/products/payroll](https://www.rippling.com/products/payroll) (read December 7, 2026)
 - [Rippling: app.rippling.com/legal](https://app.rippling.com/legal) (read December 7, 2026)
 - [Rippling: app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll) (read December 7, 2026)

@@ -79,7 +79,7 @@ Related companies seen on Paychex's pages: SurePayroll is described as a Paychex
 
 ## What Paychex charges, as its pricing page showed on December 8, 2026
 
-Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -97,7 +97,7 @@ CPA-referral offer: credit is the client's actual first-month fees or $2,500, wh
 
 Paychex Promise: free for the first three months of service, then a fixed fee; subject to eligibility; void where restricted by law. No end date stated. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 7, 2026.
 
-Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

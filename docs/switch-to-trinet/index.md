@@ -1,10 +1,9 @@
 # How do I switch to TriNet, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-trinet/
-Checked: 2026-12-07
-Updated: 2026-12-08
+Checked: 2026-12-08
 
-On December 7, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
+On December 8, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
 
 **How long a switch takes, from TriNet's own pages:** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Every reading on timing, with its link, is under "How long TriNet says a switch takes" below.
 
@@ -28,7 +27,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 ## Whether TriNet brings over your payroll history
 
-TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 8, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
@@ -40,13 +39,13 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ## Starting on January 1: any cutoff or date TriNet states
 
-TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 8, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to TriNet mid-year or mid-quarter
 
-TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 8, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
@@ -68,9 +67,9 @@ PEO cost guide: leaving a PEO early can bring termination fees depending on cont
 
 Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 
-## What TriNet charges, as its pricing page showed on December 7, 2026
+## What TriNet charges, as its pricing page showed on December 8, 2026
 
-No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -78,7 +77,7 @@ Every TriNet plan, offer and fee outside the plan price: [How much does TriNet c
 
 ## Any offer TriNet states for new or switching customers
 
-TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 8, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -99,15 +98,15 @@ Cancelling TriNet, notice, fees, records and who files, in full: [How do I cance
 
 ### How long does it take to switch to TriNet?
 
-TriNet's own page, read December 7, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
+TriNet's own page, read December 8, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
 
 ### What does TriNet charge per month?
 
-On December 7, 2026, TriNet's pricing page showed: No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.
+On December 8, 2026, TriNet's pricing page showed: No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.
 
 ### Who files the W-2s after I switch to TriNet?
 
-TriNet's own page, read December 7, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
+TriNet's own page, read December 8, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
 
 ## Sources
 

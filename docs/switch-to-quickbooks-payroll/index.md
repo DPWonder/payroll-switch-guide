@@ -83,7 +83,7 @@ Help articles still use the old plan names (Payroll Core, Premium, Elite); the p
 
 ## What QuickBooks Payroll charges, as its pricing page showed on December 8, 2026
 
-Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -91,9 +91,13 @@ Every QuickBooks Payroll plan, offer and fee outside the plan price: [How much d
 
 ## Any offer QuickBooks Payroll states for new or switching customers
 
-Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
+Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 8, 2026.
 
-Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+Banner now reads "Limited time: Get QuickBooks Workforce for $1/mo for 3 months*" (the 70% off sale that said "Ends 12/07" is no longer shown). Each plan card shows "$1 /mo" with its per-employee fee ($7, $13, $17) "for 3 months*". The offer terms say it is "available on December 8, 2026 and expires on or before February 8, 2027", so it ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 8, 2026.
+
+$1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 8, 2026.
+
+End date: the banner shows none. The terms say the $1/month offer is available on December 8, 2026 and expires on or before February 8, 2027, and that Intuit may modify or terminate it at any time. The free 30-day trial excludes per-employee, per-contractor and state tax filing fees and charges automatically when it ends. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 8, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
 Checked: 2026-12-08
 
-On December 7, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed this price: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. All 4 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
+On December 8, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed this price: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. All 4 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Paychex page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paychex, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -11,24 +11,24 @@ Switching to Paychex: [How do I switch to Paychex, and what does it need from my
 
 ## Paychex's plans and prices, in its own terms: Basic, Foundations, Advanced and Complete
 
-**The page read.** Public page headed 'Packages for Every Business Size'. It shows one starting price and four named packages; every package button is 'Request Pricing' and leads to the sales contact form (/contact/sales). Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+**The page read.** Public page headed 'Packages for Every Business Size'. It shows one starting price and four named packages; every package button is 'Request Pricing' and leads to the sales contact form (/contact/sales). Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 | Plan and price, as Paychex's page showed it | Read | Source |
 |---|---|---|
-| Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. | December 7, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
-| Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. | December 7, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
-| Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. | December 7, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
-| Complete (described as premium services): no price shown, button 'Request Pricing'. | December 7, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
+| Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. | December 8, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
+| Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. | December 8, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
+| Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. | December 8, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
+| Complete (described as premium services): no price shown, button 'Request Pricing'. | December 8, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
 
 ## How has Paychex's published price changed?
 
-This site has read Paychex's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paychex's pages changed between those readings.
+This site has read Paychex's pages on 7 days, from December 2, 2026 to December 8, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paychex's pages changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paychex states
 
-**Limited-time price.** Not stated. Nothing on the pricing page is marked as a limited-time or promotional price. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+**Limited-time price.** Not stated. Nothing on the pricing page is marked as a limited-time or promotional price. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 **Offer for new or switching customers.** Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 7, 2026.
 
@@ -40,7 +40,7 @@ Not stated. No general offer for new or switching customers (free months, discou
 
 Paychex Promise: free for the first three months of service, then a fixed fee; subject to eligibility; void where restricted by law. No end date stated. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 7, 2026.
 
-Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -48,7 +48,7 @@ Every provider's offers, terms and end dates: [Which payroll providers have an o
 
 Outside the plan prices above, as Paychex's pages said them:
 
-Packages start at $65 per month plus $8 per employee. Packages with extra HR, compliance and workforce features are priced by quote. Final price depends on number of employees, payroll frequency and add-ons. Hero also says 'No long-term commitment'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+Packages start at $65 per month plus $8 per employee. Packages with extra HR, compliance and workforce features are priced by quote. Final price depends on number of employees, payroll frequency and add-ons. Hero also says 'No long-term commitment'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 The small-business payroll page and the one-employee payroll page show no dollar figures at all; both send the visitor to 'Get a Quote' / 'Get a Free Quote'. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 7, 2026.
 
@@ -66,11 +66,11 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Paychex's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
 
-Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 ### Does Paychex have hidden fees or a setup fee?
 
-Outside the plan price, Paychex's own pages said this, each line as read: per-person charges: Packages start at $65 per month plus $8 per employee ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026); add-ons: Final price depends on number of employees, payroll frequency and add-ons ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026); leaving: Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice ([investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026); contract: Hero also says 'No long-term commitment' ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026). A fee that is not on Paychex's public pages would be in a business's own quote or agreement with Paychex, which this site has not read.
+Outside the plan price, Paychex's own pages said this, each line as read: per-person charges: Packages start at $65 per month plus $8 per employee ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026); add-ons: Final price depends on number of employees, payroll frequency and add-ons ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026); leaving: Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice ([investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026); contract: Hero also says 'No long-term commitment' ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026). A fee that is not on Paychex's public pages would be in a business's own quote or agreement with Paychex, which this site has not read.
 
 What Paychex's own pages said about who does the setup and what it costs:
 
@@ -82,7 +82,7 @@ Small-business page says onboarding can be done on your own or with an implement
 
 What Paychex's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Not stated. Nothing on the pricing page is marked as a limited-time or promotional price. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+**Limited-time price.** Not stated. Nothing on the pricing page is marked as a limited-time or promotional price. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 **Offer for new or switching customers.** Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 7, 2026.
 
@@ -94,13 +94,13 @@ Not stated. No general offer for new or switching customers (free months, discou
 
 Paychex Promise: free for the first three months of service, then a fixed fee; subject to eligibility; void where restricted by law. No end date stated. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 7, 2026.
 
-Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
+Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 8, 2026.
 
 ## Sources
 
 Every line from Paychex above links the page of Paychex's it was read from. The pages read:
 
-- [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 7, 2026)
+- [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 8, 2026)
 - [Paychex: paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll) (read December 7, 2026)
 - [Paychex: paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program) (read December 7, 2026)
 - [Paychex: paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection) (read December 7, 2026)

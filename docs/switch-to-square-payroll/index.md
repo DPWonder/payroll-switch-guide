@@ -101,7 +101,7 @@ If the business type changes and the IRS issues a new EIN, a new Square Payroll 
 
 ## What Square Payroll charges, as its pricing page showed on December 8, 2026
 
-Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
+Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -111,7 +111,7 @@ Every Square Payroll plan, offer and fee outside the plan price: [How much does 
 
 Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 7, 2026.
 
-Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
+Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 8, 2026.
 
 Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 7, 2026.
 

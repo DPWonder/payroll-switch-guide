@@ -109,7 +109,7 @@ Leaving a PEO for payroll-only: register state withholding and unemployment acco
 
 ## What Justworks charges, as its pricing page showed on December 8, 2026
 
-Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
+Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

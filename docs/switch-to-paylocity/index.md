@@ -1,10 +1,9 @@
 # How do I switch to Paylocity, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paylocity/
-Checked: 2026-12-07
-Updated: 2026-12-08
+Checked: 2026-12-08
 
-On December 7, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
+On December 8, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 
 **How long a switch takes, from Paylocity's own pages:** Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Every reading on timing, with its link, is under "How long Paylocity says a switch takes" below.
 
@@ -74,7 +73,7 @@ Every provider on this: [Who files the W-2s if I switch payroll in December or J
 
 Guide advises not ending the current contract until a replacement is chosen, and reading the current contract for responsibilities and possible penalties. A client quote in the blog says they were live in time for W-2s and the year's last payroll. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 7, 2026.
 
-## What Paylocity charges, as its pricing page showed on December 7, 2026
+## What Paylocity charges, as its pricing page showed on December 8, 2026
 
 Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
 
@@ -86,15 +85,15 @@ Every Paylocity plan, offer and fee outside the plan price: [How much does Paylo
 
 Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 7, 2026.
 
-Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 8, 2026.
 
-New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 8, 2026.
 
-Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 8, 2026.
 
-Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 8, 2026.
 
-Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 8, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -122,15 +121,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Paylocity?
 
-Paylocity's own page, read December 7, 2026, said: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated.
+Paylocity's own page, read December 8, 2026, said: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated.
 
 ### What does Paylocity need from my old payroll provider?
 
-Paylocity's own page, read December 7, 2026, said: From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check.
+Paylocity's own page, read December 8, 2026, said: From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check.
 
 ### Can I switch to Paylocity in the middle of the year?
 
-Paylocity's own page, read December 7, 2026, said: Says you can change at any point. End of quarter means the new provider processes and files the new quarter's taxes but history must still be transferred. Mid-year is described as workable but needs data migration. Mid-quarter is not addressed. Small business payroll FAQ words it differently: better to switch mid-year, end of year, or end of quarter.
+Paylocity's own page, read December 8, 2026, said: Says you can change at any point. End of quarter means the new provider processes and files the new quarter's taxes but history must still be transferred. Mid-year is described as workable but needs data migration. Mid-quarter is not addressed. Small business payroll FAQ words it differently: better to switch mid-year, end of year, or end of quarter.
 
 ## Sources
 
@@ -143,7 +142,7 @@ Paylocity's own page, read December 7, 2026, said: Says you can change at any po
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) (read December 7, 2026)
 - [Paylocity: paylocity.com/resources/learn/guides/hcm-implementation-c...](https://www.paylocity.com/resources/learn/guides/hcm-implementation-checklist/) (read December 7, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/) (read December 7, 2026)
-- [Paylocity: paylocity.com/pricing](https://www.paylocity.com/pricing/) (read December 7, 2026)
+- [Paylocity: paylocity.com/pricing](https://www.paylocity.com/pricing/) (read December 8, 2026)
 - [Paylocity: paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/) (read December 7, 2026)
 - [Paylocity: paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/) (read December 7, 2026)
 - [Paylocity: investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b...](https://investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b7fc-4c8051728881) (read December 7, 2026)

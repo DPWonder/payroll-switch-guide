@@ -1,10 +1,9 @@
 # How do I switch to Remote, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-remote/
-Checked: 2026-12-07
-Updated: 2026-12-08
+Checked: 2026-12-08
 
-On December 7, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
+On December 8, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
 
 **How long a switch takes, from Remote's own pages:** A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Every reading on timing, with its link, is under "How long Remote says a switch takes" below.
 
@@ -100,9 +99,9 @@ Help article notes PEO services are available only in the 50 U.S. states and are
 
 No page about switching to the US PEO specifically was found; the PEO product page and PEO help section say nothing on migration steps, timing or year-to-date history. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 7, 2026.
 
-## What Remote charges, as its pricing page showed on December 7, 2026
+## What Remote charges, as its pricing page showed on December 8, 2026
 
-Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 8, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -112,7 +111,7 @@ Every Remote plan, offer and fee outside the plan price: [How much does Remote c
 
 Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
 
-Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 8, 2026.
 
 Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
 
@@ -138,15 +137,15 @@ Cancelling Remote, notice, fees, records and who files, in full: [How do I cance
 
 ### How long does it take to switch to Remote?
 
-Remote's own page, read December 7, 2026, said: A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Marketing page says payroll will be running 'in weeks, not months'. Its FAQ gives a range only for EOR switches: a few weeks to a couple of months. No figure specific to US payroll or the US PEO. Bank account verification by test transactions 'may take a couple of days'. No overall timeline is given in this US article.
+Remote's own page, read December 8, 2026, said: A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Marketing page says payroll will be running 'in weeks, not months'. Its FAQ gives a range only for EOR switches: a few weeks to a couple of months. No figure specific to US payroll or the US PEO. Bank account verification by test transactions 'may take a couple of days'. No overall timeline is given in this US article.
 
 ### What does Remote need from my old payroll provider?
 
-Remote's own page, read December 7, 2026, said: For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal.
+Remote's own page, read December 8, 2026, said: For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal.
 
 ### Can I switch to Remote in the middle of the year?
 
-Remote's own page, read December 7, 2026, said: Mid-year go-live is supported: YTD history is loaded and a parallel run is done first. Mid-quarter is not discussed in those words. For a mid-year US move the YTD register must be summed by quarter for closed quarters and itemised by check date for the current open quarter, so statutory filings are accurate; prior-quarter filings are used to validate YTD balances and deposits. Guide says that for mid-year transitions the data from the previous provider and Remote should be consolidated to avoid reporting gaps, and the old provider should file its final 941/944 and settle pending tax liabilities.
+Remote's own page, read December 8, 2026, said: Mid-year go-live is supported: YTD history is loaded and a parallel run is done first. Mid-quarter is not discussed in those words. For a mid-year US move the YTD register must be summed by quarter for closed quarters and itemised by check date for the current open quarter, so statutory filings are accurate; prior-quarter filings are used to validate YTD balances and deposits. Guide says that for mid-year transitions the data from the previous provider and Remote should be consolidated to avoid reporting gaps, and the old provider should file its final 941/944 and settle pending tax liabilities.
 
 ## Sources
 
