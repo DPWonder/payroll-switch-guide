@@ -5,6 +5,20 @@ Checked: 2026-12-07
 
 On December 7, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee.
 
+## How much does QuickBooks Payroll cost per month, plan by plan?
+
+At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee comes to:
+
+- **Workforce Payroll** ($50 base + $7 per person): 5 people $85, 10 people $120, 25 people $225 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+- **Workforce Premium** ($88 base + $13 per person): 5 people $153, 10 people $218, 25 people $413 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+- **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
+
+These lines add up QuickBooks Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-File, expert product support and next-day direct deposit. Workforce Premium adds same-day direct deposit, expert review of the payroll setup, time tracking (the Time app), hiring and onboarding, time off management and benefits administration. Workforce Elite adds expert setup ('An expert sets up your payroll for you'), tax penalty protection (penalty fees and interest up to $25,000/year, terms apply), performance management and a personal HR advisor. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026 (seen only through a page summary, not confirmed in the page's own text).
+
+What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below.
+
 This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)

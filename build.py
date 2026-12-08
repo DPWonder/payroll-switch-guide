@@ -1104,7 +1104,8 @@ def starts_list():
 
 
 COST_PARTS = {"lead": cost_lead, "changes": cost_changes, "links": cost_links, "plans": cost_plans, "planheading": cost_planheading, "offers": cost_offers, "notes": cost_notes,
-              "setup": cost_setup, "per": cost_per, "sources": cost_sources, "extras": cost_extras}
+              "setup": cost_setup, "per": cost_per, "sources": cost_sources, "extras": cost_extras,
+              "listed": listed_rate_md}  # cite-gap5 12-07: the "At the listed rate" lines near the top
 
 
 def cost_cta(p):

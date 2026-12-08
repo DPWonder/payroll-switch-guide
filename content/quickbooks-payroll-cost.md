@@ -9,6 +9,14 @@ description: QuickBooks Payroll pricing per month in {{n:year}}: what its own pa
 ---
 {{cost:quickbooks-payroll,lead}}
 
+## How much does QuickBooks Payroll cost per month, plan by plan?
+
+{{cost:quickbooks-payroll,listed}}
+
+{{pfacts:quickbooks-payroll,plan_features}}
+
+What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below.
+
 This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 {{cost:quickbooks-payroll,links}}

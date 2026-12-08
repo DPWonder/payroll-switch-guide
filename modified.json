@@ -120,8 +120,8 @@
   "modified": "2026-12-07T14:15:07-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "c81f0f0a819d5853acdd231ab4c29d06",
-  "modified": "2026-12-07T16:23:04-08:00"
+  "hash": "3c12490c2aca8d4570b37d27172df758",
+  "modified": "2026-12-07T16:27:33-08:00"
  },
  "gusto-payroll-fees": {
   "hash": "ac8a6c9ec57c0a11907ca2517bd6eb6d",
@@ -256,8 +256,8 @@
   "modified": "2026-12-07T15:00:32-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "a6569b7bd50998a401dbb6fb0f025678",
-  "modified": "2026-12-07T16:23:04-08:00"
+  "hash": "e5661e0d6b10689fc532d8189686db83",
+  "modified": "2026-12-07T16:27:33-08:00"
  },
  "quickbooks-payroll-fees": {
   "hash": "b21dfd1ec15a22fede4422d2bde9d0a3",
@@ -596,8 +596,8 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "c6e8f9a172135b008c9cb461ce83dce1",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "488e296c256bb773d27059fa7ce89003",
+  "modified": "2026-12-07T16:27:33-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
   "hash": "3ad6e27e09672ce14cfab240677c8872",
