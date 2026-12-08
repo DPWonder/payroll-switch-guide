@@ -4,8 +4,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "39d0f15b7808c6900dc6432d1e28095b",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "0fbb0c6c90eea47971c0458a669d3b16",
+  "modified": "2026-12-08T05:36:46-08:00"
  },
  "adp-payroll-fees": {
   "hash": "a441d432aa331d0b9a75a38981ea570d",
@@ -148,8 +148,8 @@
   "modified": "2026-12-04T15:30:44-08:00"
  },
  "how-long-does-it-take-to-switch-payroll-providers": {
-  "hash": "698b2677ca38f76a3ecabd2e46598f8e",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "19c5c2dd93162adcc36024ba01408cb7",
+  "modified": "2026-12-08T05:36:46-08:00"
  },
  "how-long-to-keep-payroll-records": {
   "hash": "544a10eb9a6fdfc8c531a5f16c7cc015",
@@ -276,8 +276,8 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "de135bbcfba6f1380353026aea8b92db",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "7aadebf13eb6e9458c33a63616bafdb3",
+  "modified": "2026-12-08T05:36:46-08:00"
  },
  "quickbooks-payroll-fees": {
   "hash": "b21dfd1ec15a22fede4422d2bde9d0a3",
@@ -616,8 +616,8 @@
   "modified": "2026-12-08T04:57:57-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "efadde15d291a5c345c4117bab936f5a",
-  "modified": "2026-12-07T16:29:08-08:00"
+  "hash": "ac174a0475981dd56f71dd1a136cc984",
+  "modified": "2026-12-08T05:36:46-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
   "hash": "3ad6e27e09672ce14cfab240677c8872",

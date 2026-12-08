@@ -174,7 +174,7 @@ The full text of every page is also in 14 files of under 200 KB each, listed und
 - [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 11 pages, 193 KB.
 - [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 4 pages, 125 KB.
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 180 KB.
-- [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 13 pages, 194 KB.
+- [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 13 pages, 193 KB.
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 6 pages, 76 KB.
 - [Switching to one provider (part 1 of 2)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 176 KB.
 - [Switching to one provider (part 2 of 2)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 11 pages, 196 KB.

@@ -1,6 +1,6 @@
 ---
 title: How much does QuickBooks Payroll cost per month?
-seo_title: QuickBooks Payroll pricing {{n:year}}: what does it cost a month?
+seo_title: How much does QuickBooks Payroll cost per month in {{n:year}}?
 slug: quickbooks-payroll-cost
 type: question
 dated: reading

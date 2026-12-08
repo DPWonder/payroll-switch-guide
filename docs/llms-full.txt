@@ -4311,11 +4311,11 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
 Checked: 2026-12-08
 
-On December 8, 2026, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 7, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 7, 2026). For small businesses, Gusto's switching page said less than seven days (read December 7, 2026) and Rippling's said 1-3 weeks for most (read December 7, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
+On December 8, 2026, payroll providers' own pages put the time it takes to switch payroll providers at anywhere from 2 days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 7, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 7, 2026). For small businesses, Gusto's switching page said less than seven days (read December 7, 2026) and Rippling's said 1-3 weeks for most (read December 7, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
-## How long each stage of a payroll switch takes, in the providers' own figures
+## How long does each stage of switching payroll providers take?
 
 No page read here times every stage; each row gives the times the pages that name that stage put on it.
 
@@ -7504,7 +7504,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-08
 
-On December 8, 2026, no IRS page this site has read set a deadline for switching payroll providers, and 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3)). Each provider's own wording is listed below with its source and the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 8, 2026). Each provider's own wording is listed below with its source and the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -7512,7 +7512,7 @@ So for most providers there is no published sign-up deadline. What their pages g
 
 There is no single date. The pages read give the pieces to count back from, in this order:
 
-1. **The first January payday.** 
+1. **The first January payday.** The entries on Form W-2 must be based on wages paid during the calendar year. The IRS example: if an employee worked from December 13, 2026, through December 26, 2026, and the wages for that period were paid on January 1, 2027, those wages go on the 2027 Form W-2. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 2. **The new provider's submission deadline for that payday.** SurePayroll's year-end article says to work backward from the first January payday and its payroll submission deadline, which it puts at several business days before payday, and says October "is not a hard deadline" ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026).
 3. **The new provider's setup time.** Each provider's own figure is in the table below.
 4. **The last 2026 payday.** Square's guide says to keep the last pay date of the old year with the old provider, paid by December 31, and make the first pay date of the new year with the new one ([Square's guide to switching payroll providers](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026).
@@ -7873,7 +7873,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/adp-payroll-cost/
 Checked: 2026-12-08
 
-On December 7, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) showed no dollar price for any plan; it asks for a quote. Other ADP products showed a price on ADP's own pages: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. (That line is from [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.) ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. (That line is from [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.) What the pricing page showed, as read: Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales).
+On December 7, 2026, ADP's own pages showed a monthly price for two of its payroll products and none for RUN Powered by ADP, its payroll for 1-49 employees: [Roll by ADP](https://www.rollbyadp.com/pricing) was $59 per month plus $7 per employee, and [ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), for a single employee, started at $500 per year, which its page calls approximately $42 per month (read December 7, 2026). RUN's four packages showed no dollar price on [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 7, 2026); each has a "Get Pricing" button, so a RUN price comes from an ADP quote.
 
 ## How much does ADP payroll cost per month, product by product?
 

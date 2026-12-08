@@ -1343,7 +1343,9 @@ def expand(body, pages_by_type):
             return SITE
         if kind == "official":
             key, _, i = arg.partition(",")
-            return official_line(key, int(i or 0))
+            if not official(key.strip(), int(i or 0)):   # 12-08: a missing row printed nothing (Jan 1 page step 1, 12-07 to 12-08)
+                raise SystemExit(f"{m.group(0)}: no such row in research/official.csv")
+            return official_line(key.strip(), int(i or 0))
         if kind == "oday":
             # {{oday:<question>,<i>}}: the day that official row was read, so an opening's date follows the reading
             # instead of being typed. A missing row stops the build rather than printing a wrong date.

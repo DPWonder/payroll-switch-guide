@@ -6,11 +6,11 @@ dated: reading
 checked: 2026-12-02
 description: Payroll providers' own pages state switching times from 2 days (ADP, some customers) to three months (Paycom). Each one's wording, dated and linked.
 ---
-On {{n:day}}, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read {{pday:adp,time_stated}}), and Paycom's implementation page said most organizations are implemented within three months (read {{pday:paycom,time_stated}}). For small businesses, Gusto's switching page said less than seven days (read {{pday:gusto,time_stated}}) and Rippling's said 1-3 weeks for most (read {{pday:rippling,time_stated}}). Each of the {{n:n}} providers this site reads is listed below in its own words; several gave no overall time.
+On {{n:day}}, payroll providers' own pages put the time it takes to switch payroll providers at anywhere from 2 days to about three months ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read {{pday:adp,time_stated}}), and Paycom's implementation page said most organizations are implemented within three months (read {{pday:paycom,time_stated}}). For small businesses, Gusto's switching page said less than seven days (read {{pday:gusto,time_stated}}) and Rippling's said 1-3 weeks for most (read {{pday:rippling,time_stated}}). Each of the {{n:n}} providers this site reads is listed below in its own words; several gave no overall time.
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
-## How long each stage of a payroll switch takes, in the providers' own figures
+## How long does each stage of switching payroll providers take?
 
 No page read here times every stage; each row gives the times the pages that name that stage put on it.
 
