@@ -128,6 +128,7 @@ TriNet's own page, read December 7, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement) (read December 7, 2026)
 - [TriNet: trinet.com/legal/msa](https://www.trinet.com/legal/msa) (read December 7, 2026)
 - [TriNet: trinet.com/support](https://www.trinet.com/support) (read December 7, 2026)
+- [TriNet: trinet.com/partners/accountants](https://www.trinet.com/partners/accountants) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

@@ -834,6 +834,100 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# What do payroll providers offer accountants and bookkeepers who move clients' payroll?
+
+Source: https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/
+Checked: 2026-12-08
+
+On December 8, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 8, 2026).
+
+An accountant or bookkeeper who moves several clients from one payroll provider to another meets the same switch many times: the same records to bring, the same year-end filings to settle, and a new provider's own setup. Most providers run a programme for firms, and what it gives differs: free payroll for the firm, a portal that shows every client, a discount passed to the client, or a revenue share or referral fee paid to the firm. This page lists what each provider's own page for accountants said on the day it was read, with a link. A firm that takes a revenue share or referral fee from a provider it recommends may owe its clients a disclosure under its own professional rules. It is information, not tax, legal or payroll advice; ask your accountant or your professional body about your own case.
+
+What every provider asks a new customer to bring is on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/), and the timing of a January start is on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+## What each provider's page for accountants said
+
+### Rippling
+
+The Rippling Partner Program for accounting firms gives the firm free payroll for itself, free certifications, CPE and SHRM credits, preferred Rippling discounts for its clients that are only available through Rippling Partners, and a progressive revenue share or a reseller programme with partner billing; higher partner tiers bring higher revenue share or reseller discounts. Source: [rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program), read December 8, 2026.
+
+### OnPay
+
+OnPay's Partner Program gives accountants and bookkeepers free payroll for their own firm, a choice between passing a discount to clients or taking a revenue share, free CPE credits and an accountant dashboard; OnPay says its payroll team handles setup and migration of client data for free. Source: [onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/), read December 8, 2026.
+
+### Patriot Software
+
+Patriot gives accounting firms discounted pricing tiers that deepen as the firm has more clients; with six or more active clients the firm's own accounting and payroll software is free. Co-branding and 2-day expedited direct deposit for the firm and its approved clients are free. Source: [patriotsoftware.com/accountants](https://www.patriotsoftware.com/accountants/), read December 8, 2026.
+
+### QuickBooks Payroll
+
+Intuit's partner program for accountants is free and open to any accounting, bookkeeping or tax professional that uses Intuit products; members sign up for the free Intuit Accountant Suite. Higher tiers need at least one active certification a year (QuickBooks Online Level 1, QuickBooks Payroll or Intuit Enterprise Suite) and at least one client on QuickBooks Online or Intuit Enterprise Suite. The page names three years of revenue share and a Client Transfer Tool for consolidating consoles. Source: [quickbooks.intuit.com/accountants/propartner-program](https://quickbooks.intuit.com/accountants/propartner-program/), read December 8, 2026.
+
+### ADP
+
+ADP's Accountant Revenue Share Program is for accounting and bookkeeping practices: up to 75% revenue share for referring eligible ADP solutions (payroll, HR, benefits, tax credits, Clover point of sale and more) to their clients, paid over a twelve-month period and excluding discounts, with one portal to track referral status and incoming payments. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 8, 2026.
+
+### Paychex
+
+Enrollment in the AICPA/Paychex Partner Program is free for accounting professionals. New Paychex payroll clients referred by their CPA through the program get a credit of up to one month free on a Paychex Flex payroll package for their first 30 days. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 8, 2026.
+
+### Paylocity
+
+Paylocity's Accountant Advantage Program offers discounts on products, services and integration setup, a choice of partnering as a reseller or through revenue share, and a partner portal with dashboards of clients' new hires, terminations, 401(k), headcount and turnover. Source: [paylocity.com/who-we-serve/partners/accountants](https://www.paylocity.com/who-we-serve/partners/accountants/), read December 8, 2026.
+
+### Deel
+
+There is no cost to become a Deel Partner. Certified Deel Partners get a Partner Portal for moving between client accounts and tracking deadlines and payroll runs, can create new client organizations from it, and clients can grant them access to their organization for onboarding and payroll operations. Source: [deel.com/partner/accounting](https://www.deel.com/partner/accounting/), read December 8, 2026.
+
+### SurePayroll
+
+SurePayroll's programme for accountants is a reseller (white-label) arrangement: clients see the firm's logo and colours in their payroll portal, the firm manages all client payrolls from one dashboard, and onboarding support is free. Source: [surepayroll.com/industry/accountants](https://www.surepayroll.com/industry/accountants), read December 8, 2026.
+
+### TriNet
+
+TriNet lets accountants offer clients discounted pricing on TriNet administrative fees, or earn referral fees instead. Source: [trinet.com/partners/accountants](https://www.trinet.com/partners/accountants), read December 8, 2026.
+
+Gusto, Justworks, Paycor and Paycom also have partner pages for accountants or advisors; they are not on this page yet, so their programmes are not described here.
+
+## Who should not switch now
+
+- A firm moving a client in December that has not agreed, in writing, with the old provider who files that client's W-2s and fourth-quarter returns. What each provider says about that is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- A firm that has not read the programme terms behind a revenue share or discount: the pages above describe the programmes, and the terms set who qualifies and when anything is paid.
+- A client whose own contract with its old provider sets a notice period or a renewal date that has not been checked. The notice each provider states is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+- Anyone unsure what a switch does to a client's own taxes or filings: a question for an accountant.
+
+## Quick answers
+
+### Do payroll providers give accountants free payroll for their own firm?
+
+Some say so on their pages for accountants, read December 8, 2026: Rippling and OnPay name free payroll for the partner firm, and Patriot Software says a firm with six or more active clients uses its accounting and payroll software free. The other pages read named discounts, portals, revenue share or referral fees instead.
+
+### Can an accountant manage several clients' payroll from one login?
+
+Several providers' pages, read December 8, 2026, describe one: Deel's Partner Portal for moving between client accounts, Paylocity's partner portal with client dashboards, SurePayroll's single dashboard for all client payrolls, and OnPay's accountant dashboard. What each portal does is on the provider's page linked above.
+
+### Do payroll providers pay accountants for referring clients?
+
+Several pages read December 8, 2026 name a revenue share or referral fee: ADP (up to 75% revenue share, paid over twelve months), Rippling, OnPay, Paylocity, QuickBooks and TriNet. Others name a discount for the client instead, and OnPay lets the firm choose. The amounts and conditions are set in each programme's terms.
+
+## Sources
+
+- [Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program)
+- [OnPay: payroll for accountants](https://onpay.com/payroll/software/accountants/)
+- [Patriot Software: accountants](https://www.patriotsoftware.com/accountants/)
+- [Intuit: QuickBooks partner program for accountants](https://quickbooks.intuit.com/accountants/propartner-program/)
+- [ADP: Accountant Revenue Share Program](https://info.adp.com/lp=11737)
+- [Paychex: partner program for accounting professionals](https://www.paychex.com/accounting-professionals/partner-program)
+- [Paylocity: accountants](https://www.paylocity.com/who-we-serve/partners/accountants/)
+- [Deel: accounting partners](https://www.deel.com/partner/accounting/)
+- [SurePayroll: accountants and partners](https://www.surepayroll.com/industry/accountants)
+- [TriNet: accountants](https://www.trinet.com/partners/accountants)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # What is on a payroll provider switching checklist?
 
 Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
@@ -1194,81 +1288,5 @@ The IRS page on outsourcing payroll duties, read on December 8, 2026, strongly s
 - [OnPay: Terms of Service](https://onpay.com/terms-of-service/)
 - [Square: General Terms](https://squareup.com/us/en/legal/general/ua)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# How much does Roll by ADP cost per month?
-
-Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-08
-
-On December 8, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
-
-Roll by ADP is a separate payroll app from ADP's RUN packages for small businesses; on the same day ADP's page for RUN showed no dollar price, which is covered on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). This page states what Roll's own pricing page, terms page and FAQ said, each line with the day it was read and its source. It works out no total and does not set one ADP product against another. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## How much does Roll by ADP cost per month?
-
-Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other plan or tier is shown. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 8, 2026.
-
-Roll by ADP's terms call the $59 a month a base fee for the whole company, and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
-
-Roll's FAQ answers 'How much does Roll cost?' with: free for the first 3 months, then $59/month + $7/employee. No other price, plan or tier appears in the FAQ or on the pricing page read the same day. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
-
-## What do the three free months require?
-
-Roll by ADP: 'Three months free*'. The terms limit it to clients in the United States that have not bought or processed payroll with Roll before. The trial begins when company setup is complete and the terms are accepted. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
-
-After the trial, Roll charges $59 a month plus $7 per paid worker from the next monthly billing cycle unless the customer cancels. A customer that starts payroll and then stops or cancels during the trial forfeits the time left and any future free offer. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
-
-No end date is given: the terms call it a limited time offer that ADP may withdraw at any time. It needs direct debit of fees, cannot be transferred, and added services or features may carry fees even during the trial. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
-
-## How is Roll billed, and is there a contract?
-
-Roll's FAQ says the fee is deducted from the company bank account each month, and the employee fee is not charged for an employee who is not paid in a given month. A second company on the same account pays its own monthly and per-employee fees. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
-
-Roll's FAQ says next-day direct deposit is offered, and same-day direct deposit or instant transfer carries a per-transaction fee. The FAQ gives no amount for that fee. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
-
-Roll's FAQ says there is no annual contract, and that 30 days' notice is required to cancel the account. Its terms say cancelling is done inside the app through the chat. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
-
-## What does the price cover?
-
-The pricing page lists what the one price covers, including: unlimited payroll runs, taxes calculated, deducted and paid, W-2 and 1099 workers, payroll in all 50 states, direct deposit or company check, new hire reporting and garnishments. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 8, 2026.
-
-Roll's FAQ says it calculates payroll taxes each pay period, files them and remits payment, files W-2s and 1099-NEC, and can be used by a company that has only contractors. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
-
-## Can a business move to Roll partway through the year?
-
-Roll's FAQ says a business that already ran payrolls this year can sign up: it provides a few details, and Roll reflects the earlier payroll payments and tax deductions on workers' year-end tax statements. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
-
-Roll's pages read that day did not say who files the forms for wages the earlier provider paid. What the IRS says about W-2s after a change of provider is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-
-## Who should not switch now
-
-- An employer that reads "three months free" as free whatever happens: the terms say stopping or cancelling payroll during the trial forfeits the time left.
-- An employer under a contract with a notice period at its current provider.
-- An employer partway through a quarter that has not asked its accountant who files that quarter's returns.
-
-## Quick answers
-
-### Is Roll by ADP the same as ADP's RUN payroll?
-
-No. Roll by ADP has its own site and its own pricing page with one published price. ADP's RUN packages are on adp.com, and that page showed no dollar price on the day it was read.
-
-### Does Roll by ADP charge for an employee who was not paid that month?
-
-Roll's FAQ says the employee fee is not charged for an employee who is not paid in a given month.
-
-### Does Roll by ADP have a contract?
-
-Roll's FAQ says there is no annual contract and that 30 days' notice is required to cancel.
-
-## Sources
-
-- [Roll by ADP pricing page](https://www.rollbyadp.com/pricing)
-- [Roll by ADP terms for the three free months](https://www.rollbyadp.com/en/terms)
-- [Roll by ADP FAQ](https://www.rollbyadp.com/en/faqs)
-- [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

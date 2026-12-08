@@ -148,6 +148,7 @@ Deel's own page, read December 7, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 7, 2026)
 - [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 7, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 7, 2026)
+- [Deel: deel.com/partner/accounting](https://www.deel.com/partner/accounting/) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

@@ -153,6 +153,7 @@ QuickBooks Payroll's own page, read December 7, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US) (read December 8, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/re...](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US) (read December 8, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US) (read December 8, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/accountants/propartner-program](https://quickbooks.intuit.com/accountants/propartner-program/) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

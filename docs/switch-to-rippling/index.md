@@ -192,6 +192,7 @@ Rippling's own page, read December 7, 2026, said: You can switch to Rippling at 
 - [Rippling: app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll) (read December 7, 2026)
 - [Rippling: rippling.com/compare/rippling-vs-gusto](https://www.rippling.com/compare/rippling-vs-gusto) (read December 7, 2026)
 - [Rippling: rippling.com/platform/integrations](https://www.rippling.com/platform/integrations) (read December 8, 2026)
+- [Rippling: rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

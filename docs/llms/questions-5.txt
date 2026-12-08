@@ -4,6 +4,82 @@
 
 The full text of 8 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
+# How much does Roll by ADP cost per month?
+
+Source: https://payrollswitchguide.com/roll-by-adp-cost/
+Checked: 2026-12-08
+
+On December 8, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
+
+Roll by ADP is a separate payroll app from ADP's RUN packages for small businesses; on the same day ADP's page for RUN showed no dollar price, which is covered on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). This page states what Roll's own pricing page, terms page and FAQ said, each line with the day it was read and its source. It works out no total and does not set one ADP product against another. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## How much does Roll by ADP cost per month?
+
+Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other plan or tier is shown. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 8, 2026.
+
+Roll by ADP's terms call the $59 a month a base fee for the whole company, and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
+
+Roll's FAQ answers 'How much does Roll cost?' with: free for the first 3 months, then $59/month + $7/employee. No other price, plan or tier appears in the FAQ or on the pricing page read the same day. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
+
+## What do the three free months require?
+
+Roll by ADP: 'Three months free*'. The terms limit it to clients in the United States that have not bought or processed payroll with Roll before. The trial begins when company setup is complete and the terms are accepted. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
+
+After the trial, Roll charges $59 a month plus $7 per paid worker from the next monthly billing cycle unless the customer cancels. A customer that starts payroll and then stops or cancels during the trial forfeits the time left and any future free offer. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
+
+No end date is given: the terms call it a limited time offer that ADP may withdraw at any time. It needs direct debit of fees, cannot be transferred, and added services or features may carry fees even during the trial. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 8, 2026.
+
+## How is Roll billed, and is there a contract?
+
+Roll's FAQ says the fee is deducted from the company bank account each month, and the employee fee is not charged for an employee who is not paid in a given month. A second company on the same account pays its own monthly and per-employee fees. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
+
+Roll's FAQ says next-day direct deposit is offered, and same-day direct deposit or instant transfer carries a per-transaction fee. The FAQ gives no amount for that fee. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
+
+Roll's FAQ says there is no annual contract, and that 30 days' notice is required to cancel the account. Its terms say cancelling is done inside the app through the chat. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
+
+## What does the price cover?
+
+The pricing page lists what the one price covers, including: unlimited payroll runs, taxes calculated, deducted and paid, W-2 and 1099 workers, payroll in all 50 states, direct deposit or company check, new hire reporting and garnishments. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 8, 2026.
+
+Roll's FAQ says it calculates payroll taxes each pay period, files them and remits payment, files W-2s and 1099-NEC, and can be used by a company that has only contractors. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 8, 2026.
+
+## Can a business move to Roll partway through the year?
+
+Roll's FAQ says a business that already ran payrolls this year can sign up: it provides a few details, and Roll reflects the earlier payroll payments and tax deductions on workers' year-end tax statements. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
+
+Roll's pages read that day did not say who files the forms for wages the earlier provider paid. What the IRS says about W-2s after a change of provider is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## Who should not switch now
+
+- An employer that reads "three months free" as free whatever happens: the terms say stopping or cancelling payroll during the trial forfeits the time left.
+- An employer under a contract with a notice period at its current provider.
+- An employer partway through a quarter that has not asked its accountant who files that quarter's returns.
+
+## Quick answers
+
+### Is Roll by ADP the same as ADP's RUN payroll?
+
+No. Roll by ADP has its own site and its own pricing page with one published price. ADP's RUN packages are on adp.com, and that page showed no dollar price on the day it was read.
+
+### Does Roll by ADP charge for an employee who was not paid that month?
+
+Roll's FAQ says the employee fee is not charged for an employee who is not paid in a given month.
+
+### Does Roll by ADP have a contract?
+
+Roll's FAQ says there is no annual contract and that 30 days' notice is required to cancel.
+
+## Sources
+
+- [Roll by ADP pricing page](https://www.rollbyadp.com/pricing)
+- [Roll by ADP terms for the three free months](https://www.rollbyadp.com/en/terms)
+- [Roll by ADP FAQ](https://www.rollbyadp.com/en/faqs)
+- [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # I missed January 1. Can I still switch payroll providers in the first quarter of 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
@@ -753,126 +829,5 @@ Payroll is reported by the date wages are paid, so the practical start is your f
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
 - [IRS: EFTPS, the Electronic Federal Tax Payment System](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# Who files Form 941 for the quarter I switch payroll providers?
-
-Source: https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
-Checked: 2026-12-08
-
-On December 7, 2026, payroll providers' own pages described four ways to settle the quarter of a switch: the employer settles which provider files it (Paychex, Paylocity), in writing for Paycom and Patriot Software; each provider files for the payrolls it ran (SurePayroll); the new provider takes the quarter's unemployment taxes (OnPay, Justworks Payroll, Toast Payroll); or the old provider refunds the quarter's tax money and the new one collects it again (Rippling's 2021 switch guide, Square's blog) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
-
-On December 7, 2026, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So the IRS does not pick between the old provider and the new one. One return covers the quarter under the employer's own number, and which provider prepares it is settled between the employer and the two providers. Some providers state their own rule on their public pages. This page lists what the IRS and each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## What the IRS says
-
-- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Not stated. The Form 941 instructions do not discuss two payroll service providers running payroll under the same employer EIN in one quarter. What they do say: file once per quarter; Pub. 15 section 16 says PSPs and reporting agents act under the employer's EIN. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-
-Both payroll service providers act under the employer's own number. So whichever one prepares the quarter's return needs the other's figures for that quarter.
-
-For an employer on the semiweekly deposit schedule, the return also carries a schedule by payday:
-
-- Semiweekly schedule depositors file Schedule B with Form 941, listing tax liability for each day wages were paid. An employer that became semiweekly during the quarter completes Schedule B for the entire quarter. Not needed if line 12 is under $2,500. Source: [IRS, irs.gov/instructions/i941sb](https://www.irs.gov/instructions/i941sb).
-
-## Which periods each provider is authorized for
-
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- Form 8655 (Rev. January 2024): authority starts with the period entered on lines 15, 16 or 18 and continues indefinitely until the taxpayer or the agent terminates or revokes it. Nothing is authorised for earlier periods. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-
-The period written on the new provider's Form 8655 is where its authority starts. More on that form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
-
-## Who files the quarter of the switch, in each provider's words
-
-Each provider's own pages, joining it and leaving it, with the day each page was read.
-
-| Provider | What its own page says about the switch quarter | Read |
-|---|---|---|
-| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | Joining: the prior provider files completed quarters and Gusto files from the quarter that holds the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Its example: join May 7, the old provider files Q1, Gusto files Q2. Leaving for a new provider: Gusto refunds the outstanding tax balance, stops future tax payments and filings, and you confirm which quarter the new provider takes over. | [December 6, 2026](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto) (joining); [December 2, 2026](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto) (leaving) |
-| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | Joining mid-quarter: tell the current provider, and make sure it does not file the current quarter's unemployment taxes, because OnPay makes that filing. Its mid-year guide says that mid-quarter the old and new providers each handle part of the tax work, and that filings from earlier in the year belong to the provider used at that time. Leaving: when cancelling you are asked how OnPay is to handle filings for the rest of the tax year. | [December 7, 2026](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay); [guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/); [leaving](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) |
-| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | Joining mid-quarter: ask the former provider which tax payments and filings it will still make. Square's blog says to have the old provider refund quarterly taxes collected but not submitted, and a new provider like Square Payroll collects and submits them again. Square files W-2s for all employees paid in the current calendar year. Leaving: not stated in its help article or terms. | [December 7, 2026](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers); [help article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) |
-| [Justworks](https://payrollswitchguide.com/switch-to-justworks/) | Justworks Payroll, joining mid-quarter: the old provider pays federal and state withholding in full, and Justworks Payroll asks for a wire for FUTA, SUI and other quarterly taxes already collected that quarter. Leaving Justworks Payroll: you decide whether it or the new provider files the current quarter's returns. Justworks PEO files only for its own period of the year; joining mid-quarter in "client reporting" states, it files an amendment to the previous provider's return. | [December 7, 2026](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports); [leaving](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll); [PEO](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026); [PEO mid-quarter](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding) |
-| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Joining mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account for FUTA and SUTA within two weeks of the first payroll; confirming the prior provider has not already remitted them is the customer's job. Once live, cancel the prior provider's tax filing services. Leaving: the last quarter's Form 941 is not addressed. | [December 7, 2026](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding); [FAQs](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs); [December 5, 2026](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (leaving) |
-| [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | Its 2021 switch guide: mid-quarter, tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; Rippling collects the unpaid liabilities and files the next quarterly documents. Its blog says more than one vendor inside a single quarter makes pulling data and filing taxes messier, and to confirm quarter-end filing responsibilities in writing. Leaving: Rippling has no obligation to make further payroll tax filings after termination. | [December 7, 2026](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf); [blog](https://www.rippling.com/blog/essential-guide-switching-payroll-providers); [blog, in writing](https://www.rippling.com/blog/hr-system-switch-survival-guide); [terms](https://app.rippling.com/legal/payroll) |
-| [Paychex](https://payrollswitchguide.com/switch-to-paychex/) | The business files one Form 941 for the whole quarter, so a mid-quarter switch needs extra care; the employer decides which provider files returns for quarters that end before or during the transition. A new Form 8655 makes the new provider the IRS reporting agent from the period written on it; the old provider keeps authority for earlier periods unless revoked. | [December 7, 2026](https://www.paychex.com/articles/payroll-taxes/form-8655) |
-| [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | A switch on a quarter boundary (April 1, July 1, October 1) gives one provider the full quarter; a mid-quarter switch splits filing, and who files the switch-quarter 941 is decided in writing by both providers. Its payroll tax page says Paycom handles quarterly Forms 941 for current clients, including one that starts mid-quarter. | [December 7, 2026](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/); [tax page](https://www.paycom.com/software/payroll-tax-management/) |
-| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | Its blog guide: decide in writing which provider files the final quarter's 941 and state returns, and avoid overlap; it gives no fixed rule of Patriot's own. Full Service: the customer picks a tax filing start date, and a prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Leaving Full Service: Patriot files and deposits through the end date you choose. | [December 7, 2026](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/); [help](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service); [leaving](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product) |
-| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. A mid-quarter switch also needs quarter-to-date totals. | [December 7, 2026](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) |
-| [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/) | The customer decides which company handles tax filings based on timing, and tells both providers. At the end of a quarter, the new provider processes and files the new quarter's taxes. Mid-quarter is not addressed. | [December 7, 2026](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) |
-| [Remote](https://payrollswitchguide.com/switch-to-remote/) | Its US transition guide (updated about two years before it was read): for mid-year transitions, have the old provider file its final 941/944 and settle pending tax liabilities, and confirm Remote takes over ongoing filings such as Form 941/944 and state unemployment. Which quarter that final return covers is not stated. | [December 7, 2026](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide) |
-| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Joining: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter. Leaving: the month you cancel decides the last filings. Cancel in April, July or October and Wave completes that month's quarterly payments and filings; cancel in February, March, May, June, August, September, November or December and it files no quarter-end forms. | [December 7, 2026](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave); [leaving](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave) |
-| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Joining: unpaid tax liabilities from the previous provider's payrolls that fall in an open tax period are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Which provider files the quarter in which the switch happens is not stated. | [December 7, 2026](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit); [tax forms](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch) |
-| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Leaving: on termination Paycor is not responsible for further payroll tax deposits or filings; on request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms. Joining: mid-quarter adds complexity to quarterly filings; who files is not stated. | [December 5, 2026](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (leaving); [December 7, 2026](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) |
-
-ADP, QuickBooks Payroll, Deel and TriNet are not in this table: the pages read did not say who files the quarter of a switch.
-## If one side is a PEO
-
-A professional employer organization (PEO) may pay wages under its own number. Then the quarter is not one return:
-
-- If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-
-Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
-
-## What providers say they file after a customer leaves
-
-This is the old provider's side of the same question, from each provider's own pages or terms on leaving.
-
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** If you pick 'switching to a new payroll provider': Gusto refunds the outstanding tax balance, stops all future tax payments and filings, and the new provider handles them. You share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly and year-end returns, including Form 940, W-2s and 1099s (fees apply). No: Gusto refunds overpaid taxes and you file everything. The choice covers all filings, not some. Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
-- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
-- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
-- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/bdq0ybt3r5ih" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-leaving_who_files_after">Request a Rippling demo (referral link)</a>
-- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
-- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Justworks Payroll files under your company's own EIN, and you decide: whether Justworks Payroll or the new provider produces W-2s and 1099s, files the current quarter's returns and the annual returns, and whether state returns are marked 'final' to close the state accounts. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Full-Service Payroll: you choose the end date. Patriot files and deposits payroll taxes through that date; cancel before year-end without a December 31 end date and Patriot does not handle year-end filings. Choose 12/31 and it files the fourth quarter and year-end. Patriot may not file W-2s for you, depending on your cancellation date; you generate the forms in the software and handle the filing if Patriot does not. Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), [help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription), [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
-- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
-- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
-- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
-- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** For current clients only: Paycom says it handles quarterly Forms 941 and annual Forms 940, including for a client that starts mid-quarter. The page says nothing about who files once a client has left. Source: [paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/), read December 7, 2026.
-- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/faqs](https://www.trinet.com/faqs), [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 7, 2026.
-- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
-
-Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
-
-## Who should not switch now
-
-- An employer that has no written answer from both providers on which one files the Form 941 for the quarter of the switch.
-- An employer that cannot give the provider that will file the pay and tax figures for every payday the other provider ran in that quarter.
-- An employer on the semiweekly deposit schedule that cannot get the old provider's tax liability for each payday of the quarter. The IRS says Schedule B lists it day by day.
-- An employer whose old provider has not said whether it will still file anything once the account is closed.
-- Anyone unsure what a switch does to their own filings: ask your accountant first.
-
-## Quick answers
-
-### Can both payroll providers file a Form 941 for the same quarter?
-
-The IRS instructions say to file Form 941 only once for each quarter. Gusto's page on tax responsibilities when switching, read on December 2, 2026, said only one provider may file a given quarter and that a second filing is rejected.
-
-### Who files Form 941 if I switch payroll providers mid-quarter?
-
-The IRS instructions read on December 2, 2026 do not say: they do not discuss two payroll service providers in one quarter. It is settled between the employer and the two providers, and each provider's own wording is listed on this page. The IRS says using a payroll service provider does not relieve the employer of its duties.
-
-### When is Form 941 due for the quarter of a switch?
-
-Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). The dates go by the quarter, whichever provider prepares the return. For a switch that starts after January 1, 2027, what each provider says about the first quarter is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
-
-## Sources
-
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: Instructions for Schedule B (Form 941)](https://www.irs.gov/instructions/i941sb)
-- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
-- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.
