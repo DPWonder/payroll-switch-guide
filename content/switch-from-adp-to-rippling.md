@@ -12,6 +12,18 @@ This page puts two sets of statements side by side and stops there: what ADP's o
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](/switch-to-adp/). The move in the other direction is on [How do I switch from Rippling to ADP?](/switch-from-rippling-to-adp/).
 
+## ADP to Rippling, in order, from both providers' own pages
+
+In short: ADP's RUN terms let either side end the agreement with at least 30 days' written notice, and Rippling's pricing page says Rippling can import and analyze year-to-date payroll data from the previous provider. The order below puts those statements together; each step names the page it comes from.
+
+1. **Give ADP written notice early.** ADP's RUN terms (effective February 12, 2026) say either party can end the agreement at any time with at least thirty days' prior written notice; no early termination fee is named, and invoiced fees stay payable ([ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026). Rippling's switching guide also says to tell the old provider you are moving rather than just stopping payroll ([Rippling: switching payroll providers](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026).
+2. **Pick the quarter Rippling takes over.** Rippling's pricing page says you can switch at any time, including mid-year; its switching guide calls the start of a year or of a quarter the simplest time and says more than one provider inside one quarter makes filing messier ([Rippling: pricing FAQ](https://www.rippling.com/pricing), read December 7, 2026).
+3. **Set up Rippling while ADP still runs payroll.** Rippling's small-business page says an Implementation Manager guides the import of employee data, benefits setup and the first payroll run, free of charge ([Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026); Rippling's pricing FAQ says it can import and analyze the year-to-date payroll data from the previous provider.
+4. **Download your ADP records before the agreement ends.** ADP's terms say access to RUN ends when the agreement ends; Document Vault files can be downloaded for "a limited amount of time" (no number given), and I-9 access ends on the termination date.
+5. **Settle who files the quarter.** ADP's terms do not say who files the quarter's returns or the year's W-2s after a client leaves, and say the client stays responsible for timely filing and payment of payroll taxes. A 2021 Rippling switch guide says that mid-quarter you tell the previous provider someone else will file the quarterly taxes, then enter the unpaid liabilities in Rippling, which files the next quarterly documents ([Rippling: switch guide, PDF](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf)).
+
+Not stated on the pages read: how Rippling reaches the ADP history. ADP's switching PDFs answered "Access Denied" to us, and Rippling's help centre needs a sign-in, so ask both providers.
+
 ## Leaving ADP: what ADP's own pages say
 
 ### How ADP says to cancel
