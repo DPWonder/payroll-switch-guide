@@ -2204,6 +2204,38 @@ def yes_no_html(url):
             f'it missed something</a> (a Google form with your answer filled in; press Send. No name or email asked.)</p>')
 
 
+# V. Say something in one press (words7 helper, 2026-12-08). No stranger had written since the box went live on 12-04:
+# the links above open the form and still ask for a Send there (two steps, a new page), and the footer line is below
+# where most visits stop. This box sits on the page itself, where the quick answers end: one press on Yes, No or
+# Something is missing sends that answer, or one typed line and Send. It posts to the same form (ASK_FORM, same two
+# fields: 226594696 the answer, 368672093 the page) and opens Google's own "recorded" page in a new tab, so the reader
+# keeps this page; a crawler follows links but does not press buttons, so nothing is sent without a person.
+ASK_POST = ASK_FORM.rsplit("/", 1)[0] + "/formResponse"
+ASK_TAPS = [("Yes", "Yes, it answered my question."), ("No", "No, it did not answer my question."),
+            ("Something is missing", "Something is missing.")]
+
+
+def ask_box_html(url):
+    e = html.escape
+    sent = ("this.closest('.ask-box').classList.add('sent');"
+            "window.gtag&&gtag('event','ask_sent',{page_path:location.pathname,transport_type:'beacon'})")
+    form = (f'<form method="post" action="{ASK_POST}" target="_blank" accept-charset="utf-8" onsubmit="{sent}">'
+            f'<input type="hidden" name="entry.368672093" value="{e(url)}">')
+    taps = "".join(f'<button type="submit" name="entry.226594696" value="{e(v)}">{e(k)}</button>' for k, v in ASK_TAPS)
+    return (f'<section class="ask-box" aria-labelledby="ask-q">\n<p class="eyebrow">One question</p>\n'
+            f'<p class="ask-q" id="ask-q">Did this page answer what you came to find?</p>\n'
+            f'{form}<p class="ask-taps">{taps}</p></form>\n'
+            f'{form}<label for="ask-what">What were you trying to find? One line is enough.</label>'
+            f'<p class="ask-line"><input type="text" id="ask-what" name="entry.226594696" required minlength="2" '
+            f'maxlength="500" autocomplete="off"><button type="submit">Send</button></p></form>\n'
+            f'<p class="ask-done" role="status">Sent. Thank you; the team reads every answer.</p>\n'
+            f'<p class="ask-note">Each press sends one answer to a Google form the team reads; it opens in a new tab. '
+            f'No name or email is asked. Please leave out personal and payroll details.</p>\n</section>\n')
+
+
+ASK_KINDS = ("question", "provider", "tracker", "offers")
+
+
 AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* side by side|How much does [^<]* cost per month"
                           r"|[^<]*plans and prices, in its own terms|What [^<]* charges, as its pricing page)")
 
@@ -2237,6 +2269,13 @@ def page_html(pg, published, modified=None):
     ask_url = ASK_FORM if nf else f"{ASK_FORM}?usp=pp_url&amp;entry.368672093={urllib.parse.quote(url, safe='')}"
     kind = pg.get("type", "site")
     home = pg["slug"] == "index"
+    if not nf and not home and kind in ASK_KINDS:     # V: the one-press box where the quick answers end
+        if not pg.get("cta") and body.lstrip().startswith("<p>"):   # the one-line Yes/No under the opening, where missing
+            body = body.replace("</p>", "</p>\n" + yes_no_html(url), 1)
+        q = body.find('id="quick-answers"')
+        n = body.find("<h2", q) if q >= 0 else -1
+        n = n if n >= 0 else body.find('<h2 id="sources">')
+        body = body[:n] + ask_box_html(url) + body[n:] if n >= 0 else body + "\n" + ask_box_html(url)
     wide = kind in ("tracker", "offers")
     rail = "" if (home or wide) else toc_html(body)
     if home:        # the provider index: the name set large, the searcher's question under it (same link, same words)
