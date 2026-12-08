@@ -44,7 +44,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer QuickBooks Payroll states
 
-**Limited-time price.** QuickBooks Payroll's pages read on December 7, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
+**Limited-time price.** QuickBooks Payroll's pages read on December 8, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
 
@@ -104,7 +104,7 @@ Import article says help from a payroll expert is offered at no extra cost (book
 
 What QuickBooks Payroll's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** QuickBooks Payroll's pages read on December 7, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
+**Limited-time price.** QuickBooks Payroll's pages read on December 8, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
 

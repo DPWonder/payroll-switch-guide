@@ -1,9 +1,9 @@
 # How do I switch to Patriot Software, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
+On December 8, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 
 **How long a switch takes, from Patriot Software's own pages:** Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Every reading on timing, with its link, is under "How long Patriot Software says a switch takes" below.
 
@@ -91,7 +91,7 @@ QuickBooks import: Patriot recalculates Social Security, Medicare, FUTA and SUTA
 
 Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist" guide (form; not opened). Does not handle Schedule H for household employers under Full Service; does not remit garnishments or child support. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 7, 2026.
 
-## What Patriot Software charges, as its pricing page showed on December 7, 2026
+## What Patriot Software charges, as its pricing page showed on December 8, 2026
 
 Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 
@@ -134,15 +134,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Patriot Software?
 
-Patriot Software's own page, read December 7, 2026, said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.
+Patriot Software's own page, read December 8, 2026, said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.
 
 ### What does Patriot Software need from my old payroll provider?
 
-Patriot Software's own page, read December 7, 2026, said: Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655.
+Patriot Software's own page, read December 8, 2026, said: Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655.
 
 ### Can I switch to Patriot Software in the middle of the year?
 
-Patriot Software's own page, read December 7, 2026, said: Switching allowed at any time: new year, mid-year or end of a quarter. Starting mid-year requires entering all earlier current-year payroll history, even for quarters the customer filed itself, so W-2s are accurate. Full Service: customer picks a tax filing start date; choosing a past date may incur a back-filing fee for each month back-filed (amount not stated). A prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Blog guide lists April 30, July 31, October 31 and January 31 as dates to keep in mind for a quarter-end switch, and advises agreeing in writing which provider files the final quarter and which runs the last/first payroll.
+Patriot Software's own page, read December 8, 2026, said: Switching allowed at any time: new year, mid-year or end of a quarter. Starting mid-year requires entering all earlier current-year payroll history, even for quarters the customer filed itself, so W-2s are accurate. Full Service: customer picks a tax filing start date; choosing a past date may incur a back-filing fee for each month back-filed (amount not stated). A prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Blog guide lists April 30, July 31, October 31 and January 31 as dates to keep in mind for a quarter-end switch, and advises agreeing in writing which provider files the final quarter and which runs the last/first payroll.
 
 ## Sources
 
@@ -164,6 +164,8 @@ Patriot Software's own page, read December 7, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product) (read December 7, 2026)
 - [Patriot Software: patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/) (read December 7, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription) (read December 7, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383304-deduction-a...](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits) (read December 8, 2026)
+- [Patriot Software: patriotsoftware.com/payroll/training/help/retirement-plan...](https://www.patriotsoftware.com/payroll/training/help/retirement-plan-integrations/) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

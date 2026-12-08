@@ -1,9 +1,9 @@
 # How do I switch to Square Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-square-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
+On December 8, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
 
 **How long a switch takes, from Square Payroll's own pages:** Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Every reading on timing, with its link, is under "How long Square Payroll says a switch takes" below.
 
@@ -99,7 +99,7 @@ Guarantee: if a tax agency notice results from an error made by Square Payroll, 
 
 If the business type changes and the IRS issues a new EIN, a new Square Payroll account is needed; tax caps reset and W-2s must be filed under both EINs. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 7, 2026.
 
-## What Square Payroll charges, as its pricing page showed on December 7, 2026
+## What Square Payroll charges, as its pricing page showed on December 8, 2026
 
 Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
 
@@ -144,15 +144,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Square Payroll?
 
-Square Payroll's own page, read December 7, 2026, said: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date.
+Square Payroll's own page, read December 8, 2026, said: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date.
 
 ### What does Square Payroll need from my old payroll provider?
 
-Square Payroll's own page, read December 7, 2026, said: Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date.
+Square Payroll's own page, read December 8, 2026, said: Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date.
 
 ### Can I switch to Square Payroll in the middle of the year?
 
-Square Payroll's own page, read December 7, 2026, said: Sign-up is described as quick even when switching in the middle of the year; a midyear switch requires the prior payroll history (year-to-date wages, earnings report, former employees paid this year). Mid-quarter: ask the former provider which tax payments and filings it will still make. Blog says the old provider should refund quarterly taxes collected but not submitted, and a new provider like Square Payroll re-collects and submits those taxes. Amendment Service does not support amendments for concurrent payroll (running payroll through two payroll companies at the same time).
+Square Payroll's own page, read December 8, 2026, said: Sign-up is described as quick even when switching in the middle of the year; a midyear switch requires the prior payroll history (year-to-date wages, earnings report, former employees paid this year). Mid-quarter: ask the former provider which tax payments and filings it will still make. Blog says the old provider should refund quarterly taxes collected but not submitted, and a new provider like Square Payroll re-collects and submits those taxes. Amendment Service does not support amendments for concurrent payroll (running payroll through two payroll companies at the same time).
 
 ## Sources
 
@@ -171,6 +171,7 @@ Square Payroll's own page, read December 7, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions) (read December 7, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua) (read December 7, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll) (read December 7, 2026)
+- [Square Payroll: squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

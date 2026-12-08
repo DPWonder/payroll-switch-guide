@@ -81,6 +81,8 @@ If the old provider pays the last wages of 2026 and the new provider pays the fi
 
 If the new provider runs any December payroll, the 2026 wages are split between two systems. The IRS says the same federal tax data must not be reported twice, so one of two things has to happen: the new provider loads the year's history and prepares one W-2 per employee, or each provider prepares a W-2 for the wages it paid. Which one applies is in the provider lists above and in your contracts.
 
+How a new provider loads the year's history, and what its pages say happens when the history is wrong, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
+
 A professional employer organization (PEO) is a different case, because it may report wages under its own employer identification number:
 
 - If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).

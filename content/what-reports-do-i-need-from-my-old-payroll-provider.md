@@ -41,7 +41,11 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 
 Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 
+What happens to employees' 401(k) deductions, and to the deposits a 401(k) plan expects, is on [What happens to 401(k) deductions when I switch payroll providers?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+
 Some lists are shorter when the new provider starts with the first payroll of a new year. Each provider's own wording is above.
+
+How these reports become the new system's year-to-date history, and who does the entry, is on [How do I enter prior payroll history when I switch payroll providers?](/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Why the new provider asks for the year so far
 

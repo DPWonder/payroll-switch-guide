@@ -6,11 +6,12 @@ This file is long. The same pages in parts of under 200 KB each:
 
 - The home page and about this site: https://payrollswitchguide.com/llms/start.txt
 - Read every day: https://payrollswitchguide.com/llms/daily.txt
-- Questions about switching payroll (part 1 of 5): https://payrollswitchguide.com/llms/questions.txt
-- Questions about switching payroll (part 2 of 5): https://payrollswitchguide.com/llms/questions-2.txt
-- Questions about switching payroll (part 3 of 5): https://payrollswitchguide.com/llms/questions-3.txt
-- Questions about switching payroll (part 4 of 5): https://payrollswitchguide.com/llms/questions-4.txt
-- Questions about switching payroll (part 5 of 5): https://payrollswitchguide.com/llms/questions-5.txt
+- Questions about switching payroll (part 1 of 6): https://payrollswitchguide.com/llms/questions.txt
+- Questions about switching payroll (part 2 of 6): https://payrollswitchguide.com/llms/questions-2.txt
+- Questions about switching payroll (part 3 of 6): https://payrollswitchguide.com/llms/questions-3.txt
+- Questions about switching payroll (part 4 of 6): https://payrollswitchguide.com/llms/questions-4.txt
+- Questions about switching payroll (part 5 of 6): https://payrollswitchguide.com/llms/questions-5.txt
+- Questions about switching payroll (part 6 of 6): https://payrollswitchguide.com/llms/questions-6.txt
 - Payroll basics: https://payrollswitchguide.com/llms/basics.txt
 - What one provider charges (part 1 of 2): https://payrollswitchguide.com/llms/costs.txt
 - What one provider charges (part 2 of 2): https://payrollswitchguide.com/llms/costs-2.txt
@@ -87,6 +88,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 - [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/)
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
@@ -101,6 +103,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
 - [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
+- [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
 - [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
 - [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 - [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
@@ -909,6 +912,8 @@ Referral link beside Buddy Punch: This is a referral link. If your business beco
 ## Bringing over this year's pay history
 
 What each provider asks for from the old provider is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/), and whether its staff enter the history for you is on each provider's own page on this site.
+
+How the history goes into the new system, typed in, uploaded from reports or entered by the provider's staff, and what the providers' pages say happens when it is wrong, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## What the IRS says that applies to any mid-year switch
 
@@ -4904,6 +4909,134 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# How do I enter prior payroll history when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/
+Checked: 2026-12-08
+
+On December 7, 2026, Gusto's and Patriot Software's own help pages said payrolls run earlier in the same calendar year must be entered when the new account is set up, so that the year's tax filings and Forms W-2 come out right ([Gusto, Enter previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins); [Patriot Software, Entering payroll history](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard)).
+
+"Prior payroll", "payroll history" and "year-to-date (YTD) wages" are the names providers use for the same thing: what each employee was paid, and what was withheld and paid in tax, from January 1 up to the first payday with the new provider. This page sets out how that history gets into the new system (typed in by you, uploaded from reports, or entered by the provider's staff), what each provider's own pages said about it, why the IRS forms depend on it, and what the pages say happens when it is wrong. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Do you need to enter history at all?
+
+It depends on the first payday with the new provider. The providers' pages read on December 7, 2026 put it this way:
+
+- **First payday in January:** Rippling's guide says a start on January 1 needs no prior-year wages entered, and Paylocity's says the same of a year-end switch. Square's guide, under setting the first pay date of the new year with Square, says that if the first pay period with Square is set after January 1, no previous payroll history needs to be reported. SurePayroll's year-end guide says a January start generally needs no import of prior-year wages or tax deposits. Sources: [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), [Square](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end).
+- **First payday at the start of a later quarter:** Rippling's and Paylocity's guides both say the history for the year so far still has to be transferred. Sources: [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/).
+- **First payday in the middle of a quarter:** the year's history is needed, and Patriot Software's page adds that each payroll in a quarter that is still open is entered by its own pay date. Source: [Patriot Software](https://help.patriotsoftware.com/en/articles/15590338-how-to-accurately-enter-payroll-history-when-starting-mid-year).
+
+Patriot's wizard page says the step can be skipped only when no payrolls have been run yet this year, and Wave's help page says that once you answer Yes to having paid people this year, setup cannot be finished without the history and the answer cannot be changed afterwards. Sources: [Patriot Software](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard), [Wave](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history).
+
+Whether to start on January 1, at a quarter or mid-quarter is covered on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
+## Three ways the history gets in
+
+Read on December 7, 2026, the providers' own pages describe three ways, and some providers use more than one:
+
+| How | What the provider's own page said | Whose page |
+|---|---|---|
+| The provider's staff enter it from your reports | OnPay's Implementation team does the entry from the year-to-date payroll reports you send. SurePayroll's staff help move the payroll history at no cost. Deel's Payroll Implementation Manager imports a CSV of the previous provider's payroll data, and the client confirms the tax amount due. | [OnPay](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), [SurePayroll](https://www.surepayroll.com/switch), [Deel](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) |
+| You upload the old provider's reports and the new system builds the history | QuickBooks Payroll builds team and pay history from reports exported from ADP, Paychex or Gusto, and a QuickBooks payroll expert reviews the import before you confirm it. Gusto's payroll transfer automation uploads past payroll records from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex, only during onboarding. Justworks Payroll takes history reports in an onboarding task. | [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), [Gusto](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports) |
+| You type it in yourself | Gusto: check date by check date during onboarding. Patriot Software: one employee at a time, oldest pay date first, with file import only from QuickBooks Online or QuickBooks Desktop reports. Wave: by hand per pay period, or by importing pay reports. Square: each W-2 employee's exact year-to-date gross wages, no estimates, plus the old provider's filings or paycheck reports. | [Gusto](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), [Patriot Software](https://help.patriotsoftware.com/en/articles/18548274-how-to-import-payroll-history-from-quickbooks-online-or-quickbooks-desktop), [Wave](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), [Square](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) |
+
+Two details from those pages change what you collect before the switch. Gusto's transfer automation does not set up deductions, contributions or other pay items, so those are set up separately. Toast Payroll's onboarding page says to add employees who left earlier in the year, so that their year-to-date wages and taxes are in the year's filings such as Forms W-2 ([Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs)). Which reports each provider asks for is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## What each provider's pages say about payroll history
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Existing payroll and employee data can be carried over through a payroll data migration process. The customer provides prior payroll data (year-to-date wages, taxes, deductions, recent history); ADP support can help add it. Most complete the switch online on their own. Says ADP helps with all the data transfers and system setup, whether you switch mid-year or at year-end. Year-to-date figures and payroll history are not mentioned by name. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex says it helps pull historical data directly from the previous payroll system (it says it can 'often' do this), audits back to the beginning of the year, and balances year-to-date payroll data while running the first few payrolls. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [rippling.com/pricing](https://www.rippling.com/pricing), [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-history_migration">Request a quote from Rippling (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** OnPay's payroll team migrates all prior wages and employee data for free. The pricing table lists free migration of prior wage and employee data as included in the base plan. If staff were already paid this year, the customer sends payroll reports for year-to-date wages and OnPay's Implementation team does the entry. Entering workers and entering year-to-date payroll details are treated as two separate things. Source: [onpay.com/payroll/software/switch-payroll-companies](https://onpay.com/payroll/software/switch-payroll-companies/), [help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-e...](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: customer sends the YTD report; Justworks uses it to track FICA and FUTA and wage base limits so tax already paid is not charged twice. Without it the company cannot recover overpaid employer taxes; employees may still get refunds on their own returns. Payroll-only: customer uploads history reports in an onboarding task; Justworks Payroll records the previous payroll history so the year's filings and W-2s or 1099s are correct. Cost of this not stated. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Yes, for midyear switches: the customer enters each W-2 employee's exact year-to-date gross wages (no estimates) and uploads the old provider's filings and/or paycheck reports during setup. Square says the history is needed so employee taxes are calculated correctly. Page gives report-download steps for Intuit Payroll / QuickBooks Online and Desktop Payroll, ADP (RUN Payroll), Paychex, Gusto, SurePayroll, Heartland Payroll and Toast Payroll; for an accountant or other provider, ask for an Excel or PDF report. Draft W-2 wages combine regular payroll runs, off-cycle payments, payroll history transferred from a previous provider, and benefits. If the first pay period with Square is set after January 1, no previous payroll history needs to be reported. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Current-year payroll history (payrolls paid outside Patriot) must be entered so W-2s and wage-base limits are right. Entered one employee at a time, oldest pay date first. If no payrolls yet this year, the step can be skipped. Open quarters: each payroll entered by its own pay date. Closed quarters: individual entries or one lump sum dated the last day of the quarter. Semiweekly federal depositors must enter every pay date for the whole year. No $0 or future-dated entries. File import of history exists only for QuickBooks Online Payroll (Payroll Details report) and QuickBooks Desktop (Payroll Detail Review report), CSV or .xlsx up to 10 MB, rolling out in stages. Any other previous provider: history is entered manually. Patriot checks entered history against its own tax settings; if amounts differ it requires tax adjustments, and accepting them is mandatory to approve history. Approved history cannot be edited: it must be voided via live support and re-entered. Source: [help.patriotsoftware.com/en/articles/15426963-entering-pa...](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard), [help.patriotsoftware.com/en/articles/15590338-how-to-accu...](https://help.patriotsoftware.com/en/articles/15590338-how-to-accurately-enter-payroll-history-when-starting-mid-year), [help.patriotsoftware.com/en/articles/18548274-how-to-impo...](https://help.patriotsoftware.com/en/articles/18548274-how-to-import-payroll-history-from-quickbooks-online-or-quickbooks-desktop), [help.patriotsoftware.com/en/articles/15861554-why-payroll...](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Step 4 says SurePayroll's staff will help move the customer's payroll history at no cost. Says its team will work with the customer to move all existing payroll information into the SurePayroll account, including when switching mid-year. Mid-year: its onboarding team transfers existing payroll data at no cost. January start: generally no import of prior-year wages or tax deposits. A later section says 'you or your new payroll provider' imports the year-to-date data. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Year-end switch: no need to enter prior-year employee wages. Quarter-end switch: historical employee data must still be transferred. Mid-year: data must be migrated; Paylocity says it gives concierge services and customizable support. Cost not stated. Small business FAQ answers yes to helping migrate data from the old system. Payroll page lists support in switching and migrating data from other vendors. Whether year-to-date figures are loaded, and any fee, is not stated. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation Manager from a CSV of the previous provider's payroll data; the client confirms the tax amount due. Year-to-date is not named in that step. Cost of this step: not stated. Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost. Source: [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), read December 7, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Yes for go-lives during the tax year: Remote loads payroll history from the start of the tax year up to the period before go-live (YTD), then processes the month before go-live alongside the current provider and compares results. No payments are made in that parallel run. Says existing financial-year data can be brought into the platform 'depending on your needs', and that setup replicates the current payroll process including benefits and deductions. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor says it takes payroll and employee data from the previous provider and builds the database; 'Collect & load year-to-date wage and tax data' is a Deliver-phase step. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 7, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Paycom's team migrates data; its Historical Data service extracts and uploads older HR/payroll records for the client during implementation. Checklist: new provider validates YTD against old registers. Source: [paycom.com/implementation](https://www.paycom.com/implementation/), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** If payrolls were run earlier in the calendar year, enter that history during setup; only current year-to-date amounts are needed. Import pay reports or enter them by hand per pay period. Once the first payroll is approved, the history cannot be updated (Support can help with errors). If you answer Yes to having paid people this year, setup cannot be completed without entering the history; the Yes/No choice cannot be changed after Continue. Wave calculates Social Security and Medicare from the other amounts entered. Source: [support.waveapps.com/hc/en-us/articles/36231224334228--US...](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** During onboarding, the Toast Payroll team asks for the prior provider's credentials to export employee-related data and quarterly wage and tax information into Toast Payroll. Switching mid-year: add employees terminated earlier in the year so their year-to-date wages and taxes are in the annual filings such as W-2s; Toast Payroll needs a complete record of all wages paid during the calendar year. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No page read says whether or how payroll history or year-to-date wages from the previous provider are entered or imported. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
+
+Providers whose pages did not state this when read: TriNet.
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+## Why the year-to-date figures matter to the IRS forms
+
+A payroll service provider files under your own employer identification number, so the year's wages are one employer's wages, whichever system paid them. The new system can only stop or start a tax at the right point if it knows what was paid before it:
+
+- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+At year end the Forms W-2 for the whole year have to agree with the four quarterly Forms 941, including the quarters the old provider filed. The IRS instructions for Forms W-2 and W-3, read on December 8, 2026, say:
+
+- The 2026 General Instructions for Forms W-2 and W-3 say to reconcile the amounts in boxes 2, 3, 5 and 7 of all 2026 Forms W-3 with the yearly totals of the quarterly Forms 941, and that when amounts on the Forms W-2 and W-3 filed with SSA differ from the Forms 941 filed with the IRS, the employer will be contacted to resolve the discrepancies. Amounts may differ for valid reasons; the employer should find out whether they are valid and keep its reconciliation information. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- To reduce discrepancies, the same instructions list checks that include: make sure the social security wage amount for each employee does not exceed the 2026 wage base of $184,500; make sure the amounts on Form W-3 are the totals from the Forms W-2; and compare income tax withheld, social security and Medicare wages, and social security and Medicare taxes with the four quarterly Forms 941, whose tax amounts should be about twice those on Form W-3. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+Square's help page on Forms W-2 says its draft W-2 wages combine regular payroll runs, off-cycle payments, payroll history transferred from a previous provider and benefits ([Square](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s)). Who sends the W-2s in the year of a switch is on [Who files W-2s if I switch payroll providers?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## If the history entered was wrong
+
+The pages read say a mistake is easier to fix before the first payroll in the new system than after it:
+
+- Wave's help page, read on December 7, 2026, says that once the first payroll is approved the history cannot be updated, and that Wave Support can help with errors ([Wave](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history)).
+- Gusto's page says that after the first Gusto payroll, earlier payrolls go in through its separate non-Gusto payroll flow instead of the setup step ([Gusto](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins)).
+- Patriot Software, read on December 8, 2026:
+
+Approved payroll history cannot be edited directly; it is voided and entered again. When entered history differs from Patriot's own tax figures, accepting the tax adjustments is required to approve the history, and it updates the history but does not trigger automatic tax payments. If returns were already filed with wrong figures, Patriot says to file an amended return and deposit any taxes with the proper agencies to avoid penalties, working with the previous payroll provider on those corrections. Source: [help.patriotsoftware.com/en/articles/15861554-why-payroll...](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments), read December 8, 2026.
+
+If the history was entered twice and two Forms W-2 went out for one employee, the IRS instructions describe the fix:
+
+- If two Forms W-2 were filed for one employee under the same EIN and year when only one should have been, the fix is one Form W-2c with a Form W-3c. The instructions give a worked example ($20,000 correct, $30,000 wrong) with two ways to enter it. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+Some providers' pages describe a check before the first payroll. Remote's says it loads the year's history and then processes the month before go-live alongside the current provider and compares the results, with no payments made ([Remote](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote)). Rippling's guide describes a pay run comparison report that sets the last paycheck from the old system beside the first one Rippling calculates, line by line ([Rippling](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf)). More on that kind of check is on [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- An employer that cannot get year-to-date reports from its current provider for every employee paid this year, including people who have left: the provider pages read ask for that history once payrolls have been run this year.
+- An employer with an amended return or a correction still open with its current provider. Patriot's page says corrections to returns already filed are worked out with the previous provider.
+- An employer whose first payday with the new provider is only days away and has not yet compared the entered year-to-date totals with the old payroll register. Wave's page says the history cannot be updated once the first payroll is approved.
+- Anyone unsure what entering, or not entering, the history does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How do I enter prior payroll history in a new payroll system?
+
+The provider pages read on December 7, 2026 describe three ways: their staff enter it from your year-to-date reports (OnPay, SurePayroll, Deel), you upload the old provider's reports and the system builds the history (QuickBooks Payroll from ADP, Paychex or Gusto; Gusto from QuickBooks, ADP Run or Paychex), or you type it in pay date by pay date (Gusto, Patriot Software, Wave). Which way applies depends on the new provider and on which provider you are leaving.
+
+### Do I need to enter payroll history if I switch payroll providers on January 1?
+
+Rippling's and Paylocity's guides, read on December 7, 2026, say a start on January 1 or at year end needs no prior-year wages entered, and SurePayroll's says a January start generally needs no import of prior-year wages or tax deposits. Once payrolls have been run this year, the pages read ask for this year's history, and Rippling's and Paylocity's say that holds even for a start at the beginning of a quarter.
+
+### What happens if my year-to-date payroll history is wrong after I switch?
+
+Wave's help page says history cannot be updated once the first payroll is approved, and Patriot Software's says approved history has to be voided and entered again. Patriot's page adds that if returns were already filed with wrong figures, an amended return is filed and any taxes are deposited with the proper agencies, working with the previous provider. The IRS W-2 instructions name Form W-2c, with Form W-3c, as the fix when two Forms W-2 were filed for one employee where only one should have been.
+
+## Sources
+
+- [Gusto: Enter previous payrolls during account setup](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins)
+- [Gusto: Payroll transfer automation](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants)
+- [Patriot Software: Entering payroll history in the wizard](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard)
+- [Patriot Software: Why payroll history may require tax adjustments](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments)
+- [QuickBooks Payroll: Import employee pay history from ADP, Paychex or Gusto](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US)
+- [Wave: Enter your payroll history](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history)
+- [Square: Sign up for Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # How do I give a new payroll provider access to my state tax accounts?
 
 Source: https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/
@@ -5966,10 +6099,12 @@ A step list says what to do, not how long it takes or what to bring. Those readi
 - The records each provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 - The time each provider states: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 - A switch during the year: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Putting in this year's pay history: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 - A switch for the new year: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 - The test payroll: [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
 - State tax accounts: [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - Employees' withholding forms: [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+- 401(k) deductions and deposits: [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
 - The pay schedule: [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 - Checking the old provider's last deposits: [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - Telling employees: [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
@@ -6338,6 +6473,8 @@ Notice periods and contract terms for leaving a provider are on [How much notice
 - The IRS page 'Outsourcing payroll duties' also says an employer who believes a bill or notice results from a problem with its payroll service provider should contact the IRS as soon as possible: by the number on the bill, by writing to the IRS office that sent it, by calling 800-829-4933, or at a local IRS office. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
 - IRS Tax Tip 2023-65 also says an unreliable or fraudulent payroll provider can lead to missed deposits, theft or returns not being filed, and that the business stays legally responsible for reporting and paying the taxes due even if it sent the funds to the provider. Source: [IRS, irs.gov/newsroom/picking-the-right-third-party-payroll-se...](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses).
 - If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+
+Employees' 401(k) contributions withheld from pay follow a separate Labor Department deposit rule, set out with what payroll providers' pages say on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
 
 ## The questions in one list
 
@@ -6723,6 +6860,127 @@ No. Providers are listed alphabetically, and the planner only compares the time 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - Each provider's own page is linked beside its reading in the planner above.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What happens to 401(k) deductions when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/
+Checked: 2026-12-08
+
+On December 8, 2026, the Labor Department's rule at 29 CFR 2510.3-102 said 401(k) contributions withheld from employees' pay become plan money as soon as they can reasonably be separated from the employer's own funds, with a 7-business-day safe harbor for plans with fewer than 100 participants ([eCFR, 29 CFR 2510.3-102](https://www.ecfr.gov/current/title-29/section-2510.3-102)).
+
+A 401(k) plan and a payroll system are two different things. The plan is held with a 401(k) provider or recordkeeper; the payroll system withholds each employee's contribution from pay and sends it, with any company match, to the plan. The payroll providers' pages read for this page describe keeping an existing plan when payroll moves, through a connection between the two systems or through a deduction set up by hand. So at a switch, the deduction has to be set up again in the new payroll system, the plan has to be told where its money and data will now come from, and the deposits have to keep reaching the plan on time. This page sets out what the Labor Department and the IRS say about those deposits and the yearly limit, and what each payroll provider's own page said about 401(k) deductions. It is information, not tax, legal or payroll advice; ask your plan administrator and your accountant about your own case.
+
+## When the withheld money has to reach the plan
+
+The rule is about the employer's plan, whichever payroll provider withholds the money; the regulation's own first example is an employer that uses an outside payroll processing service. The Labor Department regulation and the IRS 401(k) fix-it guide, read on December 8, 2026, say:
+
+- Labor Department regulation 29 CFR 2510.3-102(a) says amounts an employer withholds from wages for a participant's contribution to a plan become plan assets as of the earliest date they can reasonably be segregated from the employer's general assets. For a plan with fewer than 100 participants at the start of the plan year, an amount deposited with the plan by the 7th business day after the day it would have been paid in cash is treated as on time; the rule calls this a safe harbor. Source: [U.S. Department of Labor (29 CFR), ecfr.gov/current/title-29/section-2510.3-102](https://www.ecfr.gov/current/title-29/section-2510.3-102).
+- The same regulation, paragraph (b), says that for a pension plan such as a 401(k) the date can in no event be later than the 15th business day of the month after the month in which the amounts would otherwise have been paid to the participant in cash. Its first example is an employer with a 30-participant 401(k) that uses an outside payroll processing service: the service sends deduction information within 1 business day of payday, the employer checks it, and the withheld contributions reach the plan's trust on the 7th business day after payday, which meets the safe harbor. Source: [U.S. Department of Labor (29 CFR), ecfr.gov/current/title-29/section-2510.3-102](https://www.ecfr.gov/current/title-29/section-2510.3-102).
+- IRS '401(k) Plan fix-it guide - You haven't timely deposited employee elective deferrals' says the employer is responsible for contributing participants' deferrals to the plan trust, and tells employers to coordinate with their payroll provider to determine the earliest date deferrals can reasonably be segregated from general assets and to set up procedures to deposit by that date. It says the 15th-business-day rule is not a safe harbor but the maximum deadline. A late deposit can be both an operational mistake and a prohibited transaction; the initial excise tax on a prohibited transaction is 15% of the amount involved for each year. Source: [IRS, irs.gov/retirement-plans/401k-plan-fix-it-guide-you-haven...](https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-you-havent-timely-deposited-employee-elective-deferrals).
+
+At a switch, the first payrolls on the new system are the ones where a deposit route is new: new bank details, a new file or connection, a new person checking it. The IRS guide's advice to coordinate the deposit date with the payroll provider applies to the new provider from its first payroll.
+
+## The yearly limit and the deductions taken before the switch
+
+The 401(k) limit is per employee per year, not per payroll system. The IRS pages read on December 8, 2026 say:
+
+- IRS 'Retirement topics - 401(k) and profit-sharing plan contribution limits' says the limit on employee elective deferrals to traditional and safe harbor 401(k) plans is $24,500 in 2026. A person generally adds together the elective deferrals made to all plans to see whether the limit is passed, and a plan's own terms may set a lower limit. Source: [IRS, irs.gov/retirement-plans/plan-participant-employee/retire...](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits).
+- The 2026 W-2 instructions say elective deferrals to a section 401(k) plan are reported in box 12 with code D, and are also reported in box 3 (social security wages) even though they are not included in box 1. Their worked example for 2026 shows an employee who deferred $26,500, more than the $24,500 limit: the full $26,500 is reported with code D, and the amount over the limit is not reported in box 1. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The same IRS page says an employee who has an excess deferral (elective deferrals to all plans above the year's limit) should notify the plan administrator before April 15 of the following year to have the excess, adjusted for earnings, paid out from the plan; the April 15 date is not tied to the due date of the employee's tax return. Source: [IRS, irs.gov/retirement-plans/plan-participant-employee/retire...](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits).
+
+So the 401(k) deductions the old provider took this year count toward the same limit as the ones the new provider takes, and the Form W-2 for the year shows the year's deferrals in box 12 with code D. Patriot Software's page below says it tracks the calendar-year total itself. How that history is entered, and who enters it, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
+
+## What each payroll provider's page said about 401(k) deductions
+
+Each section below is what that provider's own page said, with the day it was read. Gusto's and ADP's pages on 401(k) and payroll could not be read on December 8, 2026, so they are not summarized here; ask them directly.
+
+### QuickBooks Payroll
+
+A retirement plan deduction or company match is set up on each employee's profile (Deductions & contributions, Retirement Plans, then the plan type, with the provider or plan name as the paycheck description and any annual maximum). Supported types include 401(k) and Roth 401(k) with their catch-up versions, SIMPLE IRA, 403(b) and SARSEP. The help article says amounts contributed to a retirement plan must be reported on Form W-2. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US), read December 8, 2026.
+
+For a QuickBooks 401(k) by Vestwell plan, the 401(k) partner sets up the automatic payroll deductions; the contributions are deducted from employees' paychecks and the employer pays the 401(k) provider directly. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/re...](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US), read December 8, 2026.
+
+### OnPay
+
+OnPay names two 401(k) partners whose plans sync with it, Betterment at Work and Vestwell: contributions sync every pay period, and employee and payroll data move between the two systems. Source: [onpay.com/schedule/401k-partners](https://onpay.com/schedule/401k-partners), read December 8, 2026.
+
+For other plans, a 401(k) deduction is set up from OnPay's deduction templates, added to each employee, and paid to the plan by direct deposit if the plan accepts it. Before that, OnPay lists questions to ask the plan administrator: does it accept ACH deposits from a third-party payroll provider, what routing and account numbers each employee's contributions go to, and what must appear in the memo field. The company match must also be sent to the retirement administrator, with the deferral or separately. Source: [help.onpay.com/hc/en-us/articles/360049936392-Set-up-dire...](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions), read December 8, 2026.
+
+### Justworks
+
+For a 401(k) plan outside Justworks, the help centre gives three steps: keep employee census information current with the 401(k) provider; enter each employee's contribution changes in Justworks by hand as manual deductions; and send the 401(k) provider census and payroll information after every payroll, for example by uploading Justworks' retirement report. Manually deducted amounts stay in the company's bank account for the company to send to the provider; Justworks does not transfer them to a third party. Source: [help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k), read December 8, 2026.
+
+### Paychex
+
+Paychex says its 401(k) plans connect with more than 100 payroll companies through its partner Payroll Integrations (the page names ADP, Paylocity and QuickBooks Online among them), at no extra charge for Paychex retirement customers. Payroll is run as usual; Payroll Integrations converts the payroll data and sends it on, and the retirement money is collected by Paychex Retirement Services. Paychex tells Payroll Integrations about contribution or loan changes, and the payroll company is then told to adjust withholding. Source: [go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations), read December 8, 2026.
+
+### Square Payroll
+
+Square Payroll's 401(k) partner is Vestwell; Square Payroll syncs employee contribution deductions from Vestwell for 401(k) and 403(b) plans, but not 401(k) loan repayments, which need a post-tax deduction. If manual 401(k) deductions were already set up in Square Payroll, deactivate them after Vestwell setup, or employees may have duplicate retirement deductions. Source: [squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits), read December 8, 2026.
+
+### Patriot Software
+
+Patriot applies the IRS elective deferral limit to employee 401(k) and Roth 401(k) deductions by itself: it tracks the calendar-year total, including the combined year-to-date total when one employee has two deductions of the same type, and stops the deduction when the limit is reached. Employer contributions are not capped automatically; the employer sets that limit. Source: [help.patriotsoftware.com/en/articles/15383304-deduction-a...](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits), read December 8, 2026.
+
+Patriot names Vestwell as its preferred 401(k) provider, with a free integration with Patriot Payroll and discounts for Patriot customers who sign up with Vestwell. Source: [patriotsoftware.com/payroll/training/help/retirement-plan...](https://www.patriotsoftware.com/payroll/training/help/retirement-plan-integrations/), read December 8, 2026.
+
+### Rippling
+
+Rippling's integrations page describes keeping payroll and a 401(k) provider in sync: contribution choices are sent to the 401(k) provider and then pulled into Rippling Payroll. It does not say which 401(k) providers connect or what happens to an existing plan's deductions at a switch. Source: [rippling.com/platform/integrations](https://www.rippling.com/platform/integrations), read December 8, 2026.
+
+## Points to check at the switch, from the pages read
+
+| Point | What the page read said | Source |
+|---|---|---|
+| Will the plan accept deposits from the new payroll provider? | OnPay lists this as the first question for the plan administrator: does it accept ACH deposits from a third-party payroll provider, and what account numbers and memo line it needs | [OnPay](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions) |
+| Who sends the money to the plan? | Justworks: for an outside plan the amounts stay in the company's account for the company to send. QuickBooks 401(k) by Vestwell: the employer pays the 401(k) provider directly. Paychex: Paychex Retirement Services collects it | [Justworks](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US), [Paychex](https://go.paychex.com/payroll-integrations) |
+| Is the company match included? | OnPay says the match has to be sent to the retirement administrator as well as the employee deferral | [OnPay](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions) |
+| Are 401(k) loan repayments carried over? | Square Payroll's sync with Vestwell does not include loan repayments; they need a post-tax deduction | [Square Payroll](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) |
+| Could a deduction be taken twice? | Square Payroll: manual 401(k) deductions left active next to a synced plan can duplicate deductions | [Square Payroll](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) |
+| Does the plan get the payroll data it needs? | Justworks: send the 401(k) provider census and payroll information after every payroll | [Justworks](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k) |
+| Does the new system stop at the yearly limit? | Patriot Software applies the IRS limit to employee deferrals by itself; employer contributions are capped only if the employer sets a limit | [Patriot Software](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits) |
+
+Other checks for the first payrolls on a new provider are on the [payroll provider switching checklist](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
+
+## Who should not switch now
+
+- An employer whose 401(k) plan administrator has not yet confirmed that it accepts deposits, and the payroll data it needs, from the new payroll provider.
+- An employer with late 401(k) deposits from earlier payrolls that are not yet corrected: the IRS fix-it guide treats a late deposit as a mistake to correct.
+- An employer with employees repaying 401(k) loans through payroll that has not checked how the new system takes those repayments.
+- Anyone unsure what a change of payroll provider does to their own plan: ask the plan administrator and your accountant first.
+
+## Quick answers
+
+### Do I need a new 401(k) plan if I change payroll providers?
+
+The payroll provider pages read on December 8, 2026 describe keeping a plan that sits outside the payroll system: Justworks describes managing an outside 401(k) with manual deductions and a report after every payroll, OnPay describes paying a plan by direct deposit if the plan accepts deposits from a third-party payroll provider, and Paychex says its own 401(k) plans connect with more than 100 payroll companies through its partner Payroll Integrations. Whether your plan and the new payroll system connect is a question for both of them.
+
+### How fast do 401(k) deductions have to reach the plan after payday?
+
+The Labor Department regulation, read on December 8, 2026, says as soon as they can reasonably be separated from the employer's own funds, and in no event later than the 15th business day of the month after the month the pay would have been paid in cash. For a plan with fewer than 100 participants, a deposit by the 7th business day after payday is treated as on time. The IRS fix-it guide says the 15th business day is a maximum, not a safe harbor.
+
+### Who sends 401(k) money to the plan after I switch payroll providers?
+
+The IRS fix-it guide, read on December 8, 2026, says the employer is responsible for getting participants' deferrals to the plan trust, whoever runs payroll. The providers' pages describe different routes: Justworks leaves manually deducted amounts in the company's account for the company to send, QuickBooks' Vestwell help page says the employer pays the 401(k) provider directly, OnPay can pay a plan by direct deposit, and Paychex Retirement Services collects the money for its own plans.
+
+## Sources
+
+- [eCFR: 29 CFR 2510.3-102, Definition of plan assets, participant contributions](https://www.ecfr.gov/current/title-29/section-2510.3-102)
+- [IRS: 401(k) Plan fix-it guide, You haven't timely deposited employee elective deferrals](https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-you-havent-timely-deposited-employee-elective-deferrals)
+- [IRS: Retirement topics, 401(k) and profit-sharing plan contribution limits](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [OnPay: Set up direct deposit for HSA and retirement plan deductions](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions)
+- [Justworks: Managing your outside 401(k)](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k)
+- [Square: Set up 401(k) benefits with Vestwell](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits)
+- [Paychex: Connect our 401(k) plan with your payroll provider](https://go.paychex.com/payroll-integrations)
+- [Patriot Software: Deduction and contribution limits](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits)
+- [QuickBooks: Set up or change a retirement plan](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.
 
@@ -7209,7 +7467,11 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 
 Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 
+What happens to employees' 401(k) deductions, and to the deposits a 401(k) plan expects, is on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+
 Some lists are shorter when the new provider starts with the first payroll of a new year. Each provider's own wording is above.
+
+How these reports become the new system's year-to-date history, and who does the entry, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Why the new provider asks for the year so far
 
@@ -7830,6 +8092,8 @@ Referral link beside Buddy Punch: This is a referral link. If your business beco
 If the old provider pays the last wages of 2026 and the new provider pays the first wages of 2027, the year belongs to one provider and the question is only whether the old one still files after you cancel. Ask it, in writing, before you give notice: some contracts charge for year-end forms, and some stop filing when the account closes. What each provider's own pages say about those charges is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 If the new provider runs any December payroll, the 2026 wages are split between two systems. The IRS says the same federal tax data must not be reported twice, so one of two things has to happen: the new provider loads the year's history and prepares one W-2 per employee, or each provider prepares a W-2 for the wages it paid. Which one applies is in the provider lists above and in your contracts.
+
+How a new provider loads the year's history, and what its pages say happens when the history is wrong, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 A professional employer organization (PEO) is a different case, because it may report wages under its own employer identification number:
 
@@ -9263,7 +9527,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer QuickBooks Payroll states
 
-**Limited-time price.** QuickBooks Payroll's pages read on December 7, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
+**Limited-time price.** QuickBooks Payroll's pages read on December 8, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
 
@@ -9323,7 +9587,7 @@ Import article says help from a payroll expert is offered at no extra cost (book
 
 What QuickBooks Payroll's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** QuickBooks Payroll's pages read on December 7, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
+**Limited-time price.** QuickBooks Payroll's pages read on December 8, 2026 did not state this. Ask QuickBooks Payroll directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
 
@@ -10485,9 +10749,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Paychex, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paychex/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
+On December 8, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
 
 **How long a switch takes, from Paychex's own pages:** The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Every reading on timing, with its link, is under "How long Paychex says a switch takes" below.
 
@@ -10561,7 +10825,7 @@ Paychex has no public help-centre article on switching that could be found: its 
 
 Related companies seen on Paychex's pages: SurePayroll is described as a Paychex subsidiary aimed at small businesses and household employers, and the site menu links a 'Paycor Acquisition' page. Neither was read for this file. Source: [paychex.com](https://www.paychex.com/), read December 7, 2026.
 
-## What Paychex charges, as its pricing page showed on December 7, 2026
+## What Paychex charges, as its pricing page showed on December 8, 2026
 
 Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
 
@@ -10612,15 +10876,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Paychex?
 
-Paychex's own page, read December 7, 2026, said: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
+Paychex's own page, read December 8, 2026, said: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
 
 ### What does Paychex need from my old payroll provider?
 
-Paychex's own page, read December 7, 2026, said: Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence.
+Paychex's own page, read December 8, 2026, said: Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence.
 
 ### Can I switch to Paychex in the middle of the year?
 
-Paychex's own page, read December 7, 2026, said: Says you can switch at any point in the year. Quarter-end or year-end may be more convenient because of business tax filing deadlines; a mid-quarter or mid-year switch may make more sense given your current provider's contract. A mid-quarter switch needs extra care because the business files one Form 941 for the whole quarter. Employer should decide which provider files returns for quarters that end before or during the transition.
+Paychex's own page, read December 8, 2026, said: Says you can switch at any point in the year. Quarter-end or year-end may be more convenient because of business tax filing deadlines; a mid-quarter or mid-year switch may make more sense given your current provider's contract. A mid-quarter switch needs extra care because the business files one Form 941 for the whole quarter. Employer should decide which provider files returns for quarters that end before or during the transition.
 
 ## Sources
 
@@ -10635,6 +10899,7 @@ Paychex's own page, read December 7, 2026, said: Says you can switch at any poin
 - [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 7, 2026)
 - [Paychex: paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms) (read December 7, 2026)
 - [Paychex: paychex.com/support](https://www.paychex.com/support) (read December 7, 2026)
+- [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -10649,9 +10914,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to QuickBooks Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
+On December 8, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
 
 **How long a switch takes, from QuickBooks Payroll's own pages:** No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Every reading on timing, with its link, is under "How long QuickBooks Payroll says a switch takes" below.
 
@@ -10729,7 +10994,7 @@ Fine print: automated tax payments and filings cover federal and state only; loc
 
 Help articles still use the old plan names (Payroll Core, Premium, Elite); the pricing page now sells Workforce Payroll, Workforce Premium, Workforce Elite. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026.
 
-## What QuickBooks Payroll charges, as its pricing page showed on December 7, 2026
+## What QuickBooks Payroll charges, as its pricing page showed on December 8, 2026
 
 Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
@@ -10774,15 +11039,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to QuickBooks Payroll?
 
-QuickBooks Payroll's own page, read December 7, 2026, said: No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run.
+QuickBooks Payroll's own page, read December 8, 2026, said: No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run.
 
 ### What does QuickBooks Payroll need from my old payroll provider?
 
-QuickBooks Payroll's own page, read December 7, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
+QuickBooks Payroll's own page, read December 8, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
 
 ### Can I switch to QuickBooks Payroll in the middle of the year?
 
-QuickBooks Payroll's own page, read December 7, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
+QuickBooks Payroll's own page, read December 8, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
 
 ## Sources
 
@@ -10794,6 +11059,8 @@ QuickBooks Payroll's own page, read December 7, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 7, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) (read December 7, 2026)
 - [QuickBooks Payroll: intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/) (read December 7, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US) (read December 8, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/re...](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -10808,9 +11075,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Rippling, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
+On December 8, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 
 **How long a switch takes, from Rippling's own pages:** Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Every reading on timing, with its link, is under "How long Rippling says a switch takes" below.
 
@@ -10902,7 +11169,7 @@ A step-by-step guide, sample timelines by company size and a go-live checklist a
 
 A 2021 Rippling guide for leaving Intuit Online Payroll gives two ways to bring this year's payroll history: give Rippling access (enter the old login during setup, or add setup@rippling.com as an admin), after which Rippling's team starts the import within four business days; or download the payroll detail reports for employees and for contractors and email them to the Rippling contact. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 7, 2026.
 
-## What Rippling charges, as its pricing page showed on December 7, 2026
+## What Rippling charges, as its pricing page showed on December 8, 2026
 
 Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
 
@@ -10960,15 +11227,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Rippling?
 
-Rippling's own page, read December 7, 2026, said: Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off.
+Rippling's own page, read December 8, 2026, said: Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off.
 
 ### What does Rippling need from my old payroll provider?
 
-Rippling's own page, read December 7, 2026, said: New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census.
+Rippling's own page, read December 8, 2026, said: New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census.
 
 ### Can I switch to Rippling in the middle of the year?
 
-Rippling's own page, read December 7, 2026, said: You can switch to Rippling at any time, including mid-year. Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. A 2021 Rippling switch guide says that when you switch in the middle of a quarter, you tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; you then enter the unpaid tax liabilities in Rippling, which collects them and files the next quarterly documents. It also says to cancel the old service on time so it does not file duplicate or incomplete tax documents.
+Rippling's own page, read December 8, 2026, said: You can switch to Rippling at any time, including mid-year. Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. A 2021 Rippling switch guide says that when you switch in the middle of a quarter, you tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; you then enter the unpaid tax liabilities in Rippling, which collects them and files the next quarterly documents. It also says to cancel the old service on time so it does not file duplicate or incomplete tax documents.
 
 ## Sources
 
@@ -10989,6 +11256,7 @@ Rippling's own page, read December 7, 2026, said: You can switch to Rippling at 
 - [Rippling: app.rippling.com/legal](https://app.rippling.com/legal) (read December 7, 2026)
 - [Rippling: app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll) (read December 7, 2026)
 - [Rippling: rippling.com/compare/rippling-vs-gusto](https://www.rippling.com/compare/rippling-vs-gusto) (read December 7, 2026)
+- [Rippling: rippling.com/platform/integrations](https://www.rippling.com/platform/integrations) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -11001,9 +11269,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to OnPay, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-onpay/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
+On December 8, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
 
 **How long a switch takes, from OnPay's own pages:** Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Every reading on timing, with its link, is under "How long OnPay says a switch takes" below.
 
@@ -11089,7 +11357,7 @@ Billing starts on the 1st or 15th of the first calendar month after enrollment, 
 
 Employees default to a Single/0 tax election unless they or an admin set otherwise. Employee direct deposits show the employer's company name. The help article on year-to-date payroll details (115002801183) could not be read. Source: [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 7, 2026.
 
-## What OnPay charges, as its pricing page showed on December 7, 2026
+## What OnPay charges, as its pricing page showed on December 8, 2026
 
 Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
 
@@ -11131,15 +11399,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to OnPay?
 
-OnPay's own page, read December 7, 2026, said: Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. During setup OnPay recommends choosing a first check date at least one week away, to give its team time to set the account up. Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given.
+OnPay's own page, read December 8, 2026, said: Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. During setup OnPay recommends choosing a first check date at least one week away, to give its team time to set the account up. Time to be ready depends on how many employees there are and whether they were already paid this calendar year. No number of days is given.
 
 ### What does OnPay need from my old payroll provider?
 
-OnPay's own page, read December 7, 2026, said: Customer provides: business and tax details (IDs and rates), authorisation for OnPay to handle tax filings, a bank account for payroll, and prior payroll reports if switching mid-year. State withholding ID, unemployment ID and SUI rate for each state. Some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney. Per worker: legal name, SSN or EIN (ITIN for contractors), birth date, home address, worksite, hire date, pay, department, federal and state withholding elections. The old provider's employee report (e.g. Master Control, Employee Summary) usually holds this. FEIN, a state tax ID for each state obligation, Form 8655 signed by an owner or officer so OnPay can file and deposit taxes, payroll bank account, owner/officer ID and contact details, pay schedule, at least one worksite; payroll history reports if staff were already paid this calendar year. General guide list: staff list with SSNs and addresses, W-4s, garnishments, deductions, current-year Form 941 copies, bank details, tax IDs, state unemployment rates, year-to-date payroll summary by employee and by quarter, accrual balances. Tip: have it ready about 30 days before.
+OnPay's own page, read December 8, 2026, said: Customer provides: business and tax details (IDs and rates), authorisation for OnPay to handle tax filings, a bank account for payroll, and prior payroll reports if switching mid-year. State withholding ID, unemployment ID and SUI rate for each state. Some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney. Per worker: legal name, SSN or EIN (ITIN for contractors), birth date, home address, worksite, hire date, pay, department, federal and state withholding elections. The old provider's employee report (e.g. Master Control, Employee Summary) usually holds this. FEIN, a state tax ID for each state obligation, Form 8655 signed by an owner or officer so OnPay can file and deposit taxes, payroll bank account, owner/officer ID and contact details, pay schedule, at least one worksite; payroll history reports if staff were already paid this calendar year. General guide list: staff list with SSNs and addresses, W-4s, garnishments, deductions, current-year Form 941 copies, bank details, tax IDs, state unemployment rates, year-to-date payroll summary by employee and by quarter, accrual balances. Tip: have it ready about 30 days before.
 
 ### Can I switch to OnPay in the middle of the year?
 
-OnPay's own page, read December 7, 2026, said: Switch page says switching works at any time of year and quotes a client who switched in the middle of a quarter with no problems. If switching mid-quarter, tell the current provider and make sure it does not file the current quarter's unemployment taxes, because OnPay will make that filing. Guide says start of a quarter is cleaner; mid-quarter the old and new providers each handle part of the tax work. Advises a final payroll with the old vendor and sending that last payroll to the new provider so nothing is missed. June and July are called popular months.
+OnPay's own page, read December 8, 2026, said: Switch page says switching works at any time of year and quotes a client who switched in the middle of a quarter with no problems. If switching mid-quarter, tell the current provider and make sure it does not file the current quarter's unemployment taxes, because OnPay will make that filing. Guide says start of a quarter is cleaner; mid-quarter the old and new providers each handle part of the tax work. Advises a final payroll with the old vendor and sending that last payroll to the new provider so nothing is missed. June and July are called popular months.
 
 ## Sources
 
@@ -11161,6 +11429,8 @@ OnPay's own page, read December 7, 2026, said: Switch page says switching works 
 - [OnPay: help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) (read December 7, 2026)
 - [OnPay: onpay.com/terms-of-service](https://onpay.com/terms-of-service/) (read December 7, 2026)
 - [OnPay: onpay.com/payroll/software](https://onpay.com/payroll/software/) (read December 7, 2026)
+- [OnPay: onpay.com/schedule/401k-partners](https://onpay.com/schedule/401k-partners) (read December 8, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/360049936392-Set-up-dire...](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -11175,9 +11445,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Justworks, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-justworks/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.
+On December 8, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.
 
 **How long a switch takes, from Justworks's own pages:** Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. Every reading on timing, with its link, is under "How long Justworks says a switch takes" below.
 
@@ -11281,7 +11551,7 @@ PEO needs at least two people (one may be an unpaid owner) and its own workers' 
 
 Leaving a PEO for payroll-only: register state withholding and unemployment accounts under the company's own EIN and buy its own workers' comp. Data cannot be ported from Justworks PEO to Justworks Payroll; it must be re-entered. Source: [help.justworks.com/hc/en-us/articles/25284070225819-Justw...](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider), read December 7, 2026.
 
-## What Justworks charges, as its pricing page showed on December 7, 2026
+## What Justworks charges, as its pricing page showed on December 8, 2026
 
 Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
 
@@ -11325,15 +11595,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How do I sign up for Justworks?
 
-Justworks's own page, read December 7, 2026, said: PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. PEO after sign-up: add bank account, set exemption status and pay frequency, invite employees, pick benefits, cancel old providers, then on start date send a YTD payroll report and join a payroll overview call before first payroll. Payroll-only: 3 phases: create account; enrol (company details, team, tax info, bank, workers' comp, review pricing, sign Customer Service Agreement); onboard (bank, signatory ID check and signed documents, tax contact, pay schedule, state tax info, payroll history reports).
+Justworks's own page, read December 8, 2026, said: PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. PEO after sign-up: add bank account, set exemption status and pay frequency, invite employees, pick benefits, cancel old providers, then on start date send a YTD payroll report and join a payroll overview call before first payroll. Payroll-only: 3 phases: create account; enrol (company details, team, tax info, bank, workers' comp, review pricing, sign Customer Service Agreement); onboard (bank, signatory ID check and signed documents, tax contact, pay schedule, state tax info, payroll history reports).
 
 ### How do we move from Paycom to Justworks?
 
-Justworks's own page, read December 7, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. On leaving, Paycom's own page, read December 7, 2026, said: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page.
+Justworks's own page, read December 8, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. On leaving, Paycom's own page, read December 7, 2026, said: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page.
 
 ### Can I switch to Justworks in the middle of the year?
 
-Justworks's own page, read December 7, 2026, said: PEO: YTD data lets Justworks apply wage base limits without double-charging. Joining mid-quarter in 'client reporting' states, it files an amendment to the previous provider's return. In some states the unemployment (SUI) wage base may continue instead of resetting. Payroll-only, mid-quarter: old provider should pay federal and state withholding in full; Justworks Payroll asks for a wire for FUTA, SUI and other quarterly taxes already collected that quarter. Joining at quarter start: upload YTD now, quarterly returns when available. PEO: wages for work done before the Justworks start date cannot be paid through Justworks; the company must arrange those separately.
+Justworks's own page, read December 8, 2026, said: PEO: YTD data lets Justworks apply wage base limits without double-charging. Joining mid-quarter in 'client reporting' states, it files an amendment to the previous provider's return. In some states the unemployment (SUI) wage base may continue instead of resetting. Payroll-only, mid-quarter: old provider should pay federal and state withholding in full; Justworks Payroll asks for a wire for FUTA, SUI and other quarterly taxes already collected that quarter. Joining at quarter start: upload YTD now, quarterly returns when available. PEO: wages for work done before the Justworks start date cannot be paid through Justworks; the company must arrange those separately.
 
 ## Sources
 
@@ -11358,6 +11628,7 @@ Justworks's own page, read December 7, 2026, said: PEO: YTD data lets Justworks 
 - [Justworks: help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll) (read December 7, 2026)
 - [Justworks: justworks.com/terms-of-use](https://www.justworks.com/terms-of-use) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks) (read December 7, 2026)
+- [Justworks: help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -11372,9 +11643,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Square Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-square-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
+On December 8, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
 
 **How long a switch takes, from Square Payroll's own pages:** Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Every reading on timing, with its link, is under "How long Square Payroll says a switch takes" below.
 
@@ -11470,7 +11741,7 @@ Guarantee: if a tax agency notice results from an error made by Square Payroll, 
 
 If the business type changes and the IRS issues a new EIN, a new Square Payroll account is needed; tax caps reset and W-2s must be filed under both EINs. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 7, 2026.
 
-## What Square Payroll charges, as its pricing page showed on December 7, 2026
+## What Square Payroll charges, as its pricing page showed on December 8, 2026
 
 Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
 
@@ -11515,15 +11786,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Square Payroll?
 
-Square Payroll's own page, read December 7, 2026, said: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date.
+Square Payroll's own page, read December 8, 2026, said: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date.
 
 ### What does Square Payroll need from my old payroll provider?
 
-Square Payroll's own page, read December 7, 2026, said: Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date.
+Square Payroll's own page, read December 8, 2026, said: Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date.
 
 ### Can I switch to Square Payroll in the middle of the year?
 
-Square Payroll's own page, read December 7, 2026, said: Sign-up is described as quick even when switching in the middle of the year; a midyear switch requires the prior payroll history (year-to-date wages, earnings report, former employees paid this year). Mid-quarter: ask the former provider which tax payments and filings it will still make. Blog says the old provider should refund quarterly taxes collected but not submitted, and a new provider like Square Payroll re-collects and submits those taxes. Amendment Service does not support amendments for concurrent payroll (running payroll through two payroll companies at the same time).
+Square Payroll's own page, read December 8, 2026, said: Sign-up is described as quick even when switching in the middle of the year; a midyear switch requires the prior payroll history (year-to-date wages, earnings report, former employees paid this year). Mid-quarter: ask the former provider which tax payments and filings it will still make. Blog says the old provider should refund quarterly taxes collected but not submitted, and a new provider like Square Payroll re-collects and submits those taxes. Amendment Service does not support amendments for concurrent payroll (running payroll through two payroll companies at the same time).
 
 ## Sources
 
@@ -11542,6 +11813,7 @@ Square Payroll's own page, read December 7, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions) (read December 7, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua) (read December 7, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll) (read December 7, 2026)
+- [Square Payroll: squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -11556,9 +11828,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Patriot Software, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
+On December 8, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 
 **How long a switch takes, from Patriot Software's own pages:** Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Every reading on timing, with its link, is under "How long Patriot Software says a switch takes" below.
 
@@ -11646,7 +11918,7 @@ QuickBooks import: Patriot recalculates Social Security, Medicare, FUTA and SUTA
 
 Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist" guide (form; not opened). Does not handle Schedule H for household employers under Full Service; does not remit garnishments or child support. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 7, 2026.
 
-## What Patriot Software charges, as its pricing page showed on December 7, 2026
+## What Patriot Software charges, as its pricing page showed on December 8, 2026
 
 Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 
@@ -11689,15 +11961,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Patriot Software?
 
-Patriot Software's own page, read December 7, 2026, said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.
+Patriot Software's own page, read December 8, 2026, said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.
 
 ### What does Patriot Software need from my old payroll provider?
 
-Patriot Software's own page, read December 7, 2026, said: Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655.
+Patriot Software's own page, read December 8, 2026, said: Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655.
 
 ### Can I switch to Patriot Software in the middle of the year?
 
-Patriot Software's own page, read December 7, 2026, said: Switching allowed at any time: new year, mid-year or end of a quarter. Starting mid-year requires entering all earlier current-year payroll history, even for quarters the customer filed itself, so W-2s are accurate. Full Service: customer picks a tax filing start date; choosing a past date may incur a back-filing fee for each month back-filed (amount not stated). A prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Blog guide lists April 30, July 31, October 31 and January 31 as dates to keep in mind for a quarter-end switch, and advises agreeing in writing which provider files the final quarter and which runs the last/first payroll.
+Patriot Software's own page, read December 8, 2026, said: Switching allowed at any time: new year, mid-year or end of a quarter. Starting mid-year requires entering all earlier current-year payroll history, even for quarters the customer filed itself, so W-2s are accurate. Full Service: customer picks a tax filing start date; choosing a past date may incur a back-filing fee for each month back-filed (amount not stated). A prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Blog guide lists April 30, July 31, October 31 and January 31 as dates to keep in mind for a quarter-end switch, and advises agreeing in writing which provider files the final quarter and which runs the last/first payroll.
 
 ## Sources
 
@@ -11719,6 +11991,8 @@ Patriot Software's own page, read December 7, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product) (read December 7, 2026)
 - [Patriot Software: patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/) (read December 7, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription) (read December 7, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383304-deduction-a...](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits) (read December 8, 2026)
+- [Patriot Software: patriotsoftware.com/payroll/training/help/retirement-plan...](https://www.patriotsoftware.com/payroll/training/help/retirement-plan-integrations/) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

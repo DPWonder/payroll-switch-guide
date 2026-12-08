@@ -76,6 +76,8 @@ Notice periods and contract terms for leaving a provider are on [How much notice
 - IRS Tax Tip 2023-65 also says an unreliable or fraudulent payroll provider can lead to missed deposits, theft or returns not being filed, and that the business stays legally responsible for reporting and paying the taxes due even if it sent the funds to the provider. Source: [IRS, irs.gov/newsroom/picking-the-right-third-party-payroll-se...](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses).
 - If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 
+Employees' 401(k) contributions withheld from pay follow a separate Labor Department deposit rule, set out with what payroll providers' pages say on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+
 ## The questions in one list
 
 | Question for the new provider | What the IRS page read says | Source |

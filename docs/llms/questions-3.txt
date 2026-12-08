@@ -1,8 +1,8 @@
-# Payroll Switch Guide: Questions about switching payroll (part 3 of 5)
+# Payroll Switch Guide: Questions about switching payroll (part 3 of 6)
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 8 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # Do payroll providers charge a setup fee when I switch?
 
@@ -714,6 +714,134 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# How do I enter prior payroll history when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/
+Checked: 2026-12-08
+
+On December 7, 2026, Gusto's and Patriot Software's own help pages said payrolls run earlier in the same calendar year must be entered when the new account is set up, so that the year's tax filings and Forms W-2 come out right ([Gusto, Enter previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins); [Patriot Software, Entering payroll history](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard)).
+
+"Prior payroll", "payroll history" and "year-to-date (YTD) wages" are the names providers use for the same thing: what each employee was paid, and what was withheld and paid in tax, from January 1 up to the first payday with the new provider. This page sets out how that history gets into the new system (typed in by you, uploaded from reports, or entered by the provider's staff), what each provider's own pages said about it, why the IRS forms depend on it, and what the pages say happens when it is wrong. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Do you need to enter history at all?
+
+It depends on the first payday with the new provider. The providers' pages read on December 7, 2026 put it this way:
+
+- **First payday in January:** Rippling's guide says a start on January 1 needs no prior-year wages entered, and Paylocity's says the same of a year-end switch. Square's guide, under setting the first pay date of the new year with Square, says that if the first pay period with Square is set after January 1, no previous payroll history needs to be reported. SurePayroll's year-end guide says a January start generally needs no import of prior-year wages or tax deposits. Sources: [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), [Square](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end).
+- **First payday at the start of a later quarter:** Rippling's and Paylocity's guides both say the history for the year so far still has to be transferred. Sources: [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/).
+- **First payday in the middle of a quarter:** the year's history is needed, and Patriot Software's page adds that each payroll in a quarter that is still open is entered by its own pay date. Source: [Patriot Software](https://help.patriotsoftware.com/en/articles/15590338-how-to-accurately-enter-payroll-history-when-starting-mid-year).
+
+Patriot's wizard page says the step can be skipped only when no payrolls have been run yet this year, and Wave's help page says that once you answer Yes to having paid people this year, setup cannot be finished without the history and the answer cannot be changed afterwards. Sources: [Patriot Software](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard), [Wave](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history).
+
+Whether to start on January 1, at a quarter or mid-quarter is covered on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
+## Three ways the history gets in
+
+Read on December 7, 2026, the providers' own pages describe three ways, and some providers use more than one:
+
+| How | What the provider's own page said | Whose page |
+|---|---|---|
+| The provider's staff enter it from your reports | OnPay's Implementation team does the entry from the year-to-date payroll reports you send. SurePayroll's staff help move the payroll history at no cost. Deel's Payroll Implementation Manager imports a CSV of the previous provider's payroll data, and the client confirms the tax amount due. | [OnPay](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), [SurePayroll](https://www.surepayroll.com/switch), [Deel](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) |
+| You upload the old provider's reports and the new system builds the history | QuickBooks Payroll builds team and pay history from reports exported from ADP, Paychex or Gusto, and a QuickBooks payroll expert reviews the import before you confirm it. Gusto's payroll transfer automation uploads past payroll records from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex, only during onboarding. Justworks Payroll takes history reports in an onboarding task. | [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), [Gusto](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports) |
+| You type it in yourself | Gusto: check date by check date during onboarding. Patriot Software: one employee at a time, oldest pay date first, with file import only from QuickBooks Online or QuickBooks Desktop reports. Wave: by hand per pay period, or by importing pay reports. Square: each W-2 employee's exact year-to-date gross wages, no estimates, plus the old provider's filings or paycheck reports. | [Gusto](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), [Patriot Software](https://help.patriotsoftware.com/en/articles/18548274-how-to-import-payroll-history-from-quickbooks-online-or-quickbooks-desktop), [Wave](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), [Square](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) |
+
+Two details from those pages change what you collect before the switch. Gusto's transfer automation does not set up deductions, contributions or other pay items, so those are set up separately. Toast Payroll's onboarding page says to add employees who left earlier in the year, so that their year-to-date wages and taxes are in the year's filings such as Forms W-2 ([Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs)). Which reports each provider asks for is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## What each provider's pages say about payroll history
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Existing payroll and employee data can be carried over through a payroll data migration process. The customer provides prior payroll data (year-to-date wages, taxes, deductions, recent history); ADP support can help add it. Most complete the switch online on their own. Says ADP helps with all the data transfers and system setup, whether you switch mid-year or at year-end. Year-to-date figures and payroll history are not mentioned by name. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex says it helps pull historical data directly from the previous payroll system (it says it can 'often' do this), audits back to the beginning of the year, and balances year-to-date payroll data while running the first few payrolls. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [rippling.com/pricing](https://www.rippling.com/pricing), [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-history_migration">Request a quote from Rippling (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** OnPay's payroll team migrates all prior wages and employee data for free. The pricing table lists free migration of prior wage and employee data as included in the base plan. If staff were already paid this year, the customer sends payroll reports for year-to-date wages and OnPay's Implementation team does the entry. Entering workers and entering year-to-date payroll details are treated as two separate things. Source: [onpay.com/payroll/software/switch-payroll-companies](https://onpay.com/payroll/software/switch-payroll-companies/), [help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-e...](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: customer sends the YTD report; Justworks uses it to track FICA and FUTA and wage base limits so tax already paid is not charged twice. Without it the company cannot recover overpaid employer taxes; employees may still get refunds on their own returns. Payroll-only: customer uploads history reports in an onboarding task; Justworks Payroll records the previous payroll history so the year's filings and W-2s or 1099s are correct. Cost of this not stated. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Yes, for midyear switches: the customer enters each W-2 employee's exact year-to-date gross wages (no estimates) and uploads the old provider's filings and/or paycheck reports during setup. Square says the history is needed so employee taxes are calculated correctly. Page gives report-download steps for Intuit Payroll / QuickBooks Online and Desktop Payroll, ADP (RUN Payroll), Paychex, Gusto, SurePayroll, Heartland Payroll and Toast Payroll; for an accountant or other provider, ask for an Excel or PDF report. Draft W-2 wages combine regular payroll runs, off-cycle payments, payroll history transferred from a previous provider, and benefits. If the first pay period with Square is set after January 1, no previous payroll history needs to be reported. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Current-year payroll history (payrolls paid outside Patriot) must be entered so W-2s and wage-base limits are right. Entered one employee at a time, oldest pay date first. If no payrolls yet this year, the step can be skipped. Open quarters: each payroll entered by its own pay date. Closed quarters: individual entries or one lump sum dated the last day of the quarter. Semiweekly federal depositors must enter every pay date for the whole year. No $0 or future-dated entries. File import of history exists only for QuickBooks Online Payroll (Payroll Details report) and QuickBooks Desktop (Payroll Detail Review report), CSV or .xlsx up to 10 MB, rolling out in stages. Any other previous provider: history is entered manually. Patriot checks entered history against its own tax settings; if amounts differ it requires tax adjustments, and accepting them is mandatory to approve history. Approved history cannot be edited: it must be voided via live support and re-entered. Source: [help.patriotsoftware.com/en/articles/15426963-entering-pa...](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard), [help.patriotsoftware.com/en/articles/15590338-how-to-accu...](https://help.patriotsoftware.com/en/articles/15590338-how-to-accurately-enter-payroll-history-when-starting-mid-year), [help.patriotsoftware.com/en/articles/18548274-how-to-impo...](https://help.patriotsoftware.com/en/articles/18548274-how-to-import-payroll-history-from-quickbooks-online-or-quickbooks-desktop), [help.patriotsoftware.com/en/articles/15861554-why-payroll...](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Step 4 says SurePayroll's staff will help move the customer's payroll history at no cost. Says its team will work with the customer to move all existing payroll information into the SurePayroll account, including when switching mid-year. Mid-year: its onboarding team transfers existing payroll data at no cost. January start: generally no import of prior-year wages or tax deposits. A later section says 'you or your new payroll provider' imports the year-to-date data. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Year-end switch: no need to enter prior-year employee wages. Quarter-end switch: historical employee data must still be transferred. Mid-year: data must be migrated; Paylocity says it gives concierge services and customizable support. Cost not stated. Small business FAQ answers yes to helping migrate data from the old system. Payroll page lists support in switching and migrating data from other vendors. Whether year-to-date figures are loaded, and any fee, is not stated. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation Manager from a CSV of the previous provider's payroll data; the client confirms the tax amount due. Year-to-date is not named in that step. Cost of this step: not stated. Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost. Source: [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), read December 7, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Yes for go-lives during the tax year: Remote loads payroll history from the start of the tax year up to the period before go-live (YTD), then processes the month before go-live alongside the current provider and compares results. No payments are made in that parallel run. Says existing financial-year data can be brought into the platform 'depending on your needs', and that setup replicates the current payroll process including benefits and deductions. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor says it takes payroll and employee data from the previous provider and builds the database; 'Collect & load year-to-date wage and tax data' is a Deliver-phase step. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 7, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Paycom's team migrates data; its Historical Data service extracts and uploads older HR/payroll records for the client during implementation. Checklist: new provider validates YTD against old registers. Source: [paycom.com/implementation](https://www.paycom.com/implementation/), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** If payrolls were run earlier in the calendar year, enter that history during setup; only current year-to-date amounts are needed. Import pay reports or enter them by hand per pay period. Once the first payroll is approved, the history cannot be updated (Support can help with errors). If you answer Yes to having paid people this year, setup cannot be completed without entering the history; the Yes/No choice cannot be changed after Continue. Wave calculates Social Security and Medicare from the other amounts entered. Source: [support.waveapps.com/hc/en-us/articles/36231224334228--US...](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** During onboarding, the Toast Payroll team asks for the prior provider's credentials to export employee-related data and quarterly wage and tax information into Toast Payroll. Switching mid-year: add employees terminated earlier in the year so their year-to-date wages and taxes are in the annual filings such as W-2s; Toast Payroll needs a complete record of all wages paid during the calendar year. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated. No page read says whether or how payroll history or year-to-date wages from the previous provider are entered or imported. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
+
+Providers whose pages did not state this when read: TriNet.
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+## Why the year-to-date figures matter to the IRS forms
+
+A payroll service provider files under your own employer identification number, so the year's wages are one employer's wages, whichever system paid them. The new system can only stop or start a tax at the right point if it knows what was paid before it:
+
+- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+At year end the Forms W-2 for the whole year have to agree with the four quarterly Forms 941, including the quarters the old provider filed. The IRS instructions for Forms W-2 and W-3, read on December 8, 2026, say:
+
+- The 2026 General Instructions for Forms W-2 and W-3 say to reconcile the amounts in boxes 2, 3, 5 and 7 of all 2026 Forms W-3 with the yearly totals of the quarterly Forms 941, and that when amounts on the Forms W-2 and W-3 filed with SSA differ from the Forms 941 filed with the IRS, the employer will be contacted to resolve the discrepancies. Amounts may differ for valid reasons; the employer should find out whether they are valid and keep its reconciliation information. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- To reduce discrepancies, the same instructions list checks that include: make sure the social security wage amount for each employee does not exceed the 2026 wage base of $184,500; make sure the amounts on Form W-3 are the totals from the Forms W-2; and compare income tax withheld, social security and Medicare wages, and social security and Medicare taxes with the four quarterly Forms 941, whose tax amounts should be about twice those on Form W-3. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+Square's help page on Forms W-2 says its draft W-2 wages combine regular payroll runs, off-cycle payments, payroll history transferred from a previous provider and benefits ([Square](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s)). Who sends the W-2s in the year of a switch is on [Who files W-2s if I switch payroll providers?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## If the history entered was wrong
+
+The pages read say a mistake is easier to fix before the first payroll in the new system than after it:
+
+- Wave's help page, read on December 7, 2026, says that once the first payroll is approved the history cannot be updated, and that Wave Support can help with errors ([Wave](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history)).
+- Gusto's page says that after the first Gusto payroll, earlier payrolls go in through its separate non-Gusto payroll flow instead of the setup step ([Gusto](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins)).
+- Patriot Software, read on December 8, 2026:
+
+Approved payroll history cannot be edited directly; it is voided and entered again. When entered history differs from Patriot's own tax figures, accepting the tax adjustments is required to approve the history, and it updates the history but does not trigger automatic tax payments. If returns were already filed with wrong figures, Patriot says to file an amended return and deposit any taxes with the proper agencies to avoid penalties, working with the previous payroll provider on those corrections. Source: [help.patriotsoftware.com/en/articles/15861554-why-payroll...](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments), read December 8, 2026.
+
+If the history was entered twice and two Forms W-2 went out for one employee, the IRS instructions describe the fix:
+
+- If two Forms W-2 were filed for one employee under the same EIN and year when only one should have been, the fix is one Form W-2c with a Form W-3c. The instructions give a worked example ($20,000 correct, $30,000 wrong) with two ways to enter it. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+Some providers' pages describe a check before the first payroll. Remote's says it loads the year's history and then processes the month before go-live alongside the current provider and compares the results, with no payments made ([Remote](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote)). Rippling's guide describes a pay run comparison report that sets the last paycheck from the old system beside the first one Rippling calculates, line by line ([Rippling](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf)). More on that kind of check is on [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- An employer that cannot get year-to-date reports from its current provider for every employee paid this year, including people who have left: the provider pages read ask for that history once payrolls have been run this year.
+- An employer with an amended return or a correction still open with its current provider. Patriot's page says corrections to returns already filed are worked out with the previous provider.
+- An employer whose first payday with the new provider is only days away and has not yet compared the entered year-to-date totals with the old payroll register. Wave's page says the history cannot be updated once the first payroll is approved.
+- Anyone unsure what entering, or not entering, the history does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### How do I enter prior payroll history in a new payroll system?
+
+The provider pages read on December 7, 2026 describe three ways: their staff enter it from your year-to-date reports (OnPay, SurePayroll, Deel), you upload the old provider's reports and the system builds the history (QuickBooks Payroll from ADP, Paychex or Gusto; Gusto from QuickBooks, ADP Run or Paychex), or you type it in pay date by pay date (Gusto, Patriot Software, Wave). Which way applies depends on the new provider and on which provider you are leaving.
+
+### Do I need to enter payroll history if I switch payroll providers on January 1?
+
+Rippling's and Paylocity's guides, read on December 7, 2026, say a start on January 1 or at year end needs no prior-year wages entered, and SurePayroll's says a January start generally needs no import of prior-year wages or tax deposits. Once payrolls have been run this year, the pages read ask for this year's history, and Rippling's and Paylocity's say that holds even for a start at the beginning of a quarter.
+
+### What happens if my year-to-date payroll history is wrong after I switch?
+
+Wave's help page says history cannot be updated once the first payroll is approved, and Patriot Software's says approved history has to be voided and entered again. Patriot's page adds that if returns were already filed with wrong figures, an amended return is filed and any taxes are deposited with the proper agencies, working with the previous provider. The IRS W-2 instructions name Form W-2c, with Form W-3c, as the fix when two Forms W-2 were filed for one employee where only one should have been.
+
+## Sources
+
+- [Gusto: Enter previous payrolls during account setup](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins)
+- [Gusto: Payroll transfer automation](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants)
+- [Patriot Software: Entering payroll history in the wizard](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard)
+- [Patriot Software: Why payroll history may require tax adjustments](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments)
+- [QuickBooks Payroll: Import employee pay history from ADP, Paychex or Gusto](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US)
+- [Wave: Enter your payroll history](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history)
+- [Square: Sign up for Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # How do I give a new payroll provider access to my state tax accounts?
 
 Source: https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/
@@ -879,350 +1007,5 @@ The Texas Workforce Commission reading says Form C-43 revokes a Form C-42 author
 - [Texas Workforce Commission: Texas Unemployment System (TxUS) announcement](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement)
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# How do I switch PEO providers?
-
-Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
-Checked: 2026-12-08
-
-On December 7, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
-
-A switch from one professional employer organization (PEO) to another is not like a switch between two payroll services. With a payroll service, the returns go under your own employer identification number (EIN). In many cases a PEO files the federal returns and W-2s for your workers under its own EIN, as the IRS lines and TriNet's pages below say, so a move between PEOs means one PEO's number for part of the year and another's for the rest. This page lists what IRS pages and four PEOs' own pages said about that move, each with the page it came from and the day it was read. It does not say which PEO suits a business, and it is information, not tax, legal or payroll advice; ask your accountant and both PEOs about your own contract.
-
-What a PEO is, and how a certified PEO (CPEO) differs from a payroll provider, is on [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/) and [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/) What each PEO charges is on [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/)
-
-## What the IRS says changes when you move between PEOs
-
-- If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Under a CPEO contract the CPEO pays wages to the customer's workers and is responsible for withholding, reporting and paying federal employment taxes on those wages. A CPEO files aggregate returns using the CPEO's own EIN, and Form 8973 tells the IRS when a contract starts or ends. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Pub. 15 names non-certified PEOs as an example of other third-party payers that file an aggregate Form 941. They must complete Schedule R when they have clients claiming an employment tax credit. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- A CPEO is generally solely liable for employment taxes on pay it remits to work site employees; CPEO and customer may both be liable for non-worksite employees. Form 8973 tells IRS a contract started or ended. Customers cannot see the CPEO's deposits in EFTPS. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
-
-So each PEO files for the wages it paid, under its own number. The IRS pages read do not describe a move straight from one PEO to another as a single case; the lines above apply to each PEO in turn.
-
-## Social Security and FUTA wage bases when you change PEOs
-
-- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
-- No carry-over for a covered employee who is not a work site employee at any time in the calendar quarter the CPEO contract starts or ends. For that employee the CPEO starts a new annual wage base and withholding threshold. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
-- General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
-- Not stated. No IRS page read says in plain terms whether wage bases restart on joining or leaving a non-certified PEO. Pub. 15 says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-
-The carry-over rule above is written for certified PEOs. Whether the PEO you are leaving and the one you are joining are certified is on the IRS list of CPEOs. More on this, for joining and leaving, is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
-
-What Justworks's PEO pages say it does with the year-to-date figures a business brings from its old PEO is under "Justworks PEO" below.
-
-## Leaving the old PEO: what PEOs' own pages say
-
-The notice, term and fees that apply to your business are in your own PEO agreement, which this site has not read. Paychex and Remote publish PEO terms of service; TriNet's pages say its PEO contract is not on its public pages.
-
-### TriNet
-
-TriNet's own PEO contract is not on its public pages; its PEO pricing FAQ, read December 7, 2026, said to check the contract for renewal terms and cancellation windows ([TriNet: PEO pricing](https://www.trinet.com/peo/pricing)). Its FAQ did not say what happens to the returns for the quarter or year in which a client leaves ([TriNet: FAQs](https://www.trinet.com/faqs)).
-
-Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 7, 2026.
-
-PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 7, 2026.
-
-Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
-
-### Paychex HR PEO
-
-Paychex's HR PEO terms of service (the version effective October 7, 2026), read December 7, 2026, said the PEO can be ended on the last day of a Term with the written notice set in the client's signature packet. A transition fee applies unless that notice is given, and leaving before a Term ends brings an early termination fee per employee per remaining day. After the PEO service ends, Paychex still reports federal employment taxes for the wages it issued that year and the client is responsible for everything after; if the client is not active through December 31, Paychex may charge a fee per W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms).
-
-### Remote (US PEO)
-
-Remote's terms of service, read December 7, 2026, said that when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. They said the PEO agrees to cooperate with moving payroll to a new vendor, and that additional fees may apply. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service).
-
-### Justworks PEO
-
-Justworks's help centre, read December 7, 2026, did not say who files the quarter's returns or the year's W-2s when a PEO customer leaves. It said that after the relationship ends, admins can still see employee documents in the platform until the April 30 after the termination date, and to download payroll records, employee documents, W-2s, 1099s and benefits information in that window. Source: [Justworks help: records after termination](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks).
-
-What the IRS and two PEOs' pages say about state accounts, Form 941 and W-2s on leaving a PEO is on [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
-
-## Joining the new PEO: what PEOs' own pages say
-
-### TriNet
-
-Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
-
-On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
-
-Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
-
-W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 7, 2026.
-
-### Justworks PEO
-
-Justworks sells a PEO and, separately, a payroll-only product. These lines are from its PEO help articles, read December 7, 2026; the payroll-only lines are on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/)
-
-- **Steps:** create a trial account; complete the application (workers' comp application, optional health quote); verify the company bank account; at "Complete Enrollment" pick a start date (the 1st or 16th) and sign the customer service agreement; an onboarding associate then helps to the first payroll. Source: [Justworks help: PEO enrollment and onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs).
-- **Leaving the old providers:** end the old payroll, EPLI and health providers as of the day before the confirmed start date, and workers' comp as of the start date; some providers need a number of days' notice. Source: the same FAQ.
-- **What it needs from the old provider:** a year-to-date payroll report per employee, with Social Security, Medicare and unemployment withholdings and work state(s), for January 1 to the Justworks start date, in PDF, CSV or Excel. Its help article names the report to pull from several old providers, TriNet's Payroll Register (YTD), Extensis and Insperity among them. Source: [Justworks help: YTD reports for PEO onboarding](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding).
-- **Time:** expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished; start dates are the 1st or 16th of a month only. Source: [Justworks help: PEO enrollment and onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs).
-- **Year-to-date figures and mid-quarter moves:** Justworks uses the YTD report to track FICA, FUTA and wage base limits so tax already paid is not charged twice; without it the company cannot recover overpaid employer taxes. Joining mid-quarter in "client reporting" states, it files an amendment to the previous provider's return, and in some states the unemployment (SUI) wage base may continue instead of resetting. Source: [Justworks help: YTD reports for PEO onboarding](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding).
-- **Wages before the start date:** these cannot be paid through Justworks; the company arranges them separately. Source: [Justworks help: PEO enrollment and onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs).
-
-### Remote (US PEO)
-
-Remote's PEO page, read December 7, 2026, said benefits run through the PEO's pooled plans, so an existing broker relationship ends on joining, and that leaving a PEO later involves notice periods, recovering your own state accounts, COBRA continuity and the 401(k). It lists federal, state and local tax filings and state tax registration as included, and says nothing about who files for the part of the year before a switch. No Remote page about switching to its US PEO specifically was found. Source: [Remote: PEO](https://remote.com/global-hr/professional-employer-organization).
-
-### Deel
-
-Deel's pages read by this site gave PEO prices but no steps, timing or year-to-date handling for a business joining its PEO from another one; its switching steps are for Deel Payroll in the US, on [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/)
-
-Every reading for each of these providers is on its own page: [TriNet](https://payrollswitchguide.com/switch-to-trinet/), [Justworks](https://payrollswitchguide.com/switch-to-justworks/), [Remote](https://payrollswitchguide.com/switch-to-remote/) and [Paychex](https://payrollswitchguide.com/switch-to-paychex/). The reports each provider asks for are together on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who should not switch now
-
-- An employer that has not read its current PEO agreement for the notice it must give, the date its term ends and any early-termination or transition fee. TriNet's and Paychex's pages above say such fees exist at some PEOs.
-- An employer whose health plan runs through the PEO it is leaving, until the new PEO's coverage start date is settled. Remote's FAQ, shown above, says benefits run through the PEO's pooled plans, and [Justworks's enrollment FAQ](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) says a missed health enrolment deadline moves coverage to the 1st of the following month.
-- An employer that does not know whether each of the two PEOs is certified (a CPEO). The IRS carry-over rule for wage bases above is written for certified PEOs.
-- An employer that has not yet saved a year-to-date payroll report and its W-2 and tax records from the PEO it is leaving, before its access ends.
-- An employer moving in the middle of a quarter that has not agreed with both PEOs, in writing, which one files what for that quarter and which W-2s each will issue.
-- Anyone unsure what the move does to their own taxes or filings: that is a question for an accountant, not for a website.
-
-## Quick answers
-
-### How long does it take to switch PEO providers?
-
-TriNet's article on PEO implementation, read December 7, 2026, gave an example plan of around 8 weeks and said each organization is different. Justworks's PEO help article said expedited enrollment can be completed in 2-3 weeks, with start dates on the 1st or 16th of a month only. Your current PEO agreement's notice period also sets the date.
-
-### Do Social Security and FUTA wage bases restart when I change PEOs?
-
-The IRS regulation for certified PEOs, read December 2, 2026, says that when a contract starts the customer is treated as predecessor and the CPEO as successor, so wages already paid that year carry over, and that the roles reverse when the contract ends. For a PEO that is not certified, no IRS page this site read gives a plain answer.
-
-### Do employees get two W-2s if we change PEOs mid-year?
-
-The IRS Form 941 instructions say that when a CPEO or another third-party payer and the employer each paid wages in a year, each issues Forms W-2 for the wages it paid. Justworks's help centre says employees of a business that joins its PEO during the year get two W-2s, one from the previous provider and one from Justworks.
-
-## Sources
-
-Every statement from a PEO above links the provider's own page it was read from.
-
-- [TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)
-- [Justworks help: Employees and Taxes](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes)
-- [Justworks help: Enrollment and Onboarding FAQs](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs)
-- [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms)
-- [Remote: terms of service](https://remote.com/policy/terms-of-service)
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: Internal Revenue Bulletin 2019-24 (CPEO regulation)](https://www.irs.gov/irb/2019-24_IRB)
-- [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# Is there free payroll software?
-
-Source: https://payrollswitchguide.com/is-there-free-payroll-software/
-Checked: 2026-12-07
-
-On December 8, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
-
-Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## Is there free payroll software?
-
-Among the providers read, a free plan with no end: none shown. 5 providers showed no dollar price at all (ADP, Paycom, Paycor, Paylocity and TriNet), so their pages show neither a price nor a free plan. What the other 14 charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) adds up each listed base fee and per-person fee for the number of people you pay.
-
-## Payroll providers with a free trial or a free first month
-
-In alphabetical order; this is a list, not a ranking.
-
-### Buddy Punch
-
-14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
-
-The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
-
-Buddy Punch's plans, its payroll price and its fees for leaving are on [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/), and its switching steps on [How do I switch to Buddy Punch?](https://payrollswitchguide.com/switch-to-buddy-punch/)
-
-### OnPay
-
-First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 7, 2026.
-
-The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 7, 2026.
-
-Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 7, 2026.
-
-### Patriot
-
-30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
-
-A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
-
-No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
-
-Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
-
-### QuickBooks Payroll
-
-Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 6, 2026.
-
-Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
-
-### Wave Payroll
-
-Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
-
-The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
-
-## Payroll providers that stated free months for new customers
-
-In alphabetical order. Each has conditions; the provider's terms page is linked in each reading.
-
-### ADP
-
-Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
-
-"6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
-
-Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
-
-Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
-
-### Paylocity
-
-Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 7, 2026.
-
-Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
-
-New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
-
-Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
-
-Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
-
-Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
-
-### SurePayroll
-
-'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
-
-Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
-
-Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 7, 2026.
-
-Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
-
-Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
-
-A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
-
-## Free offers limited to certain customers
-
-Some providers stated a free period only for one group or one product, such as startups, referred clients or a PEO. Those are in the full table on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/), with every provider that stated no offer.
-
-## Doing payroll without software
-
-An employer can run payroll itself and file with the IRS directly. What the IRS pages say that takes is on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
-
-## Who should not switch now
-
-- An employer whose first payday with the new provider would fall after the offer's end date. The end date in each reading above is the provider's own; several are in December 2026.
-- An employer that has not read what the free period leaves out. Several terms above exclude per-employee fees, tax filing fees, setup or year-end forms.
-- An employer under a contract with a notice period at its current provider. What each provider's pages said about leaving is on its cancel page, listed on the [home page](https://payrollswitchguide.com/).
-- Anyone unsure what a change does to their own filings: ask your accountant first.
-
-## Quick answers
-
-### Is there payroll software that is free forever?
-
-Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 8, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
-
-### Which payroll providers have a free trial?
-
-In the latest readings, Buddy Punch stated 14 days free with no credit card required (December 7, 2026), OnPay stated a free first month, Patriot 30 days free, QuickBooks Payroll a free 30-day trial of the monthly base price, and Wave a 30-day free trial of its payroll software. Each provider's terms are quoted above with a link to its page.
-
-### What does a free month of payroll usually leave out?
-
-It depends on the provider's terms. In the readings above, QuickBooks Payroll's trial excludes per-employee, per-contractor and state tax filing fees, Paylocity's free month does not cover implementation, setup or tax filing fees, and ADP's free months exclude off-cycle and delivery fees. Each terms page is linked in its reading.
-
-## Sources
-
-- [Buddy Punch: pricing](https://buddypunch.com/pricing/)
-- [OnPay: offer page](https://onpay.com/get-started/)
-- [Patriot: pricing](https://www.patriotsoftware.com/pricing/)
-- [QuickBooks Payroll: pricing](https://quickbooks.intuit.com/payroll/pricing/)
-- [Wave: payroll](https://www.waveapps.com/payroll)
-- [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
-- [Paylocity: offer page](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/)
-- [SurePayroll: offer terms](https://www.surepayroll.com/legal/disclaimer)
-- [Every reading for all 19 providers (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What do payroll providers charge to pay only 1099 contractors?
-
-Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
-Checked: 2026-12-08
-
-On December 7, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026).
-
-Several providers' pages tie contractor pay to a year-end form, Form 1099-NEC, which is why the question comes up most in December and January. The providers this site reads price contractors in three ways: a plan only for contractors, a per-contractor fee inside an ordinary payroll plan, or an add-on. This page lists what each provider's own page said, with the date read and a link. It does not work out a total for any business, and it is information, not tax, legal or payroll advice; whether a worker is a contractor or an employee is a question for your accountant.
-
-## Plans built for contractors
-
-- **Square Payroll, contractor-only payroll:** $6 a month per person paid, no base fee shown. Its product page says the contractor-only plan files Form 1099-NEC. Sources: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing) and [Square Payroll](https://squareup.com/us/en/payroll), read December 7, 2026.
-- **Remote, Contractor Management:** starting at $29 per contractor per month, charged only for contractors active that month, no base fee. Contractor Management Plus starts at $99 per contractor per month. Remote's pages are global, not US-only. Source: [Remote: pricing](https://remote.com/pricing), read December 7, 2026.
-- **ADP, contractor payment bundle:** a monthly base price plus a per-contractor fee, with fees also for year-end tax filings; no amounts shown. Source: [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
-
-## Payroll plans that charge per contractor paid
-
-- **Roll by ADP:** its terms call the $59 a month a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll that month; its FAQ says Roll can be used by a company that has only contractors. Sources: [Roll by ADP: terms](https://www.rollbyadp.com/en/terms) and [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
-- **Wave Payroll:** $40 base fee + $6 per active employee + $6 per independent contractor paid, a month. Source: [Wave: payroll](https://www.waveapps.com/payroll), read December 7, 2026.
-- **Patriot Software, Basic Payroll:** $17 a month base + $4 per worker paid, employees and contractors; the customer files its own payroll taxes, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
-- **OnPay:** the per-worker fee is charged once a month for each employee or contractor included in at least one pay run, even at $0 pay; year-end W-2s and 1099s are included. Its one base plan is $49 a month + $6 per worker. Sources: [OnPay help: account and billing FAQ](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) and [OnPay: pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
-- **Gusto:** US contractors are billed per person only in months they are paid. Its plan prices are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/) Source: [Gusto: pricing](https://gusto.com/product/pricing), read December 7, 2026.
-- **Justworks Payroll:** US-based contractors are an add-on at $8 a month per paid contractor, only in months paid. Source: [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
-
-## Who files the 1099-NEC
-
-- **Square Payroll:** generates a Form W-2 or 1099-NEC for each employee or contractor paid in the past year. Source: [Square help: federal tax filings](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 7, 2026.
-- **Roll by ADP:** files W-2s and 1099-NEC. Source: [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026.
-- **Gusto:** after a switch Gusto issues all year-end forms, 1099-NECs included, covering both providers, provided complete year-to-date data is entered. Source: [Gusto help: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 2, 2026.
-- **Patriot Software:** 1099 e-filing must be started by the customer. Its switching guide says to decide in writing which provider files the final quarter's returns and which issues the W-2s, W-3 and 1099s. Sources: [Patriot help: payroll tax filing service](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service) and [Patriot Software: switching payroll companies](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026.
-- **Wave Payroll:** its payroll page says it files with the IRS "excluding 1099 filings" and generates 1099-NEC forms, while its December checklist says it submits a federal 1099-NEC filing for contractors paid $2,000 or more in tax year 2026. Source: [Wave: payroll](https://www.waveapps.com/payroll), read December 4, 2026.
-- **SurePayroll:** prepares, provides and files W-2 and 1099-NEC forms, billed once a year: $50 base fee plus $5 per form. Source: [SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
-
-What each provider charges to print and mail 1099 copies is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
-
-## Who should not switch now
-
-- An employer that also pays W-2 employees, or will soon: Square's contractor-only plan leaves out automated federal and state tax payments and filings, which are full-service only.
-- An employer switching in December or January that has not agreed with both providers, in writing, which one files the 2026 Form 1099-NEC for each contractor.
-- An employer that cannot get each contractor's payments for the year from the old provider.
-- Anyone unsure whether a worker is a contractor or an employee: ask your accountant first.
-
-## Quick answers
-
-### Can I use payroll software just to pay contractors?
-
-Yes, at some providers. On December 7, 2026, Square Payroll listed a contractor-only plan at $6 a month per person paid, and Remote's Contractor Management started at $29 per contractor per month. Roll by ADP's FAQ says it can be used by a company that has only contractors, at its regular $59 base plus $7 per person paid.
-
-### Does Gusto file 1099s for contractors?
-
-Gusto's pricing page, read December 2, 2026, lists Form 1099 among the forms it files, and its switching article says that after a switch it issues all year-end forms, 1099-NECs included. US contractors are billed per person only in months they are paid. Both Gusto pages are linked on this page.
-
-### Who files the 1099-NEC if I switch payroll providers in January?
-
-It depends on what the two providers agree. Gusto says it issues the year-end forms covering both providers when complete year-to-date data is entered; Patriot Software's switching guide says to decide in writing which provider issues the W-2s, W-3 and 1099s, to avoid duplicate filings.
-
-## Sources
-
-- [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing)
-- [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs)
-- [Wave: payroll](https://www.waveapps.com/payroll)
-- [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/)
-- [Gusto help: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

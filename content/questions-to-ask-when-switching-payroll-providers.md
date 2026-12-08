@@ -79,6 +79,8 @@ Notice periods and contract terms for leaving a provider are on [How much notice
 - {{official:provider_types,3}}
 - {{official:employer_stays_liable,1}}
 
+Employees' 401(k) contributions withheld from pay follow a separate Labor Department deposit rule, set out with what payroll providers' pages say on [What happens to 401(k) deductions when I switch payroll providers?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+
 ## The questions in one list
 
 | Question for the new provider | What the IRS page read says | Source |

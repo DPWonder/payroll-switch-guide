@@ -35,6 +35,8 @@ What providers' own pages said, read on {{pday:rippling,mid_year_mid_quarter}} (
 
 What each provider asks for from the old provider is on [What reports do I need from my old payroll provider?](/what-reports-do-i-need-from-my-old-payroll-provider/), and whether its staff enter the history for you is on each provider's own page on this site.
 
+How the history goes into the new system, typed in, uploaded from reports or entered by the provider's staff, and what the providers' pages say happens when it is wrong, is on [How do I enter prior payroll history when I switch payroll providers?](/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
+
 ## What the IRS says that applies to any mid-year switch
 
 - {{official:one_941_per_quarter,0}}

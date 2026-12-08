@@ -1,4 +1,4 @@
-# Payroll Switch Guide: Questions about switching payroll (part 1 of 5)
+# Payroll Switch Guide: Questions about switching payroll (part 1 of 6)
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
@@ -174,6 +174,8 @@ Referral link beside Buddy Punch: This is a referral link. If your business beco
 ## Bringing over this year's pay history
 
 What each provider asks for from the old provider is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/), and whether its staff enter the history for you is on each provider's own page on this site.
+
+How the history goes into the new system, typed in, uploaded from reports or entered by the provider's staff, and what the providers' pages say happens when it is wrong, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## What the IRS says that applies to any mid-year switch
 
