@@ -1560,7 +1560,8 @@ def json_ld(pg, url, published, modified):
         ld = [{"@context": ctx, "@type": "WebSite", "@id": f"{SITE}#website", "name": NAME, "url": SITE,
                "description": TAGLINE, "inLanguage": "en", "publisher": {"@id": f"{SITE}#organization"}},
               {"@context": ctx, "@type": "Organization", "@id": f"{SITE}#organization", "name": NAME, "url": SITE,
-               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}"]}]
+               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}",
+                                                     "https://www.linkedin.com/company/payroll-switch-guide"]}]  # company page, Dom 12-07
     else:
         who = {"@type": "Organization", "name": NAME, "url": f"{SITE}about/"}
         trail = [(n, u) for n, u in crumb_trail(pg) if u]
