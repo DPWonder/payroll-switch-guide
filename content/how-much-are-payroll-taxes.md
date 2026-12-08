@@ -78,7 +78,7 @@ IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federa
 
 ### What is the social security wage base for 2026 and 2027?
 
-The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). For 2027 it is $192,300, in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
+The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). [For 2027 it is $192,300](/social-security-wage-base-2027/), in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
 
 ### Do nonprofits pay payroll taxes?
 

@@ -100,7 +100,7 @@ Several providers' own lists ask for everyone paid this calendar year, including
 
 ### How long do I have to keep payroll records after I switch?
 
-The IRS's Publication 15 says to keep all employment tax records for at least 4 years and to have them available for IRS review. That applies whoever runs your payroll.
+The IRS's Publication 15 says to [keep all employment tax records for at least 4 years](https://payrollswitchguide.com/how-long-to-keep-payroll-records/) and to have them available for IRS review. That applies whoever runs your payroll.
 
 ## Sources
 

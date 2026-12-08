@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-do-i-pay-employees/
 Checked: 2026-12-04
+Updated: 2026-12-08
 
 On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -64,7 +65,7 @@ The deposit schedules and every due date are on [When are payroll tax deposits, 
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 
-What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/) What payroll software does, in the providers' own words, is on [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/)
 
 ## Who should not switch now
 

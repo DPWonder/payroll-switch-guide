@@ -19,6 +19,8 @@ Only offers a provider states on its own page are listed, in the provider's own 
 
 {{table:offers}}
 
+Free trials and free first months, set apart from the other offers, are on [Is there free payroll software?](/is-there-free-payroll-software/)
+
 ## Links on this page
 
 The provider links in the table on this page are plain links to each provider's own page, and none is a referral link. Other pages of this site carry referral links, each disclosed beside its button: {{earns_short}} See [how this site earns](/disclosure/).

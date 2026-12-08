@@ -60,6 +60,8 @@ The IRS instructions allow an employer to issue more than one W-2 to one employe
 
 - The W-2 instructions say to keep a copy of Form W-3 and of each Form W-2 Copy A for at least 4 years, and to keep for 4 years any employee copies of Form W-2 that could not be delivered. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 
+How long each payroll record is kept is on [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
 ## When the payroll provider changed during the year
 
 The IRS pages read give the same due date whoever prepares the forms. What they say about two forms for one employee:

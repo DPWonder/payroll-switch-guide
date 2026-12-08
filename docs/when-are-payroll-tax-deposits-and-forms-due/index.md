@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, IRS pages said monthly schedule depositors deposit payroll taxes by the 15th day of the following month and semiweekly schedule depositors by the following Wednesday or Friday, Form 941 is due April 30, July 31, October 31 and January 31, and 2026 Forms W-2 are due to the Social Security Administration and to employees by February 1, 2027 ([IRS, Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates); [IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
@@ -31,6 +32,8 @@ Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), sect
 - FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 
+The FUTA rate and wage base are on [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)
+
 ## Returns and Forms W-2 for 2026 wages
 
 | Form | What it covers | Due |
@@ -51,7 +54,7 @@ The readings behind the table:
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - The IRS due-dates page groups the returns: Form 941 each quarter, due April 30, July 31, Oct. 31 and Jan. 31; and, due Jan. 31 each year, Forms W-2 with Form W-3 to the SSA, Forms W-2 to employees, Form 940 and Form 944. A date on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
 
-The IRS due-dates page gives January 31 as the yearly date and says a date on a Saturday, Sunday or legal holiday moves to the next business day; the 2026 form instructions print February 1, 2027 and February 10, 2027.
+The IRS due-dates page gives January 31 as the yearly date and says a date on a Saturday, Sunday or legal holiday moves to the next business day; the 2026 form instructions print February 1, 2027 and February 10, 2027. The W-2 dates, including for an employee who left during the year, are on [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)
 
 ## Payroll tax calendar for 2027: Form 941, Form 940 and W-2 dates
 
@@ -95,7 +98,7 @@ What happens on each payday is on [How do I pay employees as a small business?](
 
 ## Who should not switch now
 
-The IRS pages read state these dates with no exception for an employer that is changing payroll providers. So the official pages point to these cases:
+The IRS pages read state these dates with no exception for an employer that is changing payroll providers. Who files Form 941 for the quarter of the change is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) So the official pages point to these cases:
 
 - An employer changing who makes its deposits that has no written date for the old arrangement's last deposit and the new one's first. A semiweekly schedule depositor has a deposit due within days of each payday.
 - An employer changing providers in December or January that has no written answer on who files the Forms W-2 due February 1, 2027. More is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)

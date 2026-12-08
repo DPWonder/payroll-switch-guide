@@ -15,11 +15,13 @@ description: QuickBooks Payroll pricing per month in {{n:year}}: what its own pa
 
 {{pfacts:quickbooks-payroll,plan_features}}
 
-What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below.
+What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](/payroll-w2-1099-fees/)
 
 This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 {{cost:quickbooks-payroll,links}}
+
+Leaving QuickBooks Payroll, step by step from both providers' own pages: [How do I switch from QuickBooks Payroll to Gusto?](/switch-from-quickbooks-payroll-to-gusto/) and [How do I switch from QuickBooks Payroll to Rippling?](/switch-from-quickbooks-payroll-to-rippling/)
 
 ## {{cost:quickbooks-payroll,planheading}}
 
@@ -29,7 +31,7 @@ This page states what QuickBooks Payroll's own public pages show about its price
 
 {{cost:quickbooks-payroll,changes}}
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/)
+Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](/payroll-price-changes-this-week/)
 
 ## Any limited-time price or offer QuickBooks Payroll states
 

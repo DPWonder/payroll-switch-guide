@@ -345,6 +345,8 @@ That is a different case from a change of payroll provider.
 - Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 
+The base for each year from 2023 to 2027 is on [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)
+
 The employer's side of this is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 
 The IRS treats too much Social Security tax withheld differently depending on whether it was one employer or more than one:

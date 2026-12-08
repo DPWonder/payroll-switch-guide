@@ -41,6 +41,8 @@ Offers whose own page states an end date, by that date (not a ranking):
 
 No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet.
 
+Free trials and free first months, set apart from the other offers, are on [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
+
 ## Links on this page
 
 The provider links in the table on this page are plain links to each provider's own page, and none is a referral link. Other pages of this site carry referral links, each disclosed beside its button: Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).

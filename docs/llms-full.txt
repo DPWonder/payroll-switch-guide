@@ -434,7 +434,7 @@ On December 8, 2026, the plans that 7 payroll providers list on their own pricin
 
 ## How much is payroll for 5, 10 or 25 people at the listed rate?
 
-Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people ([the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) does any number), each row from the provider's own pricing page on the day shown. A plan priced "starting at", by quote, for one person or for contractors only is left out.
+Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people ([the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) does any number), each row from the provider's own pricing page on the day shown. A plan priced "starting at", by quote, [for one person](https://payrollswitchguide.com/payroll-cost-for-one-employee/) or [for contractors only](https://payrollswitchguide.com/payroll-cost-for-contractors-only/) is left out.
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
@@ -708,6 +708,8 @@ Offers whose own page states an end date, by that date (not a ranking):
 
 No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet.
 
+Free trials and free first months, set apart from the other offers, are on [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
+
 ## Links on this page
 
 The provider links in the table on this page are plain links to each provider's own page, and none is a referral link. Other pages of this site carry referral links, each disclosed beside its button: Some provider buttons on this site are referral links. Each one says so beside the button, with the program and what the site owner may earn, in words. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link." See [how this site earns](https://payrollswitchguide.com/disclosure/).
@@ -882,7 +884,7 @@ What providers' own pages said, read on December 7, 2026 (Gusto's on December 6,
 | Mid-quarter | One return covers the quarter. Gusto: only one provider may file a given quarter, and Gusto files from the quarter that holds its first check date (join May 7: the old provider files Q1, Gusto files Q2). Paychex: the business files one Form 941 for the whole quarter, so a mid-quarter switch needs extra care. | [Gusto](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), [Paychex](https://www.paychex.com/articles/payroll-taxes/form-8655) |
 | Mid-quarter | Filing is split, so who files is agreed. Paycom: decide in writing who files the 941. OnPay's guide: the old and new providers each handle part of the tax work. | [Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), [OnPay](https://onpay.com/insights/switch-payroll-software-mid-year-guide/) |
 | Mid-quarter | The quarter's taxes move to the new provider. OnPay makes the current quarter's unemployment filing. Justworks Payroll asks for a wire for FUTA, SUI and other quarterly taxes already collected that quarter. Toast Payroll debits FUTA and SUTA within two weeks of the first payroll. Square's blog says to have the old provider refund quarterly taxes collected but not submitted, and the new provider collects and submits them again. | [OnPay](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), [Justworks Payroll](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), [Square Payroll](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers) |
-| Mid-quarter | More records for the open quarter. SurePayroll: quarter-to-date totals as well as year-to-date. QuickBooks Payroll: per-payday company totals for the current quarter. Paycor: a parallel run and extra reconciliation time. | [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [Paycor](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) |
+| Mid-quarter | More records for the open quarter. SurePayroll: quarter-to-date totals as well as year-to-date. QuickBooks Payroll: per-payday company totals for the current quarter. Paycor: a [parallel run](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/) and extra reconciliation time. | [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [Paycor](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) |
 
 ## What each provider says about a mid-year or mid-quarter switch
 
@@ -4132,6 +4134,8 @@ That is a different case from a change of payroll provider.
 - Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 
+The base for each year from 2023 to 2027 is on [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)
+
 The employer's side of this is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 
 The IRS treats too much Social Security tax withheld differently depending on whether it was one employer or more than one:
@@ -4213,6 +4217,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-do-i-pay-employees/
 Checked: 2026-12-04
+Updated: 2026-12-08
 
 On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -4275,7 +4280,7 @@ The deposit schedules and every due date are on [When are payroll tax deposits, 
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 
-What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/) What payroll software does, in the providers' own words, is on [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/)
 
 ## Who should not switch now
 
@@ -4538,6 +4543,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-much-are-payroll-taxes/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, IRS Publication 15 said that for 2026 social security tax is 6.2% each for the employer and the employee on wages up to $184,500, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -4611,7 +4617,7 @@ IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federa
 
 ### What is the social security wage base for 2026 and 2027?
 
-The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). For 2027 it is $192,300, in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
+The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). [For 2027 it is $192,300](https://payrollswitchguide.com/social-security-wage-base-2027/), in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
 
 ### Do nonprofits pay payroll taxes?
 
@@ -4804,7 +4810,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -4873,7 +4879,7 @@ Every deposit and filing date is on [When are payroll tax deposits, Form 941 and
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 
-What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) What payroll software does, in the providers' own words, is on [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/) Whether any provider read shows a free plan is on [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 
 ## Who should not switch now
 
@@ -7326,7 +7332,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
 Checked: 2026-12-04
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, IRS Publication 15 (2026) said an employer pays 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)). It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
 
@@ -7397,7 +7403,7 @@ This page is about the taxes, not about changing providers. For an employer that
 
 ### What are employer payroll taxes?
 
-On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and federal unemployment (FUTA) tax. The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
+On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and [federal unemployment (FUTA) tax](https://payrollswitchguide.com/what-is-futa-tax/). The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
 
 ### Does the employer pay half of social security and Medicare?
 
@@ -7524,7 +7530,7 @@ Several providers' own lists ask for everyone paid this calendar year, including
 
 ### How long do I have to keep payroll records after I switch?
 
-The IRS's Publication 15 says to keep all employment tax records for at least 4 years and to have them available for IRS review. That applies whoever runs your payroll.
+The IRS's Publication 15 says to [keep all employment tax records for at least 4 years](https://payrollswitchguide.com/how-long-to-keep-payroll-records/) and to have them available for IRS review. That applies whoever runs your payroll.
 
 ## Sources
 
@@ -7542,6 +7548,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, IRS pages said monthly schedule depositors deposit payroll taxes by the 15th day of the following month and semiweekly schedule depositors by the following Wednesday or Friday, Form 941 is due April 30, July 31, October 31 and January 31, and 2026 Forms W-2 are due to the Social Security Administration and to employees by February 1, 2027 ([IRS, Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates); [IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
@@ -7571,6 +7578,8 @@ Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), sect
 - FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 
+The FUTA rate and wage base are on [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)
+
 ## Returns and Forms W-2 for 2026 wages
 
 | Form | What it covers | Due |
@@ -7591,7 +7600,7 @@ The readings behind the table:
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - The IRS due-dates page groups the returns: Form 941 each quarter, due April 30, July 31, Oct. 31 and Jan. 31; and, due Jan. 31 each year, Forms W-2 with Form W-3 to the SSA, Forms W-2 to employees, Form 940 and Form 944. A date on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
 
-The IRS due-dates page gives January 31 as the yearly date and says a date on a Saturday, Sunday or legal holiday moves to the next business day; the 2026 form instructions print February 1, 2027 and February 10, 2027.
+The IRS due-dates page gives January 31 as the yearly date and says a date on a Saturday, Sunday or legal holiday moves to the next business day; the 2026 form instructions print February 1, 2027 and February 10, 2027. The W-2 dates, including for an employee who left during the year, are on [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)
 
 ## Payroll tax calendar for 2027: Form 941, Form 940 and W-2 dates
 
@@ -7635,7 +7644,7 @@ What happens on each payday is on [How do I pay employees as a small business?](
 
 ## Who should not switch now
 
-The IRS pages read state these dates with no exception for an employer that is changing payroll providers. So the official pages point to these cases:
+The IRS pages read state these dates with no exception for an employer that is changing payroll providers. Who files Form 941 for the quarter of the change is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) So the official pages point to these cases:
 
 - An employer changing who makes its deposits that has no written date for the old arrangement's last deposit and the new one's first. A semiweekly schedule depositor has a deposit due within days of each payday.
 - An employer changing providers in December or January that has no written answer on who files the Forms W-2 due February 1, 2027. More is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
@@ -7734,6 +7743,8 @@ The IRS instructions allow an employer to issue more than one W-2 to one employe
 ## Copies the employer keeps
 
 - The W-2 instructions say to keep a copy of Form W-3 and of each Form W-2 Copy A for at least 4 years, and to keep for 4 years any employee copies of Form W-2 that could not be delivered. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+How long each payroll record is kept is on [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
 ## When the payroll provider changed during the year
 
@@ -8135,7 +8146,7 @@ The IRS instructions say 2026 Forms W-2 must be furnished to employees and filed
 
 ### Will my employees get two W-2s if I switch payroll?
 
-The IRS allows more than one Form W-2 for an employee when necessary, as long as the same wages are not reported twice. Whether that happens depends on whether the new provider loads the year's history or reports only the wages it paid; each provider's own wording is listed on this page.
+The IRS allows more than one Form W-2 for an employee when necessary, as long as the same wages are not reported twice. Whether that happens depends on whether the new provider loads the year's history or reports only the wages it paid; each provider's own wording is listed on this page. The employee's side is on [My employer switched payroll and I have two W-2s. Is that right?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/)
 
 ## Sources
 
@@ -8549,7 +8560,7 @@ At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-What Gusto's pages name outside the plan price is under the hidden-fees question below.
+What Gusto's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 Each line below is dated and links the Gusto page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Gusto, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -8572,7 +8583,7 @@ Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only 
 
 This site has read Gusto's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Gusto's pages changed between those readings.
 
-Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 
 ## Any limited-time price or offer Gusto states
 
@@ -9517,11 +9528,13 @@ These lines add up QuickBooks Payroll's listed base and per-person fee only; tax
 
 Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-File, expert product support and next-day direct deposit. Workforce Premium adds same-day direct deposit, expert review of the payroll setup, time tracking (the Time app), hiring and onboarding, time off management and benefits administration. Workforce Elite adds expert setup ('An expert sets up your payroll for you'), tax penalty protection (penalty fees and interest up to $25,000/year, terms apply), performance management and a personal HR advisor. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026 (seen only through a page summary, not confirmed in the page's own text).
 
-What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below.
+What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 Each line below is dated and links the QuickBooks Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with QuickBooks Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). Cancelling it, notice and end fees: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+Leaving QuickBooks Payroll, step by step from both providers' own pages: [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/) and [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
 
 ## QuickBooks Payroll's plans and prices, in its own terms: Workforce Payroll, Workforce Premium and Workforce Elite
 
@@ -9540,7 +9553,7 @@ This site has read QuickBooks Payroll's pages on 6 days, from December 2, 2026 t
 - December 5, 2026: now shown (offer): Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 - December 5, 2026: no longer shown (offer): "Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 
-Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 
 ## Any limited-time price or offer QuickBooks Payroll states
 

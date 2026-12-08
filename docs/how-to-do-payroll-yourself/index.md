@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -71,7 +71,7 @@ Every deposit and filing date is on [When are payroll tax deposits, Form 941 and
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 
-What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) What payroll software does, in the providers' own words, is on [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/) Whether any provider read shows a free plan is on [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 
 ## Who should not switch now
 

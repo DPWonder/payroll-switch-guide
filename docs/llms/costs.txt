@@ -404,7 +404,7 @@ At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-What Gusto's pages name outside the plan price is under the hidden-fees question below.
+What Gusto's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 Each line below is dated and links the Gusto page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Gusto, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -427,7 +427,7 @@ Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only 
 
 This site has read Gusto's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Gusto's pages changed between those readings.
 
-Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 
 ## Any limited-time price or offer Gusto states
 
@@ -1372,11 +1372,13 @@ These lines add up QuickBooks Payroll's listed base and per-person fee only; tax
 
 Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-File, expert product support and next-day direct deposit. Workforce Premium adds same-day direct deposit, expert review of the payroll setup, time tracking (the Time app), hiring and onboarding, time off management and benefits administration. Workforce Elite adds expert setup ('An expert sets up your payroll for you'), tax penalty protection (penalty fees and interest up to $25,000/year, terms apply), performance management and a personal HR advisor. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026 (seen only through a page summary, not confirmed in the page's own text).
 
-What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below.
+What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 Each line below is dated and links the QuickBooks Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with QuickBooks Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). Cancelling it, notice and end fees: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+Leaving QuickBooks Payroll, step by step from both providers' own pages: [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/) and [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
 
 ## QuickBooks Payroll's plans and prices, in its own terms: Workforce Payroll, Workforce Premium and Workforce Elite
 
@@ -1395,7 +1397,7 @@ This site has read QuickBooks Payroll's pages on 6 days, from December 2, 2026 t
 - December 5, 2026: now shown (offer): Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 - December 5, 2026: no longer shown (offer): "Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 
-Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 
 ## Any limited-time price or offer QuickBooks Payroll states
 

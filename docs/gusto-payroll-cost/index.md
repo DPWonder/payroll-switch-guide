@@ -15,7 +15,7 @@ At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-What Gusto's pages name outside the plan price is under the hidden-fees question below.
+What Gusto's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 Each line below is dated and links the Gusto page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Gusto, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -38,7 +38,7 @@ Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only 
 
 This site has read Gusto's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Gusto's pages changed between those readings.
 
-Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 
 ## Any limited-time price or offer Gusto states
 

@@ -112,7 +112,7 @@ On December 8, 2026, the plans that 7 payroll providers list on their own pricin
 
 ## How much is payroll for 5, 10 or 25 people at the listed rate?
 
-Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people ([the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) does any number), each row from the provider's own pricing page on the day shown. A plan priced "starting at", by quote, for one person or for contractors only is left out.
+Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people ([the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) does any number), each row from the provider's own pricing page on the day shown. A plan priced "starting at", by quote, [for one person](https://payrollswitchguide.com/payroll-cost-for-one-employee/) or [for contractors only](https://payrollswitchguide.com/payroll-cost-for-contractors-only/) is left out.
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
@@ -385,6 +385,8 @@ Offers whose own page states an end date, by that date (not a ranking):
 | [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. | The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. | [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026 |
 
 No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet.
+
+Free trials and free first months, set apart from the other offers, are on [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 
 ## Links on this page
 

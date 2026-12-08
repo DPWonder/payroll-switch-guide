@@ -29,7 +29,7 @@ On December 8, 2026, the plans that 7 payroll providers list on their own pricin
 
 ## How much is payroll for 5, 10 or 25 people at the listed rate?
 
-Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people ([the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) does any number), each row from the provider's own pricing page on the day shown. A plan priced "starting at", by quote, for one person or for contractors only is left out.
+Where a provider lists a plan as a monthly base fee plus a fee for each person paid, this table adds the two for 5, 10 and 25 people ([the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) does any number), each row from the provider's own pricing page on the day shown. A plan priced "starting at", by quote, [for one person](https://payrollswitchguide.com/payroll-cost-for-one-employee/) or [for contractors only](https://payrollswitchguide.com/payroll-cost-for-contractors-only/) is left out.
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|

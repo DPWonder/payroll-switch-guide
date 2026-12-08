@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-much-are-payroll-taxes/
 Checked: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, IRS Publication 15 said that for 2026 social security tax is 6.2% each for the employer and the employee on wages up to $184,500, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -75,7 +76,7 @@ IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federa
 
 ### What is the social security wage base for 2026 and 2027?
 
-The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). For 2027 it is $192,300, in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
+The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). [For 2027 it is $192,300](https://payrollswitchguide.com/social-security-wage-base-2027/), in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
 
 ### Do nonprofits pay payroll taxes?
 

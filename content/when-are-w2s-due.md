@@ -63,6 +63,8 @@ The IRS instructions allow an employer to issue more than one W-2 to one employe
 
 - {{official:records,1}}
 
+How long each payroll record is kept is on [How long do I have to keep payroll records?](/how-long-to-keep-payroll-records/)
+
 ## When the payroll provider changed during the year
 
 The IRS pages read give the same due date whoever prepares the forms. What they say about two forms for one employee:

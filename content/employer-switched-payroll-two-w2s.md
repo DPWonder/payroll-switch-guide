@@ -94,6 +94,8 @@ That is a different case from a change of payroll provider.
 - {{official:successor_employer,2}}
 - {{official:cpeo_wage_base,0}}
 
+The base for each year from 2023 to 2027 is on [What is the Social Security wage base for 2027?](/social-security-wage-base-2027/)
+
 The employer's side of this is on [Do tax wage bases restart when I join or leave a PEO mid-year?](/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 
 The IRS treats too much Social Security tax withheld differently depending on whether it was one employer or more than one:

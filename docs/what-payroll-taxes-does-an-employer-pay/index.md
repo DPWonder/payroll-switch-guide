@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
 Checked: 2026-12-04
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 On December 4, 2026, IRS Publication 15 (2026) said an employer pays 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)). It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
 
@@ -73,7 +73,7 @@ This page is about the taxes, not about changing providers. For an employer that
 
 ### What are employer payroll taxes?
 
-On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and federal unemployment (FUTA) tax. The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
+On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and [federal unemployment (FUTA) tax](https://payrollswitchguide.com/what-is-futa-tax/). The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
 
 ### Does the employer pay half of social security and Medicare?
 

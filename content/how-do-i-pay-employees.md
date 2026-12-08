@@ -67,7 +67,7 @@ The deposit schedules and every due date are on [When are payroll tax deposits, 
 
 - {{official:employer_stays_liable,3}}
 
-What payroll providers charge is on [What do payroll providers charge per month today?](/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](/how-to-do-payroll-yourself/)
+What payroll providers charge is on [What do payroll providers charge per month today?](/payroll-prices-today/) The steps for an employer that runs payroll itself are on [How do I do payroll myself for a small business?](/how-to-do-payroll-yourself/) What payroll software does, in the providers' own words, is on [What is payroll software?](/what-is-payroll-software/)
 
 ## Who should not switch now
 

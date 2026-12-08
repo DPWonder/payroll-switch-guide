@@ -76,7 +76,7 @@ This page is about the taxes, not about changing providers. For an employer that
 
 ### What are employer payroll taxes?
 
-On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and federal unemployment (FUTA) tax. The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
+On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and [federal unemployment (FUTA) tax](/what-is-futa-tax/). The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
 
 ### Does the employer pay half of social security and Medicare?
 

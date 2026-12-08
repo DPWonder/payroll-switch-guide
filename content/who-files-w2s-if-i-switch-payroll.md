@@ -88,7 +88,7 @@ The IRS instructions say 2026 Forms W-2 must be furnished to employees and filed
 
 ### Will my employees get two W-2s if I switch payroll?
 
-The IRS allows more than one Form W-2 for an employee when necessary, as long as the same wages are not reported twice. Whether that happens depends on whether the new provider loads the year's history or reports only the wages it paid; each provider's own wording is listed on this page.
+The IRS allows more than one Form W-2 for an employee when necessary, as long as the same wages are not reported twice. Whether that happens depends on whether the new provider loads the year's history or reports only the wages it paid; each provider's own wording is listed on this page. The employee's side is on [My employer switched payroll and I have two W-2s. Is that right?](/employer-switched-payroll-two-w2s/)
 
 ## Sources
 
