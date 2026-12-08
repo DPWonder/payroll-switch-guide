@@ -27,6 +27,8 @@ The 401(k) limit is per employee per year, not per payroll system. The IRS pages
 
 So the 401(k) deductions the old provider took this year count toward the same limit as the ones the new provider takes, and the Form W-2 for the year shows the year's deferrals in box 12 with code D. Patriot Software's page below says it tracks the calendar-year total itself. How that history is entered, and who enters it, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
+Court-ordered deductions such as child support and wage garnishments follow their own orders, set out with what payroll providers' pages say on [What happens to wage garnishments and child support orders when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/)
+
 ## What each payroll provider's page said about 401(k) deductions
 
 Each section below is what that provider's own page said, with the day it was read. Gusto's and ADP's pages on 401(k) and payroll could not be read on December 8, 2026, so they are not summarized here; ask them directly.

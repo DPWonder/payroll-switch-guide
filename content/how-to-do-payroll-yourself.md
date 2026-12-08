@@ -73,6 +73,8 @@ Every deposit and filing date is on [When are payroll tax deposits, Form 941 and
 
 - {{official:employer_stays_liable,3}}
 
+What payroll providers' pages ask from a company that ran its own payroll earlier in the year, and what stays with the employer after the move, is on [How do I move from in-house payroll to a payroll provider?](/how-to-move-from-in-house-payroll-to-a-payroll-provider/)
+
 What payroll providers charge is on [What do payroll providers charge per month today?](/payroll-prices-today/) What payroll software does, in the providers' own words, is on [What is payroll software?](/what-is-payroll-software/) Whether any provider read shows a free plan is on [Is there free payroll software?](/is-there-free-payroll-software/)
 
 ## Who should not switch now

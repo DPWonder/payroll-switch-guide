@@ -163,6 +163,8 @@ OnPay's own page, read December 8, 2026, said: Switch page says switching works 
 - [OnPay: onpay.com/payroll/software](https://onpay.com/payroll/software/) (read December 7, 2026)
 - [OnPay: onpay.com/schedule/401k-partners](https://onpay.com/schedule/401k-partners) (read December 8, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360049936392-Set-up-dire...](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions) (read December 8, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/360045051072-How-to-add-...](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies) (read December 8, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/200109137-California-Pow...](https://help.onpay.com/hc/en-us/articles/200109137-California-Power-of-Attorney-required) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

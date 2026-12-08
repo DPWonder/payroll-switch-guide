@@ -132,6 +132,8 @@ Toast Payroll's own page, read December 8, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 7, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Wage-Garnis...](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments) (read December 8, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/How-Does-Toast-Payroll-Re...](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

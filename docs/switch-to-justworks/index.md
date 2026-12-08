@@ -185,6 +185,7 @@ Justworks's own page, read December 8, 2026, said: PEO: YTD data lets Justworks 
 - [Justworks: justworks.com/terms-of-use](https://www.justworks.com/terms-of-use) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k) (read December 8, 2026)
+- [Justworks: help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

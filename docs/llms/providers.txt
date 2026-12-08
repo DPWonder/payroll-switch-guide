@@ -663,6 +663,7 @@ QuickBooks Payroll's own page, read December 8, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/) (read December 7, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US) (read December 8, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/re...](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US) (read December 8, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1033,6 +1034,8 @@ OnPay's own page, read December 8, 2026, said: Switch page says switching works 
 - [OnPay: onpay.com/payroll/software](https://onpay.com/payroll/software/) (read December 7, 2026)
 - [OnPay: onpay.com/schedule/401k-partners](https://onpay.com/schedule/401k-partners) (read December 8, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360049936392-Set-up-dire...](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions) (read December 8, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/360045051072-How-to-add-...](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies) (read December 8, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/200109137-California-Pow...](https://help.onpay.com/hc/en-us/articles/200109137-California-Power-of-Attorney-required) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1231,6 +1234,7 @@ Justworks's own page, read December 8, 2026, said: PEO: YTD data lets Justworks 
 - [Justworks: justworks.com/terms-of-use](https://www.justworks.com/terms-of-use) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k) (read December 8, 2026)
+- [Justworks: help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1416,6 +1420,7 @@ Square Payroll's own page, read December 8, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua) (read December 7, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll) (read December 7, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) (read December 8, 2026)
+- [Square Payroll: squareup.com/help/us/en/article/6063-square-payroll-post-...](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

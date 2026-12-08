@@ -166,6 +166,8 @@ Patriot Software's own page, read December 8, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription) (read December 7, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383304-deduction-a...](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits) (read December 8, 2026)
 - [Patriot Software: patriotsoftware.com/payroll/training/help/retirement-plan...](https://www.patriotsoftware.com/payroll/training/help/retirement-plan-integrations/) (read December 8, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383703-how-do-i-se...](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment) (read December 8, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383313-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383313-how-to-set-up-child-support-deductions-in-payroll) (read December 8, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

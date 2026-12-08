@@ -71,6 +71,8 @@ Every deposit and filing date is on [When are payroll tax deposits, Form 941 and
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 
+What payroll providers' pages ask from a company that ran its own payroll earlier in the year, and what stays with the employer after the move, is on [How do I move from in-house payroll to a payroll provider?](https://payrollswitchguide.com/how-to-move-from-in-house-payroll-to-a-payroll-provider/)
+
 What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) What payroll software does, in the providers' own words, is on [What is payroll software?](https://payrollswitchguide.com/what-is-payroll-software/) Whether any provider read shows a free plan is on [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 
 ## Who should not switch now

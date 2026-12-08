@@ -168,8 +168,8 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "how-to-do-payroll-yourself": {
-  "hash": "0570081e6179f58604e89bbe6991e5b0",
-  "modified": "2026-12-08T06:41:08-08:00"
+  "hash": "8a580579e5c62714f00c286a87bd4f9f",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "how-to-enter-prior-payroll-history-when-switching-payroll-providers": {
   "hash": "1e2f4dfcc4ae22870282ebee514efe13",
@@ -178,6 +178,10 @@
  "how-to-give-a-new-payroll-provider-access-to-state-tax-accounts": {
   "hash": "4f923385db0f865ed1d9ba1c8e884e09",
   "modified": "2026-12-02T20:10:21-08:00"
+ },
+ "how-to-move-from-in-house-payroll-to-a-payroll-provider": {
+  "hash": "5b1aa07a0eb83ce8cf766655abff97d1",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "how-to-switch-peo-providers": {
   "hash": "c8cf1b911bb7892d90b1ff4afa654c68",
@@ -188,8 +192,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "b20ba64358084d5244a2f4fd6155a746",
-  "modified": "2026-12-08T05:45:04-08:00"
+  "hash": "2eb16b2a4ac116375d05f84ada6c23f3",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "712e8c093ae339fba2ae5279f722fa44",
@@ -260,8 +264,8 @@
   "modified": "2026-12-08T05:02:44-08:00"
  },
  "payroll-provider-switching-checklist": {
-  "hash": "7ecf7a0887d21ff406bac523caeec15a",
-  "modified": "2026-12-08T05:45:04-08:00"
+  "hash": "3a04f07081394e46664eae8733a7cfbf",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "payroll-switching-data": {
   "hash": "498d798f9064b5b92cb46801299846e5",
@@ -516,16 +520,16 @@
   "modified": "2026-12-08T05:46:05-08:00"
  },
  "switch-to-justworks": {
-  "hash": "d7f8c639ca94648e601e692adf15cd06",
-  "modified": "2026-12-08T05:46:05-08:00"
+  "hash": "5e83e8025c45708a303b91a84c97e31c",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "switch-to-onpay": {
-  "hash": "fd72060e20079dcf8ea069193bed5c3f",
-  "modified": "2026-12-08T05:46:05-08:00"
+  "hash": "6b32ca2b4e9c3cc7e9618f493e75b212",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "switch-to-patriot-software": {
-  "hash": "0eb3dc6b3852b7ad6e72c55f8f272e3e",
-  "modified": "2026-12-08T05:46:05-08:00"
+  "hash": "28df017abbe9c09f36274e0418afab2d",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "switch-to-paychex": {
   "hash": "dc76738f79aa19fda1bd7ccec181abf0",
@@ -544,8 +548,8 @@
   "modified": "2026-12-08T05:46:05-08:00"
  },
  "switch-to-quickbooks-payroll": {
-  "hash": "06a164e45415edfd233f95ad9a01d805",
-  "modified": "2026-12-08T07:30:33-08:00"
+  "hash": "09c5ea2810ff1b0fea0e9a962ab3f6bf",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "switch-to-remote": {
   "hash": "037e788e4c67b4c18d0a0eed0e86a06d",
@@ -556,16 +560,16 @@
   "modified": "2026-12-08T05:46:05-08:00"
  },
  "switch-to-square-payroll": {
-  "hash": "ccd4fee1d3d6ff1c9a826f1318d13029",
-  "modified": "2026-12-08T05:46:05-08:00"
+  "hash": "b8d96e6b184cfc18b094dc4a856dadbe",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "switch-to-surepayroll": {
   "hash": "ff29e90dbe3ee0e7f2c2708249a3a8d5",
   "modified": "2026-12-08T05:46:05-08:00"
  },
  "switch-to-toast-payroll": {
-  "hash": "9f8e6aed28ee6ab81ce179c0aa70e929",
-  "modified": "2026-12-08T05:46:05-08:00"
+  "hash": "41a7b17d0b2fdab849d1166c1706a0ba",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "switch-to-trinet": {
   "hash": "a87d71ad867335c6d33591ec85c46bb1",
@@ -588,12 +592,16 @@
   "modified": "2026-12-08T07:30:42-08:00"
  },
  "what-happens-to-401k-deductions-when-i-switch-payroll-providers": {
-  "hash": "082d4a4ad4f368982f32324c616bdbbe",
-  "modified": "2026-12-08T05:45:04-08:00"
+  "hash": "0602381e9c577322e1faf9e6a0a7c063",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
   "hash": "d03011fc2be1bbfceb027e7a786afb87",
   "modified": "2026-12-07T14:48:17-08:00"
+ },
+ "what-happens-to-wage-garnishments-when-i-switch-payroll-providers": {
+  "hash": "bd7f0b250d6f5f7ca6884bf43700b1c3",
+  "modified": "2026-12-08T07:32:12-08:00"
  },
  "what-is-a-peo": {
   "hash": "95b2c73be519c757417ec30fe3f5c200",

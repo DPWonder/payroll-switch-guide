@@ -38,6 +38,8 @@ A step list says what to do, not how long it takes or what to bring. Those readi
 - State tax accounts: [How do I give a new payroll provider access to my state tax accounts?](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - Employees' withholding forms: [Do employees need a new W-4 when you switch payroll providers?](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 - 401(k) deductions and deposits: [What happens to 401(k) deductions when I switch payroll providers?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+- Garnishments, child support orders and levies: [What happens to wage garnishments and child support orders when I switch payroll providers?](/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/)
+- Moving payroll you ran yourself: [How do I move from in-house payroll to a payroll provider?](/how-to-move-from-in-house-payroll-to-a-payroll-provider/)
 - The pay schedule: [Can I change my pay schedule when I switch payroll providers?](/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 - Checking the old provider's last deposits: [How do I check my payroll taxes were paid when I switch providers?](/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - Telling employees: [Do I have to tell employees I'm changing payroll providers?](/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
