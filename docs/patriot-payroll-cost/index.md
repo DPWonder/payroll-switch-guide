@@ -5,9 +5,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
 
-This page states what Patriot Software's own public pages show about its price, in Patriot Software's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Patriot Software, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Patriot Software page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Patriot Software, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Patriot Software's pages say about switching to it is on [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Cancelling it, notice and end fees: [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Patriot Software's plans and prices, in its own terms: Basic Payroll and Full Service Payroll
 
@@ -24,7 +24,7 @@ This site has read Patriot Software's pages on 6 days, from December 2, 2026 to 
 
 - December 3, 2026: now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Patriot Software states
 
@@ -38,11 +38,11 @@ A top banner on Patriot's switching guide and free-setup pages counts down the d
 
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Patriot Software's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Patriot Software's said on the day shown.
+Outside the plan prices above, as Patriot Software's pages said them:
 
 Add-ons: Time & Attendance $6/month + $2 per employee; HR Software $6/month + $2 per employee. Examples before discount (Basic / Full Service): 1 worker $21/$42; 5 $37/$62; 10 $57/$87; 25 $117/$162; 50 $217/$287. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 
@@ -56,7 +56,7 @@ Free payroll setup on request: Patriot will enter employee data and year-to-date
 
 Pricing page says no setup fees or other hidden fees; free payroll setup assistance listed as a feature of both payroll plans (help entering employee data and year-to-date payroll information). Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 

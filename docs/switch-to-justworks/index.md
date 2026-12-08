@@ -7,9 +7,9 @@ On December 7, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.j
 
 **How long a switch takes, from Justworks's own pages:** Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. Every reading on timing, with its link, is under "How long Justworks says a switch takes" below.
 
-Everything below is what Justworks's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+Each line below is dated and links the Justworks page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
-## How to sign up for Justworks: the steps it describes
+## The steps Justworks describes
 
 PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026.
 
@@ -17,7 +17,7 @@ PEO after sign-up: add bank account, set exemption status and pay frequency, inv
 
 Payroll-only: 3 phases: create account; enrol (company details, team, tax info, bank, workers' comp, review pricing, sign Customer Service Agreement); onboard (bank, signatory ID check and signed documents, tax contact, pay schedule, state tax info, payroll history reports). Source: [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), read December 7, 2026.
 
-## Moving from Paycom or another provider: what Justworks says it needs
+## What Justworks says it needs from your old provider
 
 PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 7, 2026.
 
@@ -27,7 +27,7 @@ Payroll-only, if paid under the EIN this calendar year: YTD report; payroll jour
 
 Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long Justworks says a switch takes
 
@@ -39,7 +39,7 @@ Payroll-only: payroll history reports must arrive 6-15 business days before the 
 
 Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Justworks brings over your payroll history
 
@@ -47,7 +47,7 @@ PEO: customer sends the YTD report; Justworks uses it to track FICA and FUTA and
 
 Payroll-only: customer uploads history reports in an onboarding task; Justworks Payroll records the previous payroll history so the year's filings and W-2s or 1099s are correct. Cost of this not stated. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Justworks says it costs
 
@@ -59,7 +59,7 @@ Payroll-only: customer enters data itself; a team member walks through onboardin
 
 Payroll-only: for an extra fee Justworks will do the company's state tax account registration; the amount is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date Justworks states
 
@@ -67,7 +67,7 @@ Not stated for a January 1 start. PEO start dates are the 1st or 16th of the cur
 
 Not stated for a January 1 start (payroll-only). Only timing given: history reports 6-15 business days before the first payroll. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Justworks mid-year or mid-quarter
 
@@ -77,7 +77,7 @@ Payroll-only, mid-quarter: old provider should pay federal and state withholding
 
 PEO: wages for work done before the Justworks start date cannot be paid through Justworks; the company must arrange those separately. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Justworks
 
@@ -91,7 +91,7 @@ PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 d
 
 Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Justworks's pages say about switching
 
@@ -111,9 +111,9 @@ Leaving a PEO for payroll-only: register state withholding and unemployment acco
 
 Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Every plan and price line Justworks's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
+Every Justworks plan, offer and fee outside the plan price: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
 
 ## Any offer Justworks states for new or switching customers
 
@@ -123,17 +123,17 @@ Not an offer, but related: sign-up for the PEO starts with a 'trial account' (te
 
 Not stated (no offer shown, so no terms or end date). Time tracking is described as half off for Payroll users at $8/month per employee, with no end date given. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## Cancelling Justworks
 
 Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
 
-Everything Justworks's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
+Cancelling Justworks, notice, fees, records and who files, in full: [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
 
 ## Switching between Justworks and one other provider
 
-Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+Leaving one, joining the other, from both providers' own pages:
 
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
 - [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
@@ -141,11 +141,11 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ## Who should not switch now
 
-- An employer whose next payday is closer than the time Justworks states for a switch. Its page said: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. PEO: expedited enrollment can be completed in 2-3 weeks, depending on how fast the application is finished. Workers' comp reply in about 2-5 business days; health quote in about 3-5 business days. Start date is the 1st or 16th of a month only. Payroll-only: payroll history reports must arrive 6-15 business days before the first payroll on the platform, depending on months and employees covered. No overall switch time stated. Payroll-only: standard payroll processing is 4 business days; 2 business days needs the bank account linked instantly through Plaid. Manual bank check: two small deposits within 24-48 business hours.
-- An employer that cannot yet get its records out of the old system. Justworks asks for: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification.
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
-- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
-- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+- An employer whose next payday is closer than the time Justworks states for a switch (under "How long Justworks says a switch takes" above).
+- An employer that cannot yet get its records out of the old system (what Justworks asks for is under "What Justworks says it needs from your old provider" above).
+- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

@@ -7,7 +7,7 @@ On December 7, 2026, Paychex's own [page about switching payroll companies](http
 
 **How long a switch takes, from Paychex's own pages:** The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Every reading on timing, with its link, is under "How long Paychex says a switch takes" below.
 
-Everything below is what Paychex's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+Each line below is dated and links the Paychex page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
 ## The steps Paychex describes
 
@@ -21,19 +21,19 @@ Your name, email and phone; the company's Federal Tax ID Number; employees' pers
 
 From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence. Source: [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long Paychex says a switch takes
 
 The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Paychex brings over your payroll history
 
 Paychex says it helps pull historical data directly from the previous payroll system (it says it can 'often' do this), audits back to the beginning of the year, and balances year-to-date payroll data while running the first few payrolls. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Paychex says it costs
 
@@ -41,13 +41,13 @@ Paychex staff do it: sales representatives help gather the information; implemen
 
 Small-business page says onboarding can be done on your own or with an implementation specialist, whether switching or starting fresh. Cost: not stated. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date Paychex states
 
 Not stated. No cutoff or recommended sign-up date for a January 1 start appears on the switching page, the pricing page, the small-business page, the year-end resources page or the 2026 year-end checklist article. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Paychex mid-year or mid-quarter
 
@@ -55,7 +55,7 @@ Says you can switch at any point in the year. Quarter-end or year-end may be mor
 
 A mid-quarter switch needs extra care because the business files one Form 941 for the whole quarter. Employer should decide which provider files returns for quarters that end before or during the transition. Source: [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Paychex
 
@@ -65,7 +65,7 @@ With Paychex payroll plus Taxpay tax filing, Paychex acts as the IRS reporting a
 
 Not stated on the switching page: who issues W-2s for the year of a switch. It only says implementation specialists audit back to the beginning of the year and balance year-to-date data. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Paychex's pages say about switching
 
@@ -81,9 +81,9 @@ Related companies seen on Paychex's pages: SurePayroll is described as a Paychex
 
 Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Every plan and price line Paychex's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
+Every Paychex plan, offer and fee outside the plan price: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
 
 ## Any offer Paychex states for new or switching customers
 
@@ -99,17 +99,17 @@ Paychex Promise: free for the first three months of service, then a fixed fee; s
 
 Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## Cancelling Paychex
 
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
 
-Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files is on [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+Cancelling Paychex, notice, fees, records and who files, in full: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 
 ## Switching between Paychex and one other provider
 
-Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+Leaving one, joining the other, from both providers' own pages:
 
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
 - [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/)
@@ -118,11 +118,11 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ## Who should not switch now
 
-- An employer whose next payday is closer than the time Paychex states for a switch. Its page said: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
-- An employer that cannot yet get its records out of the old system. Paychex asks for: Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence.
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
-- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
-- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+- An employer whose next payday is closer than the time Paychex states for a switch (under "How long Paychex says a switch takes" above).
+- An employer that cannot yet get its records out of the old system (what Paychex asks for is under "What Paychex says it needs from your old provider" above).
+- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

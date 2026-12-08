@@ -7,7 +7,7 @@ On December 7, 2026, Paylocity's own [guide to switching payroll companies](http
 
 **How long a switch takes, from Paylocity's own pages:** Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Every reading on timing, with its link, is under "How long Paylocity says a switch takes" below.
 
-Everything below is what Paylocity's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+Each line below is dated and links the Paylocity page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
 ## The steps Paylocity describes
 
@@ -17,7 +17,7 @@ Everything below is what Paylocity's own public pages said on the date shown, ea
 
 From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long Paylocity says a switch takes
 
@@ -25,7 +25,7 @@ Planning timeline for a full HR and payroll system rollout (not payroll alone): 
 
 Not stated in the switching guide. It says only that switching is not hard and is often seamless when planned ahead. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Paylocity brings over your payroll history
 
@@ -33,7 +33,7 @@ Year-end switch: no need to enter prior-year employee wages. Quarter-end switch:
 
 Small business FAQ answers yes to helping migrate data from the old system. Payroll page lists support in switching and migrating data from other vendors. Whether year-to-date figures are loaded, and any fee, is not stated. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Paylocity says it costs
 
@@ -43,7 +43,7 @@ Elevate Implementation is a managed setup service: project management, pay data 
 
 The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date Paylocity states
 
@@ -51,7 +51,7 @@ Not stated. No sign-up cutoff for a January 1 start is given. The guide says end
 
 Not stated. Related date only: the current small-business offer's Phase 1 needs the first payroll to be implemented between October 1 and December 31, 2026. This is an offer window, not a stated Jan 1 readiness deadline. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Paylocity mid-year or mid-quarter
 
@@ -59,7 +59,7 @@ Says you can change at any point. End of quarter means the new provider processe
 
 Small business payroll FAQ words it differently: better to switch mid-year, end of year, or end of quarter. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Paylocity
 
@@ -67,7 +67,7 @@ Paylocity's tax service prepares and delivers W-2s and 1099-MISC forms and files
 
 Not stated. Does not say who files W-2s or quarterly forms for the switch year. It tells the customer to decide which company handles tax filings based on timing and to tell both providers. W-2 forms are on the list of items to request from the old provider. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Paylocity's pages say about switching
 
@@ -77,9 +77,9 @@ Guide advises not ending the current contract until a replacement is chosen, and
 
 Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Every plan and price line Paylocity's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
+Every Paylocity plan, offer and fee outside the plan price: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
 
 ## Any offer Paylocity states for new or switching customers
 
@@ -95,27 +95,27 @@ Free W-2s means standard W-2 processing fees waived for the first applicable tax
 
 Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## Cancelling Paylocity
 
 Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
 
-Everything Paylocity's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
+Cancelling Paylocity, notice, fees, records and who files, in full: [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
 
 ## Switching between Paylocity and one other provider
 
-Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+Leaving one, joining the other, from both providers' own pages:
 
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
 
 ## Who should not switch now
 
-- An employer whose next payday is closer than the time Paylocity states for a switch. Its page said: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated.
-- An employer that cannot yet get its records out of the old system. Paylocity asks for: From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check.
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
-- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
-- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+- An employer whose next payday is closer than the time Paylocity states for a switch (under "How long Paylocity says a switch takes" above).
+- An employer that cannot yet get its records out of the old system (what Paylocity asks for is under "What Paylocity says it needs from your old provider" above).
+- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

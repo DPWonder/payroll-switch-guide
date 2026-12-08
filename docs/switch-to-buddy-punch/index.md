@@ -7,7 +7,7 @@ On December 7, 2026, Buddy Punch's own [help article on payroll company onboardi
 
 **How long a switch takes:** the Buddy Punch pages read on December 7, 2026 gave no time for a switch. Ask Buddy Punch directly.
 
-Everything below is what Buddy Punch's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+Each line below is dated and links the Buddy Punch page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
 ## The steps Buddy Punch describes
 
@@ -23,37 +23,37 @@ Organization details: industry, company type, company legal name, trade name (DB
 
 State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number. Source: [docs.buddypunch.com/en/articles/12333586-california-tax-r...](https://docs.buddypunch.com/en/articles/12333586-california-tax-registration), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long Buddy Punch says a switch takes
 
 Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Buddy Punch brings over your payroll history
 
 Not stated. No page read says whether or how payroll history or year-to-date wages from the previous provider are entered or imported. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Buddy Punch says it costs
 
 The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date Buddy Punch states
 
 Not stated. No cutoff or sign-up date for a January 1 start on any page read. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Buddy Punch mid-year or mid-quarter
 
 Historic Liability Debit: when an employer switches to Buddy Punch Payroll (powered by Check), unpaid tax liabilities from payrolls run by the previous provider that fall in an open period (start date and liability date in the same monthly, quarterly or annual tax period) are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Source: [docs.buddypunch.com/en/articles/6602035-what-is-historic-...](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Buddy Punch
 
@@ -63,7 +63,7 @@ W-2s and 1099s are available electronically in each worker's account and the emp
 
 Not stated whether Buddy Punch's year-end W-2s include wages paid earlier in the year by the previous provider, or which provider files the quarter in which the switch happens. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Buddy Punch's pages say about switching
 
@@ -77,9 +77,9 @@ Payroll must be submitted 2 or 3 business days before payday (excluding weekends
 
 Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Every plan and price line Buddy Punch's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/)
+Every Buddy Punch plan, offer and fee outside the plan price: [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/)
 
 ## Any offer Buddy Punch states for new or switching customers
 
@@ -87,21 +87,21 @@ Every plan and price line Buddy Punch's pages showed, with its offers and the fe
 
 The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## Cancelling Buddy Punch
 
 No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
 
-Everything Buddy Punch's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/)
+Cancelling Buddy Punch, notice, fees, records and who files, in full: [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/)
 
 ## Who should not switch now
 
 - An employer with a payday in the next few days. Buddy Punch's pages read on December 7, 2026 did not state how long a switch takes, so there is no stated time to plan around.
-- An employer that cannot yet get its records out of the old system. Buddy Punch asks for: Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. "Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number.
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
-- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
-- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+- An employer that cannot yet get its records out of the old system (what Buddy Punch asks for is under "What Buddy Punch says it needs from your old provider" above).
+- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

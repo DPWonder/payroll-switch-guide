@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 12 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # Can I change my pay schedule when I switch payroll providers?
 
@@ -59,7 +59,7 @@ The first payroll with the new provider is where an old schedule and a new one m
 - SurePayroll, guides to switching providers, read December 7, 2026: it says a switch can happen mid-year, at quarter-end or at year-end, and advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run; its year-end guide also says not to change providers in the middle of a pay period. Sources: [surepayroll.com, how to switch](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) and [surepayroll.com, year-end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end).
 - Square Payroll, guide to switching providers, read December 7, 2026: its example (with 2024 and 2025 dates) says a December 16 to 31 pay period paid on January 5 should ideally run with the new provider, because wages count in the year they are paid and go on the new year's W-2s; if the first pay period with Square is set after January 1, no previous payroll history needs to be reported. Source: [squareup.com](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers).
 
-The same "paid, not earned" rule decides the quarter, as the IRS example above shows. Switching mid-year is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/) and the January 1 timing on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+The same "paid, not earned" rule decides the quarter, as the IRS example above shows. Switching mid-year is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/) and the January 1 timing on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) The notices California, New York and Vermont pages name when payday or the schedule changes are on [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
 
 ## What payroll providers' own pages say about the pay schedule at setup
 
@@ -235,11 +235,11 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 
 **Is there a fee?** ADP's [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026, named no early termination or cancellation fee and asked for at least 30 days' written notice; the charges ADP's pages did name are in the table under "Is there a fee to cancel ADP RUN?" below.
 
-This page states what ADP's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the ADP page it came from; where a page was silent or could not be read, this page says so. Your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 ADP's public pages gave terms, not steps. No step-by-step cancellation page was found, and the RUN terms did not say who files the quarter's returns or the year's W-2s after a client leaves. The sections below say so where it applies.
 
-What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/), How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
+Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). ADP's price, read daily: [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/), How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
 
@@ -270,7 +270,7 @@ At least 30 days prior written notice. No early termination or cancellation fee 
 
 RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
-The notice and any fee that apply to a business are the ones in its own ADP agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel ADP
 
@@ -280,7 +280,7 @@ ADP may keep payroll reports and tax forms for a period it chooses after service
 
 While a client: employees can view pay history and up to three years of W-2s/1099s in ADP Employee Access. The page does not say whether that continues after the employer leaves. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave ADP
 
@@ -288,11 +288,11 @@ If ADP ends the services, the client at once becomes solely responsible for all 
 
 Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -301,25 +301,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - ADP's RUN terms ask for written notice ahead of the end date. The length is under "Notice and fees ADP states" above.
 - The terms said access to RUN ends when the agreement ends, and that I-9 records are downloaded before the termination date.
 - The terms said rented timeclock equipment is returned at the client's expense or bought.
 - The terms did not say who files the quarter's returns or the year's W-2s after a client leaves, which leaves that to be settled with ADP in writing.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in ADP, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own ADP agreement for the notice it has to give and anything charged at the end. What ADP's public pages said is under "Notice and fees ADP states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of ADP. What ADP's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own ADP agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of ADP.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -383,11 +383,11 @@ On December 7, 2026, Buddy Punch's own pages said this about how a customer canc
 
 Monthly plans past the trial can be paused for 1, 2, 3, 6 or 9 months instead (annual plans cannot). Payroll accounts cannot be paused online: clicking Pause Account opens a chat with the Buddy Punch team. Source: [docs.buddypunch.com/en/articles/4857860-how-to-process-a-...](https://docs.buddypunch.com/en/articles/4857860-how-to-process-a-pause-or-seasonal-hold), read December 7, 2026.
 
-This page states what Buddy Punch's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Buddy Punch agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Buddy Punch page it came from; where a page was silent or could not be read, this page says so. Your own Buddy Punch agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Buddy Punch's help pages give the steps for cancelling the account as a whole; they give no steps for ending payroll alone. Its fee schedule is the only page that says anything about filings after a company leaves, and the sections below say so.
 
-What Buddy Punch's pages say about switching to it, with its prices, is on [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). What Buddy Punch's own pages show about its price, read every day, is on [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/).
+Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). Buddy Punch's price, read daily: [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/).
 
 ## How Buddy Punch says to cancel
 
@@ -409,17 +409,17 @@ After the paid period ends, access is restricted and you cannot view or export y
 
 A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Buddy Punch
 
 Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -428,26 +428,26 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Buddy Punch's pricing FAQ said to download time information before cancelling: once the paid period ends, the customer cannot view or export the data itself.
 - Its cancel article said the account stays usable to the end of the paid period, with no refunds for partial usage.
 - Payroll accounts cannot be paused online: Buddy Punch's pause article said the pause button opens a chat with its team.
 - Its payroll fee schedule charges a fee for year-end tax returns filed for an employer no longer using the service. The amount is under "Notice and fees Buddy Punch states" above.
 - No Buddy Punch page said who files the remaining quarterly returns after a company leaves, which leaves that to be settled with Buddy Punch in writing.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Buddy Punch, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Buddy Punch agreement for the notice it has to give and anything charged at the end. What Buddy Punch's public pages said is under "Notice and fees Buddy Punch states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Buddy Punch. What Buddy Punch's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Buddy Punch agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Buddy Punch.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -507,11 +507,11 @@ On December 7, 2026, Deel's own pages said this about how a customer cancels ([e
 
 Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
-This page states what Deel's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Deel agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Deel page it came from; where a page was silent or could not be read, this page says so. Your own Deel agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Deel's public help pages cover closing a whole organization account. No article was found on ending Deel Payroll for a US entity alone, and Deel's Payroll Terms of Service could not be read. Notice, fees and who files afterwards were not stated on the pages that could be read, so a customer's own agreement with Deel is the document to read.
 
-What Deel's pages say about switching to it, with its prices, is on [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). What Deel's own pages show about its price, read every day, is on [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/).
+Switching to Deel: [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). Deel's price, read daily: [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/).
 
 ## How Deel says to cancel
 
@@ -523,7 +523,7 @@ Not stated: no help-centre article was found on ending Deel Payroll - US alone w
 
 Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Deel agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Deel
 
@@ -533,17 +533,17 @@ While a US payroll client: a year-to-date report (all payroll detail from the st
 
 Not stated: the article on closing the organization account does not say whether admins can still reach payroll records or tax forms afterwards, or for how long. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Deel
 
 Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -552,25 +552,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Deel's article lists what must be true before an organization account can be closed: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll.
 - A year-to-date report is requested from Deel Support while a business is a US payroll client. The article did not say whether it is available after leaving.
 - Deel's article on closing the account did not say whether admins can still reach payroll records or tax forms afterwards, or for how long.
 - No Deel help article found said who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll, which leaves that to be settled with Deel in writing.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Deel, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Deel agreement for the notice it has to give and anything charged at the end. What Deel's public pages said is under "Notice and fees Deel states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Deel. What Deel's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Deel agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Deel.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -651,9 +651,9 @@ The article said there is no option to pause a subscription, and that where an a
 | Gusto keeps paying and filing taxes after you cancel | $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099 ([Gusto's article](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) |
 | Records after cancelling | Admins can still view company forms, reports, employee information and past payrolls, and employees can still sign in for paystubs and forms; no end date given ([Gusto's article](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026) |
 
-This page states what Gusto's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Gusto page it came from; where a page was silent or could not be read, this page says so. Your own Gusto agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-What Gusto's pages say about switching to it, with its prices, is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What Gusto's own pages show about its price, read every day, is on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: How do I switch from Gusto to ADP?, [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), How do I switch from Gusto to OnPay?.
+Switching to Gusto: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). Gusto's price, read daily: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: How do I switch from Gusto to ADP?, [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), How do I switch from Gusto to OnPay?.
 
 ## How Gusto says to cancel
 
@@ -667,13 +667,13 @@ No notice period or cancellation fee is stated; plans are month-to-month. Billin
 
 If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Gusto agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Gusto
 
 After cancelling, admins can still view company forms, reports, employee information and past payrolls, and employees and contractors can still sign in for paystubs and forms. The article says access to all historical records continues; it gives no end date. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Gusto
 
@@ -683,11 +683,11 @@ Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly 
 
 Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -696,25 +696,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/) Every federal year-end date for 2026 wages, by date, is on [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/) Every federal year-end date for 2026 wages, by date, is on [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Gusto's article said an account cannot be cancelled while a payroll is in progress, and that Payroll on AutoPilot is turned off first.
 - The cancel screen asks how taxes are handled. Gusto's article said the choice covers all filings, not some, and can be changed within the same calendar year.
 - Gusto's article said the day of the month an account is cancelled, and whether payroll ran that month, decide whether the full month is charged.
 - Where a firm bills the account, Gusto's article said only that accountant or partner can cancel.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Gusto, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Gusto agreement for the notice it has to give and anything charged at the end. What Gusto's public pages said is under "Notice and fees Gusto states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Gusto. What Gusto's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Gusto agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Gusto.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -774,11 +774,11 @@ On December 7, 2026, Justworks's own pages said this about how a customer cancel
 
 Justworks' Terms of Use (updated August 28, 2026) say 'The Administrator may close its Customer Account by contacting support@justworks.com.' No notice period or fee is stated there. For Justworks PEO, a help article says the customer service agreement is kept in the account's Documents Center, not on a public page. Source: [justworks.com/terms-of-use](https://www.justworks.com/terms-of-use), read December 7, 2026.
 
-This page states what Justworks's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Justworks agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Justworks page it came from; where a page was silent or could not be read, this page says so. Your own Justworks agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Justworks sells two services, Justworks Payroll and Justworks PEO. The readings below say which service they are about, and most are about Justworks Payroll. For Justworks PEO, a help article says the customer service agreement is kept in the account's Documents Center, not on a public page, so a PEO customer's notice and fees are in that document.
 
-What Justworks's pages say about switching to it, with its prices, is on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). What Justworks's own pages show about its price, read every day, is on [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/).
+Switching to Justworks: [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). Justworks's price, read daily: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/).
 
 ## How Justworks says to cancel
 
@@ -790,7 +790,7 @@ Justworks' Terms of Use (updated August 28, 2026) say 'The Administrator may clo
 
 Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Justworks agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Justworks
 
@@ -800,7 +800,7 @@ After that window, records come only by written request to Justworks Support, wi
 
 Justworks Payroll: no payments can be processed through the platform after the company's termination date. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Justworks
 
@@ -808,11 +808,11 @@ Justworks Payroll files under your company's own EIN, and you decide: whether Ju
 
 Not stated for Justworks PEO: the help centre articles found on leaving cover Justworks Payroll's filings and record access for all employers, and none says who files the quarter's returns or the year's W-2s when a PEO customer leaves. Source: [help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -821,25 +821,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Justworks Payroll's article lists what its team asks for by email: the reason, the final pay date, a contact name and forwarding address, whether it completes quarterly or year-end filings, and whether to close state tax accounts.
 - The same article said the customer decides whether Justworks Payroll or the new provider produces W-2s and 1099s and files the current quarter's and the annual returns.
 - Justworks' article gives a window for downloading records after the relationship ends, and a written, notarized request after it. The dates are under the records heading above.
 - The article said a final monthly charge can arrive after the account is closed, because admin fees are charged for the month before.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Justworks, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Justworks agreement for the notice it has to give and anything charged at the end. What Justworks's public pages said is under "Notice and fees Justworks states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Justworks. What Justworks's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Justworks agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Justworks.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -899,9 +899,9 @@ On December 7, 2026, OnPay's own pages said this about how a customer cancels ([
 
 Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
 
-This page states what OnPay's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own OnPay agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the OnPay page it came from; where a page was silent or could not be read, this page says so. Your own OnPay agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-What OnPay's pages say about switching to it, with its prices, is on [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). What OnPay's own pages show about its price, read every day, is on [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/).
+Switching to OnPay: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). OnPay's price, read daily: [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/).
 
 ## How OnPay says to cancel
 
@@ -915,7 +915,7 @@ Terms of Service (updated December 3, 2026): no notice period for the customer a
 
 Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own OnPay agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel OnPay
 
@@ -923,7 +923,7 @@ After the account is cancelled you can no longer process payroll and add-on serv
 
 Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave OnPay
 
@@ -931,11 +931,11 @@ You choose when cancelling: the questionnaire asks how you want OnPay to handle 
 
 Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -944,25 +944,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - OnPay's terms ask for written notice. The length is under "Notice and fees OnPay states" above.
 - OnPay's article said the change request cannot be undone once it is submitted.
 - The questionnaire asks how OnPay is to handle payroll filings for the rest of the tax year, including year-end forms. The article did not list the choices or any fee.
 - OnPay's billing article said the per-worker fee looks back at pay runs in the previous billing period, and did not say whether a last charge follows cancellation.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in OnPay, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own OnPay agreement for the notice it has to give and anything charged at the end. What OnPay's public pages said is under "Notice and fees OnPay states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of OnPay. What OnPay's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own OnPay agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of OnPay.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -1024,9 +1024,9 @@ On December 7, 2026, Patriot Software's own pages said this about how a customer
 
 Full-Service Payroll adds a step: pick an end date for tax filing (actual cancellation date, end of the month, end of the quarter or end of the year), say whether the next Form 941 is your final one, review whose tax duties are whose, then click Cancel Software. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
 
-This page states what Patriot Software's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Patriot Software agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Patriot Software page it came from; where a page was silent or could not be read, this page says so. Your own Patriot Software agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-What Patriot Software's pages say about switching to it, with its prices, is on [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). What Patriot Software's own pages show about its price, read every day, is on [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/).
+Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Patriot Software's price, read daily: [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/).
 
 ## How Patriot Software says to cancel
 
@@ -1042,7 +1042,7 @@ If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charge
 
 Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Patriot Software agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Patriot Software
 
@@ -1052,7 +1052,7 @@ Cancelling does not erase your data. You can still generate, download and print 
 
 Subscription Agreement (no date shown on the page): on termination, access changes to read only. Patriot is not obliged to keep your data for more than one year from the effective date of the termination notice and may delete it after that. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Patriot Software
 
@@ -1062,11 +1062,11 @@ Patriot may not file W-2s for you, depending on your cancellation date; you gene
 
 Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -1075,25 +1075,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Patriot's article said to enter every payroll still needed first, because no more payrolls can be entered after cancelling.
 - With Full-Service Payroll, the cancel screen asks for an end date for tax filing and whether the next Form 941 is the final one. The article said the end date decides whether Patriot handles the year-end filings.
 - Patriot's article said W-2s and W-3s can still be generated after cancelling, provided the account was in good standing when cancelled.
 - The Subscription Agreement said access becomes read only on termination, and gives a period after which Patriot may delete data. The period is under the records heading above.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Patriot Software, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Patriot Software agreement for the notice it has to give and anything charged at the end. What Patriot Software's public pages said is under "Notice and fees Patriot Software states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Patriot Software. What Patriot Software's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Patriot Software agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Patriot Software.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -1163,11 +1163,11 @@ On December 7, 2026, Paychex's own pages said this about the notice for ending i
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
 
-This page states what Paychex's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Paychex agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Paychex's public pages did not state most of what this page looks for. No page with steps for cancelling Paychex payroll was found. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
+Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, read daily: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, [How do I switch from Paychex to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
 
 ## How Paychex says to cancel
 
@@ -1179,13 +1179,13 @@ Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer 
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Paychex agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paychex
 
 Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Paychex
 
@@ -1193,11 +1193,11 @@ Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service e
 
 Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -1206,25 +1206,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Paychex's annual report described notice in general terms. The notice in a customer's own service agreement is the one that applies.
 - No public Paychex page said how long pay records or W-2s stay reachable in Paychex Flex after the service ends, so the readings give no date to plan a download around.
 - No public Paychex page said who files the quarter's returns or the year's W-2s after a payroll client leaves, which leaves that to be settled with Paychex in writing.
 - For Paychex HR PEO, the terms tie the fees at the end to the notice given and to the end of a Term. The notice period is in the customer's signature packet.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Paychex, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Paychex agreement for the notice it has to give and anything charged at the end. What Paychex's public pages said is under "Notice and fees Paychex states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paychex. What Paychex's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Paychex agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paychex.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -1282,11 +1282,11 @@ Checked: 2026-12-08
 
 On December 7, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
-This page states what Paycor's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Paycor agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paycor page it came from; where a page was silent or could not be read, this page says so. Your own Paycor agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Paycor publishes its General Terms and Conditions as a document on its own site, and the readings below are from it. The guide to its account closure form, which the terms point to, could not be read. A customer's own Order can change these terms, so the Order is the document to read beside them.
 
-What Paycor's pages say about switching to it, with its prices, is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). What Paycor's own pages show about its price, read every day, is on [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/).
+Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Paycor's price, read daily: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/).
 
 ## How Paycor says to cancel
 
@@ -1298,23 +1298,23 @@ General Terms (effective May 2025): sixty (60) days advance written notice, unle
 
 If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Paycor agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paycor
 
 Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Paycor
 
 On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -1323,25 +1323,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Paycor's terms ask for written notice ahead of the end date, given through its account closure form. The length is under "Notice and fees Paycor states" above.
 - The terms said fees run through the termination date and are not prorated.
 - The terms said information and reports can be downloaded before the termination date, and give a period of reporting access after it. The period is under the records heading above.
 - The terms said Paycor is not responsible for further payroll tax deposits or filings once the agreement ends, and that it may prepare outstanding tax forms and W-2s on request where the client has paid for that.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Paycor, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Paycor agreement for the notice it has to give and anything charged at the end. What Paycor's public pages said is under "Notice and fees Paycor states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paycor. What Paycor's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Paycor agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paycor.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 
@@ -1385,5 +1385,124 @@ Every statement from Paycor above links the page of Paycor's it was read from.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Paycor? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I cancel Paylocity payroll, and is there a fee?
+
+Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
+Checked: 2026-12-08
+
+On December 7, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+
+Each line below is dated and links the Paylocity page it came from; where a page was silent or could not be read, this page says so. Your own Paylocity agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
+
+Paylocity's public pages did not state most of what this page looks for: no steps for ending the service, no notice period, and nothing on who files after a client leaves. Its Service Specific Terms point to a Subscription Services Agreement that was not found on a public page. For a customer, its own signed agreement is the document to read.
+
+Switching to Paylocity: [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). Paylocity's price, read daily: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/).
+
+## How Paylocity says to cancel
+
+Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+
+## Notice and fees Paylocity states
+
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+
+## Your records and your employees' access after you cancel Paylocity
+
+Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 7, 2026.
+
+Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who files the quarter's returns and the year's W-2s after you leave Paylocity
+
+Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+
+## What the IRS says stays with the employer
+
+From the IRS pages this site reads; they hold for any provider.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## Before you cancel
+
+Each line repeats a reading above.
+
+- Paylocity's terms name a paid "Extended Access" option without describing it, so what it covers is a question for Paylocity.
+- Paylocity's employee support page said former employees get past pay stubs and W-2s from the employer's HR department, not from Paylocity.
+- The terms said On-Demand Pay may be switched off ahead of the end date, and that leased timekeeping equipment goes back at the client's cost.
+- No public Paylocity page said who files the quarter's returns or the year's W-2s after a client leaves, which leaves that to be settled with Paylocity in writing.
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who should not switch now
+
+- An employer with a payroll still in progress in Paylocity, or with a payday due before another way to pay employees is ready.
+- An employer that has not read its own Paylocity agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paylocity.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
+
+## Quick answers
+
+### Is there a fee to cancel Paylocity?
+
+What Paylocity's own pages said about notice and fees:
+
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+### Can I still get W-2s after cancelling Paylocity?
+
+What Paylocity's own pages said about records and forms after a customer cancels:
+
+Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 7, 2026.
+
+Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+
+What Paylocity's own pages said about who files after a customer leaves:
+
+Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+### How much notice does Paylocity ask for?
+
+Paylocity's pages put notice and fees together, so the readings are the same ones:
+
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+
+The notice that binds a business is the one in its own Paylocity agreement, which this site has not read.
+
+## Sources
+
+Every statement from Paylocity above links the page of Paylocity's it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Leaving Paylocity? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

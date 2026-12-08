@@ -30,7 +30,7 @@ On December 2, 2026, these providers' own pages named Form 8655 or a reporting a
 - [Paychex](https://payrollswitchguide.com/switch-to-paychex/): its [article on Form 8655](https://www.paychex.com/articles/payroll-taxes/form-8655) said a new Form 8655 makes the new provider the IRS reporting agent from the period written on it, and that the old provider keeps authority for earlier periods unless revoked and may still be needed to correct an earlier quarter's return or answer an IRS notice.
 - [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/): its [sign-up article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) listed authorizing Square as Reporting Agent, plus a Power of Attorney if the state requires it.
 
-The other providers' pages this site read did not name Form 8655. That does not mean they do not use it; ask the provider. What each provider asks for at setup is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+The other providers' pages this site read did not name Form 8655. That does not mean they do not use it; ask the provider. What each provider asks for at setup is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) Which IRS role a new provider takes on, and the other questions IRS pages raise before signing, are on [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
 
 ## State agencies keep their own records
 

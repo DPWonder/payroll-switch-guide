@@ -5,7 +5,7 @@ Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Gusto's own [pricing page](https://gusto.com/product/pricing), read December 7, 2026, said this: Simple: $49/month base + $7/month per person (basic payroll in one state). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Gusto's [own page](https://gusto.com/product/solutions/switch-providers) said, on December 7, 2026: Headline says less than seven days, and 'ready to go by your next payroll cycle'.
 
-The links in the paragraph above are plain links, not referral links; a provider button on this page that is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.
+Those are plain links, not referral links; a referral button on this page says so beside it. The table below has every topic side by side.
 
 **Price, plan by plan, as each one's own page listed it.** Rippling's [pricing page](https://www.rippling.com/pricing) shows no plan table and asks for a quote; the figure below is from its [small-business page](https://www.rippling.com/solutions/small-businesses). Nothing here is added up or ranked.
 
@@ -26,9 +26,9 @@ At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement. Rippling's figure is a "starting at" price, so this page gives it no total.
 
-Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line is dated and linked; where a page was silent, this page says so. It ranks neither, and a business's own agreement, not read here, holds its terms. This page is information, not tax, legal or payroll advice.
 
-Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step from their own pages, is on [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and How do I switch from Rippling to Gusto?.
+Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step: [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and How do I switch from Rippling to Gusto?.
 
 
 ## Rippling and Gusto side by side, from their own pages
@@ -62,7 +62,7 @@ Each cell restates one reading from that provider's own page, linked, with the d
 
 ## Where every reading for Rippling and Gusto is
 
-The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:
+The table shows the first reading per topic. Every reading, dated and linked:
 
 - Rippling: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/); [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/); [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
 - Gusto: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/); [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/); [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
@@ -75,7 +75,7 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
-The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
 ## Quick answers
 

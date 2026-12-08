@@ -19,7 +19,7 @@ EFTPS is the Electronic Federal Tax Payment System, where federal tax deposits a
 - {{official:eftps_enroll,0}}
 - {{official:choose_provider_advice,2}}
 
-The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on.
+The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on. Whether a new provider deposits through EFTPS is one of the questions on [What questions do I ask when switching payroll providers?](/questions-to-ask-when-switching-payroll-providers/)
 
 ## Why it stays the employer's job
 

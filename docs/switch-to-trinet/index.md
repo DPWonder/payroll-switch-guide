@@ -7,7 +7,7 @@ On December 7, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll)
 
 **How long a switch takes, from TriNet's own pages:** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Every reading on timing, with its link, is under "How long TriNet says a switch takes" below.
 
-Everything below is what TriNet's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+Each line below is dated and links the TriNet page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
 ## The steps TriNet describes
 
@@ -17,37 +17,37 @@ Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and s
 
 Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long TriNet says a switch takes
 
 Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether TriNet brings over your payroll history
 
 TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what TriNet says it costs
 
 Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date TriNet states
 
 TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to TriNet mid-year or mid-quarter
 
 TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to TriNet
 
@@ -57,7 +57,7 @@ Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA a
 
 W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things TriNet's pages say about switching
 
@@ -71,28 +71,28 @@ Switching PEOs: the new PEO should help coordinate with the old one and set tran
 
 No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Every plan and price line TriNet's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
+Every TriNet plan, offer and fee outside the plan price: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
 
 ## Any offer TriNet states for new or switching customers
 
 TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## Cancelling TriNet
 
 HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 
-Everything TriNet's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
+Cancelling TriNet, notice, fees, records and who files, in full: [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
 
 ## Who should not switch now
 
-- An employer whose next payday is closer than the time TriNet states for a switch. Its page said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
-- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
-- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+- An employer whose next payday is closer than the time TriNet states for a switch (under "How long TriNet says a switch takes" above).
+- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

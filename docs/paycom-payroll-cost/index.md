@@ -5,9 +5,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Paycom's own [pricing page](https://www.paycom.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Pricing page: 'One price for your entire workforce'; request a meeting for a customized quote.
 
-This page states what Paycom's own public pages show about its price, in Paycom's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycom, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paycom page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paycom, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Paycom's pages say about switching to it is on [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paycom's plans and prices, in its own terms
 
@@ -21,7 +21,7 @@ What Paycom's pages say about switching to it is on [How do I switch to Paycom, 
 
 This site has read Paycom's pages on 5 days, from December 3, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paycom's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paycom states
 
@@ -29,11 +29,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Offer for new or switching customers.** Paycom's pages read on December 7, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Paycom's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Paycom's said on the day shown.
+Outside the plan prices above, as Paycom's pages said them:
 
 Get a quote only. FAQ: one-time implementation fee included in quote; no third-party integrations required. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
 
@@ -41,7 +41,7 @@ Get a quote only. FAQ: one-time implementation fee included in quote; no third-p
 
 Dedicated Paycom implementation team, training of whole company 'at no added cost'; pricing FAQ says a one-time implementation fee is included in the quote and ongoing specialist support is at no cost. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 

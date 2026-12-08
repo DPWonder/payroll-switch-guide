@@ -19,9 +19,9 @@ Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-F
 
 What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below.
 
-This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the QuickBooks Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with QuickBooks Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). Cancelling it, notice and end fees: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## QuickBooks Payroll's plans and prices, in its own terms: Workforce Payroll, Workforce Premium and Workforce Elite
 
@@ -40,7 +40,7 @@ This site has read QuickBooks Payroll's pages on 6 days, from December 2, 2026 t
 - December 5, 2026: now shown (offer): Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 - December 5, 2026: no longer shown (offer): "Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer QuickBooks Payroll states
 
@@ -50,11 +50,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else QuickBooks Payroll's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of QuickBooks Payroll's said on the day shown.
+Outside the plan prices above, as QuickBooks Payroll's pages said them:
 
 No annual contract, cancel anytime. The regular base prices are the first figure on each plan card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
@@ -68,7 +68,7 @@ Workforce Elite ($134/month list): a payroll expert completes setup and, for swi
 
 Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 

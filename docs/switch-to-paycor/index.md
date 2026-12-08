@@ -7,7 +7,7 @@ On December 7, 2026, Paycor's own [implementation page](https://www.paycor.com/i
 
 **How long a switch takes, from Paycor's own pages:** No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months. Every reading on timing, with its link, is under "How long Paycor says a switch takes" below.
 
-Everything below is what Paycor's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+Each line below is dated and links the Paycor page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
 ## The steps Paycor describes
 
@@ -19,43 +19,43 @@ Article's 8 steps: evaluate current provider; non-negotiables; research; get quo
 
 Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long Paycor says a switch takes
 
 No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Paycor brings over your payroll history
 
 Paycor says it takes payroll and employee data from the previous provider and builds the database; 'Collect & load year-to-date wage and tax data' is a Deliver-phase step. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Paycor says it costs
 
 Paycor's switching article says its implementation team handles data migration and parallel processing. No setup fee amount is shown on the under-50 plan cards. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date Paycor states
 
 For a January 1 go-live, the article says start no later than October; Q4 is often providers' busiest period. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Paycor mid-year or mid-quarter
 
 Mid-year: migrate YTD earnings, taxes withheld and benefit deductions; mid-quarter adds complexity to quarterly filings and needs a parallel run and extra reconciliation time. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Paycor
 
 Article: a start-of-year switch means a fresh start for W-2 and tax reporting. Who files W-2s/quarterly forms after a mid-year switch to Paycor: not stated. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Paycor's pages say about switching
 
@@ -67,9 +67,9 @@ Article advises checking old contract for notice requirements and early terminat
 
 Basic: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Every plan and price line Paycor's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
+Every Paycor plan, offer and fee outside the plan price: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
 
 ## Any offer Paycor states for new or switching customers
 
@@ -77,21 +77,21 @@ Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new cu
 
 Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## Cancelling Paycor
 
 General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
-Everything Paycor's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
+Cancelling Paycor, notice, fees, records and who files, in full: [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
 
 ## Who should not switch now
 
-- An employer whose next payday is closer than the time Paycor states for a switch. Its page said: No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months.
-- An employer that cannot yet get its records out of the old system. Paycor asks for: Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions.
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
-- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
-- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+- An employer whose next payday is closer than the time Paycor states for a switch (under "How long Paycor says a switch takes" above).
+- An employer that cannot yet get its records out of the old system (what Paycor asks for is under "What Paycor says it needs from your old provider" above).
+- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

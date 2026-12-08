@@ -7,7 +7,7 @@ On December 7, 2026, Square Payroll's own [help article on signing up](https://s
 
 **How long a switch takes, from Square Payroll's own pages:** Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Every reading on timing, with its link, is under "How long Square Payroll says a switch takes" below.
 
-Everything below is what Square Payroll's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
+Each line below is dated and links the Square Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
 ## The steps Square Payroll describes
 
@@ -25,7 +25,7 @@ Midyear: an earnings report with every paystub this year for all current and for
 
 Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## How long Square Payroll says a switch takes
 
@@ -33,7 +33,7 @@ Two-day payroll is a separate application: approval can take up to 2 business da
 
 Not stated. No overall time to switch or set up is stated. Only timing given: a manually linked bank account needs micro-deposit verification (1-2 business days) before payroll can be processed; linking via Plaid is described as instant verification. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Square Payroll brings over your payroll history
 
@@ -45,7 +45,7 @@ Draft W-2 wages combine regular payroll runs, off-cycle payments, payroll histor
 
 If the first pay period with Square is set after January 1, no previous payroll history needs to be reported. Source: [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## Who does the setup, and what Square Payroll says it costs
 
@@ -55,7 +55,7 @@ Prior-provider history that was not submitted in time to be included in filings 
 
 2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Starting on January 1: any cutoff or date Square Payroll states
 
@@ -65,7 +65,7 @@ Year-end rule for payroll already in Square: all W-2 employee payments for a tax
 
 Not stated. No sign-up cutoff date for a January 1 start is stated. Blog advice: keep the last pay date of the old year with the old provider (before December 31, minding weekends and holidays) and make the first pay date of the new year with Square. Source: [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Square Payroll mid-year or mid-quarter
 
@@ -75,7 +75,7 @@ Mid-quarter: ask the former provider which tax payments and filings it will stil
 
 Amendment Service does not support amendments for concurrent payroll (running payroll through two payroll companies at the same time). Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ## W-2s and quarterly tax forms after a switch to Square Payroll
 
@@ -87,7 +87,7 @@ Forms Square handles on full-service: quarterly Form 941; annual Forms 940, 944 
 
 Amendment Service will not amend tax forms filed before joining Square Payroll or forms filed by a third party. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Square Payroll's pages say about switching
 
@@ -103,9 +103,9 @@ If the business type changes and the IRS issues a new EIN, a new Square Payroll 
 
 Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
 
-Prices for every provider this site reads, with each day's reading, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-Every plan and price line Square Payroll's pages showed, with its offers and the fees its pages state outside the plan price, is on [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/)
+Every Square Payroll plan, offer and fee outside the plan price: [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/)
 
 ## Any offer Square Payroll states for new or switching customers
 
@@ -119,26 +119,26 @@ Referral free month: programme is by invitation only; referred user must be new 
 
 Not stated (no general offer shown). Square's affiliate terms (last updated January 31, 2017) say Square does not offer coupon codes or promotions through its sign-up and purchase flow. Source: [squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## Cancelling Square Payroll
 
 General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
 
-Everything Square Payroll's own pages say about cancelling, notice, fees, records afterwards and who files is on [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
+Cancelling Square Payroll, notice, fees, records and who files, in full: [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
 
 ## Switching between Square Payroll and one other provider
 
-Each of these pages puts what one provider's own pages say about leaving it beside what the other's own pages say about switching to it.
+Leaving one, joining the other, from both providers' own pages:
 
 
 ## Who should not switch now
 
-- An employer whose next payday is closer than the time Square Payroll states for a switch. Its page said: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date.
-- An employer that cannot yet get its records out of the old system. Square Payroll asks for: Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date.
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
-- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
-- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.
+- An employer whose next payday is closer than the time Square Payroll states for a switch (under "How long Square Payroll says a switch takes" above).
+- An employer that cannot yet get its records out of the old system (what Square Payroll asks for is under "What Square Payroll says it needs from your old provider" above).
+- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
+- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

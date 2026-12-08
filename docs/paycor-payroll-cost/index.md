@@ -5,9 +5,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pricing/) showed no dollar price for any plan; it asks for a quote. The code of Paycor's own page held dollar figures that the page did not display beside its plans: Basic: $99 a month plus $5 per employee per month. Essential: $149 a month plus $7 per employee per month. COR: $199 a month plus $8 per employee per month. These figures are in the page's plan comparison table, which carries '50% OFF!' labels and which the page's own stylesheet keeps from display; a browser read the same morning showed the four plan cards with no dollar figure. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.) Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus $6 per employee per month. Complete: $199 monthly plus $7 per employee per month. These figures are on plan cards in the page's HTML under 'Success! 1 Month Free Payroll No Setup Fees', a part held for after the page's request form; the same cards list setup fees of $59, $99 and $199, each beside 'Fee Waived'. The two parts of the page's code do not give the same per-employee figure for Essential or the same name and figure for the $199 plan. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.) What the pricing page showed, as read: Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page.
 
-This page states what Paycor's own public pages show about its price, in Paycor's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycor, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paycor page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paycor, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Paycor's pages say about switching to it is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Cancelling it, notice and end fees: [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paycor's plans and prices, in its own terms: Basic, Essential, Cor and Complete +ASO
 
@@ -32,7 +32,7 @@ Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus 
 
 This site has read Paycor's pages on 5 days, from December 3, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paycor's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paycor states
 
@@ -42,11 +42,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Paycor's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Paycor's said on the day shown.
+Outside the plan prices above, as Paycor's pages said them:
 
 The under-50 page does not say what businesses with 50 or more employees pay. It gives a sales line for questions (855-565-3291), a second number to learn more or purchase a plan (513-338-0399) and a Schedule a Meeting button. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 
@@ -54,7 +54,7 @@ The under-50 page does not say what businesses with 50 or more employees pay. It
 
 Paycor's switching article says its implementation team handles data migration and parallel processing. No setup fee amount is shown on the under-50 plan cards. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 

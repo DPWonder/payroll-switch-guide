@@ -5,9 +5,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com/pricing) showed this price: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract.
 
-This page states what Toast Payroll's own public pages show about its price, in Toast Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Toast Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Toast Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Toast Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Toast Payroll's pages say about switching to it is on [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Cancelling it, notice and end fees: [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Toast Payroll's plans and prices, in its own terms: POS + Payroll
 
@@ -21,7 +21,7 @@ What Toast Payroll's pages say about switching to it is on [How do I switch to T
 
 This site has read Toast Payroll's pages on 2 days, from December 6, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Toast Payroll's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Toast Payroll states
 
@@ -31,11 +31,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Toast Payroll's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Toast Payroll's said on the day shown.
+Outside the plan prices above, as Toast Payroll's pages said them:
 
 Help article: a monthly software fee is charged once a month, on the payroll with the first check date of the month. It is the higher of a monthly minimum (per pay group), a per-employee-per-month rate times active employees, or a base fee plus that rate, whichever the contract uses. Its worked examples use sample figures, not a price list. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
 
@@ -45,7 +45,7 @@ Other fees listed (contract may override): $20 shipping per package; $25 per dir
 
 The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 

@@ -19,9 +19,9 @@ On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/sm
 | Setup for a small business | An Implementation Manager guides the data import, benefits and first payroll run, free of charge; a consultative implementation service for complex needs has no stated price | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
 | Contract term | The term on the customer's Order Form; it renews automatically for the same length or twelve months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty days before it ends | [Rippling's customer terms](https://app.rippling.com/legal), read December 7, 2026 |
 
-This page states what Rippling's own public pages show about its price, in Rippling's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Rippling, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Rippling page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Rippling, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Rippling's pages say about switching to it is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Rippling: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). Cancelling it, notice and end fees: [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Rippling's plans and prices, in its own terms
 
@@ -36,7 +36,7 @@ What Rippling's pages say about switching to it is on [How do I switch to Rippli
 
 This site has read Rippling's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Rippling's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Rippling states
 
@@ -52,11 +52,11 @@ Terms also mention one Theragun or one $100 gift card for US residents who compl
 
 Startup Stack for 1-50 staff, US only: the Rippling Corporate Card earns 1.75% cash back on eligible purchases for its first 12 months, if at least 75% of eligible card spend goes through it for 6 straight months; otherwise Rippling may revoke it or bill back. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Rippling's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Rippling's said on the day shown.
+Outside the plan prices above, as Rippling's pages said them:
 
 Rippling Payroll price depends on number of employees and products selected; quote only. Most products are per employee per month and some carry a monthly base fee. Partner pricing exists for brokers and accountants. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
 
@@ -72,7 +72,7 @@ A Rippling Implementation Manager guides the customer through importing employee
 
 Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 

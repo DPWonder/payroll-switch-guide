@@ -62,7 +62,7 @@ Each of these lines is what a provider's page said about W-4s at a switch or at 
 - Patriot Software, setup checklist, read December 7, 2026: employee W-4 details, including names, dates of birth, hire dates, addresses, Social Security numbers and filing status. Source: [help.patriotsoftware.com](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll).
 - Toast Payroll, onboarding article, read December 7, 2026: every staff member gives Form W-4 information (federal, state and local where applicable). Source: [support.toasttab.com](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding).
 
-The lines read ask for the forms or their details; none of them says the IRS requires employees to sign a new Form W-4 because the employer changed providers. The other steps of a switch are on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
+The lines read ask for the forms or their details; none of them says the IRS requires employees to sign a new Form W-4 because the employer changed providers. The other steps of a switch are on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/) What federal and state pages say about telling employees of the switch itself is on [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
 
 ## State withholding forms
 

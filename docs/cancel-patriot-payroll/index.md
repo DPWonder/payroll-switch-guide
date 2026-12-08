@@ -7,9 +7,9 @@ On December 7, 2026, Patriot Software's own pages said this about how a customer
 
 Full-Service Payroll adds a step: pick an end date for tax filing (actual cancellation date, end of the month, end of the quarter or end of the year), say whether the next Form 941 is your final one, review whose tax duties are whose, then click Cancel Software. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
 
-This page states what Patriot Software's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Patriot Software agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Patriot Software page it came from; where a page was silent or could not be read, this page says so. Your own Patriot Software agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-What Patriot Software's pages say about switching to it, with its prices, is on [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). What Patriot Software's own pages show about its price, read every day, is on [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/).
+Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Patriot Software's price, read daily: [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/).
 
 ## How Patriot Software says to cancel
 
@@ -25,7 +25,7 @@ If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charge
 
 Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own Patriot Software agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Patriot Software
 
@@ -35,7 +35,7 @@ Cancelling does not erase your data. You can still generate, download and print 
 
 Subscription Agreement (no date shown on the page): on termination, access changes to read only. Patriot is not obliged to keep your data for more than one year from the effective date of the termination notice and may delete it after that. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Patriot Software
 
@@ -45,11 +45,11 @@ Patriot may not file W-2s for you, depending on your cancellation date; you gene
 
 Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -58,25 +58,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - Patriot's article said to enter every payroll still needed first, because no more payrolls can be entered after cancelling.
 - With Full-Service Payroll, the cancel screen asks for an end date for tax filing and whether the next Form 941 is the final one. The article said the end date decides whether Patriot handles the year-end filings.
 - Patriot's article said W-2s and W-3s can still be generated after cancelling, provided the account was in good standing when cancelled.
 - The Subscription Agreement said access becomes read only on termination, and gives a period after which Patriot may delete data. The period is under the records heading above.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Patriot Software, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Patriot Software agreement for the notice it has to give and anything charged at the end. What Patriot Software's public pages said is under "Notice and fees Patriot Software states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Patriot Software. What Patriot Software's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own Patriot Software agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Patriot Software.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

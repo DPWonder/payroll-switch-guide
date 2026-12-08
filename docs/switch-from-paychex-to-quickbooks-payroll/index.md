@@ -7,15 +7,15 @@ On December 7, 2026, Paychex's own pages said this about the notice for ending i
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
 
-This page puts two sets of statements side by side and stops there: what Paychex's own public pages say about leaving Paychex, and what QuickBooks Payroll's own public pages say about switching to QuickBooks Payroll. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Paychex agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paychex or QuickBooks Payroll page it came from; where a page was silent, this page says so. It ranks neither, and your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Paychex's public pages did not state most of the leaving side. No page with steps for cancelling Paychex payroll was found, and the payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Everything this site has read from each provider is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Cancelling Paychex on its own is on [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
+Each provider in full: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Cancelling Paychex alone: [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
 
 ## What QuickBooks Payroll's own pages say about coming from Paychex
 
-These lines are the ones on QuickBooks Payroll's own pages that name Paychex. Each has the page it was read from and the day.
+The lines on QuickBooks Payroll's own pages that name Paychex:
 
 For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
 
@@ -23,7 +23,7 @@ From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks bui
 
 ## The switch from Paychex to QuickBooks Payroll in order, from their own pages
 
-The first four rows are what Paychex's own pages say about leaving it. The rest are what QuickBooks Payroll's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
+Rows 1 to 4 are from Paychex's own pages, the rest from QuickBooks Payroll's: the first reading on each step, dated and linked. Nothing is ranked or worked out.
 
 | Step | Whose page | What it said |
 |---|---|---|
@@ -37,30 +37,30 @@ The first four rows are what Paychex's own pages say about leaving it. The rest 
 | This year's pay history at QuickBooks Payroll | QuickBooks Payroll | Yes, current-year only as stated: year-to-date totals per employee plus company totals per payday for the current quarter. Not individual past paychecks; for a specific past pay date use the old provider's reports. YTD history does not show on balance sheet or P&L. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
 | W-2s and tax forms after a switch to QuickBooks Payroll | QuickBooks Payroll | Entered pay history goes onto employees' W-2s and other payroll tax forms. Some federal or state annual forms need totals by quarter, taken from the prior provider's quarterly tax liability report. Who files forms for pre-switch quarters: not stated. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 1 more reading on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
 
-- Everything Paychex's own pages say about cancelling, notice, fees, records afterwards and who files: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
-- Every step QuickBooks Payroll's own pages describe, and everything they say QuickBooks Payroll needs: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/)
-- QuickBooks Payroll's plans and prices, in its own terms: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
-- The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-- Year-end forms for every provider, with the IRS due dates: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-- A mid-year switch, for every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
-- Offers every provider states for new or switching customers: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+- Leaving Paychex in full: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Joining QuickBooks Payroll in full: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/)
+- QuickBooks Payroll's prices: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
+- Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms, every provider: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- Mid-year, every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers, every provider: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
-The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
 ## Who should not switch now
 
-- An employer that has not read its own Paychex agreement for any notice it has to give and anything charged at the end. What Paychex's public pages said is in the table above.
+- An employer that has not read its own Paychex agreement for any notice it has to give and anything charged at the end.
 - An employer whose next payday is closer than the time QuickBooks Payroll's pages state for a switch, shown above.
-- An employer that has not yet saved its payroll reports and tax forms out of Paychex. What Paychex's pages said about access after leaving is above.
-- An employer in the middle of a quarter that has not agreed with both Paychex and QuickBooks Payroll, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not yet saved its payroll reports and tax forms out of Paychex.
+- An employer mid-quarter with nothing in writing from Paychex and QuickBooks Payroll on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

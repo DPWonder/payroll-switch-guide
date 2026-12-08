@@ -646,7 +646,7 @@ EFTPS is the Electronic Federal Tax Payment System, where federal tax deposits a
 - EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
 - Tax Tip 2023-65 (May 10, 2023) names three trusted provider types: CPEO, reporting agent (Form 8655) and section 3504 agent (Form 2678). It urges employers to enroll in EFTPS, and to call 800-829-4933 about bills or notices tied to third-party payments. Source: [IRS, irs.gov/newsroom/picking-the-right-third-party-payroll-se...](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses).
 
-The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on.
+The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on. Whether a new provider deposits through EFTPS is one of the questions on [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
 
 ## Why it stays the employer's job
 

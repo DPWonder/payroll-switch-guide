@@ -7,9 +7,9 @@ On December 7, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pri
 
 Two costs sit outside those prices and matter most to an employer that might leave later. Buddy Punch's [payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) lists $300 for "tax returns filed for employers no longer using the service", and its [cancel help article](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account) says that after the paid period ends you cannot view or export your data yourself, with data kept up to 12 months (both read December 7, 2026). Details are under "costs of arriving and leaving" below.
 
-This page states what Buddy Punch's own public pages show about its price, in Buddy Punch's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for Buddy Punch, because two of Buddy Punch's own pages showed different payroll prices on the same day, and payroll is sold as an add-on to a time-tracking plan; both prices are shown below as each page stated them. It does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Buddy Punch, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Buddy Punch page it came from; where a page showed no price, this page says so. It works out no total for Buddy Punch, because two of Buddy Punch's own pages showed different payroll prices on the same day, and payroll is sold as an add-on to a time-tracking plan; both prices are shown below as each page stated them. It does not say whether the price suits a business. Your own quote or agreement with Buddy Punch, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Buddy Punch's pages say about switching to it is on [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). Cancelling it, notice and end fees: [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Buddy Punch's plans and prices, in its own terms: Payroll and Time-tracking plans
 
@@ -25,7 +25,7 @@ What Buddy Punch's pages say about switching to it is on [How do I switch to Bud
 
 This site has read Buddy Punch's pages once, on December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Buddy Punch's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Buddy Punch states
 
@@ -35,11 +35,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Buddy Punch's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Buddy Punch's said on the day shown.
+Outside the plan prices above, as Buddy Punch's pages said them:
 
 Two Buddy Punch pages showed different payroll prices on 2026-12-07: the pricing page shows $49/month base + $8 per user per month; the payroll product page shows $39/month base + $6/month per user. The help articles "What's Included in Buddy Punch Payroll?" (updated November 20, 2026) and "Payroll FAQs" (updated July 16, 2026) both state $49 base and $8 per user. Source: [docs.buddypunch.com/en/articles/10318124-what-s-included-...](https://docs.buddypunch.com/en/articles/10318124-what-s-included-in-buddy-punch-payroll), read December 7, 2026.
 
@@ -67,7 +67,7 @@ What Buddy Punch's pages say about switching to it, step by step, is on [How do 
 
 The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 

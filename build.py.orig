@@ -229,6 +229,12 @@ SEARCHED_AS = {
     # the slot's answer comes from another field when the searched words ask that field's question
     ("deel", "data_needed"): ("How do I import historical payroll data into Deel from a previous provider?", None, "history_migration"),
 }
+# The same searched words as a section heading near the top of the page (striking helper 12-08: Search Console 11-10 to
+# 12-07, position 6 to 8 with no click; the quick answers above sit at the foot of the page). (slug, SECTIONS field) -> heading.
+SECTION_AS = {
+    ("justworks", "steps"): "How to sign up for Justworks: the steps it describes",
+    ("justworks", "data_needed"): "Moving from Paycom or another provider: what Justworks says it needs",
+}
 
 
 def leaving_said(slug):
@@ -473,7 +479,7 @@ def provider_page(p):
              f"can check it yourself. Where a page was silent, this page says so. {ADVICE} "
              "Payroll and tax consequences are real, so ask your accountant about your own case.")
     for field, head in SECTIONS:
-        b.append(f"## {head.format(n=n)}")
+        b.append(f"## {SECTION_AS.get((slug, field)) or head.format(n=n)}")
         b.append(fact_paragraphs(p, field))
         if see_also(field):                 # B: the same reading for every provider
             b.append(see_also(field))
@@ -995,6 +1001,70 @@ def listed_range():
             f"{money(es[-1])} per person")
 
 
+# /payroll-cost-calculator/ (calculator helper 2026-12-07). The same plan lines as {{table:listed}} (listed_rates), no
+# others: the visitor types a number of people and the page's script works out base + per-person fee x people for each
+# plan, A to Z, as listed_table() does for 5, 10 and 25. With JavaScript off, the static {{table:listed}} is what shows.
+def and_list(names):
+    names = list(names)
+    return ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
+
+
+def calc_md():
+    """{{calc}}: listed_table() between two markers that calc_html() turns into the tool."""
+    return "<!--calc-->\n\n" + listed_table() + "\n\n<!--/calc-->"
+
+
+def calc_missing():
+    """{{calc:missing}}: the providers this calculator leaves out, named from the readings, A to Z."""
+    az = sorted(PROVIDERS, key=lambda x: x["name"].lower())
+    none = [p["name"] for p in az if not any("$" in r["value"] for r in rows(p["slug"], "plan", True))]
+    other = [p["name"] for p in az if p["name"] not in none and not listed_rates(p["slug"])]
+    out = []
+    if none:
+        out.append(f"- **No dollar price on the pages this site reads:** {and_list(none)}. This site does not estimate one.")
+    if other:
+        out.append(f"- **A dollar price, but not as a monthly base fee plus a fee per person:** {and_list(other)}. Their "
+                   "plan lines (a \"starting at\" price, a price for one person, a plan for contractors only, or a "
+                   "different form) are on [What do payroll providers charge per month today?](/payroll-prices-today/)")
+    return "\n".join(out)
+
+
+def calc_html(body):
+    """After markdown: the static table goes inside <div id="calc">, after the input; the plan lines go in as data and a
+    few lines of script multiply them. Rows A to Z; no button and no referral link inside the tool."""
+    if "<!--calc-->" not in body:
+        return body
+    data = [{"p": p["name"], "l": plan, "b": b, "e": e, "d": long(r["date_read"]), "u": r["url"]}
+            for p in sorted(PROVIDERS, key=lambda x: x["name"].lower()) for r, plan, b, e, _ in listed_rates(p["slug"])]
+    label = ("These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and "
+             "offers are not included, and the price a business pays is the one in its own quote or agreement.")
+    tool = ('<div id="calc" class="pl"><p class="pl-note" id="calc-off">Turn on JavaScript to work out any number of '
+            'people; the table below adds each listed rate for 5, 10 and 25.</p>'
+            '<div class="pl-pick" id="calc-form" hidden><label for="calc-n">How many people do you pay in a month?</label>'
+            '<input id="calc-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="5">'
+            '<p class="pl-days" id="calc-say" aria-live="polite"></p></div><div id="calc-out"></div>'
+            '<p class="eyebrow">At the listed rate for 5, 10 and 25 people</p>')
+    js = (
+        '(function(){var R=window.CALC||[],d=document,n=d.getElementById("calc-n"),o=d.getElementById("calc-out"),'
+        's=d.getElementById("calc-say");d.getElementById("calc-form").hidden=false;d.getElementById("calc-off").hidden=true;'
+        'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,'
+        'maximumFractionDigits:2}).replace(".00","")}'
+        'function el(t,x){var e=d.createElement(t);if(x!=null)e.textContent=x;return e}'
+        'function draw(){var v=n.value.trim(),k=+v;o.textContent="";'
+        'if(!/^\\d+$/.test(v)||k<1||k>1000){s.textContent="Type a whole number of people from 1 to 1,000.";return}'
+        'var who=k+(k==1?" person":" people");s.textContent="Each plan\'s listed monthly price for "+who+", A to Z by provider (not a ranking).";'
+        'var w=el("div"),t=el("table"),h=el("thead"),r=el("tr"),b=el("tbody");w.className="tw";'
+        '["Provider: plan","Listed rate",who,"Read on the provider\'s page"].forEach(function(x){var c=el("th",x);c.scope="col";r.appendChild(c)});'
+        'h.appendChild(r);t.appendChild(h);R.forEach(function(x){var tr=el("tr"),c=el("th",x.p+": "+x.l),td=el("td"),a=el("a",x.d);'
+        'c.scope="row";tr.appendChild(c);tr.appendChild(el("td",m(x.b)+" base + "+m(x.e)+" per person"));'
+        'tr.appendChild(el("td",m(x.b+x.e*k)));a.href=x.u;a.rel="noopener";td.appendChild(a);tr.appendChild(td);b.appendChild(tr)});'
+        't.appendChild(b);w.appendChild(t);o.appendChild(w);o.appendChild(el("p",' + json.dumps(label) + '))}'
+        'n.addEventListener("input",draw);draw()})();')
+    data_js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return (body.replace("<!--calc-->", tool, 1)
+                .replace("<!--/calc-->", f"</div>\n<script>window.CALC={data_js};</script>\n<script>{js}</script>", 1))
+
+
 def cost_per(p):
     """The provider's own lines that name a fee per employee, per person or per worker (its formula, never a total);
     where none does, that is said and its plan lines are shown as they are."""
@@ -1040,7 +1110,8 @@ def starts_list():
 
 
 COST_PARTS = {"lead": cost_lead, "changes": cost_changes, "links": cost_links, "plans": cost_plans, "planheading": cost_planheading, "offers": cost_offers, "notes": cost_notes,
-              "setup": cost_setup, "per": cost_per, "sources": cost_sources, "extras": cost_extras}
+              "setup": cost_setup, "per": cost_per, "sources": cost_sources, "extras": cost_extras,
+              "listed": listed_rate_md}  # cite-gap5 12-07: the "At the listed rate" lines near the top
 
 
 def cost_cta(p):
@@ -1159,6 +1230,28 @@ def offer_table():
     return out
 
 
+def offer_ends():
+    """{{list:offer_ends}} (cite-gap6 12-08: the pages cited for "payroll switch promotions this month" name each offer
+    and its end date up top). Each offer still running whose own row states an end date, by that date, in the
+    provider's words, linked and dated; ended() drops it the day after, so nothing typed goes stale."""
+    out = []
+    for p in PROVIDERS:
+        for f in ("current_offer", "limited_time_price"):
+            for r in rows(p["slug"], f, True):
+                e = offer_end(r["value"], r.get("date_read"))
+                if e:
+                    out.append((e, p["name"], r))
+    if not out:
+        return "No offer read today states an end date."
+    seen, lines = set(), []
+    for e, name, r in sorted(out, key=lambda x: (x[0], x[1].lower())):
+        if (name, e) in seen:
+            continue
+        seen.add((name, e))
+        lines.append(f"- **{name}**, ends {long(e.isoformat())}: {md_cell(said(r))} Source: {src(r)}, read {long(r['date_read'])}.")
+    return "Offers whose own page states an end date, by that date (not a ranking):\n\n" + "\n".join(lines)
+
+
 def history_changes(limit=40):
     """Changes between the two newest readings in research/pricing-history.csv, as Markdown ({{changes:N}}: the newest N)."""
     path = ROOT / "research" / "pricing-history.csv"
@@ -1202,6 +1295,8 @@ def counts():
     return {"n": len(PROVIDERS), "priced": len(priced), "unpriced": len(PROVIDERS) - len(priced), "cutoff": len(cut),
             "timed": len(timed), "offers": len(offers), "mid": len(mid), "w2": len(w2),
             "names": ", ".join(p["name"] for p in PROVIDERS),
+            # calculator helper 12-07: {{n:unpriced_names}}, the providers behind {{n:unpriced}}, A to Z
+            "unpriced_names": and_list(sorted((p["name"] for p in PROVIDERS if p not in priced), key=str.lower)),
             "day": long(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else "",
             "year": max(read_day(p["slug"]) for p in PROVIDERS)[:4] if PROVIDERS else "",
             # "December 2026": the month and year of the newest reading, for search titles and descriptions of dated pages
@@ -1239,6 +1334,8 @@ def expand(body, pages_by_type):
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in BASICS)
         if kind == "list" and arg == "costs":                     # J: the <provider>-payroll-cost pages are their own list
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in COSTS)
+        if kind == "list" and arg == "offer_ends":                # cite-gap6 12-08: running offers by stated end date
+            return offer_ends()
         if kind == "list" and arg == "starts":                    # K: each priced provider's first dollar line, A to Z
             return starts_list()
         if kind == "cost":
@@ -1282,6 +1379,8 @@ def expand(body, pages_by_type):
             return long(first.get("date_read") or read_day(slug))
         if kind == "planner":
             return planner_md()
+        if kind == "calc":                                        # /payroll-cost-calculator/: {{calc}} and {{calc:missing}}
+            return calc_missing() if arg == "missing" else calc_md()
         raise SystemExit(f"unknown token {m.group(0)}")
     return re.sub(r"\{\{([^}]+)\}\}", tok, body)
 
@@ -2020,7 +2119,7 @@ AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* sid
 
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = planner_html(to_html(pg["body"]))
+    body = calc_html(planner_html(to_html(pg["body"])))
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
@@ -2135,7 +2234,7 @@ def page_html(pg, published, modified=None):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?planner-->\n*", "", pg["body"])         # the planner's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
         if c:

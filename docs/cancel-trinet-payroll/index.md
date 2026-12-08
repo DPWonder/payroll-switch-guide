@@ -7,11 +7,11 @@ On December 7, 2026, TriNet's own pages said this about whose name and tax ID pa
 
 HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 
-This page states what TriNet's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own TriNet agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the TriNet page it came from; where a page was silent or could not be read, this page says so. Your own TriNet agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so. What IRS pages and four PEOs' own pages, TriNet's among them, say about moving from one PEO to another is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 
-What TriNet's pages say about switching to it, with its prices, is on [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). What TriNet's own pages show about its price, read every day, is on [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
+Switching to TriNet: [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). TriNet's price, read daily: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
 
 ## How TriNet says to cancel
 
@@ -25,7 +25,7 @@ HR Platform and HR Plus (not the PEO): first term is 12 months unless the order 
 
 Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 
-The notice and any fee that apply to a business are the ones in its own TriNet agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel TriNet
 
@@ -35,7 +35,7 @@ HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end an
 
 Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 7, 2026.
 
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave TriNet
 
@@ -43,11 +43,11 @@ TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s
 
 HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
 
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -56,25 +56,25 @@ These lines are from the IRS pages this site reads. They apply whichever provide
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 
 ## Before you cancel
 
-Each line repeats something in the readings above. None of it is advice.
+Each line repeats a reading above.
 
 - TriNet's PEO contract is not public. Its own pricing FAQ said to check a PEO contract for renewal terms and cancellation windows.
 - TriNet's FAQ said federal payroll taxes and W-2s in its PEO go under TriNet's name and tax ID, and did not say what happens for the quarter or the year in which a client leaves.
 - For HR Platform and HR Plus, the Master Subscription Agreement ties non-renewal to notice ahead of the renewal date, and gives a window after termination for asking for an export. Both are under the headings above.
 - For HR Platform and HR Plus payroll, the agreement said year-end filings and W-2s are handed over only after the fees owed are paid.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
 - An employer with a payroll still in progress in TriNet, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own TriNet agreement for the notice it has to give and anything charged at the end. What TriNet's public pages said is under "Notice and fees TriNet states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of TriNet. What TriNet's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not read its own TriNet agreement for the notice it has to give and anything charged at the end.
+- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of TriNet.
+- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

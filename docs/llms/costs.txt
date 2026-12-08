@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 12 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 13 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # How much does ADP cost per month?
 
@@ -27,9 +27,9 @@ What ADP's own pages say changes the amount:
 - Paying contractors: a separate bundle with a monthly base price plus a per-contractor fee, and fees for year-end tax filings; no amounts shown ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026).
 - On Roll by ADP, same-day direct deposit or instant transfer carries a per-transaction fee; the FAQ gives no amount ([Roll's FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026).
 
-This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the ADP page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with ADP, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What ADP's pages say about switching to it is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). Cancelling it, notice and end fees: [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## ADP's plans and prices, in its own terms: Essential Payroll, Enhanced Payroll, Complete Payroll & HR+ and HR Pro Payroll & HR
 
@@ -59,7 +59,7 @@ This site has read ADP's pages on 6 days, from December 2, 2026 to December 7, 2
 - December 3, 2026: now shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (21 days left on 2026-12-03) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
 - December 3, 2026: no longer shown (offer): Site banner: switch by December 24th and get up to 6 months free, with a countdown (22 days left on 2026-12-02) and a terms link. The banner shows no year; the terms page gives December 24, 2026.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer ADP states
 
@@ -73,11 +73,11 @@ Must keep processing 3 consecutive months at the same bundle, frequency and disc
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else ADP's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of ADP's said on the day shown.
+Outside the plan prices above, as ADP's pages said them:
 
 FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 
@@ -89,7 +89,7 @@ ADP implementation experts guide the move and ADP says it helps with data transf
 
 Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -157,9 +157,9 @@ On December 7, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pri
 
 Two costs sit outside those prices and matter most to an employer that might leave later. Buddy Punch's [payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) lists $300 for "tax returns filed for employers no longer using the service", and its [cancel help article](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account) says that after the paid period ends you cannot view or export your data yourself, with data kept up to 12 months (both read December 7, 2026). Details are under "costs of arriving and leaving" below.
 
-This page states what Buddy Punch's own public pages show about its price, in Buddy Punch's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for Buddy Punch, because two of Buddy Punch's own pages showed different payroll prices on the same day, and payroll is sold as an add-on to a time-tracking plan; both prices are shown below as each page stated them. It does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Buddy Punch, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Buddy Punch page it came from; where a page showed no price, this page says so. It works out no total for Buddy Punch, because two of Buddy Punch's own pages showed different payroll prices on the same day, and payroll is sold as an add-on to a time-tracking plan; both prices are shown below as each page stated them. It does not say whether the price suits a business. Your own quote or agreement with Buddy Punch, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Buddy Punch's pages say about switching to it is on [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). Cancelling it, notice and end fees: [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Buddy Punch's plans and prices, in its own terms: Payroll and Time-tracking plans
 
@@ -175,7 +175,7 @@ What Buddy Punch's pages say about switching to it is on [How do I switch to Bud
 
 This site has read Buddy Punch's pages once, on December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Buddy Punch's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Buddy Punch states
 
@@ -185,11 +185,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Buddy Punch's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Buddy Punch's said on the day shown.
+Outside the plan prices above, as Buddy Punch's pages said them:
 
 Two Buddy Punch pages showed different payroll prices on 2026-12-07: the pricing page shows $49/month base + $8 per user per month; the payroll product page shows $39/month base + $6/month per user. The help articles "What's Included in Buddy Punch Payroll?" (updated November 20, 2026) and "Payroll FAQs" (updated July 16, 2026) both state $49 base and $8 per user. Source: [docs.buddypunch.com/en/articles/10318124-what-s-included-...](https://docs.buddypunch.com/en/articles/10318124-what-s-included-in-buddy-punch-payroll), read December 7, 2026.
 
@@ -217,7 +217,7 @@ What Buddy Punch's pages say about switching to it, step by step, is on [How do 
 
 The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -271,9 +271,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Deel's own [pricing page](https://www.deel.com/pricing/) showed these prices: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) All 7 lines read from Deel's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Deel's own public pages show about its price, in Deel's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Deel, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Deel page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Deel, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Deel's pages say about switching to it is on [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Deel: [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). Cancelling it, notice and end fees: [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Deel's plans and prices, in its own terms: Deel Payroll, Deel HR + Deel Payroll - US bundle, PEO Starter and Deel HR + PEO Starter bundles
 
@@ -300,7 +300,7 @@ This site has read Deel's pages on 6 days, from December 2, 2026 to December 7, 
 - December 3, 2026: now shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
 - December 3, 2026: no longer shown (offer): Site-wide banner: 'Special Offer: Get 3 months free of PEO*'. It is for Deel PEO (co-employment), not for Deel Payroll - US. No offer for new or switching US Payroll customers is stated on the pricing or US payroll pages.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Deel states
 
@@ -312,11 +312,11 @@ Through an existing user's referral link, a new customer gets $500 in Deel Billi
 
 **Terms of the offer.** PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Deel's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Deel's said on the day shown.
+Outside the plan prices above, as Deel's pages said them:
 
 Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees. No self-signup button: each plan's button is 'Book a demo'. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
 
@@ -326,7 +326,7 @@ Two modes: Self-Serve (customer runs payroll itself) and Managed (a dedicated De
 
 'White Glove Implementation': Deel structures and imports employee data, configures the platform, runs a parallel run and supports the first live cycle, for eligible customers via the sales contact. Price not stated. Not US-specific. Source: [help.letsdeel.com/hc/en-gb/articles/52166402743569-White-...](https://help.letsdeel.com/hc/en-gb/articles/52166402743569-White-Glove-Implementation), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -406,9 +406,9 @@ These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, 
 
 What Gusto's pages name outside the plan price is under the hidden-fees question below.
 
-This page states what Gusto's own public pages show about its price, in Gusto's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Gusto, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Gusto page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Gusto, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Gusto's pages say about switching to it is on [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Gusto: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). Cancelling it, notice and end fees: [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Gusto's plans and prices, in its own terms: Simple, Plus, Premium and Solo
 
@@ -427,7 +427,7 @@ Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only 
 
 This site has read Gusto's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Gusto's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Gusto states
 
@@ -445,11 +445,11 @@ The 'Terms apply' link goes to Gusto's general promotion terms (last updated Feb
 
 What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Gusto's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Gusto's said on the day shown.
+Outside the plan prices above, as Gusto's pages said them:
 
 Month-to-month, no contract, cancel anytime. Unlimited payroll runs. Charged only for active employees; US contractors billed per person only in months they are paid. Downgrades take effect on the first of the next month. Priority Support add-on $30/mo + $3/mo per person. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
 
@@ -465,7 +465,7 @@ Offer page: under 10 employees get Priority Migration Support (scheduled calls, 
 
 Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -546,9 +546,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Justworks's own [pricing page](https://www.justworks.com/pricing) showed these prices: Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). All 4 lines read from Justworks's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Justworks's own public pages show about its price, in Justworks's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Justworks, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Justworks page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Justworks, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Justworks's pages say about switching to it is on [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Justworks: [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). Cancelling it, notice and end fees: [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Justworks's plans and prices, in its own terms: Payroll, PEO Basic, PEO Plus and EOR
 
@@ -565,7 +565,7 @@ What Justworks's pages say about switching to it is on [How do I switch to Justw
 
 This site has read Justworks's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Justworks's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Justworks states
 
@@ -577,11 +577,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 Not stated (no offer shown, so no terms or end date). Time tracking is described as half off for Payroll users at $8/month per employee, with no end date given. Source: [justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Justworks's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Justworks's said on the day shown.
+Outside the plan prices above, as Justworks's pages said them:
 
 No volume tiers shown. FAQ says PEO pricing 'starts at' $79 (Basic) and $124 (Plus). Part-time employees (29 or fewer expected hours a week) cost $79 each on both PEO Basic and Plus and are not benefits-eligible; $8 each on Payroll. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
 
@@ -611,7 +611,7 @@ Payroll-only: customer enters data itself; a team member walks through onboardin
 
 Payroll-only: for an extra fee Justworks will do the company's state tax account registration; the amount is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -689,9 +689,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what OnPay's own public pages show about its price, in OnPay's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with OnPay, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the OnPay page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with OnPay, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What OnPay's pages say about switching to it is on [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to OnPay: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). Cancelling it, notice and end fees: [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## OnPay's plans and prices, in its own terms: Payroll Essentials
 
@@ -713,7 +713,7 @@ What OnPay's pages say about switching to it is on [How do I switch to OnPay, an
 
 This site has read OnPay's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from OnPay's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer OnPay states
 
@@ -725,11 +725,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else OnPay's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of OnPay's said on the day shown.
+Outside the plan prices above, as OnPay's pages said them:
 
 Per-worker fee is charged once a month for each employee or contractor included in at least one pay run in the billing period, even at $0 pay. Unlimited pay runs, multi-state payroll, tax filings and year-end W-2s/1099s are included. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
 
@@ -741,7 +741,7 @@ Inconsistency on the page: in the plan-quiz section the same two bundles show st
 
 OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -816,9 +816,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
 
-This page states what Patriot Software's own public pages show about its price, in Patriot Software's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Patriot Software, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Patriot Software page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Patriot Software, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Patriot Software's pages say about switching to it is on [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Cancelling it, notice and end fees: [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Patriot Software's plans and prices, in its own terms: Basic Payroll and Full Service Payroll
 
@@ -835,7 +835,7 @@ This site has read Patriot Software's pages on 6 days, from December 2, 2026 to 
 
 - December 3, 2026: now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Patriot Software states
 
@@ -849,11 +849,11 @@ A top banner on Patriot's switching guide and free-setup pages counts down the d
 
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Patriot Software's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Patriot Software's said on the day shown.
+Outside the plan prices above, as Patriot Software's pages said them:
 
 Add-ons: Time & Attendance $6/month + $2 per employee; HR Software $6/month + $2 per employee. Examples before discount (Basic / Full Service): 1 worker $21/$42; 5 $37/$62; 10 $57/$87; 25 $117/$162; 50 $217/$287. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 
@@ -867,7 +867,7 @@ Free payroll setup on request: Patriot will enter employee data and year-to-date
 
 Pricing page says no setup fees or other hidden fees; free payroll setup assistance listed as a feature of both payroll plans (help entering employee data and year-to-date payroll information). Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -934,9 +934,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed this price: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. All 4 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
-This page states what Paychex's own public pages show about its price, in Paychex's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paychex, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paychex page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paychex, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Paychex's pages say about switching to it is on [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). What its pages say about cancelling, notice and fees at the end is on [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Cancelling it, notice and end fees: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paychex's plans and prices, in its own terms: Basic, Foundations, Advanced and Complete
 
@@ -953,7 +953,7 @@ What Paychex's pages say about switching to it is on [How do I switch to Paychex
 
 This site has read Paychex's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paychex's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paychex states
 
@@ -971,11 +971,11 @@ Paychex Promise: free for the first three months of service, then a fixed fee; s
 
 Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Paychex's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Paychex's said on the day shown.
+Outside the plan prices above, as Paychex's pages said them:
 
 Packages start at $65 per month plus $8 per employee. Packages with extra HR, compliance and workforce features are priced by quote. Final price depends on number of employees, payroll frequency and add-ons. Hero also says 'No long-term commitment'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
 
@@ -987,7 +987,7 @@ Paychex staff do it: sales representatives help gather the information; implemen
 
 Small-business page says onboarding can be done on your own or with an implementation specialist, whether switching or starting fresh. Cost: not stated. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -1050,9 +1050,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Paycom's own [pricing page](https://www.paycom.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Pricing page: 'One price for your entire workforce'; request a meeting for a customized quote.
 
-This page states what Paycom's own public pages show about its price, in Paycom's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycom, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paycom page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paycom, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Paycom's pages say about switching to it is on [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paycom's plans and prices, in its own terms
 
@@ -1066,7 +1066,7 @@ What Paycom's pages say about switching to it is on [How do I switch to Paycom, 
 
 This site has read Paycom's pages on 5 days, from December 3, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paycom's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paycom states
 
@@ -1074,11 +1074,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Offer for new or switching customers.** Paycom's pages read on December 7, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Paycom's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Paycom's said on the day shown.
+Outside the plan prices above, as Paycom's pages said them:
 
 Get a quote only. FAQ: one-time implementation fee included in quote; no third-party integrations required. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
 
@@ -1086,7 +1086,7 @@ Get a quote only. FAQ: one-time implementation fee included in quote; no third-p
 
 Dedicated Paycom implementation team, training of whole company 'at no added cost'; pricing FAQ says a one-time implementation fee is included in the quote and ongoing specialist support is at no cost. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -1133,9 +1133,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pricing/) showed no dollar price for any plan; it asks for a quote. The code of Paycor's own page held dollar figures that the page did not display beside its plans: Basic: $99 a month plus $5 per employee per month. Essential: $149 a month plus $7 per employee per month. COR: $199 a month plus $8 per employee per month. These figures are in the page's plan comparison table, which carries '50% OFF!' labels and which the page's own stylesheet keeps from display; a browser read the same morning showed the four plan cards with no dollar figure. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.) Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus $6 per employee per month. Complete: $199 monthly plus $7 per employee per month. These figures are on plan cards in the page's HTML under 'Success! 1 Month Free Payroll No Setup Fees', a part held for after the page's request form; the same cards list setup fees of $59, $99 and $199, each beside 'Fee Waived'. The two parts of the page's code do not give the same per-employee figure for Essential or the same name and figure for the $199 plan. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.) What the pricing page showed, as read: Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page.
 
-This page states what Paycor's own public pages show about its price, in Paycor's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paycor, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paycor page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paycor, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Paycor's pages say about switching to it is on [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Cancelling it, notice and end fees: [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paycor's plans and prices, in its own terms: Basic, Essential, Cor and Complete +ASO
 
@@ -1160,7 +1160,7 @@ Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus 
 
 This site has read Paycor's pages on 5 days, from December 3, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paycor's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paycor states
 
@@ -1170,11 +1170,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Paycor's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Paycor's said on the day shown.
+Outside the plan prices above, as Paycor's pages said them:
 
 The under-50 page does not say what businesses with 50 or more employees pay. It gives a sales line for questions (855-565-3291), a second number to learn more or purchase a plan (513-338-0399) and a Schedule a Meeting button. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 
@@ -1182,7 +1182,7 @@ The under-50 page does not say what businesses with 50 or more employees pay. It
 
 Paycor's switching article says its implementation team handles data migration and parallel processing. No setup fee amount is shown on the under-50 plan cards. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -1239,9 +1239,9 @@ Checked: 2026-12-08
 
 On December 7, 2026, Paylocity's own [pricing page](https://www.paylocity.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: No prices shown. Page lists product areas and has Get Pricing and Request Pricing buttons that open a demo/quote form. No dollar figure appears anywhere on the page.
 
-This page states what Paylocity's own public pages show about its price, in Paylocity's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Paylocity, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the Paylocity page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paylocity, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What Paylocity's pages say about switching to it is on [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paylocity: [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). Cancelling it, notice and end fees: [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paylocity's plans and prices, in its own terms: Express, Enrich and Elite
 
@@ -1257,7 +1257,7 @@ What Paylocity's pages say about switching to it is on [How do I switch to Paylo
 
 This site has read Paylocity's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paylocity's pages changed between those readings.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Paylocity states
 
@@ -1275,11 +1275,11 @@ Free W-2s means standard W-2 processing fees waived for the first applicable tax
 
 Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Paylocity's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of Paylocity's said on the day shown.
+Outside the plan prices above, as Paylocity's pages said them:
 
 Small business payroll FAQ says Paylocity charges per employee per month, not per payroll run, and that cost depends on modules, services and employee count. It also claims no upgrade costs or tiered pricing thresholds as you grow. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 7, 2026.
 
@@ -1293,7 +1293,7 @@ Elevate Implementation is a managed setup service: project management, pay data 
 
 The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -1374,9 +1374,9 @@ Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-F
 
 What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below.
 
-This page states what QuickBooks Payroll's own public pages show about its price, in QuickBooks Payroll's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with QuickBooks Payroll, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Each line below is dated and links the QuickBooks Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with QuickBooks Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-What QuickBooks Payroll's pages say about switching to it is on [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). What its pages say about cancelling, notice and fees at the end is on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The published prices of every provider this site reads, read every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). Cancelling it, notice and end fees: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## QuickBooks Payroll's plans and prices, in its own terms: Workforce Payroll, Workforce Premium and Workforce Elite
 
@@ -1395,7 +1395,7 @@ This site has read QuickBooks Payroll's pages on 6 days, from December 2, 2026 t
 - December 5, 2026: now shown (offer): Sale banner now reads "SALE EXTENDED": 70% off Workforce and QuickBooks for 3 months, "Ends 12/07" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 - December 5, 2026: no longer shown (offer): "Cyber Monday sale": 70% off Workforce and QuickBooks for 3 months, banner says "Ends 12/04" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer QuickBooks Payroll states
 
@@ -1405,11 +1405,11 @@ Changes for every provider are listed on [What do payroll providers charge per m
 
 **Terms of the offer.** Discount applies to the monthly base price only, first 3 months, new QuickBooks Online and/or Workforce customers on the monthly plan. Excludes per-employee fees, per-contractor fees, state tax filing fees and add-ons. Then the then-current price until cancelled. No stacking. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
-The offers every provider states, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else QuickBooks Payroll's pages say about its price: add-ons, extra fees and terms
 
-These lines are outside the plan prices above. Each is what a page of QuickBooks Payroll's said on the day shown.
+Outside the plan prices above, as QuickBooks Payroll's pages said them:
 
 No annual contract, cancel anytime. The regular base prices are the first figure on each plan card ($50, $88, $134); 70% off each matches the sale figure. State tax filing fees are mentioned as a separate charge but no amount is shown. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 
@@ -1423,7 +1423,7 @@ Workforce Elite ($134/month list): a payroll expert completes setup and, for swi
 
 Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
 
-The same reading for every provider this site reads, on one page: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
 
@@ -1475,5 +1475,132 @@ Every line from QuickBooks Payroll above links the page of QuickBooks Payroll's 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How much does Remote cost per month?
+
+Source: https://payrollswitchguide.com/remote-payroll-cost/
+Checked: 2026-12-08
+
+On December 7, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 6 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
+
+Each line below is dated and links the Remote page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Remote, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+
+Switching to Remote: [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). Cancelling it, notice and end fees: [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Remote.com pricing, plan by plan, in Remote's own terms
+
+**The page read.** Public pricing page with one 'Starting at' price per product. Every product's button is 'Book a demo'; no self-serve checkout shown. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+| Plan and price, as Remote's page showed it | Read | Source |
+|---|---|---|
+| Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. | December 7, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. | December 7, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. | December 7, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee. | December 7, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company. | December 7, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor. | December 7, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+
+## How has Remote's published price changed?
+
+This site has read Remote's pages on 6 days, from December 2, 2026 to December 7, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Remote's pages changed between those readings.
+
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Any limited-time price or offer Remote states
+
+**Limited-time price.** Not stated. No price on the page is marked as limited-time or promotional. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+**Offer for new or switching customers.** Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
+
+Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+**Terms of the offer.** Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
+
+Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 7, 2026.
+
+Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What else Remote's pages say about its price: add-ons, extra fees and terms
+
+Outside the plan prices above, as Remote's pages said them:
+
+FAQ: no setup, onboarding or platform fees on any plan. No standard deposit, but Remote may in some circumstances require a refundable reserve payment, disclosed during onboarding. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+PEO FAQ says the $99 per employee per month is the administration fee; healthcare premiums, workers' compensation and state unemployment costs are billed separately at cost. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 7, 2026.
+
+Global Payroll page repeats 'Starting at $19 employee per month', calls it flat per-employee-per-month pricing with no onboarding fees, and says it can be self-serve or fully managed. No US-specific price or tier table is shown. Source: [remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll), read December 7, 2026.
+
+## Setup and implementation: who does it, and what Remote says it costs
+
+A dedicated Implementation Specialist runs the project and the first live payroll (hypercare), then hands over to Remote's Payroll Operations team. The customer supplies data and documents and approves each payroll. No cost for this is stated in the article. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 7, 2026.
+
+Pricing FAQ says there are no setup or onboarding fees and the platform is included at no extra cost on every plan. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+Under US Global Payroll the company stays the legal employer and stays responsible for employment compliance and Form I-9; it must supply accurate data, approve payroll by the deadlines and keep funds in its own bank account for wages and taxes. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 7, 2026.
+
+Terms of Service (last updated August 3, 2026), Payroll Services fees: a flat one-time Implementation Fee for each entity Remote onboards, plus the monthly fee per payroll employee. The amount is not on this page; the pricing page FAQ says there are no setup or onboarding fees. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+
+Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+
+## Quick answers
+
+### How much does Remote cost per employee?
+
+These are the lines on Remote's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+
+Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+### Does Remote have hidden fees or a setup fee?
+
+Outside the plan price, Remote's own pages said this, each line as read: setup: Pricing FAQ says there are no setup or onboarding fees and the platform is included at no extra cost on every plan ([remote.com/pricing](https://remote.com/pricing), read December 7, 2026); per-person charges: PEO FAQ says the $99 per employee per month is the administration fee ([remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 7, 2026); leaving: Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services ([remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026); contract: General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice ([remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026). A fee that is not on Remote's public pages would be in a business's own quote or agreement with Remote, which this site has not read.
+
+What Remote's own pages said about who does the setup and what it costs:
+
+A dedicated Implementation Specialist runs the project and the first live payroll (hypercare), then hands over to Remote's Payroll Operations team. The customer supplies data and documents and approves each payroll. No cost for this is stated in the article. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 7, 2026.
+
+Pricing FAQ says there are no setup or onboarding fees and the platform is included at no extra cost on every plan. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+Under US Global Payroll the company stays the legal employer and stays responsible for employment compliance and Form I-9; it must supply accurate data, approve payroll by the deadlines and keep funds in its own bank account for wages and taxes. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 7, 2026.
+
+Terms of Service (last updated August 3, 2026), Payroll Services fees: a flat one-time Implementation Fee for each entity Remote onboards, plus the monthly fee per payroll employee. The amount is not on this page; the pricing page FAQ says there are no setup or onboarding fees. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+
+### Is there a free trial or discount on Remote right now?
+
+What Remote's own pages showed on the day they were read. An offer can end or change after that day.
+
+**Limited-time price.** Not stated. No price on the page is marked as limited-time or promotional. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+**Offer for new or switching customers.** Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
+
+Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
+
+**Terms of the offer.** Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
+
+Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 7, 2026.
+
+## Sources
+
+Every line from Remote above links the page of Remote's it was read from. The pages read:
+
+- [Remote: remote.com/pricing](https://remote.com/pricing) (read December 7, 2026)
+- [Remote: remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization) (read December 7, 2026)
+- [Remote: remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll) (read December 7, 2026)
+- [Remote: remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr) (read December 7, 2026)
+- [Remote: support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for) (read December 7, 2026)
+- [Remote: support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote) (read December 7, 2026)
+- [Remote: support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) (read December 7, 2026)
+- [Remote: remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service) (read December 7, 2026)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Open Remote's own pricing page](https://remote.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
 This page is information, not tax, legal or payroll advice.

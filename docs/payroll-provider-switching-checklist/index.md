@@ -57,6 +57,8 @@ A step list says what to do, not how long it takes or what to bring. Those readi
 - Employees' withholding forms: [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 - The pay schedule: [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 - Checking the old provider's last deposits: [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- Telling employees: [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
+- What to ask the new provider: [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
 
 ## The IRS lines that apply to every list
 
@@ -97,7 +99,7 @@ Several lists above include giving notice to the old provider and closing the ol
 - An employer that cannot yet pull this year's payroll, employee and tax records out of the old system.
 - An employer in the middle of a quarter that has not settled, in writing, which provider files that quarter's Form 941 and state returns and which one issues the year's W-2s.
 - An employer whose next payday is too close to run the test payroll its new provider's list includes.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+- Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

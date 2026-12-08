@@ -19,7 +19,7 @@ Everything this site has read from each provider is on [How do I switch to Rippl
 
 ## The switch from QuickBooks Payroll to Rippling in order, from their own pages
 
-The first four rows are what QuickBooks Payroll's own pages say about leaving it. The rest are what Rippling's own pages say about joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table ranks nothing and works nothing out.
+Rows 1 to 4 are from QuickBooks Payroll's own pages, the rest from Rippling's: the first reading on each step, dated and linked. Nothing is ranked or worked out.
 
 | Step | Whose page | What it said |
 |---|---|---|
@@ -33,31 +33,31 @@ The first four rows are what QuickBooks Payroll's own pages say about leaving it
 | This year's pay history at Rippling | Rippling | Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 | W-2s and tax forms after a switch to Rippling | Rippling | Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 
-- Everything QuickBooks Payroll's own pages say about cancelling, notice, fees, records afterwards and who files: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
-- Every step Rippling's own pages describe, and everything they say Rippling needs: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
-- Rippling's plans and prices, in its own terms: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
-- QuickBooks Payroll and Rippling on the same topics, side by side (price, offer, time, setup, cancelling): [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
-- The reports each provider asks for, together: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-- Year-end forms for every provider, with the IRS due dates: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-- A mid-year switch, for every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
-- Offers every provider states for new or switching customers: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+- Leaving QuickBooks Payroll in full: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+- Joining Rippling in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
+- Rippling's prices: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+- QuickBooks Payroll and Rippling side by side: [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
+- Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms, every provider: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- Mid-year, every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers, every provider: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What the IRS says stays with the employer
 
-These lines are from the IRS pages this site reads. They apply whichever two providers are involved.
+From the IRS pages this site reads; they hold for any provider.
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
-The IRS lines on the authorization form, W-2s and keeping records are on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
 ## Who should not switch now
 
-- An employer that has not read its own QuickBooks Payroll agreement for any notice it has to give and anything charged at the end. What QuickBooks Payroll's public pages said is in the table above.
+- An employer that has not read its own QuickBooks Payroll agreement for any notice it has to give and anything charged at the end.
 - An employer whose next payday is closer than the time Rippling's pages state for a switch, shown above.
-- An employer that has not yet saved its payroll reports and tax forms out of QuickBooks Payroll. What QuickBooks Payroll's pages said about access after leaving is above.
-- An employer in the middle of a quarter that has not agreed with both QuickBooks Payroll and Rippling, in writing, which one files that quarter's Form 941 and state returns, and which one issues the year's W-2s.
-- Anyone unsure what a switch does to their own taxes or filings: that is a question for an accountant, not for a website.
+- An employer that has not yet saved its payroll reports and tax forms out of QuickBooks Payroll.
+- An employer mid-quarter with nothing in writing from QuickBooks Payroll and Rippling on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
 
 ## Quick answers
 

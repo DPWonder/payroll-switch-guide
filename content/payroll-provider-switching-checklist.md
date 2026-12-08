@@ -38,6 +38,8 @@ A step list says what to do, not how long it takes or what to bring. Those readi
 - Employees' withholding forms: [Do employees need a new W-4 when you switch payroll providers?](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 - The pay schedule: [Can I change my pay schedule when I switch payroll providers?](/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 - Checking the old provider's last deposits: [How do I check my payroll taxes were paid when I switch providers?](/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- Telling employees: [Do I have to tell employees I'm changing payroll providers?](/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
+- What to ask the new provider: [What questions do I ask when switching payroll providers?](/questions-to-ask-when-switching-payroll-providers/)
 
 ## The IRS lines that apply to every list
 

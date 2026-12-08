@@ -229,12 +229,6 @@ SEARCHED_AS = {
     # the slot's answer comes from another field when the searched words ask that field's question
     ("deel", "data_needed"): ("How do I import historical payroll data into Deel from a previous provider?", None, "history_migration"),
 }
-# The same searched words as a section heading near the top of the page (striking helper 12-08: Search Console 11-10 to
-# 12-07, position 6 to 8 with no click; the quick answers above sit at the foot of the page). (slug, SECTIONS field) -> heading.
-SECTION_AS = {
-    ("justworks", "steps"): "How to sign up for Justworks: the steps it describes",
-    ("justworks", "data_needed"): "Moving from Paycom or another provider: what Justworks says it needs",
-}
 
 
 def leaving_said(slug):
@@ -332,7 +326,7 @@ PART_MAX = 200_000  # M: each llms/*.txt part stays under this many bytes, so an
 def see_also(field):
     """One line under a provider-page section: the page(s) with this reading for every provider. '' if none exists."""
     links = [f"[{HAND[s]}](/{s}/)" for s in QUESTION_FOR.get(field, []) if s in HAND]
-    return f"The same reading for every provider this site reads, on one page: {' and '.join(links)}" if links else ""
+    return f"Every provider on this: {' and '.join(links)}" if links else ""     # U: was a 12-word lead on 7 lines a page
 
 
 def pair_of(slug):
@@ -381,11 +375,10 @@ def pair_section(p):
         r = (rows(p["slug"], "leaving_notice_or_fees", True) or rows(p["slug"], "leaving_how_to_cancel", True) or [None])[0]
         if r:
             out += [f"{sentence(r['value'])} Source: {src(r)}, read {long(r['date_read'])}."]
-        out += [f"Everything {p['name']}'s own pages say about cancelling, notice, fees, records afterwards and who files is on [{HAND[cancel]}](/{cancel}/)"]
+        out += [f"Cancelling {p['name']}, notice, fees, records and who files, in full: [{HAND[cancel]}](/{cancel}/)"]
     if mine:
         out += [f"## Switching between {p['name']} and one other provider",
-                "Each of these pages puts what one provider's own pages say about leaving it beside what the other's own "
-                "pages say about switching to it.", "\n".join(mine)]
+                "Leaving one, joining the other, from both providers' own pages:", "\n".join(mine)]
     return out
 
 
@@ -475,11 +468,10 @@ def provider_page(p):
                  f"Every reading on timing, with its link, is under \"How long {n} says a switch takes\" below.")
     else:
         b.append(f"**How long a switch takes:** the {n} pages read on {day} gave no time for a switch. Ask {n} directly.")
-    b.append(f"Everything below is what {n}'s own public pages said on the date shown, each with a link to the page, so you "
-             f"can check it yourself. Where a page was silent, this page says so. {ADVICE} "
-             "Payroll and tax consequences are real, so ask your accountant about your own case.")
+    # U, dedupe helper 2026-12-08: the method lines are one sentence now; how the site reads pages is on /how-we-check-facts/
+    b.append(f"Each line below is dated and links the {n} page it came from; where a page was silent, this page says so. {ADVICE}")
     for field, head in SECTIONS:
-        b.append(f"## {SECTION_AS.get((slug, field)) or head.format(n=n)}")
+        b.append(f"## {head.format(n=n)}")
         b.append(fact_paragraphs(p, field))
         if see_also(field):                 # B: the same reading for every provider
             b.append(see_also(field))
@@ -503,11 +495,9 @@ def provider_page(p):
     for f in ("limited_time_price", "pricing_note"):
         if rows(slug, f, True) and not (plans and own_cost):
             b.append(fact_paragraphs(p, f))
-    b.append("Prices for every provider this site reads, with each day's reading, are on "
-             "[What do payroll providers charge per month today?](/payroll-prices-today/)")
+    b.append("Every provider's prices, read daily: [What do payroll providers charge per month today?](/payroll-prices-today/)")
     if cost_slug(slug) in HAND:             # J: this provider's price on its own page
-        b.append(f"Every plan and price line {n}'s pages showed, with its offers and the fees its pages state outside the "
-                 f"plan price, is on [{HAND[cost_slug(slug)]}](/{cost_slug(slug)}/)")
+        b.append(f"Every {n} plan, offer and fee outside the plan price: [{HAND[cost_slug(slug)]}](/{cost_slug(slug)}/)")
     b.append(f"## Any offer {n} states for new or switching customers")
     b.append(fact_paragraphs(p, "current_offer"))
     if rows(slug, "offer_terms", True):
@@ -648,23 +638,25 @@ def who_should_not(p):
     n, slug = p["name"], p["slug"]
     day = long(read_day(slug))
     out = []
+    # U, dedupe helper 2026-12-08: the time and records bullets used to repeat every reading already printed in full in
+    # their own sections above (a page carried each one three times); they now point at those sections. The IRS lines stay.
     t = one_line(p, "time_stated")
     if t:
-        out.append(f"- An employer whose next payday is closer than the time {n} states for a switch. Its page said: {t}")
+        out.append(f"- An employer whose next payday is closer than the time {n} states for a switch (under \"How long {n} says a switch takes\" above).")
     else:
         out.append(f"- An employer with a payday in the next few days. {n}'s pages read on {day} did not state how long a switch takes, so there is no stated time to plan around.")
     d = one_line(p, "data_needed")
     if d:
-        out.append(f"- An employer that cannot yet get its records out of the old system. {n} asks for: {d}")
+        out.append(f"- An employer that cannot yet get its records out of the old system (what {n} asks for is under \"What {n} says it needs from your old provider\" above).")
     r = official("employer_stays_liable")
     if r:
-        out.append(f"- An employer that has not settled, in writing, which provider files what for the year. {sentence(r['fact'])} ([{r['agency']}]({r['url']}))")
+        out.append(f"- An employer with nothing in writing on which provider files what this year. {sentence(r['fact'])} ([{r['agency']}]({r['url']}))")
     r = official("one_941_per_quarter") or official("form_941_due")
     if r:
-        out.append(f"- An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. {sentence(r['fact'])} ([{r['agency']}]({r['url']}))")
+        out.append(f"- An employer mid-quarter that has not asked both providers who files that quarter's Form 941. {sentence(r['fact'])} ([{r['agency']}]({r['url']}))")
     if p.get("not_for"):
         out.append(f"- {p['not_for']}")
-    out.append("- Anyone unsure how a switch changes their own taxes or filings: that is a question for your accountant, not for a website.")
+    out.append("- Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.")
     return "\n".join(out)
 
 
@@ -757,17 +749,16 @@ def cost_lead(p):
 def cost_links(p):
     """This provider's other pages here (switching to it, cancelling it) and the page with every provider's prices."""
     n, slug = p["name"], p["slug"]
-    out = (f"What {n}'s pages say about switching to it is on "
-           f"[How do I switch to {n}, and what does it need from my old provider?](/{p['page']}/).")
+    # U, dedupe helper 2026-12-08: one short line per link (each lead was a 15 to 20-word sentence on every cost page)
+    out = f"Switching to {n}: [How do I switch to {n}, and what does it need from my old provider?](/{p['page']}/)."
     cancel = next((c for c in (f"cancel-{slug}-payroll", f"cancel-{slug}") if c in HAND), None)
     if cancel:
-        out += f" What its pages say about cancelling, notice and fees at the end is on [{HAND[cancel]}](/{cancel}/)."
+        out += f" Cancelling it, notice and end fees: [{HAND[cancel]}](/{cancel}/)."
     fees = f"{slug}-fees" if slug.endswith("-payroll") else f"{slug}-payroll-fees"
     if fees in HAND:                # M: the fees page (owner/tools/make_fees.py), where one exists
-        out += f" What its pages say it charges outside the plan price is on [{HAND[fees]}](/{fees}/)."
+        out += f" Its fees outside the plan price: [{HAND[fees]}](/{fees}/)."
     if "payroll-prices-today" in HAND:
-        out += (f" The published prices of every provider this site reads, read every day, are on "
-                f"[{HAND['payroll-prices-today']}](/payroll-prices-today/)")
+        out += f" Every provider's prices, read daily: [{HAND['payroll-prices-today']}](/payroll-prices-today/)"
     return out
 
 
@@ -862,7 +853,7 @@ def cost_notes(p):
     if not has_say(slug, "pricing_note"):
         return ""
     return (f"## What else {n}'s pages say about its price: add-ons, extra fees and terms\n\n"
-            f"These lines are outside the plan prices above. Each is what a page of {n}'s said on the day shown.\n\n"
+            f"Outside the plan prices above, as {n}'s pages said them:\n\n"
             + fact_paragraphs(p, "pricing_note"))
 
 
@@ -1469,6 +1460,7 @@ def all_pages():
             VS[pg["slug"]] = pg["vs"] = vs_of(pg["slug"])
             pg.setdefault("crumb", PAIR_HEAD)
     for pg in hand:                 # P: once every hand-written page is known (the slim pages link them by title)
+        pg["body"] = slim_repeats(pg["slug"], pg["body"])[0]       # U: the shared sentences in their short form
         if pg.get("pair"):
             pg["body"] = slim_pair(pg["body"], *pg["pair"])
         if pg.get("vs"):
@@ -1783,7 +1775,7 @@ def pair_only_md(a, b):
         return ""
     an, bn = (next(p["name"] for p in PROVIDERS if p["slug"] == s) for s in (a, b))
     return (f"## What {bn}'s own pages say about coming from {an}\n\n"
-            f"These lines are the ones on {bn}'s own pages that name {an}. Each has the page it was read from and the day.\n\n"
+            f"The lines on {bn}'s own pages that name {an}:\n\n"
             + "\n\n".join(f"{sentence(r['value'])} Source: {src(r)}, read {long(r['date_read'])}." for r in got) + "\n\n")
 
 
@@ -1833,25 +1825,26 @@ def handoff_md(a, b):
     table += [f"| {step.format(a=an, b=bn)} | {pp[side]['name']} | {pair_cell(pp[side], (field,), 1)} |" for step, side, field in PAIR_STEPS]
     where = []
     c = cancel_page(a)
+    # U, dedupe helper 2026-12-08: the leads before these links and the line above the table were the same 150 words on
+    # every pair page; they are a few words each now. Every link stays.
     if c:
-        where.append(f"Everything {an}'s own pages say about cancelling, notice, fees, records afterwards and who files: [{HAND[c]}](/{c}/)")
-    where.append(f"Every step {bn}'s own pages describe, and everything they say {bn} needs: [{SWITCH_TITLE.format(n=bn)}](/{pp[1]['page']}/)")
+        where.append(f"Leaving {an} in full: [{HAND[c]}](/{c}/)")
+    where.append(f"Joining {bn} in full: [{SWITCH_TITLE.format(n=bn)}](/{pp[1]['page']}/)")
     if cost_slug(b) in HAND:
-        where.append(f"{bn}'s plans and prices, in its own terms: [{HAND[cost_slug(b)]}](/{cost_slug(b)}/)")
+        where.append(f"{bn}'s prices: [{HAND[cost_slug(b)]}](/{cost_slug(b)}/)")
     vs = next((s for s, ab in VS.items() if set(ab) == {a, b}), None)
     if vs:
-        where.append(f"{an} and {bn} on the same topics, side by side (price, offer, time, setup, cancelling): [{HAND[vs]}](/{vs}/)")
-    for slug, lead in (("what-reports-do-i-need-from-my-old-payroll-provider", "The reports each provider asks for, together"),
-                       ("who-files-w2s-if-i-switch-payroll", "Year-end forms for every provider, with the IRS due dates"),
-                       ("can-i-switch-payroll-providers-mid-year", "A mid-year switch, for every provider"),
-                       ("offers", "Offers every provider states for new or switching customers")):
+        where.append(f"{an} and {bn} side by side: [{HAND[vs]}](/{vs}/)")
+    for slug, lead in (("what-reports-do-i-need-from-my-old-payroll-provider", "Reports"),
+                       ("who-files-w2s-if-i-switch-payroll", "Year-end forms"),
+                       ("can-i-switch-payroll-providers-mid-year", "Mid-year"),
+                       ("offers", "Offers")):
         if slug in HAND:
-            where.append(f"{lead}: [{HAND[slug]}](/{slug}/)")
+            where.append(f"{lead}, every provider: [{HAND[slug]}](/{slug}/)")
     return "\n\n".join([
         f"## The switch from {an} to {bn} in order, from their own pages",
-        f"The first four rows are what {an}'s own pages say about leaving it. The rest are what {bn}'s own pages say about "
-        f"joining it. Each row is the first reading on that step, with the page linked and the day it was read. The table "
-        f"ranks nothing and works nothing out.",
+        f"Rows 1 to 4 are from {an}'s own pages, the rest from {bn}'s: the first reading on each step, dated and linked. "
+        f"Nothing is ranked or worked out.",
         "\n".join(table),
         "\n".join("- " + w for w in where)]) + "\n\n"
 
@@ -1861,9 +1854,9 @@ def slim_irs(text):
     kept = [l for l in text.split("\n") if not l.startswith("- {{official:") or any(k in l for k in IRS_KEEP)]
     more = [f"[{HAND[s]}](/{s}/)" for s in ("do-i-need-a-new-form-8655-when-i-switch-payroll-providers", "who-files-w2s-if-i-switch-payroll",
                                              "how-long-to-keep-payroll-records") if s in HAND]
-    out = "\n".join(l for l in kept if not l.startswith("More on the authorization form"))
+    out = "\n".join(l for l in kept if not l.startswith(("More on the authorization form", "Form 8655 in full:")))  # U: its short form
     out = re.sub(r"\n{3,}", "\n\n", out).rstrip("\n")
-    return out + ("\n\nThe IRS lines on the authorization form, W-2s and keeping records are on " + ", ".join(more) if more else "") + "\n\n"
+    return out + ("\n\nMore IRS lines: " + ", ".join(more) if more else "") + "\n\n"
 
 
 def slim_pair(body, a, b):
@@ -1911,8 +1904,8 @@ def vs_opening(pa, pb):
             out += f" On timing, {p['name']}'s [own page]({r['url']}) said, on {long(r['date_read'])}: {end(t)}"
     # R, press helper 2026-12-07: the button sits after the first paragraph, and the line right above it was method talk.
     # The facts now end the first paragraph; the method sentences move to their own paragraph, below the button.
-    return out + ("\n\nThe links in the paragraph above are plain links, not referral links; a provider button on this page that "
-                  "is a referral link says so beside it. The table below puts every topic side by side, and this page stops there.")
+    return out + ("\n\nThose are plain links, not referral links; a referral button on this page says so beside it. "
+                  "The table below has every topic side by side.")
 
 
 def slim_vs(body, a, b):
@@ -1936,7 +1929,7 @@ def slim_vs(body, a, b):
     where = (f"**One question: what did this page not answer about {pa['name']} or {pb['name']}?** "
              f"[Tell us in one line]({ask}) (a Google form; no name or email asked).\n\n"
              f"## Where every reading for {pa['name']} and {pb['name']} is\n\n"
-             f"The table above shows the first reading on each topic. Every reading, each with its page and the day it was read, is on these pages:\n\n"
+             f"The table shows the first reading per topic. Every reading, dated and linked:\n\n"
              + "\n".join(lines) + "\n\n")
     out, placed = [], False
     for h, t in split_sections(body):
@@ -1947,6 +1940,104 @@ def slim_vs(body, a, b):
             continue
         out.append((h, slim_irs(t) if h and h.startswith("What the IRS says") else t))
     return join_sections(out)
+
+
+# U. Less repeated wording (dedupe helper, 2026-12-08). An outside audit (12-05) found the cancel, pair, vs and cost pages
+# read as near-copies: besides the readings they share by design, each carried the same 100-word method paragraph, the
+# same 15 to 25-word lead before every link and the same "who should not" bullets. Those sentences are cut short here,
+# at build time, so the content files (written by owner/tools/make_*.py and edited by hand) keep their words and every
+# page of a kind gets the same short form. No reading, date, source link or internal link is removed: only our own
+# words around them. The advice line stays in short form ("This page is information, not tax, legal or payroll
+# advice."). The two pages that win citations keep their opening as written (everything above their first heading).
+SLIM_KEEP_OPENING = {"switch-from-quickbooks-payroll-to-rippling", "switch-from-adp-to-rippling"}
+_L = r"\[[^\]\n]+\]\([^)\s]+\)"          # one Markdown link
+_N = r"[A-Z][^.\n\[\]]*?"                # a provider's name
+SLIM_RULES = [
+    # the method paragraph of a pair page
+    (rf"This page puts two sets of statements side by side and stops there: what (?P<a>{_N})'s own public pages say about "
+     rf"leaving (?P=a), and what (?P<b>{_N})'s own public pages say about switching to (?P=b)\. Each statement has the date "
+     r"it was read and a link to the page it came from\. Where a page was silent, this page says so\. It does not say which "
+     r"provider suits a business\. The terms that apply to your business are in your own (?P=a) agreement, which this site "
+     r"has not read\. This page is information, not tax, legal or payroll advice; ask your accountant about your own case\.",
+     r"Each line below is dated and links the \g<a> or \g<b> page it came from; where a page was silent, this page says so. "
+     r"It ranks neither, and your own \g<a> agreement, not read here, holds your terms. "
+     r"This page is information, not tax, legal or payroll advice."),
+    # the method paragraph of a cancel page
+    (rf"This page states what (?P<n>{_N})'s own public pages say about cancelling its payroll service, and stops there\. "
+     r"Each statement has the date it was read and a link to the page it came from\. Where a page was silent, or could not "
+     r"be read, this page says so\. It does not say whether to stay or to leave\. The terms that apply to your business are "
+     r"in your own (?P=n) agreement, which this site has not read\. This page is information, not tax, legal or payroll "
+     r"advice; ask your accountant about your own case\.",
+     r"Each line below is dated and links the \g<n> page it came from; where a page was silent or could not be read, this "
+     r"page says so. Your own \g<n> agreement, not read here, holds your terms. "
+     r"This page is information, not tax, legal or payroll advice."),
+    # the method paragraph of a cost page, in parts (one page explains why it works out no total)
+    (rf"This page states what (?P<n>{_N})'s own public pages show about its price, in (?P=n)'s own terms, and stops there\. "
+     r"Each line has the day it was read and a link to the page it came from\. Where a page showed no price, or could not "
+     r"be read, this page says so\. ",
+     r"Each line below is dated and links the \g<n> page it came from; where a page showed no price, this page says so. "),
+    (r"Its only totals are the labelled \"At the listed rate\" lines, which add up the provider's listed base and per-person "
+     r"fee where it lists both, and it does not say whether the price suits a business\.",
+     r'Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee).'),
+    (rf"The price a business pays is the one in its own quote or agreement with (?P<n>{_N}), which this site has not read\. "
+     r"This page is information, not tax, legal or payroll advice; ask your accountant about your own case\.",
+     r"Your own quote or agreement with \g<n>, not read here, sets your price. "
+     r"This page is information, not tax, legal or payroll advice."),
+    # the method paragraph of a vs page
+    (r"Each statement has the date it was read and a link to the page it came from\. Where a page was silent, this page "
+     r"says so\. It does not rank the two or say which suits a business; the terms that apply to a business are in its own "
+     r"agreement with the provider, which this site has not read\. This page is information, not tax, legal or payroll "
+     r"advice; ask your accountant about your own case\.",
+     r"Each line is dated and linked; where a page was silent, this page says so. It ranks neither, and a business's own "
+     r"agreement, not read here, holds its terms. This page is information, not tax, legal or payroll advice."),
+    # the lead before a link
+    (rf"Everything this site has read from each provider is on ({_L}) and ({_L})\.", r"Each provider in full: \1 and \2."),
+    (rf"The move in the other direction is on ({_L})\.", r"The other direction: \1."),
+    (rf"Cancelling (?P<n>{_N}) on its own is on ({_L})\.", r"Cancelling \g<n> alone: \2."),
+    (rf"A switch between the two, step by step from their own pages, is on ({_L})", r"A switch between the two, step by step: \1"),
+    (rf"What (?P<n>{_N})'s pages say about switching to it, with its prices, is on ({_L})\.", r"Switching to \g<n>: \2."),
+    (rf"What (?P<n>{_N})'s own pages show about its price, read every day, is on ({_L})\.", r"\g<n>'s price, read daily: \2."),
+    (rf"The notice and any fee that apply to a business are the ones in its own (?P<n>{_N}) agreement\. The notice every "
+     rf"provider's pages state, side by side, is on ({_L})", r"Every provider's stated notice: \2"),
+    (rf"The reports to save while the account still opens are listed on ({_L})", r"Reports to save while the account still opens: \1"),
+    (rf"What the IRS and every provider's pages say on these two filings is on ({_L}) and ({_L})",
+     r"The IRS and every provider on these two filings: \1 and \2"),
+    (rf"What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on ({_L})",
+     r"Year-end form fees for every provider, including leaving before December 31: \1"),
+    (rf"The reports each new provider asks for, which come out of the old system, are on ({_L})", r"Reports each new provider asks for: \1"),
+    (rf"The reports each provider asks for are listed together on ({_L})", r"Reports each provider asks for: \1"),
+    (rf"More on the authorization form is on ({_L})", r"Form 8655 in full: \1"),
+    (rf"Changes for every provider are listed on ({_L})", r"Every provider's changes: \1"),
+    (rf"The offers every provider states, with their terms and end dates, are on ({_L})", r"Every provider's offers, terms and end dates: \1"),
+    (r"These lines are from the IRS pages this site reads\. They apply whichever (?:two providers are involved|provider is being cancelled)\.",
+     r"From the IRS pages this site reads; they hold for any provider."),
+    (r"Each line repeats something in the readings above\. None of it is advice\.", r"Each line repeats a reading above."),
+    # the "who should not switch now" bullets of cancel and pair pages: the pointer sentences after a bullet are cut
+    # (the section they point at is a heading on the same page) and the two bullets every page shares are shorter
+    (rf" What {_N}'s public pages said is under \"[^\"\n]+\" above\.", ""),
+    (rf" What {_N}'s pages said about access after (?:cancelling|leaving) is above\.", ""),
+    (r"An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state "
+     r"returns and who issues the year's W-2s\.",
+     r"An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s."),
+    (rf"An employer in the middle of a quarter that has not agreed with both (?P<a>{_N}) and (?P<b>{_N}), in writing, which one "
+     r"files that quarter's Form 941 and state returns, and which one issues the year's W-2s\.",
+     r"An employer mid-quarter with nothing in writing from \g<a> and \g<b> on who files that quarter's Form 941 and state returns and the year's W-2s."),
+    (r"Anyone unsure what (cancelling|a switch) does to their own taxes or filings: that is a question for an accountant, not for a website\.",
+     r"Anyone unsure what \1 does to their own taxes or filings: a question for an accountant."),
+]
+SLIM_RULES = [(re.compile(p), r) for p, r in SLIM_RULES]
+
+
+def slim_repeats(slug, body):
+    """U: the shared sentences of a templated page in their short form. Returns (body, how many were cut)."""
+    head, cut = "", 0
+    if slug in SLIM_KEEP_OPENING and "\n## " in body:
+        i = body.index("\n## ")
+        head, body = body[:i], body[i:]
+    for pat, rep in SLIM_RULES:
+        body, k = pat.subn(rep, body)
+        cut += k
+    return head + body, cut
 
 
 # O. A description of its own for each page of a templated kind (outside audit, 2026-12-05: every cost, cancel, pair and
@@ -2166,6 +2257,16 @@ def page_html(pg, published, modified=None):
                                          f'<meta property="article:modified_time" content="{stamp(modified or published)}">\n')
     layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
     newest = counts()["day"]
+    # U, dedupe helper 2026-12-08: the closing line was the same 42 words inside every article. A page whose own words
+    # already say it is not advice gets one short line; any other keeps the advice sentence, short. Short site pages
+    # (about, disclosure and the like) keep the whole line, so none of them loses words.
+    if pg.get("type") not in ("provider", "question", "tracker", "offers", "home"):
+        fine = (f"{ADVICE} It reports what each provider's own pages and official government pages said on the date shown. "
+                "Pages change; open the source before you act, and ask your accountant about your own case.")
+    elif "information, not tax, legal or payroll advice" in pg["body"]:
+        fine = "Pages change; open the source before you act."
+    else:
+        fine = f"{ADVICE} Pages change; open the source before you act."
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -2214,7 +2315,7 @@ def page_html(pg, published, modified=None):
 <article class="prose">
 {body}
 {end}
-<p class="fine">{ADVICE} It reports what each provider's own pages and official government pages said on the date shown. Pages change; open the source before you act, and ask your accountant about your own case.</p>
+<p class="fine">{fine}</p>
 </article>
 {rail}
 </div>
