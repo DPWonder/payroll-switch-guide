@@ -87,6 +87,12 @@ HR Platform and HR Plus (not the PEO): first term is 12 months unless the order 
 
 Cancelling TriNet, notice, fees, records and who files, in full: [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
 
+## Switching between TriNet and one other provider
+
+Leaving one, joining the other, from both providers' own pages:
+
+- [Rippling vs TriNet: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-trinet/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time TriNet states for a switch (under "How long TriNet says a switch takes" above).
@@ -127,6 +133,6 @@ TriNet's own page, read December 7, 2026, said: On joining TriNet PEO: all feder
 
 [Open TriNet's own page about switching](https://www.trinet.com/payroll). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? Rippling vs TriNet, from their own pages](https://payrollswitchguide.com/rippling-vs-trinet/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

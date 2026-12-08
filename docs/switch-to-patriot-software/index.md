@@ -121,6 +121,7 @@ Cancelling Patriot Software, notice, fees, records and who files, in full: [How 
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [Rippling vs Patriot Software: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-patriot-software/)
 
 ## Who should not switch now
 

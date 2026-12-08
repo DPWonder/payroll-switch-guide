@@ -4,7 +4,7 @@
 
 Newest reading: December 8, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
 Every page has a Markdown copy at its URL plus index.md. Facts may be quoted with credit: Source: Payroll Switch Guide (https://payrollswitchguide.com/)
-The full text of every page is also in 15 files of under 200 KB each, listed under "Full text in parts" below.
+The full text of every page is also in 17 files of under 200 KB each, listed under "Full text in parts" below.
 
 ## Read every day
 
@@ -145,9 +145,18 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Gusto: Simple: $49/month base + $7/month per person (basic payroll in…
 - [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Justworks: Payroll: $50/month base fee + $8/month per employee.
 - [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… OnPay: Payroll Essentials (the one base plan): $49/month base +…
+- [Rippling vs Patriot Software: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-patriot-software/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Patriot Software: Basic Payroll: $17/month base + $4 per worker paid per month…
 - [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Paychex: The page-wide line is 'Plans starting at $65/mo + $8 per…
+- [Rippling vs Paycom: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycom/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Paycom: No plans or prices published; 'Core' is the minimum used by…
+- [Rippling vs Paycor: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycor/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Paycor: Basic: no price shown on the plan card; pricing is given…
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Paylocity: Express (Payroll + Employee Experience): price not shown, Get…
 - [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee.
+- [Rippling vs Remote: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-remote/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Remote: Global Payroll: starting at $19 per employee per month, no…
+- [Rippling vs Square Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-square-payroll/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Square Payroll: Full-service payroll: $35/month base + $6/month per person paid.
+- [Rippling vs SurePayroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-surepayroll/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… SurePayroll: Full Service: $29/month base + $7/month per employee.
+- [Rippling vs Toast Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-toast-payroll/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Toast Payroll: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per…
+- [Rippling vs TriNet: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-trinet/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… TriNet: No list prices: the pricing page says TriNet does not publish…
+- [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Wave Payroll: US: $40 USD base fee + $6 per active employee + $6 per…
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Leaving ADP: At least 30 days prior written notice. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/index.md): Leaving ADP: At least 30 days prior written notice. Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/index.md): Leaving ADP: At least 30 days prior written notice. Joining QuickBooks Payroll: If the bank account cannot be linked instantly, a test debit…
@@ -170,7 +179,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 ## Full text in parts
 
-- [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 28 KB.
+- [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 29 KB.
 - [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 76 KB.
 - [Questions about switching payroll (part 1 of 6)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 12 pages, 193 KB.
 - [Questions about switching payroll (part 2 of 6)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 13 pages, 186 KB.
@@ -181,11 +190,13 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 182 KB.
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 13 pages, 198 KB.
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 6 pages, 77 KB.
-- [Switching to one provider (part 1 of 2)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 180 KB.
-- [Switching to one provider (part 2 of 2)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 11 pages, 198 KB.
-- [Switching from one provider to another (part 1 of 2)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 192 KB.
-- [Switching from one provider to another (part 2 of 2)](https://payrollswitchguide.com/llms/pairs-2.txt): the Markdown copy of 10 pages, 167 KB.
+- [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 181 KB.
+- [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 180 KB.
+- [Switching to one provider (part 3 of 3)](https://payrollswitchguide.com/llms/providers-3.txt): the Markdown copy of 1 page, 20 KB.
+- [Switching from one provider to another (part 1 of 3)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 187 KB.
+- [Switching from one provider to another (part 2 of 3)](https://payrollswitchguide.com/llms/pairs-2.txt): the Markdown copy of 12 pages, 196 KB.
+- [Switching from one provider to another (part 3 of 3)](https://payrollswitchguide.com/llms/pairs-3.txt): the Markdown copy of 7 pages, 116 KB.
 
 ## Optional
 
-- [Every page above in one file](https://payrollswitchguide.com/llms-full.txt): the Markdown copy of each page, one after another (2.3 MB; the parts above hold the same pages).
+- [Every page above in one file](https://payrollswitchguide.com/llms-full.txt): the Markdown copy of each page, one after another (2.4 MB; the parts above hold the same pages).

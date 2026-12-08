@@ -87,6 +87,12 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 7, 2026.
 
+## Switching between Paycom and one other provider
+
+Leaving one, joining the other, from both providers' own pages:
+
+- [Rippling vs Paycom: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycom/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycom states for a switch (under "How long Paycom says a switch takes" above).
@@ -124,6 +130,6 @@ Paycom's own page, read December 7, 2026, said: Midyear switches called routine;
 
 [Open Paycom's own page about switching](https://www.paycom.com/implementation/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? Rippling vs Paycom, from their own pages](https://payrollswitchguide.com/rippling-vs-paycom/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

@@ -93,6 +93,12 @@ The order and Merchant Agreement renew automatically after the first term for su
 
 Cancelling Toast Payroll, notice, fees, records and who files, in full: [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/)
 
+## Switching between Toast Payroll and one other provider
+
+Leaving one, joining the other, from both providers' own pages:
+
+- [Rippling vs Toast Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-toast-payroll/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Toast Payroll states for a switch (under "How long Toast Payroll says a switch takes" above).
@@ -139,6 +145,6 @@ Toast Payroll's own page, read December 7, 2026, said: Mid-quarter: confirm how 
 
 [Open Toast Payroll's own page about switching](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? Rippling vs Toast Payroll, from their own pages](https://payrollswitchguide.com/rippling-vs-toast-payroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

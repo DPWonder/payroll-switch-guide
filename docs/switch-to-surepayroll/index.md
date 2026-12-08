@@ -118,6 +118,7 @@ Cancelling SurePayroll, notice, fees, records and who files, in full: [How do I 
 Leaving one, joining the other, from both providers' own pages:
 
 - [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
+- [Rippling vs SurePayroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-surepayroll/)
 
 ## Who should not switch now
 
@@ -159,6 +160,6 @@ SurePayroll's own page, read December 7, 2026, said: Says you can switch mid-yea
 
 [Open SurePayroll's own page about switching](https://www.surepayroll.com/switch). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? Rippling vs SurePayroll, from their own pages](https://payrollswitchguide.com/rippling-vs-surepayroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

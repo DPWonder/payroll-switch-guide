@@ -30,6 +30,7 @@ Rows 1 to 4 are from Wave Payroll's own pages, the rest from Rippling's: the fir
 - Leaving Wave Payroll in full: [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/)
 - Joining Rippling in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
 - Rippling's prices: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+- Wave Payroll and Rippling side by side: [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/)
 - Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 - Year-end forms, every provider: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 - Mid-year, every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)

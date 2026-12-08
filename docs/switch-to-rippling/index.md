@@ -137,9 +137,18 @@ Leaving one, joining the other, from both providers' own pages:
 - [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
 - [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
 - [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/)
+- [Rippling vs Patriot Software: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-patriot-software/)
 - [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
+- [Rippling vs Paycom: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycom/)
+- [Rippling vs Paycor: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycor/)
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
 - [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
+- [Rippling vs Remote: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-remote/)
+- [Rippling vs Square Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-square-payroll/)
+- [Rippling vs SurePayroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-surepayroll/)
+- [Rippling vs Toast Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-toast-payroll/)
+- [Rippling vs TriNet: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-trinet/)
+- [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/)
 
 ## Who should not switch now
 

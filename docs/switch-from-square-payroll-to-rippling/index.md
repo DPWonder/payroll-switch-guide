@@ -30,6 +30,7 @@ Rows 1 to 4 are from Square Payroll's own pages, the rest from Rippling's: the f
 - Leaving Square Payroll in full: [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
 - Joining Rippling in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
 - Rippling's prices: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
+- Square Payroll and Rippling side by side: [Rippling vs Square Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-square-payroll/)
 - Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 - Year-end forms, every provider: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 - Mid-year, every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)

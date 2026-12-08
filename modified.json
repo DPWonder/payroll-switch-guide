@@ -192,8 +192,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "2eb16b2a4ac116375d05f84ada6c23f3",
-  "modified": "2026-12-08T07:32:12-08:00"
+  "hash": "bfb09a0f586d511f3e3c4ed57f59831f",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "712e8c093ae339fba2ae5279f722fa44",
@@ -323,9 +323,21 @@
   "hash": "c31187ccf113c897457d807256c9d4b5",
   "modified": "2026-12-08T05:07:56-08:00"
  },
+ "rippling-vs-patriot-software": {
+  "hash": "efe518c578d84c3bdb86737b724097c5",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
  "rippling-vs-paychex": {
   "hash": "49d9a351dfc2b363b752c3508604ec66",
   "modified": "2026-12-08T05:07:56-08:00"
+ },
+ "rippling-vs-paycom": {
+  "hash": "0772a08bd1ca630941590198e395770c",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "rippling-vs-paycor": {
+  "hash": "e7fce68b55cbb05e131d33dc92c68edb",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "rippling-vs-paylocity": {
   "hash": "d2675b9d07bcd3e65c25f4691cf71e08",
@@ -334,6 +346,30 @@
  "rippling-vs-quickbooks-payroll": {
   "hash": "6f96d4b10791eb7bbbd2c344bfae120e",
   "modified": "2026-12-08T07:30:33-08:00"
+ },
+ "rippling-vs-remote": {
+  "hash": "0ca6668170033a75685be4ac9a725a6c",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "rippling-vs-square-payroll": {
+  "hash": "163707593a03cc3e63ecdf2011834e45",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "rippling-vs-surepayroll": {
+  "hash": "dad4145cf3bd94c5a933c09f963fa0d5",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "rippling-vs-toast-payroll": {
+  "hash": "c1cff17519a74af06096602b4edc9446",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "rippling-vs-trinet": {
+  "hash": "c92a82c3b6f3a0b8df439a2556f5c889",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "rippling-vs-wave-payroll": {
+  "hash": "e1085017ef588bb8444ee9374f22563d",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "roll-by-adp-cost": {
   "hash": "0deef9c326ecbd4d59c395d31254aa1b",
@@ -420,8 +456,8 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "switch-from-patriot-software-to-rippling": {
-  "hash": "7aecf93d127b9beeac5724c08d8be45f",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "27c9010e52c561358c0d9409576ecacc",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-from-paychex-to-adp": {
   "hash": "6c11a553cb181425ac013487e2bd80fa",
@@ -447,6 +483,14 @@
   "hash": "1d684c27e4dbe51805bc0fe425f07afb",
   "modified": "2026-12-08T05:07:56-08:00"
  },
+ "switch-from-paycom-to-rippling": {
+  "hash": "edeb78cd89f4b5670f1c75a144f816f8",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "switch-from-paycor-to-rippling": {
+  "hash": "cc28c1ee0b7d2205c1e408fe22ecaf8f",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
  "switch-from-paylocity-to-rippling": {
   "hash": "5d930a2db85a2e64777c1828a51dd7d2",
   "modified": "2026-12-08T05:07:56-08:00"
@@ -471,6 +515,10 @@
   "hash": "e7c0bc347a0146ebce76e08ac2353deb",
   "modified": "2026-12-08T05:07:56-08:00"
  },
+ "switch-from-remote-to-rippling": {
+  "hash": "ca007cf44d725ef342ed4036229485f3",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
  "switch-from-rippling-to-adp": {
   "hash": "c6b8dc59b76988403908b8228f327b4d",
   "modified": "2026-12-08T05:07:56-08:00"
@@ -484,16 +532,24 @@
   "modified": "2026-12-08T05:38:32-08:00"
  },
  "switch-from-square-payroll-to-rippling": {
-  "hash": "40efe422d6edaaa30c35cbcb7a49b26a",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "f3e50c19e5dc067d692351286834bf37",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-from-surepayroll-to-rippling": {
-  "hash": "5851ba59c78e42f7fae07badbbce3c20",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "bc7022451784c772d951fd33c1972ceb",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "switch-from-toast-payroll-to-rippling": {
+  "hash": "3c13a3c4ad93e62a632f90b9c829be0c",
+  "modified": "2026-12-08T11:31:37-08:00"
+ },
+ "switch-from-trinet-to-rippling": {
+  "hash": "4145e6f60f7c90d5050ba0e000729cfb",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-from-wave-payroll-to-rippling": {
-  "hash": "bae1c1b4944a892ca9e889e7181d1114",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "19cd07203b09b2cab82171c923a608de",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-payroll-providers-in-first-quarter": {
   "hash": "c9e6aa28850887aa5aef803e7f8d02fb",
@@ -528,20 +584,20 @@
   "modified": "2026-12-08T07:32:12-08:00"
  },
  "switch-to-patriot-software": {
-  "hash": "28df017abbe9c09f36274e0418afab2d",
-  "modified": "2026-12-08T07:32:12-08:00"
+  "hash": "056a2b367530330e346f8ce9937c3c8f",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-paychex": {
   "hash": "dc76738f79aa19fda1bd7ccec181abf0",
   "modified": "2026-12-08T05:46:05-08:00"
  },
  "switch-to-paycom": {
-  "hash": "5b5212cc299e8b861bbe1966fe8ab8e6",
-  "modified": "2026-12-08T07:55:45-08:00"
+  "hash": "92f7422498d1912081549253adaf3ad2",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-paycor": {
-  "hash": "ded1b9caf1e0a676cda83eea05af8ceb",
-  "modified": "2026-12-08T07:55:45-08:00"
+  "hash": "ebee5e3da8b4064ac66b404e0a22b03e",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-paylocity": {
   "hash": "ad61eba4ab72258912da48de9de26829",
@@ -552,32 +608,32 @@
   "modified": "2026-12-08T07:55:45-08:00"
  },
  "switch-to-remote": {
-  "hash": "ad808ec23f7c65f0083002eda708a875",
-  "modified": "2026-12-08T07:55:45-08:00"
+  "hash": "e489669788fe36bd68674d6339dd9abc",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-rippling": {
-  "hash": "7ae0683bdd5ee3fa4c713a205bdd9ca8",
-  "modified": "2026-12-08T05:46:05-08:00"
+  "hash": "05fbfd37d8c8d68b41c6fbcda9832ad9",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-square-payroll": {
-  "hash": "766dd5bf7762b35624303bf58ee7e18e",
-  "modified": "2026-12-08T07:55:45-08:00"
+  "hash": "ce84ec10fe083d62848c90ed11c712d5",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-surepayroll": {
-  "hash": "ff29e90dbe3ee0e7f2c2708249a3a8d5",
-  "modified": "2026-12-08T05:46:05-08:00"
+  "hash": "c00dff0f204952bb121a7e69d73fb2a1",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-toast-payroll": {
-  "hash": "d3066b68fdb745811ee0367a179da1c3",
-  "modified": "2026-12-08T07:55:45-08:00"
+  "hash": "0cacc5670853f83a7699dbf000c6ebf3",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-trinet": {
-  "hash": "9d227526fa73fbc79a987bdcfb1dc71d",
-  "modified": "2026-12-08T07:55:45-08:00"
+  "hash": "88db643721406dd7637a156e2e99842f",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "switch-to-wave-payroll": {
-  "hash": "fabda05b21d8dfc6a65d9d3821969a7c",
-  "modified": "2026-12-08T07:55:45-08:00"
+  "hash": "60777fb86c1e969afa2296a4002365cf",
+  "modified": "2026-12-08T11:31:37-08:00"
  },
  "toast-payroll-cost": {
   "hash": "86452e18aff39aa05015bd61d6752ce5",

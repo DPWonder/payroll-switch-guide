@@ -85,6 +85,12 @@ General Terms (effective May 2025): sixty (60) days advance written notice, unle
 
 Cancelling Paycor, notice, fees, records and who files, in full: [How do I cancel Paycor payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycor-payroll/)
 
+## Switching between Paycor and one other provider
+
+Leaving one, joining the other, from both providers' own pages:
+
+- [Rippling vs Paycor: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycor/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycor states for a switch (under "How long Paycor says a switch takes" above).
@@ -122,6 +128,6 @@ Paycor's own page, read December 7, 2026, said: Mid-year: migrate YTD earnings, 
 
 [Open Paycor's own page about switching](https://www.paycor.com/implementation-onboarding/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? Rippling vs Paycor, from their own pages](https://payrollswitchguide.com/rippling-vs-paycor/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
