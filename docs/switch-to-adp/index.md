@@ -39,7 +39,7 @@ Existing payroll and employee data can be carried over through a payroll data mi
 
 Says ADP helps with all the data transfers and system setup, whether you switch mid-year or at year-end. Year-to-date figures and payroll history are not mentioned by name. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what ADP says it costs
 

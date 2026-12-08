@@ -47,7 +47,7 @@ Yes for go-lives during the tax year: Remote loads payroll history from the star
 
 Says existing financial-year data can be brought into the platform 'depending on your needs', and that setup replicates the current payroll process including benefits and deductions. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Remote says it costs
 

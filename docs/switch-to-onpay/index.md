@@ -47,7 +47,7 @@ OnPay's payroll team migrates all prior wages and employee data for free. The pr
 
 If staff were already paid this year, the customer sends payroll reports for year-to-date wages and OnPay's Implementation team does the entry. Entering workers and entering year-to-date payroll details are treated as two separate things. Source: [help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-e...](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what OnPay says it costs
 

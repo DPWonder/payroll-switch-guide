@@ -41,7 +41,7 @@ Yes, current-year only as stated: year-to-date totals per employee plus company 
 
 From ADP, Paychex or Gusto: customer uploads exported reports and QuickBooks builds the team and pay history from them; a QuickBooks payroll expert reviews the import before the customer confirms it. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what QuickBooks Payroll says it costs
 

@@ -35,7 +35,7 @@ During onboarding, the Toast Payroll team asks for the prior provider's credenti
 
 Switching mid-year: add employees terminated earlier in the year so their year-to-date wages and taxes are in the annual filings such as W-2s; Toast Payroll needs a complete record of all wages paid during the calendar year. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Toast Payroll says it costs
 

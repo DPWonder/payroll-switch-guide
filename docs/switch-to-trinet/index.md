@@ -29,7 +29,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what TriNet says it costs
 

@@ -35,7 +35,7 @@ If payrolls were run earlier in the calendar year, enter that history during set
 
 If you answer Yes to having paid people this year, setup cannot be completed without entering the history; the Yes/No choice cannot be changed after Continue. Wave calculates Social Security and Medicare from the other amounts entered. Source: [support.waveapps.com/hc/en-us/articles/36231224334228--US...](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Wave Payroll says it costs
 

@@ -49,7 +49,7 @@ File import of history exists only for QuickBooks Online Payroll (Payroll Detail
 
 Patriot checks entered history against its own tax settings; if amounts differ it requires tax adjustments, and accepting them is mandatory to approve history. Approved history cannot be edited: it must be voided via live support and re-entered. Source: [help.patriotsoftware.com/en/articles/15861554-why-payroll...](https://help.patriotsoftware.com/en/articles/15861554-why-payroll-history-may-require-tax-adjustments), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Patriot Software says it costs
 
@@ -226,7 +226,7 @@ Says its team will work with the customer to move all existing payroll informati
 
 Mid-year: its onboarding team transfers existing payroll data at no cost. January start: generally no import of prior-year wages or tax deposits. A later section says 'you or your new payroll provider' imports the year-to-date data. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what SurePayroll says it costs
 
@@ -385,7 +385,7 @@ Year-end switch: no need to enter prior-year employee wages. Quarter-end switch:
 
 Small business FAQ answers yes to helping migrate data from the old system. Payroll page lists support in switching and migrating data from other vendors. Whether year-to-date figures are loaded, and any fee, is not stated. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Paylocity says it costs
 
@@ -549,7 +549,7 @@ US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation M
 
 Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Deel says it costs
 
@@ -720,7 +720,7 @@ Yes for go-lives during the tax year: Remote loads payroll history from the star
 
 Says existing financial-year data can be brought into the platform 'depending on your needs', and that setup replicates the current payroll process including benefits and deductions. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Remote says it costs
 
@@ -879,7 +879,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 Paycor says it takes payroll and employee data from the previous provider and builds the database; 'Collect & load year-to-date wage and tax data' is a Deliver-phase step. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Paycor says it costs
 
@@ -1007,7 +1007,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 Paycom's team migrates data; its Historical Data service extracts and uploads older HR/payroll records for the client during implementation. Checklist: new provider validates YTD against old registers. Source: [paycom.com/implementation](https://www.paycom.com/implementation/), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Paycom says it costs
 
@@ -1139,7 +1139,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 TriNet's pages read on December 7, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what TriNet says it costs
 
@@ -1280,7 +1280,7 @@ If payrolls were run earlier in the calendar year, enter that history during set
 
 If you answer Yes to having paid people this year, setup cannot be completed without entering the history; the Yes/No choice cannot be changed after Continue. Wave calculates Social Security and Medicare from the other amounts entered. Source: [support.waveapps.com/hc/en-us/articles/36231224334228--US...](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Wave Payroll says it costs
 
@@ -1425,7 +1425,7 @@ During onboarding, the Toast Payroll team asks for the prior provider's credenti
 
 Switching mid-year: add employees terminated earlier in the year so their year-to-date wages and taxes are in the annual filings such as W-2s; Toast Payroll needs a complete record of all wages paid during the calendar year. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Toast Payroll says it costs
 
@@ -1570,7 +1570,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 Not stated. No page read says whether or how payroll history or year-to-date wages from the previous provider are entered or imported. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...](https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll), read December 7, 2026.
 
-Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
 ## Who does the setup, and what Buddy Punch says it costs
 
