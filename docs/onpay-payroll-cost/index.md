@@ -87,7 +87,9 @@ At the listed rate, OnPay's listed base fee plus its per-person fee comes to:
 
 These lines add up OnPay's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-### Does OnPay charge a setup fee?
+### Does OnPay have hidden fees or a setup fee?
+
+Outside the plan price, OnPay's own pages said this, each line as read: setup: OnPay's in-house team does account setup and data migration at no charge ([onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026); per-person charges: Per-worker fee is charged once a month for each employee or contractor included in at least one pay run in the billing period, even at $0 pay ([help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026); year-end forms: Mailing year-end forms costs $10 per form (self-print is free) ([help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 7, 2026); leaving: Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named ([onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026). OnPay's own page ([onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026) says it has no hidden fees; that is OnPay's claim, and this site has not seen a bill from OnPay. A fee that is not on OnPay's public pages would be in a business's own quote or agreement with OnPay, which this site has not read.
 
 What OnPay's own pages said about who does the setup and what it costs:
 

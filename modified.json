@@ -4,8 +4,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "09c6c0976a15b8b96b259a02d537eef4",
-  "modified": "2026-12-07T15:15:05-08:00"
+  "hash": "71740e8d45f927966edbcdf6bd1cb144",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "adp-payroll-fees": {
   "hash": "a441d432aa331d0b9a75a38981ea570d",
@@ -88,8 +88,8 @@
   "modified": "2026-12-07T15:45:34-08:00"
  },
  "deel-payroll-cost": {
-  "hash": "7e30ff95129c4acb1f71f27792b84a3d",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "fdc308b72ae5e6a46cdfe9e55b33a000",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "difference-between-a-payroll-provider-a-peo-and-a-cpeo": {
   "hash": "2f673b0f6f78f6ee1726aedab713c944",
@@ -120,8 +120,8 @@
   "modified": "2026-12-07T14:15:07-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "7f8eb7ac08191a539d14d68c64dc3822",
-  "modified": "2026-12-07T14:12:08-08:00"
+  "hash": "c81f0f0a819d5853acdd231ab4c29d06",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "gusto-payroll-fees": {
   "hash": "ac8a6c9ec57c0a11907ca2517bd6eb6d",
@@ -168,16 +168,16 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "07415ede218fa0369d9ce16032930804",
-  "modified": "2026-12-07T15:13:31-08:00"
+  "hash": "f80ea1bd816c29977e79bfe2cbb5ad0e",
+  "modified": "2026-12-07T16:23:17-08:00"
  },
  "is-there-free-payroll-software": {
-  "hash": "bafc3c71081736acd0d3a83bd07bdba4",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "904b28842618322b53ed01d78d664302",
+  "modified": "2026-12-07T16:23:17-08:00"
  },
  "justworks-payroll-cost": {
-  "hash": "38a3209b24117d4d826f37f09ec4459a",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "9381513749358efbecf23f36aa765acb",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "nanny-payroll": {
   "hash": "54e96919c64756d9979d6620f85e3edf",
@@ -188,36 +188,40 @@
   "modified": "2026-12-07T15:45:34-08:00"
  },
  "onpay-payroll-cost": {
-  "hash": "c479a80da34be8815ee0c3ac6401b134",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "1d938cc3aaf2c94dfe5f4662fd19842a",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "patriot-payroll-cost": {
-  "hash": "a5deefeb5e1eded751c95456132055fd",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "9fd81b7885147268c2395eda293f1753",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "paychex-payroll-cost": {
-  "hash": "fb76cd3d1d093127ba5b03924cc0f310",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "68bb31538d52eb1b11de96999bbf9946",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "paycom-payroll-cost": {
-  "hash": "6c9a98c409d1ef40f0969fdb1efbc4a6",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "3b7362e954c45f07b6bebf133074c473",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "paycor-payroll-cost": {
-  "hash": "7d8c63be34604be12caab905903aba86",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "d280ac0f17b52e0441afebefdc52ccaf",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "paylocity-payroll-cost": {
-  "hash": "5bc587e1946f1e9d220d666d5b62d3b8",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "2a175db45fb68ed69017f8f0b70ae0d9",
+  "modified": "2026-12-07T16:23:04-08:00"
+ },
+ "payroll-cost-calculator": {
+  "hash": "a7f63ce8184d5cad0e4587ba12ba70f4",
+  "modified": "2026-12-07T16:23:17-08:00"
  },
  "payroll-cost-for-contractors-only": {
   "hash": "353d5af595189e60ee781e5a3b7f1731",
   "modified": "2026-12-07T14:13:08-08:00"
  },
  "payroll-cost-for-one-employee": {
-  "hash": "982415bfd4e73ad94b3b647ec9ad0e8b",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "cd0a20f89cd8d7a1503288d22c235616",
+  "modified": "2026-12-07T16:23:17-08:00"
  },
  "payroll-cost-for-s-corp-owner": {
   "hash": "63e0d794e2e8b8e940460ff9c1815150",
@@ -228,8 +232,8 @@
   "modified": "2026-12-07T15:45:34-08:00"
  },
  "payroll-prices-today": {
-  "hash": "ef950e844f63456a7f3582848f4d0d06",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "70312058e8e3ae59da3a7455d290dcab",
+  "modified": "2026-12-07T16:23:17-08:00"
  },
  "payroll-provider-cancellation-notice": {
   "hash": "1911d80ae0368abf2ab9454c3455e22a",
@@ -252,20 +256,20 @@
   "modified": "2026-12-07T15:00:32-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "8d2bcfbf12a3565577a93f2c65d07f1b",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "a6569b7bd50998a401dbb6fb0f025678",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "quickbooks-payroll-fees": {
   "hash": "b21dfd1ec15a22fede4422d2bde9d0a3",
   "modified": "2026-12-05T05:48:49-08:00"
  },
  "remote-payroll-cost": {
-  "hash": "d1c2d86c3969b5a9abfe9cf9a18be1e9",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "d6c43eae62cb59c4516e6e7e27e0e5ce",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "rippling-payroll-cost": {
-  "hash": "2272f83fca5ba3cfa708b5d24428e7e1",
-  "modified": "2026-12-07T15:15:05-08:00"
+  "hash": "878e13c9634ce964dc94b6bba959a148",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "rippling-payroll-fees": {
   "hash": "1a260792894e4b5ade92a6242ba3f912",
@@ -312,12 +316,12 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "square-payroll-cost": {
-  "hash": "9d5757d57e49e60144ad09d84a19a2b8",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "38899b987a4ffefb797915e457abe006",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "surepayroll-payroll-cost": {
-  "hash": "4a85eb4f68f09f364896f9c7606eb95c",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "132a996fed65265955fbed243c3d67f4",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "switch-from-adp-to-gusto": {
   "hash": "a27d1bfb5af73ecc1c46964a94e4e34b",
@@ -548,16 +552,16 @@
   "modified": "2026-12-07T14:43:08-08:00"
  },
  "toast-payroll-cost": {
-  "hash": "caa0039c129727cd2873ba1bcb5c23b8",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "2e413c80bbd87bbb68112bcf5fc19ca1",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "trinet-payroll-cost": {
-  "hash": "f807b0cbf536822ff77fb3d8a4eb541d",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "50a42e77b80781e44e7476899a69ccd7",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "wave-payroll-cost": {
-  "hash": "00b4e35154dfbec3b12384325d59acb9",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "f95672db062a7869b8d17b043e24b6ac",
+  "modified": "2026-12-07T16:23:04-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
   "hash": "d03011fc2be1bbfceb027e7a786afb87",

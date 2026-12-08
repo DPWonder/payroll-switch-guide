@@ -92,7 +92,9 @@ At the listed rate, Justworks's listed base fee plus its per-person fee comes to
 
 These lines add up Justworks's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-### Does Justworks charge a setup fee?
+### Does Justworks have hidden fees or a setup fee?
+
+Outside the plan price, Justworks's own pages said this, each line as read: setup: No implementation fee: the pricing page says no additional fees are charged to get set up ([justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026); add-ons: Add-ons: time tracking $8/month per employee (the first item of a longer list, shown in full above) ([justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026); leaving: Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies ([help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026). A fee that is not on Justworks's public pages would be in a business's own quote or agreement with Justworks, which this site has not read.
 
 What Justworks's own pages said about who does the setup and what it costs:
 

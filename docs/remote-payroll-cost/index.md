@@ -76,7 +76,9 @@ Professional Employer Organization (PEO), US: starting at $99 per employee per m
 
 Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
 
-### Does Remote charge a setup fee?
+### Does Remote have hidden fees or a setup fee?
+
+Outside the plan price, Remote's own pages said this, each line as read: setup: Pricing FAQ says there are no setup or onboarding fees and the platform is included at no extra cost on every plan ([remote.com/pricing](https://remote.com/pricing), read December 7, 2026); per-person charges: PEO FAQ says the $99 per employee per month is the administration fee ([remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 7, 2026); leaving: Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services ([remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026); contract: General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice ([remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026). A fee that is not on Remote's public pages would be in a business's own quote or agreement with Remote, which this site has not read.
 
 What Remote's own pages said about who does the setup and what it costs:
 

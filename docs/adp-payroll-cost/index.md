@@ -99,7 +99,9 @@ Complete Payroll & HR+: no price shown, get a quote. Adds HR HelpDesk, employee 
 
 HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (CareerPlug), learning management system, sexual harassment prevention training, legal assistance from Upnetic Legal Services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 
-### Does ADP charge a setup fee?
+### Does ADP have hidden fees or a setup fee?
+
+Outside the plan price, ADP's own pages said this, each line as read: setup: No setup, implementation or migration fee is stated ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026); year-end forms: W-2 and 1099 forms carry an additional fee ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026); leaving: At least 30 days prior written notice ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026); contract: FAQ: no long-term contract and you can cancel at any time ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026). A fee that is not on ADP's public pages would be in a business's own quote or agreement with ADP, which this site has not read.
 
 What ADP's own pages said about who does the setup and what it costs:
 

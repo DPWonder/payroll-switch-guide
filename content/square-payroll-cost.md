@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:square-payroll,per}}
 
-### Does Square Payroll charge a setup fee?
+### Does Square Payroll have hidden fees or a setup fee?
+
+{{cost:square-payroll,extras}}
 
 What Square Payroll's own pages said about who does the setup and what it costs:
 

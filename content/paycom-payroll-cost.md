@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:paycom,per}}
 
-### Does Paycom charge a setup fee?
+### Does Paycom have hidden fees or a setup fee?
+
+{{cost:paycom,extras}}
 
 What Paycom's own pages said about who does the setup and what it costs:
 

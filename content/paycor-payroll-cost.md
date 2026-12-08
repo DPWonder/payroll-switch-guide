@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:paycor,per}}
 
-### Does Paycor charge a setup fee?
+### Does Paycor have hidden fees or a setup fee?
+
+{{cost:paycor,extras}}
 
 What Paycor's own pages said about who does the setup and what it costs:
 

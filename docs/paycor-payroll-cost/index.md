@@ -70,7 +70,9 @@ Cor: no price shown on the plan card; pricing is given through the request form.
 
 Complete +ASO: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 
-### Does Paycor charge a setup fee?
+### Does Paycor have hidden fees or a setup fee?
+
+Outside the plan price, Paycor's own pages said this, each line as read: setup: No setup fee amount is shown on the under-50 plan cards ([paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026); leaving: General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise ([paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026). A fee that is not on Paycor's public pages would be in a business's own quote or agreement with Paycor, which this site has not read.
 
 What Paycor's own pages said about who does the setup and what it costs:
 

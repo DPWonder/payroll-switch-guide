@@ -69,7 +69,9 @@ These are the lines on Paylocity's own pages that name a fee per employee, per p
 
 Small business payroll FAQ says Paylocity charges per employee per month, not per payroll run, and that cost depends on modules, services and employee count. It also claims no upgrade costs or tiered pricing thresholds as you grow. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 7, 2026.
 
-### Does Paylocity charge a setup fee?
+### Does Paylocity have hidden fees or a setup fee?
+
+Outside the plan price, Paylocity's own pages said this, each line as read: setup: The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover ([paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026); per-person charges: Small business payroll FAQ says Paylocity charges per employee per month, not per payroll run, and that cost depends on modules, services and employee count ([paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 7, 2026); leaving: Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available ([paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 4, 2026). A fee that is not on Paylocity's public pages would be in a business's own quote or agreement with Paylocity, which this site has not read.
 
 What Paylocity's own pages said about who does the setup and what it costs:
 

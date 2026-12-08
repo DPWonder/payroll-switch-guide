@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:patriot,per}}
 
-### Does Patriot Software charge a setup fee?
+### Does Patriot Software have hidden fees or a setup fee?
+
+{{cost:patriot,extras}}
 
 What Patriot Software's own pages said about who does the setup and what it costs:
 

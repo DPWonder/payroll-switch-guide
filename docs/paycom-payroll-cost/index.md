@@ -51,7 +51,9 @@ No line read from Paycom's pages on December 7, 2026 named a fee per employee, p
 
 No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
 
-### Does Paycom charge a setup fee?
+### Does Paycom have hidden fees or a setup fee?
+
+Outside the plan price, Paycom's own pages said this, each line as read: setup: Dedicated Paycom implementation team, training of whole company 'at no added cost' ([paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026). A fee that is not on Paycom's public pages would be in a business's own quote or agreement with Paycom, which this site has not read.
 
 What Paycom's own pages said about who does the setup and what it costs:
 

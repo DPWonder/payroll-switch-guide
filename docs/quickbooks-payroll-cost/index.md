@@ -80,7 +80,9 @@ At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee
 
 These lines add up QuickBooks Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-### Does QuickBooks Payroll charge a setup fee?
+### Does QuickBooks Payroll have hidden fees or a setup fee?
+
+Outside the plan price, QuickBooks Payroll's own pages said this, each line as read: setup: No separate setup fee shown ([quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026); add-ons: Other charges named: background checks from $29.99 per report (the first item of a longer list, shown in full above) ([quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026); year-end forms: Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026); leaving: No notice period and no other cancellation fee are stated in the article ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026); contract: No annual contract, cancel anytime ([quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026). A fee that is not on QuickBooks Payroll's public pages would be in a business's own quote or agreement with QuickBooks Payroll, which this site has not read.
 
 What QuickBooks Payroll's own pages said about who does the setup and what it costs:
 

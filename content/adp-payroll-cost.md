@@ -57,7 +57,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:adp,per}}
 
-### Does ADP charge a setup fee?
+### Does ADP have hidden fees or a setup fee?
+
+{{cost:adp,extras}}
 
 What ADP's own pages said about who does the setup and what it costs:
 

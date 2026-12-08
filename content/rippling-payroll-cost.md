@@ -53,7 +53,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:rippling,per}}
 
-### Does Rippling charge a setup fee?
+### Does Rippling have hidden fees or a setup fee?
+
+{{cost:rippling,extras}}
 
 What Rippling's own pages said about who does the setup and what it costs:
 

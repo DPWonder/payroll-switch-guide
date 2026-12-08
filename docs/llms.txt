@@ -8,6 +8,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 ## Read every day
 
+- [What would payroll cost each month for my number of employees?](https://payrollswitchguide.com/payroll-cost-calculator/index.md): Type how many people you pay and see each payroll provider's listed monthly price for that many: its base fee plus its per-person fee, from its own page.
 - [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md): Small business payroll software pricing per month on December 7, 2026: what Gusto, ADP, Paychex, QuickBooks Payroll, OnPay and others show on their own pages.
 - [Is there a free data file of payroll provider prices, offers and switch times?](https://payrollswitchguide.com/payroll-switching-data/index.md): Free CSV files of what US payroll providers' own pages state about switch time, setup cost, offers and prices, each row dated and linked.
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/index.md): Payroll switch promotions in December 2026: the free months, trials and discounts ADP, Gusto, OnPay, Patriot, Paylocity and others state on their own pages.
@@ -161,15 +162,15 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 ## Full text in parts
 
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 27 KB.
-- [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 3 pages, 62 KB.
+- [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 71 KB.
 - [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 11 pages, 184 KB.
 - [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 177 KB.
 - [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 185 KB.
 - [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 9 pages, 179 KB.
 - [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 3 pages, 96 KB.
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 178 KB.
-- [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 13 pages, 185 KB.
-- [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 6 pages, 73 KB.
+- [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 12 pages, 183 KB.
+- [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 7 pages, 95 KB.
 - [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 191 KB.
 - [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 189 KB.
 - [Switching to one provider (part 3 of 3)](https://payrollswitchguide.com/llms/providers-3.txt): the Markdown copy of 1 page, 23 KB.

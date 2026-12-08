@@ -69,7 +69,7 @@ Not on most pages read: most add a per-employee fee, and some list other fees se
 
 ### Why are some providers missing?
 
-Some providers publish no dollar price and give a quote instead. They are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Some providers publish no dollar price and give a quote instead. They are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) For a business paying more than one person, [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) adds each provider's listed base fee and per-person fee for the number of people you type, A to Z, dated and linked.
 
 ### When was each price read?
 

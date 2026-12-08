@@ -75,7 +75,9 @@ At the listed rate, Patriot Software's listed base fee plus its per-person fee c
 
 These lines add up Patriot Software's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-### Does Patriot Software charge a setup fee?
+### Does Patriot Software have hidden fees or a setup fee?
+
+Outside the plan price, Patriot Software's own pages said this, each line as read: setup: Free payroll setup on request: Patriot will enter employee data and year-to-date payroll information ([patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), read December 7, 2026); per-person charges: Flat monthly fee plus per-worker fee, unlimited payroll runs, billed in arrears each month ([patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026); add-ons: Add-ons: Time & Attendance $6/month + $2 per employee (the first item of a longer list, shown in full above) ([patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026); year-end forms: 1099 e-filing has nominal fees on Basic ([patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026); leaving: Month-to-month, no contract and no cancellation fee ([help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026). Patriot Software's own page ([patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026) says it has no hidden fees; that is Patriot Software's claim, and this site has not seen a bill from Patriot Software. A fee that is not on Patriot Software's public pages would be in a business's own quote or agreement with Patriot Software, which this site has not read.
 
 What Patriot Software's own pages said about who does the setup and what it costs:
 

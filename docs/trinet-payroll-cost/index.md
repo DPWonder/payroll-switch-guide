@@ -53,7 +53,9 @@ These are the lines on TriNet's own pages that name a fee per employee, per pers
 
 No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
 
-### Does TriNet charge a setup fee?
+### Does TriNet have hidden fees or a setup fee?
+
+Outside the plan price, TriNet's own pages said this, each line as read: per-person charges: Benefits premiums and payroll taxes are outside the PEPM fee ([trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026); leaving: Fees are not refundable, and all amounts owed fall due at once on termination ([trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026); contract: Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead ([trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026). A fee that is not on TriNet's public pages would be in a business's own quote or agreement with TriNet, which this site has not read.
 
 What TriNet's own pages said about who does the setup and what it costs:
 

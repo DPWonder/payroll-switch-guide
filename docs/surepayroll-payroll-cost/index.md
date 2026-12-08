@@ -94,7 +94,9 @@ At the listed rate, SurePayroll's listed base fee plus its per-person fee comes 
 
 These lines add up SurePayroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-### Does SurePayroll charge a setup fee?
+### Does SurePayroll have hidden fees or a setup fee?
+
+Outside the plan price, SurePayroll's own pages said this, each line as read: setup: Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge ([surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 7, 2026); add-ons: Add-ons: accounting software integration $4.99/month (the first item of a longer list, shown in full above) ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026); year-end forms: Year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fee plus $5 per form ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026); leaving: No notice period and no cancellation fee are named on the page ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026); contract: Billed monthly, cancel anytime ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026). A fee that is not on SurePayroll's public pages would be in a business's own quote or agreement with SurePayroll, which this site has not read.
 
 What SurePayroll's own pages said about who does the setup and what it costs:
 

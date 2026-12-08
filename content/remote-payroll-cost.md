@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:remote,per}}
 
-### Does Remote charge a setup fee?
+### Does Remote have hidden fees or a setup fee?
+
+{{cost:remote,extras}}
 
 What Remote's own pages said about who does the setup and what it costs:
 

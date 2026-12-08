@@ -56,7 +56,9 @@ These are the lines on Wave Payroll's own pages that name a fee per employee, pe
 
 US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 
-### Does Wave Payroll charge a setup fee?
+### Does Wave Payroll have hidden fees or a setup fee?
+
+Outside the plan price, Wave Payroll's own pages said this, each line as read: setup: The payroll page says there are no set-up fees ('No set-up fees') ([waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026); leaving: No notice period or cancellation fee is stated ([support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026). A fee that is not on Wave Payroll's public pages would be in a business's own quote or agreement with Wave Payroll, which this site has not read.
 
 What Wave Payroll's own pages said about who does the setup and what it costs:
 

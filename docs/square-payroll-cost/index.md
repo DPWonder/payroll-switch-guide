@@ -78,7 +78,9 @@ At the listed rate, Square Payroll's listed base fee plus its per-person fee com
 
 These lines add up Square Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-### Does Square Payroll charge a setup fee?
+### Does Square Payroll have hidden fees or a setup fee?
+
+Outside the plan price, Square Payroll's own pages said this, each line as read: setup: No setup, onboarding or migration fee is shown on the pricing page ([squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026); add-ons: Listed as add-ons, with no price shown: workers' compensation, paid amendment services, health insurance and 401(k) retirement benefits (the last two on full-service only) ([squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026); year-end forms: Mailing paper W-2s/1099s costs an annual fee of $3 per mailed form (per employee or contractor) ([squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026); leaving: No notice period or termination fee is named in the termination sections ([squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026); contract: Both plans: unlimited pay runs per month, no commitment or long-term contract ([squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026). A fee that is not on Square Payroll's public pages would be in a business's own quote or agreement with Square Payroll, which this site has not read.
 
 What Square Payroll's own pages said about who does the setup and what it costs:
 

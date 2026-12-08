@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:surepayroll,per}}
 
-### Does SurePayroll charge a setup fee?
+### Does SurePayroll have hidden fees or a setup fee?
+
+{{cost:surepayroll,extras}}
 
 What SurePayroll's own pages said about who does the setup and what it costs:
 

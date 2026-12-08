@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:quickbooks-payroll,per}}
 
-### Does QuickBooks Payroll charge a setup fee?
+### Does QuickBooks Payroll have hidden fees or a setup fee?
+
+{{cost:quickbooks-payroll,extras}}
 
 What QuickBooks Payroll's own pages said about who does the setup and what it costs:
 

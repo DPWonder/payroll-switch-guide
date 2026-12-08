@@ -88,7 +88,9 @@ At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-### Does Gusto charge a setup fee?
+### Does Gusto have hidden fees or a setup fee?
+
+Outside the plan price, Gusto's own pages said this, each line as read: setup: pricing page says 'Free account setup' and the switching page says no extra fees for setup ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026); add-ons: Priority Support add-on $30/mo + $3/mo per person ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026); year-end forms: If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099 ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026); leaving: No notice period or cancellation fee is stated ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026); contract: Month-to-month, no contract, cancel anytime ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026). A fee that is not on Gusto's public pages would be in a business's own quote or agreement with Gusto, which this site has not read.
 
 What Gusto's own pages said about who does the setup and what it costs:
 

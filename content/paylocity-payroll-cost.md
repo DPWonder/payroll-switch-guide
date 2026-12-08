@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:paylocity,per}}
 
-### Does Paylocity charge a setup fee?
+### Does Paylocity have hidden fees or a setup fee?
+
+{{cost:paylocity,extras}}
 
 What Paylocity's own pages said about who does the setup and what it costs:
 

@@ -31,6 +31,7 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 
 - [What do payroll providers charge per month today?](/payroll-prices-today/) Every published plan price, with each day's reading kept.
 - [Which payroll providers have an offer for new or switching customers?](/offers/) Only offers a provider states on its own page, with its terms and end date.
+- [What would payroll cost each month for my number of employees?](/payroll-cost-calculator/) Type how many people you pay; each plan's listed base fee plus per-person fee, A to Z.
 
 ## What one provider charges {#costs}
 

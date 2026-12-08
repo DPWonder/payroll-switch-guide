@@ -871,6 +871,60 @@ def cost_setup(p):
     return "\n\n".join(out)
 
 
+# The "hidden fees" quick answer (fees helper 2026-12-07, demand2 item 4: "adp hidden fees" 18, "gusto hidden fees" 7).
+# Its opening sentence lists, by kind, the first clause of the provider's own readings that speaks to a cost outside the
+# plan price, each clause copied as read with its page and day. The kinds are topics, not findings: a clause may say a
+# fee is charged or that none is. "Hidden fees" are the searcher's words; a provider is only quoted when its own page
+# says it has none (the "No hidden fees" heading in where_on_page counts only before any ";", which names the row's own page).
+EXTRA_KINDS = (     # (label, fields read, what a clause must mention), in the order the sentence lists them
+    ("setup", ("who_does_setup_and_cost", "pricing_note"),
+     r"(?:set-?up|implementation|onboarding)\b[^;]*\b(?:fees?|costs?|charged?|free)\b|\b(?:fees?|costs?|charged?|free)\b[^;]*\b(?:set-?up|implementation|onboarding)\b"),
+    ("per-person charges", ("pricing_note",),       # how the plan's own per-person fee is charged, not an add-on's
+     r"\bper-?(?:employee|worker|person)(?:-per-month)? (?:fee|rate)\b|\bper employee per month\b|\bPEPM\b|\bplus \$[\d.]+ per (?:employee|person|worker)\b"),
+    ("add-ons", ("pricing_note",), r"\badd-?ons?\b|\bother (?:fees|charges)\b|\bfee schedule\b|\bseparate(?:ly priced| charge)\b"),
+    ("year-end forms", ("pricing_note", "leaving_notice_or_fees"), r"\bW-?2s?\b|\b1099(?:s|-NEC)?\b(?! contractors?\b)|\byear-end forms\b"),
+    ("leaving", ("leaving_notice_or_fees",), r"\b(?:fees?|notice|charged?|refund(?:ed|s)?|prorated|final (?:bill|invoice|charge))\b"),
+    ("contract", ("pricing_note", "leaving_notice_or_fees"), r"\b(?:no|long-term|annual|minimum) contract\b|\bcommitment\b|\bmonth-to-month\b|\brenew|\bcancel any ?time\b"),
+)
+EXTRA_PICK = ("setup", "year-end forms", "leaving", "contract", "add-ons", "per-person charges")    # which kind claims a clause first
+EXTRA_SKIP = re.compile(r"^(?:inconsistency|it|they|this|that|these|those)\b|^not stated\b|:\s*not stated$|\d{4}-\d\d-\d\d", re.I)
+NO_HIDDEN = re.compile(r"\bno\b[^.;]*\bhidden fees\b", re.I)
+
+
+def cost_extras(p):
+    """{{cost:<slug>,extras}}: the opening of 'Does <Provider> have hidden fees or a setup fee?'."""
+    n, slug = p["name"], p["slug"]
+    kinds = {label: (fields, pat) for label, fields, pat in EXTRA_KINDS}
+    used, found = set(), {}
+    for label in EXTRA_PICK:
+        fields, pat = kinds[label]
+        clauses = [(c.strip().rstrip(".;").strip(), r) for f in fields for r in public_rows(slug, f)
+                   if not (label == "per-person charges" and re.search(r"different (?:figures|payroll prices)|wholesale", r["value"], re.I))
+                   for c in re.split(r"(?<=[.;])\s+", r["value"])]
+        ok = [(c, r) for c, r in clauses if len(c) > 12 and c not in used and not EXTRA_SKIP.search(c) and re.search(pat, c, re.I)
+              and not (label == "per-person charges" and re.search(r"\badd-?ons?\b", c, re.I))]
+        if label in ("year-end forms", "add-ons"):          # a clause with the provider's own figure comes first
+            ok = [x for x in ok if "$" in x[0]] + [x for x in ok if "$" not in x[0]]
+        if ok:
+            used.add(ok[0][0])
+            found[label] = ok[0]
+    def more(c, r):     # the head of a list cut at ";": say that the rest of the line is in the section above
+        return " (the first item of a longer list, shown in full above)" if ":" in c and "$" in c and (c + ";") in r["value"] else ""
+    bits = [f"{label}: {c}{more(c, r)} ({src(r)}, read {long(r['date_read'])})"
+            for label, _, _ in EXTRA_KINDS if label in found for c, r in [found[label]]]
+    if bits:
+        out = f"Outside the plan price, {n}'s own pages said this, each line as read: " + "; ".join(bits) + "."
+    else:
+        out = f"No line read from {n}'s pages on {long(read_day(slug))} named a cost outside the plan price."
+    claim = next((r for f in ("pricing_note", "who_does_setup_and_cost", "leaving_notice_or_fees") for r in public_rows(slug, f)
+                  if NO_HIDDEN.search(r["value"]) or '"no hidden fees"' in r.get("where_on_page", "").split(";")[0].lower()), None)
+    if claim:
+        out += (f" {n}'s own page ({src(claim)}, read {long(claim['date_read'])}) says it has no hidden fees; that is "
+                f"{n}'s claim, and this site has not seen a bill from {n}.")
+    return out + (f" A fee that is not on {n}'s public pages would be in a business's own quote or agreement with {n}, "
+                  f"which this site has not read.")
+
+
 # "At the listed rate" (agreed with the outside reviewer 2026-12-06, plan item 5): only a plan line that reads exactly
 # "<Plan>: $B/month base + $P per person/employee/worker" gets three totals, B + P x 5, 10 and 25 people. A quote-only,
 # "starting at", sale, solo or contractor-only line gets none. check.py recomputes every figure from the readings.
@@ -941,6 +995,70 @@ def listed_range():
             f"{money(es[-1])} per person")
 
 
+# /payroll-cost-calculator/ (calculator helper 2026-12-07). The same plan lines as {{table:listed}} (listed_rates), no
+# others: the visitor types a number of people and the page's script works out base + per-person fee x people for each
+# plan, A to Z, as listed_table() does for 5, 10 and 25. With JavaScript off, the static {{table:listed}} is what shows.
+def and_list(names):
+    names = list(names)
+    return ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
+
+
+def calc_md():
+    """{{calc}}: listed_table() between two markers that calc_html() turns into the tool."""
+    return "<!--calc-->\n\n" + listed_table() + "\n\n<!--/calc-->"
+
+
+def calc_missing():
+    """{{calc:missing}}: the providers this calculator leaves out, named from the readings, A to Z."""
+    az = sorted(PROVIDERS, key=lambda x: x["name"].lower())
+    none = [p["name"] for p in az if not any("$" in r["value"] for r in rows(p["slug"], "plan", True))]
+    other = [p["name"] for p in az if p["name"] not in none and not listed_rates(p["slug"])]
+    out = []
+    if none:
+        out.append(f"- **No dollar price on the pages this site reads:** {and_list(none)}. This site does not estimate one.")
+    if other:
+        out.append(f"- **A dollar price, but not as a monthly base fee plus a fee per person:** {and_list(other)}. Their "
+                   "plan lines (a \"starting at\" price, a price for one person, a plan for contractors only, or a "
+                   "different form) are on [What do payroll providers charge per month today?](/payroll-prices-today/)")
+    return "\n".join(out)
+
+
+def calc_html(body):
+    """After markdown: the static table goes inside <div id="calc">, after the input; the plan lines go in as data and a
+    few lines of script multiply them. Rows A to Z; no button and no referral link inside the tool."""
+    if "<!--calc-->" not in body:
+        return body
+    data = [{"p": p["name"], "l": plan, "b": b, "e": e, "d": long(r["date_read"]), "u": r["url"]}
+            for p in sorted(PROVIDERS, key=lambda x: x["name"].lower()) for r, plan, b, e, _ in listed_rates(p["slug"])]
+    label = ("These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and "
+             "offers are not included, and the price a business pays is the one in its own quote or agreement.")
+    tool = ('<div id="calc" class="pl"><p class="pl-note" id="calc-off">Turn on JavaScript to work out any number of '
+            'people; the table below adds each listed rate for 5, 10 and 25.</p>'
+            '<div class="pl-pick" id="calc-form" hidden><label for="calc-n">How many people do you pay in a month?</label>'
+            '<input id="calc-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="5">'
+            '<p class="pl-days" id="calc-say" aria-live="polite"></p></div><div id="calc-out"></div>'
+            '<p class="eyebrow">At the listed rate for 5, 10 and 25 people</p>')
+    js = (
+        '(function(){var R=window.CALC||[],d=document,n=d.getElementById("calc-n"),o=d.getElementById("calc-out"),'
+        's=d.getElementById("calc-say");d.getElementById("calc-form").hidden=false;d.getElementById("calc-off").hidden=true;'
+        'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,'
+        'maximumFractionDigits:2}).replace(".00","")}'
+        'function el(t,x){var e=d.createElement(t);if(x!=null)e.textContent=x;return e}'
+        'function draw(){var v=n.value.trim(),k=+v;o.textContent="";'
+        'if(!/^\\d+$/.test(v)||k<1||k>1000){s.textContent="Type a whole number of people from 1 to 1,000.";return}'
+        'var who=k+(k==1?" person":" people");s.textContent="Each plan\'s listed monthly price for "+who+", A to Z by provider (not a ranking).";'
+        'var w=el("div"),t=el("table"),h=el("thead"),r=el("tr"),b=el("tbody");w.className="tw";'
+        '["Provider: plan","Listed rate",who,"Read on the provider\'s page"].forEach(function(x){var c=el("th",x);c.scope="col";r.appendChild(c)});'
+        'h.appendChild(r);t.appendChild(h);R.forEach(function(x){var tr=el("tr"),c=el("th",x.p+": "+x.l),td=el("td"),a=el("a",x.d);'
+        'c.scope="row";tr.appendChild(c);tr.appendChild(el("td",m(x.b)+" base + "+m(x.e)+" per person"));'
+        'tr.appendChild(el("td",m(x.b+x.e*k)));a.href=x.u;a.rel="noopener";td.appendChild(a);tr.appendChild(td);b.appendChild(tr)});'
+        't.appendChild(b);w.appendChild(t);o.appendChild(w);o.appendChild(el("p",' + json.dumps(label) + '))}'
+        'n.addEventListener("input",draw);draw()})();')
+    data_js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return (body.replace("<!--calc-->", tool, 1)
+                .replace("<!--/calc-->", f"</div>\n<script>window.CALC={data_js};</script>\n<script>{js}</script>", 1))
+
+
 def cost_per(p):
     """The provider's own lines that name a fee per employee, per person or per worker (its formula, never a total);
     where none does, that is said and its plan lines are shown as they are."""
@@ -986,7 +1104,7 @@ def starts_list():
 
 
 COST_PARTS = {"lead": cost_lead, "changes": cost_changes, "links": cost_links, "plans": cost_plans, "planheading": cost_planheading, "offers": cost_offers, "notes": cost_notes,
-              "setup": cost_setup, "per": cost_per, "sources": cost_sources}
+              "setup": cost_setup, "per": cost_per, "sources": cost_sources, "extras": cost_extras}
 
 
 def cost_cta(p):
@@ -1148,6 +1266,8 @@ def counts():
     return {"n": len(PROVIDERS), "priced": len(priced), "unpriced": len(PROVIDERS) - len(priced), "cutoff": len(cut),
             "timed": len(timed), "offers": len(offers), "mid": len(mid), "w2": len(w2),
             "names": ", ".join(p["name"] for p in PROVIDERS),
+            # calculator helper 12-07: {{n:unpriced_names}}, the providers behind {{n:unpriced}}, A to Z
+            "unpriced_names": and_list(sorted((p["name"] for p in PROVIDERS if p not in priced), key=str.lower)),
             "day": long(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else "",
             "year": max(read_day(p["slug"]) for p in PROVIDERS)[:4] if PROVIDERS else "",
             # "December 2026": the month and year of the newest reading, for search titles and descriptions of dated pages
@@ -1228,6 +1348,8 @@ def expand(body, pages_by_type):
             return long(first.get("date_read") or read_day(slug))
         if kind == "planner":
             return planner_md()
+        if kind == "calc":                                        # /payroll-cost-calculator/: {{calc}} and {{calc:missing}}
+            return calc_missing() if arg == "missing" else calc_md()
         raise SystemExit(f"unknown token {m.group(0)}")
     return re.sub(r"\{\{([^}]+)\}\}", tok, body)
 
@@ -1966,7 +2088,7 @@ AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* sid
 
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = planner_html(to_html(pg["body"]))
+    body = calc_html(planner_html(to_html(pg["body"])))
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
@@ -2081,7 +2203,7 @@ def page_html(pg, published, modified=None):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?planner-->\n*", "", pg["body"])         # the planner's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
         if c:

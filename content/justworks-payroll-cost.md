@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:justworks,per}}
 
-### Does Justworks charge a setup fee?
+### Does Justworks have hidden fees or a setup fee?
+
+{{cost:justworks,extras}}
 
 What Justworks's own pages said about who does the setup and what it costs:
 

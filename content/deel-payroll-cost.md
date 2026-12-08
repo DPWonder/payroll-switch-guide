@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:deel,per}}
 
-### Does Deel charge a setup fee?
+### Does Deel have hidden fees or a setup fee?
+
+{{cost:deel,extras}}
 
 What Deel's own pages said about who does the setup and what it costs:
 

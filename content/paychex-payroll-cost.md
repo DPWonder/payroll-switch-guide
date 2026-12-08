@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:paychex,per}}
 
-### Does Paychex charge a setup fee?
+### Does Paychex have hidden fees or a setup fee?
+
+{{cost:paychex,extras}}
 
 What Paychex's own pages said about who does the setup and what it costs:
 

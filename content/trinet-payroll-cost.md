@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:trinet,per}}
 
-### Does TriNet charge a setup fee?
+### Does TriNet have hidden fees or a setup fee?
+
+{{cost:trinet,extras}}
 
 What TriNet's own pages said about who does the setup and what it costs:
 

@@ -82,7 +82,9 @@ Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee
 
 Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
 
-### Does Deel charge a setup fee?
+### Does Deel have hidden fees or a setup fee?
+
+Outside the plan price, Deel's own pages said this, each line as read: contract: Pricing FAQ: month-to-month, no long-term contract required, cancel any time, and it says there are no hidden fees ([deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026). Deel's own page ([deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026) says it has no hidden fees; that is Deel's claim, and this site has not seen a bill from Deel. A fee that is not on Deel's public pages would be in a business's own quote or agreement with Deel, which this site has not read.
 
 What Deel's own pages said about who does the setup and what it costs:
 

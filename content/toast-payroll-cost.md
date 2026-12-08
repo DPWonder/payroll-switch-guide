@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:toast-payroll,per}}
 
-### Does Toast Payroll charge a setup fee?
+### Does Toast Payroll have hidden fees or a setup fee?
+
+{{cost:toast-payroll,extras}}
 
 What Toast Payroll's own pages said about who does the setup and what it costs:
 

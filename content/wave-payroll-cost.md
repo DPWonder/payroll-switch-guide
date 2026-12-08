@@ -39,7 +39,9 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:wave-payroll,per}}
 
-### Does Wave Payroll charge a setup fee?
+### Does Wave Payroll have hidden fees or a setup fee?
+
+{{cost:wave-payroll,extras}}
 
 What Wave Payroll's own pages said about who does the setup and what it costs:
 

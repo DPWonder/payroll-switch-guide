@@ -134,10 +134,18 @@ def ended(r):
     return e is not None and e < TODAY
 
 
+OFFER_URLS = {s: ({r["url"] for f in OFFER_FIELDS for r in d.get(f, [])},
+                  {offer_end(r["value"], r.get("date_read")) for f in OFFER_FIELDS for r in d.get(f, [])} - {None})
+              for s, d in FACTS.items()}
+
+
 def rows(slug, field, stated_only=False):
     out = FACTS.get(slug, {}).get(field, [])
     if field in OFFER_FIELDS:   # an offer past the end date its own row states is no longer shown as current
         out = [r for r in out if not ended(r)]
+    else:   # a row read from an offer's own page that repeats that offer's end date ends with the offer
+        urls, ends = OFFER_URLS.get(slug, (set(), set()))
+        out = [r for r in out if not (r["url"] in urls and ended(r) and offer_end(r["value"], r.get("date_read")) in ends)]
     return [r for r in out if not silent(r["value"])] if stated_only else out
 
 
@@ -312,6 +320,7 @@ COSTS = {}       # slug of a <provider>-payroll-cost page -> that provider's slu
 COST_HEAD = "What one provider charges"
 BASICS = set()   # slugs of the payroll-basics pages (frontmatter `group: basics`): their own group on the home page, under every page and in llms.txt
 BASICS_HEAD = "Payroll basics"
+PART_MAX = 200_000  # M: each llms/*.txt part stays under this many bytes, so an AI fetcher reads it whole
 
 
 def see_also(field):
@@ -563,6 +572,8 @@ TITLE_KEEP = ("jan1_cutoff", "data_needed", "time_stated", "steps")     # which 
 def provider_seo_title(p):
     """'How do I switch to Gusto? Records, timing, Jan. 1 start': the question, then only the topics this provider's own
     pages state, so two providers' titles differ by more than the name wherever their readings differ."""
+    if p.get("seo_title"):      # titles helper 12-07: the owner's own, in providers.json, in the searcher's words;
+        return p["seo_title"]   # check.py holds its figures to the readings, as it does the lead and description
     head = f"How do I switch to {p['name']}?"
 
     def tail(fields):
@@ -860,6 +871,60 @@ def cost_setup(p):
     return "\n\n".join(out)
 
 
+# The "hidden fees" quick answer (fees helper 2026-12-07, demand2 item 4: "adp hidden fees" 18, "gusto hidden fees" 7).
+# Its opening sentence lists, by kind, the first clause of the provider's own readings that speaks to a cost outside the
+# plan price, each clause copied as read with its page and day. The kinds are topics, not findings: a clause may say a
+# fee is charged or that none is. "Hidden fees" are the searcher's words; a provider is only quoted when its own page
+# says it has none (the "No hidden fees" heading in where_on_page counts only before any ";", which names the row's own page).
+EXTRA_KINDS = (     # (label, fields read, what a clause must mention), in the order the sentence lists them
+    ("setup", ("who_does_setup_and_cost", "pricing_note"),
+     r"(?:set-?up|implementation|onboarding)\b[^;]*\b(?:fees?|costs?|charged?|free)\b|\b(?:fees?|costs?|charged?|free)\b[^;]*\b(?:set-?up|implementation|onboarding)\b"),
+    ("per-person charges", ("pricing_note",),       # how the plan's own per-person fee is charged, not an add-on's
+     r"\bper-?(?:employee|worker|person)(?:-per-month)? (?:fee|rate)\b|\bper employee per month\b|\bPEPM\b|\bplus \$[\d.]+ per (?:employee|person|worker)\b"),
+    ("add-ons", ("pricing_note",), r"\badd-?ons?\b|\bother (?:fees|charges)\b|\bfee schedule\b|\bseparate(?:ly priced| charge)\b"),
+    ("year-end forms", ("pricing_note", "leaving_notice_or_fees"), r"\bW-?2s?\b|\b1099(?:s|-NEC)?\b(?! contractors?\b)|\byear-end forms\b"),
+    ("leaving", ("leaving_notice_or_fees",), r"\b(?:fees?|notice|charged?|refund(?:ed|s)?|prorated|final (?:bill|invoice|charge))\b"),
+    ("contract", ("pricing_note", "leaving_notice_or_fees"), r"\b(?:no|long-term|annual|minimum) contract\b|\bcommitment\b|\bmonth-to-month\b|\brenew|\bcancel any ?time\b"),
+)
+EXTRA_PICK = ("setup", "year-end forms", "leaving", "contract", "add-ons", "per-person charges")    # which kind claims a clause first
+EXTRA_SKIP = re.compile(r"^(?:inconsistency|it|they|this|that|these|those)\b|^not stated\b|:\s*not stated$|\d{4}-\d\d-\d\d", re.I)
+NO_HIDDEN = re.compile(r"\bno\b[^.;]*\bhidden fees\b", re.I)
+
+
+def cost_extras(p):
+    """{{cost:<slug>,extras}}: the opening of 'Does <Provider> have hidden fees or a setup fee?'."""
+    n, slug = p["name"], p["slug"]
+    kinds = {label: (fields, pat) for label, fields, pat in EXTRA_KINDS}
+    used, found = set(), {}
+    for label in EXTRA_PICK:
+        fields, pat = kinds[label]
+        clauses = [(c.strip().rstrip(".;").strip(), r) for f in fields for r in public_rows(slug, f)
+                   if not (label == "per-person charges" and re.search(r"different (?:figures|payroll prices)|wholesale", r["value"], re.I))
+                   for c in re.split(r"(?<=[.;])\s+", r["value"])]
+        ok = [(c, r) for c, r in clauses if len(c) > 12 and c not in used and not EXTRA_SKIP.search(c) and re.search(pat, c, re.I)
+              and not (label == "per-person charges" and re.search(r"\badd-?ons?\b", c, re.I))]
+        if label in ("year-end forms", "add-ons"):          # a clause with the provider's own figure comes first
+            ok = [x for x in ok if "$" in x[0]] + [x for x in ok if "$" not in x[0]]
+        if ok:
+            used.add(ok[0][0])
+            found[label] = ok[0]
+    def more(c, r):     # the head of a list cut at ";": say that the rest of the line is in the section above
+        return " (the first item of a longer list, shown in full above)" if ":" in c and "$" in c and (c + ";") in r["value"] else ""
+    bits = [f"{label}: {c}{more(c, r)} ({src(r)}, read {long(r['date_read'])})"
+            for label, _, _ in EXTRA_KINDS if label in found for c, r in [found[label]]]
+    if bits:
+        out = f"Outside the plan price, {n}'s own pages said this, each line as read: " + "; ".join(bits) + "."
+    else:
+        out = f"No line read from {n}'s pages on {long(read_day(slug))} named a cost outside the plan price."
+    claim = next((r for f in ("pricing_note", "who_does_setup_and_cost", "leaving_notice_or_fees") for r in public_rows(slug, f)
+                  if NO_HIDDEN.search(r["value"]) or '"no hidden fees"' in r.get("where_on_page", "").split(";")[0].lower()), None)
+    if claim:
+        out += (f" {n}'s own page ({src(claim)}, read {long(claim['date_read'])}) says it has no hidden fees; that is "
+                f"{n}'s claim, and this site has not seen a bill from {n}.")
+    return out + (f" A fee that is not on {n}'s public pages would be in a business's own quote or agreement with {n}, "
+                  f"which this site has not read.")
+
+
 # "At the listed rate" (agreed with the outside reviewer 2026-12-06, plan item 5): only a plan line that reads exactly
 # "<Plan>: $B/month base + $P per person/employee/worker" gets three totals, B + P x 5, 10 and 25 people. A quote-only,
 # "starting at", sale, solo or contractor-only line gets none. check.py recomputes every figure from the readings.
@@ -975,7 +1040,7 @@ def starts_list():
 
 
 COST_PARTS = {"lead": cost_lead, "changes": cost_changes, "links": cost_links, "plans": cost_plans, "planheading": cost_planheading, "offers": cost_offers, "notes": cost_notes,
-              "setup": cost_setup, "per": cost_per, "sources": cost_sources}
+              "setup": cost_setup, "per": cost_per, "sources": cost_sources, "extras": cost_extras}
 
 
 def cost_cta(p):
@@ -1000,8 +1065,12 @@ def ref_link(p, pos):
     link = LINKS.get(p["slug"])
     if not (link and link.get("approved")):
         return ""
+    # press2 helper 2026-12-07: the words were "<X>'s own page (referral link)", right under a fact whose own source
+    # link is also <X>'s page, so a reader could not tell which link is the source. It now says what the button on
+    # <X>'s pages says (links.json "label"), so the inline link and the button read the same.
+    words = link.get("label") or f"{p['name']}'s own page (referral link)"
     return (f'<br><a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" data-out="{p["slug"]}" '
-            f'data-pos="{pos}">{html.escape(p["name"])}\'s own page (referral link)</a>')
+            f'data-pos="{pos}">{html.escape(words)}</a>')
 
 
 def ref_notes(slugs):
@@ -1353,14 +1422,24 @@ def all_pages():
         if px and not pg.get("cta"):
             for ap in (p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")):
                 other = f"switch-from-{px['slug']}-to-{ap['slug']}"
-                if ap["slug"] != px["slug"] and other in {h["slug"] for h in hand}:
+                if ap["slug"] != px["slug"] and any(h["slug"] == other and not is_noindex(h) for h in hand):
                     pg["cta"] = {"url": f"{SITE}{other}/", "label": f"Leaving {px['name']}? {px['name']} to {ap['name']}, in order, from their own pages",
                                  "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
                                  "sponsored": False, "key": f"{ap['slug']}-pair"}
                     break
+            # press2 helper 2026-12-07: 11 cancel pages (Justworks, OnPay, Patriot, Square, Deel, Paylocity: 27 impressions
+            # in Search Console 11-09 to 12-07, position 5-16) had no button because their <x>-to-<approved> page is noindex or missing. They now
+            # open the approved provider's own switch-to page here, as the switch-to-<x> pages do (block T). Never on the
+            # approved provider's own cancel page. Counted as "<approved>-to".
+            ap = next((p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")), None)
+            if not pg.get("cta") and ap and ap["slug"] != px["slug"] and ap.get("page"):
+                pg["cta"] = {"url": f"{SITE}{ap['page']}/", "label": f"Leaving {px['name']}? How a switch to {ap['name']} works, from its own pages",
+                             "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
+                             "sponsored": False, "key": f"{ap['slug']}-to"}
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
-        pg["description"] = own_description(pg) or pg["description"]
+        if not pg.get("keep_description"):    # titles helper 12-07: a page may keep its hand-written description
+            pg["description"] = own_description(pg) or pg["description"]
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
             pg["seo_title"] = expand(pg["seo_title"], by_type)
     # T, press helper 2026-12-07: a switch-to-<x> page whose provider has no approved link had one button, to <x>'s own
@@ -1386,10 +1465,10 @@ def all_pages():
     for pg in hand:                 # S: the line above a button that leads to an approved provider
         keys = [c["key"] for c in (pg.get("cta"), pg.get("cta2")) if c]
         ap = next((p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")
-                   and (p["slug"] in keys or f"{p['slug']}-pair" in keys)), None)
+                   and (p["slug"] in keys or f"{p['slug']}-pair" in keys or f"{p['slug']}-to" in keys)), None)
         if ap and not pg.get("vs") and not pg.get("cost") and (pg.get("pair") or pg["slug"].startswith("cancel-")):
             pg["lead"] = cta_lead(ap)
-            pg["lead_on"] = "cta" if pg.get("cta") and pg["cta"]["key"] in (ap["slug"], f"{ap['slug']}-pair") else "cta2"
+            pg["lead_on"] = "cta" if pg.get("cta") and pg["cta"]["key"] in (ap["slug"], f"{ap['slug']}-pair", f"{ap['slug']}-to") else "cta2"
     # Outside audit round 4 (2026-12-06): an indexable page sends no link to a noindex page, so crawlers spend their
     # visits on the pages in search. Hand-written sentences and generated lists are both cleaned here, after every
     # page's noindex is known; check.py --built fails a page that still does it.
@@ -1430,6 +1509,11 @@ def to_html(md):
     h = markdown.markdown(md, extensions=["tables", "sane_lists", "attr_list", "toc"])
     h = h.replace('href="/', f'href="{BASE}')
     h = h.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
+    # T, tech helper 2026-12-07: header cells say what they head, so a reader or an answer engine can pair each cell with
+    # its column and its row (WCAG H63). The first cell of every body row (the provider, the step, the form) is its row header.
+    h = re.sub(r"<thead>.*?</thead>", lambda m: re.sub(r"<th(?=[ >])", '<th scope="col"', m.group(0)), h, flags=re.S)
+    h = re.sub(r"(<tbody>.*?</tbody>)", lambda m: re.sub(r"<tr>\s*<td([^>]*)>(.*?)</td>", r'<tr>\n<th scope="row"\1>\2</th>',
+                                                       m.group(1), flags=re.S), h, flags=re.S)
     h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', h)
     return h
 
@@ -1503,6 +1587,15 @@ def crumb_trail(pg):
             (pg["title"], url)]
 
 
+def page_provider_names(pg):
+    """The providers a page is about: its provider, pair, vs or cost provider, or the one a cancel-<x> page leaves."""
+    slugs = [pg.get("provider"), pg.get("cost"), *(pg.get("pair") or ()), *(pg.get("vs") or ())]
+    if pg["slug"].startswith("cancel-"):
+        slugs.append(next((p["slug"] for p in PROVIDERS if pg["slug"] in (f"cancel-{p['slug']}-payroll", f"cancel-{p['slug']}")), None))
+    by = {p["slug"]: p["name"] for p in PROVIDERS}
+    return list(dict.fromkeys(by[x] for x in slugs if x in by))
+
+
 def json_ld(pg, url, published, modified):
     """C. Structured data (audit item 6). One block per Google documentation page, each a plain object:
     - home page, WebSite: https://developers.google.com/search/docs/appearance/site-names
@@ -1521,7 +1614,8 @@ def json_ld(pg, url, published, modified):
         ld = [{"@context": ctx, "@type": "WebSite", "@id": f"{SITE}#website", "name": NAME, "url": SITE,
                "description": TAGLINE, "inLanguage": "en", "publisher": {"@id": f"{SITE}#organization"}},
               {"@context": ctx, "@type": "Organization", "@id": f"{SITE}#organization", "name": NAME, "url": SITE,
-               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}"]}]
+               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}",
+                                                     "https://www.linkedin.com/company/payroll-switch-guide"]}]  # company page, Dom 12-07
     else:
         who = {"@type": "Organization", "name": NAME, "url": f"{SITE}about/"}
         trail = [(n, u) for n, u in crumb_trail(pg) if u]
@@ -1542,9 +1636,23 @@ def json_ld(pg, url, published, modified):
                               "https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices",
                               "https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts"],
                    "keywords": ["payroll", "payroll providers", "switching payroll", "payroll prices", "small business"],
-                   "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}data/{n}"}
-                                    for n in ("switch-times-offers-prices.csv", "provider-facts.csv", "pricing-history.csv",
-                                              "price-changes.csv", "official.csv")]})
+                   "datePublished": stamp(published),
+                   "distribution": [{"@type": "DataDownload", "name": n, "encodingFormat": t, "contentUrl": f"{SITE}data/{n}"}
+                                    for n, t in (("switch-times-offers-prices.csv", "text/csv"), ("provider-facts.csv", "text/csv"),
+                                                 ("pricing-history.csv", "text/csv"), ("price-changes.csv", "text/csv"),
+                                                 ("official.csv", "text/csv"), ("prices-by-provider.json", "application/json"),
+                                                 ("offers-today.json", "application/json"))]})
+    if pg["slug"] != "index":
+        # T, tech helper 2026-12-07: the page itself. dateModified moves only when the words change (G); lastReviewed is
+        # the visible "Checked" date, so the machine dates and the date a reader sees say the same thing.
+        ld.append({"@context": ctx, "@type": "WebPage", "@id": url, "url": url, "name": pg["title"],
+                   "description": pg["description"], "inLanguage": "en",
+                   "isPartOf": {"@type": "WebSite", "@id": f"{SITE}#website", "name": NAME, "url": SITE},
+                   "datePublished": stamp(published), "dateModified": stamp(modified),
+                   "lastReviewed": pg["checked"], "reviewedBy": who})
+        names = page_provider_names(pg)
+        if names:       # the providers the page is about, by the name their own pages use; nothing else is claimed
+            ld[0]["about"] = [{"@type": "Organization", "name": n} for n in names]
     pairs = faq_pairs(pg["body"])
     if pairs:
         ld.append({"@context": ctx, "@type": "FAQPage", "mainEntity": [
@@ -1906,6 +2014,10 @@ def yes_no_html(url):
             f'it missed something</a> (a Google form with your answer filled in; press Send. No name or email asked.)</p>')
 
 
+AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* side by side|How much does [^<]* cost per month"
+                          r"|[^<]*plans and prices, in its own terms|What [^<]* charges, as its pricing page)")
+
+
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = planner_html(to_html(pg["body"]))
@@ -1913,6 +2025,18 @@ def page_html(pg, published, modified=None):
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
         body = body.replace("</p>", "</p>\n" + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + yes_no_html(url), 1)
+    # press2 helper 2026-12-07: on a page with a referral button, the next button after the top one sat below the
+    # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
+    # The same buttons now also sit where the answer a searcher came for ends (the in-order switch, the side-by-side
+    # table, the price), counted as data-pos "after-answer"; and the end buttons sit above Sources, not under it.
+    if any(c and c["sponsored"] for c in (pg.get("cta"), pg.get("cta2"))):
+        m = AFTER_ANSWER.search(body)
+        n = body.find("<h2", m.end()) if m else -1
+        if n > 0:
+            body = body[:n] + cta_html(pg.get("cta"), "after-answer") + cta_html(pg.get("cta2"), "after-answer") + "\n" + body[n:]
+    end = cta_html(pg.get("cta"), "bottom") + cta_html(pg.get("cta2"), "bottom")
+    if end and '<h2 id="sources">' in body:
+        body, end = body.replace('<h2 id="sources">', end + '\n<h2 id="sources">', 1), ""
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
@@ -1939,6 +2063,8 @@ def page_html(pg, published, modified=None):
     og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
     md_link = "" if nf else f'<li><a href="{md_url}">This page as Markdown</a></li>'
     og_alt = f"{NAME}. {STRAP}"
+    art_dates = "" if (home or nf) else (f'<meta property="article:published_time" content="{stamp(published)}">\n'
+                                         f'<meta property="article:modified_time" content="{stamp(modified or published)}">\n')
     layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
     newest = counts()["day"]
     return f"""<!doctype html>
@@ -1951,7 +2077,7 @@ def page_html(pg, published, modified=None):
 {robots}{self_links}<meta property="og:type" content="{'website' if home else 'article'}">
 <meta property="og:title" content="{e(pg['title'])}">
 <meta property="og:description" content="{e(pg['description'])}">
-{og_url}<meta property="og:site_name" content="{e(NAME)}">
+{og_url}{art_dates}<meta property="og:site_name" content="{e(NAME)}">
 <meta property="og:image" content="{SITE}{OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -1988,7 +2114,7 @@ def page_html(pg, published, modified=None):
 <div class="{layout}">
 <article class="prose">
 {body}
-{cta_html(pg.get('cta'), 'bottom')}{cta_html(pg.get('cta2'), 'bottom')}
+{end}
 <p class="fine">{ADVICE} It reports what each provider's own pages and official government pages said on the date shown. Pages change; open the source before you act, and ask your accountant about your own case.</p>
 </article>
 {rail}
@@ -2262,11 +2388,45 @@ def main():
         L += [item(p) for p in twos]
     L += ["", "## About this site", ""]
     L += [item(p) for p in by.get("site", [])]
-    L += ["", "## Optional", "", f"- [Every page above in one file]({SITE}llms-full.txt): the Markdown copy of each page, one after another."]
-    (OUT / "llms.txt").write_text("\n".join(L) + "\n")
     full += [p for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost"))] + costs + by.get("provider", []) + twos + by.get("site", [])
     home = [p for p in pages if p["slug"] == "index"]
-    (OUT / "llms-full.txt").write_text(L[0] + "\n\n" + L[2] + "\n\n" + "\n---\n\n".join(md_copy(p) for p in home + by.get("site", []) + [p for p in full if p not in by.get("site", [])]))
+    # M: llms-full.txt passed 2 MB (12-07) and AI fetchers cut long files, so the same pages are also written in parts
+    # under llms/, one per group of llms.txt, each kept under PART_MAX bytes (a group too big for one file goes on in
+    # <group>-2.txt, -3 ...). Every listed page is in exactly one part, in llms-full.txt's order; llms.txt and the top
+    # of llms-full.txt list the parts. The parts are copies of the index.md pages, so they stay out of the sitemap.
+    md = {p["slug"]: md_copy(p) for p in pages if not is_noindex(p)}
+    plain = [p for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost") or p["slug"] in BASICS)]
+    groups = [("start", "The home page and about this site", home + by.get("site", [])),
+              ("daily", "Read every day", by.get("tracker", []) + by.get("offers", [])),
+              ("questions", "Questions about switching payroll", plain), ("basics", BASICS_HEAD, basics),
+              ("costs", COST_HEAD, costs), ("providers", "Switching to one provider", by.get("provider", [])), ("pairs", PAIR_HEAD, twos)]
+    (OUT / "llms").mkdir(exist_ok=True)
+    parts = []                                          # (address, head, pages, bytes)
+    for key, head, gp in groups:
+        chunks = [[]]
+        for p in gp:
+            if chunks[-1] and len("\n---\n\n".join(md[q["slug"]] for q in chunks[-1] + [p]).encode()) > PART_MAX - 2000:
+                chunks.append([])
+            chunks[-1].append(p)
+        chunks = [c for c in chunks if c]
+        for i, c in enumerate(chunks, 1):
+            name = f"llms/{key}.txt" if i == 1 else f"llms/{key}-{i}.txt"
+            of = f" (part {i} of {len(chunks)})" if len(chunks) > 1 else ""
+            text = (f"# {NAME}: {head}{of}\n\n{L[2]}\n\nThe full text of {len(c)} pages, one after another. "
+                    f"Every page: {SITE}llms.txt\n\n" + "\n---\n\n".join(md[p["slug"]] for p in c))
+            (OUT / name).write_text(text)
+            parts.append((f"{SITE}{name}", head + of, c, len(text.encode())))
+    top = "\n".join([f"This file is long. The same pages in parts of under {PART_MAX // 1000} KB each:", ""]
+                    + [f"- {head}: {u}" for u, head, c, n in parts])
+    whole = (L[0] + "\n\n" + L[2] + "\n\n" + top + "\n\n---\n\n"
+             + "\n---\n\n".join(md[p["slug"]] for p in home + by.get("site", []) + [p for p in full if p not in by.get("site", [])]))
+    (OUT / "llms-full.txt").write_text(whole)
+    L[6:6] = [f"The full text of every page is also in {len(parts)} files of under {PART_MAX // 1000} KB each, listed under \"Full text in parts\" below."]
+    L += ["", "## Full text in parts", ""]
+    L += [f"- [{head}]({u}): the Markdown copy of {len(c)} page{'s' * (len(c) > 1)}, {n // 1000} KB." for u, head, c, n in parts]
+    L += ["", "## Optional", "", f"- [Every page above in one file]({SITE}llms-full.txt): the Markdown copy of each page, one after another "
+          f"({len(whole.encode()) / 1e6:.1f} MB; the parts above hold the same pages)."]
+    (OUT / "llms.txt").write_text("\n".join(L) + "\n")
     (OUT / "404.html").write_text(page_html({"slug": "404", "title": "That page is not here", "description": "Page not found.",
                                              "checked": today, "body": f"The address may have changed. [Go to the home page](/) for every provider and question page.",
                                              "cta": None, "crumb": "Not found", "type": "site", "notfound": True}, today))

@@ -11,7 +11,7 @@ Three more (ADP, Paylocity and SurePayroll) stated free months for new customers
 
 ## Is there free payroll software?
 
-Among the providers read, a free plan with no end: none shown. {{n:unpriced}} providers showed no dollar price at all (ADP, Paycom, Paycor, Paylocity and TriNet), so their pages show neither a price nor a free plan. What the other {{n:priced}} charge is on [What do payroll providers charge per month today?](/payroll-prices-today/)
+Among the providers read, a free plan with no end: none shown. {{n:unpriced}} providers showed no dollar price at all (ADP, Paycom, Paycor, Paylocity and TriNet), so their pages show neither a price nor a free plan. What the other {{n:priced}} charge is on [What do payroll providers charge per month today?](/payroll-prices-today/), and [the payroll cost calculator](/payroll-cost-calculator/) adds up each listed base fee and per-person fee for the number of people you pay.
 
 ## Payroll providers with a free trial or a free first month
 
