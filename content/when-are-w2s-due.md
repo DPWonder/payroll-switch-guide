@@ -9,11 +9,11 @@ description: The IRS says employers must furnish 2026 W-2s by February 1, 2027; 
 ---
 On {{oday:w2_due_date_2026,0}}, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
-There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on {{oday:w2_due_date_2026,0}}. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
 ## When do we get our W-2 for 2026?
 
-By February 1, 2027. The IRS General Instructions for Forms W-2 and W-3 (2026), read on {{oday:w2_due_date_2026,0}}, say employers must generally furnish employees' copies of the 2026 Form W-2 by that date, and that a properly addressed form mailed on or before it meets the requirement, so a mailed copy can arrive a few days after February 1. An employee who left during 2026 gets the form by the same date, or within 30 days of asking for it, as set out below. The form comes from the employer, or from the payroll provider the employer uses; when the employer changed providers during the year, see "When the payroll provider changed during the year" below.
+By February 1, 2027, at the latest: that is the date the IRS gives employers to furnish 2026 W-2s to employees, and a copy mailed on or before that day counts, so the 2026 W-2 comes out by then and a mailed one can arrive a few days later. The IRS General Instructions for Forms W-2 and W-3 (2026), read on {{oday:w2_due_date_2026,0}}, say employers must generally furnish employees' copies of the 2026 Form W-2 by that date, and that a properly addressed form mailed on or before it meets the requirement. An employee who left during 2026 gets the form by the same date, or within 30 days of asking for it, as set out below. The form comes from the employer, or from the payroll provider the employer uses; when the employer changed providers during the year, see "When the payroll provider changed during the year" below.
+
+There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on {{oday:w2_due_date_2026,0}}. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## The two W-2 deadlines for 2026 wages
 
@@ -31,6 +31,15 @@ The readings behind the table:
 The IRS due-dates page gives January 31 as the yearly date and moves a date that falls on a Saturday, Sunday or legal holiday to the next business day; the 2026 instructions print February 1, 2027.
 
 The other federal year-end dates for 2026 wages, for Forms 941, 940 and 944, are in one table on [What is on a payroll year-end checklist for 2026?](/payroll-year-end-checklist/)
+
+## What if my 2026 W-2 has not come by February 1, 2027?
+
+The IRS page for employees whose W-2 is missing or wrong, read on {{oday:w2_not_received,0}}, gives these steps, in this order:
+
+- {{official:w2_not_received,0}}
+- {{official:w2_not_received,1}}
+
+The IRS instructions allow an employer to issue more than one W-2 to one employee. What that looks like after an employer changes payroll companies is on [My employer switched payroll companies: will I get two W-2s?](/employer-switched-payroll-two-w2s/)
 
 ## Who has to file a Form W-2
 
@@ -89,5 +98,6 @@ By February 1, 2027 for 2026 wages. The 2026 instructions, read on {{oday:w2_due
 - [IRS: General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
+- [IRS: Topic no. 154, Form W-2 and Form 1099-R (what to do if incorrect or not received)](https://www.irs.gov/taxtopics/tc154)
 - [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)]({{site}}data/official.csv)

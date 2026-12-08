@@ -229,6 +229,12 @@ SEARCHED_AS = {
     # the slot's answer comes from another field when the searched words ask that field's question
     ("deel", "data_needed"): ("How do I import historical payroll data into Deel from a previous provider?", None, "history_migration"),
 }
+# The same searched words as a section heading near the top of the page (striking helper 12-08: Search Console 11-10 to
+# 12-07, position 6 to 8 with no click; the quick answers above sit at the foot of the page). (slug, SECTIONS field) -> heading.
+SECTION_AS = {
+    ("justworks", "steps"): "How to sign up for Justworks: the steps it describes",
+    ("justworks", "data_needed"): "Moving from Paycom or another provider: what Justworks says it needs",
+}
 
 
 def leaving_said(slug):
@@ -473,7 +479,7 @@ def provider_page(p):
              f"can check it yourself. Where a page was silent, this page says so. {ADVICE} "
              "Payroll and tax consequences are real, so ask your accountant about your own case.")
     for field, head in SECTIONS:
-        b.append(f"## {head.format(n=n)}")
+        b.append(f"## {SECTION_AS.get((slug, field)) or head.format(n=n)}")
         b.append(fact_paragraphs(p, field))
         if see_also(field):                 # B: the same reading for every provider
             b.append(see_also(field))

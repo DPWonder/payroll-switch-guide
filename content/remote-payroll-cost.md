@@ -13,7 +13,7 @@ This page states what Remote's own public pages show about its price, in Remote'
 
 {{cost:remote,links}}
 
-## {{cost:remote,planheading}}
+## Remote.com pricing, plan by plan, in Remote's own terms
 
 {{cost:remote,plans}}
 

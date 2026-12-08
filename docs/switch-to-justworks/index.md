@@ -9,7 +9,7 @@ On December 7, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.j
 
 Everything below is what Justworks's own public pages said on the date shown, each with a link to the page, so you can check it yourself. Where a page was silent, this page says so. This page is information, not tax, legal or payroll advice. Payroll and tax consequences are real, so ask your accountant about your own case.
 
-## The steps Justworks describes
+## How to sign up for Justworks: the steps it describes
 
 PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 7, 2026.
 
@@ -17,7 +17,7 @@ PEO after sign-up: add bank account, set exemption status and pay frequency, inv
 
 Payroll-only: 3 phases: create account; enrol (company details, team, tax info, bank, workers' comp, review pricing, sign Customer Service Agreement); onboard (bank, signatory ID check and signed documents, tax contact, pay schedule, state tax info, payroll history reports). Source: [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), read December 7, 2026.
 
-## What Justworks says it needs from your old provider
+## Moving from Paycom or another provider: what Justworks says it needs
 
 PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 7, 2026.
 

@@ -140,12 +140,11 @@ The newest changes the readings found, newest first. Every change since the firs
 
 ## Limited-time prices the providers state
 
-- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** 70% off the base for 3 months: $15, $26.40 and $40.20 a month; per-employee fees stay $7, $13 and $17. Banner 'SALE EXTENDED ... Ends 12/07' (no year). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
 - **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
 
-Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll, Buddy Punch.
+Providers whose pages did not state this when read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll, Buddy Punch.
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

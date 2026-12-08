@@ -184,8 +184,8 @@
   "modified": "2026-12-07T18:33:08-08:00"
  },
  "is-there-free-payroll-software": {
-  "hash": "0e47e0f9706200686292cb109b39dc69",
-  "modified": "2026-12-07T16:39:01-08:00"
+  "hash": "6dfea3eebf1a3a4bcf9fa55583a6f935",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "justworks-payroll-cost": {
   "hash": "9381513749358efbecf23f36aa765acb",
@@ -196,8 +196,8 @@
   "modified": "2026-12-07T15:13:31-08:00"
  },
  "offers": {
-  "hash": "48a4908521f98eefc2bbfb76de898eed",
-  "modified": "2026-12-07T16:39:01-08:00"
+  "hash": "37d5a0dbcfdf67531985b36b9021f497",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "1d938cc3aaf2c94dfe5f4662fd19842a",
@@ -240,12 +240,12 @@
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "payroll-price-changes-this-week": {
-  "hash": "cd9c0c2abce758f651fd66f34d24dc3e",
-  "modified": "2026-12-07T16:39:01-08:00"
+  "hash": "9ddae3d2a1de211deee9af74de0a8c2c",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "faa6fc1c8675faa9e718e974ac3fc46a",
-  "modified": "2026-12-07T16:39:01-08:00"
+  "hash": "d3d48adfeca83c872c026a829a86a505",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "payroll-provider-cancellation-notice": {
   "hash": "a8ded6f6916f8b52bb4351045b3310a0",
@@ -268,16 +268,16 @@
   "modified": "2026-12-07T15:00:32-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "e5661e0d6b10689fc532d8189686db83",
-  "modified": "2026-12-07T16:27:33-08:00"
+  "hash": "5ada6a5c7594ba5df1a7370c842d6427",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "quickbooks-payroll-fees": {
   "hash": "b21dfd1ec15a22fede4422d2bde9d0a3",
   "modified": "2026-12-05T05:48:49-08:00"
  },
  "remote-payroll-cost": {
-  "hash": "d6c43eae62cb59c4516e6e7e27e0e5ce",
-  "modified": "2026-12-07T16:23:04-08:00"
+  "hash": "f15ffae035b080735b7e0210c1209920",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "rippling-payroll-cost": {
   "hash": "67a319f2930e38bf45d3ef9eb1f8872c",
@@ -316,8 +316,8 @@
   "modified": "2026-12-07T16:39:01-08:00"
  },
  "rippling-vs-quickbooks-payroll": {
-  "hash": "c6dfcee0d4ebdfed1a839fb890e54ca5",
-  "modified": "2026-12-07T16:39:01-08:00"
+  "hash": "3b2312ec9cf6c937fd2904c70b08076a",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "roll-by-adp-cost": {
   "hash": "0deef9c326ecbd4d59c395d31254aa1b",
@@ -504,8 +504,8 @@
   "modified": "2026-12-07T15:03:06-08:00"
  },
  "switch-to-justworks": {
-  "hash": "6e3a964eb3e1f9f8414227c351548260",
-  "modified": "2026-12-07T16:39:01-08:00"
+  "hash": "30314b96ed69c9b446b6e3269a6200b8",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "switch-to-onpay": {
   "hash": "b2aad03c1c6d3a42f861d033308dd233",
@@ -532,8 +532,8 @@
   "modified": "2026-12-07T14:43:08-08:00"
  },
  "switch-to-quickbooks-payroll": {
-  "hash": "04890c406f0b967508c74f9e282bc77d",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "516ff63e4c79aa6a80465cb5466fa5eb",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "switch-to-remote": {
   "hash": "883fea112cd0cca8b7e509082a5272fb",
@@ -604,8 +604,8 @@
   "modified": "2026-12-07T15:24:37-08:00"
  },
  "when-are-w2s-due": {
-  "hash": "1cc23fe97ef264275ed4ca77d2e4c24d",
-  "modified": "2026-12-07T15:12:02-08:00"
+  "hash": "f1137c8bea8d1563691e6a6e3bd94f69",
+  "modified": "2026-12-08T04:57:57-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
   "hash": "efadde15d291a5c345c4117bab936f5a",
