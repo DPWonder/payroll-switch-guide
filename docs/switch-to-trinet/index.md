@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-trinet/
 Checked: 2026-12-08
 
-On December 8, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
+On December 7, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
 
 **How long a switch takes, from TriNet's own pages:** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Every reading on timing, with its link, is under "How long TriNet says a switch takes" below.
 
@@ -98,7 +98,7 @@ Cancelling TriNet, notice, fees, records and who files, in full: [How do I cance
 
 ### How long does it take to switch to TriNet?
 
-TriNet's own page, read December 8, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
+TriNet's own page, read December 7, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
 
 ### What does TriNet charge per month?
 
@@ -106,7 +106,7 @@ On December 8, 2026, TriNet's pricing page showed: No list prices: the pricing p
 
 ### Who files the W-2s after I switch to TriNet?
 
-TriNet's own page, read December 8, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
+TriNet's own page, read December 7, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
 
 ## Sources
 

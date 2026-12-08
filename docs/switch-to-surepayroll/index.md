@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-08
 
-On December 8, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
+On December 7, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
 **How long a switch takes, from SurePayroll's own pages:** Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Every reading on timing, with its link, is under "How long SurePayroll says a switch takes" below.
 
@@ -131,15 +131,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to SurePayroll?
 
-SurePayroll's own page, read December 8, 2026, said: Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch.
+SurePayroll's own page, read December 7, 2026, said: Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch.
 
 ### What does SurePayroll need from my old payroll provider?
 
-SurePayroll's own page, read December 8, 2026, said: Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed.
+SurePayroll's own page, read December 7, 2026, said: Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed.
 
 ### Can I switch to SurePayroll in the middle of the year?
 
-SurePayroll's own page, read December 8, 2026, said: Says you can switch mid-year, at quarter-end or at year-end. Mid-year needs verified year-to-date totals; mid-quarter also needs quarter-to-date totals. Advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. Says 'Switching mid-year? No problem.' and that its team moves the existing payroll information.
+SurePayroll's own page, read December 7, 2026, said: Says you can switch mid-year, at quarter-end or at year-end. Mid-year needs verified year-to-date totals; mid-quarter also needs quarter-to-date totals. Advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. Says 'Switching mid-year? No problem.' and that its team moves the existing payroll information.
 
 ## Sources
 

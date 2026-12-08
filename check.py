@@ -9,6 +9,7 @@ import json
 import re
 import struct
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 import build
@@ -177,8 +178,8 @@ for p in pages:
     if words < 300 or words > 4500:
         bad(f"{words} words (300 to 4500)")
     first = body.split("\n\n", 1)[0]
-    if not re.match(r"On [A-Z][a-z]+ \d{1,2}, \d{4}, ", first):
-        bad("first sentence is not a dated fact (must start 'On <Month D, YYYY>, ')")
+    if not re.match(r"On [A-Z][a-z]+ \d{1,2}(?:(?:, | and | to )(?:[A-Z][a-z]+ )?\d{1,2}(?!\d))*, \d{4}, ", first):
+        bad("first sentence is not a dated fact (must start 'On <Month D, YYYY>, ' or 'On <Month D and D, YYYY>, ')")
     if "](http" not in first:
         bad("first paragraph does not link its source")
     if len(first.split()) < 14:
@@ -232,6 +233,69 @@ for p in pages:
             bad("plain link not labelled 'not a referral link'")
         elif c["sponsored"] and "earn" not in c["note"]:
             bad("referral link without what the site owner earns")
+
+# dates8 helper 2026-12-08: a date printed beside a reading is the day that reading was read (pages8 found "read
+# December 8, 2026, said:" beside a row read on December 7: build.read_day() is the provider's newest reading, any row).
+# (1) A line that quotes a provider's reading whole and prints a date must print a day that row was read; a list
+#     ("December 6 and 7, 2026") or a span ("December 2 to 8, 2026") counts each day it covers.
+# (2) An opening "On <date>, ... [page](https://...)" is dated by days its first linked page was read.
+_M = "January|February|March|April|May|June|July|August|September|October|November|December"
+DATE_PHRASE = re.compile(rf"\b(?:{_M}) \d{{1,2}}(?:(?:, | and | to )(?:(?:{_M}) )?\d{{1,2}}(?!\d))*, \d{{4}}\b")
+# only a date that says when something was read: "read <date>", "On <date>,", "on <date>", or a table's Read cell. A
+# change log's "- December 4, 2026:" or an offer's "ends December 11, 2026" is a different date and is not held to it.
+READ_DATE = re.compile(rf"(?:\b[Rr]ead |\b[Oo]n |\| |\[)({DATE_PHRASE.pattern})")
+
+
+def phrase_days(t, fill=True):
+    """The ISO days a date phrase names: 'December 6 and 7, 2026' -> both; 'December 2 to 8, 2026' -> all 7 (fill)."""
+    year, out, month, prev, span = int(t[-4:]), [], None, None, False
+    for tok in re.split(r"(, | and | to )", t[:-6]):
+        if tok in (", ", " and ", " to "):
+            span = tok == " to "
+            continue
+        parts = tok.split()
+        month = build._MONTHS[parts[0].lower()] if len(parts) == 2 else month
+        d = date(year, month, int(parts[-1]))
+        if span and prev and fill:
+            out += [prev + timedelta(k) for k in range(1, (d - prev).days)]
+        out.append(d)
+        prev = d
+    return {x.isoformat() for x in out}
+
+
+QUOTED, URL_DAYS = {}, {}
+for by_field in build.FACTS.values():
+    for rs in by_field.values():
+        for r in rs:
+            if not r.get("date_read"):
+                continue
+            URL_DAYS.setdefault(r["url"], set()).add(r["date_read"])
+            if r["topic"] in build.PUBLIC_TOPICS and len(r["value"]) >= 40:
+                for v in {r["value"], build.sentence(r["value"]), build.md_cell(build.sentence(r["value"])), build.said(r)}:
+                    QUOTED.setdefault(v, set()).add(r["date_read"])
+for rs in build.OFFICIAL.values():
+    for r in rs:
+        URL_DAYS.setdefault(r["url"], set()).add(r["date_read"])
+QUOTED_KEYS = sorted(QUOTED, key=len, reverse=True)
+for p in pages:
+    here = [v for v in QUOTED_KEYS if v in p["body"]]
+    for line in p["body"].split("\n"):
+        rest, quoted = line, []
+        for v in here:
+            if v in rest:
+                quoted.append(v)
+                rest = rest.replace(v, "\x00")
+        days = set().union(*(phrase_days(m.group(1)) for m in READ_DATE.finditer(rest)))
+        for v in quoted if days else []:
+            if not QUOTED[v] & days:
+                problems.append(f"{p['slug']}: a reading read {', '.join(sorted(QUOTED[v]))} is dated "
+                                f"{', '.join(m.group(1) for m in READ_DATE.finditer(rest))} beside it: {v[:70]!r}")
+    first = p["body"].lstrip("\n").split("\n\n", 1)[0]
+    m = re.match(rf"On ({DATE_PHRASE.pattern}), ", first)
+    u = re.search(r"\]\((https?://[^)\s]+)\)", first)
+    if m and u and u.group(1) in URL_DAYS and not phrase_days(m.group(1), fill=False) <= URL_DAYS[u.group(1)]:
+        problems.append(f"{p['slug']}: its opening is dated {m.group(1)}, but its linked page {build.short_url(u.group(1))} "
+                        f"was read {', '.join(sorted(URL_DAYS[u.group(1)]))}")
 
 INBOUND = {}
 if "--built" in sys.argv:

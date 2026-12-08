@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-deel/
 Checked: 2026-12-08
 
-On December 8, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
+On December 7, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
 **How long a switch takes, from Deel's own pages:** Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Every reading on timing, with its link, is under "How long Deel says a switch takes" below.
 
@@ -121,15 +121,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Deel?
 
-Deel's own page, read December 8, 2026, said: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days.
+Deel's own page, read December 7, 2026, said: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days.
 
 ### How do I import historical payroll data into Deel from a previous provider?
 
-Deel's own page, read December 8, 2026, said: US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation Manager from a CSV of the previous provider's payroll data; the client confirms the tax amount due. Year-to-date is not named in that step. Cost of this step: not stated. Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost.
+Deel's own page, read December 7, 2026, said: US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation Manager from a CSV of the previous provider's payroll data; the client confirms the tax amount due. Year-to-date is not named in that step. Cost of this step: not stated. Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost.
 
 ### Can I switch to Deel in the middle of the year?
 
-Deel's own page, read December 8, 2026, said: Blog: yes, you can switch mid-year; it needs review of year-to-date data, correct tax filing, and matching what has been paid with what is still to be processed. Mid-quarter is not addressed. Migration blog (last update June 09, 2026): end of a quarter or fiscal year is often ideal; if moving mid-year, confirm the new provider can reconcile prior periods and carry over year-to-date totals. General advice, not a Deel commitment.
+Deel's own page, read December 7, 2026, said: Blog: yes, you can switch mid-year; it needs review of year-to-date data, correct tax filing, and matching what has been paid with what is still to be processed. Mid-quarter is not addressed. Migration blog (last update June 09, 2026): end of a quarter or fiscal year is often ideal; if moving mid-year, confirm the new provider can reconcile prior periods and carry over year-to-date totals. General advice, not a Deel commitment.
 
 ## Sources
 

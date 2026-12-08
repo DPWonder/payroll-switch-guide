@@ -154,6 +154,24 @@ def read_day(slug):
     return max(days) if days else None
 
 
+def days_long(rs, slug=None):
+    """dates8 helper 2026-12-08: when the rows a line quotes were read. One day as long() writes it; two or three days
+    listed ('December 6 and 7, 2026'); more, the span from the oldest to the newest ('December 2 to 8, 2026'). With no
+    dated row, the newest day the provider was read (read_day), for a line about all its readings."""
+    ds = sorted({date.fromisoformat(r["date_read"]) for r in rs if r and r.get("date_read")})
+    if not ds:
+        return long(read_day(slug)) if slug else ""
+    span = len(ds) > 3
+    if span:
+        ds = [ds[0], ds[-1]]
+    if len({d.year for d in ds}) > 1:
+        parts, tail = [long(d.isoformat()) for d in ds], ""
+    else:
+        parts = [d.strftime("%B %-d") if i == 0 or d.month != ds[i - 1].month else str(d.day) for i, d in enumerate(ds)]
+        tail = f", {ds[0].year}"
+    return (" to ".join(parts) if span else ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else parts[0]) + tail
+
+
 def sentence(v):
     v = v.strip()
     if v and v[-1] not in ".!?)":
@@ -182,7 +200,7 @@ def fact_paragraphs(p, field):
     if not stated and not detail:
         unread = [r for r in rows(p["slug"], field) if r["value"].lower().startswith("could not be read")]
         if unread:
-            return (f"This could not be read from {n}'s pages on {day} (the page did not load for a plain reader). "
+            return (f"This could not be read from {n}'s pages on {days_long(unread, p['slug'])} (the page did not load for a plain reader). "
                     f"Ask {n} directly before relying on anything here.")
         return f"{n}'s pages read on {day} did not state this. Ask {n} directly before you rely on a date or a figure."
     out = []
@@ -243,7 +261,7 @@ def leaving_said(slug):
         raise SystemExit(f"SEARCHED_AS: {slug} has no leaving rows")
     d = long(max(r["date_read"] for r in every))
     if stated:
-        return f"On leaving, {n}'s own page, read {d}, said: " + " ".join(sentence(r["value"]) for r in stated[:2])
+        return f"On leaving, {n}'s own page, read {days_long(stated[:2])}, said: " + " ".join(sentence(r["value"]) for r in stated[:2])
     return (f"{n}'s own pages, read {d}, did not state how to cancel or what notice it asks; ask {n} directly "
             f"([{n} on this site](/switch-to-{slug}/)).")
 
@@ -413,7 +431,7 @@ def pair_cell(p, fields, most):
     st = next((public_rows(slug, f) for f in fields if public_rows(slug, f)), [])
     if not st:
         quiet = [r for f in fields for r in public_rows(slug, f, False)]
-        day = long((quiet[0]["date_read"] if quiet and quiet[0].get("date_read") else None) or read_day(slug))
+        day = days_long(quiet, slug)
         if quiet and all(r["value"].lower().startswith("could not be read") for r in quiet):
             return f"Could not be read from {n}'s pages on {day}."
         return f"Not stated on {n}'s pages read {day}."
@@ -428,8 +446,8 @@ def pair_cell(p, fields, most):
         text += " (Seen only through a page summary, not confirmed in the page's own text.)"
     where = {}
     for r in shown:
-        where.setdefault(r["url"], r["date_read"])
-    text += " (" + "; ".join(f"[{short_url(u)}]({u}), read {long(d)}" for u, d in where.items() if u.startswith("http")) + ")"
+        where.setdefault(r["url"], []).append(r)
+    text += " (" + "; ".join(f"[{short_url(u)}]({u}), read {days_long(d)}" for u, d in where.items() if u.startswith("http")) + ")"
     if len(st) > most:
         k = len(st) - most
         c = cancel_page(slug) if fields[0].startswith("leaving_") else None
@@ -464,10 +482,13 @@ def provider_page(p):
     day = long(day_iso)
     lead_row = (rows(slug, "switch_page", True) or rows(slug, "pricing_page", True) or [None])[0]
     lead_url = p.get("lead_url") or (lead_row and lead_row["url"])
+    # dates8 helper 12-08: the opening is dated by the days its linked page was read, not the provider's newest reading
+    lead_day = days_long([r for rs in FACTS[slug].values() for r in rs if r["url"] == lead_url and r["topic"] in PUBLIC_TOPICS], slug)
     if p.get("lead"):       # hand-written by the owner from the rows; check.py holds its figures to the readings
-        b = [f"On {day}, {n}'s own [{p.get('lead_label', 'page about switching')}]({lead_url}) said {p['lead']}"]
+        b = [f"On {lead_day}, {n}'s own [{p.get('lead_label', 'page about switching')}]({lead_url}) said {p['lead']}"]
     else:
-        b = [f"On {day}, {n}'s own [page about switching]({lead_url}) said this: {one_line(p, 'time_stated') or one_line(p, 'steps')}"]
+        said_rows = rows(slug, "time_stated", True) or rows(slug, "steps", True)
+        b = [f"On {days_long(said_rows, slug)}, {n}'s own [page about switching]({lead_url}) said this: {one_line(p, 'time_stated') or one_line(p, 'steps')}"]
     # The title promises timing, so the opening says it: the first time_stated reading, or that none was stated (12-03 review)
     timed = rows(slug, "time_stated", True)
     if timed:
@@ -488,15 +509,16 @@ def provider_page(p):
         b.append(fact_paragraphs(p, "other_switching_note"))
     leaving = [f for f in ("leaving_how_to_cancel", "leaving_notice_or_fees", "leaving_record_access_after", "leaving_who_files_after") if rows(slug, f, True)]
     # price
-    b.append(f"## What {n} charges, as its pricing page showed on {day}")
     plans = rows(slug, "plan", True)
     own_cost = cost_slug(slug) in HAND          # P: its price has a page of its own, so this page shows one line and links it
+    first = next((r for r in plans if "$" in r["value"]), plans[0]) if plans else None
+    b.append(f"## What {n} charges, as its pricing page showed on "
+             f"{days_long(([first] if own_cost else plans) if plans else rows(slug, 'plan'), slug)}")
     if plans and own_cost:
-        first = next((r for r in plans if "$" in r["value"]), plans[0])
         b.append(f"{sentence(first['value'])} Source: {src(first)}, read {long(first['date_read'])}.")
     elif plans:
         b.append("\n".join(f"- {sentence(r['value'])}" for r in plans))
-        b.append(f"Source: {src(plans[0])}, read {day}.")
+        b.append(f"Source: {src(plans[0])}, read {days_long(plans)}.")
     else:
         b.append(fact_paragraphs(p, "plan"))
     for f in ("limited_time_price", "pricing_note"):
@@ -537,9 +559,9 @@ def provider_page(p):
             f = heard[2]
         b.append(f"### {heard[0] if heard else q.format(n=n)}")
         if f == "plan" and rows(slug, f, True):
-            a = f"On {day}, {n}'s pricing page showed: " + " ".join(sentence(r["value"]) for r in rows(slug, f, True))
+            a = f"On {days_long(rows(slug, f, True))}, {n}'s pricing page showed: " + " ".join(sentence(r["value"]) for r in rows(slug, f, True))
         elif rows(slug, f, True):
-            a = f"{n}'s own page, read {day}, said: {one_line(p, f)}"
+            a = f"{n}'s own page, read {days_long(rows(slug, f, True))}, said: {one_line(p, f)}"
         else:
             a = f"{n}'s pages read on {day} did not state this. Ask {n} directly, and ask your accountant about your own case."
         if heard and heard[1]:
@@ -561,7 +583,7 @@ def provider_page(p):
     b.append("\n".join(srcs))
     title = f"How do I switch to {n}, and what does it need from my old provider?"
     return {"slug": p["page"], "title": title, "seo_title": provider_seo_title(p), "type": "provider", "checked": day_iso,
-            "provider": slug, "description": provider_description(p, day), "body": "\n\n".join(b), "cta": cta_for(p)}
+            "provider": slug, "description": provider_description(p, lead_day), "body": "\n\n".join(b), "cta": cta_for(p)}
 
 
 # A. <title> for search results (audit item 2). The visible <h1>, og:title and llms.txt keep the full question; only
@@ -632,7 +654,7 @@ def provider_description(p, day):
              if rows(slug, f, True) or f == "time_stated"]
     priced = len([r for r in rows(slug, "plan", True) if "$" in r["value"]])
     items.append(f"{priced} plan price{'s' if priced != 1 else ''}" if priced else "no published price")
-    head = f"From {len(public_urls(slug))} of {n}'s own pages, read {day}: "
+    head = f"From {len(public_urls(slug))} of {n}'s own pages, read {days_long([r for rs in FACTS[slug].values() for r in rs if r['topic'] in PUBLIC_TOPICS], slug)}: "
     while True:
         d = head + (", ".join(items[:-1]) + " and " + items[-1] if len(items) > 1 else items[0]) + "."
         if len(d) <= DESC_MAX or len(items) == 1:
@@ -748,7 +770,7 @@ def cost_lead(p):
             out += (f" A {n} page that could be read said this about its price: {said(note)} "
                     f"(That line is from {src(note)}, read {long(note['date_read'])}.)")
         return out
-    day = long(read_day(slug))
+    day = days_long(quiet, slug)     # dates8 12-08: the day of the readings it links; with none, the newest reading
     where = f"[{short_url(quiet[0]['url'])}]({quiet[0]['url']})" if quiet else f"[every reading]({SITE}data/provider-facts.csv)"
     return f"On {day}, the {n} pages this site read ({where}) stated no plan and no price. Ask {n} for a written quote."
 
@@ -1157,7 +1179,7 @@ def field_table(field, head="What its own page said"):
         if not st:
             quiet.append(p["name"])
             continue
-        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, field))} | {src(st[0])}, read {long(st[0]['date_read'])} |")
+        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, field))} | {src(st[0])}, read {days_long(st)} |")
     out = "\n".join(lines) if len(lines) > 2 else ""
     if quiet:
         out += ("\n\n" if out else "") + "Pages read that did not state this: " + ", ".join(quiet) + "."
@@ -1175,7 +1197,7 @@ def field_facts(field, with_detail=True):
                   and not r["value"].lower().startswith("could not be read")]
             if st:
                 links = ", ".join(dict.fromkeys(src(r) for r in st))
-                out.append(f"- **[{p['name']}](/{p['page']}/):** {' '.join(sentence(r['value']) for r in st)} Source: {links}, read {long(st[0]['date_read'])}.")
+                out.append(f"- **[{p['name']}](/{p['page']}/):** {' '.join(sentence(r['value']) for r in st)} Source: {links}, read {days_long(st)}.")
                 continue
         if not st:
             quiet.append(p["name"])
@@ -1188,7 +1210,7 @@ def field_facts(field, with_detail=True):
         ref = ref_link(p, f"facts-{field}")
         if ref:
             refs.append(p["slug"])
-        out.append(f"- **[{p['name']}](/{p['page']}/):** {one_line(p, field)} Source: {', '.join(links)}, read {long(st[0]['date_read'])}.{ref}")
+        out.append(f"- **[{p['name']}](/{p['page']}/):** {one_line(p, field)} Source: {', '.join(links)}, read {days_long(st)}.{ref}")
     text = "\n".join(out)
     if quiet:
         text += ("\n\n" if text else "") + "Providers whose pages did not state this when read: " + ", ".join(quiet) + "."
@@ -1206,7 +1228,8 @@ def price_table():
         if not plans:
             pg = (rows(p["slug"], "pricing_page") or [None])[0]
             why = one_line(p, "pricing_note") or "No price was shown on the pages read."
-            lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(why)} | {long(read_day(p['slug']))} | {src(pg) if pg and pg['url'].startswith('http') else ''}{ref} |")
+            shown = rows(p["slug"], "pricing_note", True) or [pg]       # dates8 12-08: the day of what the row shows
+            lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(why)} | {days_long(shown, p['slug'])} | {src(pg) if pg and pg['url'].startswith('http') else ''}{ref} |")
             continue
         for i, r in enumerate(plans):
             lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(sentence(r['value']))} | {long(r['date_read'])} | {src(r)}{ref if i == 0 else ''} |")
@@ -1221,7 +1244,7 @@ def offer_table():
         if not st:
             quiet.append(p["name"])
             continue
-        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, 'current_offer'))} | {md_cell(one_line(p, 'offer_terms')) or 'Not stated'} | {src(st[0])}, read {long(st[0]['date_read'])} |")
+        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, 'current_offer'))} | {md_cell(one_line(p, 'offer_terms')) or 'Not stated'} | {src(st[0])}, read {days_long(st + rows(p['slug'], 'offer_terms', True))} |")
     out = "\n".join(lines) if len(lines) > 2 else "No provider read showed an offer for new or switching customers."
     if quiet:
         out += "\n\nNo offer for new or switching customers was shown on the pages read for: " + ", ".join(quiet) + "."

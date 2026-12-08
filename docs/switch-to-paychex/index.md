@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-paychex/
 Checked: 2026-12-08
 
-On December 8, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
+On December 7, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
 
 **How long a switch takes, from Paychex's own pages:** The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Every reading on timing, with its link, is under "How long Paychex says a switch takes" below.
 
@@ -128,15 +128,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Paychex?
 
-Paychex's own page, read December 8, 2026, said: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
+Paychex's own page, read December 7, 2026, said: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
 
 ### What does Paychex need from my old payroll provider?
 
-Paychex's own page, read December 8, 2026, said: Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence.
+Paychex's own page, read December 7, 2026, said: Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence.
 
 ### Can I switch to Paychex in the middle of the year?
 
-Paychex's own page, read December 8, 2026, said: Says you can switch at any point in the year. Quarter-end or year-end may be more convenient because of business tax filing deadlines; a mid-quarter or mid-year switch may make more sense given your current provider's contract. A mid-quarter switch needs extra care because the business files one Form 941 for the whole quarter. Employer should decide which provider files returns for quarters that end before or during the transition.
+Paychex's own page, read December 7, 2026, said: Says you can switch at any point in the year. Quarter-end or year-end may be more convenient because of business tax filing deadlines; a mid-quarter or mid-year switch may make more sense given your current provider's contract. A mid-quarter switch needs extra care because the business files one Form 941 for the whole quarter. Employer should decide which provider files returns for quarters that end before or during the transition.
 
 ## Sources
 

@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
 Checked: 2026-12-08
 
-On December 8, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
+On December 7, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
 
 **How long a switch takes, from QuickBooks Payroll's own pages:** No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Every reading on timing, with its link, is under "How long QuickBooks Payroll says a switch takes" below.
 
@@ -130,15 +130,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to QuickBooks Payroll?
 
-QuickBooks Payroll's own page, read December 8, 2026, said: No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run.
+QuickBooks Payroll's own page, read December 7, 2026, said: No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run.
 
 ### What does QuickBooks Payroll need from my old payroll provider?
 
-QuickBooks Payroll's own page, read December 8, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
+QuickBooks Payroll's own page, read December 7, 2026, said: Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article.
 
 ### Can I switch to QuickBooks Payroll in the middle of the year?
 
-QuickBooks Payroll's own page, read December 8, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
+QuickBooks Payroll's own page, read December 7, 2026, said: Supported. Starting in Q2, Q3 or Q4 needs stubs or reports dated on or before the last day of the closed quarter, plus per-payday company totals for the current quarter. Example given: start July 15, last payday shown must be on or before June 30. Blog: best time is start of the calendar year or of a quarter; mid-year is more complicated but possible, and the customer must import the year's earlier pay data straight away, especially with a quarterly federal return due.
 
 ## Sources
 

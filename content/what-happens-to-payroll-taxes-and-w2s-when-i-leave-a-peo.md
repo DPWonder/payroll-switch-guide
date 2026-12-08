@@ -6,7 +6,7 @@ type: question
 checked: 2026-12-03
 description: What the IRS, TriNet and Justworks pages say about tax ID numbers, W-2s, Form 941 and state accounts when a business leaves a PEO for its own payroll.
 ---
-On December 3, 2026, TriNet's own FAQ said that while a business is in TriNet's PEO, federal payroll taxes are reported and W-2s are issued under TriNet's name and federal tax ID number, and state unemployment is under TriNet's number in certain states and the business's own number in others ([TriNet, FAQs](https://www.trinet.com/faqs)).
+On {{pday:trinet,w2_and_tax_forms}}, TriNet's own FAQ said that while a business is in TriNet's PEO, federal payroll taxes are reported and W-2s are issued under TriNet's name and federal tax ID number, and state unemployment is under TriNet's number in certain states and the business's own number in others ([TriNet, FAQs](https://www.trinet.com/faqs)).
 
 So leaving a PEO is not like moving between two payroll services. With a payroll service everything stays under your own employer identification number (EIN); in a PEO, some of the year's filings were made under the PEO's number. This page lists what the IRS and two PEOs' own pages said, with links. It is information, not tax, legal or payroll advice; ask your accountant and the PEO about your own contract.
 

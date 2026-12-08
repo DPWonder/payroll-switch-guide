@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-toast-payroll/
 Checked: 2026-12-08
 
-On December 8, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
+On December 7, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
 
 **How long a switch takes, from Toast Payroll's own pages:** No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant. Every reading on timing, with its link, is under "How long Toast Payroll says a switch takes" below.
 
@@ -105,15 +105,15 @@ Cancelling Toast Payroll, notice, fees, records and who files, in full: [How do 
 
 ### How long does it take to switch to Toast Payroll?
 
-Toast Payroll's own page, read December 8, 2026, said: No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant.
+Toast Payroll's own page, read December 7, 2026, said: No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant.
 
 ### What does Toast Payroll need from my old payroll provider?
 
-Toast Payroll's own page, read December 8, 2026, said: Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing.
+Toast Payroll's own page, read December 7, 2026, said: Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing.
 
 ### Can I switch to Toast Payroll in the middle of the year?
 
-Toast Payroll's own page, read December 8, 2026, said: Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits.
+Toast Payroll's own page, read December 7, 2026, said: Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits.
 
 ## Sources
 

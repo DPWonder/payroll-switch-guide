@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-paycor/
 Checked: 2026-12-08
 
-On December 8, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
+On December 7, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 
 **How long a switch takes, from Paycor's own pages:** No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months. Every reading on timing, with its link, is under "How long Paycor says a switch takes" below.
 
@@ -97,15 +97,15 @@ Cancelling Paycor, notice, fees, records and who files, in full: [How do I cance
 
 ### How long does it take to switch to Paycor?
 
-Paycor's own page, read December 8, 2026, said: No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months.
+Paycor's own page, read December 7, 2026, said: No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months.
 
 ### What does Paycor need from my old payroll provider?
 
-Paycor's own page, read December 8, 2026, said: Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions.
+Paycor's own page, read December 7, 2026, said: Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions.
 
 ### Can I switch to Paycor in the middle of the year?
 
-Paycor's own page, read December 8, 2026, said: Mid-year: migrate YTD earnings, taxes withheld and benefit deductions; mid-quarter adds complexity to quarterly filings and needs a parallel run and extra reconciliation time.
+Paycor's own page, read December 7, 2026, said: Mid-year: migrate YTD earnings, taxes withheld and benefit deductions; mid-quarter adds complexity to quarterly filings and needs a parallel run and extra reconciliation time.
 
 ## Sources
 

@@ -9,7 +9,7 @@ The full text of 11 pages, one after another. Every page: https://payrollswitchg
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
 Checked: 2026-12-08
 
-On December 8, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
+On December 7, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 
 **How long a switch takes, from Patriot Software's own pages:** Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Every reading on timing, with its link, is under "How long Patriot Software says a switch takes" below.
 
@@ -140,15 +140,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Patriot Software?
 
-Patriot Software's own page, read December 8, 2026, said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.
+Patriot Software's own page, read December 7, 2026, said: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read.
 
 ### What does Patriot Software need from my old payroll provider?
 
-Patriot Software's own page, read December 8, 2026, said: Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655.
+Patriot Software's own page, read December 7, 2026, said: Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655.
 
 ### Can I switch to Patriot Software in the middle of the year?
 
-Patriot Software's own page, read December 8, 2026, said: Switching allowed at any time: new year, mid-year or end of a quarter. Starting mid-year requires entering all earlier current-year payroll history, even for quarters the customer filed itself, so W-2s are accurate. Full Service: customer picks a tax filing start date; choosing a past date may incur a back-filing fee for each month back-filed (amount not stated). A prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Blog guide lists April 30, July 31, October 31 and January 31 as dates to keep in mind for a quarter-end switch, and advises agreeing in writing which provider files the final quarter and which runs the last/first payroll.
+Patriot Software's own page, read December 7, 2026, said: Switching allowed at any time: new year, mid-year or end of a quarter. Starting mid-year requires entering all earlier current-year payroll history, even for quarters the customer filed itself, so W-2s are accurate. Full Service: customer picks a tax filing start date; choosing a past date may incur a back-filing fee for each month back-filed (amount not stated). A prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Blog guide lists April 30, July 31, October 31 and January 31 as dates to keep in mind for a quarter-end switch, and advises agreeing in writing which provider files the final quarter and which runs the last/first payroll.
 
 ## Sources
 
@@ -190,7 +190,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-08
 
-On December 8, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
+On December 7, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
 **How long a switch takes, from SurePayroll's own pages:** Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Every reading on timing, with its link, is under "How long SurePayroll says a switch takes" below.
 
@@ -318,15 +318,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to SurePayroll?
 
-SurePayroll's own page, read December 8, 2026, said: Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch.
+SurePayroll's own page, read December 7, 2026, said: Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch.
 
 ### What does SurePayroll need from my old payroll provider?
 
-SurePayroll's own page, read December 8, 2026, said: Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed.
+SurePayroll's own page, read December 7, 2026, said: Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed.
 
 ### Can I switch to SurePayroll in the middle of the year?
 
-SurePayroll's own page, read December 8, 2026, said: Says you can switch mid-year, at quarter-end or at year-end. Mid-year needs verified year-to-date totals; mid-quarter also needs quarter-to-date totals. Advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. Says 'Switching mid-year? No problem.' and that its team moves the existing payroll information.
+SurePayroll's own page, read December 7, 2026, said: Says you can switch mid-year, at quarter-end or at year-end. Mid-year needs verified year-to-date totals; mid-quarter also needs quarter-to-date totals. Advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. Says 'Switching mid-year? No problem.' and that its team moves the existing payroll information.
 
 ## Sources
 
@@ -357,7 +357,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-paylocity/
 Checked: 2026-12-08
 
-On December 8, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
+On December 7, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 
 **How long a switch takes, from Paylocity's own pages:** Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Every reading on timing, with its link, is under "How long Paylocity says a switch takes" below.
 
@@ -427,7 +427,7 @@ Every provider on this: [Who files the W-2s if I switch payroll in December or J
 
 Guide advises not ending the current contract until a replacement is chosen, and reading the current contract for responsibilities and possible penalties. A client quote in the blog says they were live in time for W-2s and the year's last payroll. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 7, 2026.
 
-## What Paylocity charges, as its pricing page showed on December 8, 2026
+## What Paylocity charges, as its pricing page showed on December 7, 2026
 
 Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
 
@@ -475,15 +475,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Paylocity?
 
-Paylocity's own page, read December 8, 2026, said: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated.
+Paylocity's own page, read December 7, 2026, said: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated.
 
 ### What does Paylocity need from my old payroll provider?
 
-Paylocity's own page, read December 8, 2026, said: From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check.
+Paylocity's own page, read December 7, 2026, said: From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check.
 
 ### Can I switch to Paylocity in the middle of the year?
 
-Paylocity's own page, read December 8, 2026, said: Says you can change at any point. End of quarter means the new provider processes and files the new quarter's taxes but history must still be transferred. Mid-year is described as workable but needs data migration. Mid-quarter is not addressed. Small business payroll FAQ words it differently: better to switch mid-year, end of year, or end of quarter.
+Paylocity's own page, read December 7, 2026, said: Says you can change at any point. End of quarter means the new provider processes and files the new quarter's taxes but history must still be transferred. Mid-year is described as workable but needs data migration. Mid-quarter is not addressed. Small business payroll FAQ words it differently: better to switch mid-year, end of year, or end of quarter.
 
 ## Sources
 
@@ -517,7 +517,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-deel/
 Checked: 2026-12-08
 
-On December 8, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
+On December 7, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
 **How long a switch takes, from Deel's own pages:** Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Every reading on timing, with its link, is under "How long Deel says a switch takes" below.
 
@@ -635,15 +635,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Deel?
 
-Deel's own page, read December 8, 2026, said: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days.
+Deel's own page, read December 7, 2026, said: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity. Not stated separately for US payroll. Guide page FAQ repeats it: enterprise transitions one to three months; for small businesses as little as 10 days.
 
 ### How do I import historical payroll data into Deel from a previous provider?
 
-Deel's own page, read December 8, 2026, said: US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation Manager from a CSV of the previous provider's payroll data; the client confirms the tax amount due. Year-to-date is not named in that step. Cost of this step: not stated. Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost.
+Deel's own page, read December 7, 2026, said: US setup Step 5 'Import Payroll Data' is done by Deel's Payroll Implementation Manager from a CSV of the previous provider's payroll data; the client confirms the tax amount due. Year-to-date is not named in that step. Cost of this step: not stated. Blog: a mid-year switch needs a careful review of year-to-date payroll data and a provider that handles year-to-date data and tax transitions properly. It does not say in terms that Deel loads YTD figures, nor at what cost.
 
 ### Can I switch to Deel in the middle of the year?
 
-Deel's own page, read December 8, 2026, said: Blog: yes, you can switch mid-year; it needs review of year-to-date data, correct tax filing, and matching what has been paid with what is still to be processed. Mid-quarter is not addressed. Migration blog (last update June 09, 2026): end of a quarter or fiscal year is often ideal; if moving mid-year, confirm the new provider can reconcile prior periods and carry over year-to-date totals. General advice, not a Deel commitment.
+Deel's own page, read December 7, 2026, said: Blog: yes, you can switch mid-year; it needs review of year-to-date data, correct tax filing, and matching what has been paid with what is still to be processed. Mid-quarter is not addressed. Migration blog (last update June 09, 2026): end of a quarter or fiscal year is often ideal; if moving mid-year, confirm the new provider can reconcile prior periods and carry over year-to-date totals. General advice, not a Deel commitment.
 
 ## Sources
 
@@ -678,7 +678,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-remote/
 Checked: 2026-12-08
 
-On December 8, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
+On December 7, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
 
 **How long a switch takes, from Remote's own pages:** A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Every reading on timing, with its link, is under "How long Remote says a switch takes" below.
 
@@ -812,15 +812,15 @@ Cancelling Remote, notice, fees, records and who files, in full: [How do I cance
 
 ### How long does it take to switch to Remote?
 
-Remote's own page, read December 8, 2026, said: A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Marketing page says payroll will be running 'in weeks, not months'. Its FAQ gives a range only for EOR switches: a few weeks to a couple of months. No figure specific to US payroll or the US PEO. Bank account verification by test transactions 'may take a couple of days'. No overall timeline is given in this US article.
+Remote's own page, read December 7, 2026, said: A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity. Multi-country rollouts may be phased. Marketing page says payroll will be running 'in weeks, not months'. Its FAQ gives a range only for EOR switches: a few weeks to a couple of months. No figure specific to US payroll or the US PEO. Bank account verification by test transactions 'may take a couple of days'. No overall timeline is given in this US article.
 
 ### What does Remote need from my old payroll provider?
 
-Remote's own page, read December 8, 2026, said: For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal.
+Remote's own page, read December 7, 2026, said: For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal.
 
 ### Can I switch to Remote in the middle of the year?
 
-Remote's own page, read December 8, 2026, said: Mid-year go-live is supported: YTD history is loaded and a parallel run is done first. Mid-quarter is not discussed in those words. For a mid-year US move the YTD register must be summed by quarter for closed quarters and itemised by check date for the current open quarter, so statutory filings are accurate; prior-quarter filings are used to validate YTD balances and deposits. Guide says that for mid-year transitions the data from the previous provider and Remote should be consolidated to avoid reporting gaps, and the old provider should file its final 941/944 and settle pending tax liabilities.
+Remote's own page, read December 7, 2026, said: Mid-year go-live is supported: YTD history is loaded and a parallel run is done first. Mid-quarter is not discussed in those words. For a mid-year US move the YTD register must be summed by quarter for closed quarters and itemised by check date for the current open quarter, so statutory filings are accurate; prior-quarter filings are used to validate YTD balances and deposits. Guide says that for mid-year transitions the data from the previous provider and Remote should be consolidated to avoid reporting gaps, and the old provider should file its final 941/944 and settle pending tax liabilities.
 
 ## Sources
 
@@ -853,7 +853,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-paycor/
 Checked: 2026-12-08
 
-On December 8, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
+On December 7, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 
 **How long a switch takes, from Paycor's own pages:** No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months. Every reading on timing, with its link, is under "How long Paycor says a switch takes" below.
 
@@ -947,15 +947,15 @@ Cancelling Paycor, notice, fees, records and who files, in full: [How do I cance
 
 ### How long does it take to switch to Paycor?
 
-Paycor's own page, read December 8, 2026, said: No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months.
+Paycor's own page, read December 7, 2026, said: No fixed duration stated for Paycor; implementation kick-off 'establishing timelines'; article says providers range from days to weeks or months.
 
 ### What does Paycor need from my old payroll provider?
 
-Paycor's own page, read December 8, 2026, said: Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions.
+Paycor's own page, read December 7, 2026, said: Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions.
 
 ### Can I switch to Paycor in the middle of the year?
 
-Paycor's own page, read December 8, 2026, said: Mid-year: migrate YTD earnings, taxes withheld and benefit deductions; mid-quarter adds complexity to quarterly filings and needs a parallel run and extra reconciliation time.
+Paycor's own page, read December 7, 2026, said: Mid-year: migrate YTD earnings, taxes withheld and benefit deductions; mid-quarter adds complexity to quarterly filings and needs a parallel run and extra reconciliation time.
 
 ## Sources
 
@@ -983,7 +983,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-paycom/
 Checked: 2026-12-08
 
-On December 8, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
+On December 7, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
 **How long a switch takes, from Paycom's own pages:** Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data. Every reading on timing, with its link, is under "How long Paycom says a switch takes" below.
 
@@ -1079,15 +1079,15 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 ### How long does it take to switch to Paycom?
 
-Paycom's own page, read December 8, 2026, said: Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data.
+Paycom's own page, read December 7, 2026, said: Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data.
 
 ### What does Paycom need from my old payroll provider?
 
-Paycom's own page, read December 8, 2026, said: YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history).
+Paycom's own page, read December 7, 2026, said: YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history).
 
 ### Can I switch to Paycom in the middle of the year?
 
-Paycom's own page, read December 8, 2026, said: Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941.
+Paycom's own page, read December 7, 2026, said: Midyear switches called routine; quarter boundary (Apr 1, Jul 1, Oct 1) gives one provider the full quarter; midquarter splits filing, so decide in writing who files the 941.
 
 ## Sources
 
@@ -1115,7 +1115,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-trinet/
 Checked: 2026-12-08
 
-On December 8, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
+On December 7, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
 
 **How long a switch takes, from TriNet's own pages:** Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs. Every reading on timing, with its link, is under "How long TriNet says a switch takes" below.
 
@@ -1210,7 +1210,7 @@ Cancelling TriNet, notice, fees, records and who files, in full: [How do I cance
 
 ### How long does it take to switch to TriNet?
 
-TriNet's own page, read December 8, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
+TriNet's own page, read December 7, 2026, said: Article example: 'around 8 weeks', each organization different. Payroll page: implementation time varies by solution and business needs.
 
 ### What does TriNet charge per month?
 
@@ -1218,7 +1218,7 @@ On December 8, 2026, TriNet's pricing page showed: No list prices: the pricing p
 
 ### Who files the W-2s after I switch to TriNet?
 
-TriNet's own page, read December 8, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
+TriNet's own page, read December 7, 2026, said: On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement.
 
 ## Sources
 
@@ -1250,7 +1250,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-wave-payroll/
 Checked: 2026-12-08
 
-On December 8, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
+On December 7, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
 
 **How long a switch takes, from Wave Payroll's own pages:** After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Every reading on timing, with its link, is under "How long Wave Payroll says a switch takes" below.
 
@@ -1355,15 +1355,15 @@ Leaving one, joining the other, from both providers' own pages:
 
 ### How long does it take to switch to Wave Payroll?
 
-Wave Payroll's own page, read December 8, 2026, said: After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'.
+Wave Payroll's own page, read December 7, 2026, said: After the application is submitted, the review 'typically takes about 1-2 business days'. No overall time for a switch is stated. Payroll page FAQ: a business switching providers can import 'all the necessary forms and information in just a few minutes'.
 
 ### What does Wave Payroll need from my old payroll provider?
 
-Wave Payroll's own page, read December 8, 2026, said: Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year.
+Wave Payroll's own page, read December 7, 2026, said: Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year.
 
 ### Can I switch to Wave Payroll in the middle of the year?
 
-Wave Payroll's own page, read December 8, 2026, said: Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support.
+Wave Payroll's own page, read December 7, 2026, said: Mid-year: enter the year's payroll history and add every employee paid this year so Wave's tax forms are correct. Mid-quarter: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter; if those were already paid, contact Support.
 
 ## Sources
 
@@ -1395,7 +1395,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-toast-payroll/
 Checked: 2026-12-08
 
-On December 8, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
+On December 7, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
 
 **How long a switch takes, from Toast Payroll's own pages:** No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant. Every reading on timing, with its link, is under "How long Toast Payroll says a switch takes" below.
 
@@ -1497,15 +1497,15 @@ Cancelling Toast Payroll, notice, fees, records and who files, in full: [How do 
 
 ### How long does it take to switch to Toast Payroll?
 
-Toast Payroll's own page, read December 8, 2026, said: No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant.
+Toast Payroll's own page, read December 7, 2026, said: No payroll-only setup time is stated. Toast's general onboarding guide says a typical remote or onsite implementation of the Toast system takes four to six weeks; adding Toast Payroll is scheduled through sales and an Onboarding Consultant.
 
 ### What does Toast Payroll need from my old payroll provider?
 
-Toast Payroll's own page, read December 8, 2026, said: Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing.
+Toast Payroll's own page, read December 7, 2026, said: Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing.
 
 ### Can I switch to Toast Payroll in the middle of the year?
 
-Toast Payroll's own page, read December 8, 2026, said: Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits.
+Toast Payroll's own page, read December 7, 2026, said: Mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account within two weeks of the first payroll for FUTA and SUTA (the onboarding guide says taxes due at quarter end). Confirming the prior provider has not already remitted them is the customer's job; Toast is not responsible for resulting credits or double debits.
 
 ## Sources
 
