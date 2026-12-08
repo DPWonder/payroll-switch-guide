@@ -954,6 +954,18 @@ Each line below is dated and links the ADP or Gusto page it came from; where a p
 
 Each provider in full: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
 
+## ADP to Gusto, in order, from both providers' own pages
+
+In short: ADP's RUN terms let either side end the agreement with at least 30 days' written notice, and Gusto's payroll transfer automation can upload past payroll from ADP Run if you give it two ADP reports: the Employee Summary PDF and Payroll Details. The order below puts those statements together; each step names the page it comes from.
+
+1. **Give ADP written notice early.** ADP's RUN terms (effective February 12, 2026) say either party can end the agreement at any time with at least thirty days' prior written notice; no early termination fee is named, and invoiced fees stay payable ([ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026).
+2. **Pick the quarter Gusto takes over.** Gusto's tax article says you can switch at any time; the old provider files the quarters it finished, Gusto files from the quarter that holds the first Gusto check date, and only one provider may file a given quarter ([Gusto: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 6, 2026).
+3. **Pull two reports from ADP Run while you can still sign in.** Gusto's payroll transfer automation names the ADP Run reports it reads: the Employee Summary PDF and Payroll Details, with separate reports for each quarter. It works only during onboarding and does not set up deductions, contributions or other pay items ([Gusto: payroll transfer automation](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7, 2026). ADP's terms say access to RUN ends when the agreement ends, and Document Vault files can be downloaded for "a limited amount of time" (no number given).
+4. **Set up Gusto while ADP still runs payroll.** Gusto's switching page gives three steps: its step-by-step onboarding, its team's help with benefits, deductions, time off and integrations, then Gusto confirms setup and you run payroll in the next cycle ([Gusto: switch providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026). Gusto's ADP guide says not to run the same live payroll through both providers; a parallel run compares draft calculations only ([Gusto: switching from ADP](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026).
+5. **Settle the taxes of the quarter you switch in.** If you switch in the middle of a quarter, Gusto's tax article says the old provider should refund the state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and Gusto then collects and pays them. ADP's terms do not say who files after a client leaves, and say the client stays responsible for timely filing and payment of payroll taxes.
+
+Not stated on the pages read: how many days ADP takes to answer a written notice, or how long Document Vault files stay downloadable. Ask ADP before you send the notice.
+
 ## What Gusto's own pages say about coming from ADP
 
 The lines on Gusto's own pages that name ADP:
