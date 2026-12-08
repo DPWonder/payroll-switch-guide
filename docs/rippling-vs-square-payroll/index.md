@@ -97,7 +97,7 @@ Every statement from Rippling and Square Payroll above links the provider's own 
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Request a quote from Rippling (referral link)](https://try.rippling.com/rsar8i6gdpew-02q7tm). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+[Request a Rippling demo (referral link)](https://try.rippling.com/bdq0ybt3r5ih). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 [Open Square Payroll's own pricing page](https://squareup.com/us/en/payroll/pricing). This is not a referral link. This site earns nothing if you use it.
 
