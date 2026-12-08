@@ -1734,7 +1734,8 @@ def json_ld(pg, url, published, modified):
                    "sameAs": ["https://doi.org/10.5281/zenodo.24948452",
                               "https://zenodo.org/records/24948453",
                               "https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices",
-                              "https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts"],
+                              "https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts",
+                              "https://doi.org/10.23728/b2share.9deq2-1n879"],   # B2SHARE (EUDAT) record, 2026-12-08
                    "keywords": ["payroll", "payroll providers", "switching payroll", "payroll prices", "small business"],
                    "datePublished": stamp(published),
                    "distribution": [{"@type": "DataDownload", "name": n, "encodingFormat": t, "contentUrl": f"{SITE}data/{n}"}
