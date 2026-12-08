@@ -25,9 +25,9 @@ This file is long. The same pages in parts of under 200 KB each:
 # What does each payroll provider say about switching to it?
 
 Source: https://payrollswitchguide.com/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -191,11 +191,11 @@ A switch is not always the right move this month. Each provider page lists the c
 
 ### Can I switch payroll providers at any time of year?
 
-Of the 19 providers read on December 7, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Of the 19 providers read on December 8, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+It depends on the provider. On December 8, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ### Does this site earn money from the providers it lists?
 
@@ -324,9 +324,9 @@ This page is information, not tax, legal or payroll advice.
 # What would payroll cost each month for my number of employees?
 
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 8, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 Type how many people you pay in a month. For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
 
@@ -377,7 +377,7 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 
 ### How much does payroll cost per employee each month?
 
-At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 7, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
+At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 8, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
 
 ### Do payroll providers charge a base fee?
 
@@ -385,7 +385,7 @@ Every plan in this calculator lists one: a monthly fee for the account, charged 
 
 ### Which payroll providers do not publish a price?
 
-On December 7, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
+On December 8, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
 
 ## Sources
 
@@ -401,15 +401,15 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge per month today?
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read December 7, 2026), and Paychex showed plans starting at $65 a month plus $8 per employee (read December 7, 2026); ADP's payroll plans (read December 7, 2026) and Paylocity (read December 7, 2026) showed no price, while ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 8, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 7, 2026).
 
 The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures; a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On December 7, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. 14 of the 19 payroll providers this site reads published a dollar price and 5 did not. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
+On December 8, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
 
 - **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 7, 2026.
@@ -582,7 +582,7 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 ### How much does payroll cost per employee?
 
-On December 7, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person, the per-person fee on top of the base fee.
+On December 8, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person, the per-person fee on top of the base fee.
 
 ### What does it cost each month to have a company run paychecks for 5 employees?
 
@@ -605,9 +605,9 @@ This page is information, not tax, legal or payroll advice.
 # Is there a free data file of payroll provider prices, offers and switch times?
 
 Source: https://payrollswitchguide.com/payroll-switching-data/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
+On December 8, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
 Yes: the readings behind this site are free to download as plain CSV files that open in any spreadsheet. Every row carries the provider's own words in short, the date the page was read and the address of that page, so each figure can be checked at its source. The files are rewritten whenever the pages are read again. They are information, not tax, legal or payroll advice, and they are not a ranking: a provider's own statement is not a measurement, and plans differ in what they include.
 
@@ -663,9 +663,9 @@ This page is information, not tax, legal or payroll advice.
 # Which payroll providers have an offer for new or switching customers?
 
 Source: https://payrollswitchguide.com/offers/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, 15 of the 19 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, 15 of the 19 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
@@ -706,7 +706,7 @@ The provider links in the table on this page are plain links to each provider's 
 
 ### Do payroll providers give free months for switching?
 
-On December 7, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
+On December 8, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
 
 ### When do these offers end?
 
@@ -843,9 +843,9 @@ This page is information, not tax, legal or payroll advice.
 # Can I switch payroll providers mid-year?
 
 Source: https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, the pages read said yes: 18 of the 19 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, the pages read said yes: 18 of the 19 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 What changes mid-year is the paperwork: the new provider needs the pay history for the year so far, and you and both providers have to agree who files each return. This page lists what each provider said and what the IRS says. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -923,7 +923,7 @@ A payroll service provider files under your own employer identification number, 
 
 ### Can I switch payroll providers in the middle of a quarter?
 
-None of the provider pages read on December 7, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it. For a start in January, February or March 2027, what each provider's pages say is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
+None of the provider pages read on December 8, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it. For a start in January, February or March 2027, what each provider's pages say is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 
 ### Do my employees' tax wage bases restart if I switch mid-year?
 
@@ -949,11 +949,13 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel ADP RUN payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-adp-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
 Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+**Is there a fee?** ADP's [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026, named no early termination or cancellation fee and asked for at least 30 days' written notice; the charges ADP's pages did name are in the table under "Is there a fee to cancel ADP RUN?" below.
 
 This page states what ADP's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -962,6 +964,21 @@ ADP's public pages gave terms, not steps. No step-by-step cancellation page was 
 What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/), How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
+
+## Is there a fee to cancel ADP RUN? What ADP's own pages name
+
+The RUN terms in force on December 7, 2026 were effective February 12, 2026. The charges ADP's own pages named around leaving are in this table, each with its page and the day it was read. The fee that applies to a business is the one in its own ADP agreement.
+
+| Question | What ADP's own page said | Page, and the day it was read |
+|---|---|---|
+| How do I cancel? | Either side can end the agreement at any time with at least 30 days' prior written notice. No step-by-step cancellation page was found. | [RUN terms, Section 12 A](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Is there a cancellation or early termination fee? | None is named in the terms. | [RUN terms, Section 12](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Is there a long-term contract? | The pricing page's FAQ said there is no long-term contract with RUN and a client can cancel at any time. | [ADP payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), December 7, 2026 |
+| What is still owed after notice? | Fees already invoiced stay payable. | [RUN terms, Section 12](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| What if no payroll is run before the agreement ends? | The client pays any maintenance fees or charges for a 30-day period with no payroll processed (not for digital purchasers of online payroll subscriptions). No amount is given. | [RUN terms, Section 4 A](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 8, 2026 |
+| What about a rented timeclock? | It is returned at the client's expense within 30 days, or bought at retail price. | [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Do year-end W-2s and 1099s cost extra? | The pricing page's feature table said W-2 and 1099 forms carry an additional fee. No amount is shown. | [ADP payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), December 7, 2026 |
+| Who files after I leave? | Not stated. The terms said the client stays responsible for timely filing and payment of payroll taxes. | [RUN terms, tax services clause](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
 
 ## How ADP says to cancel
 
@@ -972,6 +989,8 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 ## Notice and fees ADP states
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 The notice and any fee that apply to a business are the ones in its own ADP agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
@@ -1032,6 +1051,8 @@ What ADP's own pages said about notice and fees:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
+
 ### Can I still get W-2s after cancelling ADP?
 
 What ADP's own pages said about records and forms after a customer cancels:
@@ -1053,6 +1074,8 @@ Not stated: the terms do not say who files the quarter's returns or the year's W
 ADP's pages put notice and fees together, so the readings are the same ones:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 The notice that binds a business is the one in its own ADP agreement, which this site has not read.
 
@@ -1076,7 +1099,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Buddy Punch payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-buddy-punch-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Buddy Punch's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Subscriptions renew until cancelled. An administrator goes to Settings > Billing on a desktop, clicks Cancel Account, gives feedback, clicks Complete Cancellation, then Confirm & Cancel. No payroll-specific cancellation steps are given. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
 
@@ -1200,7 +1223,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Deel Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-deel-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
@@ -1321,7 +1344,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Gusto payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-gusto-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
@@ -1467,7 +1490,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Justworks Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-justworks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Justworks's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
 
@@ -1592,7 +1615,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel OnPay payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-onpay-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
 
@@ -1717,7 +1740,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Patriot payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-patriot-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Patriot Software's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account, at any time: Settings > Manage Subscription > Add or Cancel Software, click the active product, pick a reason, answer the follow-up questions and Save Changes. Enter every payroll you still need first; after cancelling, no more payrolls can be entered. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
 
@@ -1856,7 +1879,7 @@ This page is information, not tax, legal or payroll advice.
 # What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
 
@@ -1977,7 +2000,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Paycor payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paycor-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
@@ -2092,7 +2115,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Paylocity payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
 
@@ -2211,7 +2234,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel QuickBooks Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-quickbooks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
@@ -2353,7 +2376,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Remote Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-remote-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Remote's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
 
@@ -2480,7 +2503,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Rippling payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-rippling-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
 
@@ -2591,7 +2614,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Square Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-square-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 
@@ -2718,7 +2741,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel SurePayroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-surepayroll-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 
@@ -2830,7 +2853,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Toast Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-toast-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
 
@@ -2947,7 +2970,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel TriNet, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-trinet-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
 
@@ -3078,7 +3101,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Wave Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-wave-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Wave Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
 
@@ -3519,9 +3542,9 @@ This page is information, not tax, legal or payroll advice.
 # Do I need a parallel payroll run when I switch payroll providers?
 
 Source: https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the 19 payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the 19 payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -3586,7 +3609,7 @@ Remote's implementation article describes it as processing the month before go-l
 
 ### Is a parallel payroll run required, and which providers mention one?
 
-No IRS page this site has read requires one. On December 7, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
+No IRS page this site has read requires one. On December 8, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
 
 ### Can I run live payroll with both providers at the same time as a test?
 
@@ -3612,9 +3635,9 @@ This page is information, not tax, legal or payroll advice.
 # Do payroll providers charge a setup fee when I switch?
 
 Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, some payroll providers' own pages said they charge no setup fee and some named one: this site's readings of 19 providers' public pages showed 9 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote, Wave Payroll and Buddy Punch. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, some payroll providers' own pages said they charge no setup fee and some named one: this site's readings of 19 providers' public pages showed 9 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote, Wave Payroll and Buddy Punch. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
 
@@ -3699,7 +3722,7 @@ A free setup does not move any duty to the provider. The IRS pages say:
 
 ### Is there a fee to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, 9 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
+It depends on the provider. On December 8, 2026, 9 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
 
 ### Do payroll providers charge to move my payroll history over?
 
@@ -3824,7 +3847,7 @@ This page is information, not tax, legal or payroll advice.
 # My employer switched payroll and I have two W-2s. Is that right?
 
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history; their own words are below.
 
@@ -4137,9 +4160,9 @@ This page is information, not tax, legal or payroll advice.
 # How long does it take to switch payroll providers?
 
 Source: https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 7, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 7, 2026). For small businesses, Gusto's switching page said less than seven days (read December 7, 2026) and Rippling's said 1-3 weeks for most (read December 7, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
+On December 8, 2026, the switching and setup times in this site's readings of payroll providers' own pages ran from days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 7, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 7, 2026). For small businesses, Gusto's switching page said less than seven days (read December 7, 2026) and Rippling's said 1-3 weeks for most (read December 7, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
@@ -4239,7 +4262,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 7, 2026, the times in this site's readings of the 19 providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
+It depends on the provider. On December 8, 2026, the times in this site's readings of the 19 providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
 
 ### What slows a payroll switch down?
 
@@ -4451,7 +4474,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does a PEO cost per employee per month?
 
 Source: https://payrollswitchguide.com/how-much-does-a-peo-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Justworks' pricing page listed its PEO at $79 per employee per month (PEO Basic) and $124 (PEO Plus), with no base fee, and Remote's pricing page listed its US PEO starting at $99 per employee per month ([Justworks: pricing](https://www.justworks.com/pricing), [Remote: pricing](https://remote.com/pricing), read December 7, 2026).
 
@@ -4905,7 +4928,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch PEO providers?
 
 Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
 
@@ -5041,7 +5064,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
 
-On December 7, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -5152,7 +5175,7 @@ An employer can run payroll itself and file with the IRS directly. What the IRS 
 
 ### Is there payroll software that is free forever?
 
-Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 7, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 8, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
 
 ### Which payroll providers have a free trial?
 
@@ -5309,7 +5332,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge to pay only 1099 contractors?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026).
 
@@ -5378,9 +5401,9 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge for one employee?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, 14 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -5465,7 +5488,7 @@ This page is information, not tax, legal or payroll advice.
 # What does payroll cost for an S corp owner paying only themselves?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 6, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
@@ -5528,9 +5551,9 @@ This page is information, not tax, legal or payroll advice.
 # What changed in payroll prices and offers this week?
 
 Source: https://payrollswitchguide.com/payroll-price-changes-this-week/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, this site read the pricing and offer pages of 19 US payroll providers and logged each change it saw, newest first, with the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The newest change in the log:
+On December 8, 2026, this site read the pricing and offer pages of 19 US payroll providers and logged each change it saw, newest first, with the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The newest change in the log:
 
 - December 5, 2026: Deel: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
 
@@ -5656,7 +5679,7 @@ This page is information, not tax, legal or payroll advice.
 # How much notice do I have to give to cancel my payroll provider, and is there a contract?
 
 Source: https://payrollswitchguide.com/payroll-provider-cancellation-notice/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026).
 
@@ -5684,7 +5707,7 @@ Every current offer with its terms is on [Which payroll providers have an offer 
 ## What each provider's own pages said about notice and fees
 
 - **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
-- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 - **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
 - **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-leaving_notice_or_fees">Request a quote from Rippling (referral link)</a>
@@ -5744,9 +5767,9 @@ This page is information, not tax, legal or payroll advice.
 # What is on a payroll provider switching checklist?
 
 Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 | # | Step | Providers whose own list names it |
 |---|---|---|
@@ -5879,7 +5902,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge for year-end W-2s and 1099s?
 
 Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, 7 of the 19 payroll providers this site reads named a dollar fee for year-end W-2 or 1099 forms on their own pages, and SurePayroll was the only one that bills its year-end forms as a yearly charge of their own: $50 plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026).
 
@@ -6090,7 +6113,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Roll by ADP cost per month?
 
 Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
 
@@ -6252,7 +6275,7 @@ This page is information, not tax, legal or payroll advice.
 # I missed January 1. Can I still switch payroll providers in the first quarter of 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
 
@@ -6330,7 +6353,7 @@ Referral link beside Rippling: This is a referral link. If your business books a
 
 ### Can I switch payroll providers after January 1?
 
-None of the provider pages read on December 7, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
+None of the provider pages read on December 8, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
 
 ### When is the first-quarter Form 941 due if I switch in 2027?
 
@@ -6352,9 +6375,9 @@ This page is information, not tax, legal or payroll advice.
 # When is my next payday, and which payroll providers say they can be set up by then?
 
 Source: https://payrollswitchguide.com/switch-planner/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Providers are listed in alphabetical order, not by how well their stated time fits. This page is information, not tax, legal or payroll advice.
 
@@ -6844,9 +6867,9 @@ This page is information, not tax, legal or payroll advice.
 # What reports do I need from my old payroll provider to switch?
 
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -6931,7 +6954,7 @@ The new provider's list is not the only reason to pull reports. Several provider
 
 ### I have 8 employees and want to stop using QuickBooks for paychecks. What do I need to move everything over?
 
-On December 7, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 7, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+On December 7, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 8, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ### Do I need payroll records for employees who have already left?
 
@@ -7195,9 +7218,9 @@ This page is information, not tax, legal or payroll advice.
 # When do I have to switch payroll to start on January 1?
 
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, no IRS page this site has read set a deadline for switching payroll providers, and 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3)). Each provider's own wording is listed below with its source and the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, no IRS page this site has read set a deadline for switching payroll providers, and 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages. What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3)). Each provider's own wording is listed below with its source and the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -7297,7 +7320,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 7, 2026, 5 of the 19 providers read stated a date or cutoff for a January 1 start on their own pages, such as Gusto's December 11, 2026 sign-up date for free migration support and Paycor's article saying to start no later than October. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 8, 2026, 5 of the 19 providers read stated a date or cutoff for a January 1 start on their own pages, such as Gusto's December 11, 2026 sign-up date for free migration support and Paycor's article saying to start no later than October. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 
@@ -7323,7 +7346,7 @@ This page is information, not tax, legal or payroll advice.
 # Who files Form 941 for the quarter I switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, payroll providers' own pages described four ways to settle the quarter of a switch: the employer settles which provider files it (Paychex, Paylocity), in writing for Paycom and Patriot Software; each provider files for the payrolls it ran (SurePayroll); the new provider takes the quarter's unemployment taxes (OnPay, Justworks Payroll, Toast Payroll); or the old provider refunds the quarter's tax money and the new one collects it again (Rippling's 2021 switch guide, Square's blog) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -7444,7 +7467,7 @@ This page is information, not tax, legal or payroll advice.
 # Who files the W-2s if I switch payroll in December or January?
 
 Source: https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 
@@ -7564,7 +7587,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does ADP cost per month?
 
 Source: https://payrollswitchguide.com/adp-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) showed no dollar price for any plan; it asks for a quote. Other ADP products showed a price on ADP's own pages: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. (That line is from [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.) ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. (That line is from [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.) What the pricing page showed, as read: Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales).
 
@@ -7652,7 +7675,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does ADP cost per employee?
 
-No line read from ADP's pages on December 7, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from ADP's pages on December 8, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 
@@ -7708,7 +7731,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Buddy Punch cost per month?
 
 Source: https://payrollswitchguide.com/buddy-punch-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pricing/) showed these prices: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. (That line is from [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 7, 2026.) Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
 
@@ -7824,7 +7847,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Deel cost per month?
 
 Source: https://payrollswitchguide.com/deel-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Deel's own [pricing page](https://www.deel.com/pricing/) showed these prices: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 7, 2026.) All 7 lines read from Deel's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -7947,7 +7970,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Gusto cost per month?
 
 Source: https://payrollswitchguide.com/gusto-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Gusto's own [pricing page](https://gusto.com/product/pricing) showed these prices: Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -8099,7 +8122,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Justworks cost per month?
 
 Source: https://payrollswitchguide.com/justworks-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Justworks's own [pricing page](https://www.justworks.com/pricing) showed these prices: Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). All 4 lines read from Justworks's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -8242,7 +8265,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does OnPay cost per month?
 
 Source: https://payrollswitchguide.com/onpay-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -8369,7 +8392,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Patriot Software cost per month?
 
 Source: https://payrollswitchguide.com/patriot-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
 
@@ -8487,7 +8510,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paychex cost per month?
 
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed this price: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. All 4 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -8603,7 +8626,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paycom cost per month?
 
 Source: https://payrollswitchguide.com/paycom-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paycom's own [pricing page](https://www.paycom.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Pricing page: 'One price for your entire workforce'; request a meeting for a customized quote.
 
@@ -8686,7 +8709,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paycor cost per month?
 
 Source: https://payrollswitchguide.com/paycor-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pricing/) showed no dollar price for any plan; it asks for a quote. The code of Paycor's own page held dollar figures that the page did not display beside its plans: Basic: $99 a month plus $5 per employee per month. Essential: $149 a month plus $7 per employee per month. COR: $199 a month plus $8 per employee per month. These figures are in the page's plan comparison table, which carries '50% OFF!' labels and which the page's own stylesheet keeps from display; a browser read the same morning showed the four plan cards with no dollar figure. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.) Basic: $99 monthly plus $5 per employee per month. Essential: $149 monthly plus $6 per employee per month. Complete: $199 monthly plus $7 per employee per month. These figures are on plan cards in the page's HTML under 'Success! 1 Month Free Payroll No Setup Fees', a part held for after the page's request form; the same cards list setup fees of $59, $99 and $199, each beside 'Fee Waived'. The two parts of the page's code do not give the same per-employee figure for Essential or the same name and figure for the $199 plan. (That line is from [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.) What the pricing page showed, as read: Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page.
 
@@ -8792,7 +8815,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paylocity cost per month?
 
 Source: https://payrollswitchguide.com/paylocity-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paylocity's own [pricing page](https://www.paylocity.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: No prices shown. Page lists product areas and has Get Pricing and Request Pricing buttons that open a demo/quote form. No dollar figure appears anywhere on the page.
 
@@ -8913,7 +8936,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does QuickBooks Payroll cost per month?
 
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee.
 
@@ -9040,7 +9063,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Remote cost per month?
 
 Source: https://payrollswitchguide.com/remote-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 6 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -9167,7 +9190,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Rippling cost per month?
 
 Source: https://payrollswitchguide.com/rippling-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) showed these prices: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. (That line is from [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.)
 
@@ -9298,7 +9321,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Square Payroll cost per month?
 
 Source: https://payrollswitchguide.com/square-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Square Payroll's own [pricing page](https://squareup.com/us/en/payroll/pricing) showed these prices: Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown).
 
@@ -9425,7 +9448,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does SurePayroll cost per month?
 
 Source: https://payrollswitchguide.com/surepayroll-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, SurePayroll's own [pricing page](https://www.surepayroll.com/pricing) showed these prices: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. (That line is from [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 7, 2026.) All 4 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -9568,7 +9591,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Toast Payroll cost per month?
 
 Source: https://payrollswitchguide.com/toast-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com/pricing) showed this price: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract.
 
@@ -9659,7 +9682,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does TriNet cost per month?
 
 Source: https://payrollswitchguide.com/trinet-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pricing) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: PEO pricing page: flat per-employee-per-month (PEPM) admin fee, never a percent of payroll; 'Get My Quote'.
 
@@ -9745,7 +9768,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Wave Payroll cost per month?
 
 Source: https://payrollswitchguide.com/wave-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 7, 2026.)
 
@@ -10015,9 +10038,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to ADP, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-adp/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, ADP's own [article on switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) said that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider.
+On December 8, 2026, ADP's own [article on switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) said that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider.
 
 **How long a switch takes, from ADP's own pages:** Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Every reading on timing, with its link, is under "How long ADP says a switch takes" below.
 
@@ -10091,7 +10114,7 @@ The same reading for every provider this site reads, on one page: [Who files the
 
 Client referral terms list fees from set up, training and "Client conversion" among fee types left out of free payroll, so such fee types exist in ADP billing; no amounts given. Source: [adpreferralrewards.com/clientterms](https://www.adpreferralrewards.com/clientterms/), read December 7, 2026.
 
-## What ADP charges, as its pricing page showed on December 7, 2026
+## What ADP charges, as its pricing page showed on December 8, 2026
 
 Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 
@@ -10139,15 +10162,15 @@ Each of these pages puts what one provider's own pages say about leaving it besi
 
 ### How long does it take to switch to ADP?
 
-ADP's own page, read December 7, 2026, said: Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed.
+ADP's own page, read December 8, 2026, said: Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed.
 
 ### What does ADP need from my old payroll provider?
 
-ADP's own page, read December 7, 2026, said: Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named.
+ADP's own page, read December 8, 2026, said: Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named.
 
 ### Can I switch to ADP in the middle of the year?
 
-ADP's own page, read December 7, 2026, said: ADP says it can support a move at any time of year, though some people prefer to wait for a new quarter or a new year; a provider should give a clear list of forms and information needed. You can switch at any point in the year. Mid-year or mid-quarter needs year-to-date wages, taxes and deductions, and recent payroll history, and may take a few weeks. Extra steps if payroll is already processed, tax filings already submitted, or records need reconciling.
+ADP's own page, read December 8, 2026, said: ADP says it can support a move at any time of year, though some people prefer to wait for a new quarter or a new year; a provider should give a clear list of forms and information needed. You can switch at any point in the year. Mid-year or mid-quarter needs year-to-date wages, taxes and deductions, and recent payroll history, and may take a few weeks. Extra steps if payroll is already processed, tax filings already submitted, or records need reconciling.
 
 ## Sources
 
@@ -12923,7 +12946,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs ADP: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-adp/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. ADP's own [page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026, said this: Essential Payroll: no price shown, get a quote. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, ADP's [own page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) said, on December 7, 2026: Most businesses can switch in just a few days.
 
@@ -12947,7 +12970,7 @@ Each cell is what that provider's own public page said, with the page linked and
 | Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026) 2 more readings on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). |
 | Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. ([adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026) 1 more reading on [this site's ADP page](https://payrollswitchguide.com/switch-to-adp/). |
 | How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
-| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 
 ## Where every reading for Rippling and ADP is
 
@@ -13014,6 +13037,8 @@ ADP:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
+
 ## Sources
 
 Every statement from Rippling and ADP above links the provider's own page it was read from.
@@ -13034,7 +13059,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Deel: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-deel/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Deel's own [pricing page](https://www.deel.com/pricing/), read December 7, 2026, said this: Deel Payroll: US: $29 per employee per month (self-service). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Deel's [own page](https://www.deel.com/blog/switching-payroll-companies/) said, on December 7, 2026: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity.
 
@@ -13149,7 +13174,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Gusto: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-gusto/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Gusto's own [pricing page](https://gusto.com/product/pricing), read December 7, 2026, said this: Simple: $49/month base + $7/month per person (basic payroll in one state). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Gusto's [own page](https://gusto.com/product/solutions/switch-providers) said, on December 7, 2026: Headline says less than seven days, and 'ready to go by your next payroll cycle'.
 
@@ -13166,11 +13191,17 @@ The links in the paragraph above are plain links, not referral links; a provider
 
 Rippling's page said its final cost depends on the other products added. Both sides' readings, every day, are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
+At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
+
+- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+- **Plus** ($99 base + $12 per person): 5 people $159, 10 people $219, 25 people $399 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+
+These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement. Rippling's figure is a "starting at" price, so this page gives it no total.
+
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step from their own pages, is on [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and How do I switch from Rippling to Gusto?.
-
-**One question: what did this page not answer about Rippling or Gusto?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-gusto%2F) (a Google form; no name or email asked).
 
 
 ## Rippling and Gusto side by side, from their own pages
@@ -13185,6 +13216,22 @@ Each cell is what that provider's own public page said, with the page linked and
 | Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
 | How to cancel it, as it stated | Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) 1 more reading on [this site's page about cancelling Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/). | An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026) 1 more reading on [this site's page about cancelling Gusto](https://payrollswitchguide.com/cancel-gusto-payroll/). |
 | Notice and fees to leave it | At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. ([app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026) | No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. ([support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026) 1 more reading on [this site's page about cancelling Gusto](https://payrollswitchguide.com/cancel-gusto-payroll/). |
+
+## Rippling and Gusto at a glance: pricing, payroll runs, states, forms and a mid-year switch
+
+Each cell restates one reading from that provider's own page, linked, with the day it was read. It is a list of what each page said, not a ranking.
+
+| Topic | Rippling's own page | Gusto's own page |
+|---|---|---|
+| How it prices | Price depends on the number of employees and the products selected; quote only. Most products are per employee per month and some carry a monthly base fee ([rippling.com/pricing](https://www.rippling.com/pricing), December 7, 2026). | Three named plans, each a monthly base fee plus a fee per person; month-to-month, no contract, cancel anytime ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| How often payroll can run | As often as needed at no extra charge ([rippling.com/products/payroll](https://www.rippling.com/products/payroll), December 7, 2026). | Unlimited payroll runs ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| Payroll in more than one state | No extra charge for running payroll in multiple states; no minimum headcount ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), December 7, 2026). | Simple is basic payroll in one state; Plus lists multi-state payroll ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| Year-end W-2s and 1099s | Rippling files them at year end and gives staff digital copies; printing and mailing costs a fee, amount not stated ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), December 7, 2026). | Gusto lists Forms W-2, 1099, 940, 941 and 8974 among the forms it files; its switching page says filing W-2s is included at no extra fee ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| Switching mid-year | A switch can happen at any time, including mid-year ([rippling.com/pricing](https://www.rippling.com/pricing), December 7, 2026). | Allowed at any time. The prior provider files completed quarters; Gusto files from the quarter that holds its first check date ([Gusto help article](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), December 6, 2026). |
+| This year's payroll history | Rippling says it can import and analyze year-to-date payroll data from the previous provider; no fee for this is stated ([rippling.com/pricing](https://www.rippling.com/pricing), December 7, 2026). | Payrolls run earlier in the year are entered during account setup, check date by check date ([Gusto help article](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), December 7, 2026). |
+| W-2s for wages the old provider paid | Not stated on the small-business page ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), December 7, 2026). | Gusto issues the year-end forms covering wages paid by both providers, provided complete year-to-date data is entered; one W-2 per employee per year ([Gusto help article](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), December 7, 2026). |
+
+**One question: what did this page not answer about Rippling or Gusto?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-gusto%2F) (a Google form; no name or email asked).
 
 ## Where every reading for Rippling and Gusto is
 
@@ -13273,7 +13320,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Justworks: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-justworks/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Justworks's own [pricing page](https://www.justworks.com/pricing), read December 7, 2026, said this: Payroll: $50/month base fee + $8/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Justworks's [own page](https://www.justworks.com/platform/payroll) said, on December 7, 2026: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team.
 
@@ -13386,7 +13433,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs OnPay: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-onpay/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026, said this: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, OnPay's [own page](https://onpay.com/payroll/software/payroll-software-and-free-setup/) said, on December 7, 2026: Says setup takes a few minutes and that its team can have a customer up and running in a matter of days.
 
@@ -13509,7 +13556,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Paychex: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paychex/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paychex's own [page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026, said this: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paychex's [own page](https://www.paychex.com/payroll/switch-payroll-companies) said, on December 7, 2026: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
 
@@ -13618,7 +13665,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Paylocity: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paylocity/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paylocity's own [page](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026, said this: Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paylocity's [own page](https://www.paylocity.com/resources/learn/articles/hris-implementation/) said, on December 7, 2026: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks.
 
@@ -13727,7 +13774,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs QuickBooks Payroll: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026, said this: Workforce Payroll: $50/month base + $7/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks.
 
@@ -13836,7 +13883,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-gusto/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
@@ -13865,7 +13912,7 @@ The first four rows are what ADP's own pages say about leaving it. The rest are 
 | Step | Whose page | What it said |
 |---|---|---|
 | Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
-| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
 | What Gusto asks for | Gusto | For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
@@ -13906,6 +13953,8 @@ The IRS lines on the authorization form, W-2s and keeping records are on [Do I n
 What ADP's own pages said about notice and fees:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 ### How long does Gusto say a switch from another provider takes?
 
@@ -13953,7 +14002,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Justworks?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-justworks/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
@@ -13976,7 +14025,7 @@ The first four rows are what ADP's own pages say about leaving it. The rest are 
 | Step | Whose page | What it said |
 |---|---|---|
 | Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
-| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
 | What Justworks asks for | Justworks | PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. ([help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 7, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
@@ -14017,6 +14066,8 @@ The IRS lines on the authorization form, W-2s and keeping records are on [Do I n
 What ADP's own pages said about notice and fees:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 ### How long does Justworks say a switch from another provider takes?
 
@@ -14072,7 +14123,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to QuickBooks Payroll?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
@@ -14097,7 +14148,7 @@ The first four rows are what ADP's own pages say about leaving it. The rest are 
 | Step | Whose page | What it said |
 |---|---|---|
 | Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
-| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
 | What QuickBooks Payroll asks for | QuickBooks Payroll | Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. ([quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 7, 2026) 2 more readings on [this site's QuickBooks Payroll page](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). |
@@ -14138,6 +14189,8 @@ The IRS lines on the authorization form, W-2s and keeping records are on [Do I n
 What ADP's own pages said about notice and fees:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 ### How long does QuickBooks Payroll say a switch from another provider takes?
 
@@ -14183,7 +14236,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
@@ -14212,7 +14265,7 @@ The first four rows are what ADP's own pages say about leaving it. The rest are 
 | Step | Whose page | What it said |
 |---|---|---|
 | Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
-| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
 | Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026) |
 | What Rippling asks for | Rippling | New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. ([rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026) 3 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
@@ -14254,6 +14307,8 @@ The IRS lines on the authorization form, W-2s and keeping records are on [Do I n
 What ADP's own pages said about notice and fees:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 ### How long does Rippling say a switch from another provider takes?
 
@@ -14301,7 +14356,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Gusto to Justworks?
 
 Source: https://payrollswitchguide.com/switch-from-gusto-to-justworks/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
@@ -14424,7 +14479,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Gusto to QuickBooks Payroll?
 
 Source: https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
@@ -14539,7 +14594,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Gusto to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-gusto-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own page comparing itself with Gusto said this about a move from Gusto to Rippling ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Asked how long a move from Gusto to Rippling takes, Rippling's comparison page says most companies migrate quickly with the help of a Rippling implementation manager, and that Rippling imports historical data, configures payroll and benefits, connects integrations and runs a parallel payroll for accuracy. It states no number of days or weeks there. Source: [rippling.com/compare/rippling-vs-gusto](https://www.rippling.com/compare/rippling-vs-gusto), read December 7, 2026.
 
@@ -14657,7 +14712,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paychex to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-gusto/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
 
@@ -14774,7 +14829,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paychex to QuickBooks Payroll?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-quickbooks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
 
@@ -14889,7 +14944,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paychex to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own pages said this about moving payroll history over from another provider such as Paychex ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
 
@@ -15015,7 +15070,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from QuickBooks Payroll to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
@@ -15140,7 +15195,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from QuickBooks Payroll to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own pages said this about moving payroll history over from another provider such as QuickBooks Payroll ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
 
@@ -15254,7 +15309,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from SurePayroll to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 

@@ -1,9 +1,9 @@
 # Do I need a parallel payroll run when I switch payroll providers?
 
 Source: https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the 19 payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the 19 payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -68,7 +68,7 @@ Remote's implementation article describes it as processing the month before go-l
 
 ### Is a parallel payroll run required, and which providers mention one?
 
-No IRS page this site has read requires one. On December 7, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
+No IRS page this site has read requires one. On December 8, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
 
 ### Can I run live payroll with both providers at the same time as a test?
 

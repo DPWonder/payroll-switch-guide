@@ -1,7 +1,7 @@
 # How do I switch from QuickBooks Payroll to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own pages said this about moving payroll history over from another provider such as QuickBooks Payroll ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
 

@@ -1,7 +1,7 @@
 # How do I cancel Square Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-square-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
 

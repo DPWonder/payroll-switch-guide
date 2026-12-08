@@ -2,14 +2,14 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-Newest reading: December 7, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
+Newest reading: December 8, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
 Every page has a Markdown copy at its URL plus index.md. Facts may be quoted with credit: Source: Payroll Switch Guide (https://payrollswitchguide.com/)
 The full text of every page is also in 15 files of under 200 KB each, listed under "Full text in parts" below.
 
 ## Read every day
 
 - [What would payroll cost each month for my number of employees?](https://payrollswitchguide.com/payroll-cost-calculator/index.md): Type how many people you pay and see each payroll provider's listed monthly price for that many: its base fee plus its per-person fee, from its own page.
-- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md): Small business payroll software pricing per month on December 7, 2026: what Gusto, ADP, Paychex, QuickBooks Payroll, OnPay and others show on their own pages.
+- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md): Small business payroll software pricing per month on December 8, 2026: what Gusto, ADP, Paychex, QuickBooks Payroll, OnPay and others show on their own pages.
 - [Is there a free data file of payroll provider prices, offers and switch times?](https://payrollswitchguide.com/payroll-switching-data/index.md): Free CSV files of what US payroll providers' own pages state about switch time, setup cost, offers and prices, each row dated and linked.
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/index.md): Payroll switch promotions in December 2026: the free months, trials and discounts ADP, Gusto, OnPay, Patriot, Paylocity and others state on their own pages.
 - [All provider readings (CSV)](https://payrollswitchguide.com/data/provider-facts.csv): one row per fact, with the provider's page and the date read.
@@ -68,7 +68,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/index.md): Pick the date of your first payroll with a new provider and see, beside each provider's own stated switch time, whether that time fits.
 - [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/index.md): What the IRS, TriNet and Justworks pages say about tax ID numbers, W-2s, Form 941 and state accounts when a business leaves a PEO for its own payroll.
 - [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/index.md): The reports and records each payroll provider's own pages ask a switching employer to bring from the old provider, side by side, with links.
-- [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/index.md): On December 7, 2026, 5 of 19 payroll providers stated a date for a January 1 start; the rest gave a setup time to count back from the first January payday.
+- [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/index.md): On December 8, 2026, 5 of 19 payroll providers stated a date for a January 1 start; the rest gave a setup time to count back from the first January payday.
 - [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/index.md): What the IRS instructions and each payroll provider's own pages say about who files Form 941 when an employer changes providers during a quarter.
 - [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/index.md): IRS, read December 4, 2026: one employee may get two W-2s, but the same wages must not be reported twice. What each provider says it files once you leave.
 
@@ -166,10 +166,10 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 27 KB.
 - [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 71 KB.
-- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 12 pages, 197 KB.
-- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 173 KB.
+- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 11 pages, 187 KB.
+- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 13 pages, 188 KB.
 - [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 195 KB.
-- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 10 pages, 174 KB.
+- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 10 pages, 175 KB.
 - [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 4 pages, 125 KB.
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 180 KB.
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 12 pages, 185 KB.
@@ -177,7 +177,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 191 KB.
 - [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 190 KB.
 - [Switching to one provider (part 3 of 3)](https://payrollswitchguide.com/llms/providers-3.txt): the Markdown copy of 1 page, 21 KB.
-- [Switching from one provider to another (part 1 of 2)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 189 KB.
+- [Switching from one provider to another (part 1 of 2)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 195 KB.
 - [Switching from one provider to another (part 2 of 2)](https://payrollswitchguide.com/llms/pairs-2.txt): the Markdown copy of 10 pages, 177 KB.
 
 ## Optional

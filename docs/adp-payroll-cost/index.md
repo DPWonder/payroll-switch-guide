@@ -1,7 +1,7 @@
 # How much does ADP cost per month?
 
 Source: https://payrollswitchguide.com/adp-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own [pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) showed no dollar price for any plan; it asks for a quote. Other ADP products showed a price on ADP's own pages: Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. (That line is from [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 7, 2026.) ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. (That line is from [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.) What the pricing page showed, as read: Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales).
 
@@ -89,7 +89,7 @@ The same reading for every provider this site reads, on one page: [Do payroll pr
 
 ### How much does ADP cost per employee?
 
-No line read from ADP's pages on December 7, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from ADP's pages on December 8, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
 

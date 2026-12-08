@@ -37,13 +37,32 @@ done
 if [ $live = yes ]; then echo "Published and live."; else echo "PUSHED BUT NOT LIVE: GitHub's deploy did not succeed ($st). Run ./publish.sh again later."; exit 0; fi
 # Tell search engines only once the pages answer (a ping before the deploy can hand a crawler a 404).
 $PY - <<'PY'
-import json, os, urllib.request
+import json, os, time, urllib.request
 cfg = json.load(open("site.json"))
 site = f"https://{cfg['host']}{cfg['base']}"
 urls = [l.strip() for l in open("changed-urls.txt")] if os.path.exists("changed-urls.txt") else []
 urls = [u for u in urls if u]
+# One ping per page per 6 hours (indexnow.org FAQ: "Avoid submitting the same URL many times a day"; on 12-07 the
+# site sent about 300 pings for 128 pages, up to 12 for one page). A page changed again inside its 6 hours waits in
+# owner/indexnow-sent.json and goes with the first publish after its window, so no change is lost.
+STATE, GAP = "owner/indexnow-sent.json", 6 * 3600
+try:
+    st = json.load(open(STATE))
+except (OSError, ValueError):
+    st = {}
+sent, waiting, now = st.get("sent", {}), set(st.get("waiting", [])) | set(urls), time.time()
+urls = sorted(u for u in waiting if now - sent.get(u, 0) >= GAP)
+held = sorted(waiting - set(urls))
+if held:
+    print(f"IndexNow: {len(held)} pages pinged under 6 hours ago wait for the next publish.")
+def save(ok):
+    if ok:
+        sent.update({u: now for u in urls})
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    json.dump({"sent": sent, "waiting": held if ok else sorted(waiting)}, open(STATE, "w"), indent=0, sort_keys=True)
 if not urls:
-    print("No page changed; search engines not notified.")
+    save(True)
+    print("No page due; search engines not notified.")
     raise SystemExit
 body = json.dumps({"host": cfg["host"], "key": cfg["indexnow_key"],
                    "keyLocation": f"{site}{cfg['indexnow_key']}.txt", "urlList": urls}).encode()
@@ -51,8 +70,10 @@ req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                              headers={"Content-Type": "application/json; charset=utf-8"})
 try:
     print("Search engines notified (IndexNow):", urllib.request.urlopen(req, timeout=30).status, f"({len(urls)} pages)")
+    save(True)
 except Exception as e:
     print("IndexNow ping failed:", e)
+    save(False)
 PY
 
 # Brave (the search behind Claude) takes pages only by hand, so publishing does it: the new pages and the ones whose

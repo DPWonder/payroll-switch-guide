@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 12 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # Can I change my pay schedule when I switch payroll providers?
 
@@ -121,9 +121,9 @@ This page is information, not tax, legal or payroll advice.
 # Can I switch payroll providers mid-year?
 
 Source: https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, the pages read said yes: 18 of the 19 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 8, 2026, the pages read said yes: 18 of the 19 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 What changes mid-year is the paperwork: the new provider needs the pay history for the year so far, and you and both providers have to agree who files each return. This page lists what each provider said and what the IRS says. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -201,7 +201,7 @@ A payroll service provider files under your own employer identification number, 
 
 ### Can I switch payroll providers in the middle of a quarter?
 
-None of the provider pages read on December 7, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it. For a start in January, February or March 2027, what each provider's pages say is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
+None of the provider pages read on December 8, 2026 said it is not allowed, and 18 of 19 described what a mid-year or mid-quarter switch needs. The IRS instructions say to file Form 941 only once for each quarter, so agree with both providers who files it. For a start in January, February or March 2027, what each provider's pages say is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 
 ### Do my employees' tax wage bases restart if I switch mid-year?
 
@@ -227,11 +227,13 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel ADP RUN payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-adp-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
 Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+
+**Is there a fee?** ADP's [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026, named no early termination or cancellation fee and asked for at least 30 days' written notice; the charges ADP's pages did name are in the table under "Is there a fee to cancel ADP RUN?" below.
 
 This page states what ADP's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -240,6 +242,21 @@ ADP's public pages gave terms, not steps. No step-by-step cancellation page was 
 What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/), How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
+
+## Is there a fee to cancel ADP RUN? What ADP's own pages name
+
+The RUN terms in force on December 7, 2026 were effective February 12, 2026. The charges ADP's own pages named around leaving are in this table, each with its page and the day it was read. The fee that applies to a business is the one in its own ADP agreement.
+
+| Question | What ADP's own page said | Page, and the day it was read |
+|---|---|---|
+| How do I cancel? | Either side can end the agreement at any time with at least 30 days' prior written notice. No step-by-step cancellation page was found. | [RUN terms, Section 12 A](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Is there a cancellation or early termination fee? | None is named in the terms. | [RUN terms, Section 12](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Is there a long-term contract? | The pricing page's FAQ said there is no long-term contract with RUN and a client can cancel at any time. | [ADP payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), December 7, 2026 |
+| What is still owed after notice? | Fees already invoiced stay payable. | [RUN terms, Section 12](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| What if no payroll is run before the agreement ends? | The client pays any maintenance fees or charges for a 30-day period with no payroll processed (not for digital purchasers of online payroll subscriptions). No amount is given. | [RUN terms, Section 4 A](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 8, 2026 |
+| What about a rented timeclock? | It is returned at the client's expense within 30 days, or bought at retail price. | [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Do year-end W-2s and 1099s cost extra? | The pricing page's feature table said W-2 and 1099 forms carry an additional fee. No amount is shown. | [ADP payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), December 7, 2026 |
+| Who files after I leave? | Not stated. The terms said the client stays responsible for timely filing and payment of payroll taxes. | [RUN terms, tax services clause](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
 
 ## How ADP says to cancel
 
@@ -250,6 +267,8 @@ Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if 
 ## Notice and fees ADP states
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 The notice and any fee that apply to a business are the ones in its own ADP agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
@@ -310,6 +329,8 @@ What ADP's own pages said about notice and fees:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
 
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
+
 ### Can I still get W-2s after cancelling ADP?
 
 What ADP's own pages said about records and forms after a customer cancels:
@@ -331,6 +352,8 @@ Not stated: the terms do not say who files the quarter's returns or the year's W
 ADP's pages put notice and fees together, so the readings are the same ones:
 
 At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 8, 2026.
 
 The notice that binds a business is the one in its own ADP agreement, which this site has not read.
 
@@ -354,7 +377,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Buddy Punch payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-buddy-punch-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Buddy Punch's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Subscriptions renew until cancelled. An administrator goes to Settings > Billing on a desktop, clicks Cancel Account, gives feedback, clicks Complete Cancellation, then Confirm & Cancel. No payroll-specific cancellation steps are given. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
 
@@ -478,7 +501,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Deel Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-deel-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 7, 2026.
 
@@ -599,7 +622,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Gusto payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-gusto-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
@@ -745,7 +768,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Justworks Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-justworks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Justworks's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 7, 2026.
 
@@ -870,7 +893,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel OnPay payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-onpay-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
 
@@ -995,7 +1018,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Patriot payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-patriot-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Patriot Software's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account, at any time: Settings > Manage Subscription > Add or Cancel Software, click the active product, pick a reason, answer the follow-up questions and Save Changes. Enter every payroll you still need first; after cancelling, no more payrolls can be entered. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
 
@@ -1134,7 +1157,7 @@ This page is information, not tax, legal or payroll advice.
 # What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
 
@@ -1255,7 +1278,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Paycor payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paycor-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
 
@@ -1362,124 +1385,5 @@ Every statement from Paycor above links the page of Paycor's it was read from.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Paycor? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# How do I cancel Paylocity payroll, and is there a fee?
-
-Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
-Checked: 2026-12-07
-
-On December 7, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
-
-This page states what Paylocity's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Paylocity agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-Paylocity's public pages did not state most of what this page looks for: no steps for ending the service, no notice period, and nothing on who files after a client leaves. Its Service Specific Terms point to a Subscription Services Agreement that was not found on a public page. For a customer, its own signed agreement is the document to read.
-
-What Paylocity's pages say about switching to it, with its prices, is on [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). What Paylocity's own pages show about its price, read every day, is on [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/).
-
-## How Paylocity says to cancel
-
-Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
-
-## Notice and fees Paylocity states
-
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-The notice and any fee that apply to a business are the ones in its own Paylocity agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
-
-## Your records and your employees' access after you cancel Paylocity
-
-Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 7, 2026.
-
-Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
-
-The reports to save while the account still opens are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who files the quarter's returns and the year's W-2s after you leave Paylocity
-
-Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-What the IRS and every provider's pages say on these two filings is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) What each provider's pages say it charges for year-end W-2s and 1099s, including when you leave before December 31, is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
-
-## What the IRS says stays with the employer
-
-These lines are from the IRS pages this site reads. They apply whichever provider is being cancelled.
-
-- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-
-More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
-
-## Before you cancel
-
-Each line repeats something in the readings above. None of it is advice.
-
-- Paylocity's terms name a paid "Extended Access" option without describing it, so what it covers is a question for Paylocity.
-- Paylocity's employee support page said former employees get past pay stubs and W-2s from the employer's HR department, not from Paylocity.
-- The terms said On-Demand Pay may be switched off ahead of the end date, and that leased timekeeping equipment goes back at the client's cost.
-- No public Paylocity page said who files the quarter's returns or the year's W-2s after a client leaves, which leaves that to be settled with Paylocity in writing.
-- The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who should not switch now
-
-- An employer with a payroll still in progress in Paylocity, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Paylocity agreement for the notice it has to give and anything charged at the end. What Paylocity's public pages said is under "Notice and fees Paylocity states" above.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paylocity. What Paylocity's pages said about access after cancelling is above.
-- An employer in the middle of a quarter that has not settled, in writing, who files that quarter's Form 941 and state returns and who issues the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: that is a question for an accountant, not for a website.
-
-## Quick answers
-
-### Is there a fee to cancel Paylocity?
-
-What Paylocity's own pages said about notice and fees:
-
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-### Can I still get W-2s after cancelling Paylocity?
-
-What Paylocity's own pages said about records and forms after a customer cancels:
-
-Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 7, 2026.
-
-Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
-
-What Paylocity's own pages said about who files after a customer leaves:
-
-Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-### How much notice does Paylocity ask for?
-
-Paylocity's pages put notice and fees together, so the readings are the same ones:
-
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
-
-The notice that binds a business is the one in its own Paylocity agreement, which this site has not read.
-
-## Sources
-
-Every statement from Paylocity above links the page of Paylocity's it was read from.
-
-- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
-- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
-- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Leaving Paylocity? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

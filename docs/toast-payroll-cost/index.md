@@ -1,7 +1,7 @@
 # How much does Toast Payroll cost per month?
 
 Source: https://payrollswitchguide.com/toast-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com/pricing) showed this price: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract.
 

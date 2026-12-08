@@ -1,7 +1,7 @@
 # How do I switch from SurePayroll to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
 

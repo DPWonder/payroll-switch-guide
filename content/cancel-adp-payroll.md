@@ -9,6 +9,8 @@ description: What ADP's own pages say about cancelling: how to cancel, notice an
 ---
 On {{pday:adp,leaving_how_to_cancel}}, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:adp,leaving_how_to_cancel}}
 
+**Is there a fee?** ADP's [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026, named no early termination or cancellation fee and asked for at least 30 days' written notice; the charges ADP's pages did name are in the table under "Is there a fee to cancel ADP RUN?" below.
+
 This page states what ADP's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ADP's public pages gave terms, not steps. No step-by-step cancellation page was found, and the RUN terms did not say who files the quarter's returns or the year's W-2s after a client leaves. The sections below say so where it applies.
@@ -16,6 +18,21 @@ ADP's public pages gave terms, not steps. No step-by-step cancellation page was 
 What ADP's pages say about switching to it, with its prices, is on [How do I switch to ADP, and what does it need from my old provider?](/switch-to-adp/). What ADP's own pages show about its price, read every day, is on [How much does ADP cost per month?](/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](/switch-from-adp-to-gusto/), [How do I switch from ADP to Paychex?](/switch-from-adp-to-paychex/), [How do I switch from ADP to QuickBooks Payroll?](/switch-from-adp-to-quickbooks-payroll/), [How do I switch from ADP to OnPay?](/switch-from-adp-to-onpay/), [How do I switch from ADP to Rippling?](/switch-from-adp-to-rippling/).
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](/roll-by-adp-cost/)
+
+## Is there a fee to cancel ADP RUN? What ADP's own pages name
+
+The RUN terms in force on December 7, 2026 were effective February 12, 2026. The charges ADP's own pages named around leaving are in this table, each with its page and the day it was read. The fee that applies to a business is the one in its own ADP agreement.
+
+| Question | What ADP's own page said | Page, and the day it was read |
+|---|---|---|
+| How do I cancel? | Either side can end the agreement at any time with at least 30 days' prior written notice. No step-by-step cancellation page was found. | [RUN terms, Section 12 A](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Is there a cancellation or early termination fee? | None is named in the terms. | [RUN terms, Section 12](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Is there a long-term contract? | The pricing page's FAQ said there is no long-term contract with RUN and a client can cancel at any time. | [ADP payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), December 7, 2026 |
+| What is still owed after notice? | Fees already invoiced stay payable. | [RUN terms, Section 12](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| What if no payroll is run before the agreement ends? | The client pays any maintenance fees or charges for a 30-day period with no payroll processed (not for digital purchasers of online payroll subscriptions). No amount is given. | [RUN terms, Section 4 A](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 8, 2026 |
+| What about a rented timeclock? | It is returned at the client's expense within 30 days, or bought at retail price. | [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
+| Do year-end W-2s and 1099s cost extra? | The pricing page's feature table said W-2 and 1099 forms carry an additional fee. No amount is shown. | [ADP payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), December 7, 2026 |
+| Who files after I leave? | Not stated. The terms said the client stays responsible for timely filing and payment of payroll taxes. | [RUN terms, tax services clause](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), December 7, 2026 |
 
 ## How ADP says to cancel
 

@@ -1,7 +1,7 @@
 # Who files Form 941 for the quarter I switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, payroll providers' own pages described four ways to settle the quarter of a switch: the employer settles which provider files it (Paychex, Paylocity), in writing for Paycom and Patriot Software; each provider files for the payrolls it ran (SurePayroll); the new provider takes the quarter's unemployment taxes (OnPay, Justworks Payroll, Toast Payroll); or the old provider refunds the quarter's tax money and the new one collects it again (Rippling's 2021 switch guide, Square's blog) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 

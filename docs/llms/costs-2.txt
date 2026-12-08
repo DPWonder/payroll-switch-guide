@@ -7,7 +7,7 @@ The full text of 7 pages, one after another. Every page: https://payrollswitchgu
 # How much does Remote cost per month?
 
 Source: https://payrollswitchguide.com/remote-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 6 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -134,7 +134,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Rippling cost per month?
 
 Source: https://payrollswitchguide.com/rippling-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) showed these prices: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. (That line is from [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.)
 
@@ -265,7 +265,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Square Payroll cost per month?
 
 Source: https://payrollswitchguide.com/square-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Square Payroll's own [pricing page](https://squareup.com/us/en/payroll/pricing) showed these prices: Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown).
 
@@ -392,7 +392,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does SurePayroll cost per month?
 
 Source: https://payrollswitchguide.com/surepayroll-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, SurePayroll's own [pricing page](https://www.surepayroll.com/pricing) showed these prices: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. (That line is from [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 7, 2026.) All 4 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -535,7 +535,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Toast Payroll cost per month?
 
 Source: https://payrollswitchguide.com/toast-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com/pricing) showed this price: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract.
 
@@ -626,7 +626,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does TriNet cost per month?
 
 Source: https://payrollswitchguide.com/trinet-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pricing) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: PEO pricing page: flat per-employee-per-month (PEPM) admin fee, never a percent of payroll; 'Get My Quote'.
 
@@ -712,7 +712,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Wave Payroll cost per month?
 
 Source: https://payrollswitchguide.com/wave-payroll-cost/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 7, 2026.)
 

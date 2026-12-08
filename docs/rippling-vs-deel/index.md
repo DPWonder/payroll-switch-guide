@@ -1,7 +1,7 @@
 # Rippling vs Deel: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-deel/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Deel's own [pricing page](https://www.deel.com/pricing/), read December 7, 2026, said this: Deel Payroll: US: $29 per employee per month (self-service). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Deel's [own page](https://www.deel.com/blog/switching-payroll-companies/) said, on December 7, 2026: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity.
 

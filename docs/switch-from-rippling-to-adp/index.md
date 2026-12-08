@@ -1,7 +1,7 @@
 # How do I switch from Rippling to ADP?
 
 Source: https://payrollswitchguide.com/switch-from-rippling-to-adp/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
 

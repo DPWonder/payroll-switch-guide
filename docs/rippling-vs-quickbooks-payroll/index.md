@@ -1,7 +1,7 @@
 # Rippling vs QuickBooks Payroll: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026, said this: Workforce Payroll: $50/month base + $7/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 7, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks.
 

@@ -19,9 +19,25 @@ On {{pday:rippling,plan}}, this site read Rippling's own [pricing page]({{purl:r
 
 Rippling's page said its final cost depends on the other products added. Both sides' readings, every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
+{{cost:gusto,listed}} Rippling's figure is a "starting at" price, so this page gives it no total.
+
 Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not rank the two or say which suits a business; the terms that apply to a business are in its own agreement with the provider, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/). A switch between the two, step by step from their own pages, is on [How do I switch from Gusto to Rippling?](/switch-from-gusto-to-rippling/) and [How do I switch from Rippling to Gusto?](/switch-from-rippling-to-gusto/).
+
+## Rippling and Gusto at a glance: pricing, payroll runs, states, forms and a mid-year switch
+
+Each cell restates one reading from that provider's own page, linked, with the day it was read. It is a list of what each page said, not a ranking.
+
+| Topic | Rippling's own page | Gusto's own page |
+|---|---|---|
+| How it prices | Price depends on the number of employees and the products selected; quote only. Most products are per employee per month and some carry a monthly base fee ([rippling.com/pricing](https://www.rippling.com/pricing), December 7, 2026). | Three named plans, each a monthly base fee plus a fee per person; month-to-month, no contract, cancel anytime ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| How often payroll can run | As often as needed at no extra charge ([rippling.com/products/payroll](https://www.rippling.com/products/payroll), December 7, 2026). | Unlimited payroll runs ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| Payroll in more than one state | No extra charge for running payroll in multiple states; no minimum headcount ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), December 7, 2026). | Simple is basic payroll in one state; Plus lists multi-state payroll ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| Year-end W-2s and 1099s | Rippling files them at year end and gives staff digital copies; printing and mailing costs a fee, amount not stated ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), December 7, 2026). | Gusto lists Forms W-2, 1099, 940, 941 and 8974 among the forms it files; its switching page says filing W-2s is included at no extra fee ([gusto.com/product/pricing](https://gusto.com/product/pricing), December 7, 2026). |
+| Switching mid-year | A switch can happen at any time, including mid-year ([rippling.com/pricing](https://www.rippling.com/pricing), December 7, 2026). | Allowed at any time. The prior provider files completed quarters; Gusto files from the quarter that holds its first check date ([Gusto help article](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), December 6, 2026). |
+| This year's payroll history | Rippling says it can import and analyze year-to-date payroll data from the previous provider; no fee for this is stated ([rippling.com/pricing](https://www.rippling.com/pricing), December 7, 2026). | Payrolls run earlier in the year are entered during account setup, check date by check date ([Gusto help article](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), December 7, 2026). |
+| W-2s for wages the old provider paid | Not stated on the small-business page ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), December 7, 2026). | Gusto issues the year-end forms covering wages paid by both providers, provided complete year-to-date data is entered; one W-2 per employee per year ([Gusto help article](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), December 7, 2026). |
 
 ## Rippling: what its own pages say
 

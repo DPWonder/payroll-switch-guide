@@ -7,13 +7,13 @@ dated: reading
 checked: 2026-12-04
 description: Small business payroll software pricing per month on {{n:day}}: what Gusto, ADP, Paychex, QuickBooks Payroll, OnPay and others show on their own pages.
 ---
-On {{n:day}}, {{n:priced}} of the {{n:n}} payroll providers this site reads showed a dollar price on their own public pages and {{n:unpriced}} showed none. Gusto's Simple plan showed $49 a month plus $7 per person (read {{pday:gusto,plan}}), and Paychex showed plans starting at $65 a month plus $8 per employee (read {{pday:paychex,plan}}); ADP's payroll plans (read {{pday:adp,plan}}) and Paylocity (read {{pday:paylocity,plan}}) showed no price, while ADP's separate payroll app, [Roll by ADP](/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page]({{purl:adp,price_of_other_product}}) (read {{pday:adp,price_of_other_product}}) ([every reading, with the provider's page linked]({{site}}data/pricing-history.csv)).
+On {{n:day}}, {{range:listed}} ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked]({{site}}data/pricing-history.csv)). {{n:priced}} of the {{n:n}} payroll providers this site reads showed a dollar price on their own public pages and {{n:unpriced}} ({{n:unpriced_names}}) showed none; ADP's separate payroll app, [Roll by ADP](/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page]({{purl:adp,price_of_other_product}}) (read {{pday:adp,price_of_other_product}}).
 
 The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures; a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On {{n:day}}, {{range:listed}} ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. {{n:priced}} of the {{n:n}} payroll providers this site reads published a dollar price and {{n:unpriced}} did not. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
+On {{n:day}}, {{range:listed}} ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
 
 {{list:starts}}
 

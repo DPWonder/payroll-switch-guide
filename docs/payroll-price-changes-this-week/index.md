@@ -1,9 +1,9 @@
 # What changed in payroll prices and offers this week?
 
 Source: https://payrollswitchguide.com/payroll-price-changes-this-week/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
-On December 7, 2026, this site read the pricing and offer pages of 19 US payroll providers and logged each change it saw, newest first, with the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The newest change in the log:
+On December 8, 2026, this site read the pricing and offer pages of 19 US payroll providers and logged each change it saw, newest first, with the day it was read ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The newest change in the log:
 
 - December 5, 2026: Deel: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
 

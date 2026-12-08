@@ -1,7 +1,7 @@
 # How do I switch from Gusto to ADP?
 
 Source: https://payrollswitchguide.com/switch-from-gusto-to-adp/
-Checked: 2026-12-07
+Checked: 2026-12-08
 
 On December 7, 2026, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
 
