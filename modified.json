@@ -12,8 +12,8 @@
   "modified": "2026-12-05T05:48:49-08:00"
  },
  "buddy-punch-payroll-cost": {
-  "hash": "35152ac126b07ae2b262a4fa95ce3933",
-  "modified": "2026-12-07T15:16:17-08:00"
+  "hash": "7a2c9b6f1891790a8e394ef29f979974",
+  "modified": "2026-12-07T18:33:08-08:00"
  },
  "can-i-change-my-pay-schedule-when-i-switch-payroll-providers": {
   "hash": "9c16e44698ed66785d85113b9223237a",
@@ -26,6 +26,10 @@
  "cancel-adp-payroll": {
   "hash": "8880dc11cb63904e7f6f11bdfff102e7",
   "modified": "2026-12-07T14:13:26-08:00"
+ },
+ "cancel-buddy-punch-payroll": {
+  "hash": "3611042948e7e90b78c2cefe931ecad1",
+  "modified": "2026-12-07T18:33:08-08:00"
  },
  "cancel-deel-payroll": {
   "hash": "b7857bb846943ebf0f653972582996c1",
@@ -176,8 +180,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "5a378c0aada1bd46c6a0f382756742fe",
-  "modified": "2026-12-07T16:29:08-08:00"
+  "hash": "01d53fa013a5e258b122d3f8ea050596",
+  "modified": "2026-12-07T18:33:08-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "0e47e0f9706200686292cb109b39dc69",
@@ -488,8 +492,8 @@
   "modified": "2026-12-07T15:03:06-08:00"
  },
  "switch-to-buddy-punch": {
-  "hash": "9f257ed74d846c62ce54db324b5ed99b",
-  "modified": "2026-12-07T11:45:38-08:00"
+  "hash": "d8e0dec361165f8c6cdfae54df4fa19d",
+  "modified": "2026-12-07T18:33:08-08:00"
  },
  "switch-to-deel": {
   "hash": "98d9ac3b4e2ea2b081430af467f0c805",
