@@ -4,6 +4,218 @@
 
 The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
+# Do payroll providers charge a setup fee when I switch?
+
+Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
+Checked: 2026-12-07
+
+On December 7, 2026, some payroll providers' own pages said they charge no setup fee and some named one: this site's readings of 19 providers' public pages showed 9 saying setup or onboarding is free or carries no fee: Gusto, Rippling, OnPay, Justworks, Patriot Software, SurePayroll, Remote, Wave Payroll and Buddy Punch. Three named a setup or implementation fee without an amount: Paycom said a one-time implementation fee is included in its quote, Paylocity's offer terms listed implementation and setup fees, and Remote's terms of service named a one-time implementation fee although its pricing page said there are none. The other 8 stated no setup fee amount ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
+
+## Setup fee by provider, as each one's own page states it
+
+One line per provider, A to Z, with the page and the day it was read. "Not stated" means the pages read gave no setup fee either way; ask that provider for a written quote.
+
+| Provider | What its own page says about a setup fee | Source, read |
+|---|---|---|
+| [ADP](https://payrollswitchguide.com/switch-to-adp/) | Not stated. Its cost FAQ says costs vary with payroll frequency, headcount and services; its implementation experts guide the move | [ADP: switching to ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026 |
+| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | No setup fees (pricing page FAQ) | [Buddy Punch pricing](https://buddypunch.com/pricing/), read December 7, 2026 |
+| [Deel](https://payrollswitchguide.com/switch-to-deel/) | Not stated. Deel's Payroll Implementation Manager imports prior-provider payroll data | [Deel US payroll](https://www.deel.com/solutions/payroll/us/), read December 7, 2026 |
+| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | "Free account setup" (pricing page); no extra fees for setup (switching page). State tax registration is a separately priced service | [Gusto pricing](https://gusto.com/product/pricing), read December 7, 2026; [Gusto's switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026 |
+| [Justworks](https://payrollswitchguide.com/switch-to-justworks/) | No additional fees to get set up (pricing page). Payroll-only: state tax account registration for an extra fee, amount not stated | [Justworks pricing](https://www.justworks.com/pricing), read December 7, 2026 |
+| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | Account setup and data migration at no charge; no implementation fees listed | [OnPay pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026 |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | No setup fees; free payroll setup assistance on both payroll plans | [Patriot pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026 |
+| [Paychex](https://payrollswitchguide.com/switch-to-paychex/) | Not stated. Implementation specialists set up the account and process the first few payrolls | [Paychex: switch payroll companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026 |
+| [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | A one-time implementation fee, included in the quote; no amount shown | [Paycom pricing](https://www.paycom.com/pricing/), read December 7, 2026 |
+| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | No setup fee amount shown on the under-50 plan cards | [Paycor's switching article](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026 |
+| [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/) | Its new-client promotion terms list implementation fees and setup fees among charges the free month does not cover; no amounts, and not said to apply to every client | [Paylocity promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026 |
+| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | No separate setup fee shown. On Workforce Elite a payroll expert completes setup | [QuickBooks Payroll pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026 |
+| [Remote](https://payrollswitchguide.com/switch-to-remote/) | No setup or onboarding fees (pricing FAQ); its Terms of Service name a flat one-time Implementation Fee per entity, amount not on that page | [Remote pricing](https://remote.com/pricing) and [Terms of Service](https://remote.com/policy/terms-of-service), read December 7, 2026 |
+| [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | Implementation Manager guidance free of charge; a consultative implementation service for complex needs, price not stated | [Rippling for small businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
+| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | No setup, onboarding or migration fee shown on the pricing page; live support for account setup included on both plans | [Square Payroll pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026 |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Setup specialists at no charge; "Free onboarding support" on the plan card | [SurePayroll's switching article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) and [pricing](https://www.surepayroll.com/pricing), read December 7, 2026 |
+| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Not stated in the help articles read | [Toast Payroll onboarding](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026 |
+| [TriNet](https://payrollswitchguide.com/switch-to-trinet/) | Not stated for TriNet; its pricing FAQ says many PEOs charge a one-time onboarding or implementation fee | [TriNet PEO pricing](https://www.trinet.com/peo/pricing), read December 7, 2026 |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | "No set-up fees" (payroll page) | [Wave Payroll](https://www.waveapps.com/payroll), read December 7, 2026 |
+
+## What each provider says about setup and its cost
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Offer page: under 10 employees get Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Dedicated Migration Support, where a specialist enters employee data, payroll history and deductions (valued at $349). Both free if switching by December 11, 2026. Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 7, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex staff do it: sales representatives help gather the information; implementation specialists set up the account and process the first few payrolls. Any fee for setup or for bringing over history: not stated. Small-business page says onboarding can be done on your own or with an implementation specialist, whether switching or starting fresh. Cost: not stated. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 7, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 7, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), [rippling.com/implementation](https://www.rippling.com/implementation), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-who_does_setup_and_cost">Request a quote from Rippling (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. PEO: customer completes application and invites employees; an onboarding associate makes contact within a couple of days of the start date request and guides to first payroll. Setup fee: not stated. Payroll-only: customer enters data itself; a team member walks through onboarding by email or Zoom (onboarding@payroll.justworks.com). Setup fee: not stated. Payroll-only: for an extra fee Justworks will do the company's state tax account registration; the amount is not stated. Source: [justworks.com/pricing](https://www.justworks.com/pricing), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** The customer does the setup in Square Dashboard and supplies the prior payroll history. No setup, onboarding or migration fee is shown on the pricing page; 'Live support for account setup' is listed as Included on both plans. Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. 2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 7, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Free payroll setup on request: Patriot will enter employee data and year-to-date payroll information. Sign up for the free trial first, then call 877-968-7147 option 2, email success@patriotsoftware.com or use chat. Otherwise do it yourself in the wizard. Pricing page says no setup fees or other hidden fees; free payroll setup assistance listed as a feature of both payroll plans (help entering employee data and year-to-date payroll information). Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge. The customer enters company, employee, tax ID and bank details and confirms accuracy before going live. Pricing page plan card lists 'Free onboarding support'; its sign-up steps say the customer adds company, employee, bank and tax information, and that onboarding support is always free. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 4, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Two modes: Self-Serve (customer runs payroll itself) and Managed (a dedicated Deel Payroll Manager handles and oversees payroll). Prior-provider payroll data is imported by Deel's Payroll Implementation Manager. Setup or implementation fee: not stated. 'White Glove Implementation': Deel structures and imports employee data, configures the platform, runs a parallel run and supports the first live cycle, for eligible customers via the sales contact. Price not stated. Not US-specific. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), [help.letsdeel.com/hc/en-gb/articles/52166402743569-White-...](https://help.letsdeel.com/hc/en-gb/articles/52166402743569-White-Glove-Implementation), read December 7, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** A dedicated Implementation Specialist runs the project and the first live payroll (hypercare), then hands over to Remote's Payroll Operations team. The customer supplies data and documents and approves each payroll. No cost for this is stated in the article. Pricing FAQ says there are no setup or onboarding fees and the platform is included at no extra cost on every plan. Under US Global Payroll the company stays the legal employer and stays responsible for employment compliance and Form I-9; it must supply accurate data, approve payroll by the deadlines and keep funds in its own bank account for wages and taxes. Terms of Service (last updated August 3, 2026), Payroll Services fees: a flat one-time Implementation Fee for each entity Remote onboards, plus the monthly fee per payroll employee. The amount is not on this page; the pricing page FAQ says there are no setup or onboarding fees. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [remote.com/pricing](https://remote.com/pricing), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor's switching article says its implementation team handles data migration and parallel processing. No setup fee amount is shown on the under-50 plan cards. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 7, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Dedicated Paycom implementation team, training of whole company 'at no added cost'; pricing FAQ says a one-time implementation fee is included in the quote and ongoing specialist support is at no cost. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 7, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-who_does_setup_and_cost">Try Buddy Punch (referral link)</a>
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+## Costs a switch can bring that are not a setup fee
+
+The readings above and the providers' other pages point to a few more places where money can come into a switch.
+
+- The monthly price itself. Every published plan price is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+- Entering this year's pay history. Some providers' pages say their staff do it at no charge, and some leave it to the customer. Each provider's wording is above and on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- State tax account registration. Some of the pages quoted above name it as a service with its own price.
+- Leaving the old provider. Several providers' own pages say to read your current contract for a notice period and for any charge for ending early. Where this site has read a provider's own terms for leaving it, they are on that provider's page under "If you later leave".
+- Year-end forms. Several providers' own pages name a charge for W-2 and 1099 forms: a yearly fee, a fee per mailed form, or a fee for filing after you leave. Each one's wording is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/), and who files them after a switch is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- What an offer leaves out. Free months and discounts are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/), each with the terms the provider stated.
+
+## What a setup fee does not change
+
+A free setup does not move any duty to the provider. The IRS pages say:
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- If the third party does not pay, IRS may charge penalties and interest to the employer's account. The employer owes all tax, penalties and interest, and may also be held personally liable for certain unpaid federal taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+
+## Who should not switch now
+
+- An employer that has no written quote from the new provider covering setup, entry of this year's pay history, state registrations and year-end forms.
+- An employer that has not read the notice and termination terms in its current contract.
+- An employer counting on an offer whose terms page it has not read.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Is there a fee to switch payroll providers?
+
+It depends on the provider. On December 7, 2026, 9 of the 19 providers in this site's readings said on their own pages that setup or onboarding is free or carries no fee, 3 named a setup or implementation fee without an amount, and the rest stated no figure. Each one's wording is on this page with a link to its source.
+
+### Do payroll providers charge to move my payroll history over?
+
+Some providers' own pages say their staff enter this year's pay history at no charge, and some leave the entry to the customer. Each provider's wording is on this page with a link to its source.
+
+### Will my old payroll provider charge me for leaving?
+
+That is set by your contract with it. Several providers' own pages say to read the current contract for a notice period and for any charge for ending early before you set a date.
+
+## Sources
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Do tax wage bases restart when I join or leave a PEO mid-year?
+
+Source: https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/
+Checked: 2026-12-02
+
+On December 2, 2026, the IRS regulation for certified professional employer organizations (CPEOs) said that when an employer enters a CPEO contract for a work site employee, the employer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over, and that the roles reverse when the contract ends ([IRS, Internal Revenue Bulletin 2019-24](https://www.irs.gov/irb/2019-24_IRB)).
+
+So with a certified PEO the bases do not restart for a work site employee, in either direction. For a PEO that is not certified, no IRS page this site has read gives a plain answer, and the general rule is that each employer has its own wage base. This page lists what the IRS and Social Security pages said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## The general rule: each employer has its own wage base
+
+- General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
+- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+Whether a base restarts decides whether pay from earlier in the year counts toward it.
+
+Moving between two payroll service providers does not raise the question, because both act under the employer's own number:
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+
+That case is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+
+## Joining or leaving a certified PEO (CPEO)
+
+- Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- No carry-over for a covered employee who is not a work site employee at any time in the calendar quarter the CPEO contract starts or ends. For that employee the CPEO starts a new annual wage base and withholding threshold. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
+- A CPEO is generally solely liable for employment taxes on pay it remits to work site employees; CPEO and customer may both be liable for non-worksite employees. Form 8973 tells IRS a contract started or ended. Customers cannot see the CPEO's deposits in EFTPS. Source: [IRS, irs.gov/tax-professionals/cpeo-customers-what-you-need-to...](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know).
+
+Two things in these readings decide the answer for each employee: whether the PEO is a certified one, and whether the employee is a work site employee. "Work site employee" is the regulation's own term, and the CPEO is the one to say, in writing, which employees it treats that way. For a covered employee who is not a work site employee at any time in the quarter the contract starts or ends, the regulation says the CPEO starts a new annual wage base.
+
+## Joining or leaving a PEO that is not certified
+
+- Not stated. No IRS page read says in plain terms whether wage bases restart on joining or leaving a non-certified PEO. Pub. 15 says only that a payer designated under section 3504 by service agreement uses its own EIN and is jointly liable with the employer. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A section 3504 agent (Form 2678) files aggregate returns under the agent's own EIN and assumes liability along with the employer for social security, Medicare and withheld income tax; IRS can collect from either. PSPs and reporting agents use the client's EIN. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form 2678 does not cover FUTA tax on Form 940 unless the employer is a home care service recipient in a government-run program. Agent and employer are jointly liable for the duties the agent is authorised to perform. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+So for a PEO that is not certified, the IRS pages read leave the question open. What they do say is whose number the wages are reported under, and the general rule above counts only pay received from the same employer. The PEO is the one to say, in writing, under whose employer identification number it reports wages and whether pay from earlier in the year counts toward each base.
+
+## The predecessor and successor rule
+
+The CPEO regulation uses the words predecessor and successor. On the IRS pages read, those words belong to the rule for a business that is bought during the year:
+
+- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- FUTA: a successor employer may count wages the predecessor paid to continuing employees toward the $7,000 base only if the predecessor was a FUTA employer required to file Form 940. Example: $5,000 by predecessor plus $3,000 gives $1,000 over the base. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
+
+## Forms follow the same line
+
+- If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+So when a PEO pays wages under its own number for part of a year, the year can end with two Forms W-2 for one employee, one from each payer. Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/) A move straight from one PEO to another, in the words of IRS pages and four PEOs' own pages, is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+
+## What two PEO providers' own pages said
+
+On December 2, 2026:
+
+- [Justworks](https://payrollswitchguide.com/switch-to-justworks/): its [article on year-to-date reports for PEO onboarding](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding) said year-to-date data lets Justworks apply wage base limits without double-charging, and that in some states the state unemployment (SUI) wage base may continue instead of resetting. The same article said that without the report the company cannot recover overpaid employer taxes, and that employees may still get refunds on their own returns. Its [article on employees and taxes](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes) said employees who switch during the year get two W-2s: one from the previous provider for the first part of the year and one from Justworks for the rest.
+- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [US PEO page](https://remote.com/global-hr/professional-employer-organization) and PEO help pages said nothing on year-to-date history.
+
+This site's readings do not record whether either company's PEO is a certified one. Ask the PEO.
+
+## State unemployment wage bases
+
+The readings from the IRS and the Social Security Administration on this page are federal. The IRS reading above notes that a state's wage base limit may be different. None of the official readings on this page comes from a state agency, so the only statement here about a state base is the Justworks one: in some states it may continue instead of resetting. Ask the state agency or the PEO about your state.
+
+## Who should not switch now
+
+- An employer moving to or from a PEO in the middle of a year that has not been told, in writing, whether pay from earlier in the year counts toward the social security and FUTA wage bases.
+- An employer that does not know whether the PEO is a certified one. The carry-over rule read here is written for certified PEOs.
+- An employer that cannot give the PEO a year-to-date pay report for every employee paid this year.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Does the Social Security wage base restart when I join a certified PEO mid-year?
+
+Not for a work site employee, under the IRS regulation read on December 2, 2026: the customer is treated as predecessor and the CPEO as successor, so wages already paid that year carry over. For a covered employee who is not a work site employee at any time in the quarter the contract starts or ends, the CPEO starts a new annual wage base.
+
+### Does the FUTA wage base restart when I leave a PEO?
+
+For a certified PEO, the regulation says the roles reverse when the contract ends, so the same carry-over applies for a work site employee. For a PEO that is not certified, no IRS page this site has read says in plain terms whether wage bases restart.
+
+### Do wage bases restart when I switch between two payroll service providers?
+
+A payroll service provider files under the employer's own employer identification number, and the general rule in the IRS's CPEO regulation preamble is that the annual wage base applies employer by employer. So the employer is the same before and after, and the new provider works from the year-to-date wages it is given.
+
+## Sources
+
+- [IRS: Internal Revenue Bulletin 2019-24 (certified PEO rules)](https://www.irs.gov/irb/2019-24_IRB)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
+- [IRS: Instructions for Form 940 (PDF)](https://www.irs.gov/pub/irs-pdf/i940.pdf)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [Social Security Administration: Contribution and benefit base](https://www.ssa.gov/oact/cola/cbb.html)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # My employer switched payroll and I have two W-2s. Is that right?
 
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
@@ -1016,155 +1228,5 @@ It depends on what the two providers agree. Gusto says it issues the year-end fo
 - [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/)
 - [Gusto help: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What do payroll providers charge for one employee?
-
-Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
-Checked: 2026-12-07
-
-On December 7, 2026, 14 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
-
-For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## What do payroll providers charge for one employee?
-
-Each priced provider's first published plan line, in alphabetical order (a list, not a ranking), with its source and the day it was read:
-
-- **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 7, 2026.
-- **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 3, 2026.
-- **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
-- **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
-- **[OnPay](https://payrollswitchguide.com/onpay-payroll-cost/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/):** Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
-- **[Paychex](https://payrollswitchguide.com/paychex-payroll-cost/):** The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/):** Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
-- **[Remote](https://payrollswitchguide.com/remote-payroll-cost/):** Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
-- **[Rippling](https://payrollswitchguide.com/rippling-payroll-cost/):** Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/square-payroll-cost/):** Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/):** Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/toast-payroll-cost/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 7, 2026.
-- **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
-
-An owner paying only themselves through an S corporation is a narrower case; the owner-only plans Gusto and ADP publish are on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
-
-## Every published plan
-
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Simple: $49/month base + $7/month per person (basic payroll in one state) Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE') Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay) Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 7, 2026.
-- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9. Complete Payroll & HR+: no price shown, get a quote. Adds HR HelpDesk, employee handbook wizard, salary benchmarks, HR forms and documents, HR training and toolkits. HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (CareerPlug), learning management system, sexual harassment prevention training, legal assistance from Upnetic Legal Services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
-- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. Complete (described as premium services): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 7, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 7, 2026.
-- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/pricing](https://www.rippling.com/pricing), [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.<br><a class="ref" href="https://try.rippling.com/rsar8i6gdpew-02q7tm" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-plan">Request a quote from Rippling (referral link)</a>
-- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. Compliance Resources add-on: + $10/month base (no per-worker fee shown) Live HR Support add-on: + $65/month base (no per-worker fee shown) Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only. Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
-- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA) EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan) Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown) Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 7, 2026.
-- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Enrich (Payroll + HR + Time + General Ledger), marked Most Popular: price not shown, Get Started opens a pop-up, not a price. Elite (Payroll + HR + Time + Talent + Compliance + Expense): price not shown, Get Started opens a pop-up, not a price. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 7, 2026.
-- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools. PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity. Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included). Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5. Source: [deel.com/pricing](https://www.deel.com/pricing/), [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 3, 2026.
-- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee. Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company. Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor. Source: [remote.com/pricing](https://remote.com/pricing), read December 7, 2026.
-- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Basic: no price shown on the plan card; pricing is given through the request form. Essential: no price shown on the plan card; pricing is given through the request form. Cor: no price shown on the plan card; pricing is given through the request form. Complete +ASO: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 7, 2026.
-- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 7, 2026.
-- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 7, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 7, 2026.
-- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 7, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-plan">Try Buddy Punch (referral link)</a>
-
-Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
-
-## Who should not switch now
-
-- An employer that has only compared the base fee: per-employee, contractor and state filing fees are listed separately on several pages above.
-- An employer under a contract with a notice period at its current provider.
-- An employer partway through a quarter that has not asked its accountant who files that quarter's returns.
-
-## Quick answers
-
-### Is the base fee the whole cost for one employee?
-
-Not on most pages read: most add a per-employee fee, and some list other fees separately. Each line above is the provider's own wording.
-
-### Why are some providers missing?
-
-Some providers publish no dollar price and give a quote instead. They are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) For a business paying more than one person, [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) adds each provider's listed base fee and per-person fee for the number of people you type, A to Z, dated and linked.
-
-### When was each price read?
-
-The date beside each line is the day that provider's page was read.
-
-## Sources
-
-- [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
-- [Gusto pricing page](https://gusto.com/product/pricing)
-- [QuickBooks Payroll pricing page](https://quickbooks.intuit.com/payroll/pricing/)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What does payroll cost for an S corp owner paying only themselves?
-
-Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
-Checked: 2026-12-07
-
-On December 6, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
-
-The pages read for the other providers named no owner-only plan (a provider may have one on a page this site has not read); what each publishes for a business paying one person is on [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/). This page gives each line as the provider wrote it, with the day it was read and its source, and the IRS's own words on why an S corporation owner who works in the business is paid wages. It works out no total and says nothing about what salary to pay. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## What does Gusto publish for an owner paying only themselves?
-
-Gusto's pricing page has a 'Pay Myself' tab with one plan, Solo: $49/mo plus $7/mo per person, described as for solopreneurs needing payroll, S corp compliance support and the option to pay contractors. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 6, 2026.
-
-The Solo card lists compliant self-pay with automatic tax filing, a reasonable salary calculator, S corp election and compliance, and access to a solo 401(k), health benefits, bill pay and invoicing, and contractor payments. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 6, 2026.
-
-Gusto's team plans and its other fees are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
-
-## What does ADP publish for an owner paying only themselves?
-
-ADP for One is ADP's payroll for one employee, described as built for S corps and solopreneurs. Its page says packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.
-
-The ADP for One page says the owner pays themselves in minutes with taxes automatically deducted and filed, with 24/7 payroll support. Its buttons are 'Get Pricing' and 'Compare Packages'; no other dollar figure for a package is shown. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 7, 2026.
-
-ADP's other products and what its pages showed about price are on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/) and [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
-
-## What does the IRS say about paying an S corp owner?
-
-- The IRS says corporate officers count as employees for FICA, FUTA and federal income tax withholding: when an officer performs a service for the corporation and receives or is entitled to payment, that payment is wages. Being a shareholder too does not change this. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers).
-- The IRS says an officer who performs no services, or only minor services, and is not entitled to compensation would not be considered an employee. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers).
-- The IRS says an S corporation must pay reasonable compensation to a shareholder-employee for the services provided before non-wage distributions may be made to that person, and that it has authority to reclassify distributions as wages subject to employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
-- Factors the IRS lists for reasonable compensation include training and experience, duties and responsibilities, time and effort devoted to the business, and what comparable businesses pay for similar services. The page gives no dollar amount for a reasonable salary. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
-
-## Who should not switch now
-
-- An owner who has not asked an accountant what a reasonable wage is for the work they do: the IRS pages above give factors, not an amount.
-- An owner partway through a quarter who has not asked who files that quarter's Form 941.
-- An owner under a contract with a notice period at the current provider.
-
-## Quick answers
-
-### Does an S corp owner have to be on payroll?
-
-The IRS says a corporate officer who performs services for the corporation and receives or is entitled to payment is an employee, and that payment is wages. It says an officer who performs no services, or only minor ones, and is not entitled to compensation would not be considered an employee.
-
-### Which payroll providers publish a plan for one owner?
-
-On the day this page was read, Gusto (Solo) and ADP (ADP for One) did. Each line above is the provider's own wording, with its source.
-
-### How much should an S corp owner pay themselves?
-
-This site does not say. The IRS lists factors such as duties, time devoted to the business and what comparable businesses pay; ask your accountant about your own case.
-
-## Sources
-
-- [Gusto pricing page, Pay Myself tab](https://gusto.com/product/pricing#tab-pay-myself)
-- [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee)
-- [IRS, S corporation employees, shareholders and corporate officers](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers)
-- [IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues)
 
 This page is information, not tax, legal or payroll advice.

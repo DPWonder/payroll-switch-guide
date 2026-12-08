@@ -51,7 +51,7 @@ The IRS readings this site holds do not mention a test or parallel payroll. Two 
 
 ## What a comparison needs
 
-A parallel run compares the new system's figures with the old provider's figures for the same pay period, so it needs the old provider's reports for that period. What each provider asks for is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) How long each provider says a switch takes is on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+A parallel run compares the new system's figures with the old provider's figures for the same pay period, so it needs the old provider's reports for that period. What each provider asks for is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) How long each provider says a switch takes is on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/) Starting the new provider on a different pay schedule is on [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 
 ## Who should not switch now
 

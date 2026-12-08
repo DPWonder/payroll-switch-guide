@@ -23,6 +23,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 ## Questions about switching payroll
 
+- [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/index.md): Who sets how often employees are paid (states, in the DOL payday table), what a new pay frequency changes for federal withholding, and what providers say.
 - [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/index.md): What each payroll provider's own pages say about switching mid-year or mid-quarter, and what the IRS says about one Form 941 per quarter.
 - [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/index.md): Cancelling ADP, from its own pages on December 7, 2026: At least 30 days prior written notice.
 - [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/index.md): Cancelling Deel, from its own pages on December 7, 2026: Closing the whole organization account: an organization admin goes to Organization Settings >…
@@ -42,6 +43,7 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 - [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/index.md): Cancelling TriNet, from its own pages on December 7, 2026: HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise.
 - [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/index.md): Cancelling Wave Payroll, from its own pages on December 7, 2026: No notice period or cancellation fee is stated.
 - [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/index.md): How IRS pages tell apart a payroll service provider, a reporting agent, a section 3504 agent, a PEO and a certified PEO, and what that changes in a switch.
+- [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/index.md): IRS pages on whether a Form W-4 stays in effect when an employer changes payroll providers, when a new one is needed, and what providers ask for.
 - [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/index.md): What the IRS's Form 8655 says happens to the old payroll provider's authority when you name a new one, and what three states ask for separately.
 - [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/index.md): What payroll providers' own pages say about a test, practice or parallel payroll before the first live one, and about paying through two systems at once.
 - [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/index.md): What each payroll provider's own pages say about who does the setup when you switch and what it costs, side by side, with links.
@@ -163,11 +165,11 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 27 KB.
 - [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 71 KB.
-- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 11 pages, 184 KB.
-- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 177 KB.
-- [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 185 KB.
-- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 9 pages, 179 KB.
-- [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 3 pages, 92 KB.
+- [Questions about switching payroll (part 1 of 5)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 11 pages, 181 KB.
+- [Questions about switching payroll (part 2 of 5)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 12 pages, 173 KB.
+- [Questions about switching payroll (part 3 of 5)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 10 pages, 196 KB.
+- [Questions about switching payroll (part 4 of 5)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 10 pages, 174 KB.
+- [Questions about switching payroll (part 5 of 5)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 4 pages, 125 KB.
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 178 KB.
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 12 pages, 186 KB.
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 7 pages, 95 KB.
@@ -179,4 +181,4 @@ The full text of every page is also in 15 files of under 200 KB each, listed und
 
 ## Optional
 
-- [Every page above in one file](https://payrollswitchguide.com/llms-full.txt): the Markdown copy of each page, one after another (2.1 MB; the parts above hold the same pages).
+- [Every page above in one file](https://payrollswitchguide.com/llms-full.txt): the Markdown copy of each page, one after another (2.2 MB; the parts above hold the same pages).

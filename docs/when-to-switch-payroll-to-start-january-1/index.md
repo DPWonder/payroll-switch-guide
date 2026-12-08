@@ -11,7 +11,7 @@ So for most providers there is no published sign-up deadline. What their pages g
 
 There is no single date. The pages read give the pieces to count back from, in this order:
 
-1. **The first January payday.** Form W-2 entries must be based on wages paid during the calendar year. The IRS example: wages for work from December 13 through December 26, 2026, paid on January 1, 2027, go on the 2027 Form W-2. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+1. **The first January payday.** 
 2. **The new provider's submission deadline for that payday.** SurePayroll's year-end article says to work backward from the first January payday and its payroll submission deadline, which it puts at several business days before payday, and says October "is not a hard deadline" ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026).
 3. **The new provider's setup time.** Each provider's own figure is in the table below.
 4. **The last 2026 payday.** Square's guide says to keep the last pay date of the old year with the old provider, paid by December 31, and make the first pay date of the new year with the new one ([Square's guide to switching payroll providers](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026).

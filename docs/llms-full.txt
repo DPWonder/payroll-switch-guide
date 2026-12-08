@@ -57,6 +57,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 
 ## Questions about switching {#questions}
 
+- [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 - [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 - [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
 - [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
@@ -76,6 +77,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/)
 - [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/)
 - [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+- [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 - [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
 - [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
 - [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
@@ -719,6 +721,120 @@ The links in the table on this page are plain links, not referral links. Some pr
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Can I change my pay schedule when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/
+Checked: 2026-12-07
+
+On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2026) did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
+
+A pay schedule is how often employees are paid and on which days. A switch of payroll provider is one of the moments a business sets it again, because every provider asks for it during setup. This page lists who sets the limits on a pay schedule, what a different schedule changes for federal withholding and deposits, and what payroll providers' own pages say about the schedule at a switch, each with the day it was read. It does not cover every state's rule; the Department of Labor itself says to check with the state labor office. It is information, not tax, legal or payroll advice; ask your accountant or your state labor office about your own case.
+
+## Who sets how often employees are paid
+
+The IRS pages read leave pay frequency to others, and the Department of Labor's table puts it state by state:
+
+- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The Department of Labor's Wage and Hour Division table 'State Payday Requirements', last revised January 1, 2023, marks for each state which of weekly, bi-weekly, semi-monthly and monthly paydays are listed, with footnotes; the page does not say what a mark means. Its footnote 1 reads: Alabama and Florida, no regulations or not specified. The page says individuals should consult the relevant state labor office for official information. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
+
+## What the Department of Labor table says for some states
+
+The lines below shorten the table's own footnotes for five states and for the two states it says have no rule. The table has a row or a footnote for most other states; read it for your state, then the state's labor office.
+
+| State | What the DOL table's footnote says | Source |
+|---|---|---|
+| California | Payday frequency depends on the occupation; with some exceptions, wages at least twice each calendar month on paydays designated in advance | [DOL, footnote 10](https://www.dol.gov/agencies/whd/state/payday) |
+| Massachusetts | Hourly employees weekly or biweekly; salaried employees semi-monthly, or monthly if the employee voluntarily agrees | [DOL, footnote 9](https://www.dol.gov/agencies/whd/state/payday) |
+| New York | Weekly payday for manual workers; semi-monthly upon approval for manual workers and for clerical and other workers | [DOL, footnote 17](https://www.dol.gov/agencies/whd/state/payday) |
+| Texas | Employees exempt from federal overtime at least once a month, others at least twice a month; the employer designates paydays within those limits | [DOL, footnote 21](https://www.dol.gov/agencies/whd/state/payday) |
+| Vermont | Bi-weekly and semi-monthly paydays may be put in place with written notice | [DOL, footnote 23](https://www.dol.gov/agencies/whd/state/payday) |
+| Alabama and Florida | No regulations or not specified | [DOL, footnote 1](https://www.dol.gov/agencies/whd/state/payday) |
+
+The readings behind the table:
+
+- DOL table, footnote 10: in California and Michigan the frequency of payday depends on the occupation. In California, wages, with some exceptions, must be paid at least twice during each calendar month on the days designated in advance as regular paydays. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
+- DOL table, footnote 9: in Massachusetts hourly employees must be paid either weekly or biweekly; employers may pay salaried employees semi-monthly, and salaried employees can also be paid monthly if an employee voluntarily agrees. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
+- DOL table, footnote 17: in New York, weekly payday for manual workers; semi-monthly payday upon approval for manual workers and for clerical and other workers. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
+- DOL table, footnote 21: in Texas, each employee who is exempt from the overtime provisions of the federal Fair Labor Standards Act must be paid at least once a month and others at least twice a month; semi-monthly pay periods must contain as nearly as possible an equal number of days, and within those limits an employer may designate any paydays it chooses. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
+- DOL table, footnote 23: in Vermont, employers may implement bi-weekly and semi-monthly paydays with written notice. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
+
+## What a new pay schedule changes for federal taxes
+
+Federal income tax withholding is figured per payroll period, so a new schedule changes the period the withholding tables use. The deposit schedule is a separate rule:
+
+- A payroll period is the period of service for which an employer usually pays wages. With a regular payroll period, income tax is withheld for that period even if the employee does not work all of it. The section does not say how often employees must be paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15-T (2026): for employees who complete only Step 1 and Step 5 of Form W-4, employers withhold an amount based on the filing status, wage amounts and payroll period. Its Table 3 gives the number of pay periods per year: semiannually 2, quarterly 4, monthly 12, semimonthly 24, biweekly 26, weekly 52, daily 260. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
+- Pub. 15 (2026), section 11: the terms 'monthly schedule depositor' and 'semiweekly schedule depositor' don't refer to how often a business pays its employees or even how often it is required to make deposits. The deposit rules are based on the dates when wages are paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
+
+Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The deposit dates are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+## Changing in the middle of a pay period
+
+The first payroll with the new provider is where an old schedule and a new one meet. Two providers' pages addressed it:
+
+- SurePayroll, guides to switching providers, read December 7, 2026: it says a switch can happen mid-year, at quarter-end or at year-end, and advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run; its year-end guide also says not to change providers in the middle of a pay period. Sources: [surepayroll.com, how to switch](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) and [surepayroll.com, year-end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end).
+- Square Payroll, guide to switching providers, read December 7, 2026: its example (with 2024 and 2025 dates) says a December 16 to 31 pay period paid on January 5 should ideally run with the new provider, because wages count in the year they are paid and go on the new year's W-2s; if the first pay period with Square is set after January 1, no previous payroll history needs to be reported. Source: [squareup.com](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers).
+
+The same "paid, not earned" rule decides the quarter, as the IRS example above shows. Switching mid-year is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/) and the January 1 timing on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+## What payroll providers' own pages say about the pay schedule at setup
+
+In each of these, the pay schedule is entered as one step of setting up the new account:
+
+- ADP (RUN), switching page, read December 6, 2026: one of its four steps is to review and confirm tax settings, pay schedules and employee details before the first payroll. Source: [adp.com](https://www.adp.com/knowledge/products/run/implementation/switching-to-run).
+- Deel, US payroll help and product pages, read December 7, 2026: pay schedules listed are biweekly, semimonthly or monthly (weekly is not mentioned). Source: [help.letsdeel.com](https://help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding-your-employees-to-Deel-Payroll-US).
+- Justworks, onboarding guides, read December 7, 2026: PEO customers set exemption status and pay frequency after sign-up; payroll-only customers set the pay schedule in the onboarding phase. Sources: [help.justworks.com, PEO](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide) and [help.justworks.com, Payroll](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account).
+- OnPay, onboarding center, read December 7, 2026: pay schedule is on its list of company details. Source: [help.onpay.com](https://help.onpay.com/hc/en-us/articles/115002804503-Onboarding-Center).
+- Patriot Software, setup checklist, read December 7, 2026: pay rates and pay frequency. Source: [help.patriotsoftware.com](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll).
+- Remote, US payroll implementation, read December 7, 2026: pay schedule is part of onboarding the legal entity. Source: [support.remote.com](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work).
+- Rippling, sign-up guide, read December 7, 2026: its 15-step checklist covers pay schedules. Source: [rippling.com](https://www.rippling.com/blog/how-to-sign-up-for-rippling-payroll).
+- Wave Payroll, US setup help article, read December 7, 2026: setting a pay schedule is one of its 10 setup steps. Source: [support.waveapps.com](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave).
+
+The other providers on this site were not read on pay schedules; their own pages are linked from [the provider list](https://payrollswitchguide.com/#providers).
+
+## Who should not switch now
+
+This page is about the pay schedule, not about whether to change providers. The pages read point to these cases for a closer look first:
+
+- A business in a state whose payday rule depends on the kind of worker (California, Massachusetts, New York and Texas in the table above) that has not checked the new schedule against each group of employees.
+- A business in a state that asks for written notice of a new payday, as the table's Vermont footnote does, that has not given it.
+- A business whose switch date falls inside a pay period: SurePayroll's pages advise against changing providers mid-period.
+- A business switching around January 1 with a pay period that straddles the new year: wages count in the year they are paid.
+- Anyone unsure what their state allows: ask the state labor office, as the Department of Labor's page says, or your accountant.
+
+## Quick answers
+
+### Can I change my pay schedule when I switch payroll providers?
+
+The pages read set no federal bar to it: IRS Publication 15 (2026), read on December 7, 2026, does not say how often employees must be paid, and each of the eight providers read on it asks for the pay schedule during setup. The limits come from each state; the Department of Labor's State Payday Requirements table, last revised January 1, 2023, lists them state by state and says to confirm with the state labor office. A new schedule also changes the payroll period used for federal income tax withholding.
+
+### Can an employer change paydays without notice?
+
+The Department of Labor's State Payday Requirements table, read on December 7, 2026, does not give a general rule on notice. Some footnotes do: in Vermont, employers may put bi-weekly and semi-monthly paydays in place with written notice. The page says to consult the relevant state labor office for official information.
+
+### How many pay periods are in a year?
+
+IRS Publication 15-T (2026), read on December 7, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
+
+## Sources
+
+- [U.S. Department of Labor, Wage and Hour Division: State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)
+- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 8 and 11](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15-T (2026), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
+- [IRS: Topic no. 758](https://www.irs.gov/taxtopics/tc758)
+- [SurePayroll: How to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
+- [Square: Switch payroll providers](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers)
+- [ADP: Switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run)
+- [Deel: Adding your employees to Deel Payroll US](https://help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding-your-employees-to-Deel-Payroll-US)
+- [Justworks: Payroll, setting up a company account](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account)
+- [Justworks: PEO onboarding guide](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide)
+- [Official facts from IRS, SSA, DOL and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.
 
@@ -3057,6 +3173,122 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# Do employees need a new W-4 when you switch payroll providers?
+
+Source: https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/
+Checked: 2026-12-07
+
+On December 7, 2026, IRS Publication 15 (2026) said a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+
+A Form W-4 is the employee's withholding certificate, and it is given to the employer, not to the payroll provider. When a business moves its payroll from one provider to another, the employer and its employer identification number (EIN) stay the same; what changes is the company that runs the payroll for it. This page lists what IRS pages say about when an existing Form W-4 stays in effect and when a new one is needed, and what payroll providers' own pages ask for at a switch, each with the day it was read. It covers the federal Form W-4 only; state withholding forms come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Does a W-4 carry over to a new payroll provider?
+
+The IRS rules on Form W-4 are written about the employer and the employee. None of the IRS pages read for this page lists a change of payroll provider as a reason for a new form:
+
+- Pub. 15 (2026), section 9: a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4. When an employee gives a Form W-4 that replaces an existing one, the employer begins withholding under it no later than the start of the first payroll period ending on or after the 30th day from the date it was received. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2026), section 9: an employee who submitted Form W-4 in any year before 2020 isn't required to submit a new form merely because of the redesign, and employers keep figuring withholding from the employee's most recently submitted Form W-4. An employer may ask such an employee for a new form but should explain that it is not required. All newly hired employees must use the redesigned form. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2026), section 9: to know how much federal income tax to withhold, an employer should have a Form W-4 on file for each employee. It tells employers to encourage employees to file an updated Form W-4 for 2026, especially if they owed taxes or received a large refund when filing their 2025 tax return. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The IRS page on hiring says to ask every new employee for a signed Form W-4 when they start work and to make it effective with the first wage payment. Income tax withholding is based on the filing status and adjustments on the form, and a Form W-4 stays in effect until the employee gives a new one. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
+
+What has to move is the information. The new provider needs each employee's filing status and entries from the current Form W-4 to figure withholding, and the employer keeps the signed forms. What to ask the old provider for, W-4s included, is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Changing payroll providers is not a change of employer
+
+The IRS treats a new payroll provider and a new employer differently. A payroll service works under the employer's own number, while a business that takes over another business is a successor employer with rules of its own:
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Pub. 15 (2026), section 9: a successor employer secures new Forms W-4 from the transferred employees unless the 'Alternative Procedure' in section 5 of Revenue Procedure 2004-53 applies. Section 1 says an employer should have only one EIN, and one that took over another employer's business does not use that employer's EIN. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## When the IRS says a new W-4 is needed
+
+| Situation | What the IRS pages say | Source |
+|---|---|---|
+| A new employee | Ask for a signed Form W-4 when they start work, effective with the first wage payment | [IRS, Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees) |
+| An employee who claims exemption from withholding | The exemption lasts one calendar year; a new Form W-4 is due by February 15 to keep it | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| An IRS lock-in letter for an employee | Forms W-4 that lower withholding below the letter are disregarded until the IRS says otherwise | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+
+The readings behind the table:
+
+- Topic no. 753: a Form W-4 claiming exemption from withholding is valid only for the calendar year in which it is given to the employer. To stay exempt the next year, the employee gives a new Form W-4 claiming exempt status by February 15 of that year, or the next business day if February 15 falls on a Saturday, Sunday or legal holiday. Without one, the employer withholds as if the employee were single or married filing separately with no other entries in Steps 2, 3 or 4. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
+- Topic no. 753: an employer that gets an invalid Form W-4 does not use it, tells the employee it is invalid and asks for another one. If the employee doesn't give a valid one, the employer withholds as it did before under an earlier valid Form W-4, or, if it has none, as if the employee were single or married filing separately with no other entries in Steps 2, 3 or 4. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
+- Topic no. 753: after an IRS lock-in letter takes effect, the employer disregards any Form W-4 that results in less tax withheld until the IRS notifies it otherwise, but must honor a Form W-4 that results in more withholding. Employers that use electronic Form W-4 systems must make sure the employee can't override the lock-in letter, and the letter's provisions also apply to employees rehired within 12 months from the date of the notice. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
+
+## Electronic W-4s in a new provider's system
+
+Many payroll services have employees enter their withholding details in the service's own app during setup. The IRS allows electronic Forms W-4 and substitute forms, with conditions:
+
+- Topic no. 753: after the employee completes and signs Form W-4, the employer keeps it in its records for at least 4 years, and it must be able to supply a hardcopy of an electronic Form W-4. An employer may set up an electronic system to receive Forms W-4 from its employees. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
+- Pub. 15 (2026), section 9: an employer may use a substitute version of Form W-4, but it must contain language identical to the official Form W-4 and meet current IRS rules for substitute forms, and when it is given to the employee all tables, instructions and worksheets from the current Form W-4 go with it. An employer can't accept a substitute Form W-4 developed by an employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+How long the signed forms are kept, next to every other payroll record, is on [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## What payroll providers' own pages ask for
+
+Each of these lines is what a provider's page said about W-4s at a switch or at setup, with the day it was read:
+
+- OnPay, guide to switching mid-year, read December 7, 2026: its list of what is needed to switch includes W-4s, and it says the new provider has no access to W-2s, W-4s or 1099s processed by the former provider, so collect them. Source: [onpay.com](https://onpay.com/insights/switch-payroll-software-mid-year-guide/).
+- Square Payroll, sign-up help article, read December 7, 2026: employees give their Form W-4 withholding details; a business switching midyear also gathers each employee's Form W-4 and state withholding form. Source: [squareup.com help article 5605](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll).
+- SurePayroll, guide to switching providers, read December 7, 2026: for a mid-year switch, its list of data includes W-4s, direct deposit details, pay rates and deductions. Source: [surepayroll.com](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers).
+- Remote, US transition guide, read December 7, 2026: W-4s are on its list of what to ask the old provider for. Source: [support.remote.com](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide).
+- Patriot Software, setup checklist, read December 7, 2026: employee W-4 details, including names, dates of birth, hire dates, addresses, Social Security numbers and filing status. Source: [help.patriotsoftware.com](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll).
+- Toast Payroll, onboarding article, read December 7, 2026: every staff member gives Form W-4 information (federal, state and local where applicable). Source: [support.toasttab.com](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding).
+
+The lines read ask for the forms or their details; none of them says the IRS requires employees to sign a new Form W-4 because the employer changed providers. The other steps of a switch are on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
+
+## State withholding forms
+
+Publication 15 covers federal income tax only:
+
+- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+Square Payroll and Toast Payroll, above, both name state withholding information next to the federal Form W-4.
+
+## Who should not switch now
+
+This page is about Form W-4, not about whether to change providers. The pages read point to these cases for a closer look first:
+
+- An employer with an IRS lock-in letter for an employee: Topic no. 753 says the letter's withholding continues and an electronic Form W-4 system must not let the employee override it, so the letter has to be set up with the new provider before its first payroll.
+- An employee whose exemption from withholding runs out on February 15: a switch near the start of the year means the renewed Form W-4, or its absence, has to reach the provider running payroll at that date.
+- A business that is being bought, merged or reorganized at the same time: the successor employer rules above are separate from a change of payroll provider.
+- A business moving into or out of a professional employer organization: that is a different case, covered on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Do employees need to fill out a new W-4 when we change payroll companies?
+
+IRS Publication 15 (2026), read on December 7, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
+
+### Do employees need to fill out a new W-4 every year?
+
+No, by IRS Publication 15 (2026), read on December 7, 2026: a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives a 2026 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
+
+### Does a W-4 expire?
+
+Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: a Form W-4 claiming exemption is valid only for the calendar year in which it is given, and a new one is due by February 15 of the next year. Without it, the employer withholds as if the employee were single or married filing separately with no other entries. Any other valid Form W-4 stays in effect until the employee gives a new one.
+
+## Sources
+
+- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
+- [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
+- [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [OnPay: Switching payroll software mid-year](https://onpay.com/insights/switch-payroll-software-mid-year-guide/)
+- [Square: Sign up for Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll)
+- [SurePayroll: How to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
+- [Remote: Smooth transition to Remote Payroll in the US](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide)
+- [Patriot Software: What information is needed to set up payroll](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll)
+- [Toast: Toast Payroll customer onboarding](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # Do I need a new Form 8655 when I switch payroll providers?
 
 Source: https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/
@@ -3209,7 +3441,7 @@ The IRS readings this site holds do not mention a test or parallel payroll. Two 
 
 ## What a comparison needs
 
-A parallel run compares the new system's figures with the old provider's figures for the same pay period, so it needs the old provider's reports for that period. What each provider asks for is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) How long each provider says a switch takes is on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+A parallel run compares the new system's figures with the old provider's figures for the same pay period, so it needs the old provider's reports for that period. What each provider asks for is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) How long each provider says a switch takes is on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/) Starting the new provider on a different pay schedule is on [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 
 ## Who should not switch now
 
@@ -5446,6 +5678,8 @@ A step list says what to do, not how long it takes or what to bring. Those readi
 - A switch for the new year: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 - The test payroll: [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
 - State tax accounts: [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
+- Employees' withholding forms: [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+- The pay schedule: [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
 - Checking the old provider's last deposits: [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 
 ## The IRS lines that apply to every list
@@ -6547,6 +6781,8 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 - Your tax account numbers, your state unemployment rate, and in some lists your federal deposit schedule.
 - For each employee: the withholding form, pay rate, deductions, bank details for direct deposit, and time-off balances.
 
+Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 Some lists are shorter when the new provider starts with the first payroll of a new year. Each provider's own wording is above.
 
 ## Why the new provider asks for the year so far
@@ -6840,7 +7076,7 @@ So for most providers there is no published sign-up deadline. What their pages g
 
 There is no single date. The pages read give the pieces to count back from, in this order:
 
-1. **The first January payday.** Form W-2 entries must be based on wages paid during the calendar year. The IRS example: wages for work from December 13 through December 26, 2026, paid on January 1, 2027, go on the 2027 Form W-2. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+1. **The first January payday.** 
 2. **The new provider's submission deadline for that payday.** SurePayroll's year-end article says to work backward from the first January payday and its payroll submission deadline, which it puts at several business days before payday, and says October "is not a hard deadline" ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 7, 2026).
 3. **The new provider's setup time.** Each provider's own figure is in the table below.
 4. **The last 2026 payday.** Square's guide says to keep the last pay date of the old year with the old provider, paid by December 31, and make the first pay date of the new year with the new one ([Square's guide to switching payroll providers](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 7, 2026).

@@ -15,6 +15,10 @@
   "hash": "35152ac126b07ae2b262a4fa95ce3933",
   "modified": "2026-12-07T15:16:17-08:00"
  },
+ "can-i-change-my-pay-schedule-when-i-switch-payroll-providers": {
+  "hash": "9c16e44698ed66785d85113b9223237a",
+  "modified": "2026-12-07T16:29:08-08:00"
+ },
  "can-i-switch-payroll-providers-mid-year": {
   "hash": "3b3b1b9ace6a0aae8837b582e5c7b59b",
   "modified": "2026-12-07T15:45:34-08:00"
@@ -99,13 +103,17 @@
   "hash": "7a8f3aa2596c2a38629cf9d7a1b4ef01",
   "modified": "2026-12-07T08:41:55-08:00"
  },
+ "do-employees-need-a-new-w4-when-you-switch-payroll-providers": {
+  "hash": "0bfd2361a3eaba9ab79df5d106f4f102",
+  "modified": "2026-12-07T16:29:08-08:00"
+ },
  "do-i-need-a-new-form-8655-when-i-switch-payroll-providers": {
   "hash": "81627d73f10766315b23e2b8c58aa101",
   "modified": "2026-12-07T14:46:17-08:00"
  },
  "do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers": {
-  "hash": "e812511881b8c931888712d7ce9a552d",
-  "modified": "2026-12-07T15:44:33-08:00"
+  "hash": "d272b962ac91150179d64233dd487ee2",
+  "modified": "2026-12-07T16:29:08-08:00"
  },
  "do-payroll-providers-charge-a-setup-fee-to-switch": {
   "hash": "0f384c2767e2bc90bf0fd31ef97002d8",
@@ -168,8 +176,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "f80ea1bd816c29977e79bfe2cbb5ad0e",
-  "modified": "2026-12-07T16:23:17-08:00"
+  "hash": "5a378c0aada1bd46c6a0f382756742fe",
+  "modified": "2026-12-07T16:29:08-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "904b28842618322b53ed01d78d664302",
@@ -240,8 +248,8 @@
   "modified": "2026-12-07T15:45:34-08:00"
  },
  "payroll-provider-switching-checklist": {
-  "hash": "2511f3b710cb5409488f875ade53238b",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "efea5374c1fbb5af659ce9a8143f337a",
+  "modified": "2026-12-07T16:29:08-08:00"
  },
  "payroll-switching-data": {
   "hash": "401cbcd90b6de4f3f998f2ba941b76c6",
@@ -584,8 +592,8 @@
   "modified": "2026-12-07T15:13:31-08:00"
  },
  "what-reports-do-i-need-from-my-old-payroll-provider": {
-  "hash": "616fc737d05829f1871fbc28cd12afe7",
-  "modified": "2026-12-07T15:45:34-08:00"
+  "hash": "ca49ec676286e959d116d6d26a5302ec",
+  "modified": "2026-12-07T16:29:08-08:00"
  },
  "when-are-payroll-tax-deposits-and-forms-due": {
   "hash": "13c3e83a2e6ceace1ab1726882fdb6e5",
@@ -596,8 +604,8 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "488e296c256bb773d27059fa7ce89003",
-  "modified": "2026-12-07T16:27:33-08:00"
+  "hash": "efadde15d291a5c345c4117bab936f5a",
+  "modified": "2026-12-07T16:29:08-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
   "hash": "3ad6e27e09672ce14cfab240677c8872",

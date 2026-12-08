@@ -57,6 +57,8 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 - Your tax account numbers, your state unemployment rate, and in some lists your federal deposit schedule.
 - For each employee: the withholding form, pay rate, deductions, bank details for direct deposit, and time-off balances.
 
+Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 Some lists are shorter when the new provider starts with the first payroll of a new year. Each provider's own wording is above.
 
 ## Why the new provider asks for the year so far
