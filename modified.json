@@ -1,7 +1,7 @@
 {
  "about": {
-  "hash": "572ea90a295ee102cb841a18b4965d2c",
-  "modified": "2026-12-09T09:46:53-08:00"
+  "hash": "3cf12a1647a820f7ed6d3b691c77dc9d",
+  "modified": "2026-12-09T14:30:28-08:00"
  },
  "adp-payroll-cost": {
   "hash": "3624528749155388dcd1c5216865673c",
@@ -642,6 +642,10 @@
  "switch-to-wave-payroll": {
   "hash": "749f8db14ace252b6749cae0e7441680",
   "modified": "2026-12-09T08:14:57-08:00"
+ },
+ "terms": {
+  "hash": "e04c4d6bb10b46d7796f597c5561e85f",
+  "modified": "2026-12-09T14:30:28-08:00"
  },
  "toast-payroll-cost": {
   "hash": "67df228a623b958df08e783d249d7ae8",
