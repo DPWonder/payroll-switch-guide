@@ -1,7 +1,7 @@
 {
  "about": {
-  "hash": "162df0bbc6faec8ffb406fbd79095076",
-  "modified": "2026-12-02T20:10:21-08:00"
+  "hash": "be30bcb4cbaf075ea8b10c06a2ac4ac7",
+  "modified": "2026-12-09T09:46:53-08:00"
  },
  "adp-payroll-cost": {
   "hash": "95c93b68fe94dc9bd1c6efac64fcffa7",
@@ -94,6 +94,10 @@
  "cancel-wave-payroll": {
   "hash": "1a35879854234013dff9f9639d36ca82",
   "modified": "2026-12-08T05:07:56-08:00"
+ },
+ "contact": {
+  "hash": "657c6ef39dafe87028b19801536fccf2",
+  "modified": "2026-12-09T09:46:53-08:00"
  },
  "deel-payroll-cost": {
   "hash": "3b3aa2c29a470e5c7b9f01879a226dfd",
@@ -286,6 +290,10 @@
  "payroll-year-end-checklist": {
   "hash": "5d3227060f09209969df0e7b46f123aa",
   "modified": "2026-12-07T15:00:32-08:00"
+ },
+ "privacy": {
+  "hash": "79ddd3db344150ae1d034cb8522452d2",
+  "modified": "2026-12-09T09:46:53-08:00"
  },
  "questions-to-ask-when-switching-payroll-providers": {
   "hash": "677c14a0f35b5554085ff578442c2814",

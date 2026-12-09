@@ -26,4 +26,4 @@ An independent publisher. The site is not run by, or affiliated with, any payrol
 
 ## Contact
 
-Corrections and questions: [open an issue](https://github.com/DPWonder/payroll-switch-guide/issues).
+Corrections and questions: write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com) or [open an issue](https://github.com/DPWonder/payroll-switch-guide/issues). More on the [contact page](/contact/); what the site collects is on the [privacy policy](/privacy/).

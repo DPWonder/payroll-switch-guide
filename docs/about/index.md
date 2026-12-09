@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/about/
 Checked: 2026-12-02
+Updated: 2026-12-09
 
 Payroll Switch Guide is a small independent site about one thing: moving a business's payroll from one provider to another. It started on December 2, 2026.
 
@@ -24,6 +25,6 @@ An independent publisher. The site is not run by, or affiliated with, any payrol
 
 ## Contact
 
-Corrections and questions: [open an issue](https://github.com/DPWonder/payroll-switch-guide/issues).
+Corrections and questions: write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com) or [open an issue](https://github.com/DPWonder/payroll-switch-guide/issues). More on the [contact page](https://payrollswitchguide.com/contact/); what the site collects is on the [privacy policy](https://payrollswitchguide.com/privacy/).
 
 This page is information, not tax, legal or payroll advice.

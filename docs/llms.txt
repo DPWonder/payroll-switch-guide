@@ -177,12 +177,14 @@ The full text of every page is also in 17 files of under 200 KB each, listed und
 ## About this site
 
 - [About Payroll Switch Guide](https://payrollswitchguide.com/about/index.md): A small independent site that reads what each payroll provider's own pages say about switching to it, and dates and links every fact.
+- [Contact Payroll Switch Guide](https://payrollswitchguide.com/contact/index.md): How to reach the team behind Payroll Switch Guide about a mistake, a question, a partnership or privacy.
 - [How this site earns, and what every link is](https://payrollswitchguide.com/disclosure/index.md): How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/index.md): Every provider fact on Payroll Switch Guide is read from that provider's own public page, dated and linked. Here is the method and its limits.
+- [Privacy policy](https://payrollswitchguide.com/privacy/index.md): What Payroll Switch Guide collects about a visit, which outside services handle it, and how to reach the site's team about it.
 
 ## Full text in parts
 
-- [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 4 pages, 30 KB.
+- [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 6 pages, 34 KB.
 - [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 76 KB.
 - [Questions about switching payroll (part 1 of 6)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 12 pages, 193 KB.
 - [Questions about switching payroll (part 2 of 6)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 13 pages, 186 KB.
