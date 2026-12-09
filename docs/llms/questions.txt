@@ -4,6 +4,69 @@
 
 The full text of 12 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
+# Which payroll providers does Buddy Punch connect to?
+
+Source: https://payrollswitchguide.com/buddy-punch-payroll-integrations/
+Checked: 2026-12-09
+
+On December 9, 2026, Buddy Punch's own help pages named 11 of the payroll providers this site covers. For QuickBooks Online the connection is direct; for every other one Buddy Punch exports a file in that provider's format and you import it into the payroll provider. Buddy Punch's [integrations page](https://buddypunch.com/time-clock-software/integrations/) says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations" (read December 9, 2026).
+
+This page states what Buddy Punch's own pages say, in Buddy Punch's own terms, and stops there. It does not say whether Buddy Punch suits a business. This page is information, not tax, legal or payroll advice.
+
+## What Buddy Punch's pages say for each payroll provider
+
+| Payroll provider | What Buddy Punch's own page says | Source |
+|---|---|---|
+| Gusto | Buddy Punch's Gusto article says "The integration with Gusto is done through an export/import process": you export a Gusto Format file from Buddy Punch's Payroll Export report, then click "Upload CSV" in Gusto while running a payroll. Each worker needs an Employee ID that matches Gusto; regular, overtime and double time are "mapped automatically". | [docs.buddypunch.com/en/articles/2086731-how-to-integrate-...](https://docs.buddypunch.com/en/articles/2086731-how-to-integrate-with-gusto), read December 9, 2026 |
+| ADP | Buddy Punch has two ADP articles, both an "export/import process": for ADP RUN it exports a file for RUN's Pay Data Import, with each Employee ID matching the File ID in RUN; for ADP Workforce Now it exports hours, time off and codes for Workforce Now's Paydata import, which needs "Practitioner or Limited Practitioner rights". | [docs.buddypunch.com/en/articles/11164817-how-to-integrate...](https://docs.buddypunch.com/en/articles/11164817-how-to-integrate-with-adp-run), read December 9, 2026 |
+| Paychex | Buddy Punch's Paychex Flex article says the integration "is done through an export/import process": a Paychex Flex Format file with regular, overtime, double time and time off mapped to your Paychex pay codes, with Employee IDs matching Paychex Flex. Its FAQ says "contractors are not supported". | [docs.buddypunch.com/en/articles/4641684-how-to-integrate-...](https://docs.buddypunch.com/en/articles/4641684-how-to-integrate-with-paychex-flex), read December 9, 2026 |
+| QuickBooks Payroll | Buddy Punch's QuickBooks page says QuickBooks Online is a "Direct connection: Sign in to QuickBooks and authorize Buddy Punch", and QuickBooks Desktop connects "Through the free QuickBooks Web Connector from Intuit". It sends "regular, overtime, double-time, and time off hours", and its FAQ says "You do not need to be subscribed to QuickBooks Payroll" to use either. | [buddypunch.com/time-clock-software/integrations/quickbooks](https://buddypunch.com/time-clock-software/integrations/quickbooks/), read December 9, 2026 |
+| Rippling | Buddy Punch's Rippling article says the integration "is done through an export/import process": a Rippling Format file, with Holiday Hours and PTO Hours as "the only mappable categories that Rippling accepts". Each worker needs an Employee ID. | [docs.buddypunch.com/en/articles/5955367-how-to-integrate-...](https://docs.buddypunch.com/en/articles/5955367-how-to-integrate-with-rippling), read December 9, 2026 |
+| Justworks | Buddy Punch's Justworks article says the integration "is done through an export/import process": each pay period's hours in a Justworks Format file, and "an Employee ID is not required for the Justworks integration". | [docs.buddypunch.com/en/articles/5651317-how-to-integrate-...](https://docs.buddypunch.com/en/articles/5651317-how-to-integrate-with-justworks), read December 9, 2026 |
+| SurePayroll | Buddy Punch's SurePayroll article says the integration "is done through an export/import process": you register Buddy Punch under Company, Time Clock Integration in SurePayroll, export a SurePayroll Format file mapped to your earning codes, then import it through Time Clock Integration. Employee IDs must match SurePayroll. | [docs.buddypunch.com/en/articles/919301-how-to-integrate-w...](https://docs.buddypunch.com/en/articles/919301-how-to-integrate-with-surepayroll-suntrust), read December 9, 2026 |
+| Paylocity | Buddy Punch's Paylocity article says the integration "is done through an export/import process": a Paylocity Format file uploaded in WebPay as a TimeImport batch under Payroll Entry, with Employee IDs matching Paylocity. | [docs.buddypunch.com/en/articles/1262234-how-to-integrate-...](https://docs.buddypunch.com/en/articles/1262234-how-to-integrate-with-paylocity-webpay), read December 9, 2026 |
+| Paycor | Buddy Punch's Paycor article says the integration "is done through an export/import process": a Paycor Format file with hours and time off mapped to your Paycor codes. Each worker needs an Employee ID. | [docs.buddypunch.com/en/articles/4730634-how-to-integrate-...](https://docs.buddypunch.com/en/articles/4730634-how-to-integrate-with-paycor), read December 9, 2026 |
+| Paycom | Buddy Punch's Paycom article says the integration "is done through an export/import process": a Paycom file with "hours totaled per worker, pay type, and department code for the pay period", each pay type mapped to a Paycom earning code. Workers without a matching Employee ID "are left out of the file". | [docs.buddypunch.com/en/articles/18686681-how-to-integrate...](https://docs.buddypunch.com/en/articles/18686681-how-to-integrate-with-paycom), read December 9, 2026 |
+| TriNet | Buddy Punch's TriNet article says the integration "is done through an export/import process": a TriNet Format file mapped to your TriNet payroll codes, with Employee IDs matching TriNet. | [docs.buddypunch.com/en/articles/6879951-how-to-integrate-...](https://docs.buddypunch.com/en/articles/6879951-how-to-integrate-with-trinet-payroll), read December 9, 2026 |
+
+Not named on Buddy Punch's integrations pages read December 9, 2026: OnPay, Square Payroll, Patriot Software, Deel, Remote, Wave Payroll, Toast Payroll.
+
+## What changes for a time clock when you switch payroll provider
+
+A time clock that exports a file sends hours in the format of one payroll provider. Buddy Punch's articles above each start in its Settings, Integrations screen, where you turn on the integration for one provider and enter that provider's codes. So when a business moves payroll from one provider to another, the export format, the pay codes and, for most providers, the Employee ID each worker carries change with it. Buddy Punch's articles for Gusto, ADP, Paychex, SurePayroll, Paylocity, Paycom and TriNet say the Employee ID must match the one in the payroll provider.
+
+The steps for each move, from both payroll providers' own pages, are on the [switch guides](https://payrollswitchguide.com/#pairs).
+
+## Who should not switch now
+
+- An employer partway through a pay period. Buddy Punch's articles above export hours for a pay period in one provider's format, so the period's hours go to the provider that runs that payroll.
+- An employer whose workers do not yet have Employee IDs that match the new payroll provider, where Buddy Punch's article for that provider says they must match.
+- An employer paying contractors through Paychex Flex: Buddy Punch's Paychex article says "contractors are not supported".
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Does Buddy Punch work with Gusto?
+Buddy Punch's [Gusto article](https://docs.buddypunch.com/en/articles/2086731-how-to-integrate-with-gusto) says the integration "is done through an export/import process": you upload a Gusto Format file with "Upload CSV" while running a payroll in Gusto (read December 9, 2026).
+
+### Does Buddy Punch connect directly to QuickBooks?
+For QuickBooks Online, Buddy Punch's [QuickBooks page](https://buddypunch.com/time-clock-software/integrations/quickbooks/) says "Direct connection: Sign in to QuickBooks and authorize Buddy Punch"; QuickBooks Desktop connects "Through the free QuickBooks Web Connector from Intuit" (read December 9, 2026).
+
+### Is the payroll integration extra?
+Buddy Punch's [integrations page](https://buddypunch.com/time-clock-software/integrations/) says "There is no additional cost to use any of our payroll integrations" (read December 9, 2026).
+
+## Sources
+
+- Buddy Punch, [integrations page](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026
+- Buddy Punch, [Payroll Integrations list](https://docs.buddypunch.com/en/articles/3658393-payroll-integrations), read December 9, 2026
+- Buddy Punch's help articles for each provider, linked in the table above, read December 9, 2026
+
+[Try Buddy Punch (referral link)](https://try.buddypunch.com/ui71ujjtcioy). This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # Can I change my pay schedule when I switch payroll providers?
 
 Source: https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/
@@ -1388,124 +1451,5 @@ Every statement from Paycor above links the page of Paycor's it was read from.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Paycor? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# How do I cancel Paylocity payroll, and is there a fee?
-
-Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
-Checked: 2026-12-09
-
-On December 9, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
-
-Each line below is dated and links the Paylocity page it came from; where a page was silent or could not be read, this page says so. Your own Paylocity agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
-
-Paylocity's public pages did not state most of what this page looks for: no steps for ending the service, no notice period, and nothing on who files after a client leaves. Its Service Specific Terms point to a Subscription Services Agreement that was not found on a public page. For a customer, its own signed agreement is the document to read.
-
-Switching to Paylocity: [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). Paylocity's price, read daily: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/).
-
-## How Paylocity says to cancel
-
-Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
-
-## Notice and fees Paylocity states
-
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
-
-## Your records and your employees' access after you cancel Paylocity
-
-Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 9, 2026.
-
-Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
-
-Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who files the quarter's returns and the year's W-2s after you leave Paylocity
-
-Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
-
-## What the IRS says stays with the employer
-
-From the IRS pages this site reads; they hold for any provider.
-
-- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-
-Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
-
-## Before you cancel
-
-Each line repeats a reading above.
-
-- Paylocity's terms name a paid "Extended Access" option without describing it, so what it covers is a question for Paylocity.
-- Paylocity's employee support page said former employees get past pay stubs and W-2s from the employer's HR department, not from Paylocity.
-- The terms said On-Demand Pay may be switched off ahead of the end date, and that leased timekeeping equipment goes back at the client's cost.
-- No public Paylocity page said who files the quarter's returns or the year's W-2s after a client leaves, which leaves that to be settled with Paylocity in writing.
-- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who should not switch now
-
-- An employer with a payroll still in progress in Paylocity, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Paylocity agreement for the notice it has to give and anything charged at the end.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paylocity.
-- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
-
-## Quick answers
-
-### Is there a fee to cancel Paylocity?
-
-What Paylocity's own pages said about notice and fees:
-
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-### Can I still get W-2s after cancelling Paylocity?
-
-What Paylocity's own pages said about records and forms after a customer cancels:
-
-Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 9, 2026.
-
-Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
-
-What Paylocity's own pages said about who files after a customer leaves:
-
-Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-### How much notice does Paylocity ask for?
-
-Paylocity's pages put notice and fees together, so the readings are the same ones:
-
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-
-The notice that binds a business is the one in its own Paylocity agreement, which this site has not read.
-
-## Sources
-
-Every statement from Paylocity above links the page of Paylocity's it was read from.
-
-- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
-- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
-- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Leaving Paylocity? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

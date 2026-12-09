@@ -4,6 +4,99 @@
 
 The full text of 8 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
+# Do I need a parallel payroll run when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/
+Checked: 2026-12-09
+
+On December 9, 2026, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the 19 payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## When to run it and what it compares, provider by provider
+
+Each line is that provider's own wording, with the page and the day it was read. Nothing here is added up or ranked.
+
+| Provider | What its page calls it | When its page puts it | What is compared, or what it needs | Source, read |
+|---|---|---|---|---|
+| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | A test or parallel payroll | Step 6 of 8: after verifying the migrated data, before telling employees. Its offer page shows "Day 7-10 setup and review with test payrolls" | Draft calculations only, not the same live payroll through both providers | [Gusto's guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026; [offer page](https://gusto.com/go/limited-time-migration), read December 7, 2026 |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | A test (mock) payroll; a practice payroll | Last step of the setup wizard, after the tax takeover date; the blog's timeline gives the payroll test 1-3 business days | Avoid running payroll in both systems | [Patriot's getting-started article](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll) and [blog guide](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 9, 2026 |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | An off-cycle test payroll | Before the first live payroll; cut over at the start of a pay period, not mid-cycle | Nothing extra charged for additional (off-cycle) runs | [SurePayroll's switching article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 7, 2026 |
+| [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | A full parallel payroll (two is better) | About four weeks before go-live, with a final parallel run at three weeks out | Not stated on the blog | [Rippling blog](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026 |
+| [Remote](https://payrollswitchguide.com/switch-to-remote/) | A parallel run, test run or simulation | Go-live during the tax year: the month before go-live, alongside the current provider. Go-live at the start of the tax year: a test run on a sample payroll from the previous year | The results are compared; no payments are made in the parallel run | [Remote's implementation article](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 9, 2026 |
+| [Deel](https://payrollswitchguide.com/switch-to-deel/) | A parallel run | After a data audit, before go-live | A gross-to-net report and payslips from the current system (its Global Payroll article; not said to apply to US self-serve) | [Deel blog](https://www.deel.com/blog/switching-payroll-companies/) and [Parallel Payroll article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll), read December 9, 2026 |
+| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | A parallel payroll; a comparison payroll run | Between gathering data and going live; a mid-quarter switch needs a parallel run and extra reconciliation time | Its implementation team handles parallel processing | [Paycor's article](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) and [implementation page](https://www.paycor.com/implementation-onboarding/), read December 9, 2026 |
+| [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | Scenario testing, then a parallel payroll run | Steps 6 and 7 of 11, before training and the first live payroll | Not stated in the step list | [Paycom's conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026 |
+| [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/) | Test payroll runs, with dual maintenance of the old system | Part of its Elevate Implementation managed setup service | Price not stated | [Paylocity's Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 7, 2026 |
+
+## What each provider's own pages said
+
+The first seven were first read on December 2, 2026; the date of each provider's current reading is in the data file linked above.
+
+- [Gusto](https://payrollswitchguide.com/switch-to-gusto/): its [guide to switching payroll providers](https://gusto.com/resources/guides/switch-payroll-providers) listed running a test or parallel payroll as one of its 8 steps, after verifying the migrated data and before notifying employees. Its [guide to switching from ADP](https://gusto.com/resources/guides/switch-payroll-providers/adp) warned not to run the same live payroll through both providers: a parallel run should compare draft calculations only.
+- [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/): its [getting started article](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll) put a test payroll at the end of its setup wizard order and recommended a test (mock) payroll before the first real one. Its [blog guide](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/) listed running a practice payroll and avoiding running payroll in both systems, and its typical timeline gave the payroll test 1-3 business days.
+- [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/): its [article on switching payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) listed running an off-cycle test payroll as a step before the first live payroll, and advised cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. The same article said SurePayroll charges nothing extra for additional (off-cycle) payroll runs.
+- [Rippling](https://payrollswitchguide.com/switch-to-rippling/): a [Rippling blog post](https://www.rippling.com/blog/hr-system-switch-survival-guide) recommended one full parallel payroll (two is better) about four weeks before go-live. Its [switch guide page](https://www.rippling.com/resources/payroll-switch-guide-and-checklist) said the guide covers parallel payroll testing; the guide itself sits behind an email form and was not read.
+- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [article on its payroll implementation process](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote) listed a testing phase (parallel run, test run or simulation). For a go-live during the tax year, it said Remote loads the year's payroll history, then processes the month before go-live alongside the current provider and compares results, and that no payments are made in that parallel run. For a go-live at the start of the tax year, it said Remote does a test run on a sample payroll from the previous year.
+- [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): its [Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/) listed test payroll runs and dual maintenance of the old system as parts of a managed setup service. The price was not stated.
+- [Deel](https://payrollswitchguide.com/switch-to-deel/): a [Deel blog post](https://www.deel.com/blog/switching-payroll-companies/) listed a parallel run among Deel's own steps, after a data audit and before go-live. Its [Parallel Payroll help article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll) is written for its Global Payroll implementation and was not said to apply to US self-serve; it asks for a gross-to-net report and payslips from the current payroll system.
+
+- [Paycor](https://payrollswitchguide.com/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read December 9, 2026).
+- [Paycom](https://payrollswitchguide.com/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read December 9, 2026).
+
+Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll, Buddy Punch. That does not mean they do not offer one; ask the provider.
+
+## Running live payroll in two systems at once
+
+Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading (read December 9, 2026): [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
+
+The IRS readings this site holds do not mention a test or parallel payroll. Two of them are about reporting the same wages only once:
+
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- An employer may issue more than one Form W-2 to an employee if necessary. A second form repeats boxes a to f and shows only items not on the first. The same federal tax data must not be reported to SSA on more than one Copy A. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## What a comparison needs
+
+A parallel run compares the new system's figures with the old provider's figures for the same pay period, so it needs the old provider's reports for that period. What each provider asks for is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) How long each provider says a switch takes is on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/) Starting the new provider on a different pay schedule is on [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- An employer that plans to pay employees through both providers for the same pay period as its test. Gusto's and Patriot's pages say not to.
+- An employer that cannot get the old provider's reports for the pay period it wants to compare.
+- An employer whose first payday with the new provider leaves no time to compare a test run and fix what it finds.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### What is a parallel payroll run?
+
+Remote's implementation article describes it as processing the month before go-live alongside the current provider and comparing the results, with no payments made. Gusto's guides say a parallel run should compare draft calculations only.
+
+### Is a parallel payroll run required, and which providers mention one?
+
+No IRS page this site has read requires one. On December 9, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
+
+### Can I run live payroll with both providers at the same time as a test?
+
+Gusto's guides warn not to run the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. The IRS instructions say to file Form 941 only once for each quarter.
+
+## Sources
+
+- [Gusto: guide to switching payroll providers](https://gusto.com/resources/guides/switch-payroll-providers)
+- [Patriot Software: getting started with payroll](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll)
+- [SurePayroll: how to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
+- [Remote: what the implementation process looks like for payroll](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote)
+- [Rippling: blog post on switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide)
+- [Paycor: switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/)
+- [Paycom: payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # Do payroll providers charge a setup fee when I switch?
 
 Source: https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/
@@ -841,176 +934,6 @@ Wave's help page says history cannot be updated once the first payroll is approv
 - [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# How do I give a new payroll provider access to my state tax accounts?
-
-Source: https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/
-Checked: 2026-12-02
-
-On December 2, 2026, the agency pages read for 15 states showed no single way to give a payroll provider access to a state tax account. In some, the employer grants access in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer ([every state reading, with the agency's page linked](https://payrollswitchguide.com/data/official.csv)).
-
-Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## California
-
-- An employer cannot itself grant a payroll agent online access in e-Services for Business. EDD verifies the agent first, then sends the employer a letter saying a third party was granted access. The employer can cancel access online (Manage Third Party Access). Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
-- Power of Attorney Declaration (DE 48) can be filed online: log in, Show More (Account Management panel), Power of Attorney. 'Specific Declaration' assigns an agent for payroll tax matters; 'General Authorization' also covers UI and payroll tax mailings. Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
-
-So in California, online access is not something the employer switches on. The EDD verifies the agent and then tells the employer by letter. The employer can cancel an agent's access online.
-
-## New York
-
-- Form POA-1 appoints an individual (not a firm or business) and can be limited to tax types and periods; it is created in the Online Services account (Services, Power of Attorney). The Tax Department does not accept IRS Form 2848 or 8821, or Labor's Form IA 900. Source: [NY Tax Dept, tax.ny.gov/poa](https://www.tax.ny.gov/poa/).
-- For unemployment insurance, a third-party representative submits POA form IA900 for each employer client, unless it already has a Payroll Agent Agreement. The basic agreement lets Labor release the UI rate and employer registration number to the payroll agent. Source: [NY Dept of Labor, dol.ny.gov/bizserve/ui/register/tpr](https://dol.ny.gov/bizserve/ui/register/tpr).
-
-These readings come from two New York agencies, and each names its own form. The Tax Department reading says it does not accept the Department of Labor's form.
-
-## Texas
-
-- Form C-42 authorises an individual or service company to represent the employer before TWC. It is submitted online in Unemployment Tax Services (Account Info tab, Third Party Authorization, signed by DocuSign) by an owner, partner or officer. Form C-43 revokes it. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/forms/c-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42).
-- TWC says a new Texas Unemployment System (TxUS) will replace current systems, go-live date still being finalised. Employers using an agent will need a new TWC Agent ID from the agent and then add the agent themselves. Existing C-42s: not stated. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/texas-unemploymen...](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement).
-
-The two Texas readings were seen only through a page summary, not confirmed in the page's own text. Open the Texas Workforce Commission pages linked above before relying on them.
-
-## Twelve more states
-
-These readings are from each state agency's own pages and forms, read in the page's own text on December 2, 2026. They cover the points each agency states; where an agency's page was silent on a point, nothing is listed for it.
-
-### Colorado
-
-- An employer grants a tax professional access in Revenue Online under Manage My Profile, Grant Third Party Access; each side needs its own Revenue Online account. To remove it: Manage My Profile, More, Manage Third Party Access, the third party's username, Manage Account Access, Cancel Access. Source: [CO Dept of Revenue, tax.colorado.gov/training/third-party-access](https://tax.colorado.gov/training/third-party-access).
-- As of January 1, 2021 the Department no longer accepts IRS Form 2848. It accepts the Colorado Tax Information Authorization or Power of Attorney form (DR 0145). Source: [CO Dept of Revenue, tax.colorado.gov/training/third-party-access](https://tax.colorado.gov/training/third-party-access).
-- For unemployment insurance, only the employer can assign a TPA to its MyUI Employer+ account: Account Maintenance, Third Party Administrator (TPA) authorization, New, then the TPA ID, start and end dates and roles. A TPA may send a request for the employer to approve or deny. One TPA per role at a time. Source: [CO CDLE, cdle.colorado.gov/ui/employers/account-management/resourc...](https://cdle.colorado.gov/ui/employers/account-management/resources/manage-tpa-relationships).
-- TPA start dates must be the first day of a calendar quarter and end dates the last day of one. If a TPA relationship changes mid-quarter, CDLE says it is the employer's responsibility to make sure all role changes, wages and payments are made on time in the system. Source: [CO CDLE, cdle.colorado.gov/ui/employers/account-management/resourc...](https://cdle.colorado.gov/ui/employers/account-management/resources/manage-tpa-relationships).
-
-### Florida
-
-- An agent that files or pays reemployment tax for clients sends the Department an Application for Agent Registration (Form RTS-9) and a Power of Attorney (Form DR-835) for each client, and gets an agent ID number. It registers a new client at least 48 hours before filing a report. Source: [FL Dept of Revenue, floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx](https://floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx).
-- A reemployment tax agent must notify the Department within 30 days when it no longer represents an employer. Agents add, delete or change clients with Form RTS-9, the Agent/Client Change Form (Form RTS-10) or the e-File and e-Pay Enrollment System. Source: [FL Dept of Revenue, floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx](https://floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx).
-- Section 4 of Form DR-835 appoints a reemployment tax (formerly unemployment tax) agent on a continuing basis and asks for the agent's seven-digit agent number. The power of attorney stays in effect until revoked. A newer one revokes an older one only if the Section 7 box is checked and a copy attached. Source: [FL Dept of Revenue, floridarevenue.com/Forms_library/current/dr835.pdf](https://floridarevenue.com/Forms_library/current/dr835.pdf).
-
-### Georgia
-
-- Form RD-1063, Reporting Agent Authorization, lets a business name a company as reporting agent to sign and file returns and make deposits and payments. It is submitted through Georgia Tax Center (GTC) or to the Department employee handling the inquiry. Authority extends to the agent's employees. Source: [GA Dept of Revenue, dor.georgia.gov/taxes/power-attorney-third-party-authoriz...](https://dor.georgia.gov/taxes/power-attorney-third-party-authorization-tax).
-- Authority on Form RD-1063 lasts until revoked by the taxpayer or the agent. A new RD-1063 revokes the prior agent from the period shown on the new form. To revoke without a new one, upload the old form to GTC with 'REVOKE' written on top. The taxpayer stays responsible for timely filing and payment. Source: [GA Dept of Revenue, dor.georgia.gov/document/document-document/rd-1063reporti...](https://dor.georgia.gov/document/document-document/rd-1063reportingauthorizationformpdf/download).
-- For unemployment insurance (UI) tax, an employer appoints an agent with a GDOL Power of Attorney form (one version covers UI taxes and claims, a limited one UI taxes only), sent to the UI Legal Section. GDOL does not accept power of attorney forms from the IRS or the Georgia Department of Revenue. Source: [GA Dept of Labor, dol.georgia.gov/power-attorney-information](https://dol.georgia.gov/power-attorney-information).
-
-### Illinois
-
-- Third-party access lets a preparer with its own MyTax Illinois logon reach a taxpayer's accounts. The master logon allows or revokes it under Manage my Profile, More, Access, 'Manage third party access'; the preparer asks with 'Add Access to an Existing Tax Account'. Not available for IDES accounts. Source: [IL Dept of Revenue, tax.illinois.gov/programs/mytax/help/using-mytax-illinois...](https://tax.illinois.gov/programs/mytax/help/using-mytax-illinois.html).
-- For unemployment insurance, IDES advises payroll services and anyone filing reports or payments for employers to register as a Service Bureau: a letter on company letterhead plus power of attorney documents for each company, on combined form LE-10 and UI-1M, sent to Des.UItax@illinois.gov. Source: [IL IDES, ides.illinois.gov/employer-resources/tax-employer-informa...](https://ides.illinois.gov/employer-resources/tax-employer-information.html).
-- Form LE-10/UI-1M authorises a Service Bureau or Third Party Administrator to act for the employer until the appointment is terminated. The employer checks 'Employer Contribution Report (UI-3/40)' to allow access to its MyTax UI account. Assessment and refund notices still go to the employer. Source: [IL IDES, ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_...](https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/LE-10_UI-1M.pdf).
-
-### Massachusetts
-
-- The third party starts the request in MassTaxConnect (Manage My Profile, More, Request to Manage Other Taxpayer's Accounts). The taxpayer approves or denies it under View Access Requests from Third Parties, or on a printed client authorization form, and picks the access type. Source: [MA DOR, mass.gov/info-details/third-party-access-to-masstaxconnec...](https://www.mass.gov/info-details/third-party-access-to-masstaxconnect-faqs).
-- A taxpayer can revoke a third party's access at any time under Manage My Profile, More, Manage Third Party Access. DOR says a taxpayer that ends a relationship with a third party should cancel its access. A cancellation cannot be undone; the third party has to request access again. Source: [MA DOR, mass.gov/info-details/third-party-access-to-masstaxconnec...](https://www.mass.gov/info-details/third-party-access-to-masstaxconnect-faqs).
-- For unemployment insurance, a TPA uploads a power of attorney form or requests access to the employer's account in Unemployment Services for Employers; the employer approves requests in its Action center. The employer can also grant access under Access Management, 'Manage third party administrator access'. Source: [MA DUA, mass.gov/how-to/request-access-as-a-third-party-administr...](https://www.mass.gov/how-to/request-access-as-a-third-party-administrator-tpa).
-- On DUA's power of attorney form the employer acknowledges it is 'ultimately responsible' for complying with the unemployment insurance law; a TPA's failure to act does not relieve it of interest, fines or penalties. A new form revokes earlier ones for the same matters and periods. Source: [MA DUA, mass.gov/doc/power-of-attorney-and-declaration-of-represe...](https://www.mass.gov/doc/power-of-attorney-and-declaration-of-representative-third-party-administrator-or-employer-agent/download).
-
-### Michigan
-
-- Treasury tells payroll service providers that no authorization is required to file sales, use and withholding tax returns, make payments or send income record forms electronically. The provider creates its own user profile in Michigan Treasury Online (MTO). Source: [MI Treasury, michigan.gov/taxes/business-taxes/payroll-service-provide...](https://www.michigan.gov/taxes/business-taxes/payroll-service-providers/how-to-file).
-- Form 151, Authorized Representative Declaration (Power of Attorney), must be on file before Treasury will discuss tax filing matters with someone other than the taxpayer. One form per taxpayer. Source: [MI Treasury, michigan.gov/taxes/business-taxes/payroll-service-provide...](https://www.michigan.gov/taxes/business-taxes/payroll-service-providers/how-to-pay).
-- Form 151 can name an entity or an individual as representative. With no expiration date it is effective until revoked; Part 2 of the same form revokes a current representative. It is sent through Michigan Treasury Online, by email, by mail or by fax. Source: [MI Treasury, michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/A...](https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/All-Years/151_11-21.pdf?rev=4f011dbaee3a4697a89f47888fda8f49&hash=9783170BF930EBA480F18D8124207470).
-- In MiUI, an employer links a third-party administrator (TPA) for unemployment tax under Account Maintenance, Maintain Third-Party Administrator (TPA) Authorization, New: TPA ID, begin date, optional end date, then roles. Two TPAs cannot hold Edit or Submit access for the same role at once. Source: [MI UIA, michigan.gov/leo/-/media/Project/Websites/leo/Documents/U...](https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/UIA/Publications/MiUI-University/TPA-Assignment-Association-QRG.pdf?rev=4c737af076ec4ee4983d9abcd1a32174).
-
-### New Jersey
-
-- The person who creates the Employer Access account is its administrator, and only the administrator can grant or remove other users such as a payroll service or accountant. NJDOL advises an employer that uses a third-party administrator (TPA) to register first, then grant the TPA access. Source: [NJ Dept of Labor, nj.gov/labor/ea/employer-services/register-update/employe...](https://www.nj.gov/labor/ea/employer-services/register-update/employeraccess.shtml).
-- Registering for Employer Access takes a 4-digit Authorization Code from NJDOL. Without it, the code can be obtained during registration by giving the amount on Line 8 of the prior quarter's Form NJ-927, or NJDOL can mail it to the employer's address on file. Source: [NJ Dept of Labor, nj.gov/labor/ea/employer-services/register-update/employe...](https://www.nj.gov/labor/ea/employer-services/register-update/employeraccess.shtml).
-- Form M-5008-R (Appointment of Taxpayer Representative) is not required when someone merely prepares a report or return for the taxpayer. Filing one revokes earlier appointments for the same matters and periods unless the Section 6 box is checked. The taxpayer remains responsible for its tax obligations. Source: [NJ Division of Taxation, nj.gov/treasury/taxation/pdf/other_forms/misc/m5008r.pdf](https://www.nj.gov/treasury/taxation/pdf/other_forms/misc/m5008r.pdf).
-
-### North Carolina
-
-- For unemployment tax, an employer links its account to an agent in NCSUITS (Quick Actions, Agent Assignment) and chooses the agent's roles; approval gives access instantly. One agent per role at most. On changing payroll companies, DES says an employer 'may remove an agent from their account at any time'. Source: [NC DES, des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs](https://www.des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs).
-- An agent asking to be linked to an employer uploads a Power of Attorney and Declaration of Representative form, one per employer, and waits for DES approval. DES says agents can file reports and payments in bulk for an employer without being linked. Source: [NC DES, des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs](https://www.des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs).
-- Form GEN-58 names an individual to represent a taxpayer before the Department. It can be completed online and signed by DocuSign, or signed and then uploaded, mailed or faxed. NCDOR says authorizing someone as power of attorney 'does not relieve you of your tax obligations'. Source: [NC Dept of Revenue, ncdor.gov/taxes-forms/power-attorney/power-attorney-and-d...](https://www.ncdor.gov/taxes-forms/power-attorney/power-attorney-and-declaration-representative-gen-58).
-- A taxpayer revokes a power of attorney with Form GEN-58R, or a copy of its Form GEN-58 re-signed and dated with 'Revoke' written across the top, or a signed written statement. A power of attorney is in effect until the Department receives notice of revocation. Source: [NC Dept of Revenue, ncdor.gov/taxes-forms/power-attorney/frequently-asked-que...](https://www.ncdor.gov/taxes-forms/power-attorney/frequently-asked-questions-about-power-attorney-gen-58).
-
-### Ohio
-
-- Form WT 8655 (Withholding Tax Payroll Service Company Authorization and Release) gives a reporting agent limited power of attorney to sign and file withholding returns and make deposits, until the taxpayer revokes it or the agent ends it. It revokes earlier authorizations for the same periods unless a box is checked. Source: [OH Dept of Taxation, dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/emplo...](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/employer_withholding/generic/wth_wt8655.pdf).
-- On Form WT 8655 the employer acknowledges that the agreement 'does not relieve me, as the taxpayer, of the responsibility to ensure that all tax returns are filed and that all deposits and payments are made'. Source: [OH Dept of Taxation, dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/emplo...](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/employer_withholding/generic/wth_wt8655.pdf).
-- For unemployment tax, an agent getting online access in The SOURCE needs its Agent ID, the Employer ID of a client 'for which you have established written authorization', that client's FEIN, and either gross wages for the most recently filed quarter or the amount of the client's last payment. Source: [OH ODJFS, dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/TheSOU...](https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/TheSOURCE/pdf/AgentCredentialing.pdf).
-
-### Pennsylvania
-
-- For unemployment compensation tax, the employer and its Third Party Administrator (TPA) must document their relationship in the UC Management System (UCMS). The employer assigns the TPA's 10-digit identifier to its account; the TPA logs in and accepts. L&I calls this the 'handshake'. Source: [PA Dept of Labor & Industry, pa.gov/agencies/dli/resources/for-employers-and-educators...](https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/using-a-tax-or-payroll-service).
-- In UCMS the employer goes to Employer Profile, Manage Representatives, Add New Representative, and enters the TPA's 10-digit number, an effective date (today or later) and a service function. Only one active TPA per service function: adding a new one automatically ends the old one. Source: [PA Dept of Labor & Industry, pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/ucts...](https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/ucts/ucms-associating-tpa-representative-for-employer-account.pdf).
-- For state taxes filed in myPATH, the Department's guide for new businesses says a business can 'add and remove third party access for preparers or bookkeepers' under account maintenance. The menu steps are not stated in that guide. Source: [PA Dept of Revenue, pa.gov/content/dam/copapwp-pagov/en/revenue/documents/for...](https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/businessregistration/documents/rev-588.pdf).
-
-### Virginia
-
-- Form PAR 101 is not required for a payroll service provider to discuss routine issues, such as a return it filed or a payment it made for the business, once Virginia Tax can verify the person and the relationship. PAR 101 names a person, not a business, and can also revoke a prior power of attorney. Source: [VA Tax, tax.virginia.gov/power-attorney-and-tax-information-autho...](https://www.tax.virginia.gov/power-attorney-and-tax-information-authorization).
-- For unemployment tax, payroll processors, CPAs and TPAs that use Employer Self Service (ESS) for an employer each create their own ID.me account. The employer sends an access invitation through ESS to the exact email on that ID.me account. One third-party profile links to at most 250 employer accounts. Source: [VA VEC, vec.virginia.gov/sites/default/files/documents/VEC-FAQs_A...](https://www.vec.virginia.gov/sites/default/files/documents/VEC-FAQs_Accessing-ESS-Using-ID-me.pdf).
-- In ESS the account owner selects Manage Users, then Invite New User, enters the invitee's email address and picks a role (full or partial access). Invitations expire after 30 days. Third-party administrators cannot access an employer account without an invitation. Source: [VA VEC, vec.virginia.gov/sites/default/files/documents/VEC-Job-Ai...](https://www.vec.virginia.gov/sites/default/files/documents/VEC-Job-Aid_Accessing-ESS-Using-ID-me.pdf).
-
-### Washington
-
-- An employer that uses a third-party administrator (TPA) signs a power of attorney form and submits it to ESD. ESD's handbook says the employer is 'still responsible for ensuring they accurately fulfill the unemployment program reporting requirements'. Wages are reported under the business's own account. Source: [WA ESD, esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/d...](https://esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/download?inline=).
-- A TPA that ends its relationship with an employer must tell ESD in writing the date it stopped representing the employer. The employer can also email uifiles@esd.wa.gov when a TPA or professional employer organization no longer represents it. Source: [WA ESD, esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/d...](https://esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/download?inline=).
-- On the Power of Attorney for Unemployment Insurance form the employer picks what its representative may handle: tax reports and amendments, tax payments and billing statements, electronic access, audits. The authorizations stay in effect until the employer revokes them in writing. Source: [WA ESD, esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download](https://esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download).
-- For Paid Family and Medical Leave, an employer that uses an employer agent or TPA needs an approved Power of Attorney on file. From its employer account it can start one with the agent, or approve the agent's request to link to the account. Source: [WA Paid Leave, paidleave.wa.gov/manage-your-employer-account](https://paidleave.wa.gov/manage-your-employer-account/).
-
-## What the federal form covers
-
-- Form 8655 does not revoke any Form 2848 or Form 8821 already in effect. Line 19 can also authorise the agent to sign and file related state or local returns. By signing, the taxpayer accepts it stays responsible and may enroll in EFTPS to view deposits. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-
-Line 19 is on the federal form. The state readings above describe steps the state agencies set for themselves. More on the federal form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
-
-## What providers' own pages said about state accounts
-
-On December 2, 2026:
-
-- [OnPay](https://payrollswitchguide.com/switch-to-onpay/): its [article on switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay) said some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney.
-- [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/): its [sign-up article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) listed authorizing Square as Reporting Agent, plus a Power of Attorney if the state requires it.
-- [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/): its [article on tax service setup](https://help.patriotsoftware.com/en/articles/15483045-learn-how-to-set-up-your-payroll-tax-service-in-the-full-service-setup-wizard) listed completing IRS Form 8655 and any third-party access permissions.
-- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [US payroll implementation article](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said the authorized signatory signs payroll tax authorizations and any state forms in Remote.
-- [Justworks](https://payrollswitchguide.com/switch-to-justworks/), for its PEO: its [onboarding guide](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide) said to close state withholding tax accounts once Justworks has taken over filings, and that California employers must keep their California tax accounts open and give the details to onboarding. Its [article on moving from a PEO to a payroll provider](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) said a company leaving a PEO for payroll-only registers state withholding and unemployment accounts under its own EIN.
-
-For any other provider, and any other state, ask the provider which state forms or online steps it needs. What each provider asks for at setup is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Ending the old provider's access
-
-Of the first three states above, the California and Texas readings name a way to end an agent's authority: Manage Third Party Access in California's e-Services for Business, and Form C-43 in Texas. The New York readings do not say how an appointment ends. For the twelve other states, each agency's own wording on removing or changing an agent is in its section above, where the agency states it. On the federal side:
-
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-
-## Who should not switch now
-
-- An employer whose new provider has not said which forms or online steps it needs in each state where the employer has employees.
-- An employer whose old provider can still act on a state tax account, with no agreement on who ends that and when.
-- A Texas employer that uses an agent and has not asked it about the new Agent ID the Texas Workforce Commission describes for its coming system.
-- Anyone unsure what a switch does to their own filings: ask your accountant first.
-
-## Quick answers
-
-### Can I add a payroll agent to my California EDD account myself?
-
-No, according to the EDD's FAQ read on December 2, 2026: an employer cannot itself grant a payroll agent online access in e-Services for Business. The EDD verifies the agent first and then sends the employer a letter. The employer can cancel access online.
-
-### Does New York accept IRS Form 2848 as a power of attorney?
-
-The New York Tax Department's page read on December 2, 2026 said it does not accept IRS Form 2848 or 8821, or the Department of Labor's Form IA 900. Its own Form POA-1 appoints an individual, not a firm or business.
-
-### How do I end an old payroll provider's authority in Texas?
-
-The Texas Workforce Commission reading says Form C-43 revokes a Form C-42 authorization. That reading was seen through a page summary, so open the commission's page to confirm.
-
-## Sources
-
-- [California EDD: e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)
-- [New York Tax Department: Power of attorney](https://www.tax.ny.gov/poa/)
-- [New York Department of Labor: third-party representatives](https://dol.ny.gov/bizserve/ui/register/tpr)
-- [Texas Workforce Commission: Form C-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42)
-- [Texas Workforce Commission: Texas Unemployment System (TxUS) announcement](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement)
-- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.

@@ -124,6 +124,20 @@ Leaving one, joining the other, from both providers' own pages:
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
+## Time clock hours into Paychex
+
+Hours tracked in a time clock have to reach Paychex each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's Paychex Flex article says the integration "is done through an export/import process": a Paychex Flex Format file with regular, overtime, double time and time off mapped to your Paychex pay codes, with Employee IDs matching Paychex Flex. Its FAQ says "contractors are not supported". Source: [docs.buddypunch.com/en/articles/4641684-how-to-integrate-...](https://docs.buddypunch.com/en/articles/4641684-how-to-integrate-with-paychex-flex), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
+
 ## Quick answers
 
 ### How long does it take to switch to Paychex?

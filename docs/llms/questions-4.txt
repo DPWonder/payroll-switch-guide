@@ -2,7 +2,177 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 12 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# How do I give a new payroll provider access to my state tax accounts?
+
+Source: https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/
+Checked: 2026-12-02
+
+On December 2, 2026, the agency pages read for 15 states showed no single way to give a payroll provider access to a state tax account. In some, the employer grants access in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer ([every state reading, with the agency's page linked](https://payrollswitchguide.com/data/official.csv)).
+
+Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## California
+
+- An employer cannot itself grant a payroll agent online access in e-Services for Business. EDD verifies the agent first, then sends the employer a letter saying a third party was granted access. The employer can cancel access online (Manage Third Party Access). Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
+- Power of Attorney Declaration (DE 48) can be filed online: log in, Show More (Account Management panel), Power of Attorney. 'Specific Declaration' assigns an agent for payroll tax matters; 'General Authorization' also covers UI and payroll tax mailings. Source: [CA EDD, edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/).
+
+So in California, online access is not something the employer switches on. The EDD verifies the agent and then tells the employer by letter. The employer can cancel an agent's access online.
+
+## New York
+
+- Form POA-1 appoints an individual (not a firm or business) and can be limited to tax types and periods; it is created in the Online Services account (Services, Power of Attorney). The Tax Department does not accept IRS Form 2848 or 8821, or Labor's Form IA 900. Source: [NY Tax Dept, tax.ny.gov/poa](https://www.tax.ny.gov/poa/).
+- For unemployment insurance, a third-party representative submits POA form IA900 for each employer client, unless it already has a Payroll Agent Agreement. The basic agreement lets Labor release the UI rate and employer registration number to the payroll agent. Source: [NY Dept of Labor, dol.ny.gov/bizserve/ui/register/tpr](https://dol.ny.gov/bizserve/ui/register/tpr).
+
+These readings come from two New York agencies, and each names its own form. The Tax Department reading says it does not accept the Department of Labor's form.
+
+## Texas
+
+- Form C-42 authorises an individual or service company to represent the employer before TWC. It is submitted online in Unemployment Tax Services (Account Info tab, Third Party Authorization, signed by DocuSign) by an owner, partner or officer. Form C-43 revokes it. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/forms/c-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42).
+- TWC says a new Texas Unemployment System (TxUS) will replace current systems, go-live date still being finalised. Employers using an agent will need a new TWC Agent ID from the agent and then add the agent themselves. Existing C-42s: not stated. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/texas-unemploymen...](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement).
+
+The two Texas readings were seen only through a page summary, not confirmed in the page's own text. Open the Texas Workforce Commission pages linked above before relying on them.
+
+## Twelve more states
+
+These readings are from each state agency's own pages and forms, read in the page's own text on December 2, 2026. They cover the points each agency states; where an agency's page was silent on a point, nothing is listed for it.
+
+### Colorado
+
+- An employer grants a tax professional access in Revenue Online under Manage My Profile, Grant Third Party Access; each side needs its own Revenue Online account. To remove it: Manage My Profile, More, Manage Third Party Access, the third party's username, Manage Account Access, Cancel Access. Source: [CO Dept of Revenue, tax.colorado.gov/training/third-party-access](https://tax.colorado.gov/training/third-party-access).
+- As of January 1, 2021 the Department no longer accepts IRS Form 2848. It accepts the Colorado Tax Information Authorization or Power of Attorney form (DR 0145). Source: [CO Dept of Revenue, tax.colorado.gov/training/third-party-access](https://tax.colorado.gov/training/third-party-access).
+- For unemployment insurance, only the employer can assign a TPA to its MyUI Employer+ account: Account Maintenance, Third Party Administrator (TPA) authorization, New, then the TPA ID, start and end dates and roles. A TPA may send a request for the employer to approve or deny. One TPA per role at a time. Source: [CO CDLE, cdle.colorado.gov/ui/employers/account-management/resourc...](https://cdle.colorado.gov/ui/employers/account-management/resources/manage-tpa-relationships).
+- TPA start dates must be the first day of a calendar quarter and end dates the last day of one. If a TPA relationship changes mid-quarter, CDLE says it is the employer's responsibility to make sure all role changes, wages and payments are made on time in the system. Source: [CO CDLE, cdle.colorado.gov/ui/employers/account-management/resourc...](https://cdle.colorado.gov/ui/employers/account-management/resources/manage-tpa-relationships).
+
+### Florida
+
+- An agent that files or pays reemployment tax for clients sends the Department an Application for Agent Registration (Form RTS-9) and a Power of Attorney (Form DR-835) for each client, and gets an agent ID number. It registers a new client at least 48 hours before filing a report. Source: [FL Dept of Revenue, floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx](https://floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx).
+- A reemployment tax agent must notify the Department within 30 days when it no longer represents an employer. Agents add, delete or change clients with Form RTS-9, the Agent/Client Change Form (Form RTS-10) or the e-File and e-Pay Enrollment System. Source: [FL Dept of Revenue, floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx](https://floridarevenue.com/taxes/taxesfees/Pages/rt_agents.aspx).
+- Section 4 of Form DR-835 appoints a reemployment tax (formerly unemployment tax) agent on a continuing basis and asks for the agent's seven-digit agent number. The power of attorney stays in effect until revoked. A newer one revokes an older one only if the Section 7 box is checked and a copy attached. Source: [FL Dept of Revenue, floridarevenue.com/Forms_library/current/dr835.pdf](https://floridarevenue.com/Forms_library/current/dr835.pdf).
+
+### Georgia
+
+- Form RD-1063, Reporting Agent Authorization, lets a business name a company as reporting agent to sign and file returns and make deposits and payments. It is submitted through Georgia Tax Center (GTC) or to the Department employee handling the inquiry. Authority extends to the agent's employees. Source: [GA Dept of Revenue, dor.georgia.gov/taxes/power-attorney-third-party-authoriz...](https://dor.georgia.gov/taxes/power-attorney-third-party-authorization-tax).
+- Authority on Form RD-1063 lasts until revoked by the taxpayer or the agent. A new RD-1063 revokes the prior agent from the period shown on the new form. To revoke without a new one, upload the old form to GTC with 'REVOKE' written on top. The taxpayer stays responsible for timely filing and payment. Source: [GA Dept of Revenue, dor.georgia.gov/document/document-document/rd-1063reporti...](https://dor.georgia.gov/document/document-document/rd-1063reportingauthorizationformpdf/download).
+- For unemployment insurance (UI) tax, an employer appoints an agent with a GDOL Power of Attorney form (one version covers UI taxes and claims, a limited one UI taxes only), sent to the UI Legal Section. GDOL does not accept power of attorney forms from the IRS or the Georgia Department of Revenue. Source: [GA Dept of Labor, dol.georgia.gov/power-attorney-information](https://dol.georgia.gov/power-attorney-information).
+
+### Illinois
+
+- Third-party access lets a preparer with its own MyTax Illinois logon reach a taxpayer's accounts. The master logon allows or revokes it under Manage my Profile, More, Access, 'Manage third party access'; the preparer asks with 'Add Access to an Existing Tax Account'. Not available for IDES accounts. Source: [IL Dept of Revenue, tax.illinois.gov/programs/mytax/help/using-mytax-illinois...](https://tax.illinois.gov/programs/mytax/help/using-mytax-illinois.html).
+- For unemployment insurance, IDES advises payroll services and anyone filing reports or payments for employers to register as a Service Bureau: a letter on company letterhead plus power of attorney documents for each company, on combined form LE-10 and UI-1M, sent to Des.UItax@illinois.gov. Source: [IL IDES, ides.illinois.gov/employer-resources/tax-employer-informa...](https://ides.illinois.gov/employer-resources/tax-employer-information.html).
+- Form LE-10/UI-1M authorises a Service Bureau or Third Party Administrator to act for the employer until the appointment is terminated. The employer checks 'Employer Contribution Report (UI-3/40)' to allow access to its MyTax UI account. Assessment and refund notices still go to the employer. Source: [IL IDES, ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_...](https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/LE-10_UI-1M.pdf).
+
+### Massachusetts
+
+- The third party starts the request in MassTaxConnect (Manage My Profile, More, Request to Manage Other Taxpayer's Accounts). The taxpayer approves or denies it under View Access Requests from Third Parties, or on a printed client authorization form, and picks the access type. Source: [MA DOR, mass.gov/info-details/third-party-access-to-masstaxconnec...](https://www.mass.gov/info-details/third-party-access-to-masstaxconnect-faqs).
+- A taxpayer can revoke a third party's access at any time under Manage My Profile, More, Manage Third Party Access. DOR says a taxpayer that ends a relationship with a third party should cancel its access. A cancellation cannot be undone; the third party has to request access again. Source: [MA DOR, mass.gov/info-details/third-party-access-to-masstaxconnec...](https://www.mass.gov/info-details/third-party-access-to-masstaxconnect-faqs).
+- For unemployment insurance, a TPA uploads a power of attorney form or requests access to the employer's account in Unemployment Services for Employers; the employer approves requests in its Action center. The employer can also grant access under Access Management, 'Manage third party administrator access'. Source: [MA DUA, mass.gov/how-to/request-access-as-a-third-party-administr...](https://www.mass.gov/how-to/request-access-as-a-third-party-administrator-tpa).
+- On DUA's power of attorney form the employer acknowledges it is 'ultimately responsible' for complying with the unemployment insurance law; a TPA's failure to act does not relieve it of interest, fines or penalties. A new form revokes earlier ones for the same matters and periods. Source: [MA DUA, mass.gov/doc/power-of-attorney-and-declaration-of-represe...](https://www.mass.gov/doc/power-of-attorney-and-declaration-of-representative-third-party-administrator-or-employer-agent/download).
+
+### Michigan
+
+- Treasury tells payroll service providers that no authorization is required to file sales, use and withholding tax returns, make payments or send income record forms electronically. The provider creates its own user profile in Michigan Treasury Online (MTO). Source: [MI Treasury, michigan.gov/taxes/business-taxes/payroll-service-provide...](https://www.michigan.gov/taxes/business-taxes/payroll-service-providers/how-to-file).
+- Form 151, Authorized Representative Declaration (Power of Attorney), must be on file before Treasury will discuss tax filing matters with someone other than the taxpayer. One form per taxpayer. Source: [MI Treasury, michigan.gov/taxes/business-taxes/payroll-service-provide...](https://www.michigan.gov/taxes/business-taxes/payroll-service-providers/how-to-pay).
+- Form 151 can name an entity or an individual as representative. With no expiration date it is effective until revoked; Part 2 of the same form revokes a current representative. It is sent through Michigan Treasury Online, by email, by mail or by fax. Source: [MI Treasury, michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/A...](https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/All-Years/151_11-21.pdf?rev=4f011dbaee3a4697a89f47888fda8f49&hash=9783170BF930EBA480F18D8124207470).
+- In MiUI, an employer links a third-party administrator (TPA) for unemployment tax under Account Maintenance, Maintain Third-Party Administrator (TPA) Authorization, New: TPA ID, begin date, optional end date, then roles. Two TPAs cannot hold Edit or Submit access for the same role at once. Source: [MI UIA, michigan.gov/leo/-/media/Project/Websites/leo/Documents/U...](https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/UIA/Publications/MiUI-University/TPA-Assignment-Association-QRG.pdf?rev=4c737af076ec4ee4983d9abcd1a32174).
+
+### New Jersey
+
+- The person who creates the Employer Access account is its administrator, and only the administrator can grant or remove other users such as a payroll service or accountant. NJDOL advises an employer that uses a third-party administrator (TPA) to register first, then grant the TPA access. Source: [NJ Dept of Labor, nj.gov/labor/ea/employer-services/register-update/employe...](https://www.nj.gov/labor/ea/employer-services/register-update/employeraccess.shtml).
+- Registering for Employer Access takes a 4-digit Authorization Code from NJDOL. Without it, the code can be obtained during registration by giving the amount on Line 8 of the prior quarter's Form NJ-927, or NJDOL can mail it to the employer's address on file. Source: [NJ Dept of Labor, nj.gov/labor/ea/employer-services/register-update/employe...](https://www.nj.gov/labor/ea/employer-services/register-update/employeraccess.shtml).
+- Form M-5008-R (Appointment of Taxpayer Representative) is not required when someone merely prepares a report or return for the taxpayer. Filing one revokes earlier appointments for the same matters and periods unless the Section 6 box is checked. The taxpayer remains responsible for its tax obligations. Source: [NJ Division of Taxation, nj.gov/treasury/taxation/pdf/other_forms/misc/m5008r.pdf](https://www.nj.gov/treasury/taxation/pdf/other_forms/misc/m5008r.pdf).
+
+### North Carolina
+
+- For unemployment tax, an employer links its account to an agent in NCSUITS (Quick Actions, Agent Assignment) and chooses the agent's roles; approval gives access instantly. One agent per role at most. On changing payroll companies, DES says an employer 'may remove an agent from their account at any time'. Source: [NC DES, des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs](https://www.des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs).
+- An agent asking to be linked to an employer uploads a Power of Attorney and Declaration of Representative form, one per employer, and waits for DES approval. DES says agents can file reports and payments in bulk for an employer without being linked. Source: [NC DES, des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs](https://www.des.nc.gov/employers/ncsuits-tax-system/ncsuits-faqs).
+- Form GEN-58 names an individual to represent a taxpayer before the Department. It can be completed online and signed by DocuSign, or signed and then uploaded, mailed or faxed. NCDOR says authorizing someone as power of attorney 'does not relieve you of your tax obligations'. Source: [NC Dept of Revenue, ncdor.gov/taxes-forms/power-attorney/power-attorney-and-d...](https://www.ncdor.gov/taxes-forms/power-attorney/power-attorney-and-declaration-representative-gen-58).
+- A taxpayer revokes a power of attorney with Form GEN-58R, or a copy of its Form GEN-58 re-signed and dated with 'Revoke' written across the top, or a signed written statement. A power of attorney is in effect until the Department receives notice of revocation. Source: [NC Dept of Revenue, ncdor.gov/taxes-forms/power-attorney/frequently-asked-que...](https://www.ncdor.gov/taxes-forms/power-attorney/frequently-asked-questions-about-power-attorney-gen-58).
+
+### Ohio
+
+- Form WT 8655 (Withholding Tax Payroll Service Company Authorization and Release) gives a reporting agent limited power of attorney to sign and file withholding returns and make deposits, until the taxpayer revokes it or the agent ends it. It revokes earlier authorizations for the same periods unless a box is checked. Source: [OH Dept of Taxation, dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/emplo...](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/employer_withholding/generic/wth_wt8655.pdf).
+- On Form WT 8655 the employer acknowledges that the agreement 'does not relieve me, as the taxpayer, of the responsibility to ensure that all tax returns are filed and that all deposits and payments are made'. Source: [OH Dept of Taxation, dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/emplo...](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/employer_withholding/generic/wth_wt8655.pdf).
+- For unemployment tax, an agent getting online access in The SOURCE needs its Agent ID, the Employer ID of a client 'for which you have established written authorization', that client's FEIN, and either gross wages for the most recently filed quarter or the amount of the client's last payment. Source: [OH ODJFS, dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/TheSOU...](https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/TheSOURCE/pdf/AgentCredentialing.pdf).
+
+### Pennsylvania
+
+- For unemployment compensation tax, the employer and its Third Party Administrator (TPA) must document their relationship in the UC Management System (UCMS). The employer assigns the TPA's 10-digit identifier to its account; the TPA logs in and accepts. L&I calls this the 'handshake'. Source: [PA Dept of Labor & Industry, pa.gov/agencies/dli/resources/for-employers-and-educators...](https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/using-a-tax-or-payroll-service).
+- In UCMS the employer goes to Employer Profile, Manage Representatives, Add New Representative, and enters the TPA's 10-digit number, an effective date (today or later) and a service function. Only one active TPA per service function: adding a new one automatically ends the old one. Source: [PA Dept of Labor & Industry, pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/ucts...](https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/ucts/ucms-associating-tpa-representative-for-employer-account.pdf).
+- For state taxes filed in myPATH, the Department's guide for new businesses says a business can 'add and remove third party access for preparers or bookkeepers' under account maintenance. The menu steps are not stated in that guide. Source: [PA Dept of Revenue, pa.gov/content/dam/copapwp-pagov/en/revenue/documents/for...](https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/businessregistration/documents/rev-588.pdf).
+
+### Virginia
+
+- Form PAR 101 is not required for a payroll service provider to discuss routine issues, such as a return it filed or a payment it made for the business, once Virginia Tax can verify the person and the relationship. PAR 101 names a person, not a business, and can also revoke a prior power of attorney. Source: [VA Tax, tax.virginia.gov/power-attorney-and-tax-information-autho...](https://www.tax.virginia.gov/power-attorney-and-tax-information-authorization).
+- For unemployment tax, payroll processors, CPAs and TPAs that use Employer Self Service (ESS) for an employer each create their own ID.me account. The employer sends an access invitation through ESS to the exact email on that ID.me account. One third-party profile links to at most 250 employer accounts. Source: [VA VEC, vec.virginia.gov/sites/default/files/documents/VEC-FAQs_A...](https://www.vec.virginia.gov/sites/default/files/documents/VEC-FAQs_Accessing-ESS-Using-ID-me.pdf).
+- In ESS the account owner selects Manage Users, then Invite New User, enters the invitee's email address and picks a role (full or partial access). Invitations expire after 30 days. Third-party administrators cannot access an employer account without an invitation. Source: [VA VEC, vec.virginia.gov/sites/default/files/documents/VEC-Job-Ai...](https://www.vec.virginia.gov/sites/default/files/documents/VEC-Job-Aid_Accessing-ESS-Using-ID-me.pdf).
+
+### Washington
+
+- An employer that uses a third-party administrator (TPA) signs a power of attorney form and submits it to ESD. ESD's handbook says the employer is 'still responsible for ensuring they accurately fulfill the unemployment program reporting requirements'. Wages are reported under the business's own account. Source: [WA ESD, esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/d...](https://esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/download?inline=).
+- A TPA that ends its relationship with an employer must tell ESD in writing the date it stopped representing the employer. The employer can also email uifiles@esd.wa.gov when a TPA or professional employer organization no longer represents it. Source: [WA ESD, esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/d...](https://esd.wa.gov/media/pdf/4583/employertaxhandbook-260424pdf/download?inline=).
+- On the Power of Attorney for Unemployment Insurance form the employer picks what its representative may handle: tax reports and amendments, tax payments and billing statements, electronic access, audits. The authorizations stay in effect until the employer revokes them in writing. Source: [WA ESD, esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download](https://esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download).
+- For Paid Family and Medical Leave, an employer that uses an employer agent or TPA needs an approved Power of Attorney on file. From its employer account it can start one with the agent, or approve the agent's request to link to the account. Source: [WA Paid Leave, paidleave.wa.gov/manage-your-employer-account](https://paidleave.wa.gov/manage-your-employer-account/).
+
+## What the federal form covers
+
+- Form 8655 does not revoke any Form 2848 or Form 8821 already in effect. Line 19 can also authorise the agent to sign and file related state or local returns. By signing, the taxpayer accepts it stays responsible and may enroll in EFTPS to view deposits. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+
+Line 19 is on the federal form. The state readings above describe steps the state agencies set for themselves. More on the federal form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## What providers' own pages said about state accounts
+
+On December 2, 2026:
+
+- [OnPay](https://payrollswitchguide.com/switch-to-onpay/): its [article on switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay) said some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney.
+- [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/): its [sign-up article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) listed authorizing Square as Reporting Agent, plus a Power of Attorney if the state requires it.
+- [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/): its [article on tax service setup](https://help.patriotsoftware.com/en/articles/15483045-learn-how-to-set-up-your-payroll-tax-service-in-the-full-service-setup-wizard) listed completing IRS Form 8655 and any third-party access permissions.
+- [Remote](https://payrollswitchguide.com/switch-to-remote/): its [US payroll implementation article](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said the authorized signatory signs payroll tax authorizations and any state forms in Remote.
+- [Justworks](https://payrollswitchguide.com/switch-to-justworks/), for its PEO: its [onboarding guide](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide) said to close state withholding tax accounts once Justworks has taken over filings, and that California employers must keep their California tax accounts open and give the details to onboarding. Its [article on moving from a PEO to a payroll provider](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) said a company leaving a PEO for payroll-only registers state withholding and unemployment accounts under its own EIN.
+
+For any other provider, and any other state, ask the provider which state forms or online steps it needs. What each provider asks for at setup is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Ending the old provider's access
+
+Of the first three states above, the California and Texas readings name a way to end an agent's authority: Manage Third Party Access in California's e-Services for Business, and Form C-43 in Texas. The New York readings do not say how an appointment ends. For the twelve other states, each agency's own wording on removing or changing an agent is in its section above, where the agency states it. On the federal side:
+
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+
+## Who should not switch now
+
+- An employer whose new provider has not said which forms or online steps it needs in each state where the employer has employees.
+- An employer whose old provider can still act on a state tax account, with no agreement on who ends that and when.
+- A Texas employer that uses an agent and has not asked it about the new Agent ID the Texas Workforce Commission describes for its coming system.
+- Anyone unsure what a switch does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Can I add a payroll agent to my California EDD account myself?
+
+No, according to the EDD's FAQ read on December 2, 2026: an employer cannot itself grant a payroll agent online access in e-Services for Business. The EDD verifies the agent first and then sends the employer a letter. The employer can cancel access online.
+
+### Does New York accept IRS Form 2848 as a power of attorney?
+
+The New York Tax Department's page read on December 2, 2026 said it does not accept IRS Form 2848 or 8821, or the Department of Labor's Form IA 900. Its own Form POA-1 appoints an individual, not a firm or business.
+
+### How do I end an old payroll provider's authority in Texas?
+
+The Texas Workforce Commission reading says Form C-43 revokes a Form C-42 authorization. That reading was seen through a page summary, so open the commission's page to confirm.
+
+## Sources
+
+- [California EDD: e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)
+- [New York Tax Department: Power of attorney](https://www.tax.ny.gov/poa/)
+- [New York Department of Labor: third-party representatives](https://dol.ny.gov/bizserve/ui/register/tpr)
+- [Texas Workforce Commission: Form C-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42)
+- [Texas Workforce Commission: Texas Unemployment System (TxUS) announcement](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
 
 # How do I move from in-house payroll to a payroll provider?
 
@@ -940,358 +1110,6 @@ Several pages read December 8 and 9, 2026 name a revenue share or referral fee: 
 - [Gusto: Gusto Pro for accountants](https://gusto.com/partners/accountants)
 - [Paycor: CPA partners](https://www.paycor.com/partners/cpas/)
 - [Paycom: preferred partners](https://www.paycom.com/partners/preferred-partners/)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What is on a payroll provider switching checklist?
-
-Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
-Checked: 2026-12-09
-
-On December 9, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
-
-| # | Step | Providers whose own list names it |
-|---|---|---|
-| 1 | Set the date of the switch | Gusto, Paychex, Deel |
-| 2 | Read the current contract and tell the old provider | Paylocity, SurePayroll, Rippling, Paychex, Patriot Software, QuickBooks Payroll |
-| 3 | Gather payroll, employee and tax records from the old system | Gusto, Rippling, SurePayroll, Patriot Software, Paychex |
-| 4 | Set up the new account and put in this year's pay history | ADP, QuickBooks Payroll, Square Payroll, OnPay |
-| 5 | Settle which provider files which tax returns, and sign the new provider's authorization to file | Gusto, Paylocity, Paychex, Patriot Software, Square Payroll |
-| 6 | Run a test, practice or parallel payroll | Gusto, Patriot Software, SurePayroll, Deel, Remote |
-| 7 | Tell employees | Gusto, Rippling, Paychex, SurePayroll, Paylocity, QuickBooks Payroll, Deel |
-| 8 | Run the first payroll and check it, and close the old account | Gusto, Rippling, Paylocity, QuickBooks Payroll, Square Payroll |
-
-Where a row names a provider, that provider's own list, shown in full below with a link to its page, includes the step (in rows 2, 5 and 8, one or both parts). No two lists are the same: some are a provider's general guide to changing payroll companies, and some are the screens of its own setup. This page does not say whose list suits a business. Below the table are every list in full and the IRS lines that hold whichever provider is involved. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## Each provider's own list of steps
-
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Three steps on the switching page: 1) start Gusto's step-by-step onboarding, which says what forms and information each step needs; 2) lean on its team for benefits, deductions, PTO and integrations; 3) Gusto confirms setup is complete, then you run payroll in the next cycle. Gusto's general guide gives 8 steps: choose switch date and owner; gather payroll, employee and tax records; configure the new system; document the tax-filing handoff; verify migrated data; run a test or parallel payroll; notify employees; run first payroll and close the old account. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 9, 2026.
-- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** 3 steps: (1) share a few details, ADP tells you which forms and documents to provide; (2) implementation experts guide you through the transition; (3) ADP confirms you are ready, then 24/7 payroll support once live. 4 steps: sign up and set up your account; add employee and payroll information (upload or enter recent payroll history); review and confirm tax settings, pay schedules and employee details; run the first payroll. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
-- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** General checklist given: decide when to move, review your payroll needs, notify the current provider, sign a service agreement with the new one, supply the setup information, tell employees. Paychex then sets up the account and runs the first few payrolls for you. Five-point list for changing tax-filing agent: set the transition date; assign each open filing to one provider; confirm the old provider's final deposits in EFTPS; sign a new Form 8655 naming the new provider; collect records from the old provider. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 9, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Import route: Start onboarding; answer Yes to having paid employees this year; Add your team > Upload reports; pick old provider; upload the reports it lists; expert reviews the import; review team; enter tax info and e-sign; match taxes; confirm YTD and quarter totals; connect bank. Manual route: add every employee paid this year (including leavers); Payroll > Overview > Add your payroll history; enter each employee's year-to-date amounts; then enter company totals for each payday in the current quarter. Blog list: agree services and start date with new provider; send business, employee and tax history; arrange cancellation with old provider; name an internal owner; tell employees; set up the new account and check the first payroll. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 9, 2026.
-- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** Six steps, written as general advice: 1 plan ahead and give the old provider notice; 2 gather information for the new vendor; 3 migrate payroll data; 4 tell employees; 5 close the old account once the data is confirmed moved; 6 run payroll after checking the migration. Rippling's own process: discovery, then system configuration, data setup, and a go-live timed to the customer's payroll schedule. More complex organisations may add integrations, historical data migration and structured project planning. Self-serve sign-up: a registration form; a setup assistant that collects 7 data points (one is whether you have run payroll before); then a 15-step checklist covering EIN and state registration, bank verification, identity check, employees, pay schedules, tax forms and a signatory. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [rippling.com/implementation](https://www.rippling.com/implementation), [rippling.com/blog/how-to-sign-up-for-rippling-payroll](https://www.rippling.com/blog/how-to-sign-up-for-rippling-payroll), read December 9, 2026.<br><a class="ref" href="https://try.rippling.com/bdq0ybt3r5ih" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-steps">Request a Rippling demo (referral link)</a>
-- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Customer shares a few company details; OnPay's team finalises account, company and tax setup, migrates employee data and prior wages if switching, then walks the customer through the first pay run. Sign up, complete a 7-step self-onboarding and verify the payroll bank account. If the business has payroll history, OnPay enters prior wages and employee info itself. Sign-up form, verify email within 48 hours, verify identity by SMS code (US number, not VoIP), set password, complete company setup. If you said you paid staff this year, the Implementation team emails asking for payroll history, enters it, then you run the first payroll. Source: [onpay.com/year-end](https://onpay.com/year-end/), [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), [help.onpay.com/hc/en-us/articles/210043866-How-to-sign-up...](https://help.onpay.com/hc/en-us/articles/210043866-How-to-sign-up-and-create-your-OnPay-account), read December 9, 2026.
-- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. PEO after sign-up: add bank account, set exemption status and pay frequency, invite employees, pick benefits, cancel old providers, then on start date send a YTD payroll report and join a payroll overview call before first payroll. Payroll-only: 3 phases: create account; enrol (company details, team, tax info, bank, workers' comp, review pricing, sign Customer Service Agreement); onboard (bank, signatory ID check and signed documents, tax contact, pay schedule, state tax info, payroll history reports). Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), read December 9, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Sign up from Square Dashboard; add tax info; link a bank account; authorize Square as Reporting Agent (plus Power of Attorney if the state requires); enter each W-2 employee's exact year-to-date gross wages; add former employees paid this year; upload prior payroll history. New-year switch, 5 steps: 1) last pay date of the year with old provider, before December 31; 2) close old account after saving records; 3) get business information ready; 4) set up Square Payroll account; 5) set first pay date of the new year with Square. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 9, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Blog guide gives 4 steps: 1 decide on a new provider; 2 gather all payroll information; 3 begin the transition (enter data, run a practice payroll, avoid running payroll in both systems); 4 notify the old provider, in writing. Patriot setup wizard order: company tax settings (EIN, state/local IDs), add employees, SUTA rate, paycheck printing choice, card on file, tax filing setup (start date), verification incl. IRS Form 8655, tax takeover date, then a test payroll. Payroll history step comes before Tax Service Setup in the wizard (Full Service only): enter tax info, complete IRS Form 8655 and any third-party access permissions, deposit frequency, and pick the date Patriot takes over taxes. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), [help.patriotsoftware.com/en/articles/15383818-getting-sta...](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll), [help.patriotsoftware.com/en/articles/15483045-learn-how-t...](https://help.patriotsoftware.com/en/articles/15483045-learn-how-to-set-up-your-payroll-tax-service-in-the-full-service-setup-wizard), read December 9, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Five steps: 1 pick a plan; 2 create an account; 3 review and complete enrollment; 4 SurePayroll staff help move payroll history at no cost; 5 run payroll. Blog guide lists six steps: review current contract; select new provider; gather payroll data; set up account (company, employees, tax IDs, bank); run an off-cycle test payroll; notify employees and run first live payroll. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
-- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** 8 steps: 1 schedule a demo; 2 request a proposal; 3 build a business case; 4 review your current contract; 5 give notice and request reports; 6 coordinate tax filings; 7 inform stakeholders and employees; 8 transition, go live and check the first payroll journal. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Blog lists 6 general steps: build the business case; pick the timing; document current payroll operations; choose provider and launch plan; keep employees informed; track progress. With Deel: planning, a data audit, a parallel run, go-live, then post-launch support. Help centre, US entity: add a payroll entity; answer triage questions; review quote with Sales; then tracker tasks: set up payroll group, add people (mass import or manual), add state tax registration details, set up automated billing, import payroll data, run first payroll. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), read December 9, 2026.
-- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** 1) Meet a dedicated project manager. 2) Get a personalised transition plan with dates and key steps. 3) Remote shares guides for your team. 4) Add employees individually or in bulk; they are invited to enter their details. 5) Remote's in-house experts handle taxes, benefits and onboarding rules. Seven phases: pre-implementation, project launch and planning, kick-off call, data gathering, testing (parallel run, test run or simulation), go-live with a hypercare period, then handover to Payroll Operations. US set-up in the platform: create the legal entity, then onboard it: tax details, US bank account (ACH debit, verified by small test transactions), pay schedule, authorized signatory, load employees, state tax accounts, sign documents. Business verification starts when first employee is invited. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
-- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor implementation phases: Gather, Understand, Import, Deliver, Evaluate; includes kick-off, data exploration call, comparison payroll run, training, go live. Article's 8 steps: evaluate current provider; non-negotiables; research; get quotes; give notice; gather data; run a parallel payroll; go live and monitor. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
-- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** 11 steps: contract review, data extraction, filing assignment, data validation, configuration, scenario testing, parallel payroll run, training, first live payroll, records retention, post-launch review. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
-- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 9, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** US setup in 10 steps: open the payroll setup page; add a company signatory; agree to Check's payroll terms and authorize direct deposit; enter business details; set a pay schedule; add a payroll and tax funding account; add employees and contractors; fill in the tax profile; enter payroll history; authorize tax payments and filings. Then submit the application for review. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Onboarding in five steps: 1) create the Toast Payroll login from the welcome email; 2) complete the Implementation Dashboard (Tax Information, Locations and Jobs, Payroll); 3) complete the Payroll Setup Checklist; 4) sign up for Toast Classroom; 5) after setup, manage taxes in the Tax Center and confirm direct deposit. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 9, 2026.
-- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Company onboarding inside the account (Payroll > Company Details > Setup): 1 acknowledge the Terms of Service of partner Check Payroll; 2 organization details; 3 link the company bank account (Plaid, or manual entry verified by a $0 prenote); 4 tax setup for each agency shown (Federal plus states); 5 sign filing authorizations before the first payroll. Each worker gets a payroll profile (Payroll > People > Create Payroll Profile, W-2 or 1099) with hire date, pay type and mailing address, filled from the time-tracking profile where present. An admin finishes tax and bank details, or sends an onboarding email so the worker does it. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), [docs.buddypunch.com/en/articles/6497014-how-to-create-an-...](https://docs.buddypunch.com/en/articles/6497014-how-to-create-an-employee-or-contractor-payroll-profile), read December 9, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-steps">Try Buddy Punch (referral link)</a>
-
-Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
-
-## What each list leaves to other pages
-
-A step list says what to do, not how long it takes or what to bring. Those readings are on their own pages:
-
-- The records each provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-- The time each provider states: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
-- A switch during the year: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
-- Putting in this year's pay history: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
-- A switch for the new year: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
-- The test payroll: [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
-- State tax accounts: [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
-- Employees' withholding forms: [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
-- 401(k) deductions and deposits: [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
-- Garnishments, child support orders and levies: [What happens to wage garnishments and child support orders when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/)
-- Moving payroll you ran yourself: [How do I move from in-house payroll to a payroll provider?](https://payrollswitchguide.com/how-to-move-from-in-house-payroll-to-a-payroll-provider/)
-- The pay schedule: [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
-- Checking the old provider's last deposits: [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
-- Telling employees: [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
-- What to ask the new provider: [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
-
-An accountant or bookkeeper moving a client's payroll can see what each provider's own accountant programme offers on [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/)
-
-## The IRS lines that apply to every list
-
-These lines are from the IRS pages this site reads. No provider's list changes them.
-
-- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. This page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
-- IRS strongly suggests the employer not change its IRS address of record to the payroll provider's address, because IRS writes to the address of record and the employer could miss notices about its own account. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
-- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-
-More on the first two is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
-
-## The leaving side: what the old provider's pages say about cancelling
-
-Several lists above include giving notice to the old provider and closing the old account. What each provider's own pages say about notice, fees, records and filings when a customer cancels is on its cancel page:
-
-- [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
-- [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
-- [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
-- [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
-- [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
-- [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
-- [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
-- [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
-- [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
-- [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
-- [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
-- [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
-- [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/)
-
-## Who should not switch now
-
-- An employer that has not read its current contract for the notice it has to give. Reviewing the contract or giving notice is on several of the lists above.
-- An employer that cannot yet pull this year's payroll, employee and tax records out of the old system.
-- An employer in the middle of a quarter that has not settled, in writing, which provider files that quarter's Form 941 and state returns and which one issues the year's W-2s.
-- An employer whose next payday is too close to run the test payroll its new provider's list includes.
-- Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
-
-## Quick answers
-
-### What are the steps to switch payroll providers?
-
-Each provider publishes its own list, and every list is on this page in the provider's own order with a link. The steps on more than one list are: set the date, read the current contract and tell the old provider, gather records, set up the new account with this year's pay history, settle who files which returns, run a test payroll, tell employees, then run the first payroll and close the old account.
-
-### Which IRS form names the new payroll provider as reporting agent?
-
-Form 8655. The IRS form says this about changing agents:
-
-Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-
-### What records do I keep after switching payroll providers?
-
-The IRS says this about employment tax records:
-
-Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-
-## Sources
-
-Every provider's list above links the provider's own page it was read from.
-
-- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
-- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
-- [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
-- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# Does my new payroll provider need my federal tax deposit schedule when I switch?
-
-Source: https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/
-Checked: 2026-12-09
-
-On December 2, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
-
-The schedule belongs to the business, not to the provider: the IRS sets it from the business's own past filings, so it does not change because the payroll provider changes. This page does not work out which schedule applies to any business. It is information, not tax, legal or payroll advice; ask your accountant which schedule is yours, or look at your last IRS notice or Form 941.
-
-## What the IRS says about the two schedules
-
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- $100,000 next-day rule: $100,000 or more of tax accumulated on any day in a deposit period must be deposited by the next business day. A monthly depositor that hits it becomes semiweekly for the rest of that year and the following year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-
-## Providers whose pages name the deposit schedule
-
-### Justworks
-
-PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 9, 2026.
-
-PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 9, 2026.
-
-Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 9, 2026.
-
-Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 9, 2026.
-
-### Rippling
-
-New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
-
-If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
-
-For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
-
-A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
-
-### Patriot Software
-
-Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
-
-From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
-
-For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
-
-### Wave Payroll
-
-Wave partners with Check to provide US payroll and tax services; using Wave payroll means agreeing to Check's Terms of Service. There is no self-serve option for tax filings and payments: Wave handles them, and this cannot be turned off. Source: [support.waveapps.com/hc/en-us/articles/36227758687124-Fre...](https://support.waveapps.com/hc/en-us/articles/36227758687124-Frequently-asked-questions-about-our-Check-payroll-partnership), read December 9, 2026.
-
-All businesses start on Form 941 with a semi-weekly IRS deposit frequency; a business that files Form 944 or deposits on another schedule asks Support to change its profile once payroll is active. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
-
-## What other providers list when you switch
-
-These pages list tax deposit dates, deposit history or tax filings rather than the schedule itself.
-
-### Remote
-
-For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
-
-Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
-
-Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
-
-Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide), read December 9, 2026.
-
-General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal. Source: [support.remote.com/payroll/client-onboarding/what-type-of...](https://support.remote.com/payroll/client-onboarding/what-type-of-information-should-i-prepare-before-starting-payroll-implementation-with-remote), read December 9, 2026.
-
-### SurePayroll
-
-Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
-
-January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
-
-### Gusto
-
-For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 9, 2026.
-
-Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
-
-Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 9, 2026.
-
-### ADP
-
-Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
-
-Not stated: page only says ADP will tell you what forms and documents to provide. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
-
-## Who should not switch now
-
-- An employer that does not know whether it deposits monthly or semiweekly: a new provider that deposits on the wrong schedule can make a deposit late, and Publication 15 sets penalties for late deposits. Find the schedule first (your accountant, your last IRS notice, or your Form 941 filings).
-- An employer that crossed the next-day deposit threshold during the year and has not told its new provider (see the IRS rule above).
-- An employer that cannot get the old provider's record of tax deposits made this year.
-- Anyone unsure which provider makes the deposits for the pay periods around the switch date: get both providers to confirm it in writing. What each provider says about who files the quarter of a switch is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
-
-## Quick answers
-
-### Does my deposit schedule change when I change payroll providers?
-
-The IRS sets the schedule from the business's own taxes in a lookback period, as Publication 15 describes, so the schedule is the business's, not the provider's. The new provider needs to know it to deposit on time. Ask your accountant which schedule is yours.
-
-### Which payroll providers ask for my deposit schedule?
-
-Of the provider pages this site reads, Justworks, Rippling and Patriot Software name the deposit schedule or deposit frequency among what they ask for, and Wave Payroll says new accounts start on a semi-weekly deposit frequency that Support can change. Each provider's words and page are on this page.
-
-### Where do I find my federal deposit schedule?
-
-Publication 15 explains how the schedule follows from the taxes reported in the lookback period. Your accountant, your old provider, or your IRS correspondence can confirm which one applies. The [deposit and form due dates page](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/) lists the IRS dates.
-
-## Sources
-
-- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [Every provider reading on this site, with each provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What do payroll providers charge for year-end W-2s and 1099s?
-
-Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
-Checked: 2026-12-09
-
-On December 7, 2026, 7 of the 19 payroll providers this site reads named a dollar fee for year-end W-2 or 1099 forms on their own pages, and SurePayroll was the only one that bills its year-end forms as a yearly charge of their own: $50 plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026).
-
-The fee for year-end forms is easy to miss because it is rarely on the plan card. It shows up in four places: a yearly year-end charge, a charge for printing and mailing each form, a charge when you leave a provider before December 31 and still need it to file, and an offer that waives the fee for one year. This page lists what each provider's own pages said in each of those places, with the date read and a link. It does not compare the totals for a business, which depend on headcount, plan and contract. It is information, not tax, legal or payroll advice; ask your accountant about your own case. Who files the forms after a switch, rather than what they cost, is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-
-## A yearly charge for year-end forms
-
-- **SurePayroll:** year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fee plus $5 per form. Source: [SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
-- **ADP (RUN):** the pricing page says ADP creates and delivers W-2 and 1099 forms for an additional fee, and the packages page says fees also apply for year-end tax filings in the contractor bundle. No amount is shown. Sources: [ADP: RUN](https://www.adp.com/what-we-offer/products/run-powered-by-adp) and [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
-- **Paylocity:** its promotion terms show W-2 and 1099 year-end form fees are normally charged under an "Annual Fees" section of the order. No amount is shown. Source: [Paylocity: small business payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 7, 2026.
-- **Justworks (Payroll only, billed through an accountant):** the wholesale bill does not cover year-end and quarter-end filing fees; their amount is not stated. Source: [Justworks help: Advisor Dashboard wholesale billing](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 7, 2026.
-- **Remote:** its terms list year-end close activities among payroll fees, at costs the customer approves first. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026.
-
-## Included in the plan price
-
-- **Gusto:** its switching page says filing W-2s is included at no extra fee. Source: [Gusto: pricing](https://gusto.com/product/pricing), read December 2, 2026.
-- **OnPay:** tax filings and year-end W-2s and 1099s are included; only mailing costs extra (below). Source: [OnPay help: account and billing FAQ](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
-- **Patriot Software (Full Service Payroll):** files W-2 and W-3 data at year-end at no additional fee. Basic Payroll leaves filing to the customer, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
-- **Square Payroll:** generates a W-2 or 1099-NEC for each person paid and files federal and state forms at no additional charge; digital delivery is included. Source: [Square help: federal tax filings](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 7, 2026.
-- **Buddy Punch:** electronic W-2s and 1099s are free. Source: [Buddy Punch help: W-2s and 1099s](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 7, 2026.
-
-## Printing and mailing each form
-
-- **Square Payroll:** $3 per mailed W-2 or 1099, charged once a year. Source: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
-- **Buddy Punch:** $4.99 per user for printed and mailed W-2s and 1099s. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
-- **Toast Payroll:** $5 per printed W-2, among fees its billing page says a contract may override. Source: [Toast support: invoice and billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
-- **OnPay:** $10 per mailed form; printing them yourself is free. Source: [OnPay help: 2026 year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 7, 2026.
-- **Rippling:** printing and mailing W-2s or 1099s costs "a small fee"; the amount is not stated. Source: [Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
-
-## If you leave before December 31 and the old provider still files
-
-This is the case that matters when switching in the last weeks of the year.
-
-- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If the reason is switching to a new payroll provider, Gusto's article says no fees apply. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
-- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. Intuit's cancel steps, in order, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
-- **Buddy Punch:** $300 for "tax returns filed for employers no longer using the service", charged if payroll ends before year-end and Buddy Punch must still file year-end taxes. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
-- **Patriot Software:** if Patriot keeps handling taxes after you cancel Full Service Payroll, it charges the existing base price for each further month upfront, and through year-end the rest of the year is billed upfront. Source: [Patriot help: cancel an account](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
-- **Paychex (HR PEO only):** if the client is not active through December 31, Paychex may charge a W-2 fee for each W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
-- **TriNet (HR Platform and HR Plus payroll, not the PEO):** W-2s and year-end filings are handed over only after all fees owed to TriNet are paid. Source: [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 7, 2026.
-
-## Offers that waive the fee for one year
-
-- **Paylocity:** free W-2s for 12 months when payroll starts by December 31, 2026; "free W-2s" means standard W-2 processing fees are waived for the first tax year, and shipping of paper forms and W-2c corrections are billed separately. Source: [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
-- **SurePayroll:** its December 1 to 31, 2026 promotion includes free 2026 W-2s for full-service payroll only; the same terms say the free months exclude year-end fees. Source: [SurePayroll: promotion terms](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
-- **ADP:** its 6 months free offer cannot be combined with other promotions "except free 2026 W2s when available". Source: [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
-
-Every offer with its full terms is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
-
-## Providers whose pages named no year-end form fee
-
-Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 4, 2026). Ask these providers directly.
-
-## Who should not switch now
-
-- An employer leaving a provider before December 31 that has not asked it, in writing, whether it will file the year's W-2s and what that costs.
-- An employer counting on a "free W-2s" offer whose payroll will not start by the offer's date.
-- Anyone unsure which provider files the forms for the year of the switch: ask your accountant first.
-
-## Quick answers
-
-### Do payroll companies charge for W-2s?
-
-Some do. On December 7, 2026, SurePayroll billed $50 plus $5 per form once a year, ADP and Paylocity named a separate W-2 fee without an amount, and Gusto, OnPay, Patriot Software (Full Service), Square Payroll and Buddy Punch said year-end forms are included, with a fee only for mailed copies at some of them. Each source is linked above.
-
-### How much does it cost to mail W-2s through a payroll provider?
-
-Where a provider's page named a price: Square Payroll $3, Buddy Punch $4.99, Toast Payroll $5 and OnPay $10 per form, read December 7, 2026. Rippling said "a small fee" without an amount. Electronic copies were free at each of these.
-
-### Will my old payroll provider charge me to file W-2s if I switch in December?
-
-It can. Gusto named $100 for federal forms, $100 per state and $5 per W-2 if asked to keep filing, but no fees when the reason is a switch to a new provider; QuickBooks Payroll named $150 and Buddy Punch $300. Ask your current provider in writing before you set the date.
-
-## Sources
-
-- [SurePayroll: pricing](https://www.surepayroll.com/pricing)
-- [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
-- [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US)
-- [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule)
-- [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

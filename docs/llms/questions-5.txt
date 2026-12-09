@@ -2,7 +2,359 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 9 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# What is on a payroll provider switching checklist?
+
+Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
+Checked: 2026-12-09
+
+On December 9, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+| # | Step | Providers whose own list names it |
+|---|---|---|
+| 1 | Set the date of the switch | Gusto, Paychex, Deel |
+| 2 | Read the current contract and tell the old provider | Paylocity, SurePayroll, Rippling, Paychex, Patriot Software, QuickBooks Payroll |
+| 3 | Gather payroll, employee and tax records from the old system | Gusto, Rippling, SurePayroll, Patriot Software, Paychex |
+| 4 | Set up the new account and put in this year's pay history | ADP, QuickBooks Payroll, Square Payroll, OnPay |
+| 5 | Settle which provider files which tax returns, and sign the new provider's authorization to file | Gusto, Paylocity, Paychex, Patriot Software, Square Payroll |
+| 6 | Run a test, practice or parallel payroll | Gusto, Patriot Software, SurePayroll, Deel, Remote |
+| 7 | Tell employees | Gusto, Rippling, Paychex, SurePayroll, Paylocity, QuickBooks Payroll, Deel |
+| 8 | Run the first payroll and check it, and close the old account | Gusto, Rippling, Paylocity, QuickBooks Payroll, Square Payroll |
+
+Where a row names a provider, that provider's own list, shown in full below with a link to its page, includes the step (in rows 2, 5 and 8, one or both parts). No two lists are the same: some are a provider's general guide to changing payroll companies, and some are the screens of its own setup. This page does not say whose list suits a business. Below the table are every list in full and the IRS lines that hold whichever provider is involved. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Each provider's own list of steps
+
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Three steps on the switching page: 1) start Gusto's step-by-step onboarding, which says what forms and information each step needs; 2) lean on its team for benefits, deductions, PTO and integrations; 3) Gusto confirms setup is complete, then you run payroll in the next cycle. Gusto's general guide gives 8 steps: choose switch date and owner; gather payroll, employee and tax records; configure the new system; document the tax-filing handoff; verify migrated data; run a test or parallel payroll; notify employees; run first payroll and close the old account. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 9, 2026.
+- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** 3 steps: (1) share a few details, ADP tells you which forms and documents to provide; (2) implementation experts guide you through the transition; (3) ADP confirms you are ready, then 24/7 payroll support once live. 4 steps: sign up and set up your account; add employee and payroll information (upload or enter recent payroll history); review and confirm tax settings, pay schedules and employee details; run the first payroll. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** General checklist given: decide when to move, review your payroll needs, notify the current provider, sign a service agreement with the new one, supply the setup information, tell employees. Paychex then sets up the account and runs the first few payrolls for you. Five-point list for changing tax-filing agent: set the transition date; assign each open filing to one provider; confirm the old provider's final deposits in EFTPS; sign a new Form 8655 naming the new provider; collect records from the old provider. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 9, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Import route: Start onboarding; answer Yes to having paid employees this year; Add your team > Upload reports; pick old provider; upload the reports it lists; expert reviews the import; review team; enter tax info and e-sign; match taxes; confirm YTD and quarter totals; connect bank. Manual route: add every employee paid this year (including leavers); Payroll > Overview > Add your payroll history; enter each employee's year-to-date amounts; then enter company totals for each payday in the current quarter. Blog list: agree services and start date with new provider; send business, employee and tax history; arrange cancellation with old provider; name an internal owner; tell employees; set up the new account and check the first payroll. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 9, 2026.
+- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** Six steps, written as general advice: 1 plan ahead and give the old provider notice; 2 gather information for the new vendor; 3 migrate payroll data; 4 tell employees; 5 close the old account once the data is confirmed moved; 6 run payroll after checking the migration. Rippling's own process: discovery, then system configuration, data setup, and a go-live timed to the customer's payroll schedule. More complex organisations may add integrations, historical data migration and structured project planning. Self-serve sign-up: a registration form; a setup assistant that collects 7 data points (one is whether you have run payroll before); then a 15-step checklist covering EIN and state registration, bank verification, identity check, employees, pay schedules, tax forms and a signatory. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [rippling.com/implementation](https://www.rippling.com/implementation), [rippling.com/blog/how-to-sign-up-for-rippling-payroll](https://www.rippling.com/blog/how-to-sign-up-for-rippling-payroll), read December 9, 2026.<br><a class="ref" href="https://try.rippling.com/bdq0ybt3r5ih" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-steps">Request a Rippling demo (referral link)</a>
+- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Customer shares a few company details; OnPay's team finalises account, company and tax setup, migrates employee data and prior wages if switching, then walks the customer through the first pay run. Sign up, complete a 7-step self-onboarding and verify the payroll bank account. If the business has payroll history, OnPay enters prior wages and employee info itself. Sign-up form, verify email within 48 hours, verify identity by SMS code (US number, not VoIP), set password, complete company setup. If you said you paid staff this year, the Implementation team emails asking for payroll history, enters it, then you run the first payroll. Source: [onpay.com/year-end](https://onpay.com/year-end/), [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), [help.onpay.com/hc/en-us/articles/210043866-How-to-sign-up...](https://help.onpay.com/hc/en-us/articles/210043866-How-to-sign-up-and-create-your-OnPay-account), read December 9, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. PEO after sign-up: add bank account, set exemption status and pay frequency, invite employees, pick benefits, cancel old providers, then on start date send a YTD payroll report and join a payroll overview call before first payroll. Payroll-only: 3 phases: create account; enrol (company details, team, tax info, bank, workers' comp, review pricing, sign Customer Service Agreement); onboard (bank, signatory ID check and signed documents, tax contact, pay schedule, state tax info, payroll history reports). Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/39218430210331-Welco...](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide), [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), read December 9, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Sign up from Square Dashboard; add tax info; link a bank account; authorize Square as Reporting Agent (plus Power of Attorney if the state requires); enter each W-2 employee's exact year-to-date gross wages; add former employees paid this year; upload prior payroll history. New-year switch, 5 steps: 1) last pay date of the year with old provider, before December 31; 2) close old account after saving records; 3) get business information ready; 4) set up Square Payroll account; 5) set first pay date of the new year with Square. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), read December 9, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Blog guide gives 4 steps: 1 decide on a new provider; 2 gather all payroll information; 3 begin the transition (enter data, run a practice payroll, avoid running payroll in both systems); 4 notify the old provider, in writing. Patriot setup wizard order: company tax settings (EIN, state/local IDs), add employees, SUTA rate, paycheck printing choice, card on file, tax filing setup (start date), verification incl. IRS Form 8655, tax takeover date, then a test payroll. Payroll history step comes before Tax Service Setup in the wizard (Full Service only): enter tax info, complete IRS Form 8655 and any third-party access permissions, deposit frequency, and pick the date Patriot takes over taxes. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), [help.patriotsoftware.com/en/articles/15383818-getting-sta...](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll), [help.patriotsoftware.com/en/articles/15483045-learn-how-t...](https://help.patriotsoftware.com/en/articles/15483045-learn-how-to-set-up-your-payroll-tax-service-in-the-full-service-setup-wizard), read December 9, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Five steps: 1 pick a plan; 2 create an account; 3 review and complete enrollment; 4 SurePayroll staff help move payroll history at no cost; 5 run payroll. Blog guide lists six steps: review current contract; select new provider; gather payroll data; set up account (company, employees, tax IDs, bank); run an off-cycle test payroll; notify employees and run first live payroll. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** 8 steps: 1 schedule a demo; 2 request a proposal; 3 build a business case; 4 review your current contract; 5 give notice and request reports; 6 coordinate tax filings; 7 inform stakeholders and employees; 8 transition, go live and check the first payroll journal. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
+- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Blog lists 6 general steps: build the business case; pick the timing; document current payroll operations; choose provider and launch plan; keep employees informed; track progress. With Deel: planning, a data audit, a parallel run, go-live, then post-launch support. Help centre, US entity: add a payroll entity; answer triage questions; review quote with Sales; then tracker tasks: set up payroll group, add people (mass import or manual), add state tax registration details, set up automated billing, import payroll data, run first payroll. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), read December 9, 2026.
+- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** 1) Meet a dedicated project manager. 2) Get a personalised transition plan with dates and key steps. 3) Remote shares guides for your team. 4) Add employees individually or in bulk; they are invited to enter their details. 5) Remote's in-house experts handle taxes, benefits and onboarding rules. Seven phases: pre-implementation, project launch and planning, kick-off call, data gathering, testing (parallel run, test run or simulation), go-live with a hypercare period, then handover to Payroll Operations. US set-up in the platform: create the legal entity, then onboard it: tax details, US bank account (ACH debit, verified by small test transactions), pay schedule, authorized signatory, load employees, state tax accounts, sign documents. Business verification starts when first employee is invited. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
+- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor implementation phases: Gather, Understand, Import, Deliver, Evaluate; includes kick-off, data exploration call, comparison payroll run, training, go live. Article's 8 steps: evaluate current provider; non-negotiables; research; get quotes; give notice; gather data; run a parallel payroll; go live and monitor. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** 11 steps: contract review, data extraction, filing assignment, data validation, configuration, scenario testing, parallel payroll run, training, first live payroll, records retention, post-launch review. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
+- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 9, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** US setup in 10 steps: open the payroll setup page; add a company signatory; agree to Check's payroll terms and authorize direct deposit; enter business details; set a pay schedule; add a payroll and tax funding account; add employees and contractors; fill in the tax profile; enter payroll history; authorize tax payments and filings. Then submit the application for review. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Onboarding in five steps: 1) create the Toast Payroll login from the welcome email; 2) complete the Implementation Dashboard (Tax Information, Locations and Jobs, Payroll); 3) complete the Payroll Setup Checklist; 4) sign up for Toast Classroom; 5) after setup, manage taxes in the Tax Center and confirm direct deposit. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 9, 2026.
+- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Company onboarding inside the account (Payroll > Company Details > Setup): 1 acknowledge the Terms of Service of partner Check Payroll; 2 organization details; 3 link the company bank account (Plaid, or manual entry verified by a $0 prenote); 4 tax setup for each agency shown (Federal plus states); 5 sign filing authorizations before the first payroll. Each worker gets a payroll profile (Payroll > People > Create Payroll Profile, W-2 or 1099) with hire date, pay type and mailing address, filled from the time-tracking profile where present. An admin finishes tax and bank details, or sends an onboarding email so the worker does it. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), [docs.buddypunch.com/en/articles/6497014-how-to-create-an-...](https://docs.buddypunch.com/en/articles/6497014-how-to-create-an-employee-or-contractor-payroll-profile), read December 9, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-steps">Try Buddy Punch (referral link)</a>
+
+Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+## What each list leaves to other pages
+
+A step list says what to do, not how long it takes or what to bring. Those readings are on their own pages:
+
+- The records each provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- The time each provider states: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+- A switch during the year: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Putting in this year's pay history: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
+- A switch for the new year: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+- The test payroll: [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/)
+- State tax accounts: [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
+- Employees' withholding forms: [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+- 401(k) deductions and deposits: [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+- Garnishments, child support orders and levies: [What happens to wage garnishments and child support orders when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/)
+- Moving payroll you ran yourself: [How do I move from in-house payroll to a payroll provider?](https://payrollswitchguide.com/how-to-move-from-in-house-payroll-to-a-payroll-provider/)
+- The pay schedule: [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/)
+- Checking the old provider's last deposits: [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- Telling employees: [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
+- What to ask the new provider: [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
+
+An accountant or bookkeeper moving a client's payroll can see what each provider's own accountant programme offers on [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/)
+
+## The IRS lines that apply to every list
+
+These lines are from the IRS pages this site reads. No provider's list changes them.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. This page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+- IRS strongly suggests the employer not change its IRS address of record to the payroll provider's address, because IRS writes to the address of record and the employer could miss notices about its own account. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+More on the first two is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## The leaving side: what the old provider's pages say about cancelling
+
+Several lists above include giving notice to the old provider and closing the old account. What each provider's own pages say about notice, fees, records and filings when a customer cancels is on its cancel page:
+
+- [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+- [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/)
+- [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/)
+- [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/)
+- [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/)
+- [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/)
+- [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
+- [How do I cancel Paylocity payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paylocity-payroll/)
+- [How do I cancel Deel Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-deel-payroll/)
+- [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/)
+
+## Who should not switch now
+
+- An employer that has not read its current contract for the notice it has to give. Reviewing the contract or giving notice is on several of the lists above.
+- An employer that cannot yet pull this year's payroll, employee and tax records out of the old system.
+- An employer in the middle of a quarter that has not settled, in writing, which provider files that quarter's Form 941 and state returns and which one issues the year's W-2s.
+- An employer whose next payday is too close to run the test payroll its new provider's list includes.
+- Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
+
+## Quick answers
+
+### What are the steps to switch payroll providers?
+
+Each provider publishes its own list, and every list is on this page in the provider's own order with a link. The steps on more than one list are: set the date, read the current contract and tell the old provider, gather records, set up the new account with this year's pay history, settle who files which returns, run a test payroll, tell employees, then run the first payroll and close the old account.
+
+### Which IRS form names the new payroll provider as reporting agent?
+
+Form 8655. The IRS form says this about changing agents:
+
+Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
+
+### What records do I keep after switching payroll providers?
+
+The IRS says this about employment tax records:
+
+Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Sources
+
+Every provider's list above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Does my new payroll provider need my federal tax deposit schedule when I switch?
+
+Source: https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/
+Checked: 2026-12-09
+
+On December 2, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
+
+The schedule belongs to the business, not to the provider: the IRS sets it from the business's own past filings, so it does not change because the payroll provider changes. This page does not work out which schedule applies to any business. It is information, not tax, legal or payroll advice; ask your accountant which schedule is yours, or look at your last IRS notice or Form 941.
+
+## What the IRS says about the two schedules
+
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- $100,000 next-day rule: $100,000 or more of tax accumulated on any day in a deposit period must be deposited by the next business day. A monthly depositor that hits it becomes semiweekly for the rest of that year and the following year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+## Providers whose pages name the deposit schedule
+
+### Justworks
+
+PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), read December 9, 2026.
+
+PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 9, 2026.
+
+Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 9, 2026.
+
+Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 9, 2026.
+
+### Rippling
+
+New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
+
+If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
+
+For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
+
+### Patriot Software
+
+Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
+
+From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
+
+For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
+
+### Wave Payroll
+
+Wave partners with Check to provide US payroll and tax services; using Wave payroll means agreeing to Check's Terms of Service. There is no self-serve option for tax filings and payments: Wave handles them, and this cannot be turned off. Source: [support.waveapps.com/hc/en-us/articles/36227758687124-Fre...](https://support.waveapps.com/hc/en-us/articles/36227758687124-Frequently-asked-questions-about-our-Check-payroll-partnership), read December 9, 2026.
+
+All businesses start on Form 941 with a semi-weekly IRS deposit frequency; a business that files Form 944 or deposits on another schedule asks Support to change its profile once payroll is active. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
+
+## What other providers list when you switch
+
+These pages list tax deposit dates, deposit history or tax filings rather than the schedule itself.
+
+### Remote
+
+For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
+
+Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
+
+Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
+
+Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide), read December 9, 2026.
+
+General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal. Source: [support.remote.com/payroll/client-onboarding/what-type-of...](https://support.remote.com/payroll/client-onboarding/what-type-of-information-should-i-prepare-before-starting-payroll-implementation-with-remote), read December 9, 2026.
+
+### SurePayroll
+
+Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+### Gusto
+
+For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 9, 2026.
+
+Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+
+Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 9, 2026.
+
+### ADP
+
+Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+Not stated: page only says ADP will tell you what forms and documents to provide. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
+
+## Who should not switch now
+
+- An employer that does not know whether it deposits monthly or semiweekly: a new provider that deposits on the wrong schedule can make a deposit late, and Publication 15 sets penalties for late deposits. Find the schedule first (your accountant, your last IRS notice, or your Form 941 filings).
+- An employer that crossed the next-day deposit threshold during the year and has not told its new provider (see the IRS rule above).
+- An employer that cannot get the old provider's record of tax deposits made this year.
+- Anyone unsure which provider makes the deposits for the pay periods around the switch date: get both providers to confirm it in writing. What each provider says about who files the quarter of a switch is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## Quick answers
+
+### Does my deposit schedule change when I change payroll providers?
+
+The IRS sets the schedule from the business's own taxes in a lookback period, as Publication 15 describes, so the schedule is the business's, not the provider's. The new provider needs to know it to deposit on time. Ask your accountant which schedule is yours.
+
+### Which payroll providers ask for my deposit schedule?
+
+Of the provider pages this site reads, Justworks, Rippling and Patriot Software name the deposit schedule or deposit frequency among what they ask for, and Wave Payroll says new accounts start on a semi-weekly deposit frequency that Support can change. Each provider's words and page are on this page.
+
+### Where do I find my federal deposit schedule?
+
+Publication 15 explains how the schedule follows from the taxes reported in the lookback period. Your accountant, your old provider, or your IRS correspondence can confirm which one applies. The [deposit and form due dates page](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/) lists the IRS dates.
+
+## Sources
+
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [Every provider reading on this site, with each provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What do payroll providers charge for year-end W-2s and 1099s?
+
+Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
+Checked: 2026-12-09
+
+On December 7, 2026, 7 of the 19 payroll providers this site reads named a dollar fee for year-end W-2 or 1099 forms on their own pages, and SurePayroll was the only one that bills its year-end forms as a yearly charge of their own: $50 plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026).
+
+The fee for year-end forms is easy to miss because it is rarely on the plan card. It shows up in four places: a yearly year-end charge, a charge for printing and mailing each form, a charge when you leave a provider before December 31 and still need it to file, and an offer that waives the fee for one year. This page lists what each provider's own pages said in each of those places, with the date read and a link. It does not compare the totals for a business, which depend on headcount, plan and contract. It is information, not tax, legal or payroll advice; ask your accountant about your own case. Who files the forms after a switch, rather than what they cost, is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## A yearly charge for year-end forms
+
+- **SurePayroll:** year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fee plus $5 per form. Source: [SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+- **ADP (RUN):** the pricing page says ADP creates and delivers W-2 and 1099 forms for an additional fee, and the packages page says fees also apply for year-end tax filings in the contractor bundle. No amount is shown. Sources: [ADP: RUN](https://www.adp.com/what-we-offer/products/run-powered-by-adp) and [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026.
+- **Paylocity:** its promotion terms show W-2 and 1099 year-end form fees are normally charged under an "Annual Fees" section of the order. No amount is shown. Source: [Paylocity: small business payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 7, 2026.
+- **Justworks (Payroll only, billed through an accountant):** the wholesale bill does not cover year-end and quarter-end filing fees; their amount is not stated. Source: [Justworks help: Advisor Dashboard wholesale billing](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 7, 2026.
+- **Remote:** its terms list year-end close activities among payroll fees, at costs the customer approves first. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+
+## Included in the plan price
+
+- **Gusto:** its switching page says filing W-2s is included at no extra fee. Source: [Gusto: pricing](https://gusto.com/product/pricing), read December 2, 2026.
+- **OnPay:** tax filings and year-end W-2s and 1099s are included; only mailing costs extra (below). Source: [OnPay help: account and billing FAQ](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
+- **Patriot Software (Full Service Payroll):** files W-2 and W-3 data at year-end at no additional fee. Basic Payroll leaves filing to the customer, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
+- **Square Payroll:** generates a W-2 or 1099-NEC for each person paid and files federal and state forms at no additional charge; digital delivery is included. Source: [Square help: federal tax filings](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 7, 2026.
+- **Buddy Punch:** electronic W-2s and 1099s are free. Source: [Buddy Punch help: W-2s and 1099s](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 7, 2026.
+
+## Printing and mailing each form
+
+- **Square Payroll:** $3 per mailed W-2 or 1099, charged once a year. Source: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026.
+- **Buddy Punch:** $4.99 per user for printed and mailed W-2s and 1099s. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+- **Toast Payroll:** $5 per printed W-2, among fees its billing page says a contract may override. Source: [Toast support: invoice and billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
+- **OnPay:** $10 per mailed form; printing them yourself is free. Source: [OnPay help: 2026 year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 7, 2026.
+- **Rippling:** printing and mailing W-2s or 1099s costs "a small fee"; the amount is not stated. Source: [Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026.
+
+## If you leave before December 31 and the old provider still files
+
+This is the case that matters when switching in the last weeks of the year.
+
+- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If the reason is switching to a new payroll provider, Gusto's article says no fees apply. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. Intuit's cancel steps, in order, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+- **Buddy Punch:** $300 for "tax returns filed for employers no longer using the service", charged if payroll ends before year-end and Buddy Punch must still file year-end taxes. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+- **Patriot Software:** if Patriot keeps handling taxes after you cancel Full Service Payroll, it charges the existing base price for each further month upfront, and through year-end the rest of the year is billed upfront. Source: [Patriot help: cancel an account](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 7, 2026.
+- **Paychex (HR PEO only):** if the client is not active through December 31, Paychex may charge a W-2 fee for each W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+- **TriNet (HR Platform and HR Plus payroll, not the PEO):** W-2s and year-end filings are handed over only after all fees owed to TriNet are paid. Source: [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 7, 2026.
+
+## Offers that waive the fee for one year
+
+- **Paylocity:** free W-2s for 12 months when payroll starts by December 31, 2026; "free W-2s" means standard W-2 processing fees are waived for the first tax year, and shipping of paper forms and W-2c corrections are billed separately. Source: [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 7, 2026.
+- **SurePayroll:** its December 1 to 31, 2026 promotion includes free 2026 W-2s for full-service payroll only; the same terms say the free months exclude year-end fees. Source: [SurePayroll: promotion terms](https://www.surepayroll.com/legal/disclaimer), read December 7, 2026.
+- **ADP:** its 6 months free offer cannot be combined with other promotions "except free 2026 W2s when available". Source: [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+Every offer with its full terms is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## Providers whose pages named no year-end form fee
+
+Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 4, 2026). Ask these providers directly.
+
+## Who should not switch now
+
+- An employer leaving a provider before December 31 that has not asked it, in writing, whether it will file the year's W-2s and what that costs.
+- An employer counting on a "free W-2s" offer whose payroll will not start by the offer's date.
+- Anyone unsure which provider files the forms for the year of the switch: ask your accountant first.
+
+## Quick answers
+
+### Do payroll companies charge for W-2s?
+
+Some do. On December 7, 2026, SurePayroll billed $50 plus $5 per form once a year, ADP and Paylocity named a separate W-2 fee without an amount, and Gusto, OnPay, Patriot Software (Full Service), Square Payroll and Buddy Punch said year-end forms are included, with a fee only for mailed copies at some of them. Each source is linked above.
+
+### How much does it cost to mail W-2s through a payroll provider?
+
+Where a provider's page named a price: Square Payroll $3, Buddy Punch $4.99, Toast Payroll $5 and OnPay $10 per form, read December 7, 2026. Rippling said "a small fee" without an amount. Electronic copies were free at each of these.
+
+### Will my old payroll provider charge me to file W-2s if I switch in December?
+
+It can. Gusto named $100 for federal forms, $100 per state and $5 per W-2 if asked to keep filing, but no fees when the reason is a switch to a new provider; QuickBooks Payroll named $150 and Buddy Punch $300. Ask your current provider in writing before you set the date.
+
+## Sources
+
+- [SurePayroll: pricing](https://www.surepayroll.com/pricing)
+- [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
+- [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US)
+- [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule)
+- [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
 
 # What questions do I ask when switching payroll providers?
 
@@ -687,260 +1039,5 @@ Justworks said data cannot be carried from its PEO to its own payroll product an
 - [Justworks, Moving From a PEO to a Payroll Provider](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) (read December 2, 2026)
 - [IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941) (read December 2, 2026)
 - [IRS, CPEO customers: what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know) (read December 2, 2026)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What happens to wage garnishments and child support orders when I switch payroll providers?
-
-Source: https://payrollswitchguide.com/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/
-Checked: 2026-12-08
-
-On December 8, 2026, the federal child support office's employer page said an employer must honor an Income Withholding for Support order, withhold for each pay period, and in most cases send the money to the state disbursement unit ([OCSE, Income Withholding](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding)).
-
-A wage garnishment, a child support order or an IRS levy is an order to the employer, not to its payroll provider. It names the employer, and the employee keeps working for the same employer when payroll moves. So a change of payroll provider does not end an order: the deduction has to be set up again in the new system, with the amounts already taken, and the money has to keep reaching the agency or creditor after each payday. The payroll providers' pages read for this page split into two groups: some take the deduction and leave the payment to the agency to the employer, and some send the payment themselves. This page sets out what the federal child support office and the IRS say, and what each payroll provider's own page said. It is information, not tax, legal or payroll advice; for your own orders, ask the agency that issued them and your accountant.
-
-## What the orders themselves say
-
-The federal child support office's pages and the Income Withholding for Support form, read on December 8, 2026, say:
-
-- The OCSE page 'Income Withholding' says an employer must honor an Income Withholding for Support (IWO) sent on the OMB-approved form, and must withhold child support before all other garnishments, except an IRS tax levy entered before the underlying child support order. It must withhold for each pay period and, in most cases, send the payments to the state disbursement unit (SDU). The employer cannot contest an IWO; only the employee can dispute its terms, with the issuing agency or tribunal. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/ocse/programs-services/employers/employer-respons...](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding).
-- The IWO form (OMB 0970-0154) tells the employer when to begin withholding (no later than the first pay period after the date the form sets) and to send payments to the SDU or tribal agency within 7 business days, or fewer if state law requires, after the date the income would have been paid, with the date withheld. Amounts for more than one employee may be combined in one payment if each employee's portion is identified. The form says not to stop any existing IWO unless a termination order is received. Source: [HHS Office of Child Support Enforcement (OCSE), acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0...](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf).
-- The same IWO form says an employer that fails to withhold as the IWO directs is liable for the accumulated amount it should have withheld and for any penalties set by state or tribal law. If the employee never worked for the employer, or the employer is no longer withholding for the employee, it must promptly notify the sender, on page 3 of the form or through the OCSE Child Support Portal, and report the new employer if known. Source: [HHS Office of Child Support Enforcement (OCSE), acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0...](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf).
-- The same OCSE page says the federal Consumer Credit Protection Act limits child support withholding to 50 percent of disposable income for an employee supporting a second family (55 percent if more than 12 weeks in arrears) and 60 percent for one who is not (65 percent if more than 12 weeks in arrears). Pre-tax deductions such as 401(k) contributions reduce taxable earnings but do not reduce disposable income for child support. When to send payments, from one to seven days after the pay date, is among the points set by state law. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/ocse/programs-services/employers/employer-respons...](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding).
-
-For a switch, three lines matter most. The order runs until a termination order, not until a payroll system changes. Payment is due a set number of business days after each pay date, whichever system ran that payroll. And an employer that does not withhold as the order directs is liable for the amount it should have withheld.
-
-The same office's page on payments says how the money can reach the state:
-
-- The OCSE page 'Payments' says the employer must send all payments to the SDU named in the Remittance Information section of the IWO, and that some states require employers to send child support payments electronically. Ways to pay electronically include the employer's own payroll software sending ACH credit payments with the standard child support addendum, or a payroll service provider that is already sending child support payments electronically. Starting electronic payments with an SDU typically includes an initial test file or pre-note. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/ocse/programs-services/employers/employer-respons...](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/payments).
-- The OCSE page 'Employer Responsibilities' says employers collect about 75 percent of child support by deducting payments from paychecks, and that when an employer terminates an employee who has a child support income withholding order, it must report the termination as soon as possible. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/css/employers/employer-responsibilities](https://acf.gov/css/employers/employer-responsibilities).
-
-So if the old provider sent child support electronically for the employer, that route ends with the old provider; the new route, whether the new provider or the employer itself, has to be in place by the first payday on the new system.
-
-## IRS levies on wages
-
-An IRS levy on an employee's wages also stays with the employer until the IRS releases it. The IRS page read on December 8, 2026 says:
-
-- The IRS page 'Information about wage levies' (last reviewed March 13, 2026) says that when the IRS levies an employee's wages, part of the wages is sent to the IRS each pay period until other arrangements are made to pay the overdue taxes, the taxes are paid, or the levy is released. Part of the wages may be exempt, and the IRS mails Publication 1494 with the levy to explain to the employer how to figure the exempt amount. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/informa...](https://www.irs.gov/businesses/small-businesses-self-employed/information-about-wage-levies).
-- The same IRS page says the employer gives the employee a Statement of Dependents and Filing Status to complete and return within three days; if it is not returned in three days, the exempt amount is figured as if the employee were married filing separately with no dependents. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/informa...](https://www.irs.gov/businesses/small-businesses-self-employed/information-about-wage-levies).
-
-Publication 1494, which comes with the levy, is how the exempt amount is figured, whichever payroll system runs the payroll, so the levy papers go to the new system along with the employee's statement.
-
-## Who sends the money: what each provider's page said
-
-Each section below is what that payroll provider's own help page said, with the day it was read.
-
-**Provider pages that say the employer sends the payment:**
-
-### QuickBooks Payroll
-
-Help article 'Set up and collect garnishments' (updated August 3, 2026): QuickBooks Workforce and QuickBooks Desktop Payroll let the employer manage court-ordered wage garnishments, tax levies and support orders; the employer is legally bound to withhold these amounts and send them to the agency or creditor, and makes the payments directly to the agencies or creditors as the garnishment order or tax levy instructs. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US), read December 9, 2026.
-
-Same article: up to 2 garnishment items can be added per employee, with a third or more set up as an 'Other deduction'. Child or spousal support is entered as the amount requested per paycheck and the maximum percent of disposable income on the order; a federal tax levy as the amount exempt from the order's table; other garnishments as the total owed (the deduction stops when it is reached), the amount per period and any cap on the order. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US), read December 9, 2026.
-
-### OnPay
-
-Help articles 'How to add garnishments and levies' and 'How to add child support deductions' (both updated November 30, 2026): OnPay takes garnishments and child support from post-tax wages and keeps a record for bookkeeping, but does not issue payment to the agency in any form; the employer remits by check, ACH or online. Both say to always notify the agency if the employee is terminated for any reason. Source: [help.onpay.com/hc/en-us/articles/360045051072-How-to-add-...](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies), read December 9, 2026.
-
-'How to add garnishments and levies' asks for the total owed as stated on the notice and a remaining balance; if no payments have been made yet, the remaining balance is the same figure. The remaining balance recalculates with each pay run that includes the garnishment, and the deduction stops when it reaches zero. Source: [help.onpay.com/hc/en-us/articles/360045051072-How-to-add-...](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies), read December 9, 2026.
-
-### Patriot Software
-
-Help article 'How do I set up a wage garnishment?' (Basic Payroll and Full Service Payroll): Patriot Software does not handle payment of wage garnishments to state agencies or courts, and the employer sends the funds directly. The employer is responsible for confirming the correct CCPA limit and priority when several garnishments apply. If payroll history was entered before the garnishment deductions were assigned, the article says to contact support to delete the history entry and re-enter it after assigning the deductions. Source: [help.patriotsoftware.com/en/articles/15383703-how-do-i-se...](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment), read December 9, 2026.
-
-Help article 'How to Set Up Child Support Deductions in Payroll': Patriot Software does not remit child support payments to child support agencies, even on Full Service Payroll, because child support is a court-ordered withholding, not a tax; the employer sends the withheld amounts to the agency on time. When several orders apply to the same employee, it says to calculate the amounts outside Patriot. Source: [help.patriotsoftware.com/en/articles/15383313-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383313-how-to-set-up-child-support-deductions-in-payroll), read December 9, 2026.
-
-### Square Payroll
-
-Help article 'Square Payroll post-tax deductions and garnishments': Square Payroll deducts the amount from each paycheck and leaves it in the employer's bank account; for wage garnishments, the employer is responsible for paying the appropriate government agency after each pay cycle. When a deduction is set up, previous deductions for the year go in 'Enter deductions to date', and a yearly limit stops the deduction once it is met. Source: [squareup.com/help/us/en/article/6063-square-payroll-post-...](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments), read December 9, 2026.
-
-**Provider pages that say the provider sends the payment:**
-
-### Justworks
-
-Help article 'Wage Garnishment Orders' (updated November 12, 2026): when Justworks receives a valid income withholding order, such as child support or a garnishment, it is legally required to withhold the amount and remit it to the issuing agency, and it cannot alter or stop the withholding unless it receives a modified or release order from the agency. The company gives its Justworks representative original copies of all active garnishment orders; garnishments are handled at no additional charge. Source: [help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders), read December 9, 2026.
-
-### Toast Payroll
-
-Help article on Toast Payroll wage garnishments (last updated June 12, 2026): the employer sends the complete order to Toast Payroll Customer Care and does not enter the garnishment itself; Customer Care sets up garnishments, child support orders, levies and liens from the court order. For child support, Toast Payroll sends the withheld money to the agency. It does not pay through an online agency portal, and for levies and certain orders the employer remits. It does not set up medical child support orders. To stop or change a garnishment, the employer sends the termination notice, release or updated order to Customer Care instead of deleting the deduction. Source: [support.toasttab.com/en/article/Toast-Payroll-Wage-Garnis...](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments), read December 9, 2026.
-
-Help article 'Toast Payroll: Child Support Payments Remittance' (last updated April 8, 2026): the payment goes by direct deposit at the end of the business day payroll is processed if the agency takes electronic payments, or by a check printed with payroll and mailed; payments begin with the next paycheck once setup is complete, if no payroll is already in progress. Source: [support.toasttab.com/en/article/How-Does-Toast-Payroll-Re...](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP), read December 9, 2026.
-
-Gusto's help article on wage garnishments and child support, the Labor Department's fact sheet on the federal wage garnishment law, and ADP's wage garnishment service page could not be read on December 8, 2026, and no help page from Paychex or Rippling on who sends garnishment payments was found that day, so they are not summarized here; ask them directly.
-
-## Points to check at the switch, from the pages read
-
-| Point | What the page read said | Source |
-|---|---|---|
-| Is every active order in the new system before its first payroll? | Justworks asks for original copies of all active orders; Toast Payroll asks for the complete order, all pages, and sets it up itself | [Justworks](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders), [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments) |
-| Is the amount already taken carried over? | OnPay asks for the total owed and a remaining balance, and stops at zero; Square Payroll has a field for deductions to date this year | [OnPay](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies), [Square Payroll](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments) |
-| Who pays the agency after each payday? | QuickBooks Payroll, OnPay, Patriot Software and Square Payroll: the employer. Justworks: Justworks. Toast Payroll: Toast for child support, the employer for levies that need an online portal | the provider sections above |
-| Is the order entered before the year's history? | Patriot Software says history entered before the garnishment was assigned has to be deleted and entered again after | [Patriot Software](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment) |
-| Does the new system handle every kind of order? | Toast Payroll does not set up medical child support orders; QuickBooks Payroll sets up 2 garnishment items per employee, and a third as another deduction | [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US) |
-| Is the old provider's payment stopped, so the agency is not paid twice or not at all? | The IWO form says not to stop an order without a termination order; the payment route is a separate question for both providers | [IWO form](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf) |
-
-The year's history the new provider needs, garnishment deductions included, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/) Other checks for the first payrolls on a new provider are on the [payroll provider switching checklist](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
-
-## Who should not switch now
-
-- An employer with an active child support order, levy or garnishment whose new payroll provider has not yet set it up, with the amounts already withheld this year.
-- An employer that has not decided who sends each order's payment after the first payday on the new system, the employer or the new provider.
-- An employer whose old provider sent child support electronically and whose new route to the state disbursement unit is not yet tested.
-- Anyone unsure how a change of payroll provider affects an order: ask the agency or court that issued it, and your accountant, first.
-
-## Quick answers
-
-### Does a child support order stop when I change payroll providers?
-
-No. The Income Withholding for Support form, read on December 8, 2026, says not to stop any existing order unless a termination order is received, and the order names the employer, not its payroll provider. The new provider, or the employer, sets the deduction up again in the new system.
-
-### Does my new payroll provider pay garnishments to the agency?
-
-It depends on the provider. On December 8, 2026, the help pages of QuickBooks Payroll, OnPay, Patriot Software and Square Payroll said the employer sends the payment to the agency. Justworks said it remits valid withholding orders to the issuing agency, and Toast Payroll said it sends child support payments, while the employer pays levies that need an online portal.
-
-### What do I give a new payroll provider about garnishments?
-
-The pages read on December 8, 2026 ask for the order itself: Justworks asks for original copies of all active orders, and Toast Payroll for the complete order with all pages. OnPay asks for the total owed and the remaining balance, and Square Payroll for the deductions taken so far this year.
-
-## Sources
-
-- [OCSE: Income Withholding](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding)
-- [OCSE: Income Withholding for Support form, OMB 0970-0154 (PDF)](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf)
-- [OCSE: Payments](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/payments)
-- [OCSE: Employer Responsibilities](https://acf.gov/css/employers/employer-responsibilities)
-- [IRS: Information about wage levies](https://www.irs.gov/businesses/small-businesses-self-employed/information-about-wage-levies)
-- [QuickBooks: Set up and collect garnishments](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US)
-- [OnPay: How to add garnishments and levies](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies)
-- [OnPay: How to add child support deductions](https://help.onpay.com/hc/en-us/articles/360045053012-How-to-add-child-support-deductions)
-- [Patriot Software: How do I set up a wage garnishment?](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment)
-- [Patriot Software: How to set up child support deductions in payroll](https://help.patriotsoftware.com/en/articles/15383313-how-to-set-up-child-support-deductions-in-payroll)
-- [Square: Square Payroll post-tax deductions and garnishments](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments)
-- [Justworks: Wage garnishment orders](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders)
-- [Toast: Toast Payroll wage garnishments](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments)
-- [Toast: Toast Payroll child support payments remittance](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What reports do I need from my old payroll provider to switch?
-
-Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
-Checked: 2026-12-09
-
-On December 9, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
-
-The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## Reports to get from the old provider before access ends
-
-On December 7, 2026, these were the records providers' own switching pages asked for from the old provider; each name links to the page that asks for it.
-
-| Report | Providers whose own pages ask for it |
-|---|---|
-| Pay, taxes and deductions for the year so far, for each employee | [Gusto](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins) (read December 2, 2026), [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [OnPay](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), [Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), [Paycor](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [Remote](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [Rippling](https://www.rippling.com/blog/hr-system-switch-survival-guide), [Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs) |
-| Payroll register or journal for each pay date | [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports) (journal per pay period), [Patriot Software](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll) (registers by pay date), [Paychex](https://www.paychex.com/articles/payroll-taxes/form-8655), [Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) (each payday this quarter), [Remote](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) (open quarter by check date), [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) (every paystub this year, by pay date) |
-| This year's filed returns: Form 941 and state returns | [Gusto](https://gusto.com/product/pricing) (documentation of the payroll taxes already filed), [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [OnPay](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), [Patriot Software](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), [Paychex](https://www.paychex.com/articles/payroll-taxes/form-8655), [Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), [QuickBooks Payroll](https://quickbooks.intuit.com/r/payroll/switching-providers/), [Remote](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers) |
-| Tax deposits made this year, with dates and amounts | [Gusto](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins) (read December 2, 2026), [Justworks](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports) (cash requirements), [Paychex](https://www.paychex.com/articles/payroll-taxes/form-8655) (deposit confirmations), [Remote](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) |
-| Former employees paid this year | [Gusto](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins) (read December 2, 2026), [Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), [Remote](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [Rippling](https://www.rippling.com/blog/hr-system-switch-survival-guide), [Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), [Wave Payroll](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) |
-| Records you keep yourself (IRS, not a provider) | [Publication 15](https://www.irs.gov/publications/p15), read December 4, 2026, lists what employment tax records include: the EIN; amounts and dates of all wage payments; employees' names, addresses, SSNs and occupations; dates of employment; copies of Forms W-4; dates and amounts of tax deposits with their acknowledgment numbers; and copies of returns filed. It says to keep them for at least 4 years. |
-
-## Which reports does Gusto need from Paychex?
-
-On December 7, 2026, Gusto's article on its payroll transfer automation named the two Paychex reports it reads: the Profile PDF and the Employee Earnings Record PDF, with separate reports for each quarter ([Gusto: payroll transfer automation](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants)). The same article marked the Paychex history import as beta, said the tool works only during onboarding, and said it does not set up deductions, contributions or other pay items. For ADP Run it named the Employee Summary PDF and Payroll Details, and for QuickBooks Online the Employee Details PDF and Payroll Summary by Employee. Paychex's own article on changing tax-filing agent adds filed returns, deposit confirmations, payroll registers and IRS correspondence to collect from the outgoing provider ([Paychex: Form 8655 and changing payroll providers](https://www.paychex.com/articles/payroll-taxes/form-8655)). The whole move, in order, from both providers' pages: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
-
-## What each provider says it needs
-
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), [gusto.com/product/pricing](https://gusto.com/product/pricing), [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7 and 9, 2026.
-- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
-- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 9, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 9, 2026.
-- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.<br><a class="ref" href="https://try.rippling.com/bdq0ybt3r5ih" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-data_needed">Request a Rippling demo (referral link)</a>
-- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Customer provides: business and tax details (IDs and rates), authorisation for OnPay to handle tax filings, a bank account for payroll, and prior payroll reports if switching mid-year. State withholding ID, unemployment ID and SUI rate for each state. Some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney. Per worker: legal name, SSN or EIN (ITIN for contractors), birth date, home address, worksite, hire date, pay, department, federal and state withholding elections. The old provider's employee report (e.g. Master Control, Employee Summary) usually holds this. FEIN, a state tax ID for each state obligation, Form 8655 signed by an owner or officer so OnPay can file and deposit taxes, payroll bank account, owner/officer ID and contact details, pay schedule, at least one worksite; payroll history reports if staff were already paid this calendar year. General guide list: staff list with SSNs and addresses, W-4s, garnishments, deductions, current-year Form 941 copies, bank details, tax IDs, state unemployment rates, year-to-date payroll summary by employee and by quarter, accrual balances. Tip: have it ready about 30 days before. Source: [onpay.com/year-end](https://onpay.com/year-end/), [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), [help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-e...](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), [help.onpay.com/hc/en-us/articles/115002804503-Onboarding-...](https://help.onpay.com/hc/en-us/articles/115002804503-Onboarding-Center), [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 9, 2026.
-- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 9, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 9, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
-- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Help centre US setup names: entity details (legal name, address), state tax registration details for each state, employee data (CSV bulk upload or manual entry), and a CSV of payroll data from the previous provider. No fuller document list is given for US payroll. Parallel Payroll article (written for Global Payroll implementation; not said to apply to US self-serve) asks for a gross-to-net (G2N) report and payslips from the current payroll system. Source: [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), [help.letsdeel.com/hc/en-gb/articles/19981685889425-Parall...](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll), read December 9, 2026.
-- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide), [support.remote.com/payroll/client-onboarding/what-type-of...](https://support.remote.com/payroll/client-onboarding/what-type-of-information-should-i-prepare-before-starting-payroll-implementation-with-remote), read December 9, 2026.
-- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
-- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history). Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
-- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 9, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 9, 2026.
-- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. "Required Payroll Onboarding Documents" describes federal Forms 940, 941, 943, 944, 945, SS-4, CP-575 and 147-C. The article does not say which ones a customer must upload or provide. State payroll registration has one help article per state (50 in the collection). The California one gives the steps for the employer to register with the EDD, then says to update the Buddy Punch account with the state employer payroll tax account number. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), [docs.buddypunch.com/en/articles/8240863-required-payroll-...](https://docs.buddypunch.com/en/articles/8240863-required-payroll-onboarding-documents), [docs.buddypunch.com/en/articles/12333586-california-tax-r...](https://docs.buddypunch.com/en/articles/12333586-california-tax-registration), read December 9, 2026.<br><a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="facts-data_needed">Try Buddy Punch (referral link)</a>
-
-Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
-
-## The records that come up again and again
-
-Read side by side, the lists above keep asking for the same things. In plain words:
-
-- Pay, taxes and deductions for the year so far for every employee paid this year, including people who have left.
-- Payroll reports by pay date for the quarter that is still open. Several lists take closed quarters as one total per quarter and want the open quarter payday by payday.
-- Copies of the returns already filed this year: Form 941 and the state returns.
-- A record of the tax deposits already made this year, with dates and amounts.
-- Your tax account numbers, your state unemployment rate, and in some lists your federal deposit schedule.
-- For each employee: the withholding form, pay rate, deductions, bank details for direct deposit, and time-off balances.
-
-Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
-
-What happens to employees' 401(k) deductions, and to the deposits a 401(k) plan expects, is on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
-
-Some lists are shorter when the new provider starts with the first payroll of a new year. Each provider's own wording is above.
-
-How these reports become the new system's year-to-date history, and who does the entry, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
-
-## Why the new provider asks for the year so far
-
-A payroll service provider files under your own employer identification number, so the year's wages and returns stay one set, whoever prepared them. Two IRS rules sit behind the lists:
-
-- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- An employer may issue more than one Form W-2 to an employee if necessary. A second form repeats boxes a to f and shows only items not on the first. The same federal tax data must not be reported to SSA on more than one Copy A. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-
-What each provider does with the history once it has it is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/) Who prepares the year's forms is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-
-## Records to keep for yourself
-
-The new provider's list is not the only reason to pull reports. Several providers' own pages say to save copies before the old account is closed, because access to the old system may end with it. The IRS asks the employer, not the provider, to hold the records:
-
-- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. This page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
-
-## Who should not switch now
-
-- An employer that cannot yet get year-to-date reports for everyone paid this year, including people who have left.
-- An employer in the middle of a quarter that cannot get that quarter's payroll reports payday by payday.
-- An employer that has not asked the old provider, in writing, which reports and forms stay available after the account closes, and for how long.
-- Anyone unsure what a switch does to their own filings: ask your accountant first.
-
-## Quick answers
-
-### I have 8 employees and want to stop using QuickBooks for paychecks. What do I need to move everything over?
-
-On December 9, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 9, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
-
-### Do I need payroll records for employees who have already left?
-
-Several providers' own lists ask for everyone paid this calendar year, including people who have left. Their pay is part of the year's returns and Forms W-2 like anyone else's.
-
-### How long do I have to keep payroll records after I switch?
-
-The IRS's Publication 15 says to [keep all employment tax records for at least 4 years](https://payrollswitchguide.com/how-long-to-keep-payroll-records/) and to have them available for IRS review. That applies whoever runs your payroll.
-
-## Sources
-
-- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
-- [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

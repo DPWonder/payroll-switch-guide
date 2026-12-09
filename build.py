@@ -1164,6 +1164,56 @@ def ref_link(p, pos):
             f'data-pos="{pos}">{html.escape(words)}</a>')
 
 
+TIMECLOCK = "buddy-punch"          # Z, 2026-12-09: the time clock whose own pages say how its hours reach each payroll provider
+TIMECLOCK_HUB = "buddy-punch-payroll-integrations"
+
+
+def timeclock_md(b, pos="timeclock"):
+    """Z, 2026-12-09: on a page about moving to payroll provider b, what the time clock's own help pages say about getting
+    hours into b, dated and linked, with its approved and disclosed referral link (counted as data-pos "timeclock").
+    '' when its pages state nothing for b, or b is the time clock itself."""
+    tc = next((p for p in PROVIDERS if p["slug"] == TIMECLOCK), None)
+    bp = next((p for p in PROVIDERS if p["slug"] == b), None)
+    rs = tc and bp and b != TIMECLOCK and public_rows(TIMECLOCK, f"payroll_export_{b}")
+    if not rs:
+        return ""
+    inc = public_rows(TIMECLOCK, "payroll_integrations_included")
+    out = [f"## Time clock hours into {bp['name']}",
+           f"Hours tracked in a time clock have to reach {bp['name']} each pay period. If your team clocks in with "
+           f"{tc['name']}, here is what {tc['name']}'s own pages say about that:"]
+    out += [sourced(r) for r in rs + inc[:1]]
+    link = ref_link(tc, pos)
+    if link:
+        out.append(link.replace("<br>", "", 1) + ref_notes([TIMECLOCK]))
+    out.append(f"Every payroll provider {tc['name']}'s pages name, in one table: "
+               f"[Which payroll providers does {tc['name']} connect to?](/{TIMECLOCK_HUB}/)")
+    return "\n\n".join(out)
+
+
+def timeclock_table():
+    """Z: the hub page's table, one line per provider, from the time clock's own pages."""
+    lines = ["| Payroll provider | What Buddy Punch's own page says | Source |", "|---|---|---|"]
+    named = []
+    for p in PROVIDERS:
+        for r in public_rows(TIMECLOCK, f"payroll_export_{p['slug']}"):
+            named.append(p["name"])
+            lines.append(f"| {p['name']} | {md_cell(said(r))} | {src(r)}, read {long(r['date_read'])} |")
+    quiet = [p["name"] for p in PROVIDERS if p["slug"] != TIMECLOCK and p["name"] not in named]
+    return "\n".join(lines) + (f"\n\nNot named on Buddy Punch's integrations pages read {long(max(r['date_read'] for r in public_rows(TIMECLOCK, 'payroll_integrations_included')))}: "
+                               + ", ".join(quiet) + "." if quiet else "")
+
+
+def with_timeclock(body, md):
+    """Z: the section goes above Quick answers (else Sources), so the page still ends with its sources."""
+    if not md:
+        return body
+    for h in ("\n## Quick answers", "\n## Sources"):
+        if h in body:
+            i = body.index(h)
+            return body[:i].rstrip() + "\n\n" + md + "\n\n" + body[i:].lstrip("\n")
+    return body.rstrip() + "\n\n" + md
+
+
 def ref_notes(slugs):
     """The disclosure for each referral link shown in a block, in the words links.json holds."""
     names = {p["slug"]: p["name"] for p in PROVIDERS}
@@ -1508,7 +1558,7 @@ def all_pages():
         if pg["slug"] == "index" and PAIRS and "{{list:pairs}}" not in pg["body"]:
             # B: the home page lists the switch-from-<a>-to-<b> pages in their own group, right after the questions
             pg["body"] = pg["body"].replace("{{list:questions}}", "{{list:questions}}\n\n## " + PAIR_HEAD + " {#pairs}\n\n{{list:pairs}}", 1)
-        pg["body"] = pg["body"].replace("{{referral_links}}", referral_links_md()).replace("{{earns_today}}", earns_today_md()).replace("{{earns_short}}", earns_short_md())
+        pg["body"] = pg["body"].replace("{{timeclock_table}}", timeclock_table()).replace("{{referral_links}}", referral_links_md()).replace("{{earns_today}}", earns_today_md()).replace("{{earns_short}}", earns_short_md())
         pg["body"] = expand(pg["body"], by_type)
         if pg.get("pair"):          # the joining provider's button: its approved referral link from links.json, else its own page
             pg["cta"] = cta_for(next(p for p in PROVIDERS if p["slug"] == pg["pair"][1]))
@@ -1592,6 +1642,16 @@ def all_pages():
         if ap and not pg.get("vs") and not pg.get("cost") and (pg.get("pair") or pg["slug"].startswith("cancel-")):
             pg["lead"] = cta_lead(ap)
             pg["lead_on"] = "cta" if pg.get("cta") and pg["cta"]["key"] in (ap["slug"], f"{ap['slug']}-pair", f"{ap['slug']}-to") else "cta2"
+    # Z, 2026-12-09: a page about moving to a payroll provider the time clock's pages name gets the time-clock section;
+    # a page may name its own button with "button: <provider slug>" in its front matter.
+    for pg in hand:
+        if pg.get("pair"):
+            pg["body"] = with_timeclock(pg["body"], timeclock_md(pg["pair"][1]))
+        if pg.get("button") and not pg.get("cta"):
+            bp = next((p for p in PROVIDERS if p["slug"] == pg["button"]), None)
+            pg["cta"] = bp and cta_for(bp)
+    for pg in prov:
+        pg["body"] = with_timeclock(pg["body"], timeclock_md(pg["provider"]))
     # Outside audit round 4 (2026-12-06): an indexable page sends no link to a noindex page, so crawlers spend their
     # visits on the pages in search. Hand-written sentences and generated lists are both cleaned here, after every
     # page's noindex is known; check.py --built fails a page that still does it.

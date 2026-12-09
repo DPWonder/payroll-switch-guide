@@ -143,6 +143,20 @@ Leaving one, joining the other, from both providers' own pages:
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
+## Time clock hours into Gusto
+
+Hours tracked in a time clock have to reach Gusto each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's Gusto article says "The integration with Gusto is done through an export/import process": you export a Gusto Format file from Buddy Punch's Payroll Export report, then click "Upload CSV" in Gusto while running a payroll. Each worker needs an Employee ID that matches Gusto; regular, overtime and double time are "mapped automatically". Source: [docs.buddypunch.com/en/articles/2086731-how-to-integrate-...](https://docs.buddypunch.com/en/articles/2086731-how-to-integrate-with-gusto), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
+
 ## Quick answers
 
 ### How long does it take to switch to Gusto?
@@ -307,6 +321,20 @@ Leaving one, joining the other, from both providers' own pages:
 - An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
+
+## Time clock hours into ADP
+
+Hours tracked in a time clock have to reach ADP each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch has two ADP articles, both an "export/import process": for ADP RUN it exports a file for RUN's Pay Data Import, with each Employee ID matching the File ID in RUN; for ADP Workforce Now it exports hours, time off and codes for Workforce Now's Paydata import, which needs "Practitioner or Limited Practitioner rights". Source: [docs.buddypunch.com/en/articles/11164817-how-to-integrate...](https://docs.buddypunch.com/en/articles/11164817-how-to-integrate-with-adp-run), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
 ## Quick answers
 
@@ -474,6 +502,20 @@ Leaving one, joining the other, from both providers' own pages:
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
+## Time clock hours into Paychex
+
+Hours tracked in a time clock have to reach Paychex each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's Paychex Flex article says the integration "is done through an export/import process": a Paychex Flex Format file with regular, overtime, double time and time off mapped to your Paychex pay codes, with Employee IDs matching Paychex Flex. Its FAQ says "contractors are not supported". Source: [docs.buddypunch.com/en/articles/4641684-how-to-integrate-...](https://docs.buddypunch.com/en/articles/4641684-how-to-integrate-with-paychex-flex), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
+
 ## Quick answers
 
 ### How long does it take to switch to Paychex?
@@ -640,6 +682,20 @@ Leaving one, joining the other, from both providers' own pages:
 - An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
+
+## Time clock hours into QuickBooks Payroll
+
+Hours tracked in a time clock have to reach QuickBooks Payroll each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's QuickBooks page says QuickBooks Online is a "Direct connection: Sign in to QuickBooks and authorize Buddy Punch", and QuickBooks Desktop connects "Through the free QuickBooks Web Connector from Intuit". It sends "regular, overtime, double-time, and time off hours", and its FAQ says "You do not need to be subscribed to QuickBooks Payroll" to use either. Source: [buddypunch.com/time-clock-software/integrations/quickbooks](https://buddypunch.com/time-clock-software/integrations/quickbooks/), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
 ## Quick answers
 
@@ -839,6 +895,20 @@ Leaving one, joining the other, from both providers' own pages:
 - An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
+
+## Time clock hours into Rippling
+
+Hours tracked in a time clock have to reach Rippling each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's Rippling article says the integration "is done through an export/import process": a Rippling Format file, with Holiday Hours and PTO Hours as "the only mappable categories that Rippling accepts". Each worker needs an Employee ID. Source: [docs.buddypunch.com/en/articles/5955367-how-to-integrate-...](https://docs.buddypunch.com/en/articles/5955367-how-to-integrate-with-rippling), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
 ## Quick answers
 
@@ -1211,6 +1281,20 @@ Leaving one, joining the other, from both providers' own pages:
 - An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
+
+## Time clock hours into Justworks
+
+Hours tracked in a time clock have to reach Justworks each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's Justworks article says the integration "is done through an export/import process": each pay period's hours in a Justworks Format file, and "an Employee ID is not required for the Justworks integration". Source: [docs.buddypunch.com/en/articles/5651317-how-to-integrate-...](https://docs.buddypunch.com/en/articles/5651317-how-to-integrate-with-justworks), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
+
+Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
 ## Quick answers
 
