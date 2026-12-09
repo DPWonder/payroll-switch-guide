@@ -1507,6 +1507,16 @@ def faq_pairs(body):
     return out
 
 
+def howto_steps(body):
+    """AI desk 2026-12-09: the numbered steps under a '## <A> to <B>, in order, from both providers' own pages' heading
+    (the shape Gemini cites on the Rippling pairs), as (heading, [(step name, step text)]). Nothing else is claimed."""
+    m = re.search(r"^## (.+?, in order, from both providers' own pages)\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    if not m:
+        return None, []
+    steps = re.findall(r"^\d+\. \*\*(.+?)\*\*\s*(.+)$", m.group(2), re.M)
+    return m.group(1).strip(), [(plain(n).rstrip("."), plain(t)) for n, t in steps]
+
+
 def plain(md):
     t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", md)
     t = re.sub(r"[*_`#>]", "", t)
@@ -1837,6 +1847,11 @@ def json_ld(pg, url, published, modified):
         names = page_provider_names(pg)
         if names:       # the providers the page is about, by the name their own pages use; nothing else is claimed
             ld[0]["about"] = [{"@type": "Organization", "name": n} for n in names]
+    h, steps = howto_steps(pg["body"])
+    if len(steps) >= 2:     # AI desk 2026-12-09: the in-order steps as HowTo, so an engine reads them as steps
+        ld.append({"@context": ctx, "@type": "HowTo", "name": h, "url": url, "step": [
+            {"@type": "HowToStep", "position": i, "name": n, "text": t}
+            for i, (n, t) in enumerate(steps, 1)]})
     pairs = faq_pairs(pg["body"])
     if pairs:
         ld.append({"@context": ctx, "@type": "FAQPage", "mainEntity": [
