@@ -129,8 +129,6 @@ Cancelling Remote, notice, fees, records and who files, in full: [How do I cance
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Remote: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-remote/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Remote states for a switch (under "How long Remote says a switch takes" above).
@@ -172,7 +170,5 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Remote's own page about switching](https://remote.com/global-hr/switching-to-remote-hr). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Remote, from their own pages](https://payrollswitchguide.com/rippling-vs-remote/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

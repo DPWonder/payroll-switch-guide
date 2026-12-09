@@ -1,5 +1,6 @@
 ---
 title: Rippling vs Square Payroll: how do their own pages compare?
+noindex: true
 slug: rippling-vs-square-payroll
 type: question
 dated: reading

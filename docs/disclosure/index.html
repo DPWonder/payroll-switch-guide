@@ -28,11 +28,11 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=8c13b536">
+<link rel="stylesheet" href="/style.css?v=13e1bf3a">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How this site earns, and what every link is", "description": "How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-02T00:00:00-08:00", "dateModified": "2026-12-09T13:52:12-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/disclosure/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "How this site earns, and what every link is", "item": "https://payrollswitchguide.com/disclosure/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://payrollswitchguide.com/disclosure/", "url": "https://payrollswitchguide.com/disclosure/", "name": "How this site earns, and what every link is", "description": "How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "@id": "https://payrollswitchguide.com/#website", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/"}, "datePublished": "2026-12-02T00:00:00-08:00", "dateModified": "2026-12-09T13:52:12-08:00", "lastReviewed": "2026-12-05", "reviewedBy": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://payrollswitchguide.com/disclosure/", "url": "https://payrollswitchguide.com/disclosure/", "name": "How this site earns, and what every link is", "description": "How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "@id": "https://payrollswitchguide.com/#website", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/"}, "datePublished": "2026-12-02T00:00:00-08:00", "dateModified": "2026-12-09T13:52:12-08:00", "lastReviewed": "2026-12-09", "reviewedBy": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}}</script>
 <meta name='impact-site-verification' value='fe5dc816-d227-487b-bfa0-9da9fccbd96c'>
 <script>
 /* Visit counting (Google Analytics). Not loaded when the browser sends Do Not Track or Global Privacy Control. See /disclosure/. */
@@ -45,7 +45,11 @@
   gtag("js",new Date());
   function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
-    if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
+    if(!a)return;
+    /* Boardroom 12-09: say which presses can earn. affiliate = a paid (rel sponsored) link; internal = this site; plain = a provider's own page */
+    var sp=/\bsponsored\b/.test(a.getAttribute("rel")||""),h=a.getAttribute("href")||"",ln=h.charAt(0)==="/"||h.indexOf(location.hostname)>=0;
+    gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,
+      sponsored:sp?"yes":"no",link_type:sp?"affiliate":(ln?"internal":"plain"),transport_type:"beacon"});
   }
   document.addEventListener("click",press);
   /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
@@ -67,7 +71,7 @@
 <div class="head">
 <p class="eyebrow crumb"><a href="/">Home</a><span aria-hidden="true"> / </span>About this site</p>
 <h1>How this site earns, and what every link is</h1>
-<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="2026-12-05">December 5, 2026</time> against the sources linked on this page. Page updated <time datetime="2026-12-09T13:52:12-08:00">December 9, 2026</time>. <a href="/how-we-check-facts/">How we check facts</a></p>
+<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="2026-12-09">December 9, 2026</time> against the sources linked on this page. <a href="/how-we-check-facts/">How we check facts</a></p>
 </div>
 
 <div class="page has-rail">
@@ -77,8 +81,9 @@
 <p>Some payroll providers pay a fee to a website when a business signs up through that website's link. This site may apply to such programs. If one is approved and its terms allow a link on a public website, then:</p>
 <ul>
 <li>the link is used only on pages where that program's terms allow it;</li>
-<li>the words beside the button say that it is a referral link and what the site owner earns when you use it (for example, a fixed fee when a new customer runs its first payroll), and what you get, if anything;</li>
+<li>the words right beside the link or button say that it is a referral link and that the provider may pay this site a fee. Where a program's terms keep its fee amounts confidential, this site does not state the amount;</li>
 <li>this page lists every such link, the program it belongs to, and the date it was added;</li>
+<li>referral links appear on provider and switching pages, including the time clock sections that say how a time clock's hours reach a payroll provider. None is placed on the daily <a href="/payroll-prices-today/">prices</a> or <a href="/offers/">offers</a> pages;</li>
 <li>the facts on the page stay the same. A provider's steps, dates and prices are read from its own pages whether or not it pays this site.</li>
 </ul>
 <p>A provider cannot pay to be listed, to be listed first, or to have anything it said left out. The order of providers on this site is fixed and is not a ranking.</p>
@@ -111,6 +116,7 @@
 <div><p class="eyebrow">This site</p><ul><li><a href="/how-we-check-facts/">How we check facts</a></li><li><a href="/disclosure/">How this site earns</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="https://payrollswitchguide.com/disclosure/index.md">This page as Markdown</a></li></ul></div>
 </div>
 <p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&amp;entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Fdisclosure%2F" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/DPWonder/payroll-switch-guide/issues" rel="noopener">open an issue</a>, with the page address. <a href="/">Home</a></p>
+<p class="colophon">Product names and trademarks belong to their owners. This site is not run by, endorsed by or affiliated with any payroll provider named on it. <a href="/disclosure/">How this site earns</a></p>
 </div></footer>
 </body>
 </html>

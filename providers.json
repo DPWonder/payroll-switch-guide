@@ -7,7 +7,7 @@
   "lead_url": "https://gusto.com/product/solutions/switch-providers",
   "lead": "that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.",
   "seo_title": "How do I switch payroll to Gusto? Its 2-week timeline",
-  "description": "Gusto's offer page, read December 7, 2026: Day 1 kickoff, Day 3-5 data import, Day 14 ready to run payroll, with records and steps from its own pages."
+  "description": "Gusto's offer page: Day 1 kickoff, Day 3-5 data import, Day 14 ready to run payroll, with records and steps from its own pages."
  },
  {
   "slug": "adp",
@@ -17,7 +17,7 @@
   "lead_url": "https://www.adp.com/knowledge/products/run/implementation/switching-to-run",
   "lead": "that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider.",
   "seo_title": "How do I switch payroll to ADP? Most switch in a few days",
-  "description": "ADP's pages, read December 7, 2026: a switch takes 3 steps, and most businesses switch in just a few days, with ADP guiding the setup."
+  "description": "ADP's pages: a switch takes 3 steps, and most businesses switch in just a few days, with ADP guiding the setup."
  },
  {
   "slug": "paychex",
@@ -27,7 +27,7 @@
   "lead_url": "https://www.paychex.com/payroll/switch-payroll-companies",
   "lead": "that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.",
   "seo_title": "How do I switch to Paychex? Its staff run the first payrolls",
-  "description": "Paychex's pages, read December 7, 2026: sign a service agreement, give company, employee, tax and bank details; its specialists run the first few payrolls."
+  "description": "Paychex's pages: sign a service agreement, give company, employee, tax and bank details; its specialists run the first few payrolls."
  },
  {
   "slug": "quickbooks-payroll",
@@ -45,7 +45,7 @@
   "lead_url": "https://www.rippling.com/solutions/small-businesses",
   "lead": "that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.",
   "seo_title": "How do I switch payroll to Rippling? 1-3 weeks, 3 calls",
-  "description": "Rippling's pages, read December 7, 2026: most small businesses take 1-3 weeks to set up, with about 3 calls with an Implementation Manager."
+  "description": "Rippling's pages: most small businesses take 1-3 weeks to set up, with about 3 calls with an Implementation Manager."
  },
  {
   "slug": "onpay",
@@ -63,7 +63,7 @@
   "lead_url": "https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs",
   "lead": "that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.",
   "seo_title": "How do I sign up for Justworks and move my payroll over?",
-  "description": "Justworks's pages, read December 7, 2026: PEO sign-up is a trial account and an application, then a 1st or 16th start date; expedited enrollment 2-3 weeks."
+  "description": "Justworks's pages: PEO sign-up is a trial account and an application, then a 1st or 16th start date; expedited enrollment 2-3 weeks."
  },
  {
   "slug": "square-payroll",
@@ -81,7 +81,7 @@
   "lead_url": "https://www.patriotsoftware.com/payroll/",
   "lead": "that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.",
   "seo_title": "How do I switch to Patriot payroll? Setup wizard and 8655",
-  "description": "Patriot's pages, read December 7, 2026: a setup wizard from tax IDs to IRS Form 8655 to a test payroll; its guide: 2-5 business days to gather records."
+  "description": "Patriot's pages: a setup wizard from tax IDs to IRS Form 8655 to a test payroll; its guide: 2-5 business days to gather records."
  },
  {
   "slug": "surepayroll",
@@ -91,7 +91,7 @@
   "lead_url": "https://www.surepayroll.com/switch",
   "lead": "that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.",
   "seo_title": "How do I switch to SurePayroll? 5 steps, history at no cost",
-  "description": "SurePayroll's switch page, read December 7, 2026: five steps, from picking a plan to running payroll, with its staff moving your payroll history at no cost."
+  "description": "SurePayroll's switch page: five steps, from picking a plan to running payroll, with its staff moving your payroll history at no cost."
  },
  {
   "slug": "paylocity",
@@ -109,7 +109,7 @@
   "lead_url": "https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account",
   "lead": "that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.",
   "seo_title": "How do I switch to Deel and import old payroll data? A CSV",
-  "description": "Deel's help centre, read December 7, 2026: its Payroll Implementation Manager imports a CSV of the old provider's payroll data; you confirm the tax due."
+  "description": "Deel's help centre: its Payroll Implementation Manager imports a CSV of the old provider's payroll data; you confirm the tax due."
  },
  {
   "slug": "remote",

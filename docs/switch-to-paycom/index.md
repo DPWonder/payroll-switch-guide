@@ -91,8 +91,6 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Paycom: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycom/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycom states for a switch (under "How long Paycom says a switch takes" above).
@@ -108,10 +106,6 @@ Hours tracked in a time clock have to reach Paycom each pay period. If your team
 Buddy Punch's Paycom article says the integration "is done through an export/import process": a Paycom file with "hours totaled per worker, pay type, and department code for the pay period", each pay type mapped to a Paycom earning code. Workers without a matching Employee ID "are left out of the file". Source: [docs.buddypunch.com/en/articles/18686681-how-to-integrate...](https://docs.buddypunch.com/en/articles/18686681-how-to-integrate-with-paycom), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -144,7 +138,5 @@ Paycom's own page, read December 9, 2026, said: Midyear switches called routine;
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Paycom's own page about switching](https://www.paycom.com/implementation/). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Paycom, from their own pages](https://payrollswitchguide.com/rippling-vs-paycom/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

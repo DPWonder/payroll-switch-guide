@@ -1,5 +1,6 @@
 ---
 title: Rippling vs Toast Payroll: how do their own pages compare?
+noindex: true
 slug: rippling-vs-toast-payroll
 type: question
 dated: reading

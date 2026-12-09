@@ -694,7 +694,7 @@ def who_should_not(p):
 # page's own words are fixed; everything about the provider is a {{cost:<provider-slug>,<part>}} token made here from
 # its public pricing, offer and setup rows on every build, so a price that is re-read changes the page with no hand
 # edit. No part ranks or compares, and the only totals are the labelled 'At the listed rate' lines (listed_rate_md).
-COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "price_of_other_product", "price_in_page_code", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
+COST_FIELDS = ("pricing_page", "plan", "plan_on_other_page", "price_of_other_product", "limited_time_price", "pricing_note", "current_offer", "offer_terms",
                "who_does_setup_and_cost")
 PER_PERSON = re.compile(r"\bper[- ](?:\w+[- ])?(?:employee|person|worker|user|member|head)\b"
                         r"|/ ?(?:employee|person|worker|user)\b|\bPEPM\b", re.I)
@@ -755,7 +755,7 @@ def cost_lead(p):
             out += (f" {('One other ' + n + ' product showed') if len(others) == 1 else ('Other ' + n + ' products showed')}"
                     f" a price on {n}'s own pages: "
                     + " ".join(f"{said(o)} (That line is from {src(o)}, read {long(o['date_read'])}.)" for o in others))
-        coded = public_rows(slug, "price_in_page_code")       # figures in the page's own code that its plan cards do not display
+        coded = []  # Boardroom 12-09: visible prices only; was public_rows(slug, "price_in_page_code")  # figures in the page's own code that its plan cards do not display
         if coded:
             out += (f" The code of {n}'s own page held dollar figures that the page did not display beside its plans: "
                     + " ".join(f"{said(o)} (That line is from {src(o)}, read {long(o['date_read'])}.)" for o in coded))
@@ -807,7 +807,7 @@ def cost_plans(p):
     if others:
         out.append(f"**Other {n} products with a price on {n}'s own pages.** These are separate products, not the plans above.")
         out += [sourced(r) for r in others]
-    coded = public_rows(slug, "price_in_page_code")
+    coded = []  # Boardroom 12-09: visible prices only (no figures from page code)
     if coded:
         out.append(f"**Figures in the page's code that the page did not display.** {n}'s page, as sent to any reader, held "
                    f"these dollar figures in parts that were not displayed beside the plans above. They are copied as written "
@@ -955,7 +955,7 @@ def cost_extras(p):
 # "<Plan>: $B/month base + $P per person/employee/worker" gets three totals, B + P x 5, 10 and 25 people. A quote-only,
 # "starting at", sale, solo or contractor-only line gets none. check.py recomputes every figure from the readings.
 LISTED_RATE = re.compile(r"^(?P<plan>[^:$]{2,70}): \$(?P<base>\d+(?:\.\d\d)?)/month base(?: fee)? \+ "
-                         r"\$(?P<per>\d+(?:\.\d\d)?)(?:/month)? per (?:person|employee|worker)\b")
+                         r"\$(?P<per>\d+(?:\.\d\d)?)(?:/month)? per (?:person|employee|worker|user)\b")
 LISTED_SIZES = (5, 10, 25)
 
 
@@ -1054,7 +1054,9 @@ def calc_html(body):
     few lines of script multiply them. Rows A to Z; no button and no referral link inside the tool."""
     if "<!--calc-->" not in body:
         return body
-    data = [{"p": p["name"], "l": plan, "b": b, "e": e, "d": long(r["date_read"]), "u": r["url"]}
+    have = {pg["slug"] for pg in SITE_PAGES}
+    data = [{"p": p["name"], "l": plan, "b": b, "e": e, "d": long(r["date_read"]), "u": r["url"],
+             "c": f"/{cost_slug(p['slug'])}/" if cost_slug(p["slug"]) in have else ""}
             for p in sorted(PROVIDERS, key=lambda x: x["name"].lower()) for r, plan, b, e, _ in listed_rates(p["slug"])]
     label = ("These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and "
              "offers are not included, and the price a business pays is the one in its own quote or agreement.")
@@ -1063,10 +1065,11 @@ def calc_html(body):
             '<div class="pl-pick" id="calc-form" hidden><label for="calc-n">How many people do you pay in a month?</label>'
             '<input id="calc-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="5">'
             '<p class="pl-days" id="calc-say" aria-live="polite"></p></div><div id="calc-out"></div>'
-            '<p class="eyebrow">At the listed rate for 5, 10 and 25 people</p>')
+            '<div id="calc-static"><p class="eyebrow">At the listed rate for 5, 10 and 25 people</p>')
     js = (
         '(function(){var R=window.CALC||[],d=document,n=d.getElementById("calc-n"),o=d.getElementById("calc-out"),'
-        's=d.getElementById("calc-say");d.getElementById("calc-form").hidden=false;d.getElementById("calc-off").hidden=true;'
+        's=d.getElementById("calc-say"),st=d.getElementById("calc-static"),tm=null,sent=false;'
+        'd.getElementById("calc-form").hidden=false;d.getElementById("calc-off").hidden=true;if(st)st.hidden=true;'
         'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,'
         'maximumFractionDigits:2}).replace(".00","")}'
         'function el(t,x){var e=d.createElement(t);if(x!=null)e.textContent=x;return e}'
@@ -1075,14 +1078,16 @@ def calc_html(body):
         'var who=k+(k==1?" person":" people");s.textContent="Each plan\'s listed monthly price for "+who+", A to Z by provider (not a ranking).";'
         'var w=el("div"),t=el("table"),h=el("thead"),r=el("tr"),b=el("tbody");w.className="tw";'
         '["Provider: plan","Listed rate",who,"Read on the provider\'s page"].forEach(function(x){var c=el("th",x);c.scope="col";r.appendChild(c)});'
-        'h.appendChild(r);t.appendChild(h);R.forEach(function(x){var tr=el("tr"),c=el("th",x.p+": "+x.l),td=el("td"),a=el("a",x.d);'
+        'h.appendChild(r);t.appendChild(h);R.forEach(function(x){var tr=el("tr"),c=el("th"),td=el("td"),a=el("a",x.d);'
+        'if(x.c){var cl=el("a",x.p);cl.href=x.c;c.appendChild(cl);c.appendChild(d.createTextNode(": "+x.l))}else c.textContent=x.p+": "+x.l;'
         'c.scope="row";tr.appendChild(c);tr.appendChild(el("td",m(x.b)+" base + "+m(x.e)+" per person"));'
         'tr.appendChild(el("td",m(x.b+x.e*k)));a.href=x.u;a.rel="noopener";td.appendChild(a);tr.appendChild(td);b.appendChild(tr)});'
         't.appendChild(b);w.appendChild(t);o.appendChild(w);o.appendChild(el("p",' + json.dumps(label) + '))}'
-        'n.addEventListener("input",draw);draw()})();')
+        'n.addEventListener("input",function(){draw();clearTimeout(tm);tm=setTimeout(function(){var k=+n.value;'
+        'if(!sent&&k>=1&&k<=1000&&typeof window.gtag==="function"){window.gtag("event","calc_used",{people:k});sent=true}},1500)});draw()})();')
     data_js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     return (body.replace("<!--calc-->", tool, 1)
-                .replace("<!--/calc-->", f"</div>\n<script>window.CALC={data_js};</script>\n<script>{js}</script>", 1))
+                .replace("<!--/calc-->", f"</div></div>\n<script>window.CALC={data_js};</script>\n<script>{js}</script>", 1))
 
 
 def cost_per(p):
@@ -1160,8 +1165,10 @@ def ref_link(p, pos):
     # link is also <X>'s page, so a reader could not tell which link is the source. It now says what the button on
     # <X>'s pages says (links.json "label"), so the inline link and the button read the same.
     words = link.get("label") or f"{p['name']}'s own page (referral link)"
-    return (f'<br><a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" data-out="{p["slug"]}" '
-            f'data-pos="{pos}">{html.escape(words)}</a>')
+    # Boardroom 12-09 (FTC proximity): the disclosure sits right beside the link, not under the block or table.
+    return (f'<br><a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" target="_blank" data-out="{p["slug"]}" '
+            f'data-pos="{pos}">{html.escape(words)}</a> <span class="ref-note">Paid link: {html.escape(p["name"])} may pay this site a fee. '
+            f'The facts come from {html.escape(p["name"])}\'s own pages either way.</span>')
 
 
 TIMECLOCK = "buddy-punch"          # Z, 2026-12-09: the time clock whose own pages say how its hours reach each payroll provider
@@ -1216,6 +1223,7 @@ def with_timeclock(body, md):
 
 def ref_notes(slugs):
     """The disclosure for each referral link shown in a block, in the words links.json holds."""
+    return ""   # Boardroom 12-09: each inline link now carries its own disclosure beside it (ref_link)
     names = {p["slug"]: p["name"] for p in PROVIDERS}
     return "".join(f"\n\nReferral link beside {names.get(s, s)}: {LINKS[s]['disclosure']}" for s in dict.fromkeys(slugs))
 
@@ -1674,10 +1682,26 @@ def all_pages():
             del pg["cta2"]
         if pg.get("cta") and pg["cta"]["key"].endswith("-pair") and pg["cta"]["url"].rstrip("/").rsplit("/", 1)[-1] in noidx:
             del pg["cta"]
+    # Boardroom 12-09: no referral link on /offers/ or /payroll-prices-today/ (offer pages, and Gusto's and Buddy Punch's
+    # no-coupon terms); their buttons open this site's switch planner instead. Noindex pages carry no time clock block.
+    for pg in hand + prov:
+        if is_noindex(pg):
+            pg["body"] = re.sub(r"(?s)\n*## Time clock hours into .*?(?=\n## |\Z)", "\n", pg["body"])
+        if pg["slug"] in NO_REF_PAGES:
+            pg["body"] = re.sub(r'(?:<br>)?<a class="ref"[^>]*>.*?</a>(?: <span class="ref-note">.*?</span>)?', "", pg["body"])
+            for k in ("cta", "cta2"):
+                if pg.get(k) and pg[k].get("sponsored"):
+                    pg[k] = dict(PLANNER_CTA)
     SITE_PAGES[:] = hand + prov
     HOME_IDS.clear()               # the home page's section anchors, for the breadcrumb's middle step
     HOME_IDS.update(i for pg in hand if pg["slug"] == "index" for i in re.findall(r'id="([^"]+)"', to_html(pg["body"])))
     return hand + prov
+
+
+NO_REF_PAGES = ("offers", "payroll-prices-today")
+PLANNER_CTA = {"url": f"{SITE}switch-planner/", "label": "Plan your switch date (free switch planner)",
+               "note": "A page on this site: pick a start date and see how long each provider's own pages say a switch takes.",
+               "sponsored": False, "key": "planner"}
 
 
 def drop_noindex_links(md, noidx):
@@ -1727,7 +1751,8 @@ def cta_html(c, pos):
     if not c:
         return ""
     rel = "sponsored nofollow noopener" if c["sponsored"] else "noopener"
-    return (f'<aside class="cta"><a class="btn" href="{html.escape(c["url"])}" rel="{rel}" data-out="{c["key"]}" data-pos="{pos}">'
+    tgt = "" if c["url"].startswith(SITE) else ' target="_blank"'
+    return (f'<aside class="cta{"" if c["sponsored"] else " cta--sec"}"><a class="btn" href="{html.escape(c["url"])}" rel="{rel}"{tgt} data-out="{c["key"]}" data-pos="{pos}">'
             f'{html.escape(c["label"])}</a><p class="note">{html.escape(c["note"])}</p></aside>')
 
 
@@ -1774,7 +1799,7 @@ def crumb_trail(pg):
     """[(name, address or None)] from the home page to this page. The middle step is the home-page section that lists
     the page, linked only when the home page really has that section."""
     kind = pg.get("type", "site")
-    anchor = "pairs" if pg.get("pair") else "costs" if pg.get("cost") else "basics" if pg["slug"] in BASICS else SECTION_ANCHOR.get(kind)
+    anchor = "pairs" if pg.get("pair") or pg.get("vs") else "costs" if pg.get("cost") else "basics" if pg["slug"] in BASICS else SECTION_ANCHOR.get(kind)
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     return [("Home", SITE), (pg.get("crumb") or EYEBROW.get(kind, "This site"), f"{SITE}#{anchor}" if anchor in HOME_IDS else None),
             (pg["title"], url)]
@@ -1807,8 +1832,7 @@ def json_ld(pg, url, published, modified):
         ld = [{"@context": ctx, "@type": "WebSite", "@id": f"{SITE}#website", "name": NAME, "url": SITE,
                "description": TAGLINE, "inLanguage": "en", "publisher": {"@id": f"{SITE}#organization"}},
               {"@context": ctx, "@type": "Organization", "@id": f"{SITE}#organization", "name": NAME, "url": SITE,
-               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}",
-                                                     "https://www.linkedin.com/company/payroll-switch-guide"]}]  # company page, Dom 12-07
+               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}"]}]  # LinkedIn company URL removed 12-09: it answered 404 (Boardroom audit)
     else:
         who = {"@type": "Organization", "name": NAME, "url": f"{SITE}about/"}
         trail = [(n, u) for n, u in crumb_trail(pg) if u]
@@ -2033,10 +2057,8 @@ def slim_vs(body, a, b):
         lines.append("- Every provider this site reads, on one page: " + " and ".join(both))
     # the one-question box, in the page itself on vs pages (afternoon review, 2026-12-05: search visitors land here and
     # only 2 of 14 visits that day scrolled at all, so the footer box was not seen)
-    ask = (f"{ASK_FORM}?usp=pp_url&entry.368672093=" + urllib.parse.quote(f"{SITE}{a}-vs-{b}/", safe=""))
-    where = (f"**One question: what did this page not answer about {pa['name']} or {pb['name']}?** "
-             f"[Tell us in one line]({ask}) (a Google form; no name or email asked).\n\n"
-             f"## Where every reading for {pa['name']} and {pb['name']} is\n\n"
+    # Boardroom 12-09: the in-page "One question:" line repeated the footer's own; only the footer's stays
+    where = (f"## Where every reading for {pa['name']} and {pb['name']} is\n\n"
              f"The table shows the first reading per topic. Every reading, dated and linked:\n\n"
              + "\n".join(lines) + "\n\n")
     out, placed = [], False
@@ -2188,7 +2210,7 @@ def own_description(pg):
             o = re.split(r"(?<=[.!?])\s", sentence(others[0]["value"]))[0]
             plan_day = long(first_row(s, "plan", "pricing_note")["date_read"])
             return clip(f"{name(s)} pricing: its plans page showed no price on {plan_day}. Read {long(others[0]['date_read'])}: {o}", 160)
-        coded = public_rows(s, "price_in_page_code", True)
+        coded = []  # Boardroom 12-09: visible prices only
         if coded and "$" not in say:       # its plan cards display no price, the page's own code holds figures
             o = re.split(r"(?<=[.!?])\s", sentence(coded[0]["value"]))[0]
             return clip(f"{name(s)} pricing, read {long(coded[0]['date_read'])}: no price displayed on its plan cards. In the page's code: {o}", 160)
@@ -2345,7 +2367,8 @@ ASK_KINDS = ("question", "provider", "tracker", "offers")
 
 
 AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* side by side|How much does [^<]* cost per month"
-                          r"|[^<]*plans and prices, in its own terms|What [^<]* charges, as its pricing page)")
+                          r"|[^<]*plans and prices, in its own terms|What [^<]* charges, as its pricing page"
+                          r"|How [^<]* says to cancel)")   # Boardroom 12-09: the 18 cancel-<x> pages too
 
 
 def page_html(pg, published, modified=None):
@@ -2392,7 +2415,10 @@ def page_html(pg, published, modified=None):
     # 1366x768 laptop, under the opening paragraph). On wide screens the page's first button, with its note, now heads
     # the side rail (first screen, and it stays in view with the rail). Counted as data-pos "rail".
     if rail and pg.get("cta"):
-        rail = rail.replace('<aside class="rail">', '<aside class="rail">' + cta_html(pg["cta"], "rail"), 1)
+        # Boardroom 12-09: a paid (sponsored) second button heads the rail before a plain first one
+        c2 = pg.get("cta2")
+        first = c2 if (c2 and c2.get("sponsored") and not pg["cta"].get("sponsored")) else pg["cta"]
+        rail = rail.replace('<aside class="rail">', '<aside class="rail">' + cta_html(first, "rail"), 1)
     if home:        # the provider index: the name set large, the searcher's question under it (same link, same words)
         body = re.sub(r'<li><a href="([^"]+)">(How do I switch to (.+?), and [^<]*)</a></li>',
                       r'<li><a href="\1"><span class="pn">\3</span> <span class="pq">\2</span></a></li>', body)
@@ -2481,6 +2507,7 @@ def page_html(pg, published, modified=None):
 <div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li><li><a href="{BASE}contact/">Contact</a></li><li><a href="{BASE}privacy/">Privacy policy</a></li>{md_link}</ul></div>
 </div>
 <p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="{ask_url}" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/{REPO}/issues" rel="noopener">open an issue</a>, with the page address. <a href="{BASE}">Home</a></p>
+<p class="colophon">Product names and trademarks belong to their owners. This site is not run by, endorsed by or affiliated with any payroll provider named on it. <a href="{BASE}disclosure/">How this site earns</a></p>
 </div></footer>
 </body>
 </html>
@@ -2507,9 +2534,20 @@ def md_copy(pg):
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
-        if c:
+        if c and c["url"] not in REF_URLS:      # a referral button stays on the HTML page only (Boardroom 12-09)
             out += f"\n[{c['label']}]({c['url']}). {c['note']}\n"
-    return out + f"\n{ADVICE}\n"
+    return md_strip_refs(out, url) + f"\n{ADVICE}\n"
+
+
+# Boardroom audit 12-09: no raw referral URL in a Markdown copy or llms*.txt. Bots that read those files were following
+# them (PartnerStack counted 28 clicks against 0 real presses in GA4). The HTML page keeps its disclosed links.
+REF_URLS = {v["url"] for v in LINKS.values() if v.get("url")}
+def md_strip_refs(text, page_url):
+    text = re.sub(r'(?:<br>)?<a class="ref"[^>]*>.*?</a>(?: <span class="ref-note">.*?</span>)?', "", text)
+    text = re.sub(r"(?m)^Referral link beside [^\n]*\n?", "", text)
+    for u in sorted(REF_URLS, key=len, reverse=True):
+        text = text.replace(u, page_url)
+    return re.sub(r"\n{3,}", "\n\n", text)
 
 
 ROBOTS_BOTS = ["*", "Googlebot", "bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot",
@@ -2525,8 +2563,11 @@ JS_V = hashlib.md5((ROOT / "planner.js").read_bytes()).hexdigest()[:8]
 # its text with the reading dates taken out is hashed and kept, with the time it last changed, in modified.json
 # (committed with every publish, like published.json).
 def content_hash(pg):
-    text = "\n".join([pg["title"], pg.get("seo_title", ""), pg["description"], pg["body"], json.dumps(pg.get("cta"), sort_keys=True)]
-                     + ([json.dumps(pg["cta2"], sort_keys=True)] if pg.get("cta2") else []))
+    # Boardroom 12-09: buttons (cta, cta2), inline referral links and the injected time clock block are template, not
+    # the page's own words, so changing them no longer moves every page's lastmod.
+    body = re.sub(r"(?s)\n*## Time clock hours into .*?(?=\n## |\Z)", "\n", pg["body"])
+    body = re.sub(r'(?s)(?:<br>)?<a class="ref"[^>]*>.*?</a>(?: <span class="ref-note">.*?</span>)?', "", body)
+    text = "\n".join([pg["title"], pg.get("seo_title", ""), pg["description"], body])
     days = {r["date_read"] for d in FACTS.values() for rs in d.values() for r in rs} | {pg["checked"]}
     days |= {r["date_read"] for rs in OFFICIAL.values() for r in rs}
     for d in sorted((x for x in days if re.fullmatch(r"\d{4}-\d\d-\d\d", x or "")), reverse=True):
@@ -2603,7 +2644,7 @@ def write_feeds(pages, data):
         entry = {"provider": p["name"], "page": page_for(s), "plans": [row(r) for r in plans],
                  "note": None if plans else (one_line(p, "pricing_note") or "No price was shown on the pages read."),
                  "pricing_page": src_of(s)}
-        coded = rows(s, "price_in_page_code", True)
+        coded = []  # Boardroom 12-09: visible prices only
         if coded:   # figures in the provider's own page code that its plan cards do not display to a visitor
             entry["in_page_code_not_displayed"] = [row(r) for r in coded]
         prices.append(entry)
@@ -2638,7 +2679,12 @@ def main():
         d = OUT if slug == "index" else OUT / slug
         url = SITE if slug == "index" else f"{SITE}{slug}/"
         h = content_hash(pg)
-        if base.get(slug, {}).get("hash") == h:         # as published: keep the date it was published with
+        fresh = {x.strip() for x in os.environ.get("FRESH", "").split(",") if x.strip()}
+        if os.environ.get("KEEP_LASTMOD") == "1" and slug in base and slug not in fresh:
+            # template-only deploy (or a change in how the hash is made): keep the page's date, store the new hash.
+            # FRESH=slug,slug names the pages whose own words did change in this deploy.
+            seen[slug] = {"hash": h, "modified": base[slug]["modified"]}
+        elif base.get(slug, {}).get("hash") == h:         # as published: keep the date it was published with
             seen[slug] = base[slug]
         else:
             changed.append(url)                         # its words differ from the last publish: IndexNow is told
@@ -2795,7 +2841,20 @@ def main():
     L += [f"- [{head}]({u}): the Markdown copy of {len(c)} page{'s' * (len(c) > 1)}, {n // 1000} KB." for u, head, c, n in parts]
     L += ["", "## Optional", "", f"- [Every page above in one file]({SITE}llms-full.txt): the Markdown copy of each page, one after another "
           f"({len(whole.encode()) / 1e6:.1f} MB; the parts above hold the same pages)."]
-    (OUT / "llms.txt").write_text("\n".join(L) + "\n")
+    # Boardroom 12-09: llms.txt was 45 KB, every page with its description. It is now a short map (<= 20 KB): five
+    # pinned pages, the data files, about 55 core pages by title only, then the full-text parts. Every page is still in
+    # llms-full.txt and the parts (check.py --built checks that).
+    PIN = ["offers", "when-to-switch-payroll-to-start-january-1", "payroll-prices-today", "payroll-switching-data", "switch-planner"]
+    byslug = {p["slug"]: p for p in pages if not is_noindex(p)}
+    def short(p):
+        return f"- [{p['title']}]({SITE}{p['slug']}/index.md)"
+    S = L[:5] + [L[6], "", "## Start here", ""] + [short(byslug[x]) for x in PIN if x in byslug]
+    S += ["", "## Data files", ""] + [x for x in L if x.startswith("- [") and ("(CSV)" in x or "(JSON)" in x or "(RSS)" in x)]
+    core = [p for p in plain + costs + by.get("provider", []) if p["slug"] not in PIN][:55 - len(PIN)]
+    S += ["", "## Core pages", ""] + [short(p) for p in core]
+    S += ["", "## Full text in parts", ""] + [f"- [{head}]({u})" for u, head, c, n in parts]
+    S += ["", "## Optional", "", f"- [Every page in one file]({SITE}llms-full.txt)"]
+    (OUT / "llms.txt").write_text("\n".join(S) + "\n")
     (OUT / "404.html").write_text(page_html({"slug": "404", "title": "That page is not here", "description": "Page not found.",
                                              "checked": today, "body": f"The address may have changed. [Go to the home page](/) for every provider and question page.",
                                              "cta": None, "crumb": "Not found", "type": "site", "notfound": True}, today))

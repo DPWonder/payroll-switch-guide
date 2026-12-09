@@ -128,7 +128,6 @@ Cancelling Patriot Software, notice, fees, records and who files, in full: [How 
 Leaving one, joining the other, from both providers' own pages:
 
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
-- [Rippling vs Patriot Software: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-patriot-software/)
 
 ## Who should not switch now
 
@@ -179,8 +178,6 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: patriotsoftware.com/accountants](https://www.patriotsoftware.com/accountants/) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
-
-[Try Patriot Payroll (referral link)](https://patriotsoftware.pxf.io/c/8377042/1814317/21604?u=https%3A%2F%2Fwww.patriotsoftware.com%2Fpayroll%2F). This is a referral link. If your business becomes a Patriot Software customer after using it, the owner of this site may earn a fee from Patriot Software. The facts on this page are read from Patriot Software's own pages either way.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -305,9 +302,6 @@ Cancelling SurePayroll, notice, fees, records and who files, in full: [How do I 
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
-- [Rippling vs SurePayroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-surepayroll/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time SurePayroll states for a switch (under "How long SurePayroll says a switch takes" above).
@@ -323,10 +317,6 @@ Hours tracked in a time clock have to reach SurePayroll each pay period. If your
 Buddy Punch's SurePayroll article says the integration "is done through an export/import process": you register Buddy Punch under Company, Time Clock Integration in SurePayroll, export a SurePayroll Format file mapped to your earning codes, then import it through Time Clock Integration. Employee IDs must match SurePayroll. Source: [docs.buddypunch.com/en/articles/919301-how-to-integrate-w...](https://docs.buddypunch.com/en/articles/919301-how-to-integrate-with-surepayroll-suntrust), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -362,8 +352,6 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open SurePayroll's own page about switching](https://www.surepayroll.com/switch). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs SurePayroll, from their own pages](https://payrollswitchguide.com/rippling-vs-surepayroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -495,10 +483,6 @@ Hours tracked in a time clock have to reach Paylocity each pay period. If your t
 Buddy Punch's Paylocity article says the integration "is done through an export/import process": a Paylocity Format file uploaded in WebPay as a TimeImport batch under Payroll Entry, with Employee IDs matching Paylocity. Source: [docs.buddypunch.com/en/articles/1262234-how-to-integrate-...](https://docs.buddypunch.com/en/articles/1262234-how-to-integrate-with-paylocity-webpay), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -837,8 +821,6 @@ Cancelling Remote, notice, fees, records and who files, in full: [How do I cance
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Remote: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-remote/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Remote states for a switch (under "How long Remote says a switch takes" above).
@@ -880,8 +862,6 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Remote's own page about switching](https://remote.com/global-hr/switching-to-remote-hr). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Remote, from their own pages](https://payrollswitchguide.com/rippling-vs-remote/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -978,8 +958,6 @@ Cancelling Paycor, notice, fees, records and who files, in full: [How do I cance
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Paycor: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycor/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycor states for a switch (under "How long Paycor says a switch takes" above).
@@ -995,10 +973,6 @@ Hours tracked in a time clock have to reach Paycor each pay period. If your team
 Buddy Punch's Paycor article says the integration "is done through an export/import process": a Paycor Format file with hours and time off mapped to your Paycor codes. Each worker needs an Employee ID. Source: [docs.buddypunch.com/en/articles/4730634-how-to-integrate-...](https://docs.buddypunch.com/en/articles/4730634-how-to-integrate-with-paycor), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -1031,8 +1005,6 @@ Paycor's own page, read December 9, 2026, said: Mid-year: migrate YTD earnings, 
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Paycor's own page about switching](https://www.paycor.com/implementation-onboarding/). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Paycor, from their own pages](https://payrollswitchguide.com/rippling-vs-paycor/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1131,8 +1103,6 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Paycom: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycom/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycom states for a switch (under "How long Paycom says a switch takes" above).
@@ -1148,10 +1118,6 @@ Hours tracked in a time clock have to reach Paycom each pay period. If your team
 Buddy Punch's Paycom article says the integration "is done through an export/import process": a Paycom file with "hours totaled per worker, pay type, and department code for the pay period", each pay type mapped to a Paycom earning code. Workers without a matching Employee ID "are left out of the file". Source: [docs.buddypunch.com/en/articles/18686681-how-to-integrate...](https://docs.buddypunch.com/en/articles/18686681-how-to-integrate-with-paycom), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -1184,8 +1150,6 @@ Paycom's own page, read December 9, 2026, said: Midyear switches called routine;
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Paycom's own page about switching](https://www.paycom.com/implementation/). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Paycom, from their own pages](https://payrollswitchguide.com/rippling-vs-paycom/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1284,8 +1248,6 @@ Cancelling TriNet, notice, fees, records and who files, in full: [How do I cance
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs TriNet: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-trinet/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time TriNet states for a switch (under "How long TriNet says a switch takes" above).
@@ -1300,10 +1262,6 @@ Hours tracked in a time clock have to reach TriNet each pay period. If your team
 Buddy Punch's TriNet article says the integration "is done through an export/import process": a TriNet Format file mapped to your TriNet payroll codes, with Employee IDs matching TriNet. Source: [docs.buddypunch.com/en/articles/6879951-how-to-integrate-...](https://docs.buddypunch.com/en/articles/6879951-how-to-integrate-with-trinet-payroll), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -1340,8 +1298,6 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open TriNet's own page about switching](https://www.trinet.com/payroll). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs TriNet, from their own pages](https://payrollswitchguide.com/rippling-vs-trinet/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1444,8 +1400,6 @@ Cancelling Wave Payroll, notice, fees, records and who files, in full: [How do I
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Wave Payroll states for a switch (under "How long Wave Payroll says a switch takes" above).
@@ -1486,8 +1440,6 @@ Wave Payroll's own page, read December 9, 2026, said: Mid-year: enter the year's
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Wave Payroll's own page about switching](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Wave Payroll, from their own pages](https://payrollswitchguide.com/rippling-vs-wave-payroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1594,8 +1546,6 @@ Cancelling Toast Payroll, notice, fees, records and who files, in full: [How do 
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Toast Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-toast-payroll/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Toast Payroll states for a switch (under "How long Toast Payroll says a switch takes" above).
@@ -1642,7 +1592,5 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Toast Payroll's own page about switching](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Toast Payroll, from their own pages](https://payrollswitchguide.com/rippling-vs-toast-payroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

@@ -7,6 +7,18 @@ On December 9, 2026, 15 of the 19 payroll providers this site reads stated an of
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
+## What changed this week (read December 9, 2026)
+
+Each line is the provider's own wording, from its own page, with the day it was read. Dates are the provider's; ask it to confirm in writing.
+
+- **QuickBooks Payroll:** the 70% off sale marked "Ends 12/07" is no longer shown. The pricing page now offers QuickBooks Workforce for $1/mo for 3 months (per-employee fees still apply), and its offer terms say the offer expires on or before February 8, 2027 ([QuickBooks pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026).
+- **Gusto:** free migration support needs a sales call and an account by December 11, 2026 ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 9, 2026).
+- **Homebase:** 6 months of payroll free for customers who complete payroll setup by December 15, 2026 and run their first payroll between September 15, 2026 and January 20, 2027 ([Homebase's offer terms](https://joinhomebase.com/terms-eoy6-plus), read December 9, 2026).
+- **ADP:** up to 6 months free for businesses that switch by December 24, 2026, per its terms page.
+- **SurePayroll, Paylocity and Deel:** each offer's own terms end on December 31, 2026 (Deel's applies to Deel PEO only).
+
+The full wording and source of each provider this site reads every day is in the list just below.
+
 ## Which payroll switch offers end soonest?
 
 Offers whose own page states an end date, by that date (not a ranking):
@@ -43,6 +55,16 @@ Offers whose own page states an end date, by that date (not a ranking):
 No offer for new or switching customers was shown on the pages read for: Justworks, Square Payroll, Paycom, TriNet.
 
 Free trials and free first months, set apart from the other offers, are on [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
+
+## Offers from payroll products this site does not yet read every day
+
+These three are not in the daily reading or the table above. Each line was read once, on December 9, 2026, from the company's own page, in its own terms.
+
+| Company | Offer, in its own terms | Dates its terms give | Source, read |
+|---|---|---|---|
+| Fingercheck | 50% off the base monthly fee and per-employee fees for 3 months, for eligible new payroll accounts; all other fees still apply | Sign up on or before January 31, 2027 and run the first payroll on or before March 31, 2027 | [Fingercheck's promotion terms](https://fingercheck.com/2027-new-year-promo-terms-and-conditions/), December 9, 2026 |
+| FreshBooks | Its pricing page shows 80% off its Lite, Plus and Premium plans for 3 months. FreshBooks Payroll is listed there as an add-on at $40/mo plus $6/mo per user; the page read does not say whether the 80% applies to the payroll add-on | No end date in the text read | [FreshBooks pricing](https://www.freshbooks.com/pricing), December 9, 2026 |
+| Homebase | Payroll free for 6 months from the first payroll run, for up to 50 employees paid; new customers also get the Plus plan free for 6 months after the 14-day trial | Complete payroll setup by December 15, 2026 and run the first payroll between September 15, 2026 and January 20, 2027 | [Homebase's offer terms](https://joinhomebase.com/terms-eoy6-plus), December 9, 2026 |
 
 ## Links on this page
 

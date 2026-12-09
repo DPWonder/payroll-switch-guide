@@ -75,10 +75,6 @@ Buddy Punch's Rippling article says the integration "is done through an export/i
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
 
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
-
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
 ## Quick answers
@@ -123,7 +119,5 @@ Every statement from Gusto and Rippling above links the provider's own page it w
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Request a Rippling demo (referral link)](https://try.rippling.com/bdq0ybt3r5ih). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 This page is information, not tax, legal or payroll advice.

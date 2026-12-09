@@ -9,7 +9,7 @@ Only the Master Administrator or Company Administrator sees the cancel option; i
 
 Each line below is dated and links the QuickBooks Payroll or Gusto page it came from; where a page was silent, this page says so. It ranks neither, and your own QuickBooks Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Each provider in full: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). Cancelling QuickBooks Payroll alone: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). The other direction: [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/).
+Each provider in full: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). Cancelling QuickBooks Payroll alone: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). 
 
 ## QuickBooks Payroll to Gusto, in order, from both providers' own pages
 
@@ -77,10 +77,6 @@ Hours tracked in a time clock have to reach Gusto each pay period. If your team 
 Buddy Punch's Gusto article says "The integration with Gusto is done through an export/import process": you export a Gusto Format file from Buddy Punch's Payroll Export report, then click "Upload CSV" in Gusto while running a payroll. Each worker needs an Employee ID that matches Gusto; regular, overtime and double time are "mapped automatically". Source: [docs.buddypunch.com/en/articles/2086731-how-to-integrate-...](https://docs.buddypunch.com/en/articles/2086731-how-to-integrate-with-gusto), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 

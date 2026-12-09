@@ -73,13 +73,20 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does Buddy Punch cost per employee?
 
-These are the lines on Buddy Punch's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on Buddy Punch's own pages that name a fee per employee, per person or per worker, as read.
 
 Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
 
 Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Source: [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 9, 2026.
 
 Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
+
+At the listed rate, Buddy Punch's listed base fee plus its per-person fee comes to:
+
+- **Payroll add-on** ($49 base + $8 per person): 5 people $89, 10 people $129, 25 people $249 a month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
+- **Payroll** ($39 base + $6 per person): 5 people $69, 10 people $99, 25 people $189 a month. Source: [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 9, 2026.
+
+These lines add up Buddy Punch's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Can I get time tracking and payroll from one provider with Buddy Punch?
 
@@ -107,7 +114,5 @@ Every line from Buddy Punch above links the page of Buddy Punch's it was read fr
 - [Buddy Punch: docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Try Buddy Punch (referral link)](https://try.buddypunch.com/ui71ujjtcioy). This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 This page is information, not tax, legal or payroll advice.

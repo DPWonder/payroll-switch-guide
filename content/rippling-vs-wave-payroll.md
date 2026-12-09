@@ -1,5 +1,6 @@
 ---
 title: Rippling vs Wave Payroll: how do their own pages compare?
+noindex: true
 slug: rippling-vs-wave-payroll
 type: question
 dated: reading

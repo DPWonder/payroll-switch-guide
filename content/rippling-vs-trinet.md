@@ -1,5 +1,6 @@
 ---
 title: Rippling vs TriNet: how do their own pages compare?
+noindex: true
 slug: rippling-vs-trinet
 type: question
 dated: reading

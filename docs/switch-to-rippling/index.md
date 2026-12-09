@@ -131,24 +131,14 @@ Leaving one, joining the other, from both providers' own pages:
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
 - [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
-- [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
 - [Rippling vs ADP: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-adp/)
 - [Rippling vs Deel: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-deel/)
 - [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
 - [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
 - [Rippling vs OnPay: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-onpay/)
-- [Rippling vs Patriot Software: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-patriot-software/)
 - [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
-- [Rippling vs Paycom: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycom/)
-- [Rippling vs Paycor: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycor/)
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
 - [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
-- [Rippling vs Remote: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-remote/)
-- [Rippling vs Square Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-square-payroll/)
-- [Rippling vs SurePayroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-surepayroll/)
-- [Rippling vs Toast Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-toast-payroll/)
-- [Rippling vs TriNet: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-trinet/)
-- [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/)
 
 ## Who should not switch now
 
@@ -165,10 +155,6 @@ Hours tracked in a time clock have to reach Rippling each pay period. If your te
 Buddy Punch's Rippling article says the integration "is done through an export/import process": a Rippling Format file, with Holiday Hours and PTO Hours as "the only mappable categories that Rippling accepts". Each worker needs an Employee ID. Source: [docs.buddypunch.com/en/articles/5955367-how-to-integrate-...](https://docs.buddypunch.com/en/articles/5955367-how-to-integrate-with-rippling), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -209,7 +195,5 @@ Rippling's own page, read December 9, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
-
-[Request a Rippling demo (referral link)](https://try.rippling.com/bdq0ybt3r5ih). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 This page is information, not tax, legal or payroll advice.

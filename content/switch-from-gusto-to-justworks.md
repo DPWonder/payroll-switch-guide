@@ -1,5 +1,6 @@
 ---
 title: How do I switch from Gusto to Justworks?
+noindex: true
 slug: switch-from-gusto-to-justworks
 type: question
 dated: reading

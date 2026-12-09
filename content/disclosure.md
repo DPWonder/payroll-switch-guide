@@ -3,7 +3,7 @@ title: How this site earns, and what every link is
 seo_title: How Payroll Switch Guide earns, and what every link is
 slug: disclosure
 type: site
-checked: 2026-12-05
+checked: 2026-12-09
 description: How Payroll Switch Guide earns from disclosed referral links, which links are referral links today, and what the site stores about a visit.
 ---
 {{earns_today}}
@@ -13,8 +13,9 @@ description: How Payroll Switch Guide earns from disclosed referral links, which
 Some payroll providers pay a fee to a website when a business signs up through that website's link. This site may apply to such programs. If one is approved and its terms allow a link on a public website, then:
 
 - the link is used only on pages where that program's terms allow it;
-- the words beside the button say that it is a referral link and what the site owner earns when you use it (for example, a fixed fee when a new customer runs its first payroll), and what you get, if anything;
+- the words right beside the link or button say that it is a referral link and that the provider may pay this site a fee. Where a program's terms keep its fee amounts confidential, this site does not state the amount;
 - this page lists every such link, the program it belongs to, and the date it was added;
+- referral links appear on provider and switching pages, including the time clock sections that say how a time clock's hours reach a payroll provider. None is placed on the daily [prices](/payroll-prices-today/) or [offers](/offers/) pages;
 - the facts on the page stay the same. A provider's steps, dates and prices are read from its own pages whether or not it pays this site.
 
 A provider cannot pay to be listed, to be listed first, or to have anything it said left out. The order of providers on this site is fixed and is not a ranking.

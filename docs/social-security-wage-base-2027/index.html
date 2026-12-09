@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=8c13b536">
+<link rel="stylesheet" href="/style.css?v=13e1bf3a">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What is the Social Security wage base for 2027?", "description": "The Social Security wage base for 2027 from SSA's notice, the bases for 2023 to 2026 from IRS Publication 15, and the rule once pay passes the base.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-04T00:00:00-08:00", "dateModified": "2026-12-07T15:12:02-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/social-security-wage-base-2027/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Payroll basics", "item": "https://payrollswitchguide.com/#basics"}, {"@type": "ListItem", "position": 3, "name": "What is the Social Security wage base for 2027?", "item": "https://payrollswitchguide.com/social-security-wage-base-2027/"}]}</script>
@@ -46,7 +46,11 @@
   gtag("js",new Date());
   function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
-    if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
+    if(!a)return;
+    /* Boardroom 12-09: say which presses can earn. affiliate = a paid (rel sponsored) link; internal = this site; plain = a provider's own page */
+    var sp=/\bsponsored\b/.test(a.getAttribute("rel")||""),h=a.getAttribute("href")||"",ln=h.charAt(0)==="/"||h.indexOf(location.hostname)>=0;
+    gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,
+      sponsored:sp?"yes":"no",link_type:sp?"affiliate":(ln?"internal":"plain"),transport_type:"beacon"});
   }
   document.addEventListener("click",press);
   /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
@@ -188,6 +192,7 @@
 <div><p class="eyebrow">This site</p><ul><li><a href="/how-we-check-facts/">How we check facts</a></li><li><a href="/disclosure/">How this site earns</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="https://payrollswitchguide.com/social-security-wage-base-2027/index.md">This page as Markdown</a></li></ul></div>
 </div>
 <p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&amp;entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Fsocial-security-wage-base-2027%2F" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/DPWonder/payroll-switch-guide/issues" rel="noopener">open an issue</a>, with the page address. <a href="/">Home</a></p>
+<p class="colophon">Product names and trademarks belong to their owners. This site is not run by, endorsed by or affiliated with any payroll provider named on it. <a href="/disclosure/">How this site earns</a></p>
 </div></footer>
 </body>
 </html>

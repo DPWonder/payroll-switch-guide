@@ -1,6 +1,7 @@
 ---
 title: Rippling vs Patriot Software: how do their own pages compare?
 seo_title: Rippling vs Patriot Software: what do their pages say?
+noindex: true
 slug: rippling-vs-patriot-software
 type: question
 dated: reading

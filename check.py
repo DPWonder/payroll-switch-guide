@@ -303,6 +303,9 @@ if "--built" in sys.argv:
     docs = ROOT / "docs"
     sm = (docs / "sitemap.xml").read_text() if (docs / "sitemap.xml").exists() else ""
     llms = (docs / "llms.txt").read_text() if (docs / "llms.txt").exists() else ""
+    LLMS_FULL = (docs / "llms-full.txt").read_text() if (docs / "llms-full.txt").exists() else ""
+    if len(llms.encode()) > 20000:
+        problems.append(f"llms.txt is {len(llms.encode()) // 1000} KB (20 KB at most)")
     for p in pages:
         d = docs if p["slug"] == "index" else docs / p["slug"]
         url = build.SITE if p["slug"] == "index" else f"{build.SITE}{p['slug']}/"
@@ -319,14 +322,26 @@ if "--built" in sys.argv:
         else:
             if f"<loc>{url}</loc>" not in sm:
                 problems.append(f"{p['slug']}: not in sitemap")
-            if p["slug"] != "index" and f"({url}index.md)" not in llms:      # llms.txt links the Markdown copy of each page
-                problems.append(f"{p['slug']}: not in llms.txt")
+            if p["slug"] != "index" and f"Source: {url}\n" not in LLMS_FULL:      # every page is in llms-full.txt (llms.txt is a short map since 12-09)
+                problems.append(f"{p['slug']}: not in llms-full.txt")
             if 'content="noindex' in h:
                 problems.append(f"{p['slug']}: its head says noindex but the page is not marked noindex")
         if 'name="viewport"' not in h or f'rel="canonical" href="{url}"' not in h:
             problems.append(f"{p['slug']}: viewport or canonical missing")
         if h.count("<h1>") != 1:
             problems.append(f"{p['slug']}: {h.count('<h1>')} h1 tags")
+        # Boardroom 12-09: every sponsored link has its disclosure within 300 characters of visible text after it;
+        # none on /offers/ or /payroll-prices-today/; no raw referral URL in a Markdown copy.
+        for m in re.finditer(r"<a\b[^>]*\brel=\"[^\"]*sponsored[^>]*>.*?</a>", h, re.S):
+            near = re.sub(r"<[^>]+>", " ", h[m.end():m.end() + 1200])
+            near = re.sub(r"\s+", " ", near)[:300]
+            if not re.search(r"may (?:pay this site a fee|earn a fee)", near):
+                problems.append(f"{p['slug']}: a sponsored link has no disclosure within 300 characters after it")
+                break
+        if p["slug"] in ("offers", "payroll-prices-today") and 'rel="sponsored' in h:
+            problems.append(f"{p['slug']}: carries a referral link (none allowed on this page)")
+        if (d / "index.md").exists() and any(v.get("url") and v["url"] in (d / "index.md").read_text() for v in build.LINKS.values()):
+            problems.append(f"{p['slug']}: a raw referral URL is in the Markdown copy")
         for m in re.finditer(r"<img\b[^>]*>", h):
             if " src=" not in m.group(0):
                 problems.append(f"{p['slug']}: <img> without src")

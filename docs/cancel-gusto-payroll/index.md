@@ -32,7 +32,7 @@ The article said there is no option to pause a subscription, and that where an a
 
 Each line below is dated and links the Gusto page it came from; where a page was silent or could not be read, this page says so. Your own Gusto agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Switching to Gusto: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). Gusto's price, read daily: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: How do I switch from Gusto to ADP?, [How do I switch from Gusto to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-gusto-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), How do I switch from Gusto to OnPay?.
+Switching to Gusto: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). Gusto's price, read daily: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: How do I switch from Gusto to ADP?, How do I switch from Gusto to QuickBooks Payroll?, [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), How do I switch from Gusto to OnPay?.
 
 ## How Gusto says to cancel
 

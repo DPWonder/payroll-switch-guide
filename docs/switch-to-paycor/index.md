@@ -89,8 +89,6 @@ Cancelling Paycor, notice, fees, records and who files, in full: [How do I cance
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Paycor: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paycor/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Paycor states for a switch (under "How long Paycor says a switch takes" above).
@@ -106,10 +104,6 @@ Hours tracked in a time clock have to reach Paycor each pay period. If your team
 Buddy Punch's Paycor article says the integration "is done through an export/import process": a Paycor Format file with hours and time off mapped to your Paycor codes. Each worker needs an Employee ID. Source: [docs.buddypunch.com/en/articles/4730634-how-to-integrate-...](https://docs.buddypunch.com/en/articles/4730634-how-to-integrate-with-paycor), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -142,7 +136,5 @@ Paycor's own page, read December 9, 2026, said: Mid-year: migrate YTD earnings, 
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Paycor's own page about switching](https://www.paycor.com/implementation-onboarding/). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Paycor, from their own pages](https://payrollswitchguide.com/rippling-vs-paycor/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

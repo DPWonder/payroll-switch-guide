@@ -1,8 +1,7 @@
 # How this site earns, and what every link is
 
 Source: https://payrollswitchguide.com/disclosure/
-Checked: 2026-12-05
-Updated: 2026-12-09
+Checked: 2026-12-09
 
 Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
@@ -11,8 +10,9 @@ Some provider buttons on this site are referral links. Each one is listed below,
 Some payroll providers pay a fee to a website when a business signs up through that website's link. This site may apply to such programs. If one is approved and its terms allow a link on a public website, then:
 
 - the link is used only on pages where that program's terms allow it;
-- the words beside the button say that it is a referral link and what the site owner earns when you use it (for example, a fixed fee when a new customer runs its first payroll), and what you get, if anything;
+- the words right beside the link or button say that it is a referral link and that the provider may pay this site a fee. Where a program's terms keep its fee amounts confidential, this site does not state the amount;
 - this page lists every such link, the program it belongs to, and the date it was added;
+- referral links appear on provider and switching pages, including the time clock sections that say how a time clock's hours reach a payroll provider. None is placed on the daily [prices](https://payrollswitchguide.com/payroll-prices-today/) or [offers](https://payrollswitchguide.com/offers/) pages;
 - the facts on the page stay the same. A provider's steps, dates and prices are read from its own pages whether or not it pays this site.
 
 A provider cannot pay to be listed, to be listed first, or to have anything it said left out. The order of providers on this site is fixed and is not a ranking.

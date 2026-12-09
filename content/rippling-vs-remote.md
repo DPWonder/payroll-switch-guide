@@ -1,5 +1,6 @@
 ---
 title: Rippling vs Remote: how do their own pages compare?
+noindex: true
 slug: rippling-vs-remote
 type: question
 dated: reading

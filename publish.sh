@@ -18,6 +18,16 @@ $PY snapshot.py
 $PY check.py
 $PY build.py
 $PY check.py --built
+# Boardroom 12-09: lastmod churn guard. If more than 15% of the sitemap's pages got a new lastmod in one publish, stop
+# (a template change moving every date tells crawlers nothing true). Re-run with KEEP_LASTMOD=1 for a template-only
+# deploy (FRESH=slug,slug names the pages whose own words did change; they alone get today's date), or ALLOW_CHURN=1
+# when the words of that many pages really changed.
+if [ "${ALLOW_CHURN:-0}" != 1 ]; then
+  ch=$(grep -c . changed-urls.txt 2>/dev/null || echo 0); tot=$(grep -c '<loc>' docs/sitemap.xml)
+  if [ "$tot" -gt 0 ] && [ $((ch * 100 / tot)) -gt 15 ]; then
+    echo "STOP: $ch of $tot pages would get a new lastmod (>15%). Use KEEP_LASTMOD=1 (template change) or ALLOW_CHURN=1 (real word changes)."; exit 1
+  fi
+fi
 git add -A
 git commit -q -m "${1:-Update site}" || echo "Nothing new to commit."
 git push -q origin main
@@ -78,11 +88,27 @@ PY
 
 # Brave (the search behind Claude) takes pages only by hand, so publishing does it: the new pages and the ones whose
 # title or description changed since Brave last got them, 8 at most, in the background, 100 s apart, through the line.
-B=$(python3 owner/tools/weak_spots.py brave-pending --max 8 --queue 2>/dev/null || true)
+B=$(python3 owner/tools/weak_spots.py brave-pending --max 8 2>/dev/null || true)
+# Boardroom 12-09: Brave gets 20 pages a day at most, and one page at most once in 7 days (owner/brave-cap.json).
+B=$(echo "$B" | python3 -c '
+import sys, json, time, datetime
+p = "owner/brave-cap.json"
+try: st = json.load(open(p))
+except Exception: st = {}
+today = datetime.date.today().isoformat(); now = time.time()
+sent = st.get("sent", {}); n = st.get("count", 0) if st.get("day") == today else 0
+out = []
+for u in (l.strip() for l in sys.stdin if l.strip()):
+    if n >= 20: break
+    if now - sent.get(u, 0) < 7 * 86400: continue
+    out.append(u); sent[u] = now; n += 1
+json.dump({"day": today, "count": n, "sent": sent}, open(p, "w"), indent=0, sort_keys=True)
+print("\n".join(out))')
 if [ -n "$B" ]; then
   nohup sh owner/tools/brave_submit_run.sh $B >> "$HOME/Products/_work/payroll-switch/brave-queue.out" 2>&1 &
   echo "Brave: $(echo "$B" | wc -l | tr -d ' ') pages queued in the background (owner/brave-submit.log)."
 fi
 
-# Hugging Face dataset copy: pushes docs/data only when it changed; skips quietly until the Keychain holds a token.
-.venv/bin/python owner/tools/hf_push.py --quiet || true
+# Hugging Face dataset copy: pushes docs/data only when it changed.
+# Its result (ok or the error) goes to ~/Products/_work/payroll-switch/hf/status.json; weak_spots.py opens auto-hf-push on a failure.
+.venv/bin/python owner/tools/hf_push.py --quiet

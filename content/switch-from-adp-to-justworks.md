@@ -1,5 +1,6 @@
 ---
 title: How do I switch from ADP to Justworks?
+noindex: true
 slug: switch-from-adp-to-justworks
 type: question
 dated: reading

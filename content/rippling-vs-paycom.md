@@ -1,5 +1,6 @@
 ---
 title: Rippling vs Paycom: how do their own pages compare?
+noindex: true
 slug: rippling-vs-paycom
 type: question
 dated: reading

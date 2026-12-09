@@ -11,9 +11,6 @@ Each line is dated and linked; where a page was silent, this page says so. It ra
 
 Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). A switch between the two, step by step: [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/).
 
-**One question: what did this page not answer about Rippling or QuickBooks Payroll?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-quickbooks-payroll%2F) (a Google form; no name or email asked).
-
-
 ## Rippling and QuickBooks Payroll side by side, from their own pages
 
 Each cell is what that provider's own public page said, with the page linked and the day it was read. The table puts the readings next to each other and does not rank them; the full readings are further down this page and on each provider's page here.
@@ -98,8 +95,6 @@ Every statement from Rippling and QuickBooks Payroll above links the provider's 
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Request a Rippling demo (referral link)](https://try.rippling.com/bdq0ybt3r5ih). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 

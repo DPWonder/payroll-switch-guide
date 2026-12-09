@@ -99,8 +99,6 @@ Cancelling Toast Payroll, notice, fees, records and who files, in full: [How do 
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Toast Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-toast-payroll/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Toast Payroll states for a switch (under "How long Toast Payroll says a switch takes" above).
@@ -147,7 +145,5 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Toast Payroll's own page about switching](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Toast Payroll, from their own pages](https://payrollswitchguide.com/rippling-vs-toast-payroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

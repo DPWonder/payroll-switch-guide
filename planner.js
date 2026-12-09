@@ -12,12 +12,15 @@
   function short(u){var a=document.createElement("a");a.href=u;var s=a.hostname.replace(/^www\./,"")+a.pathname.replace(/\/$/,"");return s.length>60?s.slice(0,57)+"...":s;}
   function sentence(v){v=v.trim();if(v&&".!?)".indexOf(v.slice(-1))<0)v+=".";return v.charAt(0).toUpperCase()+v.slice(1);}
   function midnight(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate());}
-  var today=midnight(new Date()),start=new Date(today);start.setDate(start.getDate()+14);
+  // default date (Boardroom 12-09): January 1 while it is December, else 30 days from today
+  var today=midnight(new Date()),start=today.getMonth()===11?new Date(today.getFullYear()+1,0,1):new Date(today);
+  if(today.getMonth()!==11)start.setDate(start.getDate()+30);
   var rows=P.slice().sort(function(a,b){return a.name.localeCompare(b.name);});
   function btn(p){
     var c=C[p.slug];if(!c||!c.url)return"";
     var rel=c.sponsored?"sponsored nofollow noopener":"noopener";
-    return'<div class="pl-cta"><a class="btn" '+H+'="'+esc(c.url)+'" rel="'+rel+'" data-out="'+esc(p.slug)+'" data-pos="planner">'+esc(c.label)+'</a>'+
+    var ext=/^https?:/.test(c.url)&&c.url.indexOf(location.hostname)<0;
+    return'<div class="pl-cta"><a class="btn'+(c.sponsored?'':' btn--sec')+'" '+H+'="'+esc(c.url)+'" rel="'+rel+'"'+(ext?' target="_blank"':'')+' data-out="'+esc(p.slug)+'" data-pos="planner">'+esc(c.label)+'</a>'+
       (c.note?'<p class="pl-fine">'+esc(c.note)+'</p>':"")+"</div>";
   }
   function said(p){
@@ -27,8 +30,10 @@
         (s.summary_only?" (seen only through a page summary, not confirmed in the page's own text)":"")+".</span></p>";
     }).join("");
   }
+  // a row that only says no time is stated ("Not stated...", "No overall time ... is stated") counts as none (12-09)
+  function none(p){return !p.stated.length||p.stated.every(function(s){return/^(not stated|no\b[^.]*\bstated)/i.test(s.value.trim());});}
   function status(p,days){
-    if(!p.stated.length)return["none","Its pages state no time"];
+    if(none(p))return["none","Its pages state no time"];
     if(p.max_days==null)return["vague","Its stated time gives no number of days to compare"];
     return p.max_days<=days?["fits","Its stated time fits before your date"]:["long","Its stated time is longer than the days you have"];
   }

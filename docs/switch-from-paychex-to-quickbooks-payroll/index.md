@@ -11,7 +11,7 @@ Each line below is dated and links the Paychex or QuickBooks Payroll page it cam
 
 Paychex's public pages did not state most of the leaving side. No page with steps for cancelling Paychex payroll was found, and the payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Each provider in full: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Cancelling Paychex alone: [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
+Each provider in full: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) and [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). The other direction: [How do I switch from QuickBooks Payroll to Paychex?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-paychex/). Cancelling Paychex alone: [How do I cancel Paychex payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paychex-payroll/).
 
 ## Paychex to QuickBooks Payroll, in order, from both providers' own pages
 
@@ -73,20 +73,6 @@ More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](htt
 - An employer that has not yet saved its payroll reports and tax forms out of Paychex.
 - An employer mid-quarter with nothing in writing from Paychex and QuickBooks Payroll on who files that quarter's Form 941 and state returns and the year's W-2s.
 - Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
-
-## Time clock hours into QuickBooks Payroll
-
-Hours tracked in a time clock have to reach QuickBooks Payroll each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
-
-Buddy Punch's QuickBooks page says QuickBooks Online is a "Direct connection: Sign in to QuickBooks and authorize Buddy Punch", and QuickBooks Desktop connects "Through the free QuickBooks Web Connector from Intuit". It sends "regular, overtime, double-time, and time off hours", and its FAQ says "You do not need to be subscribed to QuickBooks Payroll" to use either. Source: [buddypunch.com/time-clock-software/integrations/quickbooks](https://buddypunch.com/time-clock-software/integrations/quickbooks/), read December 9, 2026.
-
-Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
-
-Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
 ## Quick answers
 

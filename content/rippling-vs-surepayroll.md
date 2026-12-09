@@ -1,5 +1,6 @@
 ---
 title: Rippling vs SurePayroll: how do their own pages compare?
+noindex: true
 slug: rippling-vs-surepayroll
 type: question
 dated: reading

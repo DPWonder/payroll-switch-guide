@@ -95,8 +95,6 @@ Cancelling Wave Payroll, notice, fees, records and who files, in full: [How do I
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time Wave Payroll states for a switch (under "How long Wave Payroll says a switch takes" above).
@@ -137,7 +135,5 @@ Wave Payroll's own page, read December 9, 2026, said: Mid-year: enter the year's
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Wave Payroll's own page about switching](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Wave Payroll, from their own pages](https://payrollswitchguide.com/rippling-vs-wave-payroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

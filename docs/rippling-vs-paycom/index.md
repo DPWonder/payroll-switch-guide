@@ -9,10 +9,7 @@ Those are plain links, not referral links; a referral button on this page says s
 
 Each line is dated and linked; where a page was silent, this page says so. It ranks neither, and a business's own agreement, not read here, holds its terms. This page is information, not tax, legal or payroll advice.
 
-Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). 
-
-**One question: what did this page not answer about Rippling or Paycom?** [Tell us in one line](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Frippling-vs-paycom%2F) (a Google form; no name or email asked).
-
+Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). A switch between the two, step by step: [How do I switch from Paycom to Rippling?](https://payrollswitchguide.com/switch-from-paycom-to-rippling/).
 
 ## Rippling and Paycom side by side, from their own pages
 
@@ -92,8 +89,6 @@ Every statement from Rippling and Paycom above links the provider's own page it 
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Request a Rippling demo (referral link)](https://try.rippling.com/bdq0ybt3r5ih). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 [Open Paycom's own pricing page](https://www.paycom.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 

@@ -10,7 +10,11 @@
   gtag("js",new Date());
   function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
-    if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
+    if(!a)return;
+    /* Boardroom 12-09: say which presses can earn. affiliate = a paid (rel sponsored) link; internal = this site; plain = a provider's own page */
+    var sp=/\bsponsored\b/.test(a.getAttribute("rel")||""),h=a.getAttribute("href")||"",ln=h.charAt(0)==="/"||h.indexOf(location.hostname)>=0;
+    gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,
+      sponsored:sp?"yes":"no",link_type:sp?"affiliate":(ln?"internal":"plain"),transport_type:"beacon"});
   }
   document.addEventListener("click",press);
   /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */

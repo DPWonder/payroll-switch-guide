@@ -1,5 +1,6 @@
 ---
 title: How do I switch from SurePayroll to Rippling?
+noindex: true
 slug: switch-from-surepayroll-to-rippling
 type: question
 dated: reading

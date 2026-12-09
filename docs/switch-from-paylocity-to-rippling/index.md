@@ -51,20 +51,6 @@ More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](htt
 - An employer mid-quarter with nothing in writing from Paylocity and Rippling on who files that quarter's Form 941 and state returns and the year's W-2s.
 - Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
 
-## Time clock hours into Rippling
-
-Hours tracked in a time clock have to reach Rippling each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
-
-Buddy Punch's Rippling article says the integration "is done through an export/import process": a Rippling Format file, with Holiday Hours and PTO Hours as "the only mappable categories that Rippling accepts". Each worker needs an Employee ID. Source: [docs.buddypunch.com/en/articles/5955367-how-to-integrate-...](https://docs.buddypunch.com/en/articles/5955367-how-to-integrate-with-rippling), read December 9, 2026.
-
-Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
-
-Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
-
 ## Quick answers
 
 ### What notice or fee does Paylocity state for leaving?
@@ -109,7 +95,5 @@ Every statement from Paylocity and Rippling above links the provider's own page 
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Request a Rippling demo (referral link)](https://try.rippling.com/bdq0ybt3r5ih). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 This page is information, not tax, legal or payroll advice.

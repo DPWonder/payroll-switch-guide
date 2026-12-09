@@ -122,7 +122,6 @@ Cancelling Patriot Software, notice, fees, records and who files, in full: [How 
 Leaving one, joining the other, from both providers' own pages:
 
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
-- [Rippling vs Patriot Software: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-patriot-software/)
 
 ## Who should not switch now
 
@@ -173,7 +172,5 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: patriotsoftware.com/accountants](https://www.patriotsoftware.com/accountants/) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
-
-[Try Patriot Payroll (referral link)](https://patriotsoftware.pxf.io/c/8377042/1814317/21604?u=https%3A%2F%2Fwww.patriotsoftware.com%2Fpayroll%2F). This is a referral link. If your business becomes a Patriot Software customer after using it, the owner of this site may earn a fee from Patriot Software. The facts on this page are read from Patriot Software's own pages either way.
 
 This page is information, not tax, legal or payroll advice.

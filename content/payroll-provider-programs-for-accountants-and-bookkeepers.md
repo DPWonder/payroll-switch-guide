@@ -5,6 +5,7 @@ slug: payroll-provider-programs-for-accountants-and-bookkeepers
 type: question
 dated: reading
 checked: 2026-12-09
+button: rippling
 description: What 13 payroll providers' own pages for accountants state: free firm payroll, client portals, client discounts or revenue share. Dated and linked.
 ---
 On December 9, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026).

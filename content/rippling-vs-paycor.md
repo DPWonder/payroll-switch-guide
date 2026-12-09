@@ -1,5 +1,6 @@
 ---
 title: Rippling vs Paycor: how do their own pages compare?
+noindex: true
 slug: rippling-vs-paycor
 type: question
 dated: reading

@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=8c13b536">
+<link rel="stylesheet" href="/style.css?v=13e1bf3a">
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When do I have to switch payroll to start on January 1?", "description": "On December 9, 2026, 5 of 19 payroll providers stated a date for a January 1 start; the rest gave a setup time to count back from the first January payday.", "image": ["https://payrollswitchguide.com/og.png"], "datePublished": "2026-12-02T00:00:00-08:00", "dateModified": "2026-12-09T08:14:57-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payrollswitchguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Questions about switching", "item": "https://payrollswitchguide.com/#questions"}, {"@type": "ListItem", "position": 3, "name": "When do I have to switch payroll to start on January 1?", "item": "https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/"}]}</script>
@@ -46,7 +46,11 @@
   gtag("js",new Date());
   function press(e){
     var a=e.target.closest&&e.target.closest("a[data-out]");
-    if(a)gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,transport_type:"beacon"});
+    if(!a)return;
+    /* Boardroom 12-09: say which presses can earn. affiliate = a paid (rel sponsored) link; internal = this site; plain = a provider's own page */
+    var sp=/\bsponsored\b/.test(a.getAttribute("rel")||""),h=a.getAttribute("href")||"",ln=h.charAt(0)==="/"||h.indexOf(location.hostname)>=0;
+    gtag("event","provider_press",{provider:a.getAttribute("data-out"),position:a.getAttribute("data-pos"),page_path:location.pathname,
+      sponsored:sp?"yes":"no",link_type:sp?"affiliate":(ln?"internal":"plain"),transport_type:"beacon"});
   }
   document.addEventListener("click",press);
   /* a middle-button press opens the link in a new tab and fires no click event (moneypath helper, 2026-12-08) */
@@ -85,6 +89,111 @@
 <li><strong>The last 2026 payday.</strong> Square's guide says to keep the last pay date of the old year with the old provider, paid by December 31, and make the first pay date of the new year with the new one (<a href="https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers" rel="noopener">Square's guide to switching payroll providers</a>, read December 7, 2026).</li>
 <li><strong>Who files for the fourth quarter and the 2026 W-2s,</strong> settled in writing with both providers. A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements" rel="noopener">IRS, irs.gov/businesses/small-businesses-self-employed/third-p...</a>.</li>
 </ol>
+<h2 id="can-you-still-switch-by-january-1-2027">Can you still switch by January 1, 2027?</h2>
+<p>Counted from December 9, 2026, there are 23 calendar days to January 1, 2027, and 15 business days (Monday to Friday, December 10 to December 31, with December 25 off). The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th scope="col">Provider</th>
+<th scope="col">Shortest time its page states</th>
+<th scope="col">Longest time its page states</th>
+<th scope="col">Inside 23 calendar days?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><a href="/switch-to-adp/">ADP</a></th>
+<td>Some customers up and running within 2 days</td>
+<td>"A few weeks" (no number)</td>
+<td>Short end yes; long end not a number</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-deel/">Deel</a></th>
+<td>As little as 10 days (small businesses, self-guided)</td>
+<td>Not stated</td>
+<td>Short end yes</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-gusto/">Gusto</a></th>
+<td>Less than seven days (switch page)</td>
+<td>2 weeks, Day 1 to Day 14 (offer page)</td>
+<td>Yes at both ends</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-justworks/">Justworks</a></th>
+<td>History reports 6 business days before the first payroll</td>
+<td>15 business days before the first payroll</td>
+<td>Yes at both ends, with no business day to spare at 15</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-onpay/">OnPay</a></th>
+<td>First check date at least one week away</td>
+<td>Not stated</td>
+<td>Short end yes</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-patriot-software/">Patriot Software</a></th>
+<td>6 business days (its three steps' short ends added)</td>
+<td>15 business days (the long ends added)</td>
+<td>Yes at both ends, with no business day to spare at 15</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-paychex/">Paychex</a></th>
+<td>As few as two business days</td>
+<td>"Up to a few weeks" (no number)</td>
+<td>Short end yes; long end not a number</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-paycom/">Paycom</a></th>
+<td>Not stated</td>
+<td>Most organizations within three months</td>
+<td>No</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-paycor/">Paycor</a></th>
+<td>Not stated</td>
+<td>For a January 1 go-live, start no later than October</td>
+<td>No, by its own cutoff</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-quickbooks-payroll/">QuickBooks Payroll</a></th>
+<td>Plan at least one month ahead</td>
+<td>Not stated</td>
+<td>No</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-remote/">Remote</a></th>
+<td>8 weeks</td>
+<td>12 weeks</td>
+<td>No</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-rippling/">Rippling</a></th>
+<td>As fast as two weeks for a small business's first pay run (implementation page)</td>
+<td>Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch</td>
+<td>Yes at both ends of 1-3 weeks; no by the blog's eight-week plan</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-surepayroll/">SurePayroll</a></th>
+<td>Two weeks</td>
+<td>Four weeks</td>
+<td>Two weeks yes; four weeks no</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-trinet/">TriNet</a></th>
+<td>Around 8 weeks (article example)</td>
+<td>Not stated</td>
+<td>No</td>
+</tr>
+<tr>
+<th scope="row"><a href="/switch-to-wave-payroll/">Wave Payroll</a></th>
+<td>Application review about 1 business day</td>
+<td>About 2 business days</td>
+<td>Yes at both ends</td>
+</tr>
+</tbody>
+</table></div>
+<p>Buddy Punch, Paylocity, Square Payroll and Toast Payroll state no setup time on the pages read, so they are not in this table. Each figure and its source page is in the table under the next heading; Rippling's 1-3 weeks is from <a href="https://www.rippling.com/solutions/small-businesses" rel="noopener">its small-business page</a>, read December 9, 2026. The <a href="/switch-planner/">switch planner</a> does the same count from any payday you enter.</p>
 <h3 id="what-each-providers-own-page-ties-to-a-january-1-start">What each provider's own page ties to a January 1 start</h3>
 <p>Providers A to Z; this is a list, not a ranking. Each cell is a short form of the provider's own wording; the full wording is under the next heading.</p>
 <div class="tw"><table>
@@ -220,7 +329,7 @@
 <li><strong><a href="/switch-to-adp/">ADP</a>:</strong> Not stated: no January 1 cutoff or year-end deadline. The article says there is no single best time to switch; businesses can switch at the start of a year, a quarter, or mid-year with the right payroll information. Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: <a href="https://www.adp.com/knowledge/products/run/implementation/switching-to-run" rel="noopener">adp.com/knowledge/products/run/implementation/switching-t...</a>, <a href="https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp" rel="noopener">adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...</a>, read December 9, 2026.</li>
 <li><strong><a href="/switch-to-paychex/">Paychex</a>:</strong> Not stated. No cutoff or recommended sign-up date for a January 1 start appears on the switching page, the pricing page, the small-business page, the year-end resources page or the 2026 year-end checklist article. Source: <a href="https://www.paychex.com/payroll/switch-payroll-companies" rel="noopener">paychex.com/payroll/switch-payroll-companies</a>, read December 9, 2026.</li>
 <li><strong><a href="/switch-to-quickbooks-payroll/">QuickBooks Payroll</a>:</strong> Not stated. No QuickBooks cutoff date stated anywhere read. Blog only says a January 1 start means preparing in December and points to a calendar that is an image (not readable as text). Source: <a href="https://quickbooks.intuit.com/r/payroll/switching-providers/" rel="noopener">quickbooks.intuit.com/r/payroll/switching-providers</a>, read December 9, 2026.</li>
-<li><strong><a href="/switch-to-rippling/">Rippling</a>:</strong> No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: <a href="https://www.rippling.com/blog/hr-system-switch-survival-guide" rel="noopener">rippling.com/blog/hr-system-switch-survival-guide</a>, read December 9, 2026.<br><a class="ref" href="https://try.rippling.com/bdq0ybt3r5ih" rel="sponsored nofollow noopener" data-out="rippling" data-pos="facts-jan1_cutoff">Request a Rippling demo (referral link)</a></li>
+<li><strong><a href="/switch-to-rippling/">Rippling</a>:</strong> No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: <a href="https://www.rippling.com/blog/hr-system-switch-survival-guide" rel="noopener">rippling.com/blog/hr-system-switch-survival-guide</a>, read December 9, 2026.<br><a class="ref" href="https://try.rippling.com/bdq0ybt3r5ih" rel="sponsored nofollow noopener" target="_blank" data-out="rippling" data-pos="facts-jan1_cutoff">Request a Rippling demo (referral link)</a> <span class="ref-note">Paid link: Rippling may pay this site a fee. The facts come from Rippling's own pages either way.</span></li>
 <li><strong><a href="/switch-to-onpay/">OnPay</a>:</strong> Not stated. The year-end hub promotes starting 2027 on OnPay but gives no sign-up cutoff or ready-by date for a January 1 start. Switch page and switching help article are silent too. Not stated for switchers. The article now says switchers may already be migrated and ready to pay from January 1, and must repeat in OnPay any changes made in the old system since migration. Existing clients: bonus runs by December 22, 2026; all 2026 entries by December 31, 2026. Source: <a href="https://onpay.com/year-end/" rel="noopener">onpay.com/year-end</a>, <a href="https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines" rel="noopener">help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...</a>, read December 9, 2026.</li>
 <li><strong><a href="/switch-to-justworks/">Justworks</a>:</strong> Not stated for a January 1 start. PEO start dates are the 1st or 16th of the current or upcoming month; health insurance enrolment deadline is generally around the middle of the month before coverage starts; missing it moves coverage to the 1st of the following month. Not stated for a January 1 start (payroll-only). Only timing given: history reports 6-15 business days before the first payroll. Source: <a href="https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs" rel="noopener">help.justworks.com/hc/en-us/articles/360004481811-Justwor...</a>, <a href="https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports" rel="noopener">help.justworks.com/hc/en-us/articles/25284463361691-Justw...</a>, read December 9, 2026.</li>
 <li><strong><a href="/switch-to-square-payroll/">Square Payroll</a>:</strong> Blog example (2024/2025 dates): a December 16-31 pay period paid on January 5 should ideally run with the new provider, because wages count in the year they are paid and go on the new year's W-2s. Year-end rule for payroll already in Square: all W-2 employee payments for a tax year must be submitted and recorded in Square Payroll by the third business day of the new year. Draft W-2s can be reviewed until January 6, 2027 before filing. Source: <a href="https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers" rel="noopener">squareup.com/us/en/the-bottom-line/operating-your-busines...</a>, <a href="https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s" rel="noopener">squareup.com/help/us/en/article/5445-understanding-and-di...</a>, read December 9, 2026.</li>
@@ -236,7 +345,6 @@
 <li><strong><a href="/switch-to-buddy-punch/">Buddy Punch</a>:</strong> Not stated. No cutoff or sign-up date for a January 1 start on any page read. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: <a href="https://docs.buddypunch.com/en/collections/9641703-buddy-punch-payroll" rel="noopener">docs.buddypunch.com/en/collections/9641703-buddy-punch-pa...</a>, read December 9, 2026.</li>
 </ul>
 <p>Providers whose pages did not state this when read: TriNet.</p>
-<p>Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.</p>
 <h2 id="the-dates-that-do-not-move">The dates that do not move</h2>
 <p>These come from the IRS, not from any provider, and they apply whoever runs your payroll. Each one, by date, with the other federal year-end checks for 2026 wages, is on <a href="/payroll-year-end-checklist/">What is on a payroll year-end checklist for 2026?</a></p>
 <ul>
@@ -289,7 +397,7 @@
 
 <p class="fine">Pages change; open the source before you act.</p>
 </article>
-<aside class="rail"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#what-is-the-deadline-to-switch-payroll-so-i-start-on-january-1">What is the deadline to switch payroll so I start on January 1?</a></li><li><a href="#dates-and-cutoffs-the-providers-state">Dates and cutoffs the providers state</a></li><li><a href="#the-dates-that-do-not-move">The dates that do not move</a></li><li><a href="#why-the-first-january-payday-matters-more-than-january-1">Why the first January payday matters more than January 1</a></li><li><a href="#who-should-not-switch-now">Who should not switch now</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
+<aside class="rail"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#what-is-the-deadline-to-switch-payroll-so-i-start-on-january-1">What is the deadline to switch payroll so I start on January 1?</a></li><li><a href="#can-you-still-switch-by-january-1-2027">Can you still switch by January 1, 2027?</a></li><li><a href="#dates-and-cutoffs-the-providers-state">Dates and cutoffs the providers state</a></li><li><a href="#the-dates-that-do-not-move">The dates that do not move</a></li><li><a href="#why-the-first-january-payday-matters-more-than-january-1">Why the first January payday matters more than January 1</a></li><li><a href="#who-should-not-switch-now">Who should not switch now</a></li><li><a href="#quick-answers">Quick answers</a></li><li><a href="#sources">Sources</a></li></ol></nav></aside>
 </div>
 <nav class="more" aria-label="Before you switch"><p class="eyebrow">Before you switch</p><ul><li><a href="/buddy-punch-payroll-integrations/">Which payroll providers does Buddy Punch connect to?</a></li><li><a href="/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/">Can I change my pay schedule when I switch payroll providers?</a></li><li><a href="/can-i-switch-payroll-providers-mid-year/">Can I switch payroll providers mid-year?</a></li><li><a href="/difference-between-a-payroll-provider-a-peo-and-a-cpeo/">What is the difference between a payroll provider, a PEO and a CPEO?</a></li><li><a href="/do-employees-need-a-new-w4-when-you-switch-payroll-providers/">Do employees need a new W-4 when you switch payroll providers?</a></li><li><a href="/do-i-have-to-tell-employees-when-i-change-payroll-providers/">Do I have to tell employees I&#x27;m changing payroll providers?</a></li><li><a href="/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/">Do I need a parallel payroll run when I switch payroll providers?</a></li><li><a href="/do-payroll-providers-charge-a-setup-fee-to-switch/">Do payroll providers charge a setup fee when I switch?</a></li><li><a href="/how-long-does-it-take-to-switch-payroll-providers/">How long does it take to switch payroll providers?</a></li><li><a href="/how-much-does-a-peo-cost/">How much does a PEO cost per employee per month?</a></li><li><a href="/how-to-enter-prior-payroll-history-when-switching-payroll-providers/">How do I enter prior payroll history when I switch payroll providers?</a></li><li><a href="/how-to-move-from-in-house-payroll-to-a-payroll-provider/">How do I move from in-house payroll to a payroll provider?</a></li><li><a href="/#questions">Every question on this site</a></li></ul></nav>
 </main>
@@ -300,6 +408,7 @@
 <div><p class="eyebrow">This site</p><ul><li><a href="/how-we-check-facts/">How we check facts</a></li><li><a href="/disclosure/">How this site earns</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/index.md">This page as Markdown</a></li></ul></div>
 </div>
 <p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&amp;entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Fwhen-to-switch-payroll-to-start-january-1%2F" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/DPWonder/payroll-switch-guide/issues" rel="noopener">open an issue</a>, with the page address. <a href="/">Home</a></p>
+<p class="colophon">Product names and trademarks belong to their owners. This site is not run by, endorsed by or affiliated with any payroll provider named on it. <a href="/disclosure/">How this site earns</a></p>
 </div></footer>
 </body>
 </html>

@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
 Checked: 2026-12-09
 
-On December 9, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 9, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 Type how many people you pay in a month. For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
 
@@ -11,6 +11,8 @@ Type how many people you pay in a month. For each plan that a provider lists on 
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 9, 2026](https://buddypunch.com/pricing/) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 9, 2026](https://buddypunch.com/payroll/) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 9, 2026](https://gusto.com/product/pricing) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 9, 2026](https://gusto.com/product/pricing) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 9, 2026](https://gusto.com/product/pricing) |
@@ -33,7 +35,7 @@ These totals add up each provider's listed base and per-person fee only; taxes, 
 The calculator shows only plans whose own pricing page lists a monthly base fee plus a fee per person. Out of the 19 payroll providers this site reads, these are not shown, and why:
 
 - **No dollar price on the pages this site reads:** ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate one.
-- **A dollar price, but not as a monthly base fee plus a fee per person:** Buddy Punch, Deel, Paychex, Remote, Rippling, Toast Payroll and Wave Payroll. Their plan lines (a "starting at" price, a price for one person, a plan for contractors only, or a different form) are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+- **A dollar price, but not as a monthly base fee plus a fee per person:** Deel, Paychex, Remote, Rippling, Toast Payroll and Wave Payroll. Their plan lines (a "starting at" price, a price for one person, a plan for contractors only, or a different form) are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## How the calculator works
 
@@ -54,7 +56,7 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 
 ### How much does payroll cost per employee each month?
 
-At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 9, 2026, the plans that 7 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
+At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 9, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
 
 ### Do payroll providers charge a base fee?
 

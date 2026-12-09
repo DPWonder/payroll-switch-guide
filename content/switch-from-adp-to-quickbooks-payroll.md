@@ -1,5 +1,6 @@
 ---
 title: How do I switch from ADP to QuickBooks Payroll?
+noindex: true
 slug: switch-from-adp-to-quickbooks-payroll
 type: question
 dated: reading

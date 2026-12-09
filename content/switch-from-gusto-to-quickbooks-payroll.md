@@ -1,5 +1,6 @@
 ---
 title: How do I switch from Gusto to QuickBooks Payroll?
+noindex: true
 slug: switch-from-gusto-to-quickbooks-payroll
 type: question
 dated: reading

@@ -91,8 +91,6 @@ Cancelling TriNet, notice, fees, records and who files, in full: [How do I cance
 
 Leaving one, joining the other, from both providers' own pages:
 
-- [Rippling vs TriNet: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-trinet/)
-
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time TriNet states for a switch (under "How long TriNet says a switch takes" above).
@@ -107,10 +105,6 @@ Hours tracked in a time clock have to reach TriNet each pay period. If your team
 Buddy Punch's TriNet article says the integration "is done through an export/import process": a TriNet Format file mapped to your TriNet payroll codes, with Employee IDs matching TriNet. Source: [docs.buddypunch.com/en/articles/6879951-how-to-integrate-...](https://docs.buddypunch.com/en/articles/6879951-how-to-integrate-with-trinet-payroll), read December 9, 2026.
 
 Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
-
-<a class="ref" href="https://try.buddypunch.com/ui71ujjtcioy" rel="sponsored nofollow noopener" data-out="buddy-punch" data-pos="timeclock">Try Buddy Punch (referral link)</a>
-
-Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
@@ -147,7 +141,5 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open TriNet's own page about switching](https://www.trinet.com/payroll). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs TriNet, from their own pages](https://payrollswitchguide.com/rippling-vs-trinet/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

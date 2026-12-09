@@ -1,5 +1,6 @@
 ---
 title: How do I switch from Paychex to QuickBooks Payroll?
+noindex: true
 slug: switch-from-paychex-to-quickbooks-payroll
 type: question
 dated: reading
