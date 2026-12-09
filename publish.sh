@@ -23,7 +23,7 @@ $PY check.py --built
 # deploy (FRESH=slug,slug names the pages whose own words did change; they alone get today's date), or ALLOW_CHURN=1
 # when the words of that many pages really changed.
 if [ "${ALLOW_CHURN:-0}" != 1 ]; then
-  ch=$(grep -c . changed-urls.txt 2>/dev/null || echo 0); tot=$(grep -c '<loc>' docs/sitemap.xml)
+  ch=$(grep -c . changed-urls.txt 2>/dev/null || true); ch=${ch:-0}; tot=$(grep -c '<loc>' docs/sitemap.xml || true); tot=${tot:-0}
   if [ "$tot" -gt 0 ] && [ $((ch * 100 / tot)) -gt 15 ]; then
     echo "STOP: $ch of $tot pages would get a new lastmod (>15%). Use KEEP_LASTMOD=1 (template change) or ALLOW_CHURN=1 (real word changes)."; exit 1
   fi
