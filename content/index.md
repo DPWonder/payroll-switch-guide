@@ -11,6 +11,12 @@ On {{n:day}}, {{n:priced}} of the {{n:n}} payroll providers this site reads show
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+## Leaving a provider you pay now? {#leaving}
+
+Pick the one you pay today. Each page gives how that provider's own pages say to cancel, the notice and fees they state, your records and your employees' access after you leave, and who files the quarter's returns and the year's W-2s.
+
+[ADP](/cancel-adp-payroll/) · [Buddy Punch](/cancel-buddy-punch-payroll/) · [Deel](/cancel-deel-payroll/) · [Gusto](/cancel-gusto-payroll/) · [Justworks](/cancel-justworks-payroll/) · [OnPay](/cancel-onpay-payroll/) · [Patriot Software](/cancel-patriot-payroll/) · [Paychex](/cancel-paychex-payroll/) · [Paycor](/cancel-paycor-payroll/) · [Paylocity](/cancel-paylocity-payroll/) · [QuickBooks Payroll](/cancel-quickbooks-payroll/) · [Remote](/cancel-remote-payroll/) · [Rippling](/cancel-rippling-payroll/) · [Square Payroll](/cancel-square-payroll/) · [SurePayroll](/cancel-surepayroll-payroll/) · [Toast Payroll](/cancel-toast-payroll/) · [TriNet](/cancel-trinet-payroll/) · [Wave Payroll](/cancel-wave-payroll/)
+
 ## Switching to one provider {#providers}
 
 Each page answers: how do I switch to this provider, and what does it need from my old one?

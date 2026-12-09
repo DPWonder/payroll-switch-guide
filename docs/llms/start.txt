@@ -13,6 +13,12 @@ On December 9, 2026, 14 of the 19 payroll providers this site reads showed a mon
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+## Leaving a provider you pay now? {#leaving}
+
+Pick the one you pay today. Each page gives how that provider's own pages say to cancel, the notice and fees they state, your records and your employees' access after you leave, and who files the quarter's returns and the year's W-2s.
+
+[ADP](https://payrollswitchguide.com/cancel-adp-payroll/) · [Buddy Punch](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) · [Deel](https://payrollswitchguide.com/cancel-deel-payroll/) · [Gusto](https://payrollswitchguide.com/cancel-gusto-payroll/) · [Justworks](https://payrollswitchguide.com/cancel-justworks-payroll/) · [OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/) · [Patriot Software](https://payrollswitchguide.com/cancel-patriot-payroll/) · [Paychex](https://payrollswitchguide.com/cancel-paychex-payroll/) · [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) · [Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/) · [QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) · [Remote](https://payrollswitchguide.com/cancel-remote-payroll/) · [Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/) · [Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) · [SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) · [Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) · [TriNet](https://payrollswitchguide.com/cancel-trinet-payroll/) · [Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/)
+
 ## Switching to one provider {#providers}
 
 Each page answers: how do I switch to this provider, and what does it need from my old one?
