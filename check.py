@@ -174,7 +174,8 @@ for p in pages:
         if "information, not tax, legal or payroll advice" not in body and p["type"] != "site":
             bad("no advice line")
         continue
-    words = len(body.split())
+    # the reader's words: not the code inside a link tag, not the required "Referral link beside X:" disclosure lines
+    words = len(re.sub(r"(?m)^Referral link beside .*$", " ", re.sub(r"<[^>]+>", " ", body)).split())
     if words < 300 or words > 4500:
         bad(f"{words} words (300 to 4500)")
     first = body.split("\n\n", 1)[0]

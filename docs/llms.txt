@@ -163,6 +163,7 @@ The full text of every page is also in 17 files of under 200 KB each, listed und
 - [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/index.md): Rippling: Small-business page: Starting at $8 per user per month, plus a… Wave Payroll: US: $40 USD base fee + $6 per active employee + $6 per…
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Leaving ADP: At least 30 days prior written notice. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/index.md): Leaving ADP: At least 30 days prior written notice. Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
+- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/index.md): Leaving ADP: At least 30 days prior written notice. Joining Patriot Software: Patriot's blog guide says a switch can take a few days or…
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/index.md): Leaving ADP: At least 30 days prior written notice. Joining QuickBooks Payroll: If the bank account cannot be linked instantly, a test debit…
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/index.md): Leaving ADP: At least 30 days prior written notice. Joining Rippling: Small businesses can be live for their first scheduled pay…
 - [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/index.md): Leaving Gusto: No notice period or cancellation fee is stated; plans are… Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
@@ -185,23 +186,23 @@ The full text of every page is also in 17 files of under 200 KB each, listed und
 
 ## Full text in parts
 
-- [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 6 pages, 36 KB.
-- [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 76 KB.
-- [Questions about switching payroll (part 1 of 6)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 12 pages, 189 KB.
+- [The home page and about this site](https://payrollswitchguide.com/llms/start.txt): the Markdown copy of 6 pages, 37 KB.
+- [Read every day](https://payrollswitchguide.com/llms/daily.txt): the Markdown copy of 4 pages, 77 KB.
+- [Questions about switching payroll (part 1 of 6)](https://payrollswitchguide.com/llms/questions.txt): the Markdown copy of 12 pages, 190 KB.
 - [Questions about switching payroll (part 2 of 6)](https://payrollswitchguide.com/llms/questions-2.txt): the Markdown copy of 13 pages, 185 KB.
-- [Questions about switching payroll (part 3 of 6)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 8 pages, 172 KB.
-- [Questions about switching payroll (part 4 of 6)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 10 pages, 167 KB.
-- [Questions about switching payroll (part 5 of 6)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 10 pages, 198 KB.
-- [Questions about switching payroll (part 6 of 6)](https://payrollswitchguide.com/llms/questions-6.txt): the Markdown copy of 5 pages, 149 KB.
-- [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 182 KB.
+- [Questions about switching payroll (part 3 of 6)](https://payrollswitchguide.com/llms/questions-3.txt): the Markdown copy of 8 pages, 175 KB.
+- [Questions about switching payroll (part 4 of 6)](https://payrollswitchguide.com/llms/questions-4.txt): the Markdown copy of 10 pages, 169 KB.
+- [Questions about switching payroll (part 5 of 6)](https://payrollswitchguide.com/llms/questions-5.txt): the Markdown copy of 9 pages, 192 KB.
+- [Questions about switching payroll (part 6 of 6)](https://payrollswitchguide.com/llms/questions-6.txt): the Markdown copy of 6 pages, 159 KB.
+- [Payroll basics](https://payrollswitchguide.com/llms/basics.txt): the Markdown copy of 13 pages, 183 KB.
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt): the Markdown copy of 12 pages, 184 KB.
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt): the Markdown copy of 7 pages, 92 KB.
 - [Switching to one provider (part 1 of 3)](https://payrollswitchguide.com/llms/providers.txt): the Markdown copy of 8 pages, 192 KB.
 - [Switching to one provider (part 2 of 3)](https://payrollswitchguide.com/llms/providers-2.txt): the Markdown copy of 10 pages, 189 KB.
 - [Switching to one provider (part 3 of 3)](https://payrollswitchguide.com/llms/providers-3.txt): the Markdown copy of 1 page, 22 KB.
 - [Switching from one provider to another (part 1 of 3)](https://payrollswitchguide.com/llms/pairs.txt): the Markdown copy of 11 pages, 187 KB.
-- [Switching from one provider to another (part 2 of 3)](https://payrollswitchguide.com/llms/pairs-2.txt): the Markdown copy of 11 pages, 187 KB.
-- [Switching from one provider to another (part 3 of 3)](https://payrollswitchguide.com/llms/pairs-3.txt): the Markdown copy of 8 pages, 153 KB.
+- [Switching from one provider to another (part 2 of 3)](https://payrollswitchguide.com/llms/pairs-2.txt): the Markdown copy of 11 pages, 182 KB.
+- [Switching from one provider to another (part 3 of 3)](https://payrollswitchguide.com/llms/pairs-3.txt): the Markdown copy of 9 pages, 172 KB.
 
 ## Optional
 

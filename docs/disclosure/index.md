@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-05
-Updated: 2026-12-07
+Updated: 2026-12-09
 
 Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
@@ -20,6 +20,7 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 ## Referral links on this site today
 
 - Buddy Punch: Buddy Punch partner program (PartnerStack), added December 7, 2026. This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+- Patriot Software: Patriot Software affiliate program (Impact), added December 9, 2026. This is a referral link. If your business becomes a Patriot Software customer after using it, the owner of this site may earn a fee from Patriot Software. The facts on this page are read from Patriot Software's own pages either way.
 - Rippling: Rippling affiliate program (PartnerStack), added December 4, 2026. This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 ## What this site is not

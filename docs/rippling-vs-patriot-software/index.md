@@ -99,6 +99,6 @@ Every statement from Rippling and Patriot Software above links the provider's ow
 
 [Request a Rippling demo (referral link)](https://try.rippling.com/bdq0ybt3r5ih). This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
-[Open Patriot Software's own pricing page](https://www.patriotsoftware.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+[Try Patriot Payroll (referral link)](https://patriotsoftware.pxf.io/c/8377042/1814317/21604?u=https%3A%2F%2Fwww.patriotsoftware.com%2Fpayroll%2F). This is a referral link. If your business becomes a Patriot Software customer after using it, the owner of this site may earn a fee from Patriot Software. The facts on this page are read from Patriot Software's own pages either way.
 
 This page is information, not tax, legal or payroll advice.

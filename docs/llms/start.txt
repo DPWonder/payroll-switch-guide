@@ -125,6 +125,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Rippling vs Wave Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-wave-payroll/)
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Justworks?](https://payrollswitchguide.com/switch-from-adp-to-justworks/)
+- [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
 - [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
 - [How do I switch from Gusto to Justworks?](https://payrollswitchguide.com/switch-from-gusto-to-justworks/)
@@ -276,7 +277,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-05
-Updated: 2026-12-07
+Updated: 2026-12-09
 
 Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
@@ -294,6 +295,7 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 ## Referral links on this site today
 
 - Buddy Punch: Buddy Punch partner program (PartnerStack), added December 7, 2026. This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
+- Patriot Software: Patriot Software affiliate program (Impact), added December 9, 2026. This is a referral link. If your business becomes a Patriot Software customer after using it, the owner of this site may earn a fee from Patriot Software. The facts on this page are read from Patriot Software's own pages either way.
 - Rippling: Rippling affiliate program (PartnerStack), added December 4, 2026. This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 ## What this site is not

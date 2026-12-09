@@ -86,7 +86,7 @@ These totals add up each provider's listed base and per-person fee only; taxes, 
 | [Justworks](https://payrollswitchguide.com/switch-to-justworks/) | EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan) | December 9, 2026 | [justworks.com/pricing](https://www.justworks.com/pricing) |
 | [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | Full-service payroll: $35/month base + $6/month per person paid. | December 9, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
 | [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | Contractor-only payroll: $6/month per person paid (no base fee shown) | December 9, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
-| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. | December 9, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. | December 9, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/)<br><a class="ref" href="https://patriotsoftware.pxf.io/c/8377042/1814317/21604?u=https%3A%2F%2Fwww.patriotsoftware.com%2Fpayroll%2F" rel="sponsored nofollow noopener" data-out="patriot" data-pos="prices">Try Patriot Payroll (referral link)</a> |
 | [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. | December 9, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. | December 9, 2026 | [surepayroll.com/pricing](https://www.surepayroll.com/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. | December 9, 2026 | [surepayroll.com/pricing](https://www.surepayroll.com/pricing) |
@@ -123,6 +123,8 @@ These totals add up each provider's listed base and per-person fee only; taxes, 
 
 Referral link beside Rippling: This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
+Referral link beside Patriot Software: This is a referral link. If your business becomes a Patriot Software customer after using it, the owner of this site may earn a fee from Patriot Software. The facts on this page are read from Patriot Software's own pages either way.
+
 Referral link beside Buddy Punch: This is a referral link. If your business becomes a Buddy Punch customer after using it, the owner of this site may earn a fee from Buddy Punch. The facts on this page are read from Buddy Punch's own pages either way.
 
 ## What changed since the last reading
@@ -141,11 +143,13 @@ The newest changes the readings found, newest first. Every change since the firs
 ## Limited-time prices the providers state
 
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** The 70% off sale prices have ended. Plan cards now show $1 /mo plus the per-employee fee ($7, $13, $17) for 3 months*, against regular base prices of $50, $88 and $134. $1 a month base for 3 months (regular $50, $88, $134). Plan cards show the $7, $13, $17 per-employee fee; the terms say $0. Ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.<br><a class="ref" href="https://patriotsoftware.pxf.io/c/8377042/1814317/21604?u=https%3A%2F%2Fwww.patriotsoftware.com%2Fpayroll%2F" rel="sponsored nofollow noopener" data-out="patriot" data-pos="facts-limited_time_price">Try Patriot Payroll (referral link)</a>
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
 
 Providers whose pages did not state this when read: Gusto, ADP, Paychex, Rippling, OnPay, Justworks, Square Payroll, SurePayroll, Paylocity, Deel, Remote, Paycom, TriNet, Wave Payroll, Buddy Punch.
+
+Referral link beside Patriot Software: This is a referral link. If your business becomes a Patriot Software customer after using it, the owner of this site may earn a fee from Patriot Software. The facts on this page are read from Patriot Software's own pages either way.
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

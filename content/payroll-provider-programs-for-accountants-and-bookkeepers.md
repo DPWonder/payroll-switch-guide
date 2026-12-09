@@ -90,6 +90,10 @@ Several providers' pages, read December 8, 2026, describe one: Deel's Partner Po
 
 Several pages read December 8 and 9, 2026 name a revenue share or referral fee: ADP (up to 75% revenue share, paid over twelve months), Gusto (up to 20%), Rippling, OnPay, Paylocity, QuickBooks and TriNet. Others name a discount for the client instead, and OnPay lets the firm choose. The amounts and conditions are set in each programme's terms.
 
+## Does your provider's partner page say something this page does not? {#tell-us}
+
+If you run a bookkeeping or accounting firm and a provider's own partner page states something missing or out of date here, write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com?subject=Accountant%20programs%20page) with the page's address. We read the provider's page ourselves and add what it says, with the date it was read.
+
 ## Sources
 
 - [Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program)
