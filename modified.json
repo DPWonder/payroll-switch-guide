@@ -464,12 +464,12 @@
   "modified": "2026-12-08T12:16:12-08:00"
  },
  "switch-from-paychex-to-adp": {
-  "hash": "6c11a553cb181425ac013487e2bd80fa",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "d3cdf1ea011e5ad1d8e750d877fc8e69",
+  "modified": "2026-12-08T22:46:13-08:00"
  },
  "switch-from-paychex-to-gusto": {
-  "hash": "6ebec11f31bcf5be351e8f3eea90df67",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "3446c1cead0b657011c2ab5879aabd3a",
+  "modified": "2026-12-08T22:46:13-08:00"
  },
  "switch-from-paychex-to-onpay": {
   "hash": "25f391d39f3f239d4969225ac98910f4",
