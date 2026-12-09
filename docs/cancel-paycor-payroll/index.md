@@ -1,9 +1,9 @@
 # How do I cancel Paycor payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paycor-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+On December 9, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 Each line below is dated and links the Paycor page it came from; where a page was silent or could not be read, this page says so. Your own Paycor agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -13,25 +13,25 @@ Switching to Paycor: [How do I switch to Paycor, and what does it need from my o
 
 ## How Paycor says to cancel
 
-General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 ## Notice and fees Paycor states
 
-General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
-If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paycor
 
-Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Paycor
 
-On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -72,27 +72,27 @@ Each line repeats a reading above.
 
 What Paycor's own pages said about notice and fees:
 
-General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
-If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Paycor?
 
 What Paycor's own pages said about records and forms after a customer cancels:
 
-Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+Before the termination date the client may download its information and reports. Unless the agreement ended over the client's breach, the client gets up to sixty (60) days after that date of online payroll and tax reporting, only to take an electronic copy of its data. All other access ends. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 What Paycor's own pages said about who files after a customer leaves:
 
-On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 ### How much notice does Paycor ask for?
 
 Paycor's pages put notice and fees together, so the readings are the same ones:
 
-General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
-If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 7, 2026.
+If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
 The notice that binds a business is the one in its own Paycor agreement, which this site has not read.
 

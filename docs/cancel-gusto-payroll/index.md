@@ -1,11 +1,11 @@
 # How do I cancel Gusto payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-gusto-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+On December 9, 2026, Gusto's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 ## Cancelling Gusto in order, as Gusto's article puts it
 
@@ -36,31 +36,31 @@ Switching to Gusto: [How do I switch to Gusto, and what does it need from my old
 
 ## How Gusto says to cancel
 
-An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 ## Notice and fees Gusto states
 
-No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Gusto
 
-After cancelling, admins can still view company forms, reports, employee information and past payrolls, and employees and contractors can still sign in for paystubs and forms. The article says access to all historical records continues; it gives no end date. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+After cancelling, admins can still view company forms, reports, employee information and past payrolls, and employees and contractors can still sign in for paystubs and forms. The article says access to all historical records continues; it gives no end date. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Gusto
 
-If you pick 'switching to a new payroll provider': Gusto refunds the outstanding tax balance, stops all future tax payments and filings, and the new provider handles them. You share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 7, 2026.
+If you pick 'switching to a new payroll provider': Gusto refunds the outstanding tax balance, stops all future tax payments and filings, and the new provider handles them. You share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 9, 2026.
 
-Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly and year-end returns, including Form 940, W-2s and 1099s (fees apply). No: Gusto refunds overpaid taxes and you file everything. The choice covers all filings, not some. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly and year-end returns, including Form 940, W-2s and 1099s (fees apply). No: Gusto refunds overpaid taxes and you file everything. The choice covers all filings, not some. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -101,31 +101,31 @@ Each line repeats a reading above.
 
 What Gusto's own pages said about how a customer cancels:
 
-An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+An admin with the right permission cancels at any time: Plan & billing > Cancel account, pick a reason, choose how taxes are handled, type the company name, tick the acknowledgements. Takes effect immediately. If a firm bills the account, only that accountant or partner can cancel. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 ### Is there a fee to cancel Gusto?
 
 What Gusto's own pages said about notice and fees:
 
-No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+No notice period or cancellation fee is stated; plans are month-to-month. Billing is retroactive: the final invoice comes the month after. Cancel after the fifth of the month, or after running payroll that month, and the full month is charged. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Gusto?
 
 What Gusto's own pages said about records and forms after a customer cancels:
 
-After cancelling, admins can still view company forms, reports, employee information and past payrolls, and employees and contractors can still sign in for paystubs and forms. The article says access to all historical records continues; it gives no end date. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+After cancelling, admins can still view company forms, reports, employee information and past payrolls, and employees and contractors can still sign in for paystubs and forms. The article says access to all historical records continues; it gives no end date. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 What Gusto's own pages said about who files after a customer leaves:
 
-If you pick 'switching to a new payroll provider': Gusto refunds the outstanding tax balance, stops all future tax payments and filings, and the new provider handles them. You share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 7, 2026.
+If you pick 'switching to a new payroll provider': Gusto refunds the outstanding tax balance, stops all future tax payments and filings, and the new provider handles them. You share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 9, 2026.
 
-Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly and year-end returns, including Form 940, W-2s and 1099s (fees apply). No: Gusto refunds overpaid taxes and you file everything. The choice covers all filings, not some. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly and year-end returns, including Form 940, W-2s and 1099s (fees apply). No: Gusto refunds overpaid taxes and you file everything. The choice covers all filings, not some. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 7, 2026.
+Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
 ## Sources
 

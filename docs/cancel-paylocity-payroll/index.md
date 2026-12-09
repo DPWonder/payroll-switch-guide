@@ -1,9 +1,9 @@
 # How do I cancel Paylocity payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+On December 9, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
 
 Each line below is dated and links the Paylocity page it came from; where a page was silent or could not be read, this page says so. Your own Paylocity agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -13,27 +13,27 @@ Switching to Paylocity: [How do I switch to Paylocity, and what does it need fro
 
 ## How Paylocity says to cancel
 
-Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
 
 ## Notice and fees Paylocity states
 
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paylocity
 
-Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 7, 2026.
+Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 9, 2026.
 
-Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Paylocity
 
-Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -74,29 +74,29 @@ Each line repeats a reading above.
 
 What Paylocity's own pages said about notice and fees:
 
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Paylocity?
 
 What Paylocity's own pages said about records and forms after a customer cancels:
 
-Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 7, 2026.
+Employees: Paylocity says it cannot access or share employee information with anyone but the company's Paylocity administrator, even if you no longer work there or the company no longer operates. Past pay stubs and W-2s come from the former employer's HR department, or tax records from the IRS. Source: [paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/), read December 9, 2026.
 
-Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 7, 2026.
+Not stated: no public Paylocity page found says how long an employer keeps access to payroll records and tax forms after the service ends. The Service Specific Terms name a paid 'Extended Access' option without describing it (see notice and fees). Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
 
 What Paylocity's own pages said about who files after a customer leaves:
 
-Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
 ### How much notice does Paylocity ask for?
 
 Paylocity's pages put notice and fees together, so the readings are the same ones:
 
-Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee: $5 per active Authorized User per year, $1,000 minimum, payable before it is made available. The page does not define Extended Access; it points to Section 2.4 of the Subscription Services Agreement. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
-Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 7, 2026.
+Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
 The notice that binds a business is the one in its own Paylocity agreement, which this site has not read.
 

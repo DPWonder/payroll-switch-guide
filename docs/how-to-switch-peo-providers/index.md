@@ -1,9 +1,9 @@
 # How do I switch PEO providers?
 
 Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
+On December 9, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
 
 A switch from one professional employer organization (PEO) to another is not like a switch between two payroll services. With a payroll service, the returns go under your own employer identification number (EIN). In many cases a PEO files the federal returns and W-2s for your workers under its own EIN, as the IRS lines and TriNet's pages below say, so a move between PEOs means one PEO's number for part of the year and another's for the rest. This page lists what IRS pages and four PEOs' own pages said about that move, each with the page it came from and the day it was read. It does not say which PEO suits a business, and it is information, not tax, legal or payroll advice; ask your accountant and both PEOs about your own contract.
 
@@ -37,11 +37,11 @@ The notice, term and fees that apply to your business are in your own PEO agreem
 
 TriNet's own PEO contract is not on its public pages; its PEO pricing FAQ, read December 7, 2026, said to check the contract for renewal terms and cancellation windows ([TriNet: PEO pricing](https://www.trinet.com/peo/pricing)). Its FAQ did not say what happens to the returns for the quarter or year in which a client leaves ([TriNet: FAQs](https://www.trinet.com/faqs)).
 
-Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 7, 2026.
+Leaving a PEO: TriNet pages say moving PEO to ASO (or back) 'may involve payroll tax reporting' considerations, subject to the service agreement. No page found on what happens to W-2s or SUTA accounts when a client leaves. Source: [trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters), read December 9, 2026.
 
-PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 7, 2026.
+PEO cost guide: leaving a PEO early can bring termination fees depending on contract; pricing FAQ: most PEOs require an annual agreement and may have early-termination fees. Source: [trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs), read December 9, 2026.
 
-Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
+Switching PEOs: the new PEO should help coordinate with the old one and set transition timelines. TriNet subsidiary is an IRS Certified PEO; ESAC accredited since 1995. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 9, 2026.
 
 ### Paychex HR PEO
 
@@ -61,13 +61,13 @@ What the IRS and two PEOs' pages say about state accounts, Form 941 and W-2s on 
 
 ### TriNet
 
-Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 7, 2026.
+Example 8-week plan: week 1 planning and service agreement; weeks 2-3 prep and staff messaging; weeks 4-5 move data and test; week 6 employee onboarding; week 7 full transition; week 8 complete. Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 9, 2026.
 
-On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+On joining TriNet PEO: all federal payroll taxes under TriNet's FEIN and W-2s issued under TriNet's name and FEIN; state/local income tax too except CA and OR; SUTA under TriNet's FEIN 'in certain states', under the client's FEIN in others. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 9, 2026.
 
-Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+Under client FEIN with TriNet PEO: CA and OR income tax withholding; SDI in CA and RI; paid family leave in MA and WA; SUTA in certain states. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 9, 2026.
 
-W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 7, 2026.
+W-3 article: in many cases the PEO (or CPEO) files W-2s and W-3 under its EIN; confirm in the service agreement. Source: [trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one), read December 9, 2026.
 
 ### Justworks PEO
 
@@ -103,7 +103,7 @@ Every reading for each of these providers is on its own page: [TriNet](https://p
 
 ### How long does it take to switch PEO providers?
 
-TriNet's article on PEO implementation, read December 7, 2026, gave an example plan of around 8 weeks and said each organization is different. Justworks's PEO help article said expedited enrollment can be completed in 2-3 weeks, with start dates on the 1st or 16th of a month only. Your current PEO agreement's notice period also sets the date.
+TriNet's article on PEO implementation, read December 9, 2026, gave an example plan of around 8 weeks and said each organization is different. Justworks's PEO help article said expedited enrollment can be completed in 2-3 weeks, with start dates on the 1st or 16th of a month only. Your current PEO agreement's notice period also sets the date.
 
 ### Do Social Security and FUTA wage bases restart when I change PEOs?
 

@@ -1,11 +1,11 @@
 # How do I cancel OnPay payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-onpay-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
+On December 9, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
-Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
 Each line below is dated and links the OnPay page it came from; where a page was silent or could not be read, this page says so. Your own OnPay agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -13,31 +13,31 @@ Switching to OnPay: [How do I switch to OnPay, and what does it need from my old
 
 ## How OnPay says to cancel
 
-In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
+In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
-Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): the customer may cancel the account at any time from within OnPay, and cancelling the account ends the agreement. OnPay may also suspend or end the service on the grounds listed in the terms. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
 ## Notice and fees OnPay states
 
-Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel OnPay
 
-After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
+After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
-Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave OnPay
 
-You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
+You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
-Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -78,31 +78,31 @@ Each line repeats a reading above.
 
 What OnPay's own pages said about notice and fees:
 
-Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling OnPay?
 
 What OnPay's own pages said about records and forms after a customer cancels:
 
-After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
+After the account is cancelled you can no longer process payroll and add-on services stop. You keep access to your dashboard to view or download company tax documents. No end date is given, and employee access is not mentioned. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
-Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): after termination the account and worker accounts may stay open in a limited, read-only form, without add-ons or the ability to pay anyone. No time limit is given. The customer keeps sole responsibility for its own legal duties. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
 What OnPay's own pages said about who files after a customer leaves:
 
-You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 7, 2026.
+You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
-Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
 ### How much notice does OnPay ask for?
 
 OnPay's pages put notice and fees together, so the readings are the same ones:
 
-Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 7, 2026.
+Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
 
-Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 7, 2026.
+Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 9, 2026.
 
 The notice that binds a business is the one in its own OnPay agreement, which this site has not read.
 

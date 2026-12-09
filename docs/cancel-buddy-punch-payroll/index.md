@@ -1,11 +1,11 @@
 # How do I cancel Buddy Punch payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-buddy-punch-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Buddy Punch's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Subscriptions renew until cancelled. An administrator goes to Settings > Billing on a desktop, clicks Cancel Account, gives feedback, clicks Complete Cancellation, then Confirm & Cancel. No payroll-specific cancellation steps are given. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+On December 9, 2026, Buddy Punch's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Subscriptions renew until cancelled. An administrator goes to Settings > Billing on a desktop, clicks Cancel Account, gives feedback, clicks Complete Cancellation, then Confirm & Cancel. No payroll-specific cancellation steps are given. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 9, 2026.
 
-Monthly plans past the trial can be paused for 1, 2, 3, 6 or 9 months instead (annual plans cannot). Payroll accounts cannot be paused online: clicking Pause Account opens a chat with the Buddy Punch team. Source: [docs.buddypunch.com/en/articles/4857860-how-to-process-a-...](https://docs.buddypunch.com/en/articles/4857860-how-to-process-a-pause-or-seasonal-hold), read December 7, 2026.
+Monthly plans past the trial can be paused for 1, 2, 3, 6 or 9 months instead (annual plans cannot). Payroll accounts cannot be paused online: clicking Pause Account opens a chat with the Buddy Punch team. Source: [docs.buddypunch.com/en/articles/4857860-how-to-process-a-...](https://docs.buddypunch.com/en/articles/4857860-how-to-process-a-pause-or-seasonal-hold), read December 9, 2026.
 
 Each line below is dated and links the Buddy Punch page it came from; where a page was silent or could not be read, this page says so. Your own Buddy Punch agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -15,29 +15,29 @@ Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need
 
 ## How Buddy Punch says to cancel
 
-Subscriptions renew until cancelled. An administrator goes to Settings > Billing on a desktop, clicks Cancel Account, gives feedback, clicks Complete Cancellation, then Confirm & Cancel. No payroll-specific cancellation steps are given. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+Subscriptions renew until cancelled. An administrator goes to Settings > Billing on a desktop, clicks Cancel Account, gives feedback, clicks Complete Cancellation, then Confirm & Cancel. No payroll-specific cancellation steps are given. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 9, 2026.
 
-Monthly plans past the trial can be paused for 1, 2, 3, 6 or 9 months instead (annual plans cannot). Payroll accounts cannot be paused online: clicking Pause Account opens a chat with the Buddy Punch team. Source: [docs.buddypunch.com/en/articles/4857860-how-to-process-a-...](https://docs.buddypunch.com/en/articles/4857860-how-to-process-a-pause-or-seasonal-hold), read December 7, 2026.
+Monthly plans past the trial can be paused for 1, 2, 3, 6 or 9 months instead (annual plans cannot). Payroll accounts cannot be paused online: clicking Pause Account opens a chat with the Buddy Punch team. Source: [docs.buddypunch.com/en/articles/4857860-how-to-process-a-...](https://docs.buddypunch.com/en/articles/4857860-how-to-process-a-pause-or-seasonal-hold), read December 9, 2026.
 
 ## Notice and fees Buddy Punch states
 
-No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 9, 2026.
 
-Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 9, 2026.
 
 The notice and any fee that apply to a business are the ones in its own Buddy Punch agreement.
 
 ## Your records and your employees' access after you cancel Buddy Punch
 
-After the paid period ends, access is restricted and you cannot view or export your data yourself; account data is kept up to 12 months after cancellation, then deleted (sooner on request). The Terms of Use (updated November 12, 2026) add that the customer may ask Buddy Punch for reasonable help retrieving or exporting data. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+After the paid period ends, access is restricted and you cannot view or export your data yourself; account data is kept up to 12 months after cancellation, then deleted (sooner on request). The Terms of Use (updated November 12, 2026) add that the customer may ask Buddy Punch for reasonable help retrieving or exporting data. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 9, 2026.
 
-A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 7, 2026.
+A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Buddy Punch
 
-Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 
@@ -79,29 +79,29 @@ Each line repeats a reading above.
 
 What Buddy Punch's own pages said about notice and fees:
 
-No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 9, 2026.
 
-Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Buddy Punch?
 
 What Buddy Punch's own pages said about records and forms after a customer cancels:
 
-After the paid period ends, access is restricted and you cannot view or export your data yourself; account data is kept up to 12 months after cancellation, then deleted (sooner on request). The Terms of Use (updated November 12, 2026) add that the customer may ask Buddy Punch for reasonable help retrieving or exporting data. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+After the paid period ends, access is restricted and you cannot view or export your data yourself; account data is kept up to 12 months after cancellation, then deleted (sooner on request). The Terms of Use (updated November 12, 2026) add that the customer may ask Buddy Punch for reasonable help retrieving or exporting data. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 9, 2026.
 
-A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 7, 2026.
+A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 9, 2026.
 
 What Buddy Punch's own pages said about who files after a customer leaves:
 
-Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 9, 2026.
 
 ### How much notice does Buddy Punch ask for?
 
 Buddy Punch's pages put notice and fees together, so the readings are the same ones:
 
-No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 7, 2026.
+No notice period stated; the pricing FAQ says there are no termination fees. The account stays usable to the end of the paid period, and there are no refunds for partial usage. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), read December 9, 2026.
 
-Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 7, 2026.
+Fee schedule: $300 for "tax returns filed for employers no longer using the service", charged if payroll services end before year-end yet Buddy Punch is required to file year-end taxes. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 9, 2026.
 
 The notice that binds a business is the one in its own Buddy Punch agreement, which this site has not read.
 

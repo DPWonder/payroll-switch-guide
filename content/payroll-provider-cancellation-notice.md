@@ -7,7 +7,7 @@ dated: reading
 checked: 2026-12-07
 description: The notice period and contract terms 19 payroll providers' own pages and terms state for cancelling: 90, 60 or 30 days, or none named. Dated and linked.
 ---
-On December 7, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026).
+On December 9, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 9, 2026).
 
 A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
 

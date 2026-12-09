@@ -45,6 +45,8 @@ A step list says what to do, not how long it takes or what to bring. Those readi
 - Telling employees: [Do I have to tell employees I'm changing payroll providers?](/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
 - What to ask the new provider: [What questions do I ask when switching payroll providers?](/questions-to-ask-when-switching-payroll-providers/)
 
+An accountant or bookkeeper moving a client's payroll can see what each provider's own accountant programme offers on [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](/payroll-provider-programs-for-accountants-and-bookkeepers/)
+
 ## The IRS lines that apply to every list
 
 These lines are from the IRS pages this site reads. No provider's list changes them.

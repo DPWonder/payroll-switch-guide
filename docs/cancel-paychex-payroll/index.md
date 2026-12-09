@@ -1,11 +1,11 @@
 # What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
+On December 9, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
 Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -15,27 +15,27 @@ Switching to Paychex: [How do I switch to Paychex, and what does it need from my
 
 ## How Paychex says to cancel
 
-Not stated: no page with steps for cancelling Paychex payroll was found on paychex.com. Its switching page has a general answer on ending a payroll contract (review your terms, a charge may apply if you end before the contract ends, contact the company) that is not written about leaving Paychex. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
+Not stated: no page with steps for cancelling Paychex payroll was found on paychex.com. Its switching page has a general answer on ending a payroll contract (review your terms, a charge may apply if you end before the contract ends, contact the company) that is not written about leaving Paychex. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 
 ## Notice and fees Paychex states
 
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Paychex
 
-Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 7, 2026.
+Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Paychex
 
-Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
-Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
+Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -76,9 +76,9 @@ Each line repeats a reading above.
 
 No public Paychex page set out a cancellation policy for payroll customers. What Paychex's own pages said about notice and fees:
 
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
 The policy that binds a business is the one in its own Paychex service agreement, which this site has not read.
 
@@ -86,21 +86,21 @@ The policy that binds a business is the one in its own Paychex service agreement
 
 What Paychex's own pages said about notice and fees:
 
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 7, 2026.
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Paychex?
 
 What Paychex's own pages said about records and forms after a customer cancels:
 
-Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 7, 2026.
+Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 9, 2026.
 
 What Paychex's own pages said about who files after a customer leaves:
 
-Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 7, 2026.
+Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
-Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 7, 2026.
+Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 
 ## Sources
 

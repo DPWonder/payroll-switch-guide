@@ -7,11 +7,11 @@ The full text of 13 pages, one after another. Every page: https://payrollswitchg
 # How do I cancel QuickBooks Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-quickbooks-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+On December 9, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
-Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 ## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
 
@@ -39,29 +39,29 @@ Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and wha
 
 ## How QuickBooks Payroll says to cancel
 
-QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
-Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 ## Notice and fees QuickBooks Payroll states
 
-Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
-Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel QuickBooks Payroll
 
-QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave QuickBooks Payroll
 
-Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
-If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -103,29 +103,29 @@ Each line repeats a reading above.
 
 What QuickBooks Payroll's own pages said about notice and fees:
 
-Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
-Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 7, 2026.
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling QuickBooks Payroll?
 
 What QuickBooks Payroll's own pages said about records and forms after a customer cancels:
 
-QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 What QuickBooks Payroll's own pages said about who files after a customer leaves:
 
-Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
-If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 ### How do I cancel QuickBooks Payroll?
 
 What QuickBooks Payroll's own pages said about how a customer cancels:
 
-QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
-Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
+Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 The same steps, in order, are under "Cancelling QuickBooks Payroll in order" above. The notice that binds a business is the one in its own QuickBooks Payroll agreement, which this site has not read.
 
@@ -149,11 +149,11 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Remote Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-remote-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Remote's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+On December 9, 2026, Remote's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-Help article on cancelling a Remote contract (shown as updated over 1 year ago) is written for employees hired through Remote: all must be off-boarded, Remote processes final salary and payslip, confirms by email and issues the final invoice. It gives no steps for payroll-only customers. Source: [support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract), read December 7, 2026.
+Help article on cancelling a Remote contract (shown as updated over 1 year ago) is written for employees hired through Remote: all must be off-boarded, Remote processes final salary and payslip, confirms by email and issues the final invoice. It gives no steps for payroll-only customers. Source: [support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract), read December 9, 2026.
 
 Each line below is dated and links the Remote page it came from; where a page was silent or could not be read, this page says so. Your own Remote agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -163,31 +163,31 @@ Switching to Remote: [How do I switch to Remote, and what does it need from my o
 
 ## How Remote says to cancel
 
-Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-Help article on cancelling a Remote contract (shown as updated over 1 year ago) is written for employees hired through Remote: all must be off-boarded, Remote processes final salary and payslip, confirms by email and issues the final invoice. It gives no steps for payroll-only customers. Source: [support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract), read December 7, 2026.
+Help article on cancelling a Remote contract (shown as updated over 1 year ago) is written for employees hired through Remote: all must be off-boarded, Remote processes final salary and payslip, confirms by email and issues the final invoice. It gives no steps for payroll-only customers. Source: [support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract), read December 9, 2026.
 
 ## Notice and fees Remote states
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Remote
 
-A company account can be deleted only if nobody invited to it has logged in. Where an employee was hired, Remote says it cannot delete all personal data; it archives the profile and erases data in line with the statutory requirements of the worker's jurisdiction. Source: [support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account), read December 7, 2026.
+A company account can be deleted only if nobody invited to it has logged in. Where an employee was hired, Remote says it cannot delete all personal data; it archives the profile and erases data in line with the statutory requirements of the worker's jurisdiction. Source: [support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account), read December 9, 2026.
 
-Not stated: the Payroll Services terms do not say how long payroll records or tax forms stay available after the service ends. They say using the platform does not relieve the customer of its own legal duty to keep payroll records. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Not stated: the Payroll Services terms do not say how long payroll records or tax forms stay available after the service ends. They say using the platform does not relieve the customer of its own legal duty to keep payroll records. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Remote
 
-Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -228,31 +228,31 @@ Each line repeats a reading above.
 
 What Remote's own pages said about notice and fees:
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Remote?
 
 What Remote's own pages said about records and forms after a customer cancels:
 
-A company account can be deleted only if nobody invited to it has logged in. Where an employee was hired, Remote says it cannot delete all personal data; it archives the profile and erases data in line with the statutory requirements of the worker's jurisdiction. Source: [support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account), read December 7, 2026.
+A company account can be deleted only if nobody invited to it has logged in. Where an employee was hired, Remote says it cannot delete all personal data; it archives the profile and erases data in line with the statutory requirements of the worker's jurisdiction. Source: [support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account), read December 9, 2026.
 
-Not stated: the Payroll Services terms do not say how long payroll records or tax forms stay available after the service ends. They say using the platform does not relieve the customer of its own legal duty to keep payroll records. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Not stated: the Payroll Services terms do not say how long payroll records or tax forms stay available after the service ends. They say using the platform does not relieve the customer of its own legal duty to keep payroll records. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
 What Remote's own pages said about who files after a customer leaves:
 
-Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Not stated: the Payroll Services terms do not say who files the quarter's returns or the year's W-2s after a payroll customer leaves. The cancellation help article does not mention tax filings. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
 ### How much notice does Remote ask for?
 
 Remote's pages put notice and fees together, so the readings are the same ones:
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 7, 2026.
+General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
 The notice that binds a business is the one in its own Remote agreement, which this site has not read.
 
@@ -276,11 +276,11 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Rippling payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-rippling-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+On December 9, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
-A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
 Each line below is dated and links the Rippling page it came from; where a page was silent or could not be read, this page says so. Your own Rippling agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -290,25 +290,25 @@ Switching to Rippling: [How do I switch to Rippling, and what does it need from 
 
 ## How Rippling says to cancel
 
-Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
-A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+A customer can deactivate its Rippling account at any time with the tools in the product, but the terms say that is not a termination of the agreement: the agreement and the Order Form keep applying until the end of the current subscription term. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
 ## Notice and fees Rippling states
 
-At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Rippling
 
-Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Rippling
 
-From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -349,23 +349,23 @@ Each line repeats a reading above.
 
 What Rippling's own pages said about notice and fees:
 
-At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Rippling?
 
 What Rippling's own pages said about records and forms after a customer cancels:
 
-Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+Payroll Services Additional Terms (last updated October 29, 2026): on termination of the Payroll Services the customer loses the ability to access account information and historical data stored with Rippling, and is responsible for downloading all of it before termination. The terms say a termination may not be reversible. How long Rippling keeps the data is not stated. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 9, 2026.
 
 What Rippling's own pages said about who files after a customer leaves:
 
-From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 7, 2026.
+From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 9, 2026.
 
 ### How much notice does Rippling ask for?
 
 Rippling's pages put notice and fees together, so the readings are the same ones:
 
-At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 7, 2026.
+At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
 The notice that binds a business is the one in its own Rippling agreement, which this site has not read.
 
@@ -387,11 +387,11 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Square Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-square-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+On December 9, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
-Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
 Each line below is dated and links the Square Payroll page it came from; where a page was silent or could not be read, this page says so. Your own Square Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -401,31 +401,31 @@ Switching to Square Payroll: [How do I switch to Square Payroll, and what does i
 
 ## How Square Payroll says to cancel
 
-In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
-Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+Instead of closing, Square Payroll can be paused for up to 9 months with no charge. It resumes when you send a pay run or when the 9 months end, and Square Payroll keeps filing taxes for you while paused. Employees are not to be paid outside Square Payroll during a pause. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
 ## Notice and fees Square Payroll states
 
-General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 9, 2026.
 
-Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Square Payroll
 
-General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 9, 2026.
 
-Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 7, 2026.
+Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Square Payroll
 
-Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
-Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
+Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -466,31 +466,31 @@ Each line repeats a reading above.
 
 What Square Payroll's own pages said about notice and fees:
 
-General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 9, 2026.
 
-Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Square Payroll?
 
 What Square Payroll's own pages said about records and forms after a customer cancels:
 
-General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+General Terms (last updated October 27, 2026): once an account or service is terminated, Square may, but has no obligation to, delete your information and account data stored on its servers. No retention period is given. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 9, 2026.
 
-Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 7, 2026.
+Deactivated team members can reach payroll documents such as tax forms and paystubs only through their Square Payroll employee dashboard. The article does not say whether this continues after the employer closes its Square Payroll account. Source: [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 9, 2026.
 
 What Square Payroll's own pages said about who files after a customer leaves:
 
-Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
-Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 7, 2026.
+Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 9, 2026.
 
 ### How much notice does Square Payroll ask for?
 
 Square Payroll's pages put notice and fees together, so the readings are the same ones:
 
-General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 7, 2026.
+General Terms (last updated October 27, 2026): you can end the terms by deactivating your Square Account at any time. No notice period or termination fee is named in the termination sections. Source: [squareup.com/us/en/legal/general/ua](https://squareup.com/us/en/legal/general/ua), read December 9, 2026.
 
-Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 7, 2026.
+Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
 The notice that binds a business is the one in its own Square Payroll agreement, which this site has not read.
 
@@ -514,11 +514,11 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel SurePayroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-surepayroll-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+On December 9, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
-Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 9, 2026.
 
 Each line below is dated and links the SurePayroll page it came from; where a page was silent or could not be read, this page says so. Your own SurePayroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -528,25 +528,25 @@ Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need
 
 ## How SurePayroll says to cancel
 
-Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
-Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 9, 2026.
 
 ## Notice and fees SurePayroll states
 
-Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel SurePayroll
 
-Not stated: no public SurePayroll page found says how long an employer or its employees can reach pay records, W-2s or reports after the account is cancelled. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+Not stated: no public SurePayroll page found says how long an employer or its employees can reach pay records, W-2s or reports after the account is cancelled. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave SurePayroll
 
-Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -586,23 +586,23 @@ Each line repeats a reading above.
 
 What SurePayroll's own pages said about notice and fees:
 
-Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling SurePayroll?
 
 What SurePayroll's own pages said about records and forms after a customer cancels:
 
-Not stated: no public SurePayroll page found says how long an employer or its employees can reach pay records, W-2s or reports after the account is cancelled. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 7, 2026.
+Not stated: no public SurePayroll page found says how long an employer or its employees can reach pay records, W-2s or reports after the account is cancelled. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 9, 2026.
 
 What SurePayroll's own pages said about who files after a customer leaves:
 
-Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
 ### How much notice does SurePayroll ask for?
 
 SurePayroll's pages put notice and fees together, so the readings are the same ones:
 
-Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 7, 2026.
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
 The notice that binds a business is the one in its own SurePayroll agreement, which this site has not read.
 
@@ -626,9 +626,9 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Toast Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-toast-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+On December 9, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 Each line below is dated and links the Toast Payroll page it came from; where a page was silent or could not be read, this page says so. Your own Toast Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -638,21 +638,21 @@ Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it 
 
 ## How Toast Payroll says to cancel
 
-To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 ## Notice and fees Toast Payroll states
 
-The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Toast Payroll
 
-Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
+Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
-Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 7, 2026.
+Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
 
-Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 7, 2026.
+Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -699,17 +699,17 @@ Each line repeats a reading above.
 
 What Toast Payroll's own pages said about notice and fees:
 
-The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Toast Payroll?
 
 What Toast Payroll's own pages said about records and forms after a customer cancels:
 
-Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 7, 2026.
+Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
-Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 7, 2026.
+Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
 
-Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 7, 2026.
+Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 9, 2026.
 
 What Toast Payroll's own pages said about who files after a customer leaves:
 
@@ -719,7 +719,7 @@ Toast files the year's W-2s when the customer used Toast Payroll for the full ye
 
 Toast Payroll's pages put notice and fees together, so the readings are the same ones:
 
-The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 7, 2026.
+The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 The notice that binds a business is the one in its own Toast Payroll agreement, which this site has not read.
 
@@ -743,11 +743,11 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel TriNet, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-trinet-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+On December 9, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 9, 2026.
 
-HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
 Each line below is dated and links the TriNet page it came from; where a page was silent or could not be read, this page says so. Your own TriNet agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -757,33 +757,33 @@ Switching to TriNet: [How do I switch to TriNet, and what does it need from my o
 
 ## How TriNet says to cancel
 
-HR Platform and HR Plus (not the PEO): the Master Subscription Agreement says to tell TriNet of non-renewal at least 30 days before the monthly or annual renewal date, through TriNet's notices page. Otherwise it says services are not cancelable. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus (not the PEO): the Master Subscription Agreement says to tell TriNet of non-renewal at least 30 days before the monthly or annual renewal date, through TriNet's notices page. Otherwise it says services are not cancelable. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 7, 2026.
+Not stated: TriNet's legal pages, FAQs, support page and PEO articles give no steps for ending PEO service. Its article on PEO agreements says the agreement itself should explain how not to renew. The support page lists clients@trinet.com and 800.638.0461 for company admins. Source: [trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement), read December 9, 2026.
 
 ## Notice and fees TriNet states
 
-HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel TriNet
 
-HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 7, 2026.
+Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave TriNet
 
-TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 9, 2026.
 
-HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -824,33 +824,33 @@ Each line repeats a reading above.
 
 What TriNet's own pages said about notice and fees:
 
-HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling TriNet?
 
 What TriNet's own pages said about records and forms after a customer cancels:
 
-HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 7, 2026.
+Not stated for a company that has left the PEO. The support page says PEO employees reach W-2s, prior years included, at login.TriNet.com under Money > Taxes; the mobile app is not open to terminated worksite employees. No fee or retention period is given. Source: [trinet.com/support](https://www.trinet.com/support), read December 9, 2026.
 
 What TriNet's own pages said about who files after a customer leaves:
 
-TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 7, 2026.
+TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 9, 2026.
 
-HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
 ### How much notice does TriNet ask for?
 
 TriNet's pages put notice and fees together, so the readings are the same ones:
 
-HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 7, 2026.
+HR Platform and HR Plus (not the PEO): first term is 12 months unless the order says otherwise. Monthly terms renew by 1 month and annual terms by 12 months unless non-renewal is given 30 days ahead. Fees are not refundable, and all amounts owed fall due at once on termination. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 
-Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 7, 2026.
+Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
 
 The notice that binds a business is the one in its own TriNet agreement, which this site has not read.
 
@@ -874,11 +874,11 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Wave Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-wave-payroll/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Wave Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+On December 9, 2026, Wave Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
-Instead of cancelling, payroll can be paused on a limited-access subscription for up to 6 months at a time; when it ends, the full-access fee is charged again. Source: [support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription), read December 7, 2026.
+Instead of cancelling, payroll can be paused on a limited-access subscription for up to 6 months at a time; when it ends, the full-access fee is charged again. Source: [support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription), read December 9, 2026.
 
 Each line below is dated and links the Wave Payroll page it came from; where a page was silent or could not be read, this page says so. Your own Wave Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -888,31 +888,31 @@ Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it ne
 
 ## How Wave Payroll says to cancel
 
-Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
-Instead of cancelling, payroll can be paused on a limited-access subscription for up to 6 months at a time; when it ends, the full-access fee is charged again. Source: [support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription), read December 7, 2026.
+Instead of cancelling, payroll can be paused on a limited-access subscription for up to 6 months at a time; when it ends, the full-access fee is charged again. Source: [support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription), read December 9, 2026.
 
 ## Notice and fees Wave Payroll states
 
-No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Your records and your employees' access after you cancel Wave Payroll
 
-At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Wave Payroll
 
-Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 9, 2026.
 
-Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 9, 2026.
 
-If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 9, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -952,29 +952,29 @@ Each line repeats a reading above.
 
 What Wave Payroll's own pages said about notice and fees:
 
-No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Wave Payroll?
 
 What Wave Payroll's own pages said about records and forms after a customer cancels:
 
-At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
-Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 7, 2026.
+Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 
 What Wave Payroll's own pages said about who files after a customer leaves:
 
-Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 9, 2026.
 
-Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 9, 2026.
 
-If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 7, 2026.
+If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 9, 2026.
 
 ### How much notice does Wave Payroll ask for?
 
 Wave Payroll's pages put notice and fees together, so the readings are the same ones:
 
-No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 7, 2026.
+No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
 The notice that binds a business is the one in its own Wave Payroll agreement, which this site has not read.
 
@@ -1269,17 +1269,17 @@ Employees' bank details have to reach the new provider, either moved over by the
 
 - Regulation E, 12 CFR 1005.10(e)(2), says no financial institution or other person may require a consumer to open an account for electronic fund transfers with a particular institution as a condition of employment. Its official interpretation says an employer may not require employees to receive salary by direct deposit to any particular institution; it may require direct deposit if employees choose the receiving institution, or offer deposit at an institution it designates alongside another way to be paid, such as check or cash. Source: [CFPB, consumerfinance.gov/rules-policy/regulations/1005/10](https://www.consumerfinance.gov/rules-policy/regulations/1005/10/).
 
-OnPay's help article on switching, read December 7, 2026, said employee direct deposits show the employer's company name ([onpay.com](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay)).
+OnPay's help article on switching, read December 9, 2026, said employee direct deposits show the employer's company name ([onpay.com](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay)).
 
 ## What payroll providers' own pages say to tell employees
 
 Two providers' switching guides spell out what to tell employees. Gusto:
 
-Step 7 of Gusto's guide to switching payroll providers (published July 21, 2026) says to tell employees when the change will occur, whether the pay schedule or payday will change, how they will reach paystubs and tax forms, and what they must do. It says employees may need to create a new account; confirm name, address and Social Security number; review withholding elections; re-enter or confirm bank information; review benefit deductions; and download records from the old system. It gives a sample message, and says not to promise that direct deposit, deductions or other information will stay unchanged until the new setup has been verified. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 8, 2026.
+Step 7 of Gusto's guide to switching payroll providers (published July 21, 2026) says to tell employees when the change will occur, whether the pay schedule or payday will change, how they will reach paystubs and tax forms, and what they must do. It says employees may need to create a new account; confirm name, address and Social Security number; review withholding elections; re-enter or confirm bank information; review benefit deductions; and download records from the old system. It gives a sample message, and says not to promise that direct deposit, deductions or other information will stay unchanged until the new setup has been verified. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 9, 2026.
 
 SurePayroll:
 
-Step 6 of SurePayroll's guide to switching providers says to tell the team when the switch happens and what changes for them: where to find pay stubs, any shift in direct deposit timing, and how to reach the new employee self-service portal. Its FAQ says employees are paid on schedule, direct deposit details transfer to the new system, and what may change is where they log in for pay stubs or benefits; it says to notify the team before the go-live date. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 8, 2026.
+Step 6 of SurePayroll's guide to switching providers says to tell the team when the switch happens and what changes for them: where to find pay stubs, any shift in direct deposit timing, and how to reach the new employee self-service portal. Its FAQ says employees are paid on schedule, direct deposit details transfer to the new system, and what may change is where they log in for pay stubs or benefits; it says to notify the team before the go-live date. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
 
 Other providers' switching guides list telling employees as one step without saying what to tell them. Each line is what the provider's page said, with the day it was read:
 
@@ -1408,11 +1408,11 @@ Signing the form does not hand over the duty. The IRS pages say:
 
 How to look at the deposits yourself is on [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 
-What Rippling's own pages say it does with the old provider's year-to-date payroll data: Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 7, 2026.
+What Rippling's own pages say it does with the old provider's year-to-date payroll data: Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
 
-Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 7, 2026.
+Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
 
-Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 7, 2026. How a switch to Rippling runs, in its own words, is on [How do I switch to Rippling?](https://payrollswitchguide.com/switch-to-rippling/)
+Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 9, 2026. How a switch to Rippling runs, in its own words, is on [How do I switch to Rippling?](https://payrollswitchguide.com/switch-to-rippling/)
 
 ## Who should not switch now
 
@@ -1454,9 +1454,9 @@ This page is information, not tax, legal or payroll advice.
 # Do I need a parallel payroll run when I switch payroll providers?
 
 Source: https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 8, 2026, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the 19 payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 9, 2026, no IRS page this site has read required a parallel payroll run or mentioned one; the step comes from the providers. That day, 9 of the 19 payroll providers whose own public pages this site reads put a test, practice or parallel payroll before the first live one: Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for the other 10 did not mention one ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The providers do not all use the words the same way, so each one's own wording is below. No IRS page this site has read mentions a test or parallel payroll. This page lists what each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -1467,13 +1467,13 @@ Each line is that provider's own wording, with the page and the day it was read.
 | Provider | What its page calls it | When its page puts it | What is compared, or what it needs | Source, read |
 |---|---|---|---|---|
 | [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | A test or parallel payroll | Step 6 of 8: after verifying the migrated data, before telling employees. Its offer page shows "Day 7-10 setup and review with test payrolls" | Draft calculations only, not the same live payroll through both providers | [Gusto's guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 6, 2026; [offer page](https://gusto.com/go/limited-time-migration), read December 7, 2026 |
-| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | A test (mock) payroll; a practice payroll | Last step of the setup wizard, after the tax takeover date; the blog's timeline gives the payroll test 1-3 business days | Avoid running payroll in both systems | [Patriot's getting-started article](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll) and [blog guide](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 7, 2026 |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | A test (mock) payroll; a practice payroll | Last step of the setup wizard, after the tax takeover date; the blog's timeline gives the payroll test 1-3 business days | Avoid running payroll in both systems | [Patriot's getting-started article](https://help.patriotsoftware.com/en/articles/15383818-getting-started-with-patriot-software-payroll) and [blog guide](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 9, 2026 |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | An off-cycle test payroll | Before the first live payroll; cut over at the start of a pay period, not mid-cycle | Nothing extra charged for additional (off-cycle) runs | [SurePayroll's switching article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 7, 2026 |
 | [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | A full parallel payroll (two is better) | About four weeks before go-live, with a final parallel run at three weeks out | Not stated on the blog | [Rippling blog](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 7, 2026 |
-| [Remote](https://payrollswitchguide.com/switch-to-remote/) | A parallel run, test run or simulation | Go-live during the tax year: the month before go-live, alongside the current provider. Go-live at the start of the tax year: a test run on a sample payroll from the previous year | The results are compared; no payments are made in the parallel run | [Remote's implementation article](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 7, 2026 |
-| [Deel](https://payrollswitchguide.com/switch-to-deel/) | A parallel run | After a data audit, before go-live | A gross-to-net report and payslips from the current system (its Global Payroll article; not said to apply to US self-serve) | [Deel blog](https://www.deel.com/blog/switching-payroll-companies/) and [Parallel Payroll article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll), read December 7, 2026 |
-| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | A parallel payroll; a comparison payroll run | Between gathering data and going live; a mid-quarter switch needs a parallel run and extra reconciliation time | Its implementation team handles parallel processing | [Paycor's article](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) and [implementation page](https://www.paycor.com/implementation-onboarding/), read December 7, 2026 |
-| [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | Scenario testing, then a parallel payroll run | Steps 6 and 7 of 11, before training and the first live payroll | Not stated in the step list | [Paycom's conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 7, 2026 |
+| [Remote](https://payrollswitchguide.com/switch-to-remote/) | A parallel run, test run or simulation | Go-live during the tax year: the month before go-live, alongside the current provider. Go-live at the start of the tax year: a test run on a sample payroll from the previous year | The results are compared; no payments are made in the parallel run | [Remote's implementation article](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), read December 9, 2026 |
+| [Deel](https://payrollswitchguide.com/switch-to-deel/) | A parallel run | After a data audit, before go-live | A gross-to-net report and payslips from the current system (its Global Payroll article; not said to apply to US self-serve) | [Deel blog](https://www.deel.com/blog/switching-payroll-companies/) and [Parallel Payroll article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll), read December 9, 2026 |
+| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | A parallel payroll; a comparison payroll run | Between gathering data and going live; a mid-quarter switch needs a parallel run and extra reconciliation time | Its implementation team handles parallel processing | [Paycor's article](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) and [implementation page](https://www.paycor.com/implementation-onboarding/), read December 9, 2026 |
+| [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | Scenario testing, then a parallel payroll run | Steps 6 and 7 of 11, before training and the first live payroll | Not stated in the step list | [Paycom's conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026 |
 | [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/) | Test payroll runs, with dual maintenance of the old system | Part of its Elevate Implementation managed setup service | Price not stated | [Paylocity's Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 7, 2026 |
 
 ## What each provider's own pages said
@@ -1488,14 +1488,14 @@ The first seven were first read on December 2, 2026; the date of each provider's
 - [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): its [Elevate Implementation page](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/) listed test payroll runs and dual maintenance of the old system as parts of a managed setup service. The price was not stated.
 - [Deel](https://payrollswitchguide.com/switch-to-deel/): a [Deel blog post](https://www.deel.com/blog/switching-payroll-companies/) listed a parallel run among Deel's own steps, after a data audit and before go-live. Its [Parallel Payroll help article](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll) is written for its Global Payroll implementation and was not said to apply to US self-serve; it asks for a gross-to-net report and payslips from the current payroll system.
 
-- [Paycor](https://payrollswitchguide.com/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read December 7, 2026).
-- [Paycom](https://payrollswitchguide.com/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read December 7, 2026).
+- [Paycor](https://payrollswitchguide.com/switch-to-paycor/): its [article on switching payroll companies](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) listed running a parallel payroll among its 8 steps, between gathering data and going live, and said its implementation team handles data migration and parallel processing (read December 9, 2026).
+- [Paycom](https://payrollswitchguide.com/switch-to-paycom/): its [payroll conversion checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) listed scenario testing and a parallel payroll run among its 11 steps, before training and the first live payroll (read December 9, 2026).
 
 Pages read that did not mention a test or parallel payroll: ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll, Buddy Punch. That does not mean they do not offer one; ask the provider.
 
 ## Running live payroll in two systems at once
 
-Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading (read December 7, 2026): [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
+Two of the providers above set a test apart from a second live payroll: Gusto's guides warn against running the same live payroll through both providers, and Patriot's blog guide says to avoid running payroll in both systems. A third reading (read December 9, 2026): [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/)'s [amendment service FAQ](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) said the service does not support amendments for concurrent payroll, which it described as running payroll through two payroll companies at the same time.
 
 The IRS readings this site holds do not mention a test or parallel payroll. Two of them are about reporting the same wages only once:
 
@@ -1521,7 +1521,7 @@ Remote's implementation article describes it as processing the month before go-l
 
 ### Is a parallel payroll run required, and which providers mention one?
 
-No IRS page this site has read requires one. On December 8, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
+No IRS page this site has read requires one. On December 9, 2026, this site's readings held a mention of a test, practice or parallel payroll for Gusto, Patriot Software, SurePayroll, Rippling, Remote, Paylocity, Deel, Paycor and Paycom. The pages read for ADP, Paychex, QuickBooks Payroll, OnPay, Justworks, Square Payroll, TriNet, Wave Payroll, Toast Payroll and Buddy Punch did not mention one.
 
 ### Can I run live payroll with both providers at the same time as a test?
 

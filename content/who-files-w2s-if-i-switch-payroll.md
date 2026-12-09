@@ -69,6 +69,8 @@ A professional employer organization (PEO) is a different case, because it may r
 
 - {{official:one_941_per_quarter,1}}
 
+An accountant or bookkeeper handling year-end for several clients can see each provider's own accountant programme on [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](/payroll-provider-programs-for-accountants-and-bookkeepers/)
+
 ## Who should not switch now
 
 - An employer that has not asked the old provider, in writing, whether it will still file the fourth-quarter Form 941, the Form 940 and the 2026 W-2s after the account is closed, and at what cost.

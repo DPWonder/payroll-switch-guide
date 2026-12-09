@@ -28,7 +28,7 @@ problems = []
 
 # every dollar figure and every "N days / weeks" on a hand-written page must exist in a reading (no figures from memory)
 readings = ""
-for f in list((ROOT / "research" / "providers").glob("*.csv")) + [ROOT / "research" / "official.csv"]:
+for f in list((ROOT / "research" / "providers").glob("*.csv")) + [ROOT / "research" / "official.csv", ROOT / "research" / "pricing-history.csv"]:  # history lines quote dated past readings
     if f.exists():
         readings += f.read_text() + "\n"
 readings_norm = readings.replace(",", "")

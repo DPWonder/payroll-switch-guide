@@ -1,9 +1,9 @@
 # What do payroll providers charge to pay only 1099 contractors?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
-Checked: 2026-12-08
+Checked: 2026-12-09
 
-On December 7, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 7, 2026).
+On December 9, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026).
 
 Several providers' pages tie contractor pay to a year-end form, Form 1099-NEC, which is why the question comes up most in December and January. The providers this site reads price contractors in three ways: a plan only for contractors, a per-contractor fee inside an ordinary payroll plan, or an add-on. This page lists what each provider's own page said, with the date read and a link. It does not work out a total for any business, and it is information, not tax, legal or payroll advice; whether a worker is a contractor or an employee is a question for your accountant.
 
