@@ -440,8 +440,8 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "switch-from-gusto-to-paychex": {
-  "hash": "30618dcf85e4a2d6e08e326b3f6ed300",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "6f61efde5244d092af4fba03f94c69c6",
+  "modified": "2026-12-09T06:34:07-08:00"
  },
  "switch-from-gusto-to-quickbooks-payroll": {
   "hash": "b122b908e198337c8710b6bc2cc5aa28",
@@ -500,8 +500,8 @@
   "modified": "2026-12-08T12:16:12-08:00"
  },
  "switch-from-quickbooks-payroll-to-adp": {
-  "hash": "0fe52b07494c1389dcba636817baa2ed",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "3a00f2cd68ff144c92f7607c7983049e",
+  "modified": "2026-12-09T06:34:07-08:00"
  },
  "switch-from-quickbooks-payroll-to-gusto": {
   "hash": "c0ecf6a1783dd7e9788060055ec938dc",

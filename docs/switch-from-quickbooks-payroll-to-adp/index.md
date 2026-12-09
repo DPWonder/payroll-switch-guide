@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-adp/
 Checked: 2026-12-08
+Updated: 2026-12-09
 
 On December 7, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026.
 
@@ -10,6 +11,18 @@ Only the Master Administrator or Company Administrator sees the cancel option; i
 Each line below is dated and links the QuickBooks Payroll or ADP page it came from; where a page was silent, this page says so. It ranks neither, and your own QuickBooks Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Each provider in full: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/) and [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). The other direction: [How do I switch from ADP to QuickBooks Payroll?](https://payrollswitchguide.com/switch-from-adp-to-quickbooks-payroll/). Cancelling QuickBooks Payroll alone: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/).
+
+## QuickBooks Payroll to ADP, in order, from both providers' own pages
+
+In short: Intuit's cancel article says to finish the final payroll and print reports before cancelling, and that payroll data stays reachable until one year after cancelling. ADP's RUN article says a mid-year or mid-quarter move needs year-to-date wages, taxes and deductions, and may take a few weeks. The order below puts those statements together; each step names the page it comes from.
+
+1. **Pick the quarter ADP takes over.** ADP's RUN article says you can switch at any point in the year, and that a start-of-year or start-of-quarter switch has less history to carry over ([ADP: switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026).
+2. **Export this year's payroll reports from QuickBooks.** ADP's RUN article lists what it needs: business information (legal name, address, tax IDs), employee details, recent payroll data (year-to-date wages, taxes, deductions) and bank account information; it names no QuickBooks report. Intuit's article says to export and save copies of your reports ([Intuit: cancel QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026).
+3. **Set up RUN while QuickBooks still runs payroll.** ADP's switching page gives three steps: share a few details and ADP tells you which forms and documents to provide, implementation experts guide you through the transition, then ADP confirms you are ready ([ADP: switching to ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026). The same page says most businesses can switch in a few days; the RUN article says a mid-year or mid-quarter move may take a few weeks.
+4. **Run the final QuickBooks payroll, print reports, then cancel.** Intuit's article says to finish and process the final payroll and print reports, then cancel under Settings > Subscriptions and billing and fill in the online form, which cannot be changed once sent. Only the Master Administrator or Company Administrator sees the cancel option. With full service, Intuit pays the tax liabilities when it processes the form, so the bank account stays open until they are debited.
+5. **Decide who prepares the year-end forms.** The same article says Intuit prepares year-end filings and W-2s after cancelling only on request, for a fee it lists. ADP's switching pages do not say who files W-2s or quarterly forms for the part of the year before the switch ([ADP: switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026).
+
+Not stated on the pages read: which QuickBooks report ADP prefers, or how many days before the first ADP payroll setup must be finished. Ask ADP before you cancel QuickBooks Payroll.
 
 ## The switch from QuickBooks Payroll to ADP in order, from their own pages
 
