@@ -179,8 +179,4 @@ Gusto's own page, read December 9, 2026, said: Allowed at any time. Prior provid
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Gusto, from their own pages](https://payrollswitchguide.com/rippling-vs-gusto/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
-
 This page is information, not tax, legal or payroll advice.

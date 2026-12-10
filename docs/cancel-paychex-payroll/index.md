@@ -113,6 +113,6 @@ Every statement from Paychex above links the page of Paychex's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paychex? Paychex to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paychex? Paychex to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

@@ -428,7 +428,7 @@ Every statement from ADP above links the page of ADP's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving ADP? ADP to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving ADP? ADP to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -552,7 +552,7 @@ Every statement from Buddy Punch above links the page of Buddy Punch's it was re
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Buddy Punch? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Buddy Punch? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -673,7 +673,7 @@ Every statement from Deel above links the page of Deel's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Deel? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Deel? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -944,7 +944,7 @@ Every statement from Justworks above links the page of Justworks's it was read f
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Justworks? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Justworks? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1069,7 +1069,7 @@ Every statement from OnPay above links the page of OnPay's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving OnPay? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving OnPay? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1208,7 +1208,7 @@ Every statement from Patriot Software above links the page of Patriot Software's
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Patriot Software? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Patriot Software? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1329,7 +1329,7 @@ Every statement from Paychex above links the page of Paychex's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paychex? Paychex to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paychex? Paychex to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1444,6 +1444,6 @@ Every statement from Paycor above links the page of Paycor's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paycor? How a switch to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paycor? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

@@ -106,4 +106,6 @@ Every statement from Rippling and Justworks above links the provider's own page 
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? Rippling to Gusto, from their own pages](https://payrollswitchguide.com/switch-from-rippling-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

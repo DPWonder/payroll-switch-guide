@@ -163,6 +163,6 @@ Paylocity's own page, read December 9, 2026, said: Says you can change at any po
 
 [Open Paylocity's own page about switching](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? Rippling vs Paylocity, from their own pages](https://payrollswitchguide.com/rippling-vs-paylocity/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

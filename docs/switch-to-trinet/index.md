@@ -142,4 +142,6 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 
 [Open TriNet's own page about switching](https://www.trinet.com/payroll). This is not a referral link. This site earns nothing if you use it.
 
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.

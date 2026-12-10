@@ -164,6 +164,6 @@ ADP's own page, read December 7 and 9, 2026, said: ADP says it can support a mov
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? Rippling vs ADP, from their own pages](https://payrollswitchguide.com/rippling-vs-adp/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

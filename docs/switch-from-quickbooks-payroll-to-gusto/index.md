@@ -125,8 +125,4 @@ Every statement from QuickBooks Payroll and Gusto above links the provider's own
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? QuickBooks Payroll to Rippling, from their own pages](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
-
 This page is information, not tax, legal or payroll advice.

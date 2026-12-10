@@ -185,10 +185,6 @@ Gusto's own page, read December 9, 2026, said: Allowed at any time. Prior provid
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
-[Open Gusto's own page about switching](https://gusto.com/product/solutions/switch-providers). This is not a referral link. This site earns nothing if you use it.
-
-[Still choosing? Rippling vs Gusto, from their own pages](https://payrollswitchguide.com/rippling-vs-gusto/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
-
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -359,7 +355,7 @@ ADP's own page, read December 7 and 9, 2026, said: ADP says it can support a mov
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? Rippling vs ADP, from their own pages](https://payrollswitchguide.com/rippling-vs-adp/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -533,7 +529,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 
 [Open Paychex's own page about switching](https://www.paychex.com/payroll/switch-payroll-companies). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? Rippling vs Paychex, from their own pages](https://payrollswitchguide.com/rippling-vs-paychex/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -707,7 +703,7 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? Rippling vs QuickBooks Payroll, from their own pages](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1088,7 +1084,7 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 
 [Open OnPay's own page about switching](https://onpay.com/payroll/software/switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? Rippling vs OnPay, from their own pages](https://payrollswitchguide.com/rippling-vs-onpay/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1295,7 +1291,7 @@ Justworks's own page, read December 9, 2026, said: PEO: YTD data lets Justworks 
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? Rippling vs Justworks, from their own pages](https://payrollswitchguide.com/rippling-vs-justworks/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1479,5 +1475,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
 [Open Square Payroll's own page about switching](https://squareup.com/us/en/payroll/how-to-switch). This is not a referral link. This site earns nothing if you use it.
+
+[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.

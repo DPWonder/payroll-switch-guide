@@ -105,4 +105,6 @@ Every statement from Rippling above links the page of Rippling's it was read fro
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Leaving Rippling? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
 This page is information, not tax, legal or payroll advice.
