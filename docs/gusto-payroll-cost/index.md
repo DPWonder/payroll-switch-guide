@@ -40,7 +40,7 @@ This site has read Gusto's pages on 8 days, from December 2, 2026 to December 9,
 
 - December 9, 2026: now shown (offer): Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.
 
-Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
+Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every change, before and after, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
 
 ## Any limited-time price or offer Gusto states
 

@@ -125,7 +125,7 @@ These totals add up each provider's listed base and per-person fee only; taxes, 
 
 ## What changed since the last reading
 
-The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)](https://payrollswitchguide.com/data/price-changes.csv), and the week's changes are on [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
+The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)](https://payrollswitchguide.com/data/price-changes.csv), and every change, before and after, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
 
 - December 9, 2026: Gusto: now shown (offer): Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.
 - December 8, 2026: SurePayroll: now shown (offer): Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.

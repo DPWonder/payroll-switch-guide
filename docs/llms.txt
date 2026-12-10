@@ -7,6 +7,8 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 
 ## Start here
 
+- [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/index.md)
+- [Price and offer change log (JSON)](https://payrollswitchguide.com/data/price-changes.json)
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/index.md)
 - [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/index.md)
 - [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md)
@@ -23,6 +25,7 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 - [Price and offer changes (RSS)](https://payrollswitchguide.com/feed.xml): one item each time a provider's own page shows a new price or offer, dated.
 - [Prices by provider (JSON)](https://payrollswitchguide.com/data/prices-by-provider.json): each provider's published plan prices as its own page showed them, with the date read and the link.
 - [Offers today (JSON)](https://payrollswitchguide.com/data/offers-today.json): each offer for new or switching customers a provider's own page stated, with terms, date read and link.
+- [Price and offer change log (JSON)](https://payrollswitchguide.com/data/price-changes.json): every change in a published price or offer, newest first, with date_observed, old_value, new_value and the provider's page.
 
 ## Core pages
 
@@ -66,7 +69,6 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/index.md)
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/index.md)
 - [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/index.md)
-- [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/index.md)
 - [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/index.md)
 - [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/index.md)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/index.md)

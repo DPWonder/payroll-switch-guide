@@ -140,7 +140,7 @@
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "c5cedc0c4f5127980b0a83c42801dc6c",
+  "hash": "f30ab374a27574e466dd304f9c975843",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "how-do-i-pay-employees": {
@@ -192,7 +192,7 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "789c64a8ce1cbe154ecdaf4242637ae4",
+  "hash": "aeaeaa38f3c0fd7762fa6fc97ee09cda",
   "modified": "2026-12-09T22:11:42-08:00"
  },
  "is-there-free-payroll-software": {
@@ -251,12 +251,16 @@
   "hash": "3bac6fa39a6fb8b298f719bd6a2d2090",
   "modified": "2026-12-07T08:41:55-08:00"
  },
+ "payroll-price-changes": {
+  "hash": "8cd937d2fd1592964879f6811c53ec7a",
+  "modified": "2026-12-10T08:53:20-08:00"
+ },
  "payroll-price-changes-this-week": {
   "hash": "2986909551199cc3e6d4c60395380a0c",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "41a4e8da54a6d07e2822679fdbf1ef25",
+  "hash": "44ff5ea16c002015445262a94e5a2c25",
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "payroll-provider-cancellation-notice": {
@@ -296,7 +300,7 @@
   "modified": "2026-12-08T05:45:04-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "36deab7e998e37efa568f7d352425517",
+  "hash": "8738e6b2edc4203865d2be12461b3099",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "remote-payroll-cost": {

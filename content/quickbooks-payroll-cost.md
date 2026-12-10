@@ -31,7 +31,7 @@ Leaving QuickBooks Payroll, step by step from both providers' own pages: [How do
 
 {{cost:quickbooks-payroll,changes}}
 
-Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/) The week's changes are on [What changed in payroll prices and offers this week?](/payroll-price-changes-this-week/)
+Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/) Every change, before and after, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
 ## Any limited-time price or offer QuickBooks Payroll states
 

@@ -338,7 +338,7 @@ if "--built" in sys.argv:
             if not re.search(r"may (?:pay this site a fee|earn a fee)", near):
                 problems.append(f"{p['slug']}: a sponsored link has no disclosure within 300 characters after it")
                 break
-        if p["slug"] in ("offers", "payroll-prices-today") and 'rel="sponsored' in h:
+        if p["slug"] in ("offers", "payroll-prices-today", "payroll-price-changes") and 'rel="sponsored' in h:
             problems.append(f"{p['slug']}: carries a referral link (none allowed on this page)")
         if (d / "index.md").exists() and any(v.get("url") and v["url"] in (d / "index.md").read_text() for v in build.LINKS.values()):
             problems.append(f"{p['slug']}: a raw referral URL is in the Markdown copy")

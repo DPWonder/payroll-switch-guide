@@ -29,7 +29,7 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 ## What changed since the last reading
 
-The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)]({{site}}data/price-changes.csv), and the week's changes are on [What changed in payroll prices and offers this week?](/payroll-price-changes-this-week/)
+The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)]({{site}}data/price-changes.csv), and every change, before and after, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
 {{changes:8}}
 

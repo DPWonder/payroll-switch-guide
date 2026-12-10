@@ -79,7 +79,6 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/)
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
 - [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
-- [What changed in payroll prices and offers this week?](https://payrollswitchguide.com/payroll-price-changes-this-week/)
 - [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 - [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/)
@@ -140,6 +139,7 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 
 - [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every published plan price, with each day's reading kept.
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/) Only offers a provider states on its own page, with its terms and end date.
+- [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/) Every price and offer change, newest first: before, after, the day read and the provider's page.
 - [What would payroll cost each month for my number of employees?](https://payrollswitchguide.com/payroll-cost-calculator/) Type how many people you pay; each plan's listed base fee plus per-person fee, A to Z.
 
 ## What one provider charges {#costs}

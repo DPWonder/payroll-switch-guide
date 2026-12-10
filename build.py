@@ -1353,6 +1353,84 @@ def history_changes(limit=40):
     return "\n".join(out[:limit])
 
 
+def change_log():
+    """Live Feed #2 (12-10): every price or offer change, newest first, with what the provider's page said before and
+    after. A row of research/price-changes.csv is kept only when its words are a reading in research/pricing-history.csv
+    (a 'no longer shown' value on the provider's reading before that day, a 'now shown' value on that day), so nothing
+    here is retyped. The old and new wording of the same plan (same plan name) or offer are put on one line."""
+    import difflib
+    hp, lp = ROOT / "research" / "pricing-history.csv", ROOT / "research" / "price-changes.csv"
+    if not (hp.exists() and lp.exists()):
+        return []
+    with hp.open(newline="") as f:
+        hist = list(csv.DictReader(f))
+    with lp.open(newline="") as f:
+        log = list(csv.DictReader(f))
+    seen = {}                                            # (provider, kind, value) -> [(date, url)]
+    newest = {}                                          # provider -> its newest reading day
+    for r in hist:
+        newest[r["provider"]] = max(newest.get(r["provider"], ""), r["date"])
+        seen.setdefault((r["provider"], r["kind"], r["value"]), []).append((r["date"], r["url"]))
+    groups = {}
+    for r in log:
+        m = re.fullmatch(r"(now shown|no longer shown) \((offer|plan)\): (.*)", r["change"].strip(), re.S)
+        if not m:
+            continue
+        when = seen.get((r["provider"], m[2], m[3]), [])
+        hit = ([u for d, u in when if d == r["date"]] if m[1] == "now shown" else [u for d, u in sorted(when) if d < r["date"]][-1:])
+        if not hit:                                      # not a reading: left out
+            continue
+        groups.setdefault((r["date"], r["provider"], m[2]), {"old": [], "new": []})["old" if m[1] == "no longer shown" else "new"].append((m[3], hit[0]))
+    names = {p["slug"]: p["name"] for p in ALL_PROVIDERS}
+    pages = {p["slug"]: p["page"] for p in ALL_PROVIDERS}
+    out = []
+    for (day, prov, kind), g in groups.items():
+        olds, news, pairs = list(g["old"]), list(g["new"]), []
+        label = lambda v: v.split(":", 1)[0].strip().lower()
+        if kind == "plan":
+            for o in list(olds):
+                n = next((n for n in news if label(n[0]) == label(o[0])), None)
+                if n:
+                    pairs.append((o, n)); olds.remove(o); news.remove(n)
+        while olds and news:                             # offers: the closest wording on the same day
+            o, n = max(((o, n) for o in olds for n in news), key=lambda x: (sum(1 for _ in __import__("itertools").takewhile(lambda w: w[0] == w[1], zip(x[0][0].split()[:4], x[1][0].split()[:4]))),
+                                                                     difflib.SequenceMatcher(None, x[0][0], x[1][0]).ratio()))
+            pairs.append((o, n)); olds.remove(o); news.remove(n)
+        pairs += [(o, None) for o in olds] + [(None, n) for n in news]
+        for o, n in pairs:
+            cs = cost_slug(prov)
+            out.append({"date_observed": day, "provider": names.get(prov, prov), "provider_slug": prov,
+                        "kind": "plan price" if kind == "plan" else "offer",
+                        "change": "changed" if o and n else ("no longer shown" if o else "now shown"),
+                        "old_value": o[0] if o else None, "new_value": n[0] if n else None,
+                        "source_url": (n or o)[1],
+                        # the newest reading still shows the new wording: that reading's day (None: it has changed since)
+                        "still_shown_on": newest[prov] if n and any(d == newest[prov] for d, _ in seen[(prov, kind, n[0])]) else None,
+                        "switch_page": f"{SITE}{pages[prov]}/" if prov in pages else None,
+                        "cost_page": f"{SITE}{cs}/" if (ROOT / "content" / f"{cs}.md").exists() else None})
+    out.sort(key=lambda r: (r["provider"].lower(), r["kind"]))      # newest day first; A to Z within a day
+    out.sort(key=lambda r: r["date_observed"], reverse=True)
+    return out
+
+
+def change_table():
+    """{{changelog}}: the change log as a table, newest first. Internal links only (the provider's switch and cost pages)
+    and the provider's own page as the source; no referral link."""
+    rows_ = change_log()
+    if not rows_:
+        return "No change has been logged yet."
+    out = ["| Date read | Provider | What | Before | After | Source |", "|---|---|---|---|---|---|"]
+    for r in rows_:
+        who = f"[{r['provider']}]({r['switch_page'].replace(SITE, '/')})" if r["switch_page"] else r["provider"]
+        if r["cost_page"]:
+            who += f" ([price page]({r['cost_page'].replace(SITE, '/')}))"
+        still = f" (still shown when read {long(r['still_shown_on'])})" if r["still_shown_on"] else ""
+        out.append(f"| {long(r['date_observed'])} | {who} | {r['kind']}, {r['change']} | {md_cell(r['old_value'] or 'not shown')} "
+                   f"| {md_cell(r['new_value'] or 'not shown')}{still} "
+                   f"| [{r['provider']}'s page]({r['source_url']}) |")
+    return "\n".join(out)
+
+
 def provider_list():
     out = []
     for p in PROVIDERS:
@@ -1402,6 +1480,8 @@ def expand(body, pages_by_type):
             return field_facts(arg, False)
         if kind == "changes":
             return history_changes(int(arg) if arg.isdigit() else 40)
+        if kind == "changelog":
+            return change_table()
         if kind == "list" and arg == "providers":
             return provider_list()
         if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list
@@ -1698,7 +1778,7 @@ def all_pages():
     return hand + prov
 
 
-NO_REF_PAGES = ("offers", "payroll-prices-today")
+NO_REF_PAGES = ("offers", "payroll-prices-today", "payroll-price-changes")
 PLANNER_CTA = {"url": f"{SITE}switch-planner/", "label": "Plan your switch date (free switch planner)",
                "note": "A page on this site: pick a start date and see how long each provider's own pages say a switch takes.",
                "sponsored": False, "key": "planner"}
@@ -1859,7 +1939,20 @@ def json_ld(pg, url, published, modified):
                                     for n, t in (("switch-times-offers-prices.csv", "text/csv"), ("provider-facts.csv", "text/csv"),
                                                  ("pricing-history.csv", "text/csv"), ("price-changes.csv", "text/csv"),
                                                  ("official.csv", "text/csv"), ("prices-by-provider.json", "application/json"),
-                                                 ("offers-today.json", "application/json"))]})
+                                                 ("offers-today.json", "application/json"), ("price-changes.json", "application/json"))]})
+    if pg.get("feed") == "changes":     # Live Feed #2 (12-10): the change log is its own dataset
+        log = change_log()
+        ld.append({"@context": ctx, "@type": "Dataset", "name": "US Payroll Provider Price and Offer Change Log (daily)",
+                   "alternateName": pg["title"], "description": pg["description"], "url": url, "creator": who,
+                   "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
+                   "dateModified": stamp(modified), "datePublished": stamp(published), "spatialCoverage": "United States",
+                   "temporalCoverage": f"2026-12-02/{log[0]['date_observed'] if log else '..'}",
+                   "variableMeasured": ["date_observed", "provider", "kind", "old_value", "new_value", "source_url"],
+                   "keywords": ["payroll prices", "payroll price changes", "payroll promotions", "small business payroll"],
+                   "isBasedOn": f"{SITE}data/pricing-history.csv",
+                   "distribution": [{"@type": "DataDownload", "name": n, "encodingFormat": t, "contentUrl": f"{SITE}data/{n}"}
+                                    for n, t in (("price-changes.json", "application/json"), ("price-changes.csv", "text/csv"),
+                                                 ("pricing-history.csv", "text/csv"))]})
     if pg["slug"] != "index":
         # T, tech helper 2026-12-07: the page itself. dateModified moves only when the words change (G); lastReviewed is
         # the visible "Checked" date, so the machine dates and the date a reader sees say the same thing.
@@ -2630,7 +2723,7 @@ def write_feeds(pages, data):
     built = format_datetime(datetime.combine(date.fromisoformat(newest), datetime.min.time(), ZoneInfo("America/Los_Angeles")))
     (OUT / "feed.xml").write_text(
         '<?xml version="1.0" encoding="utf-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
-        f"<title>{html.escape(NAME)}: payroll price and offer changes</title><link>{SITE}payroll-price-changes-this-week/</link>"
+        f"<title>{html.escape(NAME)}: payroll price and offer changes</title><link>{SITE}payroll-price-changes/</link>"
         f'<atom:link href="{SITE}feed.xml" rel="self" type="application/rss+xml"/>'
         "<description>Each time a US payroll provider's own page shows a new price or a new offer, read daily. Information, not advice.</description>"
         f"<language>en-us</language><lastBuildDate>{built}</lastBuildDate>" + "".join(items) + "</channel></rss>\n")
@@ -2656,6 +2749,15 @@ def write_feeds(pages, data):
             "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice."}
     (data / "prices-by-provider.json").write_text(json.dumps({**meta, "page": f"{SITE}payroll-prices-today/", "providers": prices}, ensure_ascii=False, indent=1) + "\n")
     (data / "offers-today.json").write_text(json.dumps({**meta, "page": f"{SITE}offers/", "providers": offers}, ensure_ascii=False, indent=1) + "\n")
+    # Live Feed #2 (12-10): every price or offer change, newest first, before and after, with the provider's page
+    log = change_log()
+    (data / "price-changes.json").write_text(json.dumps({**meta, "page": f"{SITE}payroll-price-changes/",
+        "newest_change": log[0]["date_observed"] if log else None, "count": len(log),
+        "fields": {"date_observed": "the day the provider's page was read and showed the change",
+                   "old_value": "what the page said on the reading before (null: not shown before)",
+                   "new_value": "what the page said that day (null: no longer shown)",
+                   "source_url": "the provider's own page that was read"},
+        "changes": [{k: v for k, v in r.items() if k != "provider_slug"} for r in log]}, ensure_ascii=False, indent=1) + "\n")
 
 
 def main():
@@ -2785,6 +2887,7 @@ def main():
           f"- [Price and offer changes (RSS)]({SITE}feed.xml): one item each time a provider's own page shows a new price or offer, dated.",
           f"- [Prices by provider (JSON)]({SITE}data/prices-by-provider.json): each provider's published plan prices as its own page showed them, with the date read and the link.",
           f"- [Offers today (JSON)]({SITE}data/offers-today.json): each offer for new or switching customers a provider's own page stated, with terms, date read and link.",
+          f"- [Price and offer change log (JSON)]({SITE}data/price-changes.json): every change in a published price or offer, newest first, with date_observed, old_value, new_value and the provider's page.",
           "", "## Questions about switching payroll", ""]
     L += [item(p) for p in by.get("question", []) if not (p.get("pair") or p.get("vs") or p.get("cost") or p["slug"] in BASICS)]
     basics = [p for p in by.get("question", []) if p["slug"] in BASICS]
@@ -2844,11 +2947,12 @@ def main():
     # Boardroom 12-09: llms.txt was 45 KB, every page with its description. It is now a short map (<= 20 KB): five
     # pinned pages, the data files, about 55 core pages by title only, then the full-text parts. Every page is still in
     # llms-full.txt and the parts (check.py --built checks that).
-    PIN = ["offers", "when-to-switch-payroll-to-start-january-1", "payroll-prices-today", "payroll-switching-data", "switch-planner"]
+    PIN = ["payroll-price-changes", "offers", "when-to-switch-payroll-to-start-january-1", "payroll-prices-today", "payroll-switching-data", "switch-planner"]
     byslug = {p["slug"]: p for p in pages if not is_noindex(p)}
     def short(p):
         return f"- [{p['title']}]({SITE}{p['slug']}/index.md)"
     S = L[:5] + [L[6], "", "## Start here", ""] + [short(byslug[x]) for x in PIN if x in byslug]
+    S.insert(S.index(short(byslug["payroll-price-changes"])) + 1, f"- [Price and offer change log (JSON)]({SITE}data/price-changes.json)") if "payroll-price-changes" in byslug else None
     S += ["", "## Data files", ""] + [x for x in L if x.startswith("- [") and ("(CSV)" in x or "(JSON)" in x or "(RSS)" in x)]
     core = [p for p in plain + costs + by.get("provider", []) if p["slug"] not in PIN][:55 - len(PIN)]
     S += ["", "## Core pages", ""] + [short(p) for p in core]
