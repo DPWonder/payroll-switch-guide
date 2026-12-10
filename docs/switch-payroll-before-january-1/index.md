@@ -1,0 +1,80 @@
+# What payroll switch offers expire before January 1, 2027?
+
+Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
+Checked: 2026-12-09
+
+On December 9, 2026, four payroll providers' own pages showed offers that require a first payroll to run by a date before January 1, 2027: Gusto's migration support offer ends December 11, 2026 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)); ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); and SurePayroll and Paylocity each have offers that end December 31, 2026. Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+For each provider's setup time and whether a January 1 start is still possible, see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/).
+
+## Gusto: offer ends December 11, 2026
+
+Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+
+Not stated in the help centre: no hard sign-up cutoff for a January 1 start (the end-of-year article is for existing customers). Its guide says the first check date of a calendar year is often simplest, but year-end is busy so setup must begin early. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 9, 2026.
+
+Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions). Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+
+No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 9, 2026.
+
+New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 9, 2026.
+
+Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply. Source: [gusto.com/go/limited-time](https://gusto.com/go/limited-time), read December 9, 2026.
+
+## ADP: offer requires signing and starting by December 24, 2026
+
+Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 9, 2026.
+
+## SurePayroll: offer runs until December 31, 2026
+
+'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
+
+Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 9, 2026.
+
+## Paylocity: offer for first payroll by December 31, 2026
+
+Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
+
+Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+## What switching before January 1 means for year-end forms
+
+The entries on Form W-2 must be based on wages paid during the calendar year. The IRS example: if an employee worked from December 13, 2026, through December 26, 2026, and the wages for that period were paid on January 1, 2027, those wages go on the 2027 Form W-2. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+The IRS says each employer stays responsible for the information on its employees' W-2s for the wages it paid ([IRS Publication 15](https://www.irs.gov/pub/irs-pdf/p15.pdf)). Which provider prepares and files the W-2s depends on which one was running payroll when December 31, 2026 wages were paid and on what each provider's own terms say. For the full picture by provider, see [Who files W-2s if I switch payroll providers?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/).
+
+## Offers from other providers read on this site
+
+The [offers page](https://payrollswitchguide.com/offers/) lists every currently dated offer on the pages this site reads, updated from the providers' own pages with the date read.
+
+## Who should not switch now
+
+- A business that has not confirmed with the new provider that setup can be completed by the offer cutoff date.
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+
+## Quick answers
+
+### Does Gusto have an offer for switching before January 1?
+
+Gusto's migration offer page stated an offer ending December 11, 2026: free Priority Migration Support (valued at $149, for businesses with under 10 employees) or free Dedicated Migration Support (valued at $349, for 10 or more) for businesses that speak to Sales and create an account by that date. After December 11, Gusto's separate "3 months free payroll" offer (create an account by January 31, 2027, run payroll by February 28, 2027) is still available. Both are from [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+
+### Does ADP have a December offer?
+
+ADP's banner said switch by December 24th and get up to six months free, for new RUN clients in the Continental U.S. with 5–49 employees who sign a sales order and start payroll by December 24, 2026. Full terms on [ADP's offer terms page](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 9, 2026.
+
+### Do SurePayroll and Paylocity have December offers?
+
+SurePayroll's pricing page showed a "9 months free + free W-2s" offer for new customers who start by December 31, 2026. The free months (alternating: months 1, 3, 5, 7, 9, 11, 13, 15, 17 of the first 18) cover the base and per-employee payroll fees; free 2026 W-2s apply to full-service payroll only. Terms at [SurePayroll's terms page](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026. Paylocity's small-business offer showed one month of payroll free plus free W-2s for 12 months for new clients whose first payroll runs by December 31, 2026. Terms at [Paylocity's terms page](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+## Sources
+
+- [Gusto migration offer page](https://gusto.com/go/limited-time-migration), December 9, 2026
+- [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 9, 2026
+- [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer), December 9, 2026
+- [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 9, 2026
+- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.

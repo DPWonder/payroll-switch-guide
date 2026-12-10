@@ -192,8 +192,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "eb7e104e883f5137cf481795395025e5",
-  "modified": "2026-12-09T13:52:12-08:00"
+  "hash": "789c64a8ce1cbe154ecdaf4242637ae4",
+  "modified": "2026-12-09T22:11:42-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "b6119907ba5bc195eb0c5cea1af2bf0d",
@@ -554,6 +554,10 @@
  "switch-from-wave-payroll-to-rippling": {
   "hash": "c3d5e704c601c3ebfe588f917552a21e",
   "modified": "2026-12-09T10:14:23-08:00"
+ },
+ "switch-payroll-before-january-1": {
+  "hash": "a232cc75b3828eb66e9292e228970d41",
+  "modified": "2026-12-09T22:11:42-08:00"
  },
  "switch-payroll-providers-in-first-quarter": {
   "hash": "36ee2230f78f9b8d1ea586cc49affa4b",
