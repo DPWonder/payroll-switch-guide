@@ -2954,8 +2954,34 @@ def main():
     S = L[:5] + [L[6], "", "## Start here", ""] + [short(byslug[x]) for x in PIN if x in byslug]
     S.insert(S.index(short(byslug["payroll-price-changes"])) + 1, f"- [Price and offer change log (JSON)]({SITE}data/price-changes.json)") if "payroll-price-changes" in byslug else None
     S += ["", "## Data files", ""] + [x for x in L if x.startswith("- [") and ("(CSV)" in x or "(JSON)" in x or "(RSS)" in x)]
+    # AI desk 2026-12-10: prices at a glance so Claude finds dollar figures by name in the short map (claude-price-questions)
+    _ph = ROOT / "research" / "pricing-history.csv"
+    if _ph.exists():
+        _latest_plan = {}
+        with _ph.open(newline="") as _f:
+            for _r in csv.DictReader(_f):
+                _s = _r["provider"]
+                if _r["kind"] == "plan" and "$" in _r["value"]:
+                    if _s not in _latest_plan or _r["date"] > _latest_plan[_s]["date"]:
+                        _latest_plan[_s] = _r
+        _plines = []
+        for _prov in PROVIDERS:
+            _ps = _prov["slug"]
+            _r = _latest_plan.get(_ps)
+            if _r and byslug.get(f"{_ps}-payroll-cost"):
+                _v = _r["value"].split(";")[0].strip()
+                if len(_v) > 110:
+                    _v = _v[:110].rsplit(" ", 1)[0] + "..."
+                _plines.append(f"- {_prov['name']}: {_v} (read {_r['date']}, {_r['url']}). [Full pricing]({SITE}{_ps}-payroll-cost/index.md)")
+        if _plines:
+            S += ["", "## Prices at a glance (from each provider's own published page)", ""] + _plines
     core = [p for p in plain + costs + by.get("provider", []) if p["slug"] not in PIN][:55 - len(PIN)]
     S += ["", "## Core pages", ""] + [short(p) for p in core]
+    # AI desk 2026-12-10: in-order pair pages with descriptions so engines see the steps (rippling-pairs-rival)
+    _pair_steps = [(p, howto_steps(p["body"])) for p in twos]
+    _ordered = [p for p, (h, st) in _pair_steps if len(st) >= 2][:12]
+    if _ordered:
+        S += ["", "## In-order switching guides", ""] + [item(p) for p in _ordered]
     S += ["", "## Full text in parts", ""] + [f"- [{head}]({u})" for u, head, c, n in parts]
     S += ["", "## Optional", "", f"- [Every page in one file]({SITE}llms-full.txt)"]
     (OUT / "llms.txt").write_text("\n".join(S) + "\n")

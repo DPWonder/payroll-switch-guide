@@ -27,6 +27,19 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 - [Offers today (JSON)](https://payrollswitchguide.com/data/offers-today.json): each offer for new or switching customers a provider's own page stated, with terms, date read and link.
 - [Price and offer change log (JSON)](https://payrollswitchguide.com/data/price-changes.json): every change in a published price or offer, newest first, with date_observed, old_value, new_value and the provider's page.
 
+## Prices at a glance (from each provider's own published page)
+
+- Gusto: Simple: $49/month base + $7/month per person (basic payroll in one state) (read 2026-12-09, https://gusto.com/product/pricing). [Full pricing](https://payrollswitchguide.com/gusto-payroll-cost/index.md)
+- Paychex: Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The... (read 2026-12-09, https://www.paychex.com/payroll/compare-payroll-solutions). [Full pricing](https://payrollswitchguide.com/paychex-payroll-cost/index.md)
+- Rippling: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small... (read 2026-12-09, https://www.rippling.com/solutions/small-businesses). [Full pricing](https://payrollswitchguide.com/rippling-payroll-cost/index.md)
+- OnPay: Payroll Essentials (the one base plan): $49/month base + $6/month per worker (read 2026-12-09, https://onpay.com/payroll/software/costs-pricing/). [Full pricing](https://payrollswitchguide.com/onpay-payroll-cost/index.md)
+- Justworks: Payroll: $50/month base fee + $8/month per employee (read 2026-12-09, https://www.justworks.com/pricing). [Full pricing](https://payrollswitchguide.com/justworks-payroll-cost/index.md)
+- Patriot Software: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its... (read 2026-12-09, https://www.patriotsoftware.com/pricing/). [Full pricing](https://payrollswitchguide.com/patriot-payroll-cost/index.md)
+- SurePayroll: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited (read 2026-12-09, https://www.surepayroll.com/pricing). [Full pricing](https://payrollswitchguide.com/surepayroll-payroll-cost/index.md)
+- Deel: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be... (read 2026-12-09, https://www.deel.com/pricing/). [Full pricing](https://payrollswitchguide.com/deel-payroll-cost/index.md)
+- Remote: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees... (read 2026-12-09, https://remote.com/pricing). [Full pricing](https://payrollswitchguide.com/remote-payroll-cost/index.md)
+- Buddy Punch: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month (read 2026-12-09, https://buddypunch.com/pricing/). [Full pricing](https://payrollswitchguide.com/buddy-punch-payroll-cost/index.md)
+
 ## Core pages
 
 - [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/index.md)
@@ -78,6 +91,15 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 - [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
 - [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/index.md)
 - [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/index.md)
+
+## In-order switching guides
+
+- [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Leaving ADP: At least 30 days prior written notice. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
+- [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/index.md): Leaving ADP: At least 30 days prior written notice. Joining Rippling: Small businesses can be live for their first scheduled pay…
+- [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/index.md): Leaving Gusto: No notice period or cancellation fee is stated; plans are… Joining Rippling: Small businesses can be live for their first scheduled pay…
+- [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/index.md): Leaving Paychex: Paychex's 2026 annual report (fiscal year ended May 31… Joining Gusto: Headline says less than seven days, and 'ready to go by your…
+- [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/index.md): Leaving Paychex: Paychex's 2026 annual report (fiscal year ended May 31… Joining Rippling: Small businesses can be live for their first scheduled pay…
+- [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/index.md): Leaving QuickBooks Payroll: Workforce Payroll, Premium or Elite: Intuit charges $150.00… Joining Gusto: Headline says less than seven days, and 'ready to go…
 
 ## Full text in parts
 
