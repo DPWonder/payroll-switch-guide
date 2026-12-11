@@ -24,7 +24,7 @@
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "a1f4475aee0c7ef4acd478b4101c32ad",
+  "hash": "80cb4c058f54153b76af2a26e84950d5",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-buddy-punch-payroll": {
@@ -32,67 +32,67 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-deel-payroll": {
-  "hash": "fb847e4a6babafcc0f972581c670ae71",
+  "hash": "1ae1518c21d6403a32d88d46a75eb0fc",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-gusto-payroll": {
-  "hash": "edfd7b876d3599cb63aba4e35ebcd62e",
+  "hash": "42df91b6294df1ed1629f2871dc9230b",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-justworks-payroll": {
-  "hash": "3e7f8ba4d2894b1aa5abbd262bd2f833",
+  "hash": "ec0b48ef5fa13e53a2c2f32645fc3805",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-onpay-payroll": {
-  "hash": "bcdc8128bcccd82d788ffe280d2b430f",
+  "hash": "bc748f830e52315f9f5cd22415782034",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-patriot-payroll": {
-  "hash": "db329168f67290e068206e114f38f94f",
+  "hash": "4a02c6b5ff3740866cd60a3065e5f53b",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-paychex-payroll": {
-  "hash": "bf720701bbbf4e8bd6436b0945ffb16f",
+  "hash": "faf9070da774d3e488ecc22d9a5b9908",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-paycor-payroll": {
-  "hash": "1d7a0a9c8f602f8f06e8827ec88b5b7d",
+  "hash": "fb17a73166f0c07603114dc9cca55f77",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-paylocity-payroll": {
-  "hash": "ee6b6c299de84b057262e17fe26b2619",
+  "hash": "739f1a2034ed75b7d2e10f11adcc884f",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-quickbooks-payroll": {
-  "hash": "0aae82604aef5b774a543eacaccfd432",
+  "hash": "649d743721f5f996ce5b7b8105e0bd4c",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-remote-payroll": {
-  "hash": "01a9604c364e98f3a8391a8e67bba3a5",
+  "hash": "70c764811c255daafcc5a2ad26848b01",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-rippling-payroll": {
-  "hash": "475d7a05a4a16a5c15ac53dbf1942e32",
+  "hash": "893e46390bc627e4729c9abb177e4689",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-square-payroll": {
-  "hash": "b11ba9a41ee350fdb1157271d6b6f578",
+  "hash": "96741168a3ef03ac02bf30b062e1c7ae",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-surepayroll-payroll": {
-  "hash": "ed447ea1bf5e66f045e4462e2a218f97",
+  "hash": "193d61567b08b7d871a30af593d2904d",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-toast-payroll": {
-  "hash": "fd2097b1e7c098478a2bb15a097f70b0",
+  "hash": "beecc1731836572806c0850d7ccc60fd",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-trinet-payroll": {
-  "hash": "90e79ad9e11f7531b3958176e850bb69",
+  "hash": "73d9a1efe8fb03367a9da03196bea249",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-wave-payroll": {
-  "hash": "95bd14a4a5d8135a5d388ab2fc5c5a12",
+  "hash": "ef547778cf38db8ac8ca53edba317b8f",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "contact": {
@@ -130,6 +130,10 @@
  "do-payroll-providers-charge-a-setup-fee-to-switch": {
   "hash": "169f0a25e68fd4fc92796b70841e77ed",
   "modified": "2026-12-10T22:19:05-08:00"
+ },
+ "do-payroll-providers-charge-after-you-cancel": {
+  "hash": "7496243c7f23c4d5a5f961f5b349db69",
+  "modified": "2026-12-11T12:34:27-08:00"
  },
  "do-wage-bases-restart-when-i-join-or-leave-a-peo": {
   "hash": "fff4397acbd4333d44d74fad3b2779dc",
@@ -192,7 +196,7 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "ccef0b2b5f1a148089b78f18237aba46",
+  "hash": "a2393d1c68c7a85cde43055c880580aa",
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "is-there-free-payroll-software": {
@@ -264,8 +268,8 @@
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "payroll-provider-cancellation-notice": {
-  "hash": "279bfc7b09f2b8b9e1b1816c9bde0fe4",
-  "modified": "2026-12-09T13:52:12-08:00"
+  "hash": "6a0e029eb5497e993d0118fd88f95222",
+  "modified": "2026-12-11T12:34:27-08:00"
  },
  "payroll-provider-programs-for-accountants-and-bookkeepers": {
   "hash": "9048d4a96fadb1dc814f8ce19d058158",

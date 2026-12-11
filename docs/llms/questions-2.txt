@@ -27,7 +27,7 @@ Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee:
 
 Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Paylocity
 
@@ -168,7 +168,7 @@ Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to pre
 
 Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel QuickBooks Payroll
 
@@ -292,7 +292,7 @@ Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll S
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Remote
 
@@ -417,7 +417,7 @@ A customer can deactivate its Rippling account at any time with the tools in the
 
 At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Rippling
 
@@ -532,7 +532,7 @@ General Terms (last updated October 27, 2026): you can end the terms by deactiva
 
 Not stated: the help article names no notice period and no cancellation fee for closing Square Payroll, and does not say how the last month is billed. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Square Payroll
 
@@ -657,7 +657,7 @@ Not stated: the public Terms of Use (effective June 5, 2026) cover use of the we
 
 Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel SurePayroll
 
@@ -765,7 +765,7 @@ To cancel and stop renewal, contact Toast at least 30 days before the renewal da
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Toast Payroll
 
@@ -888,7 +888,7 @@ HR Platform and HR Plus (not the PEO): first term is 12 months unless the order 
 
 Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel TriNet
 
@@ -1017,7 +1017,7 @@ Instead of cancelling, payroll can be paused on a limited-access subscription fo
 
 No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Wave Payroll
 

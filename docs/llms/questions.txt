@@ -330,7 +330,7 @@ At least 30 days prior written notice. No early termination or cancellation fee 
 
 RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel ADP
 
@@ -583,7 +583,7 @@ Not stated: no help-centre article was found on ending Deel Payroll - US alone w
 
 Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Deel
 
@@ -727,7 +727,7 @@ No notice period or cancellation fee is stated; plans are month-to-month. Billin
 
 If you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms, $5 per W-2 or 1099. If the reason is switching to a new payroll provider, no fees apply and the tax balance is refunded. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Gusto
 
@@ -850,7 +850,7 @@ Justworks' Terms of Use (updated August 28, 2026) say 'The Administrator may clo
 
 Justworks Payroll: a one-time $200 service fee for completing tax returns for off-boarded companies. Admin fees are charged on the 15th of each month for the month before, so a final monthly charge can arrive after the account is closed. No notice period is stated in the article. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Justworks
 
@@ -975,7 +975,7 @@ Terms of Service (updated December 3, 2026): no notice period for the customer a
 
 Billing is monthly, on the 1st or 15th. The per-worker fee is charged for pay runs in the previous billing period (a 'lookback period'). The article does not say whether a last charge follows cancellation. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel OnPay
 
@@ -1102,7 +1102,7 @@ If Patriot keeps handling taxes after you cancel Full-Service Payroll, it charge
 
 Subscription Agreement (no date shown on the page): fees are not refunded for unused services. A tax credit over $10.00 at termination is refunded by ACH; a credit under $10.00 is not refunded. Source: [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Patriot Software
 
@@ -1239,7 +1239,7 @@ Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer 
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Paychex
 
@@ -1358,7 +1358,7 @@ General Terms (effective May 2025): sixty (60) days advance written notice, unle
 
 If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Paycor
 

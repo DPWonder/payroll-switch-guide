@@ -22,7 +22,7 @@ What SurePayroll's pages say about switching to it, with its prices, is on [How 
 
 {{pfacts:surepayroll,leaving_notice_or_fees}}
 
-The notice and any fee that apply to a business are the ones in its own SurePayroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](/payroll-provider-cancellation-notice/)
+The notice and any fee that apply to a business are the ones in its own SurePayroll agreement. The notice every provider's pages state, side by side, is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel SurePayroll
 

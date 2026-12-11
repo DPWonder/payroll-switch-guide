@@ -34,6 +34,8 @@ Every current offer with its terms is on [Which payroll providers have an offer 
 
 {{facts:leaving_notice_or_fees}}
 
+What can still be billed after the service ends (the last invoice, and fees for filings after you leave) is on [Will my payroll provider keep charging me after I cancel?](/do-payroll-providers-charge-after-you-cancel/)
+
 ## Who should not switch now
 
 - An employer that has not found its own signed agreement or order form with the old provider. Several providers above say the notice period, the term or the fees are set there, not on a public page.
