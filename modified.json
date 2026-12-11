@@ -192,8 +192,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "aeaeaa38f3c0fd7762fa6fc97ee09cda",
-  "modified": "2026-12-09T22:11:42-08:00"
+  "hash": "f2e0362cabd1de0da6573b59ed3766a3",
+  "modified": "2026-12-10T16:47:00-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "b6119907ba5bc195eb0c5cea1af2bf0d",
@@ -630,6 +630,10 @@
  "switch-to-rippling": {
   "hash": "8e1770109ae5f2d92e6694857ac2a5fd",
   "modified": "2026-12-09T10:14:23-08:00"
+ },
+ "switch-to-rippling-before-january-1": {
+  "hash": "919afb57f573c59cc0890b2d8f18d7f3",
+  "modified": "2026-12-10T16:47:00-08:00"
  },
  "switch-to-square-payroll": {
   "hash": "bea1ea52338ec8cf4c7ada92174d2b26",

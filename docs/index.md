@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/
 Checked: 2026-12-09
+Updated: 2026-12-10
 
 On December 9, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -90,6 +91,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 - [How do I switch payroll providers to start on April 1, 2027?](https://payrollswitchguide.com/switch-payroll-to-start-april-1/)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
+- [Can I switch to Rippling in time to start on January 1, 2027?](https://payrollswitchguide.com/switch-to-rippling-before-january-1/)
 - [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
 - [What happens to payroll taxes and W-2s when I leave a PEO?](https://payrollswitchguide.com/what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo/)
 - [What happens to wage garnishments and child support orders when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/)

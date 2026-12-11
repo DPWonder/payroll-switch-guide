@@ -1,0 +1,65 @@
+---
+title: Can I switch to Rippling in time to start on January 1, 2027?
+seo_title: Can I switch to Rippling in time for January 1, 2027?
+slug: switch-to-rippling-before-january-1
+type: question
+dated: reading
+checked: 2026-12-10
+description: What Rippling's own pages say about setup time for a January 1 start, what data you need, and no stated sign-up deadline, dated December 2026.
+---
+
+On {{pday:rippling,time_stated}}, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked]({{site}}data/provider-facts.csv)). January 1, 2027 is 22 days from December 10, 2026: tight, but within Rippling's own stated range. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## How long does Rippling say setup takes?
+
+{{pfacts:rippling,time_stated}}
+
+## Is there a Rippling deadline to sign up for a January 1 start?
+
+{{pfacts:rippling,jan1_cutoff}}
+
+## Why starting on January 1 is simpler than switching mid-year
+
+{{pfacts:rippling,history_migration}}
+
+{{pfacts:rippling,mid_year_mid_quarter}}
+
+## What data does Rippling say it needs?
+
+{{pfacts:rippling,data_needed}}
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who does the setup?
+
+{{pfacts:rippling,who_does_setup_and_cost}}
+
+## Who should not switch now
+
+- A business that has not confirmed with Rippling that setup can be completed by December 31, 2026.
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+
+For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### Can I still switch to Rippling in time for a January 1, 2027 start?
+
+Tight, but within Rippling's own stated range. Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. December 10, 2026 is 22 days before January 1, 2027. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
+
+### Does Rippling charge to get set up?
+
+{{pfacts:rippling,who_does_setup_and_cost}}
+
+### Does switching to Rippling on January 1 mean I have to enter all my year-to-date payroll history?
+
+{{pfacts:rippling,history_migration}}
+
+## Sources
+
+- [Rippling implementation](https://www.rippling.com/implementation), December 9, 2026
+- [Rippling for small businesses](https://www.rippling.com/solutions/small-businesses), December 9, 2026
+- [Rippling pricing](https://www.rippling.com/pricing), December 9, 2026
+- [Rippling essential guide to switching payroll](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), December 9, 2026
+- [Every provider reading on this site]({{site}}data/provider-facts.csv)
