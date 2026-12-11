@@ -19,6 +19,27 @@ Every fact about a provider is read from that provider's own public pages, dated
   - Per provider: [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/), [ADP](https://payrollswitchguide.com/adp-payroll-cost/), [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/), [Rippling](https://payrollswitchguide.com/rippling-payroll-cost/), [Paychex](https://payrollswitchguide.com/paychex-payroll-cost/).
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/) · [How this site earns](https://payrollswitchguide.com/disclosure/)
 
+## How much does payroll software cost per month?
+
+Prices are read from each provider's own published page; each reading carries a date and a source link.
+
+- **Gusto** (Simple plan, one state): $49/month base + $7/month per employee. [Full Gusto pricing](https://payrollswitchguide.com/gusto-payroll-cost/), read December 11, 2026.
+- **ADP RUN** (1–49 employees): no dollar price shown on its plan cards; each has a "Get Pricing" button. Roll by ADP (ADP's separate app): $59/month + $7/employee. [Full ADP pricing](https://payrollswitchguide.com/adp-payroll-cost/), read December 9, 2026.
+- **QuickBooks Payroll** (Workforce Payroll): $50/month + $7/month per employee. [Full QuickBooks Payroll pricing](https://payrollswitchguide.com/quickbooks-payroll-cost/), read December 9, 2026.
+- **Rippling**: starting at $8/employee/month + $40/month base fee. [Full Rippling pricing](https://payrollswitchguide.com/rippling-payroll-cost/), read December 9, 2026.
+- **Paychex**: no dollar price on plan cards; quote required. [Full Paychex pricing](https://payrollswitchguide.com/paychex-payroll-cost/), read December 9, 2026.
+
+All 18 providers in one table: [Small business payroll software pricing per month](https://payrollswitchguide.com/payroll-prices-today/).
+
+## Switching to Rippling from another provider
+
+In-order steps written from both providers' own public pages:
+
+- [Switching from ADP to Rippling](https://payrollswitchguide.com/switch-from-adp-to-rippling/): steps from ADP's RUN terms and Rippling's setup and pricing pages.
+- [Switching from Gusto to Rippling](https://payrollswitchguide.com/switch-from-gusto-to-rippling/): Rippling imports historical data, configures payroll and benefits, connects integrations, and runs a parallel payroll before go-live.
+- [Switching from Paychex to Rippling](https://payrollswitchguide.com/switch-from-paychex-to-rippling/): Rippling extracts and imports the old provider's data; a switch can start any day of the year.
+- [Switching from QuickBooks Payroll to Rippling](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/): steps from QuickBooks' own cancellation guide and Rippling's migration and pricing pages.
+
 Found something that does not match a provider's page? Open an issue with the page address.
 
 The site is independent and is not affiliated with any payroll provider. Provider names are trademarks of their owners.
