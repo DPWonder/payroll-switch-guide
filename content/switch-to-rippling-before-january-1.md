@@ -56,6 +56,10 @@ Tight, but within Rippling's own stated range. Rippling's implementation page sa
 
 {{pfacts:rippling,history_migration}}
 
+## Did Rippling complete your setup in time?
+
+If your business switched to Rippling for a January 1 start, we want to know how long it actually took. Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com) with the page address and what you found. We update this page from your answers.
+
 ## Sources
 
 - [Rippling implementation](https://www.rippling.com/implementation), December 9, 2026

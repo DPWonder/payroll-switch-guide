@@ -7652,6 +7652,10 @@ Start on Jan. 1 and no prior-year wages (historical payroll data) need entering.
 
 Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 9, 2026.
 
+## Did Rippling complete your setup in time?
+
+If your business switched to Rippling for a January 1 start, we want to know how long it actually took. Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com) with the page address and what you found. We update this page from your answers.
+
 ## Sources
 
 - [Rippling implementation](https://www.rippling.com/implementation), December 9, 2026
