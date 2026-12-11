@@ -1750,6 +1750,12 @@ def all_pages():
             pg["cta"] = bp and cta_for(bp)
     for pg in prov:
         pg["body"] = with_timeclock(pg["body"], timeclock_md(pg["provider"]))
+    # Dom 2026-12-11 ("this is the most important month ... everything starts clean January 1st"): a deadline page with
+    # no button of its own gets one to the January 1 page, which lists each provider's own cutoff with its disclosed
+    # referral link where one is approved. A page here, not a referral link; counted as "jan1-bridge".
+    for pg in hand:
+        if pg["slug"] in JAN1_BRIDGE_FROM and not pg.get("cta"):
+            pg["cta"] = dict(JAN1_CTA)
     # Outside audit round 4 (2026-12-06): an indexable page sends no link to a noindex page, so crawlers spend their
     # visits on the pages in search. Hand-written sentences and generated lists are both cleaned here, after every
     # page's noindex is known; check.py --built fails a page that still does it.
@@ -1779,6 +1785,12 @@ def all_pages():
 
 
 NO_REF_PAGES = ("offers", "payroll-prices-today", "payroll-price-changes")
+JAN1_BRIDGE_FROM = ("switch-payroll-before-january-1", "payroll-year-end-checklist", "when-are-w2s-due",
+                    "when-are-payroll-tax-deposits-and-forms-due", "switch-to-adp-before-december-24", "what-is-futa-tax")
+JAN1_CTA = {"url": f"{SITE}when-to-switch-payroll-to-start-january-1/",
+            "label": "Starting payroll on January 1? Each provider's own cutoff, side by side",
+            "note": "A page on this site, not a referral link. Some provider links on it are referral links and say so.",
+            "sponsored": False, "key": "jan1-bridge"}
 PLANNER_CTA = {"url": f"{SITE}switch-planner/", "label": "Plan your switch date (free switch planner)",
                "note": "A page on this site: pick a start date and see how long each provider's own pages say a switch takes.",
                "sponsored": False, "key": "planner"}

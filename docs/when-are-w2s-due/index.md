@@ -101,4 +101,6 @@ By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 4, 2
 - [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
+[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+
 This page is information, not tax, legal or payroll advice.

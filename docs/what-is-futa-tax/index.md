@@ -79,4 +79,6 @@ February 1, 2027. The IRS Instructions for Form 940 (2026), read on December 4, 
 - [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
+[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+
 This page is information, not tax, legal or payroll advice.

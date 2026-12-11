@@ -132,4 +132,6 @@ IRS Publication 509 (2027), read on December 7, 2026, lists Form 941 due on Febr
 - [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
+[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+
 This page is information, not tax, legal or payroll advice.

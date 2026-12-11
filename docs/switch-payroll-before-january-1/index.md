@@ -87,4 +87,6 @@ SurePayroll's pricing page showed a "9 months free + free W-2s" offer for new cu
 - [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 9, 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+
 This page is information, not tax, legal or payroll advice.

@@ -96,4 +96,6 @@ Split stated: ADP helps organise data, guides setup and supports tax-related con
 - [ADP: 6-month offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+
 This page is information, not tax, legal or payroll advice.
