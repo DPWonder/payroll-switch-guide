@@ -669,3 +669,36 @@ date,provider,kind,value,url
 2026-12-09,buddy-punch,plan,Payroll (as shown on the payroll product page): $39/month base + $6/month per user,https://buddypunch.com/payroll/
 2026-12-09,buddy-punch,plan,"Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month",https://buddypunch.com/pricing/
 2026-12-09,buddy-punch,offer,"14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated.",https://buddypunch.com/pricing/
+2026-12-11,paychex,confirmed,"Packages start at $65/month + $8 per employee. Named plans (Basic, Foundations, Advanced, Complete) all show Request Pricing.",https://www.paychex.com/payroll/compare-payroll-solutions
+2026-12-11,quickbooks-payroll,confirmed,"could not be read (curl HTTP 000, connection failure)",https://quickbooks.intuit.com/payroll/pricing/
+2026-12-11,onpay,confirmed,Payroll Essentials: $49/month base + $6/worker per month. First month free offer still showing.,https://onpay.com/payroll/software/costs-pricing/
+2026-12-11,square-payroll,confirmed,Full-service payroll: $35/mo + $6/person. Contractors only: $6/mo per person. Unchanged.,https://squareup.com/us/en/payroll
+2026-12-11,deel,confirmed,US Payroll: $29/employee/month (self-service). PEO Starter: $125/employee/month. EOR not US-focused.,https://www.deel.com/pricing/
+2026-12-11,remote,confirmed,Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month.,https://remote.com/pricing
+2026-12-11,justworks,confirmed,Payroll: $50/month base fee + $8/month per employee,https://www.justworks.com/pricing
+2026-12-11,justworks,confirmed,"PEO Basic: $79/month per employee, no base fee",https://www.justworks.com/pricing
+2026-12-11,justworks,confirmed,"PEO Plus: $124/month per employee, no base fee",https://www.justworks.com/pricing
+2026-12-11,justworks,confirmed,"EOR: $599/month per employee, no base fee",https://www.justworks.com/pricing
+2026-12-11,paycor,confirmed,Basic/Essential/Core/Complete: no price shown; quote only. Under-50 page: Limited Time Offer 50% OFF for 6 months still showing.,https://www.paycor.com/plans-pricing/small-business/
+2026-12-11,paycom,confirmed,"No plans or prices published; 'Core' is the minimum used by all clients, more tools add cost. Quote only.",https://www.paycom.com/pricing/
+2026-12-11,trinet,confirmed,"No list prices: flat PEPM admin fee, never % of payroll; pricing depends on size, industry, location. Quote via 3-step process.",https://www.trinet.com/peo/pricing
+2026-12-11,wave-payroll,confirmed,US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid; 30-day free trial offer still showing.,https://www.waveapps.com/payroll
+2026-12-11,toast-payroll,confirmed,New restaurant offer: POS + Payroll Plan starting at $90 $69/mo + $9 per employee (unchanged).,https://pos.toasttab.com/pricing
+2026-12-11,surepayroll,confirmed,Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included.,https://www.surepayroll.com/pricing
+2026-12-11,surepayroll,confirmed,Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility.,https://www.surepayroll.com/pricing
+2026-12-11,rippling,confirmed,"Small-business page: Starting at $8 per user per month, plus a $40 per month base fee (shown on the small-business solutions page).",https://www.rippling.com/solutions/small-businesses
+2026-12-11,buddy-punch,confirmed,Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month,https://buddypunch.com/pricing/
+2026-12-11,buddy-punch,confirmed,"Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $",https://buddypunch.com/pricing/
+2026-12-11,patriot,confirmed,"Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Features: free direct deposit, employee portal, unlimited payrolls, auto payroll, pay contractors, free health",https://www.patriotsoftware.com/pricing/
+2026-12-11,patriot,confirmed,"Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state, and local payroll tax filings and payments.",https://www.patriotsoftware.com/pricing/
+2026-12-11,adp,confirmed,"No public pricing (contact sales). Offer: up to 6 months free, sign and start by December 24, 2026 - still active.",https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx
+2026-12-11,paylocity,confirmed,"No public pricing (contact sales). Offer: one month free + W-2s free until December 31, 2026 - still active.",https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/
+2026-12-11,gusto,plan,Simple: $49/month base + $7/month per person (basic payroll in one state),https://gusto.com/product/pricing
+2026-12-11,gusto,plan,"Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE')",https://gusto.com/product/pricing
+2026-12-11,gusto,plan,"Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay)",https://gusto.com/product/pricing
+2026-12-11,gusto,plan,"Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan)",https://gusto.com/product/pricing#tab-pay-myself
+2026-12-11,gusto,offer,"Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions).",https://gusto.com/go/limited-time-migration
+2026-12-11,gusto,offer,"No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link.",https://gusto.com/resources/guides/switch-payroll-providers/adp
+2026-12-11,gusto,offer,"New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card.",https://gusto.com/legal/promotions/referral-rewards-terms
+2026-12-11,gusto,offer,"Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.",https://gusto.com/go/limited-time
+2026-12-11,gusto,offer,"Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026.",https://gusto.com/go/limited-time-migration

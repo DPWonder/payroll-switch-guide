@@ -1,7 +1,7 @@
 # Who files the W-2s if I switch payroll in December or January?
 
 Source: https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 

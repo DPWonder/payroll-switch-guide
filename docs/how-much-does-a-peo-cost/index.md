@@ -1,7 +1,7 @@
 # How much does a PEO cost per employee per month?
 
 Source: https://payrollswitchguide.com/how-much-does-a-peo-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 7, 2026, Justworks' pricing page listed its PEO at $79 per employee per month (PEO Basic) and $124 (PEO Plus), with no base fee, and Remote's pricing page listed its US PEO starting at $99 per employee per month ([Justworks: pricing](https://www.justworks.com/pricing), [Remote: pricing](https://remote.com/pricing), read December 7, 2026).
 

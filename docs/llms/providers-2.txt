@@ -7,7 +7,7 @@ The full text of 10 pages, one after another. Every page: https://payrollswitchg
 # How do I switch to Patriot Software, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 
@@ -111,6 +111,8 @@ Every Patriot Software plan, offer and fee outside the plan price: [How much doe
 
 A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 9, 2026.
 
+30 days free + 50% off for 3 months still showing. Basic Payroll $17/mo + $4/worker; Full Service $37/mo + $5/worker. 50% promo prices: $8.50 and $18.50 base. Partner landing page returns 200. No change from Dec 9. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 11, 2026.
+
 No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
 
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
@@ -186,7 +188,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to SurePayroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
@@ -284,6 +286,8 @@ Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing
 
 Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 9, 2026.
 
+Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading. Source: [surepayroll.com](https://www.surepayroll.com), read December 11, 2026.
+
 Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
 
 Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
@@ -344,6 +348,7 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/payroll](https://www.surepayroll.com/payroll) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household) (read December 9, 2026)
+- [SurePayroll: surepayroll.com](https://www.surepayroll.com) (read December 11, 2026)
 - [SurePayroll: surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use) (read December 9, 2026)
 - [SurePayroll: secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf) (read December 9, 2026)
 - [SurePayroll: surepayroll.com](https://www.surepayroll.com/) (read December 9, 2026)
@@ -362,7 +367,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Paylocity, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paylocity/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 
@@ -447,6 +452,8 @@ Every Paylocity plan, offer and fee outside the plan price: [How much does Paylo
 Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
 
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
 
 New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
@@ -533,7 +540,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Deel, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-deel/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
@@ -695,7 +702,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Remote, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-remote/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
 
@@ -874,7 +881,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Paycor, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycor/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 
@@ -947,6 +954,8 @@ Every Paycor plan, offer and fee outside the plan price: [How much does Paycor c
 ## Any offer Paycor states for new or switching customers
 
 Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+
+Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers still showing (confirmed Dec 11). No end date stated on page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 11, 2026.
 
 Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 
@@ -1316,7 +1325,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Wave Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-wave-payroll/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
 
@@ -1396,6 +1405,8 @@ Every Wave Payroll plan, offer and fee outside the plan price: [How much does Wa
 
 Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 9, 2026.
 
+Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 11, 2026.
+
 The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
@@ -1460,7 +1471,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Toast Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-toast-payroll/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
 
@@ -1543,6 +1554,8 @@ Every Toast Payroll plan, offer and fee outside the plan price: [How much does T
 ## Any offer Toast Payroll states for new or switching customers
 
 The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
+
+New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 11, 2026.
 
 A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
 

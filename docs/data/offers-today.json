@@ -1,7 +1,7 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 9, 2026",
+ "newest_reading": "December 11, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/offers/",
  "providers": [
@@ -28,6 +28,11 @@
      "value": "Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.",
      "date_read": "2026-12-09",
      "source_url": "https://gusto.com/go/limited-time"
+    },
+    {
+     "value": "Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026.",
+     "date_read": "2026-12-11",
+     "source_url": "https://gusto.com/go/limited-time-migration"
     }
    ],
    "terms": [
@@ -56,6 +61,11 @@
      "value": "Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026.",
      "date_read": "2026-12-09",
      "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages"
+    },
+    {
+     "value": "Main page still shows \"Switch your payroll & HR by December 24th and get up to 6 months FREE!\". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11.",
+     "date_read": "2026-12-11",
+     "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx"
     }
    ],
    "terms": [
@@ -140,6 +150,11 @@
      "value": "Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages.",
      "date_read": "2026-12-09",
      "source_url": "https://www.rippling.com/lp/switch-to-rippling"
+    },
+    {
+     "value": "No new-customer offer on pricing page today (Dec 11). Plans start at $8 per employee per month plus a monthly base fee; custom quote. Small-businesses landing page returns 200. No change from Dec 9.",
+     "date_read": "2026-12-11",
+     "source_url": "https://www.rippling.com/pricing"
     }
    ],
    "terms": [
@@ -173,6 +188,11 @@
      "value": "First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration.",
      "date_read": "2026-12-09",
      "source_url": "https://onpay.com/get-started/"
+    },
+    {
+     "value": "First month free offer still showing in navigation: Get one month free. Pricing page still shows $49 + $6 with no end date on the offer.",
+     "date_read": "2026-12-11",
+     "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     }
    ],
    "terms": [
@@ -201,6 +221,11 @@
      "value": "A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.",
      "date_read": "2026-12-09",
      "source_url": "https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/"
+    },
+    {
+     "value": "30 days free + 50% off for 3 months still showing. Basic Payroll $17/mo + $4/worker; Full Service $37/mo + $5/worker. 50% promo prices: $8.50 and $18.50 base. Partner landing page returns 200. No change from Dec 9.",
+     "date_read": "2026-12-11",
+     "source_url": "https://www.patriotsoftware.com/pricing/"
     }
    ],
    "terms": [
@@ -234,6 +259,11 @@
      "value": "Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.",
      "date_read": "2026-12-09",
      "source_url": "https://www.surepayroll.com/pricing-household"
+    },
+    {
+     "value": "Banner still shows \"9 months free + free W-2s, start by 12/31\". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading.",
+     "date_read": "2026-12-11",
+     "source_url": "https://www.surepayroll.com"
     }
    ],
    "terms": [
@@ -267,6 +297,11 @@
      "value": "Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027.",
      "date_read": "2026-12-09",
      "source_url": "https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/"
+    },
+    {
+     "value": "Offer page still shows \"Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026.\" Countdown timer active. Exclusive to new clients. Still active on Dec 11.",
+     "date_read": "2026-12-11",
+     "source_url": "https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/"
     }
    ],
    "terms": [
@@ -346,6 +381,11 @@
      "value": "Under-50 pricing page: \"Limited Time Offer: Get 50% OFF for 6 months\" for new customers, repeated at the pricing request form as 50% off the first 6 months.",
      "date_read": "2026-12-09",
      "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    },
+    {
+     "value": "Under-50 pricing page: \"Limited Time Offer: Get 50% OFF for 6 months\" for new customers still showing (confirmed Dec 11). No end date stated on page.",
+     "date_read": "2026-12-11",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
     }
    ],
    "terms": [
@@ -363,6 +403,11 @@
     {
      "value": "Payroll page: 'Try payroll software free for 30 days.'",
      "date_read": "2026-12-09",
+     "source_url": "https://www.waveapps.com/payroll"
+    },
+    {
+     "value": "Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor.",
+     "date_read": "2026-12-11",
      "source_url": "https://www.waveapps.com/payroll"
     }
    ],
@@ -382,6 +427,11 @@
      "value": "The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'",
      "date_read": "2026-12-09",
      "source_url": "https://pos.toasttab.com/pricing"
+    },
+    {
+     "value": "New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated.",
+     "date_read": "2026-12-11",
+     "source_url": "https://pos.toasttab.com/pricing"
     }
    ],
    "terms": [
@@ -399,6 +449,11 @@
     {
      "value": "14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated.",
      "date_read": "2026-12-09",
+     "source_url": "https://buddypunch.com/pricing/"
+    },
+    {
+     "value": "14 days free trial, no credit card required. No change. Annual prices confirmed: Starter $4.99, Pro $6.99, Advanced $12.99/user/mo + $19 base. Payroll add-on $8/user/mo + $49 base. Partner landing page returns 200.",
+     "date_read": "2026-12-11",
      "source_url": "https://buddypunch.com/pricing/"
     }
    ],

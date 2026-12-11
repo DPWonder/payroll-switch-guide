@@ -1,7 +1,7 @@
 # How much does Paycor cost per month?
 
 Source: https://payrollswitchguide.com/paycor-payroll-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page.
 
@@ -24,7 +24,7 @@ Switching to Paycor: [How do I switch to Paycor, and what does it need from my o
 
 ## How has Paycor's published price changed?
 
-This site has read Paycor's pages on 7 days, from December 3, 2026 to December 9, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paycor's pages changed between those readings.
+This site has read Paycor's pages on 8 days, from December 3, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paycor's pages changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -33,6 +33,8 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 **Limited-time price.** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 
 **Offer for new or switching customers.** Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+
+Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers still showing (confirmed Dec 11). No end date stated on page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 11, 2026.
 
 **Terms of the offer.** Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 
@@ -54,7 +56,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does Paycor cost per employee?
 
-No line read from Paycor's pages on December 9, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from Paycor's pages on December 11, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Basic: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 
@@ -79,6 +81,8 @@ What Paycor's own pages showed on the day they were read. An offer can end or ch
 **Limited-time price.** No discounted price is shown; the offer is stated as 50% off for 6 months without prices beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 
 **Offer for new or switching customers.** Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+
+Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers still showing (confirmed Dec 11). No end date stated on page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 11, 2026.
 
 **Terms of the offer.** Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 

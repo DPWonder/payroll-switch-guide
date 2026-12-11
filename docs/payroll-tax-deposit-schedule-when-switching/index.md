@@ -1,7 +1,7 @@
 # Does my new payroll provider need my federal tax deposit schedule when I switch?
 
 Source: https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 2, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
 

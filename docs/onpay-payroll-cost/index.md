@@ -1,9 +1,9 @@
 # How much does OnPay cost per month?
 
 Source: https://payrollswitchguide.com/onpay-payroll-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
-On December 9, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
+On December 9, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 10 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the OnPay page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with OnPay, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -24,10 +24,11 @@ Switching to OnPay: [How do I switch to OnPay, and what does it need from my old
 | Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. | December 9, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
 | Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. | December 9, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
 | Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. | December 9, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Payroll Essentials (base plan): $49/month base + $6/month per worker. Confirmed unchanged from 2026-12-09. | December 11, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
 
 ## How has OnPay's published price changed?
 
-This site has read OnPay's pages on 8 days, from December 2, 2026 to December 9, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from OnPay's pages changed between those readings.
+This site has read OnPay's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from OnPay's pages changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -36,6 +37,8 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 **Limited-time price.** Not stated. None marked as limited-time. Bundle prices are labelled discounted monthly prices with the regular price struck through, but no end date or time limit is shown. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
 
 **Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 9, 2026.
+
+First month free offer still showing in navigation: Get one month free. Pricing page still shows $49 + $6 with no end date on the offer. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 11, 2026.
 
 **Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 9, 2026.
 
@@ -81,9 +84,12 @@ Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Liv
 
 Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
 
+Payroll Essentials (base plan): $49/month base + $6/month per worker. Confirmed unchanged from 2026-12-09. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 11, 2026.
+
 At the listed rate, OnPay's listed base fee plus its per-person fee comes to:
 
 - **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
+- **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 11, 2026.
 
 These lines add up OnPay's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -102,6 +108,8 @@ What OnPay's own pages showed on the day they were read. An offer can end or cha
 **Limited-time price.** Not stated. None marked as limited-time. Bundle prices are labelled discounted monthly prices with the regular price struck through, but no end date or time limit is shown. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
 
 **Offer for new or switching customers.** First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 9, 2026.
+
+First month free offer still showing in navigation: Get one month free. Pricing page still shows $49 + $6 with no end date on the offer. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 11, 2026.
 
 **Terms of the offer.** The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 9, 2026.
 

@@ -1,7 +1,7 @@
 # How do I switch from Square Payroll to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-square-payroll-to-rippling/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 

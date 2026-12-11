@@ -1,7 +1,7 @@
 # I missed January 1. Can I still switch payroll providers in the first quarter of 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
 
@@ -34,7 +34,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What each provider said about January 1
 
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Confirmed still showing December 11, 2026 as the sign-up cutoff for free migration support. Page title: 'Switch to Gusto by December 11 — migration support is on us.' Page says most switchers won't run first Gusto payroll until January; sign up by December 11 to have account set up before the new year. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9 and 11, 2026.
 - **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Not stated: no January 1 cutoff or year-end deadline. The article says there is no single best time to switch; businesses can switch at the start of a year, a quarter, or mid-year with the right payroll information. Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
 - **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Not stated. No cutoff or recommended sign-up date for a January 1 start appears on the switching page, the pricing page, the small-business page, the year-end resources page or the 2026 year-end checklist article. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Not stated. No QuickBooks cutoff date stated anywhere read. Blog only says a January 1 start means preparing in December and points to a calendar that is an image (not readable as text). Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 9, 2026.
@@ -73,7 +73,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ### Can I switch payroll providers after January 1?
 
-None of the provider pages read on December 9, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
+None of the provider pages read on December 11, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
 
 ### When is the first-quarter Form 941 due if I switch in 2027?
 

@@ -1,7 +1,7 @@
 # How do I switch to Wave Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-wave-payroll/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Wave Payroll's own [help article on US payroll setup](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said that a business sets up payroll itself in ten steps in Wave, entering this year's year-to-date payroll history if it already paid people this year (imported from pay reports or typed in) and authorizing Wave to make its tax payments and filings; Wave's review of the application typically takes about 1-2 business days.
 
@@ -80,6 +80,8 @@ Every Wave Payroll plan, offer and fee outside the plan price: [How much does Wa
 ## Any offer Wave Payroll states for new or switching customers
 
 Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 9, 2026.
+
+Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 11, 2026.
 
 The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 

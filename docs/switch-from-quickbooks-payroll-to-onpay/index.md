@@ -1,7 +1,7 @@
 # How do I switch from QuickBooks Payroll to OnPay?
 
 Source: https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-onpay/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 

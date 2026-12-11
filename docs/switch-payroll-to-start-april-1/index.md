@@ -1,7 +1,7 @@
 # How do I switch payroll providers to start on April 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-to-start-april-1/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 7, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
 

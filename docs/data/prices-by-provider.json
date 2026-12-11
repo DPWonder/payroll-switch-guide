@@ -1,7 +1,7 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 9, 2026",
+ "newest_reading": "December 11, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-prices-today/",
  "providers": [
@@ -83,6 +83,11 @@
     {
      "value": "Complete (described as premium services): no price shown, button 'Request Pricing'.",
      "date_read": "2026-12-09",
+     "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
+    },
+    {
+     "value": "Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee.",
+     "date_read": "2026-12-11",
      "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
     }
    ],
@@ -178,6 +183,11 @@
      "value": "Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker",
      "date_read": "2026-12-09",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
+    },
+    {
+     "value": "Payroll Essentials (base plan): $49/month base + $6/month per worker. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-11",
+     "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     }
    ],
    "note": null,
@@ -224,6 +234,11 @@
      "value": "Contractor-only payroll: $6/month per person paid (no base fee shown)",
      "date_read": "2026-12-09",
      "source_url": "https://squareup.com/us/en/payroll/pricing"
+    },
+    {
+     "value": "Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-11",
+     "source_url": "https://squareup.com/us/en/payroll"
     }
    ],
    "note": null,
@@ -336,6 +351,11 @@
      "value": "Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5.",
      "date_read": "2026-12-09",
      "source_url": "https://www.deel.com/pricing/"
+    },
+    {
+     "value": "Deel Payroll: US: $29 per employee per month (self-service). Confirmed unchanged from 2026-12-09. PEO Starter: $125 per employee per month also confirmed.",
+     "date_read": "2026-12-11",
+     "source_url": "https://www.deel.com/pricing/"
     }
    ],
    "note": null,
@@ -373,6 +393,11 @@
     {
      "value": "Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor.",
      "date_read": "2026-12-09",
+     "source_url": "https://remote.com/pricing"
+    },
+    {
+     "value": "Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-11",
      "source_url": "https://remote.com/pricing"
     }
    ],

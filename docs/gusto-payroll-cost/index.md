@@ -1,7 +1,7 @@
 # How much does Gusto cost per month?
 
 Source: https://payrollswitchguide.com/gusto-payroll-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Gusto's own [pricing page](https://gusto.com/product/pricing) showed these prices: Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 9, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -36,8 +36,9 @@ Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only 
 
 ## How has Gusto's published price changed?
 
-This site has read Gusto's pages on 8 days, from December 2, 2026 to December 9, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+This site has read Gusto's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
 
+- December 11, 2026: now shown (offer): Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026.
 - December 9, 2026: now shown (offer): Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every change, before and after, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
@@ -53,6 +54,8 @@ No discount, free month or limited-time price is shown on the pricing page itsel
 New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 9, 2026.
 
 Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply. Source: [gusto.com/go/limited-time](https://gusto.com/go/limited-time), read December 9, 2026.
+
+Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 **Terms of the offer.** Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
 
@@ -129,6 +132,8 @@ No discount, free month or limited-time price is shown on the pricing page itsel
 New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 9, 2026.
 
 Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply. Source: [gusto.com/go/limited-time](https://gusto.com/go/limited-time), read December 9, 2026.
+
+Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 **Terms of the offer.** Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
 

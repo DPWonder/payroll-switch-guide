@@ -1,7 +1,7 @@
 # How do I switch to Paychex, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paychex/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
 

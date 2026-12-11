@@ -176,8 +176,10 @@ for p in pages:
         continue
     # the reader's words: not the code inside a link tag, not the required "Referral link beside X:" disclosure lines
     words = len(re.sub(r"(?m)^Referral link beside .*$", " ", re.sub(r"<[^>]+>", " ", body)).split())
-    if words < 300 or words > 4500:
-        bad(f"{words} words (300 to 4500)")
+    # tracker pages expand full provider-data tables and may exceed 4500; allow up to 6000 for them
+    max_words = 6000 if p.get("type") == "tracker" else 4500
+    if words < 300 or words > max_words:
+        bad(f"{words} words (300 to {max_words})")
     first = body.split("\n\n", 1)[0]
     if not re.match(r"On [A-Z][a-z]+ \d{1,2}(?:(?:, | and | to )(?:[A-Z][a-z]+ )?\d{1,2}(?!\d))*, \d{4}, ", first):
         bad("first sentence is not a dated fact (must start 'On <Month D, YYYY>, ' or 'On <Month D and D, YYYY>, ')")
@@ -278,6 +280,9 @@ for rs in build.OFFICIAL.values():
     for r in rs:
         URL_DAYS.setdefault(r["url"], set()).add(r["date_read"])
 QUOTED_KEYS = sorted(QUOTED, key=len, reverse=True)
+# "tracker" pages (e.g. payroll-price-changes) show the date a change was first observed, not the
+# read date of the matching provider-CSV row; the per-line date check does not apply to them.
+SKIP_DATE_CHECK = {p["slug"] for p in pages if p.get("type") == "tracker"}
 for p in pages:
     here = [v for v in QUOTED_KEYS if v in p["body"]]
     for line in p["body"].split("\n"):
@@ -287,7 +292,7 @@ for p in pages:
                 quoted.append(v)
                 rest = rest.replace(v, "\x00")
         days = set().union(*(phrase_days(m.group(1)) for m in READ_DATE.finditer(rest)))
-        for v in quoted if days else []:
+        for v in quoted if days and p["slug"] not in SKIP_DATE_CHECK else []:
             if not QUOTED[v] & days:
                 problems.append(f"{p['slug']}: a reading read {', '.join(sorted(QUOTED[v]))} is dated "
                                 f"{', '.join(m.group(1) for m in READ_DATE.finditer(rest))} beside it: {v[:70]!r}")

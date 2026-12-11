@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-Newest reading: December 9, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
+Newest reading: December 11, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
 The full text of every page is also in 16 files of under 200 KB each, listed under "Full text in parts" below.
 
 ## Start here
@@ -29,7 +29,7 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 
 ## Prices at a glance (from each provider's own published page)
 
-- Gusto: Simple: $49/month base + $7/month per person (basic payroll in one state) (read 2026-12-09, https://gusto.com/product/pricing). [Full pricing](https://payrollswitchguide.com/gusto-payroll-cost/index.md)
+- Gusto: Simple: $49/month base + $7/month per person (basic payroll in one state) (read 2026-12-11, https://gusto.com/product/pricing). [Full pricing](https://payrollswitchguide.com/gusto-payroll-cost/index.md)
 - Paychex: Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The... (read 2026-12-09, https://www.paychex.com/payroll/compare-payroll-solutions). [Full pricing](https://payrollswitchguide.com/paychex-payroll-cost/index.md)
 - Rippling: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small... (read 2026-12-09, https://www.rippling.com/solutions/small-businesses). [Full pricing](https://payrollswitchguide.com/rippling-payroll-cost/index.md)
 - OnPay: Payroll Essentials (the one base plan): $49/month base + $6/month per worker (read 2026-12-09, https://onpay.com/payroll/software/costs-pricing/). [Full pricing](https://payrollswitchguide.com/onpay-payroll-cost/index.md)

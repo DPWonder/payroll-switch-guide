@@ -7,7 +7,7 @@ The full text of 11 pages, one after another. Every page: https://payrollswitchg
 # What do payroll providers charge for year-end W-2s and 1099s?
 
 Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 7, 2026, 7 of the 19 payroll providers this site reads named a dollar fee for year-end W-2 or 1099 forms on their own pages, and SurePayroll was the only one that bills its year-end forms as a yearly charge of their own: $50 plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026).
 
@@ -231,7 +231,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Roll by ADP cost per month?
 
 Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
 
@@ -307,7 +307,7 @@ This page is information, not tax, legal or payroll advice.
 # What payroll switch offers expire before January 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, four payroll providers' own pages showed offers that require a first payroll to run by a date before January 1, 2027: Gusto's migration support offer ends December 11, 2026 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)); ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); and SurePayroll and Paylocity each have offers that end December 31, 2026. Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -316,6 +316,8 @@ For each provider's setup time and whether a January 1 start is still possible, 
 ## Gusto: offer ends December 11, 2026
 
 Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+
+Confirmed still showing December 11, 2026 as the sign-up cutoff for free migration support. Page title: 'Switch to Gusto by December 11 — migration support is on us.' Page says most switchers won't run first Gusto payroll until January; sign up by December 11 to have account set up before the new year. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 Not stated in the help centre: no hard sign-up cutoff for a January 1 start (the end-of-year article is for existing customers). Its guide says the first check date of a calendar year is often simplest, but year-end is busy so setup must begin early. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 9, 2026.
 
@@ -327,9 +329,13 @@ New customers who sign up through an existing customer's referral link between O
 
 Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply. Source: [gusto.com/go/limited-time](https://gusto.com/go/limited-time), read December 9, 2026.
 
+Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
+
 ## ADP: offer requires signing and starting by December 24, 2026
 
 Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 9, 2026.
+
+Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 11, 2026.
 
 ## SurePayroll: offer runs until December 31, 2026
 
@@ -339,11 +345,15 @@ Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing
 
 Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 9, 2026.
 
+Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading. Source: [surepayroll.com](https://www.surepayroll.com), read December 11, 2026.
+
 ## Paylocity: offer for first payroll by December 31, 2026
 
 Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
 
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
 
 ## What switching before January 1 means for year-end forms
 
@@ -390,7 +400,7 @@ This page is information, not tax, legal or payroll advice.
 # I missed January 1. Can I still switch payroll providers in the first quarter of 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
 
@@ -423,7 +433,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What each provider said about January 1
 
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Confirmed still showing December 11, 2026 as the sign-up cutoff for free migration support. Page title: 'Switch to Gusto by December 11 — migration support is on us.' Page says most switchers won't run first Gusto payroll until January; sign up by December 11 to have account set up before the new year. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9 and 11, 2026.
 - **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Not stated: no January 1 cutoff or year-end deadline. The article says there is no single best time to switch; businesses can switch at the start of a year, a quarter, or mid-year with the right payroll information. Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
 - **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Not stated. No cutoff or recommended sign-up date for a January 1 start appears on the switching page, the pricing page, the small-business page, the year-end resources page or the 2026 year-end checklist article. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Not stated. No QuickBooks cutoff date stated anywhere read. Blog only says a January 1 start means preparing in December and points to a calendar that is an image (not readable as text). Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 9, 2026.
@@ -462,7 +472,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ### Can I switch payroll providers after January 1?
 
-None of the provider pages read on December 9, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
+None of the provider pages read on December 11, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
 
 ### When is the first-quarter Form 941 due if I switch in 2027?
 
@@ -484,7 +494,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch payroll providers to start on April 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-to-start-april-1/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 7, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
 
@@ -580,9 +590,9 @@ This page is information, not tax, legal or payroll advice.
 # When is my next payday, and which payroll providers say they can be set up by then?
 
 Source: https://payrollswitchguide.com/switch-planner/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
-On December 9, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 11, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Providers are listed in alphabetical order, not by how well their stated time fits. This page is information, not tax, legal or payroll advice.
 
@@ -649,11 +659,112 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
+# What is ADP's December 24, 2026 offer deadline, and can I still switch in time?
+
+Source: https://payrollswitchguide.com/switch-to-adp-before-december-24/
+Checked: 2026-12-11
+
+On December 9, 2026, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What is ADP's December 24, 2026 offer?
+
+Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 9, 2026.
+
+Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 11, 2026.
+
+"6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 9, 2026.
+
+Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 9, 2026.
+
+Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 9, 2026.
+
+## How long does ADP say switching takes?
+
+Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
+
+Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 9, 2026.
+
+## Is there a stated January 1 deadline to sign up?
+
+Not stated: no January 1 cutoff or year-end deadline. The article says there is no single best time to switch; businesses can switch at the start of a year, a quarter, or mid-year with the right payroll information. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
+
+## What data does ADP say it needs to switch?
+
+Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+Not stated: page only says ADP will tell you what forms and documents to provide. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who does the setup?
+
+ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
+
+Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+## What about switching mid-December?
+
+ADP says it can support a move at any time of year, though some people prefer to wait for a new quarter or a new year; a provider should give a clear list of forms and information needed. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 7, 2026.
+
+You can switch at any point in the year. Mid-year or mid-quarter needs year-to-date wages, taxes and deductions, and recent payroll history, and may take a few weeks. Extra steps if payroll is already processed, tax filings already submitted, or records need reconciling. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+## Who files W-2s and quarterly forms after the switch?
+
+RUN product page: generates and e-files W-2 and 1099 year-end forms, and can file federal, state and local payroll taxes with authorisation. Pricing page: ADP creates and delivers W-2 and 1099 forms for an additional fee. Nothing about a switching year. Source: [adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp), read December 9, 2026.
+
+Not stated: neither switching page says who files W-2s or quarterly forms (old provider or ADP) for the part of the year before the switch. The article only says the extra payroll details keep payroll and tax filings accurate after the transition. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+For more on quarterly and year-end filing responsibilities, see [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- A business that has not confirmed with ADP that its setup can be completed and first payroll run by December 24, 2026 (the offer's hard deadline).
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+
+For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### What is ADP's December 24, 2026 offer?
+
+Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 9, 2026.
+
+Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 11, 2026.
+
+### How long does ADP say it takes to switch?
+
+Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
+
+Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 9, 2026.
+
+### Does ADP charge a setup fee when switching?
+
+ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
+
+Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 9, 2026.
+
+## Sources
+
+- [ADP: switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), December 2026
+- [ADP: switching to ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), December 2026
+- [ADP: 6-month offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 2026
+- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # Can I switch to Rippling in time to start on January 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
-Checked: 2026-12-09
-Updated: 2026-12-10
+Checked: 2026-12-11
 
 On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). January 1, 2027 is 22 days from December 10, 2026: tight, but within Rippling's own stated range. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -943,140 +1054,5 @@ Justworks said data cannot be carried from its PEO to its own payroll product an
 - [Justworks, Moving From a PEO to a Payroll Provider](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) (read December 2, 2026)
 - [IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941) (read December 2, 2026)
 - [IRS, CPEO customers: what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know) (read December 2, 2026)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What happens to wage garnishments and child support orders when I switch payroll providers?
-
-Source: https://payrollswitchguide.com/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/
-Checked: 2026-12-08
-
-On December 8, 2026, the federal child support office's employer page said an employer must honor an Income Withholding for Support order, withhold for each pay period, and in most cases send the money to the state disbursement unit ([OCSE, Income Withholding](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding)).
-
-A wage garnishment, a child support order or an IRS levy is an order to the employer, not to its payroll provider. It names the employer, and the employee keeps working for the same employer when payroll moves. So a change of payroll provider does not end an order: the deduction has to be set up again in the new system, with the amounts already taken, and the money has to keep reaching the agency or creditor after each payday. The payroll providers' pages read for this page split into two groups: some take the deduction and leave the payment to the agency to the employer, and some send the payment themselves. This page sets out what the federal child support office and the IRS say, and what each payroll provider's own page said. It is information, not tax, legal or payroll advice; for your own orders, ask the agency that issued them and your accountant.
-
-## What the orders themselves say
-
-The federal child support office's pages and the Income Withholding for Support form, read on December 8, 2026, say:
-
-- The OCSE page 'Income Withholding' says an employer must honor an Income Withholding for Support (IWO) sent on the OMB-approved form, and must withhold child support before all other garnishments, except an IRS tax levy entered before the underlying child support order. It must withhold for each pay period and, in most cases, send the payments to the state disbursement unit (SDU). The employer cannot contest an IWO; only the employee can dispute its terms, with the issuing agency or tribunal. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/ocse/programs-services/employers/employer-respons...](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding).
-- The IWO form (OMB 0970-0154) tells the employer when to begin withholding (no later than the first pay period after the date the form sets) and to send payments to the SDU or tribal agency within 7 business days, or fewer if state law requires, after the date the income would have been paid, with the date withheld. Amounts for more than one employee may be combined in one payment if each employee's portion is identified. The form says not to stop any existing IWO unless a termination order is received. Source: [HHS Office of Child Support Enforcement (OCSE), acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0...](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf).
-- The same IWO form says an employer that fails to withhold as the IWO directs is liable for the accumulated amount it should have withheld and for any penalties set by state or tribal law. If the employee never worked for the employer, or the employer is no longer withholding for the employee, it must promptly notify the sender, on page 3 of the form or through the OCSE Child Support Portal, and report the new employer if known. Source: [HHS Office of Child Support Enforcement (OCSE), acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0...](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf).
-- The same OCSE page says the federal Consumer Credit Protection Act limits child support withholding to 50 percent of disposable income for an employee supporting a second family (55 percent if more than 12 weeks in arrears) and 60 percent for one who is not (65 percent if more than 12 weeks in arrears). Pre-tax deductions such as 401(k) contributions reduce taxable earnings but do not reduce disposable income for child support. When to send payments, from one to seven days after the pay date, is among the points set by state law. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/ocse/programs-services/employers/employer-respons...](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding).
-
-For a switch, three lines matter most. The order runs until a termination order, not until a payroll system changes. Payment is due a set number of business days after each pay date, whichever system ran that payroll. And an employer that does not withhold as the order directs is liable for the amount it should have withheld.
-
-The same office's page on payments says how the money can reach the state:
-
-- The OCSE page 'Payments' says the employer must send all payments to the SDU named in the Remittance Information section of the IWO, and that some states require employers to send child support payments electronically. Ways to pay electronically include the employer's own payroll software sending ACH credit payments with the standard child support addendum, or a payroll service provider that is already sending child support payments electronically. Starting electronic payments with an SDU typically includes an initial test file or pre-note. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/ocse/programs-services/employers/employer-respons...](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/payments).
-- The OCSE page 'Employer Responsibilities' says employers collect about 75 percent of child support by deducting payments from paychecks, and that when an employer terminates an employee who has a child support income withholding order, it must report the termination as soon as possible. Source: [HHS Office of Child Support Enforcement (OCSE), acf.gov/css/employers/employer-responsibilities](https://acf.gov/css/employers/employer-responsibilities).
-
-So if the old provider sent child support electronically for the employer, that route ends with the old provider; the new route, whether the new provider or the employer itself, has to be in place by the first payday on the new system.
-
-## IRS levies on wages
-
-An IRS levy on an employee's wages also stays with the employer until the IRS releases it. The IRS page read on December 8, 2026 says:
-
-- The IRS page 'Information about wage levies' (last reviewed March 13, 2026) says that when the IRS levies an employee's wages, part of the wages is sent to the IRS each pay period until other arrangements are made to pay the overdue taxes, the taxes are paid, or the levy is released. Part of the wages may be exempt, and the IRS mails Publication 1494 with the levy to explain to the employer how to figure the exempt amount. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/informa...](https://www.irs.gov/businesses/small-businesses-self-employed/information-about-wage-levies).
-- The same IRS page says the employer gives the employee a Statement of Dependents and Filing Status to complete and return within three days; if it is not returned in three days, the exempt amount is figured as if the employee were married filing separately with no dependents. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/informa...](https://www.irs.gov/businesses/small-businesses-self-employed/information-about-wage-levies).
-
-Publication 1494, which comes with the levy, is how the exempt amount is figured, whichever payroll system runs the payroll, so the levy papers go to the new system along with the employee's statement.
-
-## Who sends the money: what each provider's page said
-
-Each section below is what that payroll provider's own help page said, with the day it was read.
-
-**Provider pages that say the employer sends the payment:**
-
-### QuickBooks Payroll
-
-Help article 'Set up and collect garnishments' (updated August 3, 2026): QuickBooks Workforce and QuickBooks Desktop Payroll let the employer manage court-ordered wage garnishments, tax levies and support orders; the employer is legally bound to withhold these amounts and send them to the agency or creditor, and makes the payments directly to the agencies or creditors as the garnishment order or tax levy instructs. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US), read December 9, 2026.
-
-Same article: up to 2 garnishment items can be added per employee, with a third or more set up as an 'Other deduction'. Child or spousal support is entered as the amount requested per paycheck and the maximum percent of disposable income on the order; a federal tax levy as the amount exempt from the order's table; other garnishments as the total owed (the deduction stops when it is reached), the amount per period and any cap on the order. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US), read December 9, 2026.
-
-### OnPay
-
-Help articles 'How to add garnishments and levies' and 'How to add child support deductions' (both updated November 30, 2026): OnPay takes garnishments and child support from post-tax wages and keeps a record for bookkeeping, but does not issue payment to the agency in any form; the employer remits by check, ACH or online. Both say to always notify the agency if the employee is terminated for any reason. Source: [help.onpay.com/hc/en-us/articles/360045051072-How-to-add-...](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies), read December 9, 2026.
-
-'How to add garnishments and levies' asks for the total owed as stated on the notice and a remaining balance; if no payments have been made yet, the remaining balance is the same figure. The remaining balance recalculates with each pay run that includes the garnishment, and the deduction stops when it reaches zero. Source: [help.onpay.com/hc/en-us/articles/360045051072-How-to-add-...](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies), read December 9, 2026.
-
-### Patriot Software
-
-Help article 'How do I set up a wage garnishment?' (Basic Payroll and Full Service Payroll): Patriot Software does not handle payment of wage garnishments to state agencies or courts, and the employer sends the funds directly. The employer is responsible for confirming the correct CCPA limit and priority when several garnishments apply. If payroll history was entered before the garnishment deductions were assigned, the article says to contact support to delete the history entry and re-enter it after assigning the deductions. Source: [help.patriotsoftware.com/en/articles/15383703-how-do-i-se...](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment), read December 9, 2026.
-
-Help article 'How to Set Up Child Support Deductions in Payroll': Patriot Software does not remit child support payments to child support agencies, even on Full Service Payroll, because child support is a court-ordered withholding, not a tax; the employer sends the withheld amounts to the agency on time. When several orders apply to the same employee, it says to calculate the amounts outside Patriot. Source: [help.patriotsoftware.com/en/articles/15383313-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383313-how-to-set-up-child-support-deductions-in-payroll), read December 9, 2026.
-
-### Square Payroll
-
-Help article 'Square Payroll post-tax deductions and garnishments': Square Payroll deducts the amount from each paycheck and leaves it in the employer's bank account; for wage garnishments, the employer is responsible for paying the appropriate government agency after each pay cycle. When a deduction is set up, previous deductions for the year go in 'Enter deductions to date', and a yearly limit stops the deduction once it is met. Source: [squareup.com/help/us/en/article/6063-square-payroll-post-...](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments), read December 9, 2026.
-
-**Provider pages that say the provider sends the payment:**
-
-### Justworks
-
-Help article 'Wage Garnishment Orders' (updated November 12, 2026): when Justworks receives a valid income withholding order, such as child support or a garnishment, it is legally required to withhold the amount and remit it to the issuing agency, and it cannot alter or stop the withholding unless it receives a modified or release order from the agency. The company gives its Justworks representative original copies of all active garnishment orders; garnishments are handled at no additional charge. Source: [help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders), read December 9, 2026.
-
-### Toast Payroll
-
-Help article on Toast Payroll wage garnishments (last updated June 12, 2026): the employer sends the complete order to Toast Payroll Customer Care and does not enter the garnishment itself; Customer Care sets up garnishments, child support orders, levies and liens from the court order. For child support, Toast Payroll sends the withheld money to the agency. It does not pay through an online agency portal, and for levies and certain orders the employer remits. It does not set up medical child support orders. To stop or change a garnishment, the employer sends the termination notice, release or updated order to Customer Care instead of deleting the deduction. Source: [support.toasttab.com/en/article/Toast-Payroll-Wage-Garnis...](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments), read December 9, 2026.
-
-Help article 'Toast Payroll: Child Support Payments Remittance' (last updated April 8, 2026): the payment goes by direct deposit at the end of the business day payroll is processed if the agency takes electronic payments, or by a check printed with payroll and mailed; payments begin with the next paycheck once setup is complete, if no payroll is already in progress. Source: [support.toasttab.com/en/article/How-Does-Toast-Payroll-Re...](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP), read December 9, 2026.
-
-Gusto's help article on wage garnishments and child support, the Labor Department's fact sheet on the federal wage garnishment law, and ADP's wage garnishment service page could not be read on December 8, 2026, and no help page from Paychex or Rippling on who sends garnishment payments was found that day, so they are not summarized here; ask them directly.
-
-## Points to check at the switch, from the pages read
-
-| Point | What the page read said | Source |
-|---|---|---|
-| Is every active order in the new system before its first payroll? | Justworks asks for original copies of all active orders; Toast Payroll asks for the complete order, all pages, and sets it up itself | [Justworks](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders), [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments) |
-| Is the amount already taken carried over? | OnPay asks for the total owed and a remaining balance, and stops at zero; Square Payroll has a field for deductions to date this year | [OnPay](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies), [Square Payroll](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments) |
-| Who pays the agency after each payday? | QuickBooks Payroll, OnPay, Patriot Software and Square Payroll: the employer. Justworks: Justworks. Toast Payroll: Toast for child support, the employer for levies that need an online portal | the provider sections above |
-| Is the order entered before the year's history? | Patriot Software says history entered before the garnishment was assigned has to be deleted and entered again after | [Patriot Software](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment) |
-| Does the new system handle every kind of order? | Toast Payroll does not set up medical child support orders; QuickBooks Payroll sets up 2 garnishment items per employee, and a third as another deduction | [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US) |
-| Is the old provider's payment stopped, so the agency is not paid twice or not at all? | The IWO form says not to stop an order without a termination order; the payment route is a separate question for both providers | [IWO form](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf) |
-
-The year's history the new provider needs, garnishment deductions included, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/) Other checks for the first payrolls on a new provider are on the [payroll provider switching checklist](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
-
-## Who should not switch now
-
-- An employer with an active child support order, levy or garnishment whose new payroll provider has not yet set it up, with the amounts already withheld this year.
-- An employer that has not decided who sends each order's payment after the first payday on the new system, the employer or the new provider.
-- An employer whose old provider sent child support electronically and whose new route to the state disbursement unit is not yet tested.
-- Anyone unsure how a change of payroll provider affects an order: ask the agency or court that issued it, and your accountant, first.
-
-## Quick answers
-
-### Does a child support order stop when I change payroll providers?
-
-No. The Income Withholding for Support form, read on December 8, 2026, says not to stop any existing order unless a termination order is received, and the order names the employer, not its payroll provider. The new provider, or the employer, sets the deduction up again in the new system.
-
-### Does my new payroll provider pay garnishments to the agency?
-
-It depends on the provider. On December 8, 2026, the help pages of QuickBooks Payroll, OnPay, Patriot Software and Square Payroll said the employer sends the payment to the agency. Justworks said it remits valid withholding orders to the issuing agency, and Toast Payroll said it sends child support payments, while the employer pays levies that need an online portal.
-
-### What do I give a new payroll provider about garnishments?
-
-The pages read on December 8, 2026 ask for the order itself: Justworks asks for original copies of all active orders, and Toast Payroll for the complete order with all pages. OnPay asks for the total owed and the remaining balance, and Square Payroll for the deductions taken so far this year.
-
-## Sources
-
-- [OCSE: Income Withholding](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/income-withholding)
-- [OCSE: Income Withholding for Support form, OMB 0970-0154 (PDF)](https://www.acf.hhs.gov/sites/default/files/documents/ocse/omb_0970_0154.pdf)
-- [OCSE: Payments](https://acf.gov/ocse/programs-services/employers/employer-responsibilities/payments)
-- [OCSE: Employer Responsibilities](https://acf.gov/css/employers/employer-responsibilities)
-- [IRS: Information about wage levies](https://www.irs.gov/businesses/small-businesses-self-employed/information-about-wage-levies)
-- [QuickBooks: Set up and collect garnishments](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US)
-- [OnPay: How to add garnishments and levies](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies)
-- [OnPay: How to add child support deductions](https://help.onpay.com/hc/en-us/articles/360045053012-How-to-add-child-support-deductions)
-- [Patriot Software: How do I set up a wage garnishment?](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment)
-- [Patriot Software: How to set up child support deductions in payroll](https://help.patriotsoftware.com/en/articles/15383313-how-to-set-up-child-support-deductions-in-payroll)
-- [Square: Square Payroll post-tax deductions and garnishments](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments)
-- [Justworks: Wage garnishment orders](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders)
-- [Toast: Toast Payroll wage garnishments](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments)
-- [Toast: Toast Payroll child support payments remittance](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.

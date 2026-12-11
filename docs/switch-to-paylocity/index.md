@@ -1,7 +1,7 @@
 # How do I switch to Paylocity, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paylocity/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 
@@ -86,6 +86,8 @@ Every Paylocity plan, offer and fee outside the plan price: [How much does Paylo
 Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
 
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
 
 New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 

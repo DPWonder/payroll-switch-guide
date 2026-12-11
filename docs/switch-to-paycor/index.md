@@ -1,7 +1,7 @@
 # How do I switch to Paycor, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycor/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 
@@ -74,6 +74,8 @@ Every Paycor plan, offer and fee outside the plan price: [How much does Paycor c
 ## Any offer Paycor states for new or switching customers
 
 Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+
+Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers still showing (confirmed Dec 11). No end date stated on page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 11, 2026.
 
 Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 

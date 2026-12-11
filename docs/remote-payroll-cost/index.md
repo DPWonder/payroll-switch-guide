@@ -1,9 +1,9 @@
 # How much does Remote cost per month?
 
 Source: https://payrollswitchguide.com/remote-payroll-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
-On December 9, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 6 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
+On December 9, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 7 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Remote page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Remote, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -21,10 +21,11 @@ Switching to Remote: [How do I switch to Remote, and what does it need from my o
 | Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
 | Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
 | Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09. | December 11, 2026 | [remote.com/pricing](https://remote.com/pricing) |
 
 ## How has Remote's published price changed?
 
-This site has read Remote's pages on 8 days, from December 2, 2026 to December 9, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Remote's pages changed between those readings.
+This site has read Remote's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Remote's pages changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -75,6 +76,8 @@ Global Payroll: starting at $19 per employee per month, no base fee (platform in
 Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
 
 Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
+
+Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09. Source: [remote.com/pricing](https://remote.com/pricing), read December 11, 2026.
 
 ### Does Remote have hidden fees or a setup fee?
 

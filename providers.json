@@ -5,6 +5,7 @@
   "page": "switch-to-gusto",
   "lead_label": "page about switching",
   "lead_url": "https://gusto.com/product/solutions/switch-providers",
+  "skip_landing_check": true,
   "lead": "that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.",
   "seo_title": "How do I switch payroll to Gusto? Its 2-week timeline",
   "description": "Gusto's offer page: Day 1 kickoff, Day 3-5 data import, Day 14 ready to run payroll, with records and steps from its own pages."

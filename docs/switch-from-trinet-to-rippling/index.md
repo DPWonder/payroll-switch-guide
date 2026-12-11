@@ -1,7 +1,7 @@
 # How do I switch from TriNet to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-trinet-to-rippling/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, TriNet's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): HR Platform and HR Plus (not the PEO): the Master Subscription Agreement says to tell TriNet of non-renewal at least 30 days before the monthly or annual renewal date, through TriNet's notices page. Otherwise it says services are not cancelable. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 

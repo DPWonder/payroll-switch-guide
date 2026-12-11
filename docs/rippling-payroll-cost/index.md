@@ -1,7 +1,7 @@
 # How much does Rippling cost per month?
 
 Source: https://payrollswitchguide.com/rippling-payroll-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) showed these prices: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. (That line is from [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.)
 
@@ -34,7 +34,7 @@ Switching to Rippling: [How do I switch to Rippling, and what does it need from 
 
 ## How has Rippling's published price changed?
 
-This site has read Rippling's pages on 8 days, from December 2, 2026 to December 9, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Rippling's pages changed between those readings.
+This site has read Rippling's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Rippling's pages changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -43,6 +43,8 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 **Limited-time price.** Not stated. No price on the pricing or small-business page is marked as limited-time. Only the startup offer is described as being for a limited time. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
 
 **Offer for new or switching customers.** Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Source: [rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 9, 2026.
+
+No new-customer offer on pricing page today (Dec 11). Plans start at $8 per employee per month plus a monthly base fee; custom quote. Small-businesses landing page returns 200. No change from Dec 9. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 11, 2026.
 
 **Terms of the offer.** Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026.
 
@@ -101,6 +103,8 @@ What Rippling's own pages showed on the day they were read. An offer can end or 
 **Limited-time price.** Not stated. No price on the pricing or small-business page is marked as limited-time. Only the startup offer is described as being for a limited time. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
 
 **Offer for new or switching customers.** Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Source: [rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 9, 2026.
+
+No new-customer offer on pricing page today (Dec 11). Plans start at $8 per employee per month plus a monthly base fee; custom quote. Small-businesses landing page returns 200. No change from Dec 9. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 11, 2026.
 
 **Terms of the offer.** Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026.
 

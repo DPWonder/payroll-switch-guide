@@ -1,7 +1,7 @@
 # How much does Buddy Punch cost per month?
 
 Source: https://payrollswitchguide.com/buddy-punch-payroll-cost/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pricing/) showed these prices: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. (That line is from [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 9, 2026.) Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
 
@@ -23,15 +23,17 @@ Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need
 
 ## How has Buddy Punch's published price changed?
 
-This site has read Buddy Punch's pages on 2 days, from December 7, 2026 to December 9, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Buddy Punch's pages changed between those readings.
+This site has read Buddy Punch's pages on 3 days, from December 7, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Buddy Punch's pages changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Buddy Punch states
 
-**Limited-time price.** Buddy Punch's pages read on December 9, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
+**Limited-time price.** Buddy Punch's pages read on December 11, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
+
+14 days free trial, no credit card required. No change. Annual prices confirmed: Starter $4.99, Pro $6.99, Advanced $12.99/user/mo + $19 base. Payroll add-on $8/user/mo + $49 base. Partner landing page returns 200. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 11, 2026.
 
 **Terms of the offer.** The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
 
@@ -98,9 +100,11 @@ Payroll built into the Buddy Punch time clock: hours and time off imported from 
 
 What Buddy Punch's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Buddy Punch's pages read on December 9, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
+**Limited-time price.** Buddy Punch's pages read on December 11, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
+
+14 days free trial, no credit card required. No change. Annual prices confirmed: Starter $4.99, Pro $6.99, Advanced $12.99/user/mo + $19 base. Payroll add-on $8/user/mo + $49 base. Partner landing page returns 200. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 11, 2026.
 
 **Terms of the offer.** The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
 

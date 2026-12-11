@@ -1,7 +1,7 @@
 # How do I switch from Paycom to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-paycom-to-rippling/
-Checked: 2026-12-09
+Checked: 2026-12-11
 
 On December 9, 2026, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 

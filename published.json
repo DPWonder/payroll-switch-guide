@@ -144,6 +144,7 @@
  "switch-payroll-to-start-april-1": "2026-12-09",
  "switch-planner": "2026-12-04",
  "switch-to-adp": "2026-12-02",
+ "switch-to-adp-before-december-24": "2026-12-10",
  "switch-to-buddy-punch": "2026-12-07",
  "switch-to-deel": "2026-12-02",
  "switch-to-gusto": "2026-12-02",
@@ -178,6 +179,7 @@
  "when-are-payroll-tax-deposits-and-forms-due": "2026-12-04",
  "when-are-w2s-due": "2026-12-04",
  "when-to-switch-payroll-to-start-january-1": "2026-12-02",
+ "who-does-the-setup-when-switching-payroll-providers": "2026-12-10",
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": "2026-12-02",
  "who-files-w2s-if-i-switch-payroll": "2026-12-02"
 }

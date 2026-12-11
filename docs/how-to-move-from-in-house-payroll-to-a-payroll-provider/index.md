@@ -59,7 +59,7 @@ Justworks' list is the one most specific to in-house payroll: the reports it nam
 
 ## What it costs
 
-A company that ran payroll itself starts paying a provider's fee. On December 9, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+A company that ran payroll itself starts paying a provider's fee. On December 11, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Who should not switch now
 

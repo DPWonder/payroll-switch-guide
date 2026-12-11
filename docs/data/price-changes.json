@@ -1,11 +1,11 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 9, 2026",
+ "newest_reading": "December 11, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-price-changes/",
- "newest_change": "2026-12-09",
- "count": 17,
+ "newest_change": "2026-12-11",
+ "count": 18,
  "fields": {
   "date_observed": "the day the provider's page was read and showed the change",
   "old_value": "what the page said on the reading before (null: not shown before)",
@@ -14,6 +14,18 @@
  },
  "changes": [
   {
+   "date_observed": "2026-12-11",
+   "provider": "Gusto",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026.",
+   "source_url": "https://gusto.com/go/limited-time-migration",
+   "still_shown_on": "2026-12-11",
+   "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
+   "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
+  },
+  {
    "date_observed": "2026-12-09",
    "provider": "Gusto",
    "kind": "offer",
@@ -21,7 +33,7 @@
    "old_value": null,
    "new_value": "Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.",
    "source_url": "https://gusto.com/go/limited-time",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": "2026-12-11",
    "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
    "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
   },
@@ -33,7 +45,7 @@
    "old_value": "Sale banner now reads \"SALE EXTENDED\": 70% off Workforce and QuickBooks for 3 months, \"Ends 12/07\" (no year shown). Sale base prices: $15, $26.40 and $40.20 a month for the three payroll plans.",
    "new_value": "Banner now reads \"Limited time: Get QuickBooks Workforce for $1/mo for 3 months*\" (the 70% off sale that said \"Ends 12/07\" is no longer shown). Each plan card shows \"$1 /mo\" with its per-employee fee ($7, $13, $17) \"for 3 months*\". The offer terms say it is \"available on December 8, 2026 and expires on or before February 8, 2027\", so it ends by February 8, 2027 at the latest.",
    "source_url": "https://quickbooks.intuit.com/payroll/pricing/",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-quickbooks-payroll/",
    "cost_page": "https://payrollswitchguide.com/quickbooks-payroll-cost/"
   },
@@ -45,7 +57,7 @@
    "old_value": "Workforce Elite: $134/month base + $17/month per employee (sale: $40.20/month base for 3 months)",
    "new_value": "Workforce Elite: $134/month base + $17/month per employee",
    "source_url": "https://quickbooks.intuit.com/payroll/pricing/",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-quickbooks-payroll/",
    "cost_page": "https://payrollswitchguide.com/quickbooks-payroll-cost/"
   },
@@ -57,7 +69,7 @@
    "old_value": "Workforce Payroll: $50/month base + $7/month per employee (sale: $15/month base for 3 months)",
    "new_value": "Workforce Payroll: $50/month base + $7/month per employee",
    "source_url": "https://quickbooks.intuit.com/payroll/pricing/",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-quickbooks-payroll/",
    "cost_page": "https://payrollswitchguide.com/quickbooks-payroll-cost/"
   },
@@ -69,7 +81,7 @@
    "old_value": "Workforce Premium: $88/month base + $13/month per employee (sale: $26.40/month base for 3 months)",
    "new_value": "Workforce Premium: $88/month base + $13/month per employee",
    "source_url": "https://quickbooks.intuit.com/payroll/pricing/",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-quickbooks-payroll/",
    "cost_page": "https://payrollswitchguide.com/quickbooks-payroll-cost/"
   },
@@ -81,7 +93,7 @@
    "old_value": "Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
    "new_value": "Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -93,7 +105,7 @@
    "old_value": null,
    "new_value": "Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing-household",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -105,7 +117,7 @@
    "old_value": "On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.",
    "new_value": "Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -129,7 +141,7 @@
    "old_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Shown on the switch page; the main pricing page shows only Full Service and Full Service + SureHR.",
    "new_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -141,7 +153,7 @@
    "old_value": "Site banner: switch by December 24th and get up to 6 months free, with a countdown (21 days left on 2026-12-03) and a terms link. The banner shows no year; the terms page gives December 24, 2026.",
    "new_value": "Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026.",
    "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-adp/",
    "cost_page": "https://payrollswitchguide.com/adp-payroll-cost/"
   },
@@ -153,7 +165,7 @@
    "old_value": "Through an existing user's referral link, a new customer gets $500 in Prepaid Billing Credits once it qualifies. This is the only stated new-customer benefit that can apply to US Payroll.",
    "new_value": "Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.",
    "source_url": "https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -177,7 +189,7 @@
    "old_value": null,
    "new_value": "Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -213,7 +225,7 @@
    "old_value": null,
    "new_value": "A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.",
    "source_url": "https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/",
-   "still_shown_on": "2026-12-09",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-patriot-software/",
    "cost_page": "https://payrollswitchguide.com/patriot-payroll-cost/"
   }
