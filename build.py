@@ -2980,11 +2980,20 @@ def main():
         for _prov in PROVIDERS:
             _ps = _prov["slug"]
             _r = _latest_plan.get(_ps)
-            if _r and byslug.get(f"{_ps}-payroll-cost"):
+            _cost_slug = f"{_ps}-payroll-cost" if byslug.get(f"{_ps}-payroll-cost") else f"{_ps}-cost"
+            if _r and byslug.get(_cost_slug):
                 _v = _r["value"].split(";")[0].strip()
                 if len(_v) > 110:
                     _v = _v[:110].rsplit(" ", 1)[0] + "..."
-                _plines.append(f"- {_prov['name']}: {_v} (read {_r['date']}, {_r['url']}). [Full pricing]({SITE}{_ps}-payroll-cost/index.md)")
+                _plines.append(f"- {_prov['name']}: {_v} (read {_r['date']}, {_r['url']}). [Full pricing]({SITE}{_cost_slug}/index.md)")
+        # Roll by ADP: separate product not in PROVIDERS; pull the first roll_price row from FACTS
+        _roll_rows = FACTS.get("adp", {}).get("roll_price", [])
+        if _roll_rows and byslug.get("roll-by-adp-cost"):
+            _rr = _roll_rows[0]
+            _rv = _rr["value"].split(";")[0].strip()
+            if len(_rv) > 110:
+                _rv = _rv[:110].rsplit(" ", 1)[0] + "..."
+            _plines.append(f"- Roll by ADP: {_rv} (read {_rr['date_read'][:10]}, {_rr['url']}). [Full pricing]({SITE}roll-by-adp-cost/index.md)")
         if _plines:
             S += ["", "## Prices at a glance (from each provider's own published page)", ""] + _plines
     core = [p for p in plain + costs + by.get("provider", []) if p["slug"] not in PIN][:55 - len(PIN)]
