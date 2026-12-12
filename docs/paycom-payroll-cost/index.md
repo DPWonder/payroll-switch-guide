@@ -7,7 +7,7 @@ On December 9, 2026, Paycom's own [pricing page](https://www.paycom.com/pricing/
 
 Each line below is dated and links the Paycom page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paycom, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Cancelling it, notice and end fees: [How do I cancel Paycom payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycom-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paycom's plans and prices, in its own terms
 

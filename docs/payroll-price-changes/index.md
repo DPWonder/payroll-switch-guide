@@ -62,11 +62,15 @@ Separate offer: 3 months of free payroll, called 'our best offer of the year'. F
 
 Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
+Migration offer now ends January 31, 2027 (extended from December 11). Free migration support for businesses switching from another payroll provider that speak to Sales and create an account by January 31, 2027. Under 10 employees: Free Priority Migration Support (valued at $149). 10 or more employees: Free Dedicated Migration Support (valued at $349, specialist enters employee data, payroll history and deductions). Page title: 'Switch to Gusto by January 31 — migration support is on us.'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
+
 Who: businesses switching to Gusto from another payroll provider that speak to Sales about migration support AND create an account by December 11, 2026. Service level depends on employee count. Support hours 6am-6pm MT Mon-Fri. Other conditions sit in the general promo terms. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
 
 The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 9, 2026.
 
 What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+
+Available to businesses switching to Gusto from another payroll provider that speak to Sales about migration support and create an account by January 31, 2027. Service level depends on employee count (under 10 vs 10 or more). Support hours 6am-6pm MT Mon-Fri. Terms apply. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 ### Paylocity
 

@@ -309,15 +309,17 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
 Checked: 2026-12-11
 
-On December 9, 2026, four payroll providers' own pages showed offers that require a first payroll to run by a date before January 1, 2027: Gusto's migration support offer ends December 11, 2026 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)); ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); and SurePayroll and Paylocity each have offers that end December 31, 2026. Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, three payroll providers' own pages showed offers that require action before January 1, 2027: ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); SurePayroll and Paylocity each have offers that end December 31, 2026. Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 For each provider's setup time and whether a January 1 start is still possible, see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/).
 
-## Gusto: offer ends December 11, 2026
+## Gusto: migration offer extended to January 31, 2027
 
 Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9, 2026.
 
 Confirmed still showing December 11, 2026 as the sign-up cutoff for free migration support. Page title: 'Switch to Gusto by December 11 — migration support is on us.' Page says most switchers won't run first Gusto payroll until January; sign up by December 11 to have account set up before the new year. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
+
+Offer page updated to January 31, 2027 as the sign-up cutoff for free migration support. Page now says 'Switch to Gusto by January 31' and 'Start the new year with your account already set up.' The page says most switchers run their first Gusto payroll in January; creating an account by January 31 gets migration support and account set up before first payroll. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 Not stated in the help centre: no hard sign-up cutoff for a January 1 start (the end-of-year article is for existing customers). Its guide says the first check date of a calendar year is often simplest, but year-end is busy so setup must begin early. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 9, 2026.
 
@@ -330,6 +332,8 @@ New customers who sign up through an existing customer's referral link between O
 Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply. Source: [gusto.com/go/limited-time](https://gusto.com/go/limited-time), read December 9, 2026.
 
 Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
+
+Migration offer now ends January 31, 2027 (extended from December 11). Free migration support for businesses switching from another payroll provider that speak to Sales and create an account by January 31, 2027. Under 10 employees: Free Priority Migration Support (valued at $149). 10 or more employees: Free Dedicated Migration Support (valued at $349, specialist enters employee data, payroll history and deductions). Page title: 'Switch to Gusto by January 31 — migration support is on us.'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 ## ADP: offer requires signing and starting by December 24, 2026
 
@@ -373,9 +377,9 @@ The [offers page](https://payrollswitchguide.com/offers/) lists every currently 
 
 ## Quick answers
 
-### Does Gusto have an offer for switching before January 1?
+### Does Gusto have an offer for switching?
 
-Gusto's migration offer page stated an offer ending December 11, 2026: free Priority Migration Support (valued at $149, for businesses with under 10 employees) or free Dedicated Migration Support (valued at $349, for 10 or more) for businesses that speak to Sales and create an account by that date. After December 11, Gusto's separate "3 months free payroll" offer (create an account by January 31, 2027, run payroll by February 28, 2027) is still available. Both are from [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+Gusto's migration support offer was extended from December 11, 2026 to January 31, 2027. As of December 11, 2026, Gusto's offer page title reads "Switch to Gusto by January 31 — migration support is on us." Free Priority Migration Support (valued at $149, for under 10 employees) or Free Dedicated Migration Support (valued at $349, for 10 or more) for businesses that speak to Sales and create an account by January 31, 2027. From [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 ### Does ADP have a December offer?
 
@@ -387,7 +391,7 @@ SurePayroll's pricing page showed a "9 months free + free W-2s" offer for new cu
 
 ## Sources
 
-- [Gusto migration offer page](https://gusto.com/go/limited-time-migration), December 9, 2026
+- [Gusto migration offer page](https://gusto.com/go/limited-time-migration), December 11, 2026
 - [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 9, 2026
 - [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer), December 9, 2026
 - [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 9, 2026
@@ -435,7 +439,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What each provider said about January 1
 
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Confirmed still showing December 11, 2026 as the sign-up cutoff for free migration support. Page title: 'Switch to Gusto by December 11 — migration support is on us.' Page says most switchers won't run first Gusto payroll until January; sign up by December 11 to have account set up before the new year. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9 and 11, 2026.
+- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Only stated date: speak to Sales and create an account by December 11, 2026 to get free migration support and have the account set up before the new year. Page says most switchers won't run their first Gusto payroll until January. Confirmed still showing December 11, 2026 as the sign-up cutoff for free migration support. Page title: 'Switch to Gusto by December 11 — migration support is on us.' Page says most switchers won't run first Gusto payroll until January; sign up by December 11 to have account set up before the new year. Offer page updated to January 31, 2027 as the sign-up cutoff for free migration support. Page now says 'Switch to Gusto by January 31' and 'Start the new year with your account already set up.' The page says most switchers run their first Gusto payroll in January; creating an account by January 31 gets migration support and account set up before first payroll. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 9 and 11, 2026.
 - **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Not stated: no January 1 cutoff or year-end deadline. The article says there is no single best time to switch; businesses can switch at the start of a year, a quarter, or mid-year with the right payroll information. Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 9, 2026.
 - **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Not stated. No cutoff or recommended sign-up date for a January 1 start appears on the switching page, the pricing page, the small-business page, the year-end resources page or the 2026 year-end checklist article. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Not stated. No QuickBooks cutoff date stated anywhere read. Blog only says a January 1 start means preparing in December and points to a calendar that is an image (not readable as text). Source: [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 9, 2026.

@@ -4,14 +4,14 @@ seo_title: What payroll switch offers expire before January 1, 2027?
 slug: switch-payroll-before-january-1
 type: question
 dated: reading
-checked: 2026-12-09
-description: What Gusto, ADP, SurePayroll, Paylocity and other providers' own pages say about their offers for new customers who start by December 11, 24 or 31, 2026, dated.
+checked: 2026-12-11
+description: Payroll switch offers expiring before January 1, 2027: ADP (by Dec 24), SurePayroll and Paylocity (by Dec 31). Gusto's offer extended to January 31, 2027.
 ---
-On December 9, 2026, four payroll providers' own pages showed offers that require a first payroll to run by a date before January 1, 2027: Gusto's migration support offer ends December 11, 2026 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)); ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); and SurePayroll and Paylocity each have offers that end December 31, 2026. Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, three payroll providers' own pages showed offers that require action before January 1, 2027: ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); SurePayroll and Paylocity each have offers that end December 31, 2026. Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 For each provider's setup time and whether a January 1 start is still possible, see [When do I have to switch payroll to start on January 1?](/when-to-switch-payroll-to-start-january-1/).
 
-## Gusto: offer ends December 11, 2026
+## Gusto: migration offer extended to January 31, 2027
 
 {{pfacts:gusto,jan1_cutoff}}
 
@@ -47,9 +47,9 @@ The [offers page](/offers/) lists every currently dated offer on the pages this 
 
 ## Quick answers
 
-### Does Gusto have an offer for switching before January 1?
+### Does Gusto have an offer for switching?
 
-Gusto's migration offer page stated an offer ending December 11, 2026: free Priority Migration Support (valued at $149, for businesses with under 10 employees) or free Dedicated Migration Support (valued at $349, for 10 or more) for businesses that speak to Sales and create an account by that date. After December 11, Gusto's separate "3 months free payroll" offer (create an account by January 31, 2027, run payroll by February 28, 2027) is still available. Both are from [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 9, 2026.
+Gusto's migration support offer was extended from December 11, 2026 to January 31, 2027. As of December 11, 2026, Gusto's offer page title reads "Switch to Gusto by January 31 — migration support is on us." Free Priority Migration Support (valued at $149, for under 10 employees) or Free Dedicated Migration Support (valued at $349, for 10 or more) for businesses that speak to Sales and create an account by January 31, 2027. From [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 11, 2026.
 
 ### Does ADP have a December offer?
 
@@ -61,7 +61,7 @@ SurePayroll's pricing page showed a "9 months free + free W-2s" offer for new cu
 
 ## Sources
 
-- [Gusto migration offer page](https://gusto.com/go/limited-time-migration), December 9, 2026
+- [Gusto migration offer page](https://gusto.com/go/limited-time-migration), December 11, 2026
 - [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 9, 2026
 - [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer), December 9, 2026
 - [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 9, 2026
