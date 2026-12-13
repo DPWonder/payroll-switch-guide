@@ -1,7 +1,7 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 11, 2026",
+ "newest_reading": "December 12, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-prices-today/",
  "providers": [
@@ -11,17 +11,17 @@
    "plans": [
     {
      "value": "Simple: $49/month base + $7/month per person (basic payroll in one state)",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/product/pricing"
     },
     {
      "value": "Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE')",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/product/pricing"
     },
     {
      "value": "Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay)",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/product/pricing"
     },
     {
@@ -39,22 +39,22 @@
    "plans": [
     {
      "value": "Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages"
     },
     {
      "value": "Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages"
     },
     {
      "value": "Complete Payroll & HR+: no price shown, get a quote. Adds HR HelpDesk, employee handbook wizard, salary benchmarks, HR forms and documents, HR training and toolkits.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages"
     },
     {
      "value": "HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (CareerPlug), learning management system, sexual harassment prevention training, legal assistance from Upnetic Legal Services.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages"
     }
    ],
@@ -199,22 +199,22 @@
    "plans": [
     {
      "value": "Payroll: $50/month base fee + $8/month per employee",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.justworks.com/pricing"
     },
     {
      "value": "PEO Basic: $79/month per employee, no base fee",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.justworks.com/pricing"
     },
     {
      "value": "PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA)",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.justworks.com/pricing"
     },
     {
      "value": "EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan)",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.justworks.com/pricing"
     }
    ],

@@ -2,8 +2,8 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-Newest reading: December 11, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
-The full text of every page is also in 16 files of under 200 KB each, listed under "Full text in parts" below.
+Newest reading: December 12, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
+The full text of every page is also in 17 files of under 200 KB each, listed under "Full text in parts" below.
 
 ## Start here
 
@@ -29,12 +29,12 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 
 ## Prices at a glance (from each provider's own published page)
 
-- Gusto: Simple: $49/month base + $7/month per person (basic payroll in one state) (read 2026-12-11, https://gusto.com/product/pricing). [Full pricing](https://payrollswitchguide.com/gusto-payroll-cost/index.md)
+- Gusto: Simple: $49/month base + $7/month per person (basic payroll in one state) (read 2026-12-12, https://gusto.com/product/pricing). [Full pricing](https://payrollswitchguide.com/gusto-payroll-cost/index.md)
 - Paychex: Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The... (read 2026-12-09, https://www.paychex.com/payroll/compare-payroll-solutions). [Full pricing](https://payrollswitchguide.com/paychex-payroll-cost/index.md)
 - QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee (read 2026-12-09, https://quickbooks.intuit.com/payroll/pricing/). [Full pricing](https://payrollswitchguide.com/quickbooks-payroll-cost/index.md)
 - Rippling: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small... (read 2026-12-09, https://www.rippling.com/solutions/small-businesses). [Full pricing](https://payrollswitchguide.com/rippling-payroll-cost/index.md)
 - OnPay: Payroll Essentials (the one base plan): $49/month base + $6/month per worker (read 2026-12-09, https://onpay.com/payroll/software/costs-pricing/). [Full pricing](https://payrollswitchguide.com/onpay-payroll-cost/index.md)
-- Justworks: Payroll: $50/month base fee + $8/month per employee (read 2026-12-09, https://www.justworks.com/pricing). [Full pricing](https://payrollswitchguide.com/justworks-payroll-cost/index.md)
+- Justworks: Payroll: $50/month base fee + $8/month per employee (read 2026-12-12, https://www.justworks.com/pricing). [Full pricing](https://payrollswitchguide.com/justworks-payroll-cost/index.md)
 - Square Payroll: Full-service payroll: $35/month base + $6/month per person paid (read 2026-12-09, https://squareup.com/us/en/payroll/pricing). [Full pricing](https://payrollswitchguide.com/square-payroll-cost/index.md)
 - Patriot Software: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its... (read 2026-12-09, https://www.patriotsoftware.com/pricing/). [Full pricing](https://payrollswitchguide.com/patriot-payroll-cost/index.md)
 - SurePayroll: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited (read 2026-12-09, https://www.surepayroll.com/pricing). [Full pricing](https://payrollswitchguide.com/surepayroll-payroll-cost/index.md)
@@ -43,7 +43,7 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 - Wave Payroll: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) (read 2026-12-09, https://www.waveapps.com/payroll). [Full pricing](https://payrollswitchguide.com/wave-payroll-cost/index.md)
 - Toast Payroll: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a... (read 2026-12-09, https://pos.toasttab.com/pricing). [Full pricing](https://payrollswitchguide.com/toast-payroll-cost/index.md)
 - Buddy Punch: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month (read 2026-12-09, https://buddypunch.com/pricing/). [Full pricing](https://payrollswitchguide.com/buddy-punch-payroll-cost/index.md)
-- Roll by ADP: Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other... (read 2026-12-09, https://www.rollbyadp.com/pricing). [Full pricing](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
+- Roll by ADP: Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other... (read 2026-12-12, https://www.rollbyadp.com/pricing). [Full pricing](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
 
 ## Core pages
 
@@ -110,12 +110,13 @@ The full text of every page is also in 16 files of under 200 KB each, listed und
 
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt)
 - [Read every day](https://payrollswitchguide.com/llms/daily.txt)
-- [Questions about switching payroll (part 1 of 6)](https://payrollswitchguide.com/llms/questions.txt)
-- [Questions about switching payroll (part 2 of 6)](https://payrollswitchguide.com/llms/questions-2.txt)
-- [Questions about switching payroll (part 3 of 6)](https://payrollswitchguide.com/llms/questions-3.txt)
-- [Questions about switching payroll (part 4 of 6)](https://payrollswitchguide.com/llms/questions-4.txt)
-- [Questions about switching payroll (part 5 of 6)](https://payrollswitchguide.com/llms/questions-5.txt)
-- [Questions about switching payroll (part 6 of 6)](https://payrollswitchguide.com/llms/questions-6.txt)
+- [Questions about switching payroll (part 1 of 7)](https://payrollswitchguide.com/llms/questions.txt)
+- [Questions about switching payroll (part 2 of 7)](https://payrollswitchguide.com/llms/questions-2.txt)
+- [Questions about switching payroll (part 3 of 7)](https://payrollswitchguide.com/llms/questions-3.txt)
+- [Questions about switching payroll (part 4 of 7)](https://payrollswitchguide.com/llms/questions-4.txt)
+- [Questions about switching payroll (part 5 of 7)](https://payrollswitchguide.com/llms/questions-5.txt)
+- [Questions about switching payroll (part 6 of 7)](https://payrollswitchguide.com/llms/questions-6.txt)
+- [Questions about switching payroll (part 7 of 7)](https://payrollswitchguide.com/llms/questions-7.txt)
 - [Payroll basics](https://payrollswitchguide.com/llms/basics.txt)
 - [What one provider charges (part 1 of 2)](https://payrollswitchguide.com/llms/costs.txt)
 - [What one provider charges (part 2 of 2)](https://payrollswitchguide.com/llms/costs-2.txt)

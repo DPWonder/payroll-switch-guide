@@ -1,7 +1,7 @@
 # What do payroll providers offer accountants and bookkeepers who move clients' payroll?
 
 Source: https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/
-Checked: 2026-12-11
+Checked: 2026-12-12
 
 On December 9, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026).
 
@@ -29,7 +29,7 @@ Intuit's partner program for accountants is free and open to any accounting, boo
 
 ### ADP
 
-ADP's Accountant Revenue Share Program is for accounting and bookkeeping practices: up to 75% revenue share for referring eligible ADP solutions (payroll, HR, benefits, tax credits, Clover point of sale and more) to their clients, paid over a twelve-month period and excluding discounts, with one portal to track referral status and incoming payments. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 9, 2026.
+ADP's Accountant Revenue Share Program is for accounting and bookkeeping practices: up to 75% revenue share for referring eligible ADP solutions (payroll, HR, benefits, tax credits, Clover point of sale and more) to their clients, paid over a twelve-month period and excluding discounts, with one portal to track referral status and incoming payments. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 12, 2026.
 
 ### Paychex
 
@@ -53,7 +53,7 @@ TriNet lets accountants offer clients discounted pricing on TriNet administrativ
 
 ### Gusto
 
-Gusto Pro is Gusto's free platform for accounting firms: one dashboard to run payroll, benefits and HR for clients. Firms get training and migration support from day one, free payroll for the firm when it adds a client each year (terms apply), and revenue share of up to 20% as they grow. Source: [gusto.com/partners/accountants](https://gusto.com/partners/accountants), read December 9, 2026.
+Gusto Pro is Gusto's free platform for accounting firms: one dashboard to run payroll, benefits and HR for clients. Firms get training and migration support from day one, free payroll for the firm when it adds a client each year (terms apply), and revenue share of up to 20% as they grow. Source: [gusto.com/partners/accountants](https://gusto.com/partners/accountants), read December 12, 2026.
 
 ### Paycor
 

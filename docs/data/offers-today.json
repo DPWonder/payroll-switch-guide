@@ -1,7 +1,7 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 11, 2026",
+ "newest_reading": "December 12, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/offers/",
  "providers": [
@@ -11,34 +11,34 @@
    "offers": [
     {
      "value": "New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/legal/promotions/referral-rewards-terms"
     },
     {
      "value": "Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/go/limited-time"
     },
     {
      "value": "Migration offer now ends January 31, 2027 (extended from December 11). Free migration support for businesses switching from another payroll provider that speak to Sales and create an account by January 31, 2027. Under 10 employees: Free Priority Migration Support (valued at $149). 10 or more employees: Free Dedicated Migration Support (valued at $349, specialist enters employee data, payroll history and deductions). Page title: 'Switch to Gusto by January 31 — migration support is on us.'",
-     "date_read": "2026-12-11",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/go/limited-time-migration"
     }
    ],
    "terms": [
     {
      "value": "The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/legal/promotions/promotional-terms"
     },
     {
      "value": "What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/go/limited-time-migration"
     },
     {
      "value": "Available to businesses switching to Gusto from another payroll provider that speak to Sales about migration support and create an account by January 31, 2027. Service level depends on employee count (under 10 vs 10 or more). Support hours 6am-6pm MT Mon-Fri. Terms apply.",
-     "date_read": "2026-12-11",
+     "date_read": "2026-12-12",
      "source_url": "https://gusto.com/go/limited-time-migration"
     }
    ]
@@ -49,29 +49,29 @@
    "offers": [
     {
      "value": "Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages"
     },
     {
      "value": "Main page still shows \"Switch your payroll & HR by December 24th and get up to 6 months FREE!\". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11.",
-     "date_read": "2026-12-11",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx"
     }
    ],
    "terms": [
     {
      "value": "\"6 Months Free Offer\": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/terms/6-month-offer-terms-sbs"
     },
     {
      "value": "Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/terms/6-month-offer-terms-sbs"
     },
     {
      "value": "Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-12",
      "source_url": "https://www.adp.com/terms/6-month-offer-terms-sbs"
     }
    ]

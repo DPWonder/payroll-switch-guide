@@ -1,7 +1,7 @@
 # How much does TriNet cost per month?
 
 Source: https://payrollswitchguide.com/trinet-payroll-cost/
-Checked: 2026-12-11
+Checked: 2026-12-12
 
 On December 9, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pricing) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: PEO pricing page: flat per-employee-per-month (PEPM) admin fee, never a percent of payroll; 'Get My Quote'.
 
@@ -25,9 +25,9 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer TriNet states
 
-**Limited-time price.** TriNet's pages read on December 9, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+**Limited-time price.** TriNet's pages read on December 12, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-**Offer for new or switching customers.** TriNet's pages read on December 9, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+**Offer for new or switching customers.** TriNet's pages read on December 12, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -65,9 +65,9 @@ Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding o
 
 What TriNet's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** TriNet's pages read on December 9, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+**Limited-time price.** TriNet's pages read on December 12, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-**Offer for new or switching customers.** TriNet's pages read on December 9, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+**Offer for new or switching customers.** TriNet's pages read on December 12, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 ## Sources
 

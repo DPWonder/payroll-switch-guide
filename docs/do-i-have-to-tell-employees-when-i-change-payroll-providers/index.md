@@ -58,7 +58,7 @@ OnPay's help article on switching, read December 9, 2026, said employee direct d
 
 Two providers' switching guides spell out what to tell employees. Gusto:
 
-Step 7 of Gusto's guide to switching payroll providers (published July 21, 2026) says to tell employees when the change will occur, whether the pay schedule or payday will change, how they will reach paystubs and tax forms, and what they must do. It says employees may need to create a new account; confirm name, address and Social Security number; review withholding elections; re-enter or confirm bank information; review benefit deductions; and download records from the old system. It gives a sample message, and says not to promise that direct deposit, deductions or other information will stay unchanged until the new setup has been verified. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 9, 2026.
+Step 7 of Gusto's guide to switching payroll providers (published July 21, 2026) says to tell employees when the change will occur, whether the pay schedule or payday will change, how they will reach paystubs and tax forms, and what they must do. It says employees may need to create a new account; confirm name, address and Social Security number; review withholding elections; re-enter or confirm bank information; review benefit deductions; and download records from the old system. It gives a sample message, and says not to promise that direct deposit, deductions or other information will stay unchanged until the new setup has been verified. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026.
 
 SurePayroll:
 

@@ -1,0 +1,75 @@
+---
+title: What is SurePayroll's December 31 offer, and can I still switch in time?
+seo_title: Can I still meet SurePayroll's December 31 offer deadline?
+slug: switch-to-surepayroll-before-december-31
+type: question
+dated: reading
+checked: 2026-12-12
+description: What SurePayroll's own pages say about its December 31, 2026 offer (9 months free), how long switching takes, and what a business needs to switch in time.
+---
+
+On {{pday:surepayroll,current_offer}}, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching guide said most payroll transitions take two to four weeks, though a year-end switch can be done in days. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What is SurePayroll's December 31, 2026 offer?
+
+{{pfacts:surepayroll,current_offer}}
+
+{{pfacts:surepayroll,offer_terms}}
+
+## How long does SurePayroll say switching takes?
+
+{{pfacts:surepayroll,time_stated}}
+
+## Is there a stated January 1 deadline to sign up?
+
+{{pfacts:surepayroll,jan1_cutoff}}
+
+## What data does SurePayroll say it needs to switch?
+
+{{pfacts:surepayroll,data_needed}}
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who does the setup?
+
+{{pfacts:surepayroll,who_does_setup_and_cost}}
+
+## What about switching mid-December?
+
+{{pfacts:surepayroll,mid_year_mid_quarter}}
+
+## Who files W-2s and quarterly forms after the switch?
+
+{{pfacts:surepayroll,w2_and_tax_forms}}
+
+For more on quarterly and year-end filing responsibilities, see [Who files Form 941 for the quarter I switch payroll providers?](/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- A business that has not confirmed with SurePayroll that its setup and first payroll run can be completed before December 31, 2026 (required to claim the 9-months-free offer).
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+
+For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### What is SurePayroll's December 31, 2026 offer?
+
+{{pfacts:surepayroll,current_offer}}
+
+### How long does SurePayroll say it takes to switch?
+
+{{pfacts:surepayroll,time_stated}}
+
+### Does SurePayroll charge a setup fee when switching?
+
+{{pfacts:surepayroll,who_does_setup_and_cost}}
+
+## Sources
+
+- [SurePayroll: pricing](https://www.surepayroll.com/pricing), December 2026
+- [SurePayroll: offer terms (legal disclaimer)](https://www.surepayroll.com/legal/disclaimer), December 2026
+- [SurePayroll: how to switch payroll providers at year end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), December 2026
+- [SurePayroll: how to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), December 2026
+- [Every provider reading on this site]({{site}}data/provider-facts.csv)

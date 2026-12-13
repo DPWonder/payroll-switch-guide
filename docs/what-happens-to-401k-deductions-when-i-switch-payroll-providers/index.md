@@ -47,7 +47,7 @@ For other plans, a 401(k) deduction is set up from OnPay's deduction templates, 
 
 ### Justworks
 
-For a 401(k) plan outside Justworks, the help centre gives three steps: keep employee census information current with the 401(k) provider; enter each employee's contribution changes in Justworks by hand as manual deductions; and send the 401(k) provider census and payroll information after every payroll, for example by uploading Justworks' retirement report. Manually deducted amounts stay in the company's bank account for the company to send to the provider; Justworks does not transfer them to a third party. Source: [help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k), read December 9, 2026.
+For a 401(k) plan outside Justworks, the help centre gives three steps: keep employee census information current with the 401(k) provider; enter each employee's contribution changes in Justworks by hand as manual deductions; and send the 401(k) provider census and payroll information after every payroll, for example by uploading Justworks' retirement report. Manually deducted amounts stay in the company's bank account for the company to send to the provider; Justworks does not transfer them to a third party. Source: [help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k), read December 12, 2026.
 
 ### Paychex
 

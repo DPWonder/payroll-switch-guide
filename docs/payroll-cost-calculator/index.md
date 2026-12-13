@@ -1,9 +1,9 @@
 # What would payroll cost each month for my number of employees?
 
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
-Checked: 2026-12-11
+Checked: 2026-12-12
 
-On December 11, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 12, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 Type how many people you pay in a month. For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
 
@@ -13,10 +13,10 @@ Type how many people you pay in a month. For each plan that a provider lists on 
 |---|---|---|---|---|---|
 | [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 9, 2026](https://buddypunch.com/pricing/) |
 | [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 9, 2026](https://buddypunch.com/payroll/) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 9, 2026](https://gusto.com/product/pricing) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 9, 2026](https://gusto.com/product/pricing) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 9, 2026](https://gusto.com/product/pricing) |
-| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 9, 2026](https://www.justworks.com/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 12, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 12, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 12, 2026](https://gusto.com/product/pricing) |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 12, 2026](https://www.justworks.com/pricing) |
 | [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 9, 2026](https://onpay.com/payroll/software/costs-pricing/) |
 | [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 11, 2026](https://onpay.com/payroll/software/costs-pricing/) |
 | [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 9, 2026](https://www.patriotsoftware.com/pricing/) |
@@ -57,7 +57,7 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 
 ### How much does payroll cost per employee each month?
 
-At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 11, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
+At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 12, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
 
 ### Do payroll providers charge a base fee?
 
@@ -65,7 +65,7 @@ Every plan in this calculator lists one: a monthly fee for the account, charged 
 
 ### Which payroll providers do not publish a price?
 
-On December 11, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
+On December 12, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
 
 ## Sources
 

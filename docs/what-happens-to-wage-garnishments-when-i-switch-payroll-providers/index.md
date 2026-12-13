@@ -66,7 +66,7 @@ Help article 'Square Payroll post-tax deductions and garnishments': Square Payro
 
 ### Justworks
 
-Help article 'Wage Garnishment Orders' (updated November 12, 2026): when Justworks receives a valid income withholding order, such as child support or a garnishment, it is legally required to withhold the amount and remit it to the issuing agency, and it cannot alter or stop the withholding unless it receives a modified or release order from the agency. The company gives its Justworks representative original copies of all active garnishment orders; garnishments are handled at no additional charge. Source: [help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders), read December 9, 2026.
+Help article 'Wage Garnishment Orders' (updated November 12, 2026): when Justworks receives a valid income withholding order, such as child support or a garnishment, it is legally required to withhold the amount and remit it to the issuing agency, and it cannot alter or stop the withholding unless it receives a modified or release order from the agency. The company gives its Justworks representative original copies of all active garnishment orders; garnishments are handled at no additional charge. Source: [help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders), read December 12, 2026.
 
 ### Toast Payroll
 

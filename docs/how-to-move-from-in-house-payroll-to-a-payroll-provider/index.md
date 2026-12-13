@@ -33,9 +33,9 @@ Each section below is what that provider's own help page said, with the day it w
 
 ### Justworks
 
-Help article 'Justworks Payroll: Payroll History Reports' (updated August 13, 2026): a company that issued payments through its EIN before Justworks Payroll provides its past payroll reports during onboarding, and which reports depends on how it previously processed payroll: a year-to-date report, a payroll journal, a month-to-date report, quarterly returns (Forms 941 and 940 and state returns) and, for a company coming from another payroll provider, a cash requirements list of that provider's tax deposits. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 9, 2026.
+Help article 'Justworks Payroll: Payroll History Reports' (updated August 13, 2026): a company that issued payments through its EIN before Justworks Payroll provides its past payroll reports during onboarding, and which reports depends on how it previously processed payroll: a year-to-date report, a payroll journal, a month-to-date report, quarterly returns (Forms 941 and 940 and state returns) and, for a company coming from another payroll provider, a cash requirements list of that provider's tax deposits. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 12, 2026.
 
-Same article: Justworks Payroll needs the reports 6 to 15 business days before the first payroll, depending on how many months and employees they cover, and a company that has not paid anyone before its first Justworks payroll needs no history reports. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 9, 2026.
+Same article: Justworks Payroll needs the reports 6 to 15 business days before the first payroll, depending on how many months and employees they cover, and a company that has not paid anyone before its first Justworks payroll needs no history reports. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 12, 2026.
 
 ### OnPay
 
@@ -59,7 +59,7 @@ Justworks' list is the one most specific to in-house payroll: the reports it nam
 
 ## What it costs
 
-A company that ran payroll itself starts paying a provider's fee. On December 11, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+A company that ran payroll itself starts paying a provider's fee. On December 12, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Who should not switch now
 
