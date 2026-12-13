@@ -1598,10 +1598,14 @@ def faq_pairs(body):
 def howto_steps(body):
     """AI desk 2026-12-09: the numbered steps under a '## <A> to <B>, in order, from both providers' own pages' heading
     (the shape Gemini cites on the Rippling pairs), as (heading, [(step name, step text)]). Nothing else is claimed."""
-    m = re.search(r"^## (.+?, in order, from both providers' own pages)\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    m = re.search(r"^## (.+?in order,? from (?:both providers'|their) own pages)\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
     if not m:
         return None, []
     steps = re.findall(r"^\d+\. \*\*(.+?)\*\*\s*(.+)$", m.group(2), re.M)
+    if not steps:
+        # Table format: | Step name | Whose page | What it said |
+        rows = re.findall(r"^\| ([^|]+?) \| [^|]+ \| ([^|]+?) \|$", m.group(2), re.M)
+        steps = [(n.strip(), t.strip()) for n, t in rows if not re.match(r"[-:]+", n.strip())]
     return m.group(1).strip(), [(plain(n).rstrip("."), plain(t)) for n, t in steps]
 
 
