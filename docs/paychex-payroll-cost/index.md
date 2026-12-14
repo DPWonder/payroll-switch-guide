@@ -1,7 +1,7 @@
 # How much does Paychex cost per month?
 
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
-Checked: 2026-12-12
+Checked: 2026-12-13
 
 On December 9, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed these prices: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Page hero still shows starting at $65/mo + $8 per employee. (That line is from [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 11, 2026.) All 5 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 

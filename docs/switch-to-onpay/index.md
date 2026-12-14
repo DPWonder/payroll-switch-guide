@@ -1,7 +1,7 @@
 # How do I switch to OnPay, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-onpay/
-Checked: 2026-12-11
+Checked: 2026-12-13
 
 On December 9, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
 

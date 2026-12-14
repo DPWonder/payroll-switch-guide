@@ -1,7 +1,7 @@
 # Will my payroll provider keep charging me after I cancel?
 
 Source: https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/
-Checked: 2026-12-12
+Checked: 2026-12-13
 
 On December 12, 2026, several payroll providers' own pages said a bill can still come after you cancel: Gusto's help article said its final invoice comes the month after ([Gusto: cancel your company's account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)), Wave's said the final bill comes the month after and covers the last month of service ([Wave: cancel your payroll subscription](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription)), and Justworks' said admin fees are charged on the 15th for the month before ([Justworks: transitioning off Justworks Payroll](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll)). Some also name a fee for filing taxes after you leave: $300 at Buddy Punch, $200 at Justworks and $150 at QuickBooks Payroll for the filings each describes, read the same day ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 

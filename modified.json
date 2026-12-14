@@ -200,8 +200,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "c83031d6ddf1402bd9f2809cabe39227",
-  "modified": "2026-12-13T16:53:52-08:00"
+  "hash": "426d353f2cfb882b0871e1d73e587069",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
   "hash": "df45da312788e61e01fba8752891fb68",
@@ -407,6 +407,10 @@
   "hash": "38eeeca5d4a07b1924af9b1e50a033c9",
   "modified": "2026-12-10T22:19:05-08:00"
  },
+ "switch-from-adp-to-buddy-punch": {
+  "hash": "86ea06dab96726a4ecf64e9a8f01af3e",
+  "modified": "2026-12-13T22:06:37-08:00"
+ },
  "switch-from-adp-to-gusto": {
   "hash": "6e5d39cab163d8fae70b4fa62c28e855",
   "modified": "2026-12-12T11:59:32-08:00"
@@ -442,6 +446,10 @@
  "switch-from-adp-to-rippling": {
   "hash": "922922383a89d8efd7f51fbf13d46d6f",
   "modified": "2026-12-09T10:14:23-08:00"
+ },
+ "switch-from-adp-to-surepayroll": {
+  "hash": "dc5197059d5906a000389350e9554220",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-deel-to-remote": {
   "hash": "dd6bba8095e2c26e3f4788ba265dd942",
@@ -479,6 +487,10 @@
   "hash": "8ff4eedd8558d805a175027d4df8915e",
   "modified": "2026-12-09T10:14:23-08:00"
  },
+ "switch-from-gusto-to-surepayroll": {
+  "hash": "3e8889085991488fe959ecd4e9767b74",
+  "modified": "2026-12-13T22:06:37-08:00"
+ },
  "switch-from-justworks-to-rippling": {
   "hash": "15d9fd4deb6d56b7c95fbd11e03ef670",
   "modified": "2026-12-09T10:14:23-08:00"
@@ -502,6 +514,10 @@
  "switch-from-paychex-to-onpay": {
   "hash": "a041c01767a8ffc3d085c7b1d98f4c89",
   "modified": "2026-12-08T05:07:56-08:00"
+ },
+ "switch-from-paychex-to-paycor": {
+  "hash": "c8ec6bd6ab4edfca26480043c275de3b",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-paychex-to-paylocity": {
   "hash": "724fda11497b0cc066e05a3ea7fd07ea",
@@ -530,6 +546,10 @@
  "switch-from-paycor-to-gusto": {
   "hash": "b1835b7e376545dfebdbae88e581edd6",
   "modified": "2026-12-12T22:14:54-08:00"
+ },
+ "switch-from-paycor-to-paychex": {
+  "hash": "76d99c939ca5bbfdaecbaa43cbac77f7",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-paycor-to-rippling": {
   "hash": "2970a720bbed77875413e5eb26273362",
@@ -587,6 +607,10 @@
   "hash": "cdb2885f7e3ba5b9422836a99a27c185",
   "modified": "2026-12-09T10:14:23-08:00"
  },
+ "switch-from-surepayroll-to-gusto": {
+  "hash": "84f8a90385471b614d227888fd3cedad",
+  "modified": "2026-12-13T22:06:37-08:00"
+ },
  "switch-from-surepayroll-to-rippling": {
   "hash": "35bbdf820178e28883bd7aaa58eef162",
   "modified": "2026-12-09T10:14:23-08:00"
@@ -604,8 +628,8 @@
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-payroll-before-january-1": {
-  "hash": "828c948f44d5550d0f7974a5cb9281b7",
-  "modified": "2026-12-12T11:59:32-08:00"
+  "hash": "d3a62738ce8f049dc452d1e641d5c0c2",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-payroll-providers-in-first-quarter": {
   "hash": "752b089c1b4386b6b73144791a342c94",
@@ -628,8 +652,8 @@
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "switch-to-buddy-punch": {
-  "hash": "eba1ebb85da2b329e373085319c2fe4c",
-  "modified": "2026-12-10T22:19:05-08:00"
+  "hash": "dc89936c3e91eda3a3fd729d8b24afe2",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-to-deel": {
   "hash": "5dd9f31d1ddb97697c2ab468816a7637",
@@ -656,16 +680,16 @@
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "switch-to-paychex": {
-  "hash": "3d28fd02b50f09e17c3459f9efcd0406",
-  "modified": "2026-12-09T10:14:23-08:00"
+  "hash": "5172d8b50168f4cbd4d0dc8826cb85d5",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-to-paycom": {
   "hash": "b2c15658d41264b2bc9e5d593e45cd71",
   "modified": "2026-12-11T22:16:22-08:00"
  },
  "switch-to-paycor": {
-  "hash": "f067c44b065fb9bc34c2ae4c2b3e7889",
-  "modified": "2026-12-10T22:19:05-08:00"
+  "hash": "c2c08f6d4d4f50c6ffed2822a127c428",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-to-paylocity": {
   "hash": "d992c849953cf5b58340d3b69419ed7a",
@@ -780,8 +804,8 @@
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "c22ea6607588a6bd43f3ddaf298feb60",
-  "modified": "2026-12-12T22:14:54-08:00"
+  "hash": "3a7eaf8e6e988ad4151a0d975a447aba",
+  "modified": "2026-12-13T22:06:37-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
   "hash": "5037d3b0dd36cca7989caa1ceaf7cbfb",

@@ -1,7 +1,7 @@
 # How much does Paycor cost per month?
 
 Source: https://payrollswitchguide.com/paycor-payroll-cost/
-Checked: 2026-12-12
+Checked: 2026-12-13
 
 On December 9, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page.
 
@@ -56,7 +56,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does Paycor cost per employee?
 
-No line read from Paycor's pages on December 11, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from Paycor's pages on December 13, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Basic: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
 
