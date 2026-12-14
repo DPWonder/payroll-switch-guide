@@ -450,7 +450,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
 Checked: 2026-12-14
 
-On December 14, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 Type how many people you pay in a month. For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
 
@@ -464,7 +464,6 @@ Type how many people you pay in a month. For each plan that a provider lists on 
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 12, 2026](https://gusto.com/product/pricing) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 12, 2026](https://gusto.com/product/pricing) |
 | [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 12, 2026](https://www.justworks.com/pricing) |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 9, 2026](https://onpay.com/payroll/software/costs-pricing/) |
 | [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 11, 2026](https://onpay.com/payroll/software/costs-pricing/) |
 | [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 9, 2026](https://www.patriotsoftware.com/pricing/) |
 | [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 9, 2026](https://www.patriotsoftware.com/pricing/) |
@@ -504,7 +503,7 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 
 ### How much does payroll cost per employee each month?
 
-At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 14, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
+At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
 
 ### Do payroll providers charge a base fee?
 
@@ -690,13 +689,13 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-14
 
-On December 14, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 12, 2026).
+On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 12, 2026).
 
 The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures; a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On December 14, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
+On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
 
 - **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
@@ -726,7 +725,6 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 12, 2026](https://gusto.com/product/pricing) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 12, 2026](https://gusto.com/product/pricing) |
 | [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 12, 2026](https://www.justworks.com/pricing) |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 9, 2026](https://onpay.com/payroll/software/costs-pricing/) |
 | [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 11, 2026](https://onpay.com/payroll/software/costs-pricing/) |
 | [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 9, 2026](https://www.patriotsoftware.com/pricing/) |
 | [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 9, 2026](https://www.patriotsoftware.com/pricing/) |
@@ -874,7 +872,7 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 ### How much does payroll cost per employee?
 
-On December 14, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person, the per-person fee on top of the base fee.
+On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person, the per-person fee on top of the base fee.
 
 ### What does it cost each month to have a company run paychecks for 5 employees?
 
@@ -1341,7 +1339,7 @@ Checked: 2026-12-14
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 **Is there a fee?** ADP's [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026, named no early termination or cancellation fee and asked for at least 30 days' written notice; the charges ADP's pages did name are in the table under "Is there a fee to cancel ADP RUN?" below.
 
@@ -1372,7 +1370,7 @@ The RUN terms in force on December 7, 2026 were effective February 12, 2026. The
 
 RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 ## Notice and fees ADP states
 
@@ -5851,7 +5849,7 @@ Justworks' list is the one most specific to in-house payroll: the reports it nam
 
 ## What it costs
 
-A company that ran payroll itself starts paying a provider's fee. On December 14, 2026, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+A company that ran payroll itself starts paying a provider's fee. On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Who should not switch now
 
@@ -10231,7 +10229,7 @@ Every provider's offers, terms and end dates: [Which payroll providers have an o
 
 Outside the plan prices above, as ADP's pages said them:
 
-FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Contractor payment bundle: a monthly base price plus a per-contractor fee; fees also apply for year-end tax filings. No amounts shown. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
@@ -10954,7 +10952,6 @@ Payroll Essentials (base plan): $49/month base + $6/month per worker. Confirmed 
 
 At the listed rate, OnPay's listed base fee plus its per-person fee comes to:
 
-- **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
 - **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 11, 2026.
 
 These lines add up OnPay's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
@@ -16711,7 +16708,7 @@ Checked: 2026-12-14
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Each line below is dated and links the ADP or Buddy Punch page it came from; where a page was silent, this page says so. It ranks neither, and your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -16812,7 +16809,7 @@ Checked: 2026-12-14
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Each line below is dated and links the ADP or Gusto page it came from; where a page was silent, this page says so. It ranks neither, and your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -16949,7 +16946,7 @@ Checked: 2026-12-14
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Each line below is dated and links the ADP or Patriot Software page it came from; where a page was silent, this page says so. It ranks neither, and your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -17050,7 +17047,7 @@ Checked: 2026-12-14
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 This page puts two sets of statements side by side and stops there: what ADP's own public pages say about leaving ADP, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

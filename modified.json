@@ -4,7 +4,7 @@
   "modified": "2026-12-09T14:30:28-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "54d06f6520740bc85262beb31009697f",
+  "hash": "8979b099937a3b19bc241b59fc353232",
   "modified": "2026-12-12T22:14:54-08:00"
  },
  "buddy-punch-payroll-cost": {
@@ -24,7 +24,7 @@
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "80cb4c058f54153b76af2a26e84950d5",
+  "hash": "3e6a1ba9adac59d2b4c98b7ce40df2f6",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-buddy-punch-payroll": {
@@ -188,7 +188,7 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "how-to-move-from-in-house-payroll-to-a-payroll-provider": {
-  "hash": "0fb70bec96854f8b4cda88d217d82512",
+  "hash": "3dfd4b38863708946d7b183212d0a2af",
   "modified": "2026-12-08T07:32:12-08:00"
  },
  "how-to-switch-peo-providers": {
@@ -224,7 +224,7 @@
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "onpay-payroll-cost": {
-  "hash": "37dd9d2dab3a16f1ee017810aebd6f7d",
+  "hash": "8b9f6770f037d1548ad936c748fc0609",
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "patriot-payroll-cost": {
@@ -248,7 +248,7 @@
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "payroll-cost-calculator": {
-  "hash": "71902e109dc13b92cb905f44105aa38f",
+  "hash": "d17de22cc6764c89781bbf871f13a63b",
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "payroll-cost-for-contractors-only": {
@@ -272,7 +272,7 @@
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "4bd2473890c742e9e0474d3fafc66b21",
+  "hash": "d7fdab6e3e14e42c705cbbe25a3ea23a",
   "modified": "2026-12-12T22:14:54-08:00"
  },
  "payroll-provider-cancellation-notice": {
@@ -408,47 +408,47 @@
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "switch-from-adp-to-buddy-punch": {
-  "hash": "86ea06dab96726a4ecf64e9a8f01af3e",
+  "hash": "c7be056cca73ae4f9219fd21c3319fce",
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "6e5d39cab163d8fae70b4fa62c28e855",
+  "hash": "a94826cf9362ab9659a0e4ff63db6607",
   "modified": "2026-12-12T11:59:32-08:00"
  },
  "switch-from-adp-to-justworks": {
-  "hash": "3ee21c94c8cb730369e0e47203c62db9",
+  "hash": "4ef1b79ab9f33410acf928c68d2db0eb",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-adp-to-onpay": {
-  "hash": "e64c791950d6a71c88d8e8093f7bf4b1",
+  "hash": "63eaa48d4cded43d7ed97372e41b7297",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "switch-from-adp-to-patriot-software": {
-  "hash": "8bc123217aafc4092178897caa99b6cc",
+  "hash": "1b2cc72b7d1fbe050f17e9292b331b67",
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "switch-from-adp-to-paychex": {
-  "hash": "35e47192b2dc3f5d21b2e524ee32f72c",
+  "hash": "046a07e981b3589773be95d13daad210",
   "modified": "2026-12-09T10:33:18-08:00"
  },
  "switch-from-adp-to-paycor": {
-  "hash": "ac1d4a09b4611e6c646a8c6c27ea7fe9",
+  "hash": "9c2af8973a66091d9848ea7922a8fd98",
   "modified": "2026-12-12T22:14:54-08:00"
  },
  "switch-from-adp-to-paylocity": {
-  "hash": "73238cd87bd647f396056dc858e15904",
+  "hash": "cdaf7608017f64aff734f016a4c9d396",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-adp-to-quickbooks-payroll": {
-  "hash": "77f8a4659666d48866cc28a56f95945c",
+  "hash": "b4cf214808b03ab53ab54977ae9eacc5",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-adp-to-rippling": {
-  "hash": "922922383a89d8efd7f51fbf13d46d6f",
+  "hash": "476543232374bf59f862986211c80ea0",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-adp-to-surepayroll": {
-  "hash": "dc5197059d5906a000389350e9554220",
+  "hash": "a1ef36a8f07e01363f9f9cb855ae296d",
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-deel-to-remote": {

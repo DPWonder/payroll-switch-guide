@@ -54,7 +54,7 @@ Justworks' list is the one most specific to in-house payroll: the reports it nam
 
 ## What it costs
 
-A company that ran payroll itself starts paying a provider's fee. On {{n:day}}, {{range:listed}}. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](/do-payroll-providers-charge-a-setup-fee-to-switch/)
+A company that ran payroll itself starts paying a provider's fee. On {{n:priceday}}, the newest price reading, {{range:listed}}. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays. Each plan, with its page, is on [What do payroll providers charge per month today?](/payroll-prices-today/), and what each provider says about setup fees is on [Do payroll providers charge a setup fee to switch?](/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Who should not switch now
 

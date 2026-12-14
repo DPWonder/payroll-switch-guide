@@ -82,7 +82,7 @@ Every provider's offers, terms and end dates: [Which payroll providers have an o
 
 Outside the plan prices above, as ADP's pages said them:
 
-FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+FAQ: no long-term contract and you can cancel at any time; cost depends on payroll frequency, number paid and added tools; off-cycle payroll fees increase with frequency; W-2 and 1099 forms carry an additional fee; self-led demo offered, no free trial mentioned. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Contractor payment bundle: a monthly base price plus a per-contractor fee; fees also apply for year-end tax filings. No amounts shown. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 

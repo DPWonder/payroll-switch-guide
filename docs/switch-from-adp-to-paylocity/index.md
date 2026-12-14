@@ -5,7 +5,7 @@ Checked: 2026-12-14
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
-Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Each line below is dated and links the ADP or Paylocity page it came from; where a page was silent, this page says so. It ranks neither, and your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 

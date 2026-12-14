@@ -971,7 +971,15 @@ def listed_rates(slug):
         if not m or re.search(r"\b(?:solo|contractor|bundle)", m["plan"], re.I) or "not a team plan" in r["value"]:
             continue
         b, e = float(m["base"]), float(m["per"])
-        out.append((r, m["plan"].split(" (")[0].strip(), b, e, [(k, b + e * k) for k in LISTED_SIZES]))
+        plan = m["plan"].split(" (")[0].strip()
+        # 2026-12-14 (operators' audit): a re-read that adds a second row for the same plan listed it twice in the
+        # calculator (OnPay Payroll Essentials, 12-09 and 12-11). One line per plan: the newest reading, in the first one's place.
+        same = next((i for i, o in enumerate(out) if o[1].lower() == plan.lower()), None)
+        if same is not None:
+            if r["date_read"] >= out[same][0]["date_read"]:
+                out[same] = (r, plan, b, e, [(k, b + e * k) for k in LISTED_SIZES])
+            continue
+        out.append((r, plan, b, e, [(k, b + e * k) for k in LISTED_SIZES]))
     return out
 
 
@@ -1455,6 +1463,9 @@ def counts():
             # calculator helper 12-07: {{n:unpriced_names}}, the providers behind {{n:unpriced}}, A to Z
             "unpriced_names": and_list(sorted((p["name"] for p in PROVIDERS if p not in priced), key=str.lower)),
             "day": long(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else "",
+            # 2026-12-14: the newest of the plan lines {{range:listed}} and the calculator use; "On {{n:day}}" put the
+            # site's newest reading (any page) in front of price readings that were older
+            "priceday": long(max((r["date_read"] for p in PROVIDERS for r, *_ in listed_rates(p["slug"])), default="")) if PROVIDERS and any(listed_rates(p["slug"]) for p in PROVIDERS) else "",
             "year": max(read_day(p["slug"]) for p in PROVIDERS)[:4] if PROVIDERS else "",
             # "December 2026": the month and year of the newest reading, for search titles and descriptions of dated pages
             "month": re.sub(r" \d+,", "", long(max(read_day(p["slug"]) for p in PROVIDERS))) if PROVIDERS else ""}
@@ -2675,7 +2686,7 @@ def page_html(pg, published, modified=None):
 {ANALYTICS}</head>
 <body class="t-{e(kind)}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="bar"><div class="wrap"><span>Read from each provider's own pages</span><span>Newest reading: {e(newest)}</span></div></div>
+<div class="bar"><div class="wrap"><span>Read from each provider's own pages</span><span>Newest reading on the site: {e(newest)}</span></div></div>
 <header class="mast"><div class="wrap">
 <a class="brand" href="{BASE}">{e(NAME)}</a>
 <p class="strap">{e(STRAP)}</p>
