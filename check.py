@@ -407,6 +407,77 @@ for f in sorted((ROOT / "content").glob("*.md")):
             if (want and long_ != want) or (not want and long_ not in ("?", "-")):
                 problems.append(f"{f.stem}: {r['name']} row's long end is {long_}, but the switch planner's longest days are {r.get('max_days')}")
 
+# THIRD READ (operator, 2026-12-14 3:16 PM): the guide's Rippling row was worked out with 14d,21d while the Rippling
+# page used 7d,21d; the planner said "fits" for Justworks beside its 15-business-day lead; Toast's row said "no time"
+# above its 42 days. Check 8 sets one provider's numbers against every other place they appear:
+#  8a. every {{j1fit}} that speaks for one provider (its table row, or a sentence naming that provider alone) uses
+#      the same short and long ends on every page;
+#  8b. its long end is the planner's max_days, wherever it is written (rows were checked in 7; sentences too now);
+#  8c. its January 1 verdict agrees with make_planner.status() at the same calendar and business days;
+#  8d. planner.js's own status() gives the same verdict as make_planner.status() for every provider at a spread of
+#      dates (run in node), and never "no time" for a provider that carries a number.
+_BD = build.jan1_left()[1]
+_BYNAME = sorted(((pr["name"], pr["slug"]) for pr in build.PROVIDERS), key=lambda x: -len(x[0]))
+_PSLUG = {r["slug"]: r for r in _PLAN.values()}
+_SPECS = {}
+for f in sorted((ROOT / "content").glob("*.md")):
+    for line in f.read_text().splitlines():
+        if "{{j1fit:" not in line:
+            continue
+        m = re.match(r"\| \[[^\]]+\]\(/([^/)]+)/\) \|", line)
+        if m:
+            r = _PLAN.get(m.group(1))
+            scopes = [(r["slug"] if r else None, line)]
+        else:
+            scopes = []
+            for sc in (x for x in re.split(r"(?<=[.!?])\s+", line) if "{{j1fit:" in x):
+                plain = re.sub(r"\{\{[^}]+\}\}|\([^)]*\)", " ", sc)
+                named = {slug for name, slug in _BYNAME if re.search(rf"\b{re.escape(name)}\b", plain)}
+                scopes.append((named.pop() if len(named) == 1 else None, sc))
+        for slug, sc in scopes:
+            first = re.search(r"\{\{j1fit:([^}]+)\}\}", sc)
+            if not slug or not first:
+                continue
+            spec = first.group(1).replace(" ", "")
+            _SPECS.setdefault(slug, []).append((f.stem, spec))
+            r = _PSLUG.get(slug)
+            if not r:
+                continue
+            long_ = spec.split(",")[1]
+            want = f"{r['max_days']}d" if r.get("max_days") is not None else None
+            if (want and long_ != want) or (not want and long_ not in ("?", "-")):
+                problems.append(f"{f.stem}: {r['name']}'s long end is {long_} here, but the switch planner's longest days are {r.get('max_days')}")
+            if _CAL > 0:
+                st = build.make_planner.status(r, _CAL, _BD)
+                v = build.jan1_fit(spec)
+                if (st == "fits" and v.startswith("No")) or (st == "long" and v.startswith(("Yes", "Short end yes; long end not"))):
+                    problems.append(f"{f.stem}: {r['name']} says {v!r} for January 1, but the switch planner says {st!r} at {_CAL} days, {_BD} business days")
+for slug, uses in _SPECS.items():
+    if len({sp for _, sp in uses}) > 1:
+        problems.append(f"{slug}: worked out with different numbers on different pages: " + "; ".join(f"{st} {sp}" for st, sp in uses))
+import shutil, subprocess
+if shutil.which("node"):
+    _fn = re.search(r"  function none\(p\).*?\n  function status\(p,days,bd\)\{.*?\n  \}\n", _PJS, re.S)
+    if not _fn:
+        problems.append("planner.js: status(p,days,bd) or none(p) not found where check 8 reads it")
+    else:
+        _grid = [(d, b) for d in (0, 7, 14, 18, 21, 28, 42, 60, 93, 120) for b in (0, 5, 12, 15, 30, 80)]
+        _rows = list(_PLAN.values())
+        _js = (_fn.group(0) + "var P=" + json.dumps([{k: r.get(k) for k in ("slug", "stated", "max_days", "lead_bd")} for r in _rows])
+               + ";var G=" + json.dumps(_grid) + ";console.log(JSON.stringify(P.map(function(p){return G.map(function(g){return status(p,g[0],g[1])[0];});})));")
+        try:
+            _out = json.loads(subprocess.run(["node", "-e", _js], capture_output=True, text=True, timeout=30).stdout)
+            for r, got in zip(_rows, _out):
+                for (d, b), g in zip(_grid, got):
+                    want = build.make_planner.status(r, d, b)
+                    if g != want:
+                        problems.append(f"planner.js says {g!r} for {r['name']} at {d} days, {b} business days; make_planner.status() says {want!r}")
+                        break
+                if (r.get("max_days") is not None or r.get("lead_bd") is not None) and "none" in got:
+                    problems.append(f"planner.js says {r['name']}'s pages state no time, but it carries a number")
+        except (ValueError, subprocess.SubprocessError) as e:
+            problems.append(f"check 8d could not run planner.js in node: {e}")
+
 INBOUND = {}
 if "--built" in sys.argv:
     docs = ROOT / "docs"
