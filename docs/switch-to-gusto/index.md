@@ -122,6 +122,7 @@ Leaving one, joining the other, from both providers' own pages:
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
+- [How do I switch from SurePayroll to Gusto?](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
 - [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
 

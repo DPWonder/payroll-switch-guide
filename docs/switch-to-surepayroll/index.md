@@ -119,6 +119,8 @@ Cancelling SurePayroll, notice, fees, records and who files, in full: [How do I 
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [How do I switch from SurePayroll to Gusto?](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time SurePayroll states for a switch (under "How long SurePayroll says a switch takes" above).

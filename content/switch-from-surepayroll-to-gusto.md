@@ -1,6 +1,5 @@
 ---
 title: How do I switch from SurePayroll to Gusto?
-noindex: true
 slug: switch-from-surepayroll-to-gusto
 type: question
 dated: reading

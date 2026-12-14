@@ -109,6 +109,7 @@ Cancelling ADP, notice, fees, records and who files, in full: [How do I cancel A
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/)
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)

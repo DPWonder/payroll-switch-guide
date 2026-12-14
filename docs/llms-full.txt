@@ -145,6 +145,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
 - [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
+- [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/)
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
@@ -155,6 +156,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I switch from Paycor to Paychex?](https://payrollswitchguide.com/switch-from-paycor-to-paychex/)
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
+- [How do I switch from SurePayroll to Gusto?](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/)
 
 ## Payroll basics {#basics}
 
@@ -3351,7 +3353,7 @@ Every statement from SurePayroll above links the page of SurePayroll's it was re
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving SurePayroll? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving SurePayroll? SurePayroll to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -12634,6 +12636,7 @@ Leaving one, joining the other, from both providers' own pages:
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
+- [How do I switch from SurePayroll to Gusto?](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
 - [Rippling vs Gusto: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-gusto/)
 
@@ -12804,6 +12807,7 @@ Cancelling ADP, notice, fees, records and who files, in full: [How do I cancel A
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/)
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
@@ -14297,6 +14301,8 @@ Cancelling SurePayroll, notice, fees, records and who files, in full: [How do I 
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [How do I switch from SurePayroll to Gusto?](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/)
+
 ## Who should not switch now
 
 - An employer whose next payday is closer than the time SurePayroll states for a switch (under "How long SurePayroll says a switch takes" above).
@@ -15713,6 +15719,8 @@ Cancelling Buddy Punch, notice, fees, records and who files, in full: [How do I 
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/)
+
 ## Who should not switch now
 
 - An employer with a payday in the next few days. Buddy Punch's pages read on December 13, 2026 did not state how long a switch takes, so there is no stated time to plan around.
@@ -16670,6 +16678,107 @@ Every statement from Rippling and QuickBooks Payroll above links the provider's 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I switch from ADP to Buddy Punch?
+
+Source: https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/
+Checked: 2026-12-13
+
+On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+
+Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+
+Each line below is dated and links the ADP or Buddy Punch page it came from; where a page was silent, this page says so. It ranks neither, and your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
+
+Each provider in full: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/).
+
+## The switch from ADP to Buddy Punch in order, from their own pages
+
+Rows 1 to 4 are from ADP's own pages, the rest from Buddy Punch's: the first reading on each step, dated and linked. Nothing is ranked or worked out.
+
+| Step | Whose page | What it said |
+|---|---|---|
+| Cancel ADP | ADP | RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Notice and fees to leave ADP | ADP | At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026) 1 more reading on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Your ADP records after you leave | ADP | Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026) 2 more readings on [this site's page about cancelling ADP](https://payrollswitchguide.com/cancel-adp-payroll/). |
+| Who files after you leave ADP | ADP | If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. ([ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026) |
+| What Buddy Punch asks for | Buddy Punch | Organization details: industry, company type, company legal name, trade name (DBA), company phone, legal address, website, number of payees; a business bank account; tax information for each agency, which varies by state. The bank may need extra documents to verify ownership. ([docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 9, 2026) 2 more readings on [this site's Buddy Punch page](https://payrollswitchguide.com/switch-to-buddy-punch/). |
+| How long Buddy Punch says a switch takes | Buddy Punch | Not stated on Buddy Punch's pages read December 9, 2026. |
+| Who does the setup at Buddy Punch, and what it costs | Buddy Punch | The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. ([buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026) |
+| This year's pay history at Buddy Punch | Buddy Punch | Not stated on Buddy Punch's pages read December 9, 2026. |
+| W-2s and tax forms after a switch to Buddy Punch | Buddy Punch | As reporting agent Buddy Punch files federal Forms 940, 941, 943 and 944 and state and local forms for all 50 states and D.C. (listed by state), and files W-2 and 1099-NEC forms at federal, state and local level. As a bulk e-filer it files no W-3; a paper W-3 copy is in the company package. Quarterly filings are posted within two weeks of quarter end, annual within two weeks of year end. ([docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch), read December 9, 2026) 1 more reading on [this site's Buddy Punch page](https://payrollswitchguide.com/switch-to-buddy-punch/). |
+
+- Leaving ADP in full: [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/)
+- Joining Buddy Punch in full: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/)
+- Buddy Punch's prices: [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/)
+- Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms, every provider: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- Mid-year, every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers, every provider: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+From the IRS pages this site reads; they hold for any provider.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Who should not switch now
+
+- An employer that has not read its own ADP agreement for any notice it has to give and anything charged at the end.
+- An employer whose next payday is closer than the time Buddy Punch's pages state for a switch, shown above.
+- An employer that has not yet saved its payroll reports and tax forms out of ADP.
+- An employer mid-quarter with nothing in writing from ADP and Buddy Punch on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
+
+## Quick answers
+
+### What notice or fee does ADP state for leaving?
+
+What ADP's own pages said about notice and fees:
+
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+
+### How long does Buddy Punch say a switch from another provider takes?
+
+What Buddy Punch's own pages said about timing:
+
+Not stated. No time for setting up payroll or switching is given on the pages read. Help says finishing as much company onboarding as possible gets the company approved for 2-day or 3-day payroll more quickly. A blog comparison with Gusto says Buddy Punch is "easy to get going within minutes", not saying whether that covers payroll. Source: [docs.buddypunch.com/en/articles/6945961-payroll-company-o...](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding), read December 9, 2026.
+
+### Who files the W-2s and tax forms after a switch from ADP to Buddy Punch?
+
+What ADP's own pages said about filing after a customer leaves:
+
+If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+
+Not stated: the terms do not say who files the quarter's returns or the year's W-2s after a client leaves. They say the client stays responsible for timely filing and payment of payroll taxes even while using ADP tax services. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+
+What Buddy Punch's own pages said about W-2s and tax forms after a switch to it:
+
+As reporting agent Buddy Punch files federal Forms 940, 941, 943 and 944 and state and local forms for all 50 states and D.C. (listed by state), and files W-2 and 1099-NEC forms at federal, state and local level. As a bulk e-filer it files no W-3; a paper W-3 copy is in the company package. Quarterly filings are posted within two weeks of quarter end, annual within two weeks of year end. Source: [docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch), read December 9, 2026.
+
+W-2s and 1099s are available electronically in each worker's account and the employer account by January 31. Workers who choose mail, and deactivated workers, get a mailed copy. Electronic copies are free; printed and mailed copies are $4.99 per user (fee schedule). Source: [docs.buddypunch.com/en/articles/6687531-how-to-access-or-...](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 9, 2026.
+
+Not stated whether Buddy Punch's year-end W-2s include wages paid earlier in the year by the previous provider, or which provider files the quarter in which the switch happens. Pages read: pricing page, payroll page, help centre Buddy Punch Payroll collection and its articles on company onboarding, payroll profiles, onboarding documents, payroll FAQs, what is included, tax forms filed, W-2s/1099s, fee schedule, historic liability debit, record retention, run payroll, approval deadlines, cancel and pause; help centre sitemap searched for history, prior, year-to-date, import and switching. Source: [docs.buddypunch.com/en/articles/10751367-tax-forms-filed-...](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch), read December 9, 2026.
+
+## Sources
+
+Every statement from ADP and Buddy Punch above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.
 
@@ -17911,6 +18020,115 @@ Payroll split across two systems in January fragments W-2s and year-to-date tax 
 ## Sources
 
 Every statement from QuickBooks Payroll and Rippling above links the provider's own page it was read from.
+
+- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I switch from SurePayroll to Gusto?
+
+Source: https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/
+Checked: 2026-12-13
+
+On December 9, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+Not stated: the public Terms of Use (effective June 5, 2026) cover use of the websites and refer to a separate Service Agreement for the payroll service. That agreement was not found on a public page. The address /about/cancellation leads to these same Terms of Use. Source: [surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use), read December 9, 2026.
+
+Each line below is dated and links the SurePayroll or Gusto page it came from; where a page was silent, this page says so. It ranks neither, and your own SurePayroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
+
+Each provider in full: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). Cancelling SurePayroll alone: [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/).
+
+## The switch from SurePayroll to Gusto in order, from their own pages
+
+Rows 1 to 4 are from SurePayroll's own pages, the rest from Gusto's: the first reading on each step, dated and linked. Nothing is ranked or worked out.
+
+| Step | Whose page | What it said |
+|---|---|---|
+| Cancel SurePayroll | SurePayroll | Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026) |
+| Notice and fees to leave SurePayroll | SurePayroll | Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. ([surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026) |
+| Your SurePayroll records after you leave | SurePayroll | Not stated on SurePayroll's pages read December 9, 2026. |
+| Who files after you leave SurePayroll | SurePayroll | Not stated on SurePayroll's pages read December 9, 2026. |
+| What Gusto asks for | Gusto | For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| How long Gusto says a switch takes | Gusto | Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. ([gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 12, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| Who does the setup at Gusto, and what it costs | Gusto | Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| This year's pay history at Gusto | Gusto | Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. ([support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| W-2s and tax forms after a switch to Gusto | Gusto | After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. ([support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026) 1 more reading on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+
+- Leaving SurePayroll in full: [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
+- Joining Gusto in full: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/)
+- Gusto's prices: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/)
+- Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+- Year-end forms, every provider: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- Mid-year, every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+- Offers, every provider: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## What the IRS says stays with the employer
+
+From the IRS pages this site reads; they hold for any provider.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+
+More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/), [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
+
+## Who should not switch now
+
+- An employer that has not read its own SurePayroll agreement for any notice it has to give and anything charged at the end.
+- An employer whose next payday is closer than the time Gusto's pages state for a switch, shown above.
+- An employer that has not yet saved its payroll reports and tax forms out of SurePayroll.
+- An employer mid-quarter with nothing in writing from SurePayroll and Gusto on who files that quarter's Form 941 and state returns and the year's W-2s.
+- Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
+
+## Time clock hours into Gusto
+
+Hours tracked in a time clock have to reach Gusto each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's Gusto article says "The integration with Gusto is done through an export/import process": you export a Gusto Format file from Buddy Punch's Payroll Export report, then click "Upload CSV" in Gusto while running a payroll. Each worker needs an Employee ID that matches Gusto; regular, overtime and double time are "mapped automatically". Source: [docs.buddypunch.com/en/articles/2086731-how-to-integrate-...](https://docs.buddypunch.com/en/articles/2086731-how-to-integrate-with-gusto), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
+
+## Quick answers
+
+### What notice or fee does SurePayroll state for leaving?
+
+What SurePayroll's own pages said about notice and fees:
+
+Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+### How long does Gusto say a switch from another provider takes?
+
+What Gusto's own pages said about timing:
+
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 12, 2026.
+
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.
+
+### Who files the W-2s and tax forms after a switch from SurePayroll to Gusto?
+
+What SurePayroll's own pages said about filing after a customer leaves:
+
+Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+What Gusto's own pages said about W-2s and tax forms after a switch to it:
+
+After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026.
+
+Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+
+## Sources
+
+Every statement from SurePayroll and Gusto above links the provider's own page it was read from.
 
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
 - [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)

@@ -1,6 +1,5 @@
 ---
 title: How do I switch from ADP to Buddy Punch?
-noindex: true
 slug: switch-from-adp-to-buddy-punch
 type: question
 dated: reading
