@@ -2,12 +2,313 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 9 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?
+
+Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
+Checked: 2026-12-14
+
+On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto says most businesses can switch in less than seven days. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What is Gusto's January 31, 2027 offer?
+
+New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 12, 2026.
+
+Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply. Source: [gusto.com/go/limited-time](https://gusto.com/go/limited-time), read December 12, 2026.
+
+Migration offer now ends January 31, 2027 (extended from December 11). Free migration support for businesses switching from another payroll provider that speak to Sales and create an account by January 31, 2027. Under 10 employees: Free Priority Migration Support (valued at $149). 10 or more employees: Free Dedicated Migration Support (valued at $349, specialist enters employee data, payroll history and deductions). Page title: 'Switch to Gusto by January 31 — migration support is on us.'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 12, 2026.
+
+What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+Available to businesses switching to Gusto from another payroll provider that speak to Sales about migration support and create an account by January 31, 2027. Service level depends on employee count (under 10 vs 10 or more). Support hours 6am-6pm MT Mon-Fri. Terms apply. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+## How long does Gusto say switching takes?
+
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 12, 2026.
+
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.
+
+## Is there a stated January 1 deadline to sign up?
+
+Offer page updated to January 31, 2027 as the sign-up cutoff for free migration support. Page now says 'Switch to Gusto by January 31' and 'Start the new year with your account already set up.' The page says most switchers run their first Gusto payroll in January; creating an account by January 31 gets migration support and account set up before first payroll. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+Not stated in the help centre: no hard sign-up cutoff for a January 1 start (the end-of-year article is for existing customers). Its guide says the first check date of a calendar year is often simplest, but year-end is busy so setup must begin early. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026.
+
+## What data does Gusto say it needs to switch?
+
+For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
+
+Pricing page FAQ: when moving an existing payroll, have your EIN and your team's addresses and salaries ready; if it is the middle of the year, also gather documentation of the payroll taxes already filed. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+
+Automated import needs two reports from the old provider (employee data, payroll history). QuickBooks Online: Employee Details PDF + Payroll Summary by Employee. ADP Run: Employee Summary PDF + Payroll Details. Paychex: Profile PDF + Employee Earnings Record PDF. Separate reports per quarter. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 12, 2026.
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Why starting on January 1 is simpler than switching mid-year
+
+Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
+
+Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 12, 2026.
+
+Allowed at any time. Prior provider files completed quarters; Gusto files from the quarter containing the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Example given: join May 7, old provider files Q1, Gusto files Q2. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026.
+
+If you switch mid-quarter, the old provider should refund state/local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter; Gusto then collects and pays them. For prior quarters Gusto did not handle it can only debit FUTA, and it cannot amend filings it did not make. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026.
+
+## Who should not switch now
+
+- A business that has not confirmed with Gusto that its setup can be completed before January 31, 2027.
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+
+For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### What is Gusto's January 31, 2027 offer?
+
+New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 12, 2026.
+
+Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply. Source: [gusto.com/go/limited-time](https://gusto.com/go/limited-time), read December 12, 2026.
+
+Migration offer now ends January 31, 2027 (extended from December 11). Free migration support for businesses switching from another payroll provider that speak to Sales and create an account by January 31, 2027. Under 10 employees: Free Priority Migration Support (valued at $149). 10 or more employees: Free Dedicated Migration Support (valued at $349, specialist enters employee data, payroll history and deductions). Page title: 'Switch to Gusto by January 31 — migration support is on us.'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+### How long does Gusto say switching takes?
+
+Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 12, 2026.
+
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
+
+Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.
+
+### Does Gusto charge to get set up?
+
+Gusto states no setup fee for switching. The offer adds free hands-on migration support (Priority support, valued at $149, for businesses with under 10 employees; Dedicated support, valued at $349, for 10 or more) for those that speak to Sales and create an account by January 31, 2027.
+
+## Did Gusto complete your setup in time?
+
+If your business switched to Gusto for a January 1 or later start, we want to know how long it actually took. Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com) with the page address and what you found. We update this page from your answers.
+
+## Sources
+
+- [Gusto: switch to Gusto](https://gusto.com/product/solutions/switch-providers), December 2026
+- [Gusto: migration offer page](https://gusto.com/go/limited-time-migration), December 2026
+- [Gusto: enter previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), December 2026
+- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What is Paylocity's December 31 offer, and can I still switch in time?
+
+Source: https://payrollswitchguide.com/switch-to-paylocity-before-december-31/
+Checked: 2026-12-14
+
+On December 9, 2026, Paylocity's own pages showed a limited-time offer for new clients: one month of payroll free plus complimentary W-2 processing for businesses whose first payroll is implemented by December 31, 2026 ([Paylocity small-business offer](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 2026). This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What is Paylocity's December 31, 2026 offer?
+
+Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
+
+Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+## How long does Paylocity say switching takes?
+
+Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Source: [paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 9, 2026.
+
+Not stated in the switching guide. It says only that switching is not hard and is often seamless when planned ahead. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
+
+## Is there a stated January 1 deadline to sign up?
+
+Not stated. No sign-up cutoff for a January 1 start is given. The guide says end of year or end of quarter is the best time and that year-end gives a fresh start. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
+
+Not stated. Related date only: the current small-business offer's Phase 1 needs the first payroll to be implemented between October 1 and December 31, 2026. This is an offer window, not a stated Jan 1 readiness deadline. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+## What data does Paylocity say it needs to switch?
+
+From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who does the setup?
+
+Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), read December 9, 2026.
+
+Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. Source: [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 9, 2026.
+
+The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+## What about switching mid-December?
+
+Says you can change at any point. End of quarter means the new provider processes and files the new quarter's taxes but history must still be transferred. Mid-year is described as workable but needs data migration. Mid-quarter is not addressed. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
+
+Small business payroll FAQ words it differently: better to switch mid-year, end of year, or end of quarter. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 9, 2026.
+
+## Who files W-2s and quarterly forms after the switch?
+
+Paylocity's tax service prepares and delivers W-2s and 1099-MISC forms and files federal and state unemployment returns. Promo terms show W-2/1099 year-end form fees are normally charged under an Annual Fees section of the order. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 9, 2026.
+
+Not stated. Does not say who files W-2s or quarterly forms for the switch year. It tells the customer to decide which company handles tax filings based on timing and to tell both providers. W-2 forms are on the list of items to request from the old provider. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
+
+For more on quarterly and year-end filing responsibilities, see [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- A business that has not confirmed with Paylocity that its first payroll can be implemented by December 31, 2026 (Phase 1 requirement for the free month and free W-2s).
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+
+For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### What is Paylocity's December 31, 2026 offer?
+
+Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
+
+Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+### How long does Paylocity say it takes to switch?
+
+Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Source: [paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 9, 2026.
+
+Not stated in the switching guide. It says only that switching is not hard and is often seamless when planned ahead. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
+
+### Does Paylocity charge a setup fee when switching?
+
+Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), read December 9, 2026.
+
+Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. Source: [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 9, 2026.
+
+The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+
+## Sources
+
+- [Paylocity: small-business offer (Phase 1)](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), December 2026
+- [Paylocity: offer terms and conditions](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 2026
+- [Paylocity: how to switch payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), December 2026
+- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Can I switch to Rippling in time to start on January 1, 2027?
+
+Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
+Checked: 2026-12-14
+
+On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). January 1, 2027 is 22 days from December 10, 2026: tight, but within Rippling's own stated range. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## How long does Rippling say setup takes?
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+## Is there a Rippling deadline to sign up for a January 1 start?
+
+No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+## Why starting on January 1 is simpler than switching mid-year
+
+Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
+
+Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
+
+Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 9, 2026.
+
+You can switch to Rippling at any time, including mid-year. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
+
+Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
+
+A 2021 Rippling switch guide says that when you switch in the middle of a quarter, you tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; you then enter the unpaid tax liabilities in Rippling, which collects them and files the next quarterly documents. It also says to cancel the old service on time so it does not file duplicate or incomplete tax documents. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
+
+## What data does Rippling say it needs?
+
+New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
+
+If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
+
+For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who does the setup?
+
+A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
+
+Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
+
+## Who should not switch now
+
+- A business that has not confirmed with Rippling that setup can be completed by December 31, 2026.
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+
+For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### Can I still switch to Rippling in time for a January 1, 2027 start?
+
+Tight, but within Rippling's own stated range. Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. December 10, 2026 is 22 days before January 1, 2027. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
+
+### Does Rippling charge to get set up?
+
+A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
+
+Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
+
+### Does switching to Rippling on January 1 mean I have to enter all my year-to-date payroll history?
+
+Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
+
+Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
+
+Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 9, 2026.
+
+## Did Rippling complete your setup in time?
+
+If your business switched to Rippling for a January 1 start, we want to know how long it actually took. Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com) with the page address and what you found. We update this page from your answers.
+
+## Sources
+
+- [Rippling implementation](https://www.rippling.com/implementation), December 9, 2026
+- [Rippling for small businesses](https://www.rippling.com/solutions/small-businesses), December 9, 2026
+- [Rippling pricing](https://www.rippling.com/pricing), December 9, 2026
+- [Rippling essential guide to switching payroll](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), December 9, 2026
+- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
 
 # What is SurePayroll's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 9, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching guide said most payroll transitions take two to four weeks, though a year-end switch can be done in days. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -241,7 +542,7 @@ This page is information, not tax, legal or payroll advice.
 # What happens to my payroll records when I leave QuickBooks Payroll?
 
 Source: https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 9, 2026, QuickBooks Payroll's own pages said this about record access after cancellation ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
@@ -554,9 +855,9 @@ This page is information, not tax, legal or payroll advice.
 # What reports do I need from my old payroll provider to switch?
 
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
-On December 13, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 14, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -585,7 +886,7 @@ On December 7, 2026, Gusto's article on its payroll transfer automation named th
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Employee pay stubs or payroll reports with year-to-date amounts (each pay item, deduction, tax, net pay); payroll reports for each payday in the current quarter with all-employee totals; if asked, a quarterly tax liability report from the prior provider. Blog list: FEIN, legal name, structure, state and local tax IDs, state unemployment number; employee SSN, pay, withholding, direct deposit details; quarterly reports, tax returns, paystubs; bank account with routing number and voided check. Says at least a year of history. For the import route the product tells the customer which reports to export from ADP, Paychex or Gusto; the report names are not listed in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 9, 2026.
 - **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
 - **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Customer provides: business and tax details (IDs and rates), authorisation for OnPay to handle tax filings, a bank account for payroll, and prior payroll reports if switching mid-year. State withholding ID, unemployment ID and SUI rate for each state. Some states also need OnPay granted third-party administrator access to the state tax account, and in some cases a signed power of attorney. Per worker: legal name, SSN or EIN (ITIN for contractors), birth date, home address, worksite, hire date, pay, department, federal and state withholding elections. The old provider's employee report (e.g. Master Control, Employee Summary) usually holds this. FEIN, a state tax ID for each state obligation, Form 8655 signed by an owner or officer so OnPay can file and deposit taxes, payroll bank account, owner/officer ID and contact details, pay schedule, at least one worksite; payroll history reports if staff were already paid this calendar year. General guide list: staff list with SSNs and addresses, W-4s, garnishments, deductions, current-year Form 941 copies, bank details, tax IDs, state unemployment rates, year-to-date payroll summary by employee and by quarter, accrual balances. Tip: have it ready about 30 days before. Source: [onpay.com/year-end](https://onpay.com/year-end/), [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), [help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-e...](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), [help.onpay.com/hc/en-us/articles/115002804503-Onboarding-...](https://help.onpay.com/hc/en-us/articles/115002804503-Onboarding-Center), [onpay.com/insights/switch-payroll-software-mid-year-guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/), read December 9, 2026.
-- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
+- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. Source: [help.justworks.com/hc/en-us/articles/41440944636315-Year-...](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12 and 14, 2026.
 - **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Federal EIN; state employer tax information; business type; legal business name and address as registered with the EIN; bank account details for payroll withdrawals. Employees give address, Social Security number and Form W-4 withholding details. If switching midyear, also: employees' first and last names, email addresses, Form W-4 and state withholding form, details of former employees paid this year, and payroll reports from the previous provider. Midyear: an earnings report with every paystub this year for all current and former W-2 employees: legal name, pay date, hours by type, gross pay by type, federal income tax, Social Security, Medicare, state taxes, deductions, benefit contributions. Excel or PDF; an Excel template is offered. Prior payroll reports must also show hours worked for businesses in Delaware, Massachusetts, Minnesota, Oregon, Rhode Island, South Carolina, Washington, Washington D.C. or Vermont. Reports must be based on pay date, not check date. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 9, 2026.
 - **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Checklist: business and work-location addresses; federal EIN, state income tax ID, local tax IDs; SUTA account number and rate; employee W-4 details (names, DOBs, hire dates, addresses, SSNs, filing status); pay rates and pay frequency; current deductions and contributions. From the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings (941, state and local returns, SUTA). Full Service also needs tax deposit frequencies. For direct deposit or Full Service: owner full name, SSN, address, DOB and driver's license number (photo ID if not auto-verified), a recent business bank statement; personal or brokerage accounts not accepted; digital signature on Form 8655. Source: [help.patriotsoftware.com/en/articles/15383457-what-inform...](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 9, 2026.
 - **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
@@ -593,7 +894,7 @@ On December 7, 2026, Gusto's article on its payroll transfer automation named th
 - **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Help centre US setup names: entity details (legal name, address), state tax registration details for each state, employee data (CSV bulk upload or manual entry), and a CSV of payroll data from the previous provider. No fuller document list is given for US payroll. Parallel Payroll article (written for Global Payroll implementation; not said to apply to US self-serve) asks for a gross-to-net (G2N) report and payslips from the current payroll system. Source: [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), [help.letsdeel.com/hc/en-gb/articles/19981685889425-Parall...](https://help.letsdeel.com/hc/en-gb/articles/19981685889425-Parallel-Payroll), read December 9, 2026.
 - **[Remote](https://payrollswitchguide.com/switch-to-remote/):** For a move after the first January payroll: a full-year YTD payroll conversion register in Excel covering every active and terminated employee paid this calendar year, summed by quarter for closed quarters and listed by check date for the open quarter. Also for YTD moves: filed federal and state returns for closed quarters (e.g. Forms 941, state withholding, SUI, local), payroll tax deposit history for the year, per-employee benefit and deduction YTD balances, benefits enrollment data, and PTO/sick leave balances with accrual rules. Company documents: CP-575/FEIN certificate, state and local tax account numbers and rates, current-year SUI rate notices, articles of incorporation, handbook and policies (PDF), mapping of pay, deduction and tax codes from the prior system, benefits plan details, completed I-9s. Ask the old provider for: a service end date matching Remote's go-live month, continued access to YTD data and records, per-period payroll journals, last year's W-2s/1099s, final payroll register and payslips, W-4s, leave balances. Guide also lists state tax agency portal logins. General checklist when leaving an existing provider: payroll history from the start of the tax year, a detailed employee-level gross-to-net report, list of benefits with policy documents, final leave balances; plus chart of accounts and GL mapping for the payroll journal. Source: [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide), [support.remote.com/payroll/client-onboarding/what-type-of...](https://support.remote.com/payroll/client-onboarding/what-type-of-information-should-i-prepare-before-starting-payroll-implementation-with-remote), read December 9, 2026.
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Article lists employee names, addresses, SSNs, pay rates, withholding elections, direct deposit info, year-to-date payroll data and benefits deductions. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
-- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history). Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
+- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history). Paycom's public pages name no specific report for the data to pull; its Report Center page says clients build standard and custom reports on payroll data, including wages and taxes. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), [paycom.com/software/report-center](https://www.paycom.com/software/report-center/), read December 9 and 14, 2026.
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated (article says data is moved to the PEO platform in weeks 4-5; no list). Source: [trinet.com/insights/peo-implementation](https://www.trinet.com/insights/peo-implementation), read December 9, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Company signatory: full name, home address, job title, date of birth, phone, email, SSN/ITIN. Business: legal name and DBA, industry and structure, phone, email, address, existing payroll history, pay schedule, payroll funding account (a business checking account in USD). Tax profile: FEIN and state tax identification numbers. Each employee: name, home address, SSN, date of birth, email (to invite them), date of hire, working location, wage type and amount, banking details for direct deposit, vacation policy. Add all employees paid this year, even if no longer active, and contractors paid in the calendar year. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
 - **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Have ready: company code, business legal name, FEIN, state tax account numbers for each state with employees, bank account details, jobs, payroll frequency, suggested first check date, employee names, emails, pay rates and job details, and, if switching, the previous payroll provider's reports (year-to-date wage and tax data). Every staff member gives a Social Security number, Form I-9 information, Form W-4 information (federal, state and local where applicable) and a payment method. A FEIN is required to run payroll; state tax account numbers are required for tax filing. Source: [support.toasttab.com/en/article/Toast-Payroll-New-Custome...](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs), [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 9, 2026.
@@ -645,7 +946,7 @@ The new provider's list is not the only reason to pull reports. Several provider
 
 ### I have 8 employees and want to stop using QuickBooks for paychecks. What do I need to move everything over?
 
-On December 9, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 13, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+On December 9, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 14, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ### Do I need payroll records for employees who have already left?
 
@@ -670,7 +971,7 @@ This page is information, not tax, legal or payroll advice.
 # What reports does Gusto need from Paychex when I switch?
 
 Source: https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 12, 2026, Gusto's own support pages said this about the data it needs from an outgoing provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 
@@ -758,9 +1059,9 @@ This page is information, not tax, legal or payroll advice.
 # When do I have to switch payroll to start on January 1?
 
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
-On December 13, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
+On December 14, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -882,7 +1183,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 13, 2026, 5 of the 19 providers read stated a date or cutoff for a January 1 start on their own pages, such as Gusto's January 31, 2027 sign-up date for free migration support (offer extended from December 11, 2026) and Paycor's article saying to start no later than October. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 14, 2026, 5 of the 19 providers read stated a date or cutoff for a January 1 start on their own pages, such as Gusto's January 31, 2027 sign-up date for free migration support (offer extended from December 11, 2026) and Paycor's article saying to start no later than October. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 
@@ -900,79 +1201,5 @@ Payroll is reported by the date wages are paid, so the practical start is your f
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
 - [IRS: EFTPS, the Electronic Federal Tax Payment System](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# Who does the setup when you switch payroll providers?
-
-Source: https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/
-Checked: 2026-12-13
-
-On December 13, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
-
-The range is wide. Some providers assign a migration specialist who enters employee data and payroll history for the customer. Others guide the customer through self-service onboarding. The provider's own page is the place to confirm before choosing: some providers only describe the setup clearly on their enterprise or premium pages, and what applies at the small-business tier can differ. This page contains only what each provider's public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## What each provider's own pages say about setup
-
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Offer page updated to January 31, 2027: under 10 employees get Free Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Free Dedicated Migration Support (specialist enters employee data, payroll history and deductions; valued at $349). Both free for businesses that speak to Sales and create an account by January 31, 2027. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7 and 12, 2026.
-- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Paychex staff do it: sales representatives help gather the information; implementation specialists set up the account and process the first few payrolls. Any fee for setup or for bringing over history: not stated. Small-business page says onboarding can be done on your own or with an implementation specialist, whether switching or starting fresh. Cost: not stated. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 9, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Elite ($134/month list): a payroll expert completes setup and, for switchers, makes sure data is entered correctly. Workforce Premium ($88): expert reviews setup the customer did. Workforce Payroll ($50): no expert setup listed. No separate setup fee shown. Import article says help from a payroll expert is offered at no extra cost (book an appointment or skip), and an expert reviews the imported data. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 9, 2026.
-- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
-- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** OnPay's in-house team does account setup and data migration at no charge. Pricing page lists no implementation or integration fees, and expert-led setup with full migration is part of the $49 + $6 base plan. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
-- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. PEO: customer completes application and invites employees; an onboarding associate makes contact within a couple of days of the start date request and guides to first payroll. Setup fee: not stated. Payroll-only: customer enters data itself; a team member walks through onboarding by email or Zoom (onboarding@payroll.justworks.com). Setup fee: not stated. Payroll-only: for an extra fee Justworks will do the company's state tax account registration; the amount is not stated. Source: [justworks.com/pricing](https://www.justworks.com/pricing), [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 7 and 12, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** The customer does the setup in Square Dashboard and supplies the prior payroll history. No setup, onboarding or migration fee is shown on the pricing page; 'Live support for account setup' is listed as Included on both plans. Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. 2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Free payroll setup on request: Patriot will enter employee data and year-to-date payroll information. Sign up for the free trial first, then call 877-968-7147 option 2, email success@patriotsoftware.com or use chat. Otherwise do it yourself in the wizard. Pricing page says no setup fees or other hidden fees; free payroll setup assistance listed as a feature of both payroll plans (help entering employee data and year-to-date payroll information). Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge. The customer enters company, employee, tax ID and bank details and confirms accuracy before going live. Pricing page plan card lists 'Free onboarding support'; its sign-up steps say the customer adds company, employee, bank and tax information, and that onboarding support is always free. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
-- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
-- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Two modes: Self-Serve (customer runs payroll itself) and Managed (a dedicated Deel Payroll Manager handles and oversees payroll). Prior-provider payroll data is imported by Deel's Payroll Implementation Manager. Setup or implementation fee: not stated. 'White Glove Implementation': Deel structures and imports employee data, configures the platform, runs a parallel run and supports the first live cycle, for eligible customers via the sales contact. Price not stated. Not US-specific. Source: [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), [help.letsdeel.com/hc/en-gb/articles/52166402743569-White-...](https://help.letsdeel.com/hc/en-gb/articles/52166402743569-White-Glove-Implementation), read December 9, 2026.
-- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** A dedicated Implementation Specialist runs the project and the first live payroll (hypercare), then hands over to Remote's Payroll Operations team. The customer supplies data and documents and approves each payroll. No cost for this is stated in the article. Pricing FAQ says there are no setup or onboarding fees and the platform is included at no extra cost on every plan. Under US Global Payroll the company stays the legal employer and stays responsible for employment compliance and Form I-9; it must supply accurate data, approve payroll by the deadlines and keep funds in its own bank account for wages and taxes. Terms of Service (last updated August 3, 2026), Payroll Services fees: a flat one-time Implementation Fee for each entity Remote onboards, plus the monthly fee per payroll employee. The amount is not on this page; the pricing page FAQ says there are no setup or onboarding fees. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [remote.com/pricing](https://remote.com/pricing), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
-- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** Paycor's switching article says its implementation team handles data migration and parallel processing. No setup fee amount is shown on the under-50 plan cards. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
-- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Dedicated Paycom implementation team, training of whole company 'at no added cost'; pricing FAQ says a one-time implementation fee is included in the quote and ongoing specialist support is at no cost. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 9, 2026.
-- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding or implementation fee. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** The business completes the payroll application itself in Wave; the application is then reviewed. The payroll page says there are no set-up fees ('No set-up fees'). Authorizing tax service needs an identity check with a live photo. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 9, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** The owner or payroll administrator does most of the setup, with an Onboarding Consultant. The consultant sets up earnings, deductions, time off and tips and completes the final review step. No setup fee is stated in the help articles read. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 9, 2026.
-- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** The customer does company onboarding itself in the account; employees can self-onboard or an admin can do it. The pricing page FAQ says there are no setup fees. Who moves data from the previous provider, and any help for it: not stated. The payroll page offers a demo with "a dedicated team" to walk through Buddy Punch Payroll. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
-
-## What "setup" typically includes, from providers' own pages
-
-Each provider's switching page describes setup differently, but across the 19 providers read, the setup tasks that come up most often are:
-
-- Entering employee details: legal names, addresses, Social Security numbers, pay rates, direct deposit and bank details
-- Entering year-to-date payroll totals so filings and W-2s are accurate for the whole year (see [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/))
-- Setting up payroll schedules, deductions and benefits
-- Connecting bank accounts and tax accounts
-
-Whether the customer or the provider's staff enters this data is the main question the readings above answer.
-
-## Who should not switch now
-
-This page does not recommend a time to switch. For timing guidance, see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) and [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
-
-## Quick answers
-
-### Does my new payroll provider enter my employee data for me?
-
-It depends on the provider and the plan. Some providers assign a migration specialist who enters employee and payroll data; others guide the customer through self-service. Each provider's reading above says what it states on its own public pages.
-
-### Is there a fee for setup or migration when switching?
-
-Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
-
-Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026.
-
-Offer page updated to January 31, 2027: under 10 employees get Free Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get Free Dedicated Migration Support (specialist enters employee data, payroll history and deductions; valued at $349). Both free for businesses that speak to Sales and create an account by January 31, 2027. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
-
-### Who usually enters the year-to-date payroll history when switching mid-year?
-
-It varies. Some providers enter it themselves as part of a managed migration. Others ask the customer to enter it check by check during onboarding. The [reports page](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) lists what each provider's pages say about the records to gather from the old provider.
-
-## Sources
-
-- [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers), December 2026
-- [Rippling: switching payroll](https://www.rippling.com/solutions/small-businesses), December 2026
-- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

@@ -321,6 +321,10 @@ if "--built" in sys.argv:
         h = f.read_text()
         if not (d / "index.md").exists():
             problems.append(f"{p['slug']}: no Markdown copy")
+        if p.get("handoff_checked") and build.pair_of(p["slug"]):   # W: a hand-checked handoff section must pass, or the page stays noindex
+            why = build.handoff_problem(p, *build.pair_of(p["slug"]))
+            if why:
+                problems.append(f"{p['slug']}: handoff section does not pass ({why}); the page stays noindex until it does")
         pr = build.pair_of(p["slug"])   # 2026-12-14: a run wrote `noindex: true` by hand on two pairs the rule keeps in search
         if build.is_noindex(p) and not str(p.get("noindex_reason", "")).strip() and pr and build.LINKS.get(pr[1], {}).get("approved") and pr[0] in build.PARTNER_PAIR_FROM:
             problems.append(f"{p['slug']}: noindex, but the pair rule keeps it in search (approved link at {pr[1]}); remove `noindex: true`, or write why in `noindex_reason:`")

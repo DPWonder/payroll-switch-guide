@@ -1,7 +1,7 @@
 # What is SurePayroll's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 9, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching guide said most payroll transitions take two to four weeks, though a year-end switch can be done in days. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

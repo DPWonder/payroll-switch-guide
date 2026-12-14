@@ -1,7 +1,7 @@
 # Does my new payroll provider need my federal tax deposit schedule when I switch?
 
 Source: https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 2, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
 
@@ -26,6 +26,8 @@ PEO enrollment documents: formation documents (Articles of Incorporation); loss 
 Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 12, 2026.
 
 Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
+
+Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 14, 2026.
 
 ### Rippling
 

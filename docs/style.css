@@ -230,3 +230,8 @@ footer a:hover{text-decoration:underline}
 .ask-done{display:none;color:var(--accent);font-weight:700}
 .ask-box.sent .ask-done{display:block}
 @media print{.ask-box{display:none}}
+.handoff .ho-row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 12px}
+.handoff .ho-row label{flex:1 1 180px;margin:0}
+.handoff .ho-row input{display:block;width:100%;box-sizing:border-box;margin-top:4px;font:16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:0;padding:8px 10px;min-height:44px}
+.handoff .ho-out{font:15px/1.5 var(--sans);margin:16px 0 0;padding-left:20px}
+.handoff .ho-out li{margin:0 0 10px}

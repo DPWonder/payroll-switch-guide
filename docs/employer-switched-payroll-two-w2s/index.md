@@ -1,7 +1,7 @@
 # My employer switched payroll and I have two W-2s. Is that right?
 
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history; their own words are below.
 
@@ -47,6 +47,8 @@ PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 d
 
 Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
 
+Payroll-only: one W-2 or two is not stated cleanly. 'Adding Terminated Members' says people paid earlier in the year by the old provider are entered so a W-2 or 1099 can be generated for them and 'company returns will be comprehensive for all payroll liabilities made throughout the year'; 'Employees and Taxes', labelled PEO and Payroll, says 'Your employees will get two W-2s if you switch to Justworks mid-year.' Ask Justworks which applies to your account. Source: [help.justworks.com/hc/en-us/articles/28468110350363-Justw...](https://help.justworks.com/hc/en-us/articles/28468110350363-Justworks-Payroll-Adding-Terminated-Members), read December 14, 2026.
+
 ### OnPay
 
 OnPay uses the year-to-date wage reports to calculate withholdings, stay within wage bases and process year-end forms and filings. Year-end filings, W-2s and 1099s are included in the base plan. Source: [help.onpay.com/hc/en-us/articles/210047546-Company-Basics](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics), read December 7, 2026.
@@ -65,7 +67,7 @@ Blog guide: decide in writing which provider files the final quarter's 941 and s
 
 ### Paycom
 
-Article: employees still get one W-2 for the year; if full YTD migrates, the new provider issues a single complete W-2. Who files the switch-quarter 941 must be decided in writing by both providers. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
+Article (October 15, 2026): 'If the full year-to-date history migrates and reconciles, your new provider issues a single complete W-2.' For the quarter of the switch: 'One provider files it, and you decide which, in writing', confirmed in writing by both providers. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 14, 2026.
 
 ### Rippling
 

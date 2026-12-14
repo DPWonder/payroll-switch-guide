@@ -56,7 +56,7 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-paycom-payroll": {
-  "hash": "5510f6a3233a8408fe2ca3a2c587d205",
+  "hash": "1a14e79ae05d5a0978ef113d6e58e48f",
   "modified": "2026-12-11T22:16:22-08:00"
  },
  "cancel-paycor-payroll": {
@@ -144,7 +144,7 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "employer-switched-payroll-two-w2s": {
-  "hash": "e8bdbc7237e5fae6d729cca02d339360",
+  "hash": "37fc410789c1df44e099e43fcdc9cd06",
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "gusto-payroll-cost": {
@@ -156,11 +156,11 @@
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "how-long-does-it-take-to-switch-payroll-providers": {
-  "hash": "bfe7d81121868abf1c59f995bbdf1f05",
+  "hash": "6d1073c4e01be3d56ee73588787b8c4e",
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "how-long-to-keep-payroll-records": {
-  "hash": "c998250043b5730d0c8eb682401ee5a1",
+  "hash": "e802aa1036d03c857031492ba710e5c9",
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "how-much-are-payroll-taxes": {
@@ -200,7 +200,7 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "6c7de8a7839f4dacb9c34c3e3ce42916",
+  "hash": "807b3e12bafca974e3b26bd662c1d488",
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
@@ -292,7 +292,7 @@
   "modified": "2026-12-08T06:12:15-08:00"
  },
  "payroll-tax-deposit-schedule-when-switching": {
-  "hash": "cb7f458dc2457a5f5e9461acf40c34e5",
+  "hash": "a164d8623dc80340e1595f8d9e77e05e",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-w2-1099-fees": {
@@ -416,7 +416,7 @@
   "modified": "2026-12-12T11:59:32-08:00"
  },
  "switch-from-adp-to-justworks": {
-  "hash": "42800e534a642d215345bf8648f4687e",
+  "hash": "3ee21c94c8cb730369e0e47203c62db9",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-adp-to-onpay": {
@@ -464,7 +464,7 @@
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-gusto-to-justworks": {
-  "hash": "2885457664d25924b2dbe00d616d5093",
+  "hash": "8432260ca1d6a4806f2f8acfc872d8e2",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-gusto-to-onpay": {
@@ -532,11 +532,11 @@
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-paycom-to-justworks": {
-  "hash": "a3e4e8942271faa9f802ccbd54be7e5a",
-  "modified": "2026-12-11T22:16:22-08:00"
+  "hash": "5b6502b926da2bb6b3452d4ac2cfa88e",
+  "modified": "2026-12-14T09:42:54-08:00"
  },
  "switch-from-paycom-to-rippling": {
-  "hash": "3ada46a57c7d5995e2a6e72e659f090a",
+  "hash": "aece0bf9a8b3c8b61727ef00ccd57081",
   "modified": "2026-12-11T22:16:22-08:00"
  },
  "switch-from-paycor-to-adp": {
@@ -600,7 +600,7 @@
   "modified": "2026-12-12T11:59:32-08:00"
  },
  "switch-from-rippling-to-justworks": {
-  "hash": "4f08f177cdec2ed7457367ccb1be4cb3",
+  "hash": "a3b48047206447f05a595e0bd1b7445a",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-square-payroll-to-rippling": {
@@ -668,7 +668,7 @@
   "modified": "2026-12-12T16:47:03-08:00"
  },
  "switch-to-justworks": {
-  "hash": "38da1c499f5114ac1c246cf744981f77",
+  "hash": "a2bfc672b6b113ddb1429dd2b1e75a11",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-to-onpay": {
@@ -684,7 +684,7 @@
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-to-paycom": {
-  "hash": "b2c15658d41264b2bc9e5d593e45cd71",
+  "hash": "439e0a13e7e1147ed330502aaa7c9473",
   "modified": "2026-12-11T22:16:22-08:00"
  },
  "switch-to-paycor": {
@@ -788,7 +788,7 @@
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "what-reports-do-i-need-from-my-old-payroll-provider": {
-  "hash": "44a1d30e6446cdb9ba76e6c7a63bb140",
+  "hash": "fa3a398a9dbd7c34ab42772b53b08dac",
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "what-reports-does-gusto-need-from-paychex": {
@@ -812,11 +812,11 @@
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
-  "hash": "4e5ff2bc4470cf166686aa94e06b4068",
+  "hash": "4b62f61850b0c5d3a75ba102f2801c26",
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {
-  "hash": "82f4b9157ab206201e2a6f0a2a2d93ad",
+  "hash": "27365eab8e9c1e6daa2412fd64e2174f",
   "modified": "2026-12-12T22:04:38-08:00"
  }
 }

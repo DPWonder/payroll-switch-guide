@@ -1,9 +1,9 @@
 # How do I switch to Paycom, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycom/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
-On December 9, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
+On December 9 and 14, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
 **How long a switch takes, from Paycom's own pages:** Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data. Every reading on timing, with its link, is under "How long Paycom says a switch takes" below.
 
@@ -16,6 +16,8 @@ Each line below is dated and links the Paycom page it came from; where a page wa
 ## What Paycom says it needs from your old provider
 
 YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history). Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
+
+Paycom's public pages name no specific report for the data to pull; its Report Center page says clients build standard and custom reports on payroll data, including wages and taxes. Source: [paycom.com/software/report-center](https://www.paycom.com/software/report-center/), read December 14, 2026.
 
 Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -51,7 +53,7 @@ Every provider on this: [Can I switch payroll providers mid-year?](https://payro
 
 ## W-2s and quarterly tax forms after a switch to Paycom
 
-Article: employees still get one W-2 for the year; if full YTD migrates, the new provider issues a single complete W-2. Who files the switch-quarter 941 must be decided in writing by both providers. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
+Article (October 15, 2026): 'If the full year-to-date history migrates and reconciles, your new provider issues a single complete W-2.' For the quarter of the switch: 'One provider files it, and you decide which, in writing', confirmed in writing by both providers. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 14, 2026.
 
 Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -69,7 +71,7 @@ Every Paycom plan, offer and fee outside the plan price: [How much does Paycom c
 
 ## Any offer Paycom states for new or switching customers
 
-Paycom's pages read on December 13, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+Paycom's pages read on December 14, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -82,6 +84,8 @@ Cancelling Paycom, notice, fees, records and who files, in full: [How do I cance
 ## Switching between Paycom and one other provider
 
 Leaving one, joining the other, from both providers' own pages:
+
+- [How do I switch from Paycom to Justworks?](https://payrollswitchguide.com/switch-from-paycom-to-justworks/)
 
 ## Who should not switch now
 
@@ -109,7 +113,7 @@ Paycom's own page, read December 9, 2026, said: Implementation page: most organi
 
 ### What does Paycom need from my old payroll provider?
 
-Paycom's own page, read December 9, 2026, said: YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history).
+Paycom's own page, read December 9 and 14, 2026, said: YTD earnings, tax withholding, employer tax records, deductions, garnishments, time-off balances, direct deposit records, terminated-employee records (plus adjustments, bonus and commission history). Paycom's public pages name no specific report for the data to pull; its Report Center page says clients build standard and custom reports on payroll data, including wages and taxes.
 
 ### Can I switch to Paycom in the middle of the year?
 
@@ -119,11 +123,13 @@ Paycom's own page, read December 9, 2026, said: Midyear switches called routine;
 
 - [Paycom: paycom.com/implementation](https://www.paycom.com/implementation/) (read December 9, 2026)
 - [Paycom: paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) (read December 9, 2026)
+- [Paycom: paycom.com/software/report-center](https://www.paycom.com/software/report-center/) (read December 14, 2026)
 - [Paycom: paycom.com/pricing](https://www.paycom.com/pricing/) (read December 9, 2026)
 - [Paycom: paycom.com/software/payroll](https://www.paycom.com/software/payroll/) (read December 9, 2026)
 - [Paycom: paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/) (read December 9, 2026)
 - [Paycom: s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf) (read December 9, 2026)
 - [Paycom: paycom.com/about/login-help](https://www.paycom.com/about/login-help/) (read December 9, 2026)
+- [Paycom: cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf) (read December 14, 2026)
 - [Paycom: paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/) (read December 9, 2026)
 - [Paycom: paycom.com/partners/preferred-partners](https://www.paycom.com/partners/preferred-partners/) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)

@@ -1,7 +1,7 @@
 # How do I cancel Paycom payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paycom-payroll/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 9, 2026, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -27,7 +27,7 @@ Every provider's stated notice: [How much notice do I have to give to cancel my 
 
 Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), read December 9, 2026.
 
-Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them; the privacy page showed no policy text. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
+Paycom's General Terms and Conditions (released April 17, 2026): 'Client shall be required to pay an additional fee for any post termination access' to its account and the data in it; the amount is not stated. The terms also say Paycom 'is not and shall not be Client's official record keeper', so the client keeps copies of what it needs. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 14, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -35,7 +35,9 @@ Reports to save while the account still opens: [What reports do I need from my o
 
 For current clients only: Paycom says it handles quarterly Forms 941 and annual Forms 940, including for a client that starts mid-quarter. The page says nothing about who files once a client has left. Source: [paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/), read December 9, 2026.
 
-Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
+Paycom's General Terms and Conditions (released April 17, 2026): 'upon termination of Services relating to payroll processing, Client will immediately become responsible for all payroll tax deposits and payroll tax filings (including amendments and refilings) then and thereafter due', with related penalties and interest. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 14, 2026.
+
+Same General Terms: Paycom 'shall not be required to amend or refile any payroll tax return or payroll tax filing on behalf of Client' once the client stops using Paycom's payroll processing or appoints another provider as its tax agent. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 14, 2026.
 
 The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
@@ -85,13 +87,15 @@ What Paycom's own pages said about records and forms after a customer cancels:
 
 Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), read December 9, 2026.
 
-Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them; the privacy page showed no policy text. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
+Paycom's General Terms and Conditions (released April 17, 2026): 'Client shall be required to pay an additional fee for any post termination access' to its account and the data in it; the amount is not stated. The terms also say Paycom 'is not and shall not be Client's official record keeper', so the client keeps copies of what it needs. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 14, 2026.
 
 What Paycom's own pages said about who files after a customer leaves:
 
 For current clients only: Paycom says it handles quarterly Forms 941 and annual Forms 940, including for a client that starts mid-quarter. The page says nothing about who files once a client has left. Source: [paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/), read December 9, 2026.
 
-Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
+Paycom's General Terms and Conditions (released April 17, 2026): 'upon termination of Services relating to payroll processing, Client will immediately become responsible for all payroll tax deposits and payroll tax filings (including amendments and refilings) then and thereafter due', with related penalties and interest. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 14, 2026.
+
+Same General Terms: Paycom 'shall not be required to amend or refile any payroll tax return or payroll tax filing on behalf of Client' once the client stops using Paycom's payroll processing or appoints another provider as its tax agent. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 14, 2026.
 
 ### How much notice does Paycom ask for?
 

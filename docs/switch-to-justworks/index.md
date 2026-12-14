@@ -1,7 +1,7 @@
 # How do I switch to Justworks, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-justworks/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 12, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.
 
@@ -26,6 +26,8 @@ PEO enrollment documents: formation documents (Articles of Incorporation); loss 
 Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 12, 2026.
 
 Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
+
+Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. Source: [help.justworks.com/hc/en-us/articles/25284463361691-Justw...](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), read December 14, 2026.
 
 Every provider on this: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -91,6 +93,8 @@ PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 d
 
 Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
 
+Payroll-only: one W-2 or two is not stated cleanly. 'Adding Terminated Members' says people paid earlier in the year by the old provider are entered so a W-2 or 1099 can be generated for them and 'company returns will be comprehensive for all payroll liabilities made throughout the year'; 'Employees and Taxes', labelled PEO and Payroll, says 'Your employees will get two W-2s if you switch to Justworks mid-year.' Ask Justworks which applies to your account. Source: [help.justworks.com/hc/en-us/articles/28468110350363-Justw...](https://help.justworks.com/hc/en-us/articles/28468110350363-Justworks-Payroll-Adding-Terminated-Members), read December 14, 2026.
+
 Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things Justworks's pages say about switching
@@ -135,6 +139,7 @@ Cancelling Justworks, notice, fees, records and who files, in full: [How do I ca
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [How do I switch from Paycom to Justworks?](https://payrollswitchguide.com/switch-from-paycom-to-justworks/)
 - [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
 
 ## Who should not switch now
@@ -163,7 +168,7 @@ Justworks's own page, read December 12, 2026, said: PEO: create trial account; c
 
 ### How do we move from Paycom to Justworks?
 
-Justworks's own page, read December 12, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. On leaving, Paycom's own page, read December 9, 2026, said: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page.
+Justworks's own page, read December 12 and 14, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. On leaving, Paycom's own page, read December 9, 2026, said: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page.
 
 ### Can I switch to Justworks in the middle of the year?
 
@@ -183,6 +188,7 @@ Justworks's own page, read December 12, 2026, said: PEO: YTD data lets Justworks
 - [Justworks: help.justworks.com/hc/en-us/articles/360004473152-Employe...](https://help.justworks.com/hc/en-us/articles/360004473152-Employees-and-Taxes) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings) (read December 12, 2026)
+- [Justworks: help.justworks.com/hc/en-us/articles/28468110350363-Justw...](https://help.justworks.com/hc/en-us/articles/28468110350363-Justworks-Payroll-Adding-Terminated-Members) (read December 14, 2026)
 - [Justworks: justworks.com/partners/accountants](https://www.justworks.com/partners/accountants) (read December 7, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/25284070225819-Justw...](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004481791-Pricing](https://help.justworks.com/hc/en-us/articles/360004481791-Pricing) (read December 12, 2026)

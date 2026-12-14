@@ -1,9 +1,9 @@
 # What changed in payroll prices and offers?
 
 Source: https://payrollswitchguide.com/payroll-price-changes/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
-On December 13, 2026, this site read the pricing and offer pages of 19 US payroll providers. Each time a page said something different from the reading before, the change is logged below, newest first, with the day it was read, the words before and after, and a link to the provider's page ([every daily reading, with its page](https://payrollswitchguide.com/data/pricing-history.csv)). The newest change in the log:
+On December 14, 2026, this site read the pricing and offer pages of 19 US payroll providers. Each time a page said something different from the reading before, the change is logged below, newest first, with the day it was read, the words before and after, and a link to the provider's page ([every daily reading, with its page](https://payrollswitchguide.com/data/pricing-history.csv)). The newest change in the log:
 
 - December 12, 2026: Justworks: now shown (plan): Payroll: $50/month base fee + $8/month per employee
 

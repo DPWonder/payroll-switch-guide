@@ -1,7 +1,7 @@
 # Rippling vs Square Payroll: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-square-payroll/
-Checked: 2026-12-13
+Checked: 2026-12-14
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Square Payroll's own [pricing page](https://squareup.com/us/en/payroll/pricing), read December 9, 2026, said this: Full-service payroll: $35/month base + $6/month per person paid. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Square Payroll's [own page](https://squareup.com/help/us/en/article/6456-two-day-payroll) said, on December 9, 2026: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date.
 

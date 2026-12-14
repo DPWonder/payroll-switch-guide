@@ -1638,7 +1638,8 @@ def all_pages():
             own = pair_only_md(pa, pb)
             if own and "\n## Leaving " in pg["body"]:
                 pg["body"] = pg["body"].replace("\n## Leaving ", "\n" + own + "## Leaving ", 1)
-            if not own and not (LINKS.get(pb, {}).get("approved") and pa in PARTNER_PAIR_FROM):
+            if not own and not (LINKS.get(pb, {}).get("approved") and pa in PARTNER_PAIR_FROM) \
+                    and (not pg.get("handoff_checked") or handoff_problem(pg, pa, pb)):   # W: a checked handoff section
                 pg["noindex"] = "true"
         if vs_of(pg["slug"]):
             VS[pg["slug"]] = pg["vs"] = vs_of(pg["slug"])
@@ -2472,6 +2473,93 @@ def ask_box_html(url):
             f'No name or email is asked. Please leave out personal and payroll details.</p>\n</section>\n')
 
 
+# W. A pair's own handoff section (Multi-AI Visibility, 2026-12-14). Assistants answered "how do we move from Paycom to
+# Justworks" without sending anyone here, and the pair page was noindex because Justworks's pages never name Paycom.
+# A pair also has something of its own when its content file carries a hand-checked section "## Handoff from A to B"
+# that links at least two of A's own pages and two of B's, and front matter `handoff_checked:` is a reading day no
+# older than 60 days. A section that fails either test leaves the page noindex, and check.py says why.
+HANDOFF_MAX_AGE = 60
+HANDOFF_JS = r"""function hoSend(f){var d=new Date(f.ho_date.value+"T12:00:00");if(isNaN(d))return false;
+var bd=function(n){var x=new Date(d);while(n>0){x.setDate(x.getDate()-1);var w=x.getDay();if(w&&w<6)n--;}return x;};
+var cd=function(n){var x=new Date(d);x.setDate(x.getDate()-n);return x;};
+var fmt=function(x){return x.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});};
+var q=Math.floor(d.getMonth()/3)+1,y=d.getFullYear(),A=HO.a,B=HO.b;
+var L=["<b>Between "+fmt(bd(15))+" and "+fmt(bd(6))+":</b> send "+B+" your pay history from "+A+": year-to-date per employee, this quarter's payroll journal, the 941, 940 and state returns already filed, and the list of tax deposits "+A+" made. "+B+"'s payroll-only pages say 6 to 15 business days before the first payroll ("+HO.hist+").",
+"<b>By "+fmt(cd(30))+":</b> written notice to "+A+", if your agreement has the 30 days' prior written notice that "+HO.notice+" describes for many clients. Your own agreement sets the real term.",
+"<b>Quarter "+q+" of "+y+":</b> agree in writing, with both providers, who files that quarter's Form 941 and state returns and who issues the "+y+" W-2s ("+HO.q+")."];
+var o=f.parentNode.querySelector(".ho-out");o.innerHTML=L.map(function(t){return"<li>"+t+"</li>";}).join("");o.hidden=false;
+f.elements["entry.226594696"].value="Switching request. Leaving: "+A+". Joining: "+B+". First payroll date: "+f.ho_date.value+".";
+f.closest(".handoff").classList.add("sent");window.gtag&&gtag("event","handoff_sent",{page_path:location.pathname,transport_type:"beacon"});return true;}"""
+
+
+def provider_domains(slug):
+    out = set()
+    for rs in FACTS.get(slug, {}).values():
+        for r in rs:
+            host = urllib.parse.urlparse(r.get("url", "")).netloc.lower()
+            if host:
+                out.add(".".join(host.split(".")[-2:]))
+    return out
+
+
+def handoff_section(pg, a, b):
+    an, bn = (next(p["name"] for p in PROVIDERS if p["slug"] == s) for s in (a, b))
+    m = re.search(rf"^## Handoff from {re.escape(an)} to {re.escape(bn)}\b.*?(?=^## |\Z)", pg["body"], re.M | re.S)
+    return m.group(0) if m else ""
+
+
+def handoff_problem(pg, a, b):
+    """'' when the hand-checked handoff section passes; otherwise the reason it does not."""
+    sec = handoff_section(pg, a, b)
+    if not sec:
+        return "no '## Handoff from A to B' section"
+    day = str(pg.get("handoff_checked", "")).strip()
+    try:
+        age = (TODAY - date.fromisoformat(day)).days
+    except ValueError:
+        return "handoff_checked is not a date"
+    if age > HANDOFF_MAX_AGE:
+        return f"handoff_checked is {age} days old"
+    hosts = [".".join(urllib.parse.urlparse(u).netloc.lower().split(".")[-2:]) for u in re.findall(r"\]\((https?://[^)\s]+)\)", sec)]
+    for s in (a, b):
+        n = sum(h in provider_domains(s) for h in hosts)
+        if n < 2:
+            return f"handoff section links {n} of {s}'s own pages (2 needed)"
+    return ""
+
+
+def reading(slug, field, url_part):
+    return next((r for r in public_rows(slug, field, True) if url_part in r["url"]), None)
+
+
+def handoff_req_html(pg, url):
+    """The handoff request: the reader puts in the first payroll date with the new provider, sees the dates both
+    providers' own pages set, and the same press sends 'leaving, joining, first payroll date' to the team's form.
+    No name or email is asked; nothing is sent without a person pressing."""
+    a, b = pg["pair"]
+    an, bn = (next(p["name"] for p in PROVIDERS if p["slug"] == s) for s in (a, b))
+    hist = reading(b, "time_stated", "Payroll-History-Reports")
+    notice = reading(a, "leaving_notice_or_fees", "q4cdn")
+    cl = reading(a, "w2_and_tax_forms", "switching-payroll-companies-checklist")
+    e = html.escape
+    src_ = lambda r, t: f'<a href="{e(r["url"])}" rel="noopener">{t}</a>, read {long(r["date_read"])}' if r else t
+    facts = {"a": an, "b": bn, "hist": src_(hist, f"{bn}'s payroll history article"),
+             "notice": src_(notice, f"{an}'s 2025 annual report"), "q": src_(cl, f"{an}'s switching checklist")}
+    js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
+    return (f'<section class="ask-box handoff" id="handoff" aria-labelledby="ho-q">\n<p class="eyebrow">Your handoff dates</p>\n'
+            f'<p class="ask-q" id="ho-q">Leaving {e(an)} for {e(bn)}? Put in your first payroll date with {e(bn)}.</p>\n'
+            f'<form method="post" action="{ASK_POST}" target="_blank" accept-charset="utf-8" onsubmit="return hoSend(this)">'
+            f'<input type="hidden" name="entry.368672093" value="{e(url)}"><input type="hidden" name="entry.226594696" value="">'
+            f'<p class="ho-row"><label>First payroll date with {e(bn)} <input type="date" name="ho_date" required></label></p>'
+            f'<p class="ask-line"><button type="submit">Show my dates and send my switching request</button></p></form>\n'
+            f'<ol class="ho-out" hidden></ol>\n'
+            f'<p class="ask-done" role="status">Sent. The team reads every request; the dates above are yours to keep.</p>\n'
+            f'<p class="ask-note">The dates come from the two providers\' own pages, linked in each line. The same press sends '
+            f'"leaving {e(an)}, joining {e(bn)}" and your date to a Google form the team reads (it opens in a new tab), as a '
+            f'switching request. No name or email is asked. Please leave out personal and payroll details.</p>\n</section>\n'
+            f'<script>window.HO={js(facts)};{HANDOFF_JS}</script>\n')
+
+
 ASK_KINDS = ("question", "provider", "tracker", "offers")
 
 
@@ -2483,6 +2571,8 @@ AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* sid
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body = calc_html(planner_html(to_html(pg["body"])))
+    if "<!--handoff-->" in body and pg.get("pair"):
+        body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
