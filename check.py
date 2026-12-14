@@ -478,6 +478,17 @@ if shutil.which("node"):
         except (ValueError, subprocess.SubprocessError) as e:
             problems.append(f"check 8d could not run planner.js in node: {e}")
 
+# 9. A tax form's due date is never a weekend or a bank holiday (fourth outside read, 12-14: "Form 941 due January 31,
+#    2027", a Sunday, on six pages, while the site's own Publication 509 reading says February 1, 2027).
+for p in pages:
+    for sent in re.split(r"(?<=[.!?])\s+|\n+", p["body"]):
+        if not re.search(r"\bForm (?:941|940|944|W-2|W-3|1099)|\bW-2s?\b|\b1099s?\b", sent):
+            continue
+        for mo, d, y in re.findall(rf"\bdue (?:on |by )?({MONTH}) (\d{{1,2}}), (\d{{4}})", sent):
+            dd = date(int(y), _MD[mo.lower()], int(d))
+            if dd.weekday() >= 5 or dd.isoformat() in build.BANK_HOLIDAYS:
+                problems.append(f"{p['slug']}: a form 'due {mo} {d}, {y}', which is a {dd.strftime('%A')} or holiday; the IRS moves it to the next business day: {sent[:100]!r}")
+
 INBOUND = {}
 if "--built" in sys.argv:
     docs = ROOT / "docs"

@@ -39,7 +39,7 @@
   function none(p){return !p.stated.length||p.stated.every(function(s){return/^(not stated|no\b[^.]*\bstated)/i.test(s.value.trim());});}
   function status(p,days,bd){
     if(p.max_days==null&&p.lead_bd==null)return none(p)?["none","Its pages state no time"]:["vague","Its stated time gives no number of days to compare"];
-    if(p.lead_bd!=null&&p.lead_bd>bd)return["long","Its pages ask for "+p.lead_bd+" business days before the first payroll; you have "+bd];
+    if(p.lead_bd!=null&&p.lead_bd>bd)return["long","Its pages ask for up to "+p.lead_bd+" business days before the first payroll"+(p.lead_words?" (the long end of "+p.lead_words+")":"")+"; you have "+bd];
     if(p.max_days==null)return["vague","Its stated time gives no number of days to compare"];
     return p.max_days<=days?["fits","Its stated time fits before your date"]:["long","Its stated time is longer than the days you have"];
   }
@@ -59,7 +59,7 @@
       return'<li class="pl-row"><div class="pl-head"><a class="pl-name" '+H+'="/'+esc(p.page)+'/">'+esc(p.name)+"</a>"+
         (s?'<span class="pl-st pl-'+s[0]+'">'+s[1]+"</span>":"")+"</div>"+said(p)+
         (p.max_days!=null?'<p class="pl-fine">Longest time its pages state, as days: '+p.max_days+".</p>":"")+
-        (p.lead_bd!=null?'<p class="pl-fine">Business days its pages ask for before the first payroll: '+p.lead_bd+".</p>":"")+btn(p)+"</li>";
+        (p.lead_bd!=null?'<p class="pl-fine">Business days its pages ask for before the first payroll, at the long end: '+p.lead_bd+(p.lead_words?" (of "+esc(p.lead_words)+")":"")+".</p>":"")+btn(p)+"</li>";
     }).join("");
     return days;
   }

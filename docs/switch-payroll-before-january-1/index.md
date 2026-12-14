@@ -57,7 +57,7 @@ The [offers page](https://payrollswitchguide.com/offers/) lists every currently 
 
 - A business that has not confirmed with the new provider that setup can be completed by the offer cutoff date.
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 ## Quick answers
 

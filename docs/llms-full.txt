@@ -7644,7 +7644,7 @@ The [offers page](https://payrollswitchguide.com/offers/) lists every currently 
 
 - A business that has not confirmed with the new provider that setup can be completed by the offer cutoff date.
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 ## Quick answers
 
@@ -8001,7 +8001,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 - A business that has not confirmed with ADP that its setup can be completed and first payroll run by December 24, 2026 (the offer's hard deadline).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
 
@@ -8099,7 +8099,7 @@ If you switch mid-quarter, the old provider should refund state/local taxes paid
 
 - A business that has not confirmed with Gusto that its setup can be completed before January 31, 2027.
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
 
@@ -8207,7 +8207,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 - A business that has not confirmed with Paylocity that its first payroll can be implemented by December 31, 2026 (Phase 1 requirement for the free month and free W-2s).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
 
@@ -8301,7 +8301,7 @@ Small businesses can self-serve with guided tools or get hands-on help from the 
 
 - A business that has not confirmed with Rippling that setup can be completed by December 31, 2026.
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
 
@@ -8410,7 +8410,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 - A business that has not confirmed with SurePayroll that its setup and first payroll run can be completed before December 31, 2026 (required to claim the 9-months-free offer).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
 

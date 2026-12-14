@@ -63,7 +63,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 - A business that has not confirmed with ADP that its setup can be completed and first payroll run by December 24, 2026 (the offer's hard deadline).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due January 31, 2027) and the 2026 W-2s.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
 For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
 
