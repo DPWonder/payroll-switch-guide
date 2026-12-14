@@ -8,6 +8,7 @@ The full text of 7 pages, one after another. Every page: https://payrollswitchgu
 
 Source: https://payrollswitchguide.com/
 Checked: 2026-12-12
+Updated: 2026-12-13
 
 On December 12, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 5 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -83,6 +84,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/)
 - [How do I move from in-house payroll to a payroll provider?](https://payrollswitchguide.com/how-to-move-from-in-house-payroll-to-a-payroll-provider/)
 - [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+- [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/)
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)

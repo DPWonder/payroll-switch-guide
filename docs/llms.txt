@@ -85,6 +85,7 @@ The full text of every page is also in 17 files of under 200 KB each, listed und
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/index.md)
 - [How do I move from in-house payroll to a payroll provider?](https://payrollswitchguide.com/how-to-move-from-in-house-payroll-to-a-payroll-provider/index.md)
 - [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/index.md)
+- [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/index.md)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/index.md)
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/index.md)
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/index.md)
@@ -95,7 +96,6 @@ The full text of every page is also in 17 files of under 200 KB each, listed und
 - [Does my new payroll provider need my federal tax deposit schedule when I switch?](https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/index.md)
 - [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/index.md)
 - [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/index.md)
-- [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
 
 ## In-order switching guides
 
