@@ -215,7 +215,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
 Checked: 2026-12-14
 
-On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 14, 2026, the day this page was last built, January 1, 2027 is 18 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) does the same count from your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 14, 2026, the day this page was last built, January 1, 2027 is 18 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## How long does Rippling say setup takes?
 
@@ -1061,7 +1061,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-14
 
-On December 14, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 5 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
+On December 14, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -1082,22 +1082,23 @@ Counted from December 14, 2026, the day this page was last built, there are 18 c
 | Provider | Shortest time its page states | Longest time its page states | Inside the 18 calendar days (12 business days) left? |
 |---|---|---|---|
 | [ADP](https://payrollswitchguide.com/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | Short end yes; long end not a number |
-| [Deel](https://payrollswitchguide.com/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | Not stated | Short end yes |
+| [Deel](https://payrollswitchguide.com/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | Short end yes; long end no |
 | [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | Less than seven days (switch page) | 2 weeks, Day 1 to Day 14 (offer page) | Yes at both ends |
-| [Justworks](https://payrollswitchguide.com/switch-to-justworks/) | History reports 6 business days before the first payroll | 15 business days before the first payroll | Short end yes; long end no |
+| [Justworks](https://payrollswitchguide.com/switch-to-justworks/) | Payroll-only: as few as two business days to start paying | PEO: expedited enrollment in 2-3 weeks. Payroll-only names no overall time; its history reports are due 6-15 business days before the first payroll | Short end yes; long end no |
 | [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | First check date at least one week away | Not stated | Short end yes |
-| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | 6 business days (its three steps' short ends added) | 15 business days (the long ends added) | Short end yes; long end no |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | Not stated as a total | "A few days or weeks" (no number). Its three steps' ranges add up to 6-15 business days, this site's sum, not its statement | No number to compare |
 | [Paychex](https://payrollswitchguide.com/switch-to-paychex/) | As few as two business days | "Up to a few weeks" (no number) | Short end yes; long end not a number |
 | [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | Not stated | Most organizations within three months | No |
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Not stated | For a January 1 go-live, start no later than October | No, by its own cutoff |
 | [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | Plan at least one month ahead | Not stated | No |
 | [Remote](https://payrollswitchguide.com/switch-to-remote/) | 8 weeks | 12 weeks | No |
-| [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | As fast as two weeks for a small business's first pay run (implementation page) | Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch | 1-3 weeks: Short end yes; long end no. The blog's eight-week plan: No |
+| [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | As fast as two weeks for a small business's first pay run (implementation page) | Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch | Short end yes; long end no. The blog's eight-week plan: No |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Two weeks | Four weeks | Short end yes; long end no |
-| [TriNet](https://payrollswitchguide.com/switch-to-trinet/) | Around 8 weeks (article example) | Not stated | No |
-| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Application review about 1 business day | About 2 business days | Yes at both ends |
+| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Four weeks, for the whole Toast system (none for payroll alone) | Six weeks, for the whole Toast system | No |
+| [TriNet](https://payrollswitchguide.com/switch-to-trinet/) | Not stated | Around 8 weeks (article example) | No |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Not stated for a whole switch | Not stated; the application review alone takes about 1-2 business days | No number to compare |
 
-Buddy Punch, Paylocity, Square Payroll and Toast Payroll state no setup time on the pages read, so they are not in this table. Each figure and its source page is in the table under the next heading; Rippling's 1-3 weeks is from [its small-business page](https://www.rippling.com/solutions/small-businesses), read December 9, 2026. The [switch planner](https://payrollswitchguide.com/switch-planner/) does the same count from any payday you enter.
+Buddy Punch, Paylocity and Square Payroll state no setup time on the pages read, so they are not in this table. The longest time in each row is the one the [switch planner](https://payrollswitchguide.com/switch-planner/) uses, and the last column sets it against the same days the planner counts to January 1. Each figure and its source page is in the table under the next heading; Rippling's 1-3 weeks is from [its small-business page](https://www.rippling.com/solutions/small-businesses), read December 9, 2026. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the calendar days and the business days (bank holidays off) to any payday you enter, and sets each provider's longest stated time, in calendar days, against the calendar days.
 
 ### What each provider's own page ties to a January 1 start
 
@@ -1183,7 +1184,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 14, 2026, 5 of the 19 providers read stated a date or cutoff for a January 1 start on their own pages, such as Gusto's January 31, 2027 sign-up date for free migration support (offer extended from December 11, 2026) and Paycor's article saying to start no later than October. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 14, 2026, 1 of the 19 providers read stated a cutoff for a January 1 start on their own pages: Paycor. Gusto's January 31, 2027 date ends a free migration support offer (extended from December 11, 2026), so it is not counted. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 

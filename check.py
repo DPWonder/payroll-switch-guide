@@ -322,7 +322,7 @@ for p in pages:
     for m in re.finditer(rf"Counted from ({MONTH} \d{{1,2}}, \d{{4}})", p["body"]):
         if m.group(1) != build.long(build.TODAY.isoformat()):
             problems.append(f"{p['slug']}: says 'Counted from {m.group(1)}', not the build day")
-    for sent in re.split(r"(?<=[.!?])\s+", p["body"]):
+    for sent in (re.sub(rf"^On {MONTH} \d{{1,2}}, \d{{4}}, ", "", x) for x in re.split(r"(?<=[.!?])\s+|\n+", p["body"])):
         if (re.search(r"\b(?:deadline|cutoff)\b", sent, re.I) and re.search(rf"{MONTH} \d{{1,2}}, \d{{4}}", sent)
                 and re.search(r"(?:for|to) (?:a )?January 1 start|start (?:payroll )?on January 1", sent)
                 and not re.search(r"\boffer|\bno (?:[\w-]+ ){0,2}(?:deadline|cutoff)|\bnot a (?:payroll )?start deadline", sent, re.I)):
@@ -341,6 +341,71 @@ for f in sorted((ROOT / "content").glob("*.md")):
             if (fits and v.startswith("No")) or (not fits and v.startswith(("Yes", "Short end yes; long end not"))):
                 problems.append(f"{f.stem}: {r['name']} row says {v!r} for January 1, but the switch planner's {r['max_days']} days "
                                 f"{'fit' if fits else 'do not fit'} in {_CAL}")
+
+# SECOND READ (operator, 2026-12-14 2:27 PM): three more of the same kind. Each now has its own check:
+#  5. a sentence about the switch planner says only what planner.js does: never "the same count"; business days or
+#     holidays only while planner.js counts them (PLANNER_HOL);
+#  6. a provider counted in {{n:cutoff}} has a cutoff reading with no offer in it and no date after January 1;
+#  7. the numbers a {{j1fit}} is worked out with are the ones its own row or sentence states ("one to three weeks" is 7
+#     and 21, never 14 and 21), and a provider row's long end is the switch planner's own longest days.
+_PJS = (ROOT / "planner.js").read_text()
+for p in pages:
+    for sent in (re.sub(rf"^On {MONTH} \d{{1,2}}, \d{{4}}, ", "", x) for x in re.split(r"(?<=[.!?])\s+|\n+", p["body"])):
+        if "planner" not in sent.lower():
+            continue
+        if re.search(r"(?i)\bsame (?:count|way|sum|calculation)\b|\bdoes the same\b", sent):
+            problems.append(f"{p['slug']}: says the switch planner does 'the same' as the page; say what planner.js does: {sent[:100]!r}")
+        if re.search(r"(?i)business days?|holiday", sent) and "PLANNER_HOL" not in _PJS:
+            problems.append(f"{p['slug']}: says the planner counts business days or holidays, but planner.js does not: {sent[:100]!r}")
+_MD = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september",
+                                    "october", "november", "december"], 1)}
+def _dates(t):
+    return [date(int(y), _MD[m.lower()], int(d)) for m, d, y in re.findall(rf"({MONTH}) (\d{{1,2}}), (\d{{4}})", t)]
+for prov in build.PROVIDERS:
+    good = [r for r in build.rows(prov["slug"], "jan1_cutoff", True) if build.is_jan1_cutoff(r["value"])]
+    for r in good:
+        if re.search(r"(?i)\boffer|migration support", r["value"]) or any(d > build.JAN1 for d in _dates(r["value"])):
+            problems.append(f"{prov['slug']}: counted as a January 1 cutoff, but the reading is an offer or a date after January 1: {r['value'][:90]!r}")
+for p in pages:
+    for sent in (re.sub(rf"^On {MONTH} \d{{1,2}}, \d{{4}}, ", "", x) for x in re.split(r"(?<=[.!?])\s+|\n+", p["body"])):
+        if (re.search(r"(?i)\b(?:deadline|cutoff)\b", sent) and re.search(r"(?:for|to) (?:a )?January 1 start|start (?:payroll )?on January 1", sent)
+                and any(d > build.JAN1 for d in _dates(sent)) and not re.search(r"(?i)\bnot (?:a |counted)|\bno (?:[\w-]+ ){0,2}(?:deadline|cutoff)", sent)):
+            problems.append(f"{p['slug']}: names a date after January 1 as a cutoff for a January 1 start: {sent[:110]!r}")
+_W = {w: i for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split(), 1)}
+_N = r"(\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
+def _stated(t):
+    """Every end of every duration a text states, as '<n>d' (calendar days) or '<n>bd'."""
+    out = set()
+    for a, b, unit in re.findall(rf"(?i)\b{_N}(?:\s*(?:-|–|to)\s*{_N})?[\s-]+(business days?|days?|weeks?|months?)\b", t):
+        for n in (a, b):
+            if not n:
+                continue
+            n = int(n) if n.isdigit() else _W[n.lower()]
+            u = unit.lower()
+            out.add(f"{n}bd" if u.startswith("business") else f"{n * 7 if u.startswith('week') else n * 31 if u.startswith('month') else n}d")
+    for n in re.findall(r"(?i)\bDay (\d+)\b", t):
+        out.add(f"{n}d")
+    return out
+for f in sorted((ROOT / "content").glob("*.md")):
+    for line in f.read_text().splitlines():
+        if "{{j1fit:" not in line:
+            continue
+        row = line.startswith("| ")
+        scopes = [line] if row else [x for x in re.split(r"(?<=[.!?])\s+", line) if "{{j1fit:" in x]
+        for sc in scopes:
+            said = _stated(re.sub(r"\{\{[^}]+\}\}", " ", sc))
+            for spec in re.findall(r"\{\{j1fit:([^}]+)\}\}", sc):
+                for end in spec.split(","):
+                    if re.fullmatch(r"\d+b?d", end.strip()) and end.strip() not in said:
+                        problems.append(f"{f.stem}: {{{{j1fit:{spec}}}}} uses {end.strip()}, a number its {'row' if row else 'sentence'} does not state")
+        m = re.match(r"\| \[[^\]]+\]\(/([^/)]+)/\) \|", line)
+        r = m and _PLAN.get(m.group(1))
+        first = re.search(r"\{\{j1fit:([^}]+)\}\}", line)
+        if r and first:
+            long_ = first.group(1).split(",")[1].strip()
+            want = f"{r['max_days']}d" if r.get("max_days") is not None else None
+            if (want and long_ != want) or (not want and long_ not in ("?", "-")):
+                problems.append(f"{f.stem}: {r['name']} row's long end is {long_}, but the switch planner's longest days are {r.get('max_days')}")
 
 INBOUND = {}
 if "--built" in sys.argv:

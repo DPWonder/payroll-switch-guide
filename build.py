@@ -1446,9 +1446,20 @@ def provider_list():
     return "\n".join(out)
 
 
+def is_jan1_cutoff(value):
+    """A jan1_cutoff reading counts as a cutoff for a January 1 start only when it states one: words of a deadline
+    ("no later than", "deadline", "cutoff", "sign up by"), not a row that says there is none ("No date stated", "No
+    Rippling sign-up deadline"), and not an offer's end date (Gusto's January 31, 2027 date ends a migration support
+    offer, a month after January 1). Operator, 2026-12-14: the count said 5 of 19 and named Gusto's offer date."""
+    v = value.strip()
+    if re.match(r"(?i)(?:no|not|none)\b", v) or re.search(r"(?i)\boffer|migration support|promotion|\bfree\b", v):
+        return False
+    return bool(re.search(r"(?i)no later than|deadline|cutoff|sign up by", v))
+
+
 def counts():
     priced = [p for p in PROVIDERS if any("$" in r["value"] for r in rows(p["slug"], "plan", True))]
-    cut = [p for p in PROVIDERS if rows(p["slug"], "jan1_cutoff", True)]
+    cut = [p for p in PROVIDERS if any(is_jan1_cutoff(r["value"]) for r in rows(p["slug"], "jan1_cutoff", True))]
     # a provider counts only when its first time_stated reading gives a time (rows that open "No overall time",
     # "No fixed duration" or "No payroll-only setup time" say the page gave none)
     no_time = ("no overall", "no fixed", "no payroll-only")
@@ -1461,6 +1472,7 @@ def counts():
             "timed": len(timed), "offers": len(offers), "mid": len(mid), "w2": len(w2),
             "names": ", ".join(p["name"] for p in PROVIDERS),
             # calculator helper 12-07: {{n:unpriced_names}}, the providers behind {{n:unpriced}}, A to Z
+            "cutoff_names": and_list([p["name"] for p in cut]) if cut else "none",
             "unpriced_names": and_list(sorted((p["name"] for p in PROVIDERS if p not in priced), key=str.lower)),
             "day": long(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else "",
             # 2026-12-14: the newest of the plan lines {{range:listed}} and the calculator use; "On {{n:day}}" put the
@@ -1658,7 +1670,7 @@ def planner_html(body):
     js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
     note = '<p class="pl-note">Turn on JavaScript to compare against your date; the stated times are below.</p>'
     return (body.replace("<!--planner-->", f'<div id="planner" class="pl">{note}', 1)
-                .replace("<!--/planner-->", f"</div>\n<script>window.PLANNER={js(rows_)};window.PLANNER_CTA={js(cta)};</script>"
+                .replace("<!--/planner-->", f"</div>\n<script>window.PLANNER={js(rows_)};window.PLANNER_CTA={js(cta)};window.PLANNER_HOL={js(list(BANK_HOLIDAYS))};</script>"
                          f'<script src="{BASE}planner.js?v={JS_V}" defer></script>', 1))
 
 

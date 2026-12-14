@@ -11,6 +11,9 @@
   function long(s){var p=s.split("-");return M[+p[1]-1]+" "+(+p[2])+", "+p[0];}
   function short(u){var a=document.createElement("a");a.href=u;var s=a.hostname.replace(/^www\./,"")+a.pathname.replace(/\/$/,"");return s.length>60?s.slice(0,57)+"...":s;}
   function sentence(v){v=v.trim();if(v&&".!?)".indexOf(v.slice(-1))<0)v+=".";return v.charAt(0).toUpperCase()+v.slice(1);}
+  // business days after today and before the date, bank holidays off (the same list build.py counts with, 12-14)
+  var HOL=window.PLANNER_HOL||[];
+  function bdays(when){var n=0,x=new Date(today);x.setDate(x.getDate()+1);while(x<when){var w=x.getDay();if(w&&w<6&&HOL.indexOf(iso(x))<0)n++;x.setDate(x.getDate()+1);}return n;}
   function midnight(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate());}
   // default date (Boardroom 12-09): January 1 while it is December, else 30 days from today
   var today=midnight(new Date()),start=today.getMonth()===11?new Date(today.getFullYear()+1,0,1):new Date(today);
@@ -46,7 +49,7 @@
     var days=when?Math.round((when-today)/864e5):NaN;
     if(isNaN(days)){out.textContent="Pick a date to compare.";}
     else if(days<0){out.textContent="That date has passed. Pick a later one.";}
-    else{out.textContent=days+(days===1?" day":" days")+" from today to "+long(v)+".";}
+    else{out.textContent=days+(days===1?" day":" days")+" from today to "+long(v)+", and "+bdays(when)+" business days before it (Monday to Friday, bank holidays off). Each provider's longest stated time below is set against the "+days+" calendar days.";}
     list.innerHTML=rows.map(function(p){
       var s=(isNaN(days)||days<0)?null:status(p,days);
       return'<li class="pl-row"><div class="pl-head"><a class="pl-name" '+H+'="/'+esc(p.page)+'/">'+esc(p.name)+"</a>"+

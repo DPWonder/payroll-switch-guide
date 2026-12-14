@@ -28,22 +28,23 @@ Counted from {{j1:from}}, the day this page was last built, there are {{j1:cal}}
 | Provider | Shortest time its page states | Longest time its page states | Inside the {{j1:cal}} calendar days ({{j1:bd}} business days) left? |
 |---|---|---|---|
 | [ADP](/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | {{j1fit:2d,?}} |
-| [Deel](/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | Not stated | {{j1fit:10d,-}} |
+| [Deel](/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | {{j1fit:10d,93d}} |
 | [Gusto](/switch-to-gusto/) | Less than seven days (switch page) | 2 weeks, Day 1 to Day 14 (offer page) | {{j1fit:7d,14d}} |
-| [Justworks](/switch-to-justworks/) | History reports 6 business days before the first payroll | 15 business days before the first payroll | {{j1fit:6bd,15bd}} |
+| [Justworks](/switch-to-justworks/) | Payroll-only: as few as two business days to start paying | PEO: expedited enrollment in 2-3 weeks. Payroll-only names no overall time; its history reports are due 6-15 business days before the first payroll | {{j1fit:2bd,21d}} |
 | [OnPay](/switch-to-onpay/) | First check date at least one week away | Not stated | {{j1fit:7d,-}} |
-| [Patriot Software](/switch-to-patriot-software/) | 6 business days (its three steps' short ends added) | 15 business days (the long ends added) | {{j1fit:6bd,15bd}} |
+| [Patriot Software](/switch-to-patriot-software/) | Not stated as a total | "A few days or weeks" (no number). Its three steps' ranges add up to 6-15 business days, this site's sum, not its statement | {{j1fit:-,?}} |
 | [Paychex](/switch-to-paychex/) | As few as two business days | "Up to a few weeks" (no number) | {{j1fit:2bd,?}} |
 | [Paycom](/switch-to-paycom/) | Not stated | Most organizations within three months | {{j1fit:-,93d}} |
 | [Paycor](/switch-to-paycor/) | Not stated | For a January 1 go-live, start no later than October | No, by its own cutoff |
 | [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | Plan at least one month ahead | Not stated | {{j1fit:31d,-}} |
 | [Remote](/switch-to-remote/) | 8 weeks | 12 weeks | {{j1fit:56d,84d}} |
-| [Rippling](/switch-to-rippling/) | As fast as two weeks for a small business's first pay run (implementation page) | Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch | 1-3 weeks: {{j1fit:14d,21d}}. The blog's eight-week plan: {{j1fit:56d,-}} |
+| [Rippling](/switch-to-rippling/) | As fast as two weeks for a small business's first pay run (implementation page) | Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch | {{j1fit:14d,21d}}. The blog's eight-week plan: {{j1fit:56d,-}} |
 | [SurePayroll](/switch-to-surepayroll/) | Two weeks | Four weeks | {{j1fit:14d,28d}} |
-| [TriNet](/switch-to-trinet/) | Around 8 weeks (article example) | Not stated | {{j1fit:56d,-}} |
-| [Wave Payroll](/switch-to-wave-payroll/) | Application review about 1 business day | About 2 business days | {{j1fit:1bd,2bd}} |
+| [Toast Payroll](/switch-to-toast-payroll/) | Four weeks, for the whole Toast system (none for payroll alone) | Six weeks, for the whole Toast system | {{j1fit:28d,42d}} |
+| [TriNet](/switch-to-trinet/) | Not stated | Around 8 weeks (article example) | {{j1fit:-,56d}} |
+| [Wave Payroll](/switch-to-wave-payroll/) | Not stated for a whole switch | Not stated; the application review alone takes about 1-2 business days | {{j1fit:-,-}} |
 
-Buddy Punch, Paylocity, Square Payroll and Toast Payroll state no setup time on the pages read, so they are not in this table. Each figure and its source page is in the table under the next heading; Rippling's 1-3 weeks is from [its small-business page](https://www.rippling.com/solutions/small-businesses), read December 9, 2026. The [switch planner](/switch-planner/) does the same count from any payday you enter.
+Buddy Punch, Paylocity and Square Payroll state no setup time on the pages read, so they are not in this table. The longest time in each row is the one the [switch planner](/switch-planner/) uses, and the last column sets it against the same days the planner counts to January 1. Each figure and its source page is in the table under the next heading; Rippling's 1-3 weeks is from [its small-business page](https://www.rippling.com/solutions/small-businesses), read December 9, 2026. The [switch planner](/switch-planner/) counts the calendar days and the business days (bank holidays off) to any payday you enter, and sets each provider's longest stated time, in calendar days, against the calendar days.
 
 ### What each provider's own page ties to a January 1 start
 
@@ -110,7 +111,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On {{n:day}}, {{n:cutoff}} of the {{n:n}} providers read stated a date or cutoff for a January 1 start on their own pages, such as Gusto's January 31, 2027 sign-up date for free migration support (offer extended from December 11, 2026) and Paycor's article saying to start no later than October. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On {{n:day}}, {{n:cutoff}} of the {{n:n}} providers read stated a cutoff for a January 1 start on their own pages: {{n:cutoff_names}}. Gusto's January 31, 2027 date ends a free migration support offer (extended from December 11, 2026), so it is not counted. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 
