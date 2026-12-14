@@ -303,6 +303,45 @@ for p in pages:
         problems.append(f"{p['slug']}: its opening is dated {m.group(1)}, but its linked page {build.short_url(u.group(1))} "
                         f"was read {', '.join(sorted(URL_DAYS[u.group(1)]))}")
 
+# A DATE OR DAY COUNT A PAGE STATES MUST AGREE WITH THE SITE'S OWN TOOLS (operator, 2026-12-14). The January 1 page typed
+# "Counted from December 9, 2026, there are 23 calendar days"; five days later strangers still read 23, the too-late page
+# called Gusto's offer end "a sign-up deadline to start payroll on January 1" while the planner showed Gusto fitting,
+# and called ADP's offer date its "deadline for a January 1 start" beside "no January 1 cutoff". Four checks:
+#  1. no day count typed next to a month ("22 days from December 10", "Counted from December 9"): use {{j1:...}};
+#  2. a built "Counted from <date>" is the build day;
+#  3. a {{j1fit}} verdict on a provider's row never contradicts the switch planner at the same date (the planner's
+#     longest stated days fit, but the row says No; or they do not fit, but the row says the long end fits);
+#  4. no sentence calls a dated cutoff a deadline for a January 1 start unless it says it is an offer's date.
+MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+TYPED_COUNT = re.compile(rf"\b\d+ (?:calendar |business )?days? (?:to|until|before|from|left (?:to|until|before)) {MONTH}\b"
+                         rf"|\bCounted from {MONTH} \d", re.I)
+for f in sorted((ROOT / "content").glob("*.md")):
+    for m in TYPED_COUNT.finditer(f.read_text()):
+        problems.append(f"{f.stem}: a typed day count {m.group(0)!r} goes stale the next day; use {{{{j1:from}}}}, {{{{j1:cal}}}}, {{{{j1:bd}}}}")
+for p in pages:
+    for m in re.finditer(rf"Counted from ({MONTH} \d{{1,2}}, \d{{4}})", p["body"]):
+        if m.group(1) != build.long(build.TODAY.isoformat()):
+            problems.append(f"{p['slug']}: says 'Counted from {m.group(1)}', not the build day")
+    for sent in re.split(r"(?<=[.!?])\s+", p["body"]):
+        if (re.search(r"\b(?:deadline|cutoff)\b", sent, re.I) and re.search(rf"{MONTH} \d{{1,2}}, \d{{4}}", sent)
+                and re.search(r"(?:for|to) (?:a )?January 1 start|start (?:payroll )?on January 1", sent)
+                and not re.search(r"\boffer|\bno (?:[\w-]+ ){0,2}(?:deadline|cutoff)|\bnot a (?:payroll )?start deadline", sent, re.I)):
+            problems.append(f"{p['slug']}: calls a dated cutoff a deadline for a January 1 start without saying whose offer it is: {sent[:110]!r}")
+_PLAN = {r["page"]: r for r in build.make_planner.planner()}
+_CAL = build.jan1_left()[0]
+for f in sorted((ROOT / "content").glob("*.md")):
+    for line in f.read_text().splitlines():
+        m = re.match(r"\| \[[^\]]+\]\(/([^/)]+)/\) \|", line)
+        r = m and _PLAN.get(m.group(1))
+        if not r or r.get("max_days") is None or _CAL <= 0:
+            continue
+        fits = r["max_days"] <= _CAL
+        for spec in re.findall(r"\{\{j1fit:([^}]+)\}\}", line):
+            v = build.jan1_fit(spec)
+            if (fits and v.startswith("No")) or (not fits and v.startswith(("Yes", "Short end yes; long end not"))):
+                problems.append(f"{f.stem}: {r['name']} row says {v!r} for January 1, but the switch planner's {r['max_days']} days "
+                                f"{'fit' if fits else 'do not fit'} in {_CAL}")
+
 INBOUND = {}
 if "--built" in sys.argv:
     docs = ROOT / "docs"

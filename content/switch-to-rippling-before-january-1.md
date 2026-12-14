@@ -4,11 +4,12 @@ seo_title: Can I switch to Rippling in time for January 1, 2027?
 slug: switch-to-rippling-before-january-1
 type: question
 dated: reading
-checked: 2026-12-10
+checked: 2026-12-14
+button: rippling
 description: What Rippling's own pages say about setup time for a January 1 start, what data you need, and no stated sign-up deadline, dated December 2026.
 ---
 
-On {{pday:rippling,time_stated}}, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked]({{site}}data/provider-facts.csv)). January 1, 2027 is 22 days from December 10, 2026: tight, but within Rippling's own stated range. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:rippling,time_stated}}, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked]({{site}}data/provider-facts.csv)). Counted from {{j1:from}}, the day this page was last built, January 1, 2027 is {{j1:cal}} calendar days away; against Rippling's own one to three weeks: {{j1fit:14d,21d}}. The [switch planner](/switch-planner/) does the same count from your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## How long does Rippling say setup takes?
 
@@ -46,7 +47,7 @@ For more on year-end timing, see [What payroll switch offers expire before Janua
 
 ### Can I still switch to Rippling in time for a January 1, 2027 start?
 
-Tight, but within Rippling's own stated range. Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. December 10, 2026 is 22 days before January 1, 2027. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
+Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from {{j1:from}}, January 1, 2027 is {{j1:cal}} calendar days away; against one to three weeks: {{j1fit:14d,21d}}. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
 
 ### Does Rippling charge to get set up?
 

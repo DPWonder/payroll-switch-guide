@@ -4,11 +4,12 @@ seo_title: Too late to switch payroll before January 1, 2027?
 slug: is-it-too-late-to-switch-payroll-before-january-1
 type: question
 dated: reading
-checked: 2026-12-13
+checked: 2026-12-14
+button: planner
 description: What Rippling, Gusto, ADP and SurePayroll say about their own setup times and January 1 cutoffs, so you can judge from your own date.
 ---
 
-On {{pday:rippling,time_stated}}, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked]({{site}}data/provider-facts.csv)). Whether a January 1, 2027 payroll start is still possible depends on the provider's own stated setup time, which each states differently. This page shows what four providers say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:rippling,time_stated}}, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked]({{site}}data/provider-facts.csv)). Whether a January 1, 2027 payroll start is still possible depends on the provider's own stated setup time, which each states differently. This page shows what four providers say; the [switch planner](/switch-planner/) sets every provider's stated time against your own first payroll date, and [the January 1 page](/when-to-switch-payroll-to-start-january-1/) counts the days left from the day it was built. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What Rippling says about setup time
 
@@ -22,13 +23,13 @@ Rippling's full year-end answer, with its own setup data: [Can I switch to Rippl
 
 {{pfacts:gusto,time_stated}}
 
-Gusto stated a December 11, 2026 sign-up deadline to start payroll on January 1; that date has passed. Its migration offer now covers a January 31, 2027 start: [Can I switch to Gusto before January 31, 2027?](/switch-to-gusto-before-january-31/)
+Gusto's pages read state no sign-up cutoff for a January 1 start. December 11, 2026 was the end of its free migration support offer, not a payroll start deadline, and its offer page read on December 12, 2026 had moved that offer to January 31, 2027: [Can I switch to Gusto before January 31, 2027?](/switch-to-gusto-before-january-31/)
 
 ## What ADP says about setup time
 
 {{pfacts:adp,time_stated}}
 
-ADP's December 24, 2026 deadline for a January 1 start: [Can I switch to ADP before December 24, 2026?](/switch-to-adp-before-december-24/)
+ADP's pages read state no cutoff for a January 1 start. December 24, 2026 is the end of an offer (up to 6 months free for a business that signs and starts by then, per its terms page), not a start deadline: [What is ADP's December 24, 2026 offer deadline, and can I still switch in time?](/switch-to-adp-before-december-24/)
 
 ## What SurePayroll says about setup time
 

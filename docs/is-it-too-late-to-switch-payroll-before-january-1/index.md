@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/
 Checked: 2026-12-14
 
-On December 9, 2026, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Whether a January 1, 2027 payroll start is still possible depends on the provider's own stated setup time, which each states differently. This page shows what four providers say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Whether a January 1, 2027 payroll start is still possible depends on the provider's own stated setup time, which each states differently. This page shows what four providers say; the [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own first payroll date, and [the January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) counts the days left from the day it was built. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What Rippling says about setup time
 
@@ -25,7 +25,7 @@ Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day
 
 Gusto's own guides say there is no universal timeline: it depends on contract notice, report availability, tax-account setup, bank verification, employee onboarding and benefits. They advise asking for an account-specific plan, not a general sales estimate. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.
 
-Gusto stated a December 11, 2026 sign-up deadline to start payroll on January 1; that date has passed. Its migration offer now covers a January 31, 2027 start: [Can I switch to Gusto before January 31, 2027?](https://payrollswitchguide.com/switch-to-gusto-before-january-31/)
+Gusto's pages read state no sign-up cutoff for a January 1 start. December 11, 2026 was the end of its free migration support offer, not a payroll start deadline, and its offer page read on December 12, 2026 had moved that offer to January 31, 2027: [Can I switch to Gusto before January 31, 2027?](https://payrollswitchguide.com/switch-to-gusto-before-january-31/)
 
 ## What ADP says about setup time
 
@@ -35,7 +35,7 @@ Many businesses can get up and running in just a few days; more complex setups, 
 
 Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 12, 2026.
 
-ADP's December 24, 2026 deadline for a January 1 start: [Can I switch to ADP before December 24, 2026?](https://payrollswitchguide.com/switch-to-adp-before-december-24/)
+ADP's pages read state no cutoff for a January 1 start. December 24, 2026 is the end of an offer (up to 6 months free for a business that signs and starts by then, per its terms page), not a start deadline: [What is ADP's December 24, 2026 offer deadline, and can I still switch in time?](https://payrollswitchguide.com/switch-to-adp-before-december-24/)
 
 ## What SurePayroll says about setup time
 
@@ -80,5 +80,7 @@ If you switch mid-quarter, the old provider should refund state/local taxes paid
 - [ADP: setup and switching FAQ](https://www.adp.com) (read December 12, 2026)
 - [SurePayroll: switching guide](https://www.surepayroll.com) (read December 9, 2026)
 - [All readings, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
 
 This page is information, not tax, legal or payroll advice.

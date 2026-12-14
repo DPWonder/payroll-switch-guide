@@ -15,7 +15,7 @@ import re
 import shutil
 import subprocess
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
@@ -1471,6 +1471,81 @@ def counts():
             "month": re.sub(r" \d+,", "", long(max(read_day(p["slug"]) for p in PROVIDERS))) if PROVIDERS else ""}
 
 
+
+# ---------------------------------------------------------------- the count to January 1 (operator, 2026-12-14)
+# The January 1 page typed "Counted from December 9, 2026, there are 23 calendar days ... and 15 business days"; five
+# days later a stranger still read 23 and 15, and two providers "fit with no day to spare" that no longer fit. The count
+# is now worked out on every build from the build day, and the fit column from the same count, so nothing typed can go
+# stale (check.py fails a typed count). Business days are Monday to Friday less the Federal Reserve Banks' holidays
+# (federalreserve.gov/aboutthefed/k8.htm, read 2026-12-14): a Sunday holiday is kept on the Monday; a Saturday one closes
+# nothing. The same list keeps the handoff box's dates off holidays.
+BANK_HOLIDAYS = ("2026-01-01", "2026-01-19", "2026-02-16", "2026-05-25", "2026-06-19", "2026-09-07", "2026-10-12",
+                 "2026-11-11", "2026-11-26", "2026-12-25",
+                 "2027-01-01", "2027-01-18", "2027-02-15", "2027-05-31", "2027-07-05", "2027-09-06", "2027-10-11",
+                 "2027-11-11", "2027-11-25",
+                 "2028-01-17", "2028-02-21", "2028-05-29", "2028-06-19", "2028-07-04", "2028-09-04", "2028-10-09",
+                 "2028-11-23", "2028-12-25")
+JAN1 = date(2027, 1, 1)     # the start every January 1 page is about; when it has passed, the tokens say so
+
+
+def business_days(after, upto):
+    """Weekdays after `after`, up to and including `upto`, bank holidays off."""
+    n, d = 0, after
+    while d < upto:
+        d += timedelta(days=1)
+        n += d.weekday() < 5 and d.isoformat() not in BANK_HOLIDAYS
+    return n
+
+
+def jan1_left():
+    """(calendar days, business days) from the build day to JAN1; business days run to December 31."""
+    return (JAN1 - TODAY).days, business_days(TODAY, JAN1 - timedelta(days=1))
+
+
+def jan1_token(arg):
+    """{{j1:from}} the build day; {{j1:cal}} calendar days to JAN1; {{j1:bd}} business days; {{j1:first}} the first of
+    those business days; {{j1:off}} the bank holidays inside them, or 'no bank holiday'."""
+    cal, bd = jan1_left()
+    days = [TODAY + timedelta(days=i) for i in range(1, max(cal, 0))]
+    work = [d for d in days if d.weekday() < 5 and d.isoformat() not in BANK_HOLIDAYS]
+    off = [d for d in days if d.weekday() < 5 and d.isoformat() in BANK_HOLIDAYS]
+    out = {"from": long(TODAY.isoformat()), "cal": str(cal), "bd": str(bd),
+           "first": work[0].strftime("%B %-d") if work else "",
+           "off": " and ".join(d.strftime("%B %-d") for d in off) or "no bank holiday"}
+    if arg not in out:
+        raise SystemExit(f"{{{{j1:{arg}}}}}: unknown part")
+    return out[arg]
+
+
+def jan1_fit(spec):
+    """{{j1fit:<short>,<long>}}: does each end of a provider's own stated setup time fit in the days left to JAN1? An end
+    is '<n>d' (calendar days), '<n>bd' (business days), '?' (stated with no number) or '-' (not stated). Worked out from
+    the same count as {{j1:cal}} and {{j1:bd}}, so the column and the sentence above it cannot disagree."""
+    cal, bd = jan1_left()
+    if cal <= 0:
+        return f"{long(JAN1.isoformat())} has passed"
+    ends = [x.strip() for x in spec.split(",")]
+    if len(ends) != 2 or not all(re.fullmatch(r"\d+b?d|\?|-", x) for x in ends):
+        raise SystemExit(f"{{{{j1fit:{spec}}}}}: needs two ends, each <n>d, <n>bd, ? or -")
+    def fits(x):
+        n = int(re.match(r"\d+", x).group(0))
+        return n <= (bd if x.endswith("bd") else cal)
+    def spare(x):
+        n = int(re.match(r"\d+", x).group(0))
+        return n == (bd if x.endswith("bd") else cal)
+    num = [x not in ("?", "-") for x in ends]
+    s, l = ends
+    if all(num):
+        if fits(s) and fits(l):
+            return "Yes at both ends" + (f", with no {'business ' if l.endswith('bd') else ''}day to spare at the long end" if spare(l) else "")
+        return "Short end yes; long end no" if fits(s) else "No"
+    if num[0]:
+        tail = "; long end not a number" if l == "?" else ""
+        return ("Short end yes" + tail) if fits(s) else "No"     # the shortest time does not fit, so nothing does
+    if num[1]:
+        return "Yes" if fits(l) else "No"
+    return "No number to compare"
+
 def expand(body, pages_by_type):
     c = counts()
     def tok(m):
@@ -1518,6 +1593,10 @@ def expand(body, pages_by_type):
             return COST_PARTS[part](p)
         if kind == "n":
             return str(c[arg])
+        if kind == "j1":
+            return jan1_token(arg)
+        if kind == "j1fit":
+            return jan1_fit(arg)
         if kind == "site":
             return SITE
         if kind == "official":
@@ -1763,7 +1842,9 @@ def all_pages():
             pg["body"] = with_timeclock(pg["body"], timeclock_md(pg["pair"][1]))
         if pg.get("button") and not pg.get("cta"):
             bp = next((p for p in PROVIDERS if p["slug"] == pg["button"]), None)
-            pg["cta"] = bp and cta_for(bp)
+            # "button: planner" (operator, 2026-12-14): a page about several providers' deadlines gets this site's switch
+            # planner, where each provider has its own button, instead of one provider's
+            pg["cta"] = dict(PLANNER_CTA) if pg["button"] == "planner" else (bp and cta_for(bp))
     for pg in prov:
         pg["body"] = with_timeclock(pg["body"], timeclock_md(pg["provider"]))
     # Dom 2026-12-11 ("this is the most important month ... everything starts clean January 1st"): a deadline page with
@@ -2491,8 +2572,10 @@ def ask_box_html(url):
 # older than 60 days. A section that fails either test leaves the page noindex, and check.py says why.
 HANDOFF_MAX_AGE = 60
 HANDOFF_JS = r"""function hoSend(f){var d=new Date(f.ho_date.value+"T12:00:00");if(isNaN(d))return false;
-var bd=function(n){var x=new Date(d);while(n>0){x.setDate(x.getDate()-1);var w=x.getDay();if(w&&w<6)n--;}return x;};
-var cd=function(n){var x=new Date(d);x.setDate(x.getDate()-n);return x;};
+var iso=function(x){return x.getFullYear()+"-"+("0"+(x.getMonth()+1)).slice(-2)+"-"+("0"+x.getDate()).slice(-2);};
+var work=function(x){var w=x.getDay();return w&&w<6&&HOL.indexOf(iso(x))<0;};
+var bd=function(n){var x=new Date(d);while(n>0){x.setDate(x.getDate()-1);if(work(x))n--;}return x;};
+var cd=function(n){var x=new Date(d);x.setDate(x.getDate()-n);while(!work(x))x.setDate(x.getDate()-1);return x;};
 var fmt=function(x){return x.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});};
 var q=Math.floor(d.getMonth()/3)+1,y=d.getFullYear(),A=HO.a,B=HO.b;
 var L=["<b>Between "+fmt(bd(15))+" and "+fmt(bd(6))+":</b> send "+B+" your pay history from "+A+": year-to-date per employee, this quarter's payroll journal, the 941, 940 and state returns already filed, and the list of tax deposits "+A+" made. "+B+"'s payroll-only pages say 6 to 15 business days before the first payroll ("+HO.hist+").",
@@ -2568,7 +2651,7 @@ def handoff_req_html(pg, url):
             f'<p class="ask-note">The dates come from the two providers\' own pages, linked in each line. The same press sends '
             f'"leaving {e(an)}, joining {e(bn)}" and your date to a Google form the team reads (it opens in a new tab), as a '
             f'switching request. No name or email is asked. Please leave out personal and payroll details.</p>\n</section>\n'
-            f'<script>window.HO={js(facts)};{HANDOFF_JS}</script>\n')
+            f'<script>window.HO={js(facts)};var HOL={js(list(BANK_HOLIDAYS))};{HANDOFF_JS}</script>\n')
 
 
 ASK_KINDS = ("question", "provider", "tracker", "offers")
