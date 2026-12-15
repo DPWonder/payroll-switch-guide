@@ -107,4 +107,6 @@ If you run a bookkeeping or accounting firm and a provider's own partner page st
 - [Paycom: preferred partners](https://www.paycom.com/partners/preferred-partners/)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

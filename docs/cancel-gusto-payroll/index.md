@@ -140,4 +140,6 @@ Every statement from Gusto above links the page of Gusto's it was read from.
 
 [Leaving Gusto? Gusto to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-gusto-payroll/](https://payrollswitchguide.com/cancel-gusto-payroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

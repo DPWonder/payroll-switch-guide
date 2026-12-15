@@ -94,4 +94,6 @@ Every statement from Toast Payroll and Rippling above links the provider's own p
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-toast-payroll-to-rippling/](https://payrollswitchguide.com/switch-from-toast-payroll-to-rippling/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

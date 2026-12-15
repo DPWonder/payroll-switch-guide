@@ -92,4 +92,6 @@ Every statement from Rippling and Paycom above links the provider's own page it 
 
 [Open Paycom's own pricing page](https://www.paycom.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-paycom/](https://payrollswitchguide.com/rippling-vs-paycom/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

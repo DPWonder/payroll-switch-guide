@@ -154,4 +154,6 @@ Every line from Gusto above links the page of Gusto's it was read from. The page
 
 [Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
+The full HTML page at [https://payrollswitchguide.com/gusto-payroll-cost/](https://payrollswitchguide.com/gusto-payroll-cost/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.

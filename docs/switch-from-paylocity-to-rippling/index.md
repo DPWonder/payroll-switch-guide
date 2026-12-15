@@ -96,4 +96,6 @@ Every statement from Paylocity and Rippling above links the provider's own page 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-paylocity-to-rippling/](https://payrollswitchguide.com/switch-from-paylocity-to-rippling/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

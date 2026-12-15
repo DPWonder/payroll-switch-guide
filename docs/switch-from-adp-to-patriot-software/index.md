@@ -95,4 +95,6 @@ Every statement from ADP and Patriot Software above links the provider's own pag
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-adp-to-patriot-software/](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/) has a disclosed Patriot Software referral link.
+
 This page is information, not tax, legal or payroll advice.

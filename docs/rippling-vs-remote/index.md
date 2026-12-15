@@ -108,4 +108,6 @@ Every statement from Rippling and Remote above links the provider's own page it 
 
 [Open Remote's own pricing page](https://remote.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-remote/](https://payrollswitchguide.com/rippling-vs-remote/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

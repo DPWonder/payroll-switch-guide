@@ -108,6 +108,8 @@ Every statement from Rippling and ADP above links the provider's own page it was
 
 [Open ADP's own pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-adp/](https://payrollswitchguide.com/rippling-vs-adp/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -219,6 +221,8 @@ Every statement from Rippling and Deel above links the provider's own page it wa
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-deel/](https://payrollswitchguide.com/rippling-vs-deel/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -359,6 +363,10 @@ Every statement from Rippling and Gusto above links the provider's own page it w
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-gusto/](https://payrollswitchguide.com/rippling-vs-gusto/) has a disclosed Rippling referral link.
+
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-gusto/](https://payrollswitchguide.com/rippling-vs-gusto/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -466,6 +474,8 @@ Every statement from Rippling and Justworks above links the provider's own page 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
+
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-justworks/](https://payrollswitchguide.com/rippling-vs-justworks/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -587,6 +597,8 @@ Every statement from Rippling and OnPay above links the provider's own page it w
 
 [Open OnPay's own pricing page](https://onpay.com/payroll/software/costs-pricing/). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-onpay/](https://payrollswitchguide.com/rippling-vs-onpay/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -693,6 +705,8 @@ Every statement from Rippling and Paychex above links the provider's own page it
 
 [Open Paychex's own pricing page](https://www.paychex.com/payroll/compare-payroll-solutions). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-paychex/](https://payrollswitchguide.com/rippling-vs-paychex/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -796,6 +810,8 @@ Every statement from Rippling and Paylocity above links the provider's own page 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Paylocity's own pricing page](https://www.paylocity.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-paylocity/](https://payrollswitchguide.com/rippling-vs-paylocity/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -901,6 +917,8 @@ Every statement from Rippling and QuickBooks Payroll above links the provider's 
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1001,6 +1019,8 @@ Every statement from ADP and Buddy Punch above links the provider's own page it 
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/) has a disclosed Buddy Punch referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1155,6 +1175,8 @@ Every statement from ADP and Gusto above links the provider's own page it was re
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-adp-to-gusto/](https://payrollswitchguide.com/switch-from-adp-to-gusto/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1255,5 +1277,7 @@ Every statement from ADP and Patriot Software above links the provider's own pag
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/switch-from-adp-to-patriot-software/](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/) has a disclosed Patriot Software referral link.
 
 This page is information, not tax, legal or payroll advice.

@@ -92,4 +92,6 @@ Every statement from Rippling and TriNet above links the provider's own page it 
 
 [Open TriNet's own pricing page](https://www.trinet.com/peo/pricing). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-trinet/](https://payrollswitchguide.com/rippling-vs-trinet/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

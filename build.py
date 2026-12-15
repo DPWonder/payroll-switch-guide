@@ -2868,6 +2868,12 @@ def md_copy(pg):
     for c in (pg.get("cta"), pg.get("cta2")):
         if c and c["url"] not in REF_URLS:      # a referral button stays on the HTML page only (Boardroom 12-09)
             out += f"\n[{c['label']}]({c['url']}). {c['note']}\n"
+    # Q2 owner 2026-12-15: when a sponsored referral button was added to the HTML page, tell markdown readers
+    # that the HTML page carries it; the raw referral URL stays out of .md files (Boardroom 12-09).
+    for c in (pg.get("cta"), pg.get("cta2")):
+        if c and c.get("sponsored") and c["url"] in REF_URLS:
+            pname = next((p["name"] for p in ALL_PROVIDERS if p["slug"] == c["key"]), c["key"].title())
+            out += f"\nThe full HTML page at [{url}]({url}) has a disclosed {pname} referral link.\n"
     return md_strip_refs(out, url) + f"\n{ADVICE}\n"
 
 

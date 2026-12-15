@@ -115,6 +115,8 @@ Every statement from Paycor above links the page of Paycor's it was read from.
 
 [Leaving Paycor? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-paycor-payroll/](https://payrollswitchguide.com/cancel-paycor-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -233,6 +235,8 @@ Every statement from Paylocity above links the page of Paylocity's it was read f
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Paylocity? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-paylocity-payroll/](https://payrollswitchguide.com/cancel-paylocity-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -376,6 +380,8 @@ Every statement from QuickBooks Payroll above links the page of QuickBooks Payro
 
 [Leaving QuickBooks Payroll? QuickBooks Payroll to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-quickbooks-payroll/](https://payrollswitchguide.com/cancel-quickbooks-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -503,6 +509,8 @@ Every statement from Remote above links the page of Remote's it was read from.
 
 [Leaving Remote? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-remote-payroll/](https://payrollswitchguide.com/cancel-remote-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -615,6 +623,8 @@ Every statement from Rippling above links the page of Rippling's it was read fro
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Rippling? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-rippling-payroll/](https://payrollswitchguide.com/cancel-rippling-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -743,6 +753,8 @@ Every statement from Square Payroll above links the page of Square Payroll's it 
 
 [Leaving Square Payroll? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-square-payroll/](https://payrollswitchguide.com/cancel-square-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -854,6 +866,8 @@ Every statement from SurePayroll above links the page of SurePayroll's it was re
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving SurePayroll? SurePayroll to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-surepayroll-payroll/](https://payrollswitchguide.com/cancel-surepayroll-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -971,6 +985,8 @@ Every statement from Toast Payroll above links the page of Toast Payroll's it wa
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Toast Payroll? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-toast-payroll/](https://payrollswitchguide.com/cancel-toast-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1103,6 +1119,8 @@ Every statement from TriNet above links the page of TriNet's it was read from.
 
 [Leaving TriNet? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-trinet-payroll/](https://payrollswitchguide.com/cancel-trinet-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1226,6 +1244,8 @@ Every statement from Wave Payroll above links the page of Wave Payroll's it was 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Wave Payroll? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-wave-payroll/](https://payrollswitchguide.com/cancel-wave-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 

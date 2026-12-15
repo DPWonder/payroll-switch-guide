@@ -133,4 +133,8 @@ Every statement from Rippling and Gusto above links the provider's own page it w
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-gusto/](https://payrollswitchguide.com/rippling-vs-gusto/) has a disclosed Rippling referral link.
+
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-gusto/](https://payrollswitchguide.com/rippling-vs-gusto/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.

@@ -95,4 +95,6 @@ Every statement from ADP and Buddy Punch above links the provider's own page it 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/) has a disclosed Buddy Punch referral link.
+
 This page is information, not tax, legal or payroll advice.

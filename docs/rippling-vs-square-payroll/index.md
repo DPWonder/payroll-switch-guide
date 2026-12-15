@@ -98,4 +98,6 @@ Every statement from Rippling and Square Payroll above links the provider's own 
 
 [Open Square Payroll's own pricing page](https://squareup.com/us/en/payroll/pricing). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-square-payroll/](https://payrollswitchguide.com/rippling-vs-square-payroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

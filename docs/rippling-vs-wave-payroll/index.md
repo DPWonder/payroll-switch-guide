@@ -94,4 +94,6 @@ Every statement from Rippling and Wave Payroll above links the provider's own pa
 
 [Open Wave Payroll's own pricing page](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-wave-payroll/](https://payrollswitchguide.com/rippling-vs-wave-payroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

@@ -128,6 +128,8 @@ Every statement from ADP and Rippling above links the provider's own page it was
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-adp-to-rippling/](https://payrollswitchguide.com/switch-from-adp-to-rippling/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -253,6 +255,8 @@ Every statement from Gusto and Rippling above links the provider's own page it w
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/switch-from-gusto-to-rippling/](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -388,6 +392,8 @@ Every statement from Paychex and Gusto above links the provider's own page it wa
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/switch-from-paychex-to-gusto/](https://payrollswitchguide.com/switch-from-paychex-to-gusto/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -776,6 +782,8 @@ Every statement from Paychex and Rippling above links the provider's own page it
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/switch-from-paychex-to-rippling/](https://payrollswitchguide.com/switch-from-paychex-to-rippling/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1173,6 +1181,8 @@ Every statement from QuickBooks Payroll and Gusto above links the provider's own
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1295,6 +1305,8 @@ Every statement from QuickBooks Payroll and Rippling above links the provider's 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1403,5 +1415,7 @@ Every statement from SurePayroll and Gusto above links the provider's own page i
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.

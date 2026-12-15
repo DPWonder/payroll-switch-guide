@@ -100,4 +100,6 @@ Every statement from Rippling and Paychex above links the provider's own page it
 
 [Open Paychex's own pricing page](https://www.paychex.com/payroll/compare-payroll-solutions). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-paychex/](https://payrollswitchguide.com/rippling-vs-paychex/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

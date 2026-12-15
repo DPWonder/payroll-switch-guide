@@ -61,6 +61,8 @@ Buddy Punch's [integrations page](https://buddypunch.com/time-clock-software/int
 - Buddy Punch, [Payroll Integrations list](https://docs.buddypunch.com/en/articles/3658393-payroll-integrations), read December 9, 2026
 - Buddy Punch's help articles for each provider, linked in the table above, read December 9, 2026
 
+The full HTML page at [https://payrollswitchguide.com/buddy-punch-payroll-integrations/](https://payrollswitchguide.com/buddy-punch-payroll-integrations/) has a disclosed Buddy Punch referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -430,6 +432,8 @@ Every statement from ADP above links the page of ADP's it was read from.
 
 [Leaving ADP? ADP to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-adp-payroll/](https://payrollswitchguide.com/cancel-adp-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -554,6 +558,8 @@ Every statement from Buddy Punch above links the page of Buddy Punch's it was re
 
 [Leaving Buddy Punch? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-buddy-punch-payroll/](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -674,6 +680,8 @@ Every statement from Deel above links the page of Deel's it was read from.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Deel? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-deel-payroll/](https://payrollswitchguide.com/cancel-deel-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -821,6 +829,8 @@ Every statement from Gusto above links the page of Gusto's it was read from.
 
 [Leaving Gusto? Gusto to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-gusto-payroll/](https://payrollswitchguide.com/cancel-gusto-payroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -946,6 +956,8 @@ Every statement from Justworks above links the page of Justworks's it was read f
 
 [Leaving Justworks? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-justworks-payroll/](https://payrollswitchguide.com/cancel-justworks-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1070,6 +1082,8 @@ Every statement from OnPay above links the page of OnPay's it was read from.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving OnPay? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-onpay-payroll/](https://payrollswitchguide.com/cancel-onpay-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1210,6 +1224,8 @@ Every statement from Patriot Software above links the page of Patriot Software's
 
 [Leaving Patriot Software? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-patriot-payroll/](https://payrollswitchguide.com/cancel-patriot-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1330,6 +1346,8 @@ Every statement from Paychex above links the page of Paychex's it was read from.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Paychex? Paychex to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-paychex-payroll/](https://payrollswitchguide.com/cancel-paychex-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1454,5 +1472,7 @@ Every statement from Paycom above links the page of Paycom's it was read from.
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Leaving Paycom? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+
+The full HTML page at [https://payrollswitchguide.com/cancel-paycom-payroll/](https://payrollswitchguide.com/cancel-paycom-payroll/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.

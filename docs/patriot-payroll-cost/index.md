@@ -116,4 +116,6 @@ Every line from Patriot Software above links the page of Patriot Software's it w
 
 [Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
+The full HTML page at [https://payrollswitchguide.com/patriot-payroll-cost/](https://payrollswitchguide.com/patriot-payroll-cost/) has a disclosed Patriot Software referral link.
+
 This page is information, not tax, legal or payroll advice.

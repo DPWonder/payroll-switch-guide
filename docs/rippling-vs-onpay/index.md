@@ -114,4 +114,6 @@ Every statement from Rippling and OnPay above links the provider's own page it w
 
 [Open OnPay's own pricing page](https://onpay.com/payroll/software/costs-pricing/). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-onpay/](https://payrollswitchguide.com/rippling-vs-onpay/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

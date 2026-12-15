@@ -121,4 +121,6 @@ Every line from Buddy Punch above links the page of Buddy Punch's it was read fr
 
 [Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
+The full HTML page at [https://payrollswitchguide.com/buddy-punch-payroll-cost/](https://payrollswitchguide.com/buddy-punch-payroll-cost/) has a disclosed Buddy Punch referral link.
+
 This page is information, not tax, legal or payroll advice.

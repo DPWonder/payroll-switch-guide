@@ -285,6 +285,8 @@ Every line from Buddy Punch above links the page of Buddy Punch's it was read fr
 
 [Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
+The full HTML page at [https://payrollswitchguide.com/buddy-punch-payroll-cost/](https://payrollswitchguide.com/buddy-punch-payroll-cost/) has a disclosed Buddy Punch referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -572,6 +574,8 @@ Every line from Gusto above links the page of Gusto's it was read from. The page
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
+The full HTML page at [https://payrollswitchguide.com/gusto-payroll-cost/](https://payrollswitchguide.com/gusto-payroll-cost/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -984,6 +988,8 @@ Every line from Patriot Software above links the page of Patriot Software's it w
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
+The full HTML page at [https://payrollswitchguide.com/patriot-payroll-cost/](https://payrollswitchguide.com/patriot-payroll-cost/) has a disclosed Patriot Software referral link.
 
 This page is information, not tax, legal or payroll advice.
 

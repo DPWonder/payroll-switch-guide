@@ -133,4 +133,6 @@ Every statement from Patriot Software above links the page of Patriot Software's
 
 [Leaving Patriot Software? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
+The full HTML page at [https://payrollswitchguide.com/cancel-patriot-payroll/](https://payrollswitchguide.com/cancel-patriot-payroll/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.

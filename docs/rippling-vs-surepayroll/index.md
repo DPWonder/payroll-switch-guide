@@ -100,4 +100,6 @@ Every statement from Rippling and SurePayroll above links the provider's own pag
 
 [Open SurePayroll's own pricing page](https://www.surepayroll.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-surepayroll/](https://payrollswitchguide.com/rippling-vs-surepayroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

@@ -94,4 +94,8 @@ Every statement from Rippling and Patriot Software above links the provider's ow
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-patriot-software/](https://payrollswitchguide.com/rippling-vs-patriot-software/) has a disclosed Rippling referral link.
+
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-patriot-software/](https://payrollswitchguide.com/rippling-vs-patriot-software/) has a disclosed Patriot Software referral link.
+
 This page is information, not tax, legal or payroll advice.

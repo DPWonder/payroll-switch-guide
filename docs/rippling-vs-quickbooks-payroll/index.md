@@ -98,4 +98,6 @@ Every statement from Rippling and QuickBooks Payroll above links the provider's 
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

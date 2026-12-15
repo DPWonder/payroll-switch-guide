@@ -89,4 +89,6 @@ If your business switched to Rippling for a January 1 start, we want to know how
 - [Rippling essential guide to switching payroll](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), December 9, 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/switch-to-rippling-before-january-1/](https://payrollswitchguide.com/switch-to-rippling-before-january-1/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

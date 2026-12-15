@@ -102,4 +102,6 @@ Every statement from Rippling and ADP above links the provider's own page it was
 
 [Open ADP's own pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-adp/](https://payrollswitchguide.com/rippling-vs-adp/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

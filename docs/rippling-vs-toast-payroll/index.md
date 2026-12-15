@@ -92,4 +92,6 @@ Every statement from Rippling and Toast Payroll above links the provider's own p
 
 [Open Toast Payroll's own pricing page](https://pos.toasttab.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+The full HTML page at [https://payrollswitchguide.com/rippling-vs-toast-payroll/](https://payrollswitchguide.com/rippling-vs-toast-payroll/) has a disclosed Rippling referral link.
+
 This page is information, not tax, legal or payroll advice.

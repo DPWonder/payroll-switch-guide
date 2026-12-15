@@ -55,4 +55,6 @@ Buddy Punch's [integrations page](https://buddypunch.com/time-clock-software/int
 - Buddy Punch, [Payroll Integrations list](https://docs.buddypunch.com/en/articles/3658393-payroll-integrations), read December 9, 2026
 - Buddy Punch's help articles for each provider, linked in the table above, read December 9, 2026
 
+The full HTML page at [https://payrollswitchguide.com/buddy-punch-payroll-integrations/](https://payrollswitchguide.com/buddy-punch-payroll-integrations/) has a disclosed Buddy Punch referral link.
+
 This page is information, not tax, legal or payroll advice.
