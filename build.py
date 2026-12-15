@@ -1524,6 +1524,19 @@ def jan1_token(arg):
     out = {"from": long(TODAY.isoformat()), "cal": str(cal), "bd": str(bd),
            "first": work[0].strftime("%B %-d") if work else "",
            "off": " and ".join(d.strftime("%B %-d") for d in off) or "no bank holiday"}
+    # notice periods (ADP RUN to Gusto worked example, 12-14): {{j1:end30}} the earliest day an agreement with 30 days'
+    # written notice can end if notice goes today; {{j1:by30}} the last day notice could go to end by January 1;
+    # {{j1:past30}} how far past January 1 that end falls, in words.
+    m = re.fullmatch(r"(end|by|past)(\d+)", arg)
+    if m:
+        n = int(m.group(2)); end = TODAY + timedelta(days=n); by = JAN1 - timedelta(days=n)
+        if m.group(1) == "end":
+            return long(end.isoformat())
+        if m.group(1) == "by":
+            return long(by.isoformat())
+        over = (end - JAN1).days
+        return (f"{over} calendar day{'s' if over != 1 else ''} after January 1, 2027" if over > 0
+                else "on or before January 1, 2027")
     if arg not in out:
         raise SystemExit(f"{{{{j1:{arg}}}}}: unknown part")
     return out[arg]

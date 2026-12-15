@@ -412,7 +412,7 @@
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "a94826cf9362ab9659a0e4ff63db6607",
+  "hash": "ce7eedd3eec7ec9694201f374b4a8ea9",
   "modified": "2026-12-12T11:59:32-08:00"
  },
  "switch-from-adp-to-justworks": {
@@ -804,7 +804,7 @@
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "d42f5ea8c447790ea730d7a107618907",
+  "hash": "4e3917f92bc3c85f5d1438f6c1298341",
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {

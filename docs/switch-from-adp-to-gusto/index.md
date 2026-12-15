@@ -23,6 +23,22 @@ In short: ADP's RUN terms let either side end the agreement with at least 30 day
 
 Not stated on the pages read: how many days ADP takes to answer a written notice, or how long Document Vault files stay downloadable. Ask ADP before you send the notice.
 
+## Worked example: ADP RUN to Gusto for a January 1, 2027 start {#jan1-worked-example}
+
+Counted from December 14, 2026, the day this page was last built. Being set up on Gusto in time and being free of ADP are two different dates, and the time between them is a third. Each line below comes from a dated reading of the provider's own page; the sums are this site's.
+
+| What | The date, worked out | From |
+|---|---|---|
+| Gusto set up in time | Gusto's switch page says less than seven days; its offer page says switch within 2 weeks (Day 1 kickoff to Day 14 ready). January 1, 2027 is 18 calendar days away: Yes at both ends | [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers) and [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026 |
+| The earliest day the ADP RUN agreement can end | The RUN terms ask for at least 30 days' prior written notice. Notice sent on December 14, 2026 ends it no earlier than January 13, 2027. To end by January 1, 2027, notice had to go by December 2, 2026 | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), effective February 12, 2026, read December 12, 2026 |
+| The overlap | The earliest end falls 12 calendar days after January 1, 2027, so Gusto can be running payroll while the ADP agreement is still open. The terms say invoiced fees stay payable, and a client may owe maintenance fees for any 30-day period in which it processed no payroll (no amount given; not for digital purchasers of online payroll subscriptions) | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026 |
+
+ADP's pricing page FAQ says there is no long-term contract and you can cancel at any time; it does not mention notice ([ADP: RUN packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026). The two pages differ, and your own signed ADP agreement decides which applies. Ask ADP in writing the day your notice takes effect.
+
+The quarters: Gusto's tax article says the old provider files the quarters it finished and Gusto files from the quarter that holds the first Gusto check date, so with a first Gusto payday in January 2027, ADP files the fourth quarter of 2026 and Gusto the first quarter of 2027 ([Gusto: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026). Who issues the 2026 W-2s when every 2026 wage was paid through ADP is not stated on either provider's pages read; agree it in writing with both. The due dates are on [When are payroll tax deposits and forms due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+Every provider's setup time against January 1 is on [When should I switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
 ## What Gusto's own pages say about coming from ADP
 
 The lines on Gusto's own pages that name ADP:
