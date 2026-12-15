@@ -182,6 +182,14 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 - A provider with no dollar figure publishes none; this site does not estimate one.
 - Fees outside the monthly price, such as year-end forms, are on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/) and each provider's cost page.
 
+## Quote these figures in an article or report
+
+Any figure here may be quoted or reused free, under Creative Commons Attribution 4.0, with a link to this page as the credit. Give the day the figure was read, since providers change their prices and offers. A line to paste:
+
+```html
+<p>Source: <a href="https://payrollswitchguide.com/payroll-prices-today/">Payroll Switch Guide, payroll prices</a>: each provider's listed price, read on its own pricing page.</p>
+```
+
 ## Quick answers
 
 ### How much does payroll cost per employee?

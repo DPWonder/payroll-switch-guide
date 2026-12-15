@@ -264,16 +264,16 @@
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "payroll-price-changes": {
-  "hash": "cc702f58959a4fd4e9a29d751a6dfa8a",
-  "modified": "2026-12-14T22:06:56-08:00"
+  "hash": "7ece91c6ad5eab38714904e310df1d71",
+  "modified": "2026-12-15T14:14:49-08:00"
  },
  "payroll-price-changes-this-week": {
   "hash": "2986909551199cc3e6d4c60395380a0c",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "4747ebbf15ee9c1837d39d93fef1098b",
-  "modified": "2026-12-14T22:06:56-08:00"
+  "hash": "c387617beb3f04826b3489b5299bbbf6",
+  "modified": "2026-12-15T14:14:49-08:00"
  },
  "payroll-provider-cancellation-notice": {
   "hash": "eec9bc824dc17f19cedaff03b8a5cc68",
@@ -288,8 +288,8 @@
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "payroll-switching-data": {
-  "hash": "152335bbd01373b3e08127f7343872c4",
-  "modified": "2026-12-08T06:12:15-08:00"
+  "hash": "404d38afa360cd458aac49b55619f72e",
+  "modified": "2026-12-15T14:14:49-08:00"
  },
  "payroll-tax-deposit-schedule-when-switching": {
   "hash": "a164d8623dc80340e1595f8d9e77e05e",

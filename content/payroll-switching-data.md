@@ -37,6 +37,14 @@ The files above are the whole record. The same readings, laid out to be read, ar
 - An employer that has not agreed in writing with both providers who files the returns for the quarter of the switch.
 - Anyone unsure what a switch does to their own filings: ask your accountant first.
 
+## Quote these figures in an article or report
+
+Any figure here may be quoted or reused free, under Creative Commons Attribution 4.0, with a link to this page as the credit. Give the day the figure was read, since providers change their prices and offers. A line to paste:
+
+```html
+<p>Source: <a href="https://payrollswitchguide.com/payroll-switching-data/">Payroll Switch Guide, payroll switching data</a>: each fact read on the provider's own page, with its date.</p>
+```
+
 ## Quick answers
 
 ### Is there a free data file of payroll provider prices?

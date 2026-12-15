@@ -66,6 +66,14 @@ In alphabetical order; this is a list, not a ranking. Each offer has conditions,
 - A business whose current contract has a notice period or an early-ending fee it has not read.
 - A business that would qualify for an offer only by changing its plan, its payment method or its headcount band.
 
+## Quote these figures in an article or report
+
+Any figure here may be quoted or reused free, under Creative Commons Attribution 4.0, with a link to this page as the credit. Give the day the figure was read, since providers change their prices and offers. A line to paste:
+
+```html
+<p>Source: <a href="https://payrollswitchguide.com/payroll-price-changes/">Payroll Switch Guide, payroll price changes</a>: each change read on the provider's own page, with its date.</p>
+```
+
 ## Quick answers
 
 ### Do these changes mean my price changed?
