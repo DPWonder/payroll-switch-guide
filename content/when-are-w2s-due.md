@@ -73,6 +73,11 @@ The IRS pages read give the same due date whoever prepares the forms. What they 
 
 Which provider issues the forms after a switch is in each provider's own words on [Who files the W-2s if I switch payroll in December or January?](/who-files-w2s-if-i-switch-payroll/) The employee's side is on [My employer switched payroll companies: will I get two W-2s?](/employer-switched-payroll-two-w2s/) The other federal due dates are on [When are payroll tax deposits, Form 941 and W-2s due?](/when-are-payroll-tax-deposits-and-forms-due/)
 
+An employer leaving its payroll provider at year end: what each provider's own pages say about cancelling, the notice they ask for, and who issues the year's W-2s after you leave, is on its cancel page:
+
+[Cancel ADP payroll](/cancel-adp-payroll/) · [Cancel Buddy Punch payroll](/cancel-buddy-punch-payroll/) · [Cancel Deel payroll](/cancel-deel-payroll/) · [Cancel Gusto payroll](/cancel-gusto-payroll/) · [Cancel Justworks payroll](/cancel-justworks-payroll/) · [Cancel OnPay payroll](/cancel-onpay-payroll/) · [Cancel Patriot Software payroll](/cancel-patriot-payroll/) · [Cancel Paychex payroll](/cancel-paychex-payroll/) · [Cancel Paycor payroll](/cancel-paycor-payroll/) · [Cancel Paylocity payroll](/cancel-paylocity-payroll/) · [Cancel QuickBooks Payroll](/cancel-quickbooks-payroll/) · [Cancel Remote payroll](/cancel-remote-payroll/) · [Cancel Rippling payroll](/cancel-rippling-payroll/) · [Cancel Square Payroll](/cancel-square-payroll/) · [Cancel SurePayroll](/cancel-surepayroll-payroll/) · [Cancel Toast Payroll](/cancel-toast-payroll/) · [Cancel TriNet payroll](/cancel-trinet-payroll/) · [Cancel Wave Payroll](/cancel-wave-payroll/)
+
+
 ## Who should not switch now
 
 The IRS pages read give no later W-2 date for an employer that is changing payroll providers. So the official pages point to these cases:
