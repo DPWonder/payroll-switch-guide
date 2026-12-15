@@ -1,23 +1,31 @@
 # What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
-On December 9, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
+On December 15, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
+
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
 Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Paychex's public pages did not state most of what this page looks for. No page with steps for cancelling Paychex payroll was found. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
+Paychex's public pages did not give steps for cancelling Paychex payroll. On December 15, 2026, they did give the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and said a former client's W-2s are printed and shipped to the employer or to its employees. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
 Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, read daily: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, How do I switch from Paychex to QuickBooks Payroll?, [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
 
 ## How Paychex says to cancel
 
+No cancel steps stated. A customer who needs to reach Paychex is pointed to the customer support page, or to 'call 833-299-0168 for additional support options.'. Source: [paychex.com/contact](https://www.paychex.com/contact), read December 15, 2026.
+
+No cancel steps stated. Phone support listed for Paychex Flex clients: Payroll & HR 877-PAYCHEX (877-729-2439); PEO 800-741-6277. For Paychex Oasis clients: 888-627-4735. Source: [paychex.com/support](https://www.paychex.com/support), read December 15, 2026.
+
 Not stated: no page with steps for cancelling Paychex payroll was found on paychex.com. Its switching page has a general answer on ending a payroll contract (review your terms, a charge may apply if you end before the contract ends, contact the company) that is not written about leaving Paychex. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 
 ## Notice and fees Paychex states
+
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
@@ -27,11 +35,15 @@ Every provider's stated notice: [How much notice do I have to give to cancel my 
 
 ## Your records and your employees' access after you cancel Paychex
 
+A former employee can see a 2026 W-2 in Paychex Flex only if the former employer used Paychex and 'has an active account with Paychex Flex'. Otherwise the employee asks the employer; Paychex says it can act only at the employer's direction. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
+
 Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 9, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Paychex
+
+Payroll: 'If you are no longer a Paychex client, your W-2s will be printed and shipped to you or directly to your employees.' If unsure how they will arrive, call 833-299-0168. The page does not say who files the W-2s with the SSA or who files the quarter's Form 941. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -58,7 +70,9 @@ Each line repeats a reading above.
 
 - Paychex's annual report described notice in general terms. The notice in a customer's own service agreement is the one that applies.
 - No public Paychex page said how long pay records or W-2s stay reachable in Paychex Flex after the service ends, so the readings give no date to plan a download around.
-- No public Paychex page said who files the quarter's returns or the year's W-2s after a payroll client leaves, which leaves that to be settled with Paychex in writing.
+- Paychex's W-2 FAQ said that for a former client, W-2s are printed and shipped to the employer or straight to its employees. No public Paychex page said who files the quarter's Form 941 after a payroll client leaves, which leaves that to be settled with Paychex in writing.
+- Paychex's pages gave no cancel steps, but its support page lists the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and its contact page gives 833-299-0168.
+- Paychex's 401(k) services agreement said ending payroll services with Paychex does not end that agreement; it has its own 30 days' written notice.
 - For Paychex HR PEO, the terms tie the fees at the end to the notice given and to the end of a Term. The notice period is in the customer's signature packet.
 - Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -76,6 +90,8 @@ Each line repeats a reading above.
 
 No public Paychex page set out a cancellation policy for payroll customers. What Paychex's own pages said about notice and fees:
 
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
+
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
@@ -86,6 +102,8 @@ The policy that binds a business is the one in its own Paychex service agreement
 
 What Paychex's own pages said about notice and fees:
 
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
+
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
@@ -94,9 +112,13 @@ Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the 
 
 What Paychex's own pages said about records and forms after a customer cancels:
 
+A former employee can see a 2026 W-2 in Paychex Flex only if the former employer used Paychex and 'has an active account with Paychex Flex'. Otherwise the employee asks the employer; Paychex says it can act only at the employer's direction. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
+
 Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 9, 2026.
 
 What Paychex's own pages said about who files after a customer leaves:
+
+Payroll: 'If you are no longer a Paychex client, your W-2s will be printed and shipped to you or directly to your employees.' If unsure how they will arrive, call 833-299-0168. The page does not say who files the W-2s with the SSA or who files the quarter's Form 941. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 

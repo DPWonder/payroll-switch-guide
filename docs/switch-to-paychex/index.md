@@ -1,8 +1,7 @@
 # How do I switch to Paychex, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paychex/
-Checked: 2026-12-13
-Updated: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
 
@@ -104,7 +103,7 @@ Every provider on this: [Which payroll providers have an offer for new or switch
 
 ## Cancelling Paychex
 
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Cancelling Paychex, notice, fees, records and who files, in full: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 
@@ -161,9 +160,12 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 9, 2026)
 - [Paychex: paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program) (read December 9, 2026)
 - [Paychex: paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection) (read December 9, 2026)
-- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 9, 2026)
+- [Paychex: paychex.com/contact](https://www.paychex.com/contact) (read December 15, 2026)
+- [Paychex: paychex.com/support](https://www.paychex.com/support) (read December 15, 2026)
+- [Paychex: paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) (read December 15, 2026)
 - [Paychex: paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms) (read December 9, 2026)
-- [Paychex: paychex.com/support](https://www.paychex.com/support) (read December 9, 2026)
+- [Paychex: download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf) (read December 15, 2026)
+- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 9, 2026)
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)

@@ -7,7 +7,7 @@ The full text of 11 pages, one after another. Every page: https://payrollswitchg
 # What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto says most businesses can switch in less than seven days. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -107,7 +107,7 @@ This page is information, not tax, legal or payroll advice.
 # What is Paylocity's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-paylocity-before-december-31/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, Paylocity's own pages showed a limited-time offer for new clients: one month of payroll free plus complimentary W-2 processing for businesses whose first payroll is implemented by December 31, 2026 ([Paylocity small-business offer](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 2026). This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -213,7 +213,7 @@ This page is information, not tax, legal or payroll advice.
 # Can I switch to Rippling in time to start on January 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 15, 2026, the day this page was last built, January 1, 2027 is 17 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -310,7 +310,7 @@ This page is information, not tax, legal or payroll advice.
 # What is SurePayroll's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching guide said most payroll transitions take two to four weeks, though a year-end switch can be done in days. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -548,7 +548,7 @@ This page is information, not tax, legal or payroll advice.
 # What happens to my payroll records when I leave QuickBooks Payroll?
 
 Source: https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, QuickBooks Payroll's own pages said this about record access after cancellation ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
@@ -861,9 +861,9 @@ This page is information, not tax, legal or payroll advice.
 # What reports do I need from my old payroll provider to switch?
 
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
-On December 14, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 15, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -952,7 +952,7 @@ The new provider's list is not the only reason to pull reports. Several provider
 
 ### I have 8 employees and want to stop using QuickBooks for paychecks. What do I need to move everything over?
 
-On December 9, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 14, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+On December 9, 2026, [QuickBooks Payroll's cancel article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) said to finish and process the final payroll and print reports before filling out the cancel form, and that payroll data stays reachable for one year after cancelling. The new provider's lists, read on December 15, 2026, ask for the same records whether a business pays 8 people or 80: pay and taxes for the year so far for every employee paid this year, payroll reports by pay date for the open quarter, copies of the returns already filed, and a record of the tax deposits already made. QuickBooks' own cancel steps are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ### Do I need payroll records for employees who have already left?
 
@@ -977,7 +977,7 @@ This page is information, not tax, legal or payroll advice.
 # What reports does Gusto need from Paychex when I switch?
 
 Source: https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 12, 2026, Gusto's own support pages said this about the data it needs from an outgoing provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 
@@ -1065,9 +1065,9 @@ This page is information, not tax, legal or payroll advice.
 # When do I have to switch payroll to start on January 1?
 
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
-On December 14, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
+On December 15, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -1190,7 +1190,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 14, 2026, 1 of the 19 providers read stated a cutoff for a January 1 start on their own pages: Paycor. Gusto's January 31, 2027 date ends a free migration support offer (extended from December 11, 2026), so it is not counted. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 15, 2026, 1 of the 19 providers read stated a cutoff for a January 1 start on their own pages: Paycor. Gusto's January 31, 2027 date ends a free migration support offer (extended from December 11, 2026), so it is not counted. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 

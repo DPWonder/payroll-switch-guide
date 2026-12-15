@@ -1,7 +1,7 @@
 # What do payroll providers charge per month today?
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 12, 2026).
 

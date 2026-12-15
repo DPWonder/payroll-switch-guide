@@ -1,7 +1,7 @@
 # What would payroll cost each month for my number of employees?
 
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 12, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
@@ -64,7 +64,7 @@ Every plan in this calculator lists one: a monthly fee for the account, charged 
 
 ### Which payroll providers do not publish a price?
 
-On December 14, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
+On December 15, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
 
 ## Sources
 

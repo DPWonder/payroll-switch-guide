@@ -1479,7 +1479,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Toast Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-toast-payroll/
-Checked: 2026-12-13
+Checked: 2026-12-15
 
 On December 9, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
 
@@ -1571,7 +1571,7 @@ Every provider on this: [Which payroll providers have an offer for new or switch
 
 ## Cancelling Toast Payroll
 
-The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
 
 Cancelling Toast Payroll, notice, fees, records and who files, in full: [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/)
 
@@ -1613,11 +1613,12 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Quarter-End...](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist) (read December 9, 2026)
 - [Toast Payroll: pos.toasttab.com/products/payroll](https://pos.toasttab.com/products/payroll) (read December 9, 2026)
 - [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 9, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 9, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold) (read December 9, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal) (read December 15, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Remove-a-Product-from-You...](https://support.toasttab.com/en/article/Remove-a-Product-from-Your-Toast-Account) (read December 15, 2026)
+- [Toast Payroll: d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf) (read December 15, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) (read December 9, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Cancel-Close-Toast-Account](https://support.toasttab.com/en/article/Cancel-Close-Toast-Account) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 9, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Wage-Garnis...](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/How-Does-Toast-Payroll-Re...](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP) (read December 9, 2026)

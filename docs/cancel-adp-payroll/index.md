@@ -1,9 +1,13 @@
 # How do I cancel ADP RUN payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-adp-payroll/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
-On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
+
+ADP's own Midyear Payroll Conversion Guide (2019, written for employers moving to a new provider): 'After your new provider successfully runs your first payroll, you can close out your contract with the old payroll provider', and a separate tax filer must be cancelled too to avoid paying twice. Source: [adp.com/-/media/adp/resourcehub/pdf/buyersguide_midyear_p...](https://www.adp.com/-/media/adp/resourcehub/pdf/buyersguide_midyear_payroll_conversion_brochure_final.pdf), read December 15, 2026 (seen only through a page summary, not confirmed in the page's own text).
+
+RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
 Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
@@ -34,6 +38,10 @@ The RUN terms in force on December 7, 2026 were effective February 12, 2026. The
 
 ## How ADP says to cancel
 
+ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
+
+ADP's own Midyear Payroll Conversion Guide (2019, written for employers moving to a new provider): 'After your new provider successfully runs your first payroll, you can close out your contract with the old payroll provider', and a separate tax filer must be cancelled too to avoid paying twice. Source: [adp.com/-/media/adp/resourcehub/pdf/buyersguide_midyear_p...](https://www.adp.com/-/media/adp/resourcehub/pdf/buyersguide_midyear_payroll_conversion_brochure_final.pdf), read December 15, 2026 (seen only through a page summary, not confirmed in the page's own text).
+
 RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
 Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
@@ -48,6 +56,8 @@ Every provider's stated notice: [How much notice do I have to give to cancel my 
 
 ## Your records and your employees' access after you cancel ADP
 
+ADP's W-2 page for employees: 'ADP cannot provide you with your W-2'; only the employer or former employer can. A former employee who used the portal can try to sign in, but 'your former employer may have removed your online account.' An employer that is no longer in business is 'still obligated to provide you with a W-2'; after Feb. 15 the IRS is at 800-829-1040. Source: [adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees), read December 15, 2026.
+
 Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
 ADP may keep payroll reports and tax forms for a period it chooses after services end and make them available to view, print or download, as a convenience and without obligation. No length of time is stated. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
@@ -57,6 +67,8 @@ While a client: employees can view pay history and up to three years of W-2s/109
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave ADP
+
+A former ADP tax filing client with an agency notice sends it to taxnoticesetup@adp.com; ADP will 'create a tracer and work with the federal, state, or local tax agency on your behalf'. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 
 If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
@@ -85,6 +97,9 @@ Each line repeats a reading above.
 - The terms said access to RUN ends when the agreement ends, and that I-9 records are downloaded before the termination date.
 - The terms said rented timeclock equipment is returned at the client's expense or bought.
 - The terms did not say who files the quarter's returns or the year's W-2s after a client leaves, which leaves that to be settled with ADP in writing.
+- ADP's client support page sends former clients to their previous service center, and a former tax filing client's agency notices to taxnoticesetup@adp.com. The regional support numbers are under "How ADP says to cancel" above.
+- ADP's own 2019 midyear conversion guide said the old provider's contract can be closed after the new provider has run its first payroll.
+- ADP's W-2 page for employees said ADP cannot give a former employee a W-2; only the employer or former employer can.
 - Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
@@ -109,6 +124,8 @@ RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obli
 
 What ADP's own pages said about records and forms after a customer cancels:
 
+ADP's W-2 page for employees: 'ADP cannot provide you with your W-2'; only the employer or former employer can. A former employee who used the portal can try to sign in, but 'your former employer may have removed your online account.' An employer that is no longer in business is 'still obligated to provide you with a W-2'; after Feb. 15 the IRS is at 800-829-1040. Source: [adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees), read December 15, 2026.
+
 Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
 ADP may keep payroll reports and tax forms for a period it chooses after services end and make them available to view, print or download, as a convenience and without obligation. No length of time is stated. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
@@ -116,6 +133,8 @@ ADP may keep payroll reports and tax forms for a period it chooses after service
 While a client: employees can view pay history and up to three years of W-2s/1099s in ADP Employee Access. The page does not say whether that continues after the employer leaves. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 What ADP's own pages said about who files after a customer leaves:
+
+A former ADP tax filing client with an agency notice sends it to taxnoticesetup@adp.com; ADP will 'create a tracer and work with the federal, state, or local tax agency on your behalf'. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 
 If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 

@@ -1,7 +1,7 @@
 # How much does Paychex cost per month?
 
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed these prices: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Page hero still shows starting at $65/mo + $8 per employee. (That line is from [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 11, 2026.) All 5 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -73,7 +73,7 @@ Basic (essential payroll & HR): no price on card, button Request Pricing. Page h
 
 ### Does Paychex have hidden fees or a setup fee?
 
-Outside the plan price, Paychex's own pages said this, each line as read: per-person charges: Packages start at $65 per month plus $8 per employee ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026); add-ons: Final price depends on number of employees, payroll frequency and add-ons ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026); leaving: Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice ([investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026); contract: Hero also says 'No long-term commitment' ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026). A fee that is not on Paychex's public pages would be in a business's own quote or agreement with Paychex, which this site has not read.
+Outside the plan price, Paychex's own pages said this, each line as read: per-person charges: Packages start at $65 per month plus $8 per employee ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026); add-ons: Final price depends on number of employees, payroll frequency and add-ons ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026); leaving: 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper ([download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026); contract: Hero also says 'No long-term commitment' ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026). A fee that is not on Paychex's public pages would be in a business's own quote or agreement with Paychex, which this site has not read.
 
 What Paychex's own pages said about who does the setup and what it costs:
 

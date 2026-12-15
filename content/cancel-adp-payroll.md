@@ -4,7 +4,7 @@ seo_title: Leaving ADP: how do I cancel RUN, and is there a fee?
 slug: cancel-adp-payroll
 type: question
 dated: reading
-checked: 2026-12-02
+checked: 2026-12-15
 description: What ADP's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
 ---
 On {{pday:adp,leaving_how_to_cancel}}, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:adp,leaving_how_to_cancel}}
@@ -77,6 +77,9 @@ Each line repeats something in the readings above. None of it is advice.
 - The terms said access to RUN ends when the agreement ends, and that I-9 records are downloaded before the termination date.
 - The terms said rented timeclock equipment is returned at the client's expense or bought.
 - The terms did not say who files the quarter's returns or the year's W-2s after a client leaves, which leaves that to be settled with ADP in writing.
+- ADP's client support page sends former clients to their previous service center, and a former tax filing client's agency notices to taxnoticesetup@adp.com. The regional support numbers are under "How ADP says to cancel" above.
+- ADP's own 2019 midyear conversion guide said the old provider's contract can be closed after the new provider has run its first payroll.
+- ADP's W-2 page for employees said ADP cannot give a former employee a W-2; only the employer or former employer can.
 - The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now

@@ -1,7 +1,7 @@
 # Rippling vs Remote: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-remote/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Remote's own [pricing page](https://remote.com/pricing), read December 9, 2026, said this: Global Payroll: starting at $19 per employee per month, no base fee (platform included). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Remote's [own page](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote) said, on December 9, 2026: A standard payroll implementation typically takes 8–12 weeks, depending on payroll size and complexity.
 

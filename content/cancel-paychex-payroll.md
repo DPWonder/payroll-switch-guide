@@ -4,14 +4,14 @@ seo_title: What is Paychex's cancellation policy, and is there a fee?
 slug: cancel-paychex-payroll
 type: question
 dated: reading
-checked: 2026-12-02
+checked: 2026-12-15
 description: What Paychex's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
 ---
 On {{pday:paychex,leaving_notice_or_fees}}, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:paychex,leaving_notice_or_fees}}
 
 This page states what Paychex's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Paychex agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Paychex's public pages did not state most of what this page looks for. No page with steps for cancelling Paychex payroll was found. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
+Paychex's public pages did not give steps for cancelling Paychex payroll. On December 15, 2026, they did give the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and said a former client's W-2s are printed and shipped to the employer or to its employees. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
 What Paychex's pages say about switching to it, with its prices, is on [How do I switch to Paychex, and what does it need from my old provider?](/switch-to-paychex/). What Paychex's own pages show about its price, read every day, is on [How much does Paychex cost per month?](/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](/switch-from-paychex-to-gusto/), [How do I switch from Paychex to ADP?](/switch-from-paychex-to-adp/), [How do I switch from Paychex to QuickBooks Payroll?](/switch-from-paychex-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](/switch-from-paychex-to-rippling/), [How do I switch from Paychex to OnPay?](/switch-from-paychex-to-onpay/), [How do I switch from Paychex to Paylocity?](/switch-from-paychex-to-paylocity/).
 
@@ -56,7 +56,9 @@ Each line repeats something in the readings above. None of it is advice.
 
 - Paychex's annual report described notice in general terms. The notice in a customer's own service agreement is the one that applies.
 - No public Paychex page said how long pay records or W-2s stay reachable in Paychex Flex after the service ends, so the readings give no date to plan a download around.
-- No public Paychex page said who files the quarter's returns or the year's W-2s after a payroll client leaves, which leaves that to be settled with Paychex in writing.
+- Paychex's W-2 FAQ said that for a former client, W-2s are printed and shipped to the employer or straight to its employees. No public Paychex page said who files the quarter's Form 941 after a payroll client leaves, which leaves that to be settled with Paychex in writing.
+- Paychex's pages gave no cancel steps, but its support page lists the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and its contact page gives 833-299-0168.
+- Paychex's 401(k) services agreement said ending payroll services with Paychex does not end that agreement; it has its own 30 days' written notice.
 - For Paychex HR PEO, the terms tie the fees at the end to the notice given and to the end of a Term. The notice period is in the customer's signature packet.
 - The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
 

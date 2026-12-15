@@ -1,21 +1,35 @@
 # How do I cancel Toast Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-toast-payroll/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
-On December 9, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
+On December 15, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Toast Payroll is ended per FEIN with Toast's 'FEIN deactivation form', sent with the POS access code through the blue chat button on any Toast Payroll page. The article adds that Toast Payroll can also be deactivated from the Subscriptions page in Toast Web. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+
+'Toast Payroll cancellation is handled by Customer Care', not self-served like other add-ons; the article points to the FEIN removal article. Chat is in Toast Web, Toast Payroll and the Toast Now app. Source: [support.toasttab.com/en/article/Remove-a-Product-from-You...](https://support.toasttab.com/en/article/Remove-a-Product-from-Your-Toast-Account), read December 15, 2026.
+
+'Deactivation of an FEIN with Toast Payroll is separate from your Toast Point of Sale (POS) contract.' A separate form is needed for each FEIN. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
+
+To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 Each line below is dated and links the Toast Payroll page it came from; where a page was silent or could not be read, this page says so. Your own Toast Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Toast's readable help articles describe ending the Toast contract as a whole and do not name Toast Payroll on its own. Its cancellation article and its Merchant Agreement could not be read. A customer's own order and Merchant Agreement are the documents to read.
+On December 15, 2026, Toast's help article on removing an FEIN from Toast Payroll said Toast Payroll is ended with a signed FEIN deactivation form sent through the chat in Toast Payroll, separately from the Toast POS contract, and that the form has to reach Toast before the last day of the quarter of the final payroll. Toast's Merchant Agreement could not be read; a customer's own order and Merchant Agreement are the documents to read for the POS contract.
 
 Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Toast Payroll's price, read daily: [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/).
 
 ## How Toast Payroll says to cancel
 
+Toast Payroll is ended per FEIN with Toast's 'FEIN deactivation form', sent with the POS access code through the blue chat button on any Toast Payroll page. The article adds that Toast Payroll can also be deactivated from the Subscriptions page in Toast Web. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+
+'Toast Payroll cancellation is handled by Customer Care', not self-served like other add-ons; the article points to the FEIN removal article. Chat is in Toast Web, Toast Payroll and the Toast Now app. Source: [support.toasttab.com/en/article/Remove-a-Product-from-You...](https://support.toasttab.com/en/article/Remove-a-Product-from-Your-Toast-Account), read December 15, 2026.
+
+'Deactivation of an FEIN with Toast Payroll is separate from your Toast Point of Sale (POS) contract.' A separate form is needed for each FEIN. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
+
 To cancel and stop renewal, contact Toast at least 30 days before the renewal date. Saying you intend to leave is not enough: Toast's own cancellation process must be completed. Customer care is (617) 682-0225. The article speaks of the POS contract and does not name Payroll. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 ## Notice and fees Toast Payroll states
+
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
@@ -23,15 +37,19 @@ Every provider's stated notice: [How much notice do I have to give to cancel my 
 
 ## Your records and your employees' access after you cancel Toast Payroll
 
+After the last filing Toast deactivates the FEIN; employee information and reports stay available, and Toast recommends gathering data before access ends. When the business closes or all its FEINs end, access lasts 60 days into the following year or ends after 60 days; more access can be bought monthly (price not stated). Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+
 Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
 Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
 
-Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 9, 2026.
-
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who files the quarter's returns and the year's W-2s after you leave Toast Payroll
+
+Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+
+Business not closing, with a new provider in the same year: Toast will not file or provide W-2s or annual returns. Business closing: Toast files all quarterly and annual returns through year end, provides W-2s, and marks the fourth-quarter filing as final. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
 
 Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 7, 2026.
 
@@ -57,7 +75,9 @@ Each line repeats a reading above.
 - Toast's article said telling Toast of an intention to leave is not enough: its own cancellation process has to be completed, ahead of the renewal date.
 - The article said the order and Merchant Agreement renew automatically for a further period unless notice is given. The period and the notice are under "Notice and fees Toast Payroll states" above.
 - Toast's year-end article said that when a company ended its Toast Payroll contract during the year, the new provider produces that year's W-2s.
-- No readable Toast page said how long a closed account's payroll records are kept, so the readings give no date to plan a download around.
+- Toast's FEIN removal article said the deactivation form has to reach Toast before the last day of the quarter of the final payroll; if it does not, Toast Payroll's monthly fees continue and Toast keeps filing.
+- The same article said that when a business closes or ends all its FEINs, access to Toast Payroll lasts 60 days into the following year, and more access can be bought monthly. That is the date to plan a download around.
+- Ending Toast Payroll does not end the Toast POS contract: Toast's form says the two are separate.
 - Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
@@ -74,25 +94,33 @@ Each line repeats a reading above.
 
 What Toast Payroll's own pages said about notice and fees:
 
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Toast Payroll?
 
 What Toast Payroll's own pages said about records and forms after a customer cancels:
 
+After the last filing Toast deactivates the FEIN; employee information and reports stay available, and Toast recommends gathering data before access ends. When the business closes or all its FEINs end, access lasts 60 days into the following year or ends after 60 days; more access can be bought monthly (price not stated). Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+
 Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
 Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
 
-Not stated: no readable Toast page says how long a closed account's payroll records are kept, or what an employer can still download after closing. Source: [support.toasttab.com/en/article/I-was-invoiced-but-my-acc...](https://support.toasttab.com/en/article/I-was-invoiced-but-my-account-is-closed-or-on-hold), read December 9, 2026.
-
 What Toast Payroll's own pages said about who files after a customer leaves:
+
+Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+
+Business not closing, with a new provider in the same year: Toast will not file or provide W-2s or annual returns. Business closing: Toast files all quarterly and annual returns through year end, provides W-2s, and marks the fourth-quarter filing as final. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
 
 Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 7, 2026.
 
 ### How much notice does Toast Payroll ask for?
 
 Toast Payroll's pages put notice and fees together, so the readings are the same ones:
+
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
