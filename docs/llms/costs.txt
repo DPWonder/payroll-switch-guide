@@ -156,6 +156,8 @@ Every line from ADP above links the page of ADP's it was read from. The pages re
 
 [Open ADP's own pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -280,6 +282,8 @@ Every line from Buddy Punch above links the page of Buddy Punch's it was read fr
 - [Buddy Punch: docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -406,6 +410,8 @@ Every line from Deel above links the page of Deel's it was read from. The pages 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -565,6 +571,8 @@ Every line from Gusto above links the page of Gusto's it was read from. The page
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -717,6 +725,8 @@ Every line from Justworks above links the page of Justworks's it was read from. 
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -851,6 +861,8 @@ Every line from OnPay above links the page of OnPay's it was read from. The page
 
 [Open OnPay's own pricing page](https://onpay.com/payroll/software/costs-pricing/). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -971,6 +983,8 @@ Every line from Patriot Software above links the page of Patriot Software's it w
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1090,6 +1104,8 @@ Every line from Paychex above links the page of Paychex's it was read from. The 
 
 [Open Paychex's own pricing page](https://www.paychex.com/payroll/compare-payroll-solutions). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -1172,6 +1188,8 @@ Every line from Paycom above links the page of Paycom's it was read from. The pa
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Paycom's own pricing page](https://www.paycom.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1276,6 +1294,8 @@ Every line from Paycor above links the page of Paycor's it was read from. The pa
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Paycor's own pricing page](https://www.paycor.com/plans-pricing/). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1401,6 +1421,8 @@ Every line from Paylocity above links the page of Paylocity's it was read from. 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Paylocity's own pricing page](https://www.paylocity.com/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1550,5 +1572,7 @@ Every line from QuickBooks Payroll above links the page of QuickBooks Payroll's 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.

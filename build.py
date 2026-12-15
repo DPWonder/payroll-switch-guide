@@ -1801,6 +1801,12 @@ def all_pages():
             pg["body"] = with_pair_table(pg["body"], pg["vs"], sides=("", ""))
         if pg.get("cost"):          # J: the provider's approved, disclosed referral link, else its own pricing page
             pg["cta"] = cost_cta(next(p for p in PROVIDERS if p["slug"] == pg["cost"]))
+            # J2, citation-to-click expert 2026-12-15: assistants quote a cost page's prices whole, so nobody needs to
+            # click; the calculator (your own headcount and plan) is what an answer cannot carry, and no cost page linked it.
+            if not pg.get("cta2") and "payroll-cost-calculator" in HAND:
+                pg["cta2"] = {"url": f"{SITE}payroll-cost-calculator/", "label": "Work out your own monthly cost (free calculator)",
+                              "note": "A page on this site, not a referral link: put in your headcount and see each provider's published price for it.",
+                              "sponsored": False, "key": "calculator"}
         if pg["slug"].endswith("-payroll-fees") or pg["slug"].endswith("-fees"):   # M: a fees page carries its provider's button too
             fp = next((p for p in PROVIDERS if pg["slug"] in (f"{p['slug']}-fees", f"{p['slug']}-payroll-fees")), None)
             if fp:

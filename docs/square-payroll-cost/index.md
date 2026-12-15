@@ -124,4 +124,6 @@ Every line from Square Payroll above links the page of Square Payroll's it was r
 
 [Open Square Payroll's own pricing page](https://squareup.com/us/en/payroll/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.

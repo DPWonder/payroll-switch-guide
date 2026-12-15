@@ -150,4 +150,6 @@ Every line from ADP above links the page of ADP's it was read from. The pages re
 
 [Open ADP's own pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.

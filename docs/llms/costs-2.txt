@@ -130,6 +130,8 @@ Every line from Remote above links the page of Remote's it was read from. The pa
 
 [Open Remote's own pricing page](https://remote.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -263,6 +265,8 @@ Every line from Rippling above links the page of Rippling's it was read from. Th
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -392,6 +396,8 @@ Every line from Square Payroll above links the page of Square Payroll's it was r
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Square Payroll's own pricing page](https://squareup.com/us/en/payroll/pricing). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -560,6 +566,8 @@ Every line from SurePayroll above links the page of SurePayroll's it was read fr
 
 [Open SurePayroll's own pricing page](https://www.surepayroll.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -655,6 +663,8 @@ Every line from Toast Payroll above links the page of Toast Payroll's it was rea
 
 [Open Toast Payroll's own pricing page](https://pos.toasttab.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -740,6 +750,8 @@ Every line from TriNet above links the page of TriNet's it was read from. The pa
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open TriNet's own pricing page](https://www.trinet.com/peo/pricing). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -837,5 +849,7 @@ Every line from Wave Payroll above links the page of Wave Payroll's it was read 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Wave Payroll's own pricing page](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
+
+[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.
