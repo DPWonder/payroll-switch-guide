@@ -1827,6 +1827,14 @@ def all_pages():
                 pg["cta"] = {"url": f"{SITE}{ap['page']}/", "label": f"Leaving {px['name']}? How a switch to {ap['name']} works, from its own pages",
                              "note": f"A page on this site, not a referral link. Its {ap['name']} button is a referral link and says so.",
                              "sponsored": False, "key": f"{ap['slug']}-to"}
+        # Q2, owner 2026-12-15: 13 of the 18 tested visitors 12-06..12-14 landed on a cancel page or the home page and
+        # none pressed; a cancel page's button opened another page here, and only that page had the referral button
+        # (two hops). A cancel page now also carries that provider's disclosed referral button itself, one hop.
+        if px and pg.get("cta") and not pg.get("cta2") and pg["slug"] not in NO_REF_PAGES:
+            ap2 = next((p for p in PROVIDERS if pg["cta"]["key"] in (f"{p['slug']}-pair", f"{p['slug']}-to")), None)
+            direct = ap2 and cta_for(ap2)
+            if direct and direct["sponsored"]:
+                pg["cta2"] = direct
         pg["title"] = expand(pg["title"], by_type)
         pg["description"] = expand(pg["description"], by_type)
         if not pg.get("keep_description"):    # titles helper 12-07: a page may keep its hand-written description

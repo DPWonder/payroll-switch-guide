@@ -238,6 +238,8 @@ Some provider buttons on this site are referral links. Each one says so beside t
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/)
 
+[Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
@@ -8267,7 +8269,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
 Checked: 2026-12-14
 
-On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 14, 2026, the day this page was last built, January 1, 2027 is 18 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 15, 2026, the day this page was last built, January 1, 2027 is 17 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## How long does Rippling say setup takes?
 
@@ -8325,7 +8327,7 @@ For more on year-end timing, see [What payroll switch offers expire before Janua
 
 ### Can I still switch to Rippling in time for a January 1, 2027 start?
 
-Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from December 14, 2026, January 1, 2027 is 18 calendar days away; against one to three weeks: Short end yes; long end no. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
+Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from December 15, 2026, January 1, 2027 is 17 calendar days away; against one to three weeks: Short end yes; long end no. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
 
 ### Does Rippling charge to get set up?
 
@@ -9725,9 +9727,9 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027?
 
-Counted from December 14, 2026, the day this page was last built, there are 18 calendar days to January 1, 2027, and 12 business days (Monday to Friday, December 15 to December 31, with December 25 off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+Counted from December 15, 2026, the day this page was last built, there are 17 calendar days to January 1, 2027, and 11 business days (Monday to Friday, December 16 to December 31, with December 25 off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
 
-| Provider | Shortest time its page states | Longest time its page states | Inside the 18 calendar days (12 business days) left? |
+| Provider | Shortest time its page states | Longest time its page states | Inside the 17 calendar days (11 business days) left? |
 |---|---|---|---|
 | [ADP](https://payrollswitchguide.com/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | Short end yes; long end not a number |
 | [Deel](https://payrollswitchguide.com/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | Short end yes; long end no |
@@ -16874,13 +16876,13 @@ Not stated on the pages read: how many days ADP takes to answer a written notice
 
 ## Worked example: ADP RUN to Gusto for a January 1, 2027 start {#jan1-worked-example}
 
-Counted from December 14, 2026, the day this page was last built. Being set up on Gusto in time and being free of ADP are two different dates, and the time between them is a third. Each line below comes from a dated reading of the provider's own page; the sums are this site's.
+Counted from December 15, 2026, the day this page was last built. Being set up on Gusto in time and being free of ADP are two different dates, and the time between them is a third. Each line below comes from a dated reading of the provider's own page; the sums are this site's.
 
 | What | The date, worked out | From |
 |---|---|---|
-| Gusto set up in time | Gusto's switch page says less than seven days; its offer page says switch within 2 weeks (Day 1 kickoff to Day 14 ready). January 1, 2027 is 18 calendar days away: Yes at both ends | [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers) and [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026 |
-| The earliest day the ADP RUN agreement can end | The RUN terms ask for at least 30 days' prior written notice. Notice sent on December 14, 2026 ends it no earlier than January 13, 2027. To end by January 1, 2027, notice had to go by December 2, 2026 | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), effective February 12, 2026, read December 12, 2026 |
-| The overlap | The earliest end falls 12 calendar days after January 1, 2027, so Gusto can be running payroll while the ADP agreement is still open. The terms say invoiced fees stay payable, and a client may owe maintenance fees for any 30-day period in which it processed no payroll (no amount given; not for digital purchasers of online payroll subscriptions) | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026 |
+| Gusto set up in time | Gusto's switch page says less than seven days; its offer page says switch within 2 weeks (Day 1 kickoff to Day 14 ready). January 1, 2027 is 17 calendar days away: Yes at both ends | [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers) and [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026 |
+| The earliest day the ADP RUN agreement can end | The RUN terms ask for at least 30 days' prior written notice. Notice sent on December 15, 2026 ends it no earlier than January 14, 2027. To end by January 1, 2027, notice had to go by December 2, 2026 | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), effective February 12, 2026, read December 12, 2026 |
+| The overlap | The earliest end falls 13 calendar days after January 1, 2027, so Gusto can be running payroll while the ADP agreement is still open. The terms say invoiced fees stay payable, and a client may owe maintenance fees for any 30-day period in which it processed no payroll (no amount given; not for digital purchasers of online payroll subscriptions) | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026 |
 
 ADP's pricing page FAQ says there is no long-term contract and you can cancel at any time; it does not mention notice ([ADP: RUN packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026). The two pages differ, and your own signed ADP agreement decides which applies. Ask ADP in writing the day your notice takes effect.
 

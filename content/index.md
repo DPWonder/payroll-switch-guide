@@ -3,6 +3,7 @@ title: What does each payroll provider say about switching to it?
 seo_title: How do I switch payroll providers?
 slug: index
 type: home
+button: planner
 dated: reading
 checked: 2026-12-02
 description: What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end forms and price, read and dated.
