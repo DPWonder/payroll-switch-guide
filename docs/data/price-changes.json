@@ -4,8 +4,8 @@
  "newest_reading": "December 14, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-price-changes/",
- "newest_change": "2026-12-12",
- "count": 31,
+ "newest_change": "2026-12-14",
+ "count": 40,
  "fields": {
   "date_observed": "the day the provider's page was read and showed the change",
   "old_value": "what the page said on the reading before (null: not shown before)",
@@ -13,6 +13,114 @@
   "source_url": "the provider's own page that was read"
  },
  "changes": [
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026.",
+   "source_url": "https://www.surepayroll.com/legal/disclaimer",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Banner still shows \"9 months free + free W-2s, start by 12/31\". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading.",
+   "source_url": "https://www.surepayroll.com",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.",
+   "source_url": "https://www.surepayroll.com/pricing-household",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
+   "source_url": "https://www.surepayroll.com/pricing",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: \"9 months free, ends 12/31\".",
+   "source_url": "https://www.surepayroll.com/small-business-payroll/",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility.",
+   "source_url": "https://www.surepayroll.com/pricing",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included.",
+   "source_url": "https://www.surepayroll.com/pricing",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.",
+   "source_url": "https://www.surepayroll.com/switch",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-14",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.",
+   "source_url": "https://www.surepayroll.com/switch",
+   "still_shown_on": "2026-12-14",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
   {
    "date_observed": "2026-12-12",
    "provider": "ADP",
@@ -249,7 +357,7 @@
    "old_value": "Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
    "new_value": "Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": null,
+   "still_shown_on": "2026-12-14",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -261,7 +369,7 @@
    "old_value": null,
    "new_value": "Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing-household",
-   "still_shown_on": null,
+   "still_shown_on": "2026-12-14",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -297,7 +405,7 @@
    "old_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Shown on the switch page; the main pricing page shows only Full Service and Full Service + SureHR.",
    "new_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": null,
+   "still_shown_on": "2026-12-14",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -345,7 +453,7 @@
    "old_value": null,
    "new_value": "Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": null,
+   "still_shown_on": "2026-12-14",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },

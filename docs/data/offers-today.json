@@ -254,6 +254,11 @@
      "value": "Banner still shows \"9 months free + free W-2s, start by 12/31\". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading.",
      "date_read": "2026-12-11",
      "source_url": "https://www.surepayroll.com"
+    },
+    {
+     "value": "Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: \"9 months free, ends 12/31\".",
+     "date_read": "2026-12-14",
+     "source_url": "https://www.surepayroll.com/small-business-payroll/"
     }
    ],
    "terms": [

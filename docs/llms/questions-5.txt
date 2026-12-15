@@ -602,6 +602,8 @@ Household pricing page: banner 'Get your FREE months when you start today' and '
 
 Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading. Source: [surepayroll.com](https://www.surepayroll.com), read December 11, 2026.
 
+Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: "9 months free, ends 12/31". Source: [surepayroll.com/small-business-payroll](https://www.surepayroll.com/small-business-payroll/), read December 14, 2026.
+
 ## Paylocity: offer for first payroll by December 31, 2026
 
 Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.

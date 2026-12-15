@@ -132,14 +132,14 @@ These totals add up each provider's listed base and per-person fee only; taxes, 
 
 The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)](https://payrollswitchguide.com/data/price-changes.csv), and every change, before and after, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
 
-- December 12, 2026: Justworks: now shown (plan): Payroll: $50/month base fee + $8/month per employee
-- December 12, 2026: Justworks: now shown (plan): PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA)
-- December 12, 2026: Justworks: now shown (plan): PEO Basic: $79/month per employee, no base fee
-- December 12, 2026: Justworks: now shown (plan): EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan)
-- December 12, 2026: Justworks: no longer shown (confirmed): Payroll: $50/month base fee + $8/month per employee
-- December 12, 2026: Justworks: no longer shown (confirmed): PEO Plus: $124/month per employee, no base fee
-- December 12, 2026: Justworks: no longer shown (confirmed): PEO Basic: $79/month per employee, no base fee
-- December 12, 2026: Justworks: no longer shown (confirmed): EOR: $599/month per employee, no base fee
+- December 14, 2026: SurePayroll: now shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
+- December 14, 2026: SurePayroll: now shown (plan): Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.
+- December 14, 2026: SurePayroll: now shown (plan): Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included.
+- December 14, 2026: SurePayroll: now shown (plan): Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility.
+- December 14, 2026: SurePayroll: now shown (offer): Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: "9 months free, ends 12/31".
+- December 14, 2026: SurePayroll: now shown (offer): Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.
+- December 14, 2026: SurePayroll: now shown (offer): Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.
+- December 14, 2026: SurePayroll: now shown (offer): Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading.
 
 ## Limited-time prices the providers state
 

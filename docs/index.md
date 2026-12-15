@@ -125,6 +125,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
+- [How do I switch from Paychex to Justworks?](https://payrollswitchguide.com/switch-from-paychex-to-justworks/)
 - [How do I switch from Paychex to Paycor?](https://payrollswitchguide.com/switch-from-paychex-to-paycor/)
 - [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
 - [How do I switch from Paycom to Justworks?](https://payrollswitchguide.com/switch-from-paycom-to-justworks/)

@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-paychex/
 Checked: 2026-12-13
+Updated: 2026-12-14
 
 On December 9, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
 
@@ -113,6 +114,7 @@ Leaving one, joining the other, from both providers' own pages:
 
 - [How do I switch from Paycor to Paychex?](https://payrollswitchguide.com/switch-from-paycor-to-paychex/)
 - [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/)
+- [How do I switch from Paychex to Justworks?](https://payrollswitchguide.com/switch-from-paychex-to-justworks/)
 - [How do I switch from Paychex to Paycor?](https://payrollswitchguide.com/switch-from-paychex-to-paycor/)
 - [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/)
 - [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)

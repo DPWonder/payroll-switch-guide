@@ -139,6 +139,7 @@ Cancelling Justworks, notice, fees, records and who files, in full: [How do I ca
 
 Leaving one, joining the other, from both providers' own pages:
 
+- [How do I switch from Paychex to Justworks?](https://payrollswitchguide.com/switch-from-paychex-to-justworks/)
 - [How do I switch from Paycom to Justworks?](https://payrollswitchguide.com/switch-from-paycom-to-justworks/)
 - [Rippling vs Justworks: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-justworks/)
 
