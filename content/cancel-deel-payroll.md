@@ -1,16 +1,17 @@
 ---
 title: How do I cancel Deel Payroll, and is there a fee?
+seo_title: How do I cancel Deel or delete my Deel account?
 slug: cancel-deel-payroll
 type: question
 dated: reading
-checked: 2026-12-02
+checked: 2026-12-15
 description: What Deel's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
 ---
 On {{pday:deel,leaving_how_to_cancel}}, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:deel,leaving_how_to_cancel}}
 
 This page states what Deel's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Deel agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Deel's public help pages cover closing a whole organization account. No article was found on ending Deel Payroll for a US entity alone, and Deel's Payroll Terms of Service could not be read. Notice, fees and who files afterwards were not stated on the pages that could be read, so a customer's own agreement with Deel is the document to read.
+To delete a Deel account: on December 15, 2026, Deel's help centre said only an organization admin can ask to delete (close) an organization account, that clients and employees ask Deel support to delete a personal account, and Deel's Terms of Service said any account can be ended by emailing team@deel.com. The same terms said a billing cycle already started cannot be cancelled or partly refunded, and that after an account ends there is no further access to what was in it. No article was found on ending Deel Payroll for a US entity alone, or on who files the year's W-2s afterwards, so a customer's own agreement with Deel is the document to read for those.
 
 What Deel's pages say about switching to it, with its prices, is on [How do I switch to Deel, and what does it need from my old provider?](/switch-to-deel/). What Deel's own pages show about its price, read every day, is on [How much does Deel cost per month?](/deel-payroll-cost/).
 

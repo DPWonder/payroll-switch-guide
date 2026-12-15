@@ -588,17 +588,29 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/cancel-deel-payroll/
 Checked: 2026-12-15
 
-On December 9, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
+On December 15, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Deleting (closing) a Deel organization account: 'Only organization admins can submit an organization account deletion request.' Deel checks eligibility when deletion is requested and shows each requirement as clear or blocking. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 15, 2026.
+
+Deleting a personal Deel account yourself is a contractors-only workflow: 'Clients and other employees must contact support to request their account deletion.' Deel says it is completely free to keep a Deel account. Source: [help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-...](https://help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-I-delete-my-account-on-Deel), read December 15, 2026.
+
+Deel's Terms of Service: 'You or the Business, as applicable, may request the termination of your Account at any time by contacting us via email at team@deel.com'; Deel 'shall close your Account as soon as reasonably practicable'. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
+
+Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
 
 Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
 
 Each line below is dated and links the Deel page it came from; where a page was silent or could not be read, this page says so. Your own Deel agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Deel's public help pages cover closing a whole organization account. No article was found on ending Deel Payroll for a US entity alone, and Deel's Payroll Terms of Service could not be read. Notice, fees and who files afterwards were not stated on the pages that could be read, so a customer's own agreement with Deel is the document to read.
+To delete a Deel account: on December 15, 2026, Deel's help centre said only an organization admin can ask to delete (close) an organization account, that clients and employees ask Deel support to delete a personal account, and Deel's Terms of Service said any account can be ended by emailing team@deel.com. The same terms said a billing cycle already started cannot be cancelled or partly refunded, and that after an account ends there is no further access to what was in it. No article was found on ending Deel Payroll for a US entity alone, or on who files the year's W-2s afterwards, so a customer's own agreement with Deel is the document to read for those.
 
 Switching to Deel: [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). Deel's price, read daily: [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/).
 
 ## How Deel says to cancel
+
+Deleting (closing) a Deel organization account: 'Only organization admins can submit an organization account deletion request.' Deel checks eligibility when deletion is requested and shows each requirement as clear or blocking. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 15, 2026.
+
+Deleting a personal Deel account yourself is a contractors-only workflow: 'Clients and other employees must contact support to request their account deletion.' Deel says it is completely free to keep a Deel account. Source: [help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-...](https://help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-I-delete-my-account-on-Deel), read December 15, 2026.
+
+Deel's Terms of Service: 'You or the Business, as applicable, may request the termination of your Account at any time by contacting us via email at team@deel.com'; Deel 'shall close your Account as soon as reasonably practicable'. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
 
 Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
 
@@ -606,11 +618,15 @@ Not stated: no help-centre article was found on ending Deel Payroll - US alone w
 
 ## Notice and fees Deel states
 
+Deel's Terms of Service: payment obligations for a billing cycle 'cannot be canceled after a billing cycle has commenced', and there is no partial refund for stopping before the end of a billing cycle; fees paid are non-refundable except as the terms or the law say. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
+
 Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 9, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Deel
+
+Deel's Terms of Service: 'Upon termination of your Account, you shall not have any further access to any Content that may be available through your Account.' The sentence sits in the section on Deel ending an account. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
 
 Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 9, 2026.
 
@@ -663,11 +679,15 @@ Each line repeats a reading above.
 
 What Deel's own pages said about notice and fees:
 
+Deel's Terms of Service: payment obligations for a billing cycle 'cannot be canceled after a billing cycle has commenced', and there is no partial refund for stopping before the end of a billing cycle; fees paid are non-refundable except as the terms or the law say. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
+
 Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 9, 2026.
 
 ### Can I still get W-2s after cancelling Deel?
 
 What Deel's own pages said about records and forms after a customer cancels:
+
+Deel's Terms of Service: 'Upon termination of your Account, you shall not have any further access to any Content that may be available through your Account.' The sentence sits in the section on Deel ending an account. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
 
 Workers: Deel says terminated employees keep access to their Deel account indefinitely, free of charge, because accounts are not tied to employment. They need a personal email as the login so access is not lost. The article is about a worker leaving a job, not an employer leaving Deel. Source: [help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination), read December 9, 2026.
 
@@ -682,6 +702,8 @@ Not stated: no Deel help-centre article found says who files the quarter's retur
 ### How much notice does Deel ask for?
 
 Deel's pages put notice and fees together, so the readings are the same ones:
+
+Deel's Terms of Service: payment obligations for a billing cycle 'cannot be canceled after a billing cycle has commenced', and there is no partial refund for stopping before the end of a billing cycle; fees paid are non-refundable except as the terms or the law say. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
 
 Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 9, 2026.
 

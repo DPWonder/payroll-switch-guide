@@ -32,8 +32,8 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-deel-payroll": {
-  "hash": "1ae1518c21d6403a32d88d46a75eb0fc",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "24a995ad42e2050cefc2a61eb000ede9",
+  "modified": "2026-12-15T13:00:15-08:00"
  },
  "cancel-gusto-payroll": {
   "hash": "42df91b6294df1ed1629f2871dc9230b",
@@ -104,7 +104,7 @@
   "modified": "2026-12-09T09:46:53-08:00"
  },
  "deel-payroll-cost": {
-  "hash": "c31904e8cc6d95c4426616e298f5bed7",
+  "hash": "84ac8c89eb8ba2f67909020e8bd79dd3",
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "difference-between-a-payroll-provider-a-peo-and-a-cpeo": {
@@ -160,7 +160,7 @@
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "how-long-to-keep-payroll-records": {
-  "hash": "2a0f42fa26e7d966ad1bfc4e5a1fb886",
+  "hash": "465540688cab4846ede1d1ef2a87926d",
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "how-much-are-payroll-taxes": {
@@ -276,7 +276,7 @@
   "modified": "2026-12-14T22:06:56-08:00"
  },
  "payroll-provider-cancellation-notice": {
-  "hash": "d0829930101b5f5b7f268dc59f4b00a7",
+  "hash": "eec9bc824dc17f19cedaff03b8a5cc68",
   "modified": "2026-12-15T12:53:54-08:00"
  },
  "payroll-provider-programs-for-accountants-and-bookkeepers": {
@@ -328,7 +328,7 @@
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "rippling-vs-deel": {
-  "hash": "40afbfa16357e7ba731fe8b4fc8eee50",
+  "hash": "371d5d627d243b240260ddfe77589176",
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "rippling-vs-gusto": {
@@ -460,11 +460,11 @@
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-deel-to-remote": {
-  "hash": "dd6bba8095e2c26e3f4788ba265dd942",
+  "hash": "238029fc76e1831109f3a0a234517bae",
   "modified": "2026-12-12T22:14:54-08:00"
  },
  "switch-from-deel-to-rippling": {
-  "hash": "0be410f988c8d7b83c8b6d8ab56a6a9d",
+  "hash": "74e588ade9d8d77dfcef8f01960c4fa4",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-gusto-to-adp": {
@@ -680,7 +680,7 @@
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-to-deel": {
-  "hash": "5dd9f31d1ddb97697c2ab468816a7637",
+  "hash": "e3ddcd3dca5fa27572eb9e9241dc501b",
   "modified": "2026-12-08T13:52:42-08:00"
  },
  "switch-to-gusto": {
