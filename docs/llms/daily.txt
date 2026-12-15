@@ -58,6 +58,15 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 - **Offers and limited-time prices.** A discount for new or switching customers is not applied here; offers a provider states on its own page, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 - **Your quote.** The price a business pays is the one in its own quote or agreement with the provider.
 
+## Put this calculator on your own page
+
+Accountants, bookkeepers and anyone writing for small employers may show this calculator on their own page, free. Paste these lines where it should appear. It updates itself when a provider's listed price changes, carries no partner link and no tracking, and the line under it says where it comes from.
+
+```html
+<iframe src="https://payrollswitchguide.com/embed/payroll-cost-calculator/" title="Payroll cost calculator" width="100%" height="720" style="border:1px solid #ccc" loading="lazy"></iframe>
+<p><a href="https://payrollswitchguide.com/payroll-cost-calculator/">Payroll cost calculator</a> by Payroll Switch Guide: each provider's listed price, read on its own pricing page.</p>
+```
+
 ## Quick answers
 
 ### How much does payroll cost per employee each month?

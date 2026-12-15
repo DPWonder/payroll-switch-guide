@@ -3005,6 +3005,38 @@ def write_feeds(pages, data):
         "changes": [{k: v for k, v in r.items() if k != "provider_slug"} for r in log]}, ensure_ascii=False, indent=1) + "\n")
 
 
+EMBED_SLUG = "embed/payroll-cost-calculator"
+
+
+def write_embed():
+    """/embed/payroll-cost-calculator/ (2026-12-15, outside links): the calculator alone, for another site's iframe. The
+    tool is cut from the built calculator page, so its plan lines are the same readings. noindex, canonical to the full
+    page, in no sitemap or list; every link opens in a new tab; no partner link and no analytics inside."""
+    src = (OUT / "payroll-cost-calculator" / "index.html")
+    if not src.exists():
+        return
+    page = src.read_text()
+    a = page.find('<div id="calc"')
+    b = page.find("<script>window.CALC=", a)
+    c = page.find("</script>", page.find("<script>", page.find("</script>", b) + 9)) + 9
+    if a < 0 or b < 0 or c < 9:
+        raise SystemExit("embed: the calculator tool was not found in /payroll-cost-calculator/")
+    tool = page[a:c]
+    full = f"{SITE}payroll-cost-calculator/"
+    day = long(max(r["date_read"] for p in PROVIDERS for r, *_ in listed_rates(p["slug"])))
+    d = OUT / EMBED_SLUG
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(
+        f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n<title>Payroll cost calculator</title>\n'
+        f'<meta name="robots" content="noindex">\n<link rel="canonical" href="{full}">\n'
+        f'<meta name="viewport" content="width=device-width, initial-scale=1">\n<base target="_blank">\n'
+        f'<link rel="stylesheet" href="{BASE}style.css">\n<style>body{{margin:0;padding:12px}}#calc{{margin:0}}</style>\n'
+        f'</head><body><main class="prose">{tool}\n'
+        f'<p class="pl-note">Each provider\'s listed monthly base fee and per-person fee, read on its own pricing page '
+        f'(newest reading {day}). <a href="{full}">Payroll cost calculator</a> by Payroll Switch Guide.</p>'
+        f'</main></body></html>\n')
+
+
 def main():
     pub_path, mod_path = ROOT / "published.json", ROOT / "modified.json"
     published = json.loads(pub_path.read_text()) if pub_path.exists() else {}
@@ -3055,6 +3087,7 @@ def main():
             f'<link rel="canonical" href="{to}">\n'
             f'<meta http-equiv="refresh" content="0; url={to}">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             f'</head><body><p>This page is now part of <a href="{to}">{title}</a>.</p></body></html>\n')
+    write_embed()
     pub_path.write_text(json.dumps(published, indent=1, sort_keys=True) + "\n")
     mod_path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     shutil.copy(ROOT / "style.css", OUT / "style.css")
