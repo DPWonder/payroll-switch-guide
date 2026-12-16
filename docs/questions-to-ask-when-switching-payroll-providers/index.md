@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/
 Checked: 2026-12-08
+Updated: 2026-12-15
 
 On December 8, 2026, the IRS page on outsourcing payroll duties said the employer stays ultimately responsible for depositing and paying federal tax even when a third party does the work, and may be held personally liable for certain unpaid federal taxes if the third party does not pay ([IRS, Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)).
 
@@ -112,6 +113,14 @@ IRS Tax Tip 2023-65, read on December 8, 2026, says a reporting agent must depos
 ### Can I use my payroll company's address as my IRS address?
 
 The IRS page on outsourcing payroll duties, read on December 8, 2026, strongly suggests not changing the address of record to the payroll provider's, because the IRS writes to the address of record and the change may significantly limit the employer's ability to be told about tax matters involving its business. IRS Publication 15 names Form 8822-B as the form used to change a business address.
+
+## If you've worked through these questions and are ready to compare providers
+
+Requesting a demo from a provider is a direct way to get answers to the questions above. Rippling lets employers request a demo that covers live pricing, setup timeline and what access the employer keeps during and after the transition.
+
+[Request a Rippling demo](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
+
+This is a referral link. If your business books a demo with Rippling or becomes a Rippling customer after using it, the owner of this site may earn a fee from Rippling. The facts on this page are read from Rippling's own pages either way.
 
 ## Sources
 
