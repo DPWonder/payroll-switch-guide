@@ -95,6 +95,8 @@ Each provider handles tax filings for the payroll it processed: the old one cove
 
 SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
+Year-end W-2 and 1099-NEC forms billed annually at $50 base fee plus $5 per form. Confirmed unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+
 What every provider's pages say about year-end forms is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 
 ## When one of the forms comes from a PEO

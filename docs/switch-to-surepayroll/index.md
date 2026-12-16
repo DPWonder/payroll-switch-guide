@@ -1,7 +1,7 @@
 # How do I switch to SurePayroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
-Checked: 2026-12-14
+Checked: 2026-12-15
 
 On December 9, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
@@ -73,6 +73,8 @@ Each provider handles tax filings for the payroll it processed: the old one cove
 
 SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
+Year-end W-2 and 1099-NEC forms billed annually at $50 base fee plus $5 per form. Confirmed unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+
 Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
 ## Other things SurePayroll's pages say about switching
@@ -102,6 +104,8 @@ Household pricing page: banner 'Get your FREE months when you start today' and '
 Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading. Source: [surepayroll.com](https://www.surepayroll.com), read December 11, 2026.
 
 Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: "9 months free, ends 12/31". Source: [surepayroll.com/small-business-payroll](https://www.surepayroll.com/small-business-payroll/), read December 14, 2026.
+
+Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
 
 Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
 

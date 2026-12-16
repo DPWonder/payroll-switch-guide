@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/buddy-punch-payroll-cost/
 Checked: 2026-12-15
 
-On December 9, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pricing/) showed these prices: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. (That line is from [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 9, 2026.) Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
+On December 9, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pricing/) showed these prices: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. (That line is from [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 9, 2026.) Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. All 6 lines read from Buddy Punch's pages about its plans and prices are in the table below, each with the day it was read.
 
 Two costs sit outside those prices and matter most to an employer that might leave later. Buddy Punch's [payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) lists $300 for "tax returns filed for employers no longer using the service", and its [cancel help article](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account) says that after the paid period ends you cannot view or export your data yourself, with data kept up to 12 months (both read December 7, 2026). Details are under "costs of arriving and leaving" below.
 
@@ -20,16 +20,30 @@ Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need
 | Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. | December 9, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/) |
 | Payroll (as shown on the payroll product page): $39/month base + $6/month per user. | December 9, 2026 | [buddypunch.com/payroll](https://buddypunch.com/payroll/) |
 | Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. | December 9, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/) |
+| Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/) |
+| Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [buddypunch.com/payroll](https://buddypunch.com/payroll/) |
+| Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99, Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Confirmed unchanged. | December 15, 2026 | [buddypunch.com/pricing](https://buddypunch.com/pricing/) |
 
 ## How has Buddy Punch's published price changed?
 
-This site has read Buddy Punch's pages on 3 days, from December 7, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Buddy Punch's pages changed between those readings.
+This site has read Buddy Punch's pages on 4 days, from December 7, 2026 to December 15, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+
+- December 15, 2026: now shown (plan): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99, Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Confirmed unchanged.
+- December 15, 2026: now shown (plan): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month
+- December 15, 2026: now shown (plan): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Confirmed unchanged from 2026-12-09.
+- December 15, 2026: now shown (plan): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month
+- December 15, 2026: now shown (plan): Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Confirmed unchanged from 2026-12-09.
+- December 15, 2026: now shown (plan): Payroll (as shown on the payroll product page): $39/month base + $6/month per user
+- December 15, 2026: now shown (offer): 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated.
+- December 15, 2026: now shown (offer): 14 days free trial, no credit card required. No change. Annual prices confirmed: Starter $4.99, Pro $6.99, Advanced $12.99/user/mo + $19 base. Payroll add-on $8/user/mo + $49 base. Partner landing page returns 200.
+- December 15, 2026: no longer shown (confirmed): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $
+- December 15, 2026: no longer shown (confirmed): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Buddy Punch states
 
-**Limited-time price.** Buddy Punch's pages read on December 13, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
+**Limited-time price.** Buddy Punch's pages read on December 15, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
 
@@ -83,10 +97,16 @@ Payroll (as shown on the payroll product page): $39/month base + $6/month per us
 
 Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
 
+Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Confirmed unchanged from 2026-12-09. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 15, 2026.
+
+Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Confirmed unchanged from 2026-12-09. Source: [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 15, 2026.
+
+Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99, Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Confirmed unchanged. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 15, 2026.
+
 At the listed rate, Buddy Punch's listed base fee plus its per-person fee comes to:
 
-- **Payroll add-on** ($49 base + $8 per person): 5 people $89, 10 people $129, 25 people $249 a month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
-- **Payroll** ($39 base + $6 per person): 5 people $69, 10 people $99, 25 people $189 a month. Source: [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 9, 2026.
+- **Payroll add-on** ($49 base + $8 per person): 5 people $89, 10 people $129, 25 people $249 a month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 15, 2026.
+- **Payroll** ($39 base + $6 per person): 5 people $69, 10 people $99, 25 people $189 a month. Source: [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 15, 2026.
 
 These lines add up Buddy Punch's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -100,7 +120,7 @@ Payroll built into the Buddy Punch time clock: hours and time off imported from 
 
 What Buddy Punch's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Buddy Punch's pages read on December 13, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
+**Limited-time price.** Buddy Punch's pages read on December 15, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
 

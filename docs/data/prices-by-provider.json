@@ -188,6 +188,11 @@
      "value": "Payroll Essentials (base plan): $49/month base + $6/month per worker. Confirmed unchanged from 2026-12-09.",
      "date_read": "2026-12-11",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
+    },
+    {
+     "value": "Base plan: $49/month base + $6 per worker/month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://onpay.com/payroll/pricing/"
     }
    ],
    "note": null,
@@ -239,6 +244,16 @@
      "value": "Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09.",
      "date_read": "2026-12-11",
      "source_url": "https://squareup.com/us/en/payroll"
+    },
+    {
+     "value": "Full-service payroll: $35/mo + $6 monthly fee per person paid. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://squareup.com/us/en/payroll"
+    },
+    {
+     "value": "Contractor-only payroll: $6/mo per person paid (no base fee). Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://squareup.com/us/en/payroll"
     }
    ],
    "note": null,
@@ -256,6 +271,16 @@
     {
      "value": "Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.",
      "date_read": "2026-12-09",
+     "source_url": "https://www.patriotsoftware.com/pricing/"
+    },
+    {
+     "value": "Basic Payroll: $17/month base + $4 per worker paid per month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.patriotsoftware.com/pricing/"
+    },
+    {
+     "value": "Full Service Payroll: $37/month base + $5 per worker paid per month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
      "source_url": "https://www.patriotsoftware.com/pricing/"
     }
    ],
@@ -285,6 +310,26 @@
      "value": "Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.",
      "date_read": "2026-12-09",
      "source_url": "https://www.surepayroll.com/switch"
+    },
+    {
+     "value": "Full Service plan (most popular, in promo pricing section): $29/mo + $7 per employee. Payroll taxes filed and deposited, award-winning support, W-2/1099, unlimited runs, 2-day direct deposit.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.surepayroll.com/pricing"
+    },
+    {
+     "value": "Full Service plan (standard pricing section): $39/mo + $7 per employee. Same features as promo section.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.surepayroll.com/pricing"
+    },
+    {
+     "value": "No Tax Filing / Self Service plan: $20/mo + $4 per employee (promo section) or $29/mo + $4 per employee (standard section). Customer responsible for filing and depositing all payroll taxes.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.surepayroll.com/pricing"
+    },
+    {
+     "value": "Full Service + SureHR bundle: $49/mo + $7 per employee. Adds employment law platform (SureHR) to Full Service payroll.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.surepayroll.com/pricing"
     }
    ],
    "note": null,
@@ -399,6 +444,31 @@
      "value": "Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09.",
      "date_read": "2026-12-11",
      "source_url": "https://remote.com/pricing"
+    },
+    {
+     "value": "Global Payroll: starting at $19/employee/month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://remote.com/pricing"
+    },
+    {
+     "value": "PEO (US): starting at $99/employee/month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://remote.com/pricing"
+    },
+    {
+     "value": "Employer of Record: starting at $599/employee/month for annual contracts. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://remote.com/pricing"
+    },
+    {
+     "value": "Contractor Management: starting at $29/contractor/month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://remote.com/pricing"
+    },
+    {
+     "value": "Contractor of Record: starting at $325/contractor/month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://remote.com/pricing"
     }
    ],
    "note": null,
@@ -426,6 +496,31 @@
     {
      "value": "Complete +ASO: no price shown on the plan card; pricing is given through the request form.",
      "date_read": "2026-12-09",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    },
+    {
+     "value": "Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price).",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    },
+    {
+     "value": "Essential: $149/month + $6 per employee per month (pricing form) / $7 per employee per month (plan card; discrepancy may reflect page variant). CHANGED from 2026-12-09 (previously showed no price).",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    },
+    {
+     "value": "COR (Core): $199/month + $8 per employee per month (plan card). CHANGED from 2026-12-09 (previously showed no price).",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    },
+    {
+     "value": "Complete: $199/month + $7 per employee per month (pricing form). CHANGED from 2026-12-09 (previously showed no price). Complete + ASO shown as most popular.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.paycor.com/plans-pricing/small-business/"
+    },
+    {
+     "value": "HCM (highest tier): $199/month + $12 per employee per month (pricing form). CHANGED from 2026-12-09.",
+     "date_read": "2026-12-15",
      "source_url": "https://www.paycor.com/plans-pricing/small-business/"
     }
    ],
@@ -506,6 +601,21 @@
     {
      "value": "Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month",
      "date_read": "2026-12-09",
+     "source_url": "https://buddypunch.com/pricing/"
+    },
+    {
+     "value": "Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://buddypunch.com/pricing/"
+    },
+    {
+     "value": "Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Confirmed unchanged from 2026-12-09.",
+     "date_read": "2026-12-15",
+     "source_url": "https://buddypunch.com/payroll/"
+    },
+    {
+     "value": "Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99, Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Confirmed unchanged.",
+     "date_read": "2026-12-15",
      "source_url": "https://buddypunch.com/pricing/"
     }
    ],

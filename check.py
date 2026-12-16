@@ -176,8 +176,8 @@ for p in pages:
         continue
     # the reader's words: not the code inside a link tag, not the required "Referral link beside X:" disclosure lines
     words = len(re.sub(r"(?m)^Referral link beside .*$", " ", re.sub(r"<[^>]+>", " ", body)).split())
-    # tracker pages expand full provider-data tables and may exceed 4500; allow up to 6000 for them
-    max_words = 6000 if p.get("type") == "tracker" else 4500
+    # tracker pages expand full provider-data tables and a growing changelog; allow up to 9000 for them
+    max_words = 9000 if p.get("type") == "tracker" else 4500
     if words < 300 or words > max_words:
         bad(f"{words} words (300 to {max_words})")
     first = body.split("\n\n", 1)[0]

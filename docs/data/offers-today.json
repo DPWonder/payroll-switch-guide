@@ -145,6 +145,11 @@
      "value": "No new-customer offer on pricing page today (Dec 11). Plans start at $8 per employee per month plus a monthly base fee; custom quote. Small-businesses landing page returns 200. No change from Dec 9.",
      "date_read": "2026-12-11",
      "source_url": "https://www.rippling.com/pricing"
+    },
+    {
+     "value": "Startup offer (6 months free for VC-backed startups) still referenced in pricing page FAQ text. No other general offer visible.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.rippling.com/pricing"
     }
    ],
    "terms": [
@@ -259,6 +264,11 @@
      "value": "Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: \"9 months free, ends 12/31\".",
      "date_read": "2026-12-14",
      "source_url": "https://www.surepayroll.com/small-business-payroll/"
+    },
+    {
+     "value": "Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged.",
+     "date_read": "2026-12-15",
+     "source_url": "https://www.surepayroll.com/pricing"
     }
    ],
    "terms": [

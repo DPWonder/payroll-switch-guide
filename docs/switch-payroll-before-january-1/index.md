@@ -37,6 +37,8 @@ Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed:
 
 Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: "9 months free, ends 12/31". Source: [surepayroll.com/small-business-payroll](https://www.surepayroll.com/small-business-payroll/), read December 14, 2026.
 
+Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+
 ## Paylocity: offer for first payroll by December 31, 2026
 
 Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.

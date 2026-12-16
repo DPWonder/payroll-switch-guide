@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/patriot-payroll-cost/
 Checked: 2026-12-15
 
-On December 9, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
+On December 9, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. Basic Payroll: $17/month base + $4 per worker paid per month. Confirmed unchanged from 2026-12-09. (That line is from [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 15, 2026.) All 4 lines read from Patriot Software's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Patriot Software page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Patriot Software, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -17,11 +17,22 @@ Switching to Patriot Software: [How do I switch to Patriot Software, and what do
 |---|---|---|
 | Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. | December 9, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
 | Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. | December 9, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
+| Basic Payroll: $17/month base + $4 per worker paid per month. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
+| Full Service Payroll: $37/month base + $5 per worker paid per month. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/) |
 
 ## How has Patriot Software's published price changed?
 
-This site has read Patriot Software's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+This site has read Patriot Software's pages on 10 days, from December 2, 2026 to December 15, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
 
+- December 15, 2026: now shown (plan): Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
+- December 15, 2026: now shown (plan): Full Service Payroll: $37/month base + $5 per worker paid per month. Confirmed unchanged from 2026-12-09.
+- December 15, 2026: now shown (plan): Basic Payroll: $17/month base + $4 per worker paid per month. Confirmed unchanged from 2026-12-09.
+- December 15, 2026: now shown (plan): Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes.
+- December 15, 2026: now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.
+- December 15, 2026: now shown (offer): 30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee.
+- December 15, 2026: now shown (offer): 30 days free + 50% off for 3 months still showing. Basic Payroll $17/mo + $4/worker; Full Service $37/mo + $5/worker. 50% promo prices: $8.50 and $18.50 base. Partner landing page returns 200. No change from Dec 9.
+- December 15, 2026: no longer shown (confirmed): Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state, and local payroll tax filings and payments.
+- December 15, 2026: no longer shown (confirmed): Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Features: free direct deposit, employee portal, unlimited payrolls, auto payroll, pay contractors, free health
 - December 3, 2026: now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
@@ -29,6 +40,8 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 ## Any limited-time price or offer Patriot Software states
 
 **Limited-time price.** Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+
+30 days free + 50% off for 3 months still active. Promotional: Basic $8.50/mo + $2/employee; Full Service $18.50/mo + $2.50/employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 15, 2026.
 
 **Offer for new or switching customers.** 30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
 
@@ -70,10 +83,14 @@ Basic Payroll: $17/month base + $4 per worker paid per month (employees and cont
 
 Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
 
+Basic Payroll: $17/month base + $4 per worker paid per month. Confirmed unchanged from 2026-12-09. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 15, 2026.
+
+Full Service Payroll: $37/month base + $5 per worker paid per month. Confirmed unchanged from 2026-12-09. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 15, 2026.
+
 At the listed rate, Patriot Software's listed base fee plus its per-person fee comes to:
 
-- **Basic Payroll** ($17 base + $4 per person): 5 people $37, 10 people $57, 25 people $117 a month. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
-- **Full Service Payroll** ($37 base + $5 per person): 5 people $62, 10 people $87, 25 people $162 a month. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+- **Basic Payroll** ($17 base + $4 per person): 5 people $37, 10 people $57, 25 people $117 a month. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 15, 2026.
+- **Full Service Payroll** ($37 base + $5 per person): 5 people $62, 10 people $87, 25 people $162 a month. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 15, 2026.
 
 These lines add up Patriot Software's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -92,6 +109,8 @@ Pricing page says no setup fees or other hidden fees; free payroll setup assista
 What Patriot Software's own pages showed on the day they were read. An offer can end or change after that day.
 
 **Limited-time price.** Regular prices are struck through next to half-price figures for the "current" 30 days free + 50% off for 3 months offer. Not labelled limited-time; no end date given. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+
+30 days free + 50% off for 3 months still active. Promotional: Basic $8.50/mo + $2/employee; Full Service $18.50/mo + $2.50/employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 15, 2026.
 
 **Offer for new or switching customers.** 30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
 

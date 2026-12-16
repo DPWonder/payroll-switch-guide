@@ -1,7 +1,7 @@
 # How do I switch to OnPay, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-onpay/
-Checked: 2026-12-13
+Checked: 2026-12-15
 
 On December 9, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
 
@@ -160,6 +160,7 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 - [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 9, 2026)
 - [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 9, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 9, 2026)
+- [OnPay: onpay.com/payroll/pricing](https://onpay.com/payroll/pricing/) (read December 15, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) (read December 9, 2026)
 - [OnPay: onpay.com/terms-of-service](https://onpay.com/terms-of-service/) (read December 9, 2026)
 - [OnPay: onpay.com/payroll/software](https://onpay.com/payroll/software/) (read December 9, 2026)

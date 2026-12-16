@@ -1,7 +1,7 @@
 # How do I switch to Paycor, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycor/
-Checked: 2026-12-13
+Checked: 2026-12-15
 
 On December 9, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 
@@ -63,9 +63,9 @@ Paycor is now a standalone business unit of Paychex, Inc.; Paycor customers stay
 
 Article advises checking old contract for notice requirements and early termination fees and keeping access to export historical data. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
 
-## What Paycor charges, as its pricing page showed on December 9, 2026
+## What Paycor charges, as its pricing page showed on December 15, 2026
 
-Basic: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price). Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 15, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

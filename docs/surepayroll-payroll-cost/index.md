@@ -3,13 +3,13 @@
 Source: https://payrollswitchguide.com/surepayroll-payroll-cost/
 Checked: 2026-12-15
 
-On December 9, 2026, SurePayroll's own [pricing page](https://www.surepayroll.com/pricing) showed these prices: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. (That line is from [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 9, 2026.) All 4 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
+On December 9, 2026, SurePayroll's own [pricing page](https://www.surepayroll.com/pricing) showed these prices: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. (That line is from [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 9, 2026.) All 8 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the SurePayroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with SurePayroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). Cancelling it, notice and end fees: [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
-## SurePayroll's plans and prices, in its own terms: Full Service, Full Service payroll + SureHR and Household Payroll
+## SurePayroll's plans and prices, in its own terms: Full Service, Full Service payroll + SureHR, Household Payroll, Full Service plan and Full Service + SureHR bundle
 
 **The page read.** Public small-business pricing page with dollar figures; household pricing is on a separate page (/pricing-household). Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
@@ -21,11 +21,20 @@ Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need
 | Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. | December 9, 2026 | [surepayroll.com/pricing](https://www.surepayroll.com/pricing) |
 | No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. | December 9, 2026 | [surepayroll.com/switch](https://www.surepayroll.com/switch) |
 | Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page. | December 9, 2026 | [surepayroll.com/switch](https://www.surepayroll.com/switch) |
+| Full Service plan (most popular, in promo pricing section): $29/mo + $7 per employee. Payroll taxes filed and deposited, award-winning support, W-2/1099, unlimited runs, 2-day direct deposit. | December 15, 2026 | [surepayroll.com/pricing](https://www.surepayroll.com/pricing) |
+| Full Service plan (standard pricing section): $39/mo + $7 per employee. Same features as promo section. | December 15, 2026 | [surepayroll.com/pricing](https://www.surepayroll.com/pricing) |
+| No Tax Filing / Self Service plan: $20/mo + $4 per employee (promo section) or $29/mo + $4 per employee (standard section). Customer responsible for filing and depositing all payroll taxes. | December 15, 2026 | [surepayroll.com/pricing](https://www.surepayroll.com/pricing) |
+| Full Service + SureHR bundle: $49/mo + $7 per employee. Adds employment law platform (SureHR) to Full Service payroll. | December 15, 2026 | [surepayroll.com/pricing](https://www.surepayroll.com/pricing) |
 
 ## How has SurePayroll's published price changed?
 
-This site has read SurePayroll's pages on 10 days, from December 2, 2026 to December 14, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+This site has read SurePayroll's pages on 11 days, from December 2, 2026 to December 15, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
 
+- December 15, 2026: now shown (plan): No Tax Filing / Self Service plan: $20/mo + $4 per employee (promo section) or $29/mo + $4 per employee (standard section). Customer responsible for filing and depositing all payroll taxes.
+- December 15, 2026: now shown (plan): Full Service plan (standard pricing section): $39/mo + $7 per employee. Same features as promo section.
+- December 15, 2026: now shown (plan): Full Service plan (most popular, in promo pricing section): $29/mo + $7 per employee. Payroll taxes filed and deposited, award-winning support, W-2/1099, unlimited runs, 2-day direct deposit.
+- December 15, 2026: now shown (plan): Full Service + SureHR bundle: $49/mo + $7 per employee. Adds employment law platform (SureHR) to Full Service payroll.
+- December 15, 2026: now shown (offer): Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged.
 - December 14, 2026: now shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
 - December 14, 2026: now shown (plan): Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.
 - December 14, 2026: now shown (plan): Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included.
@@ -41,10 +50,6 @@ This site has read SurePayroll's pages on 10 days, from December 2, 2026 to Dece
 - December 8, 2026: now shown (offer): Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.
 - December 8, 2026: no longer shown (offer): Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.
 - December 5, 2026: now shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
-- December 5, 2026: no longer shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Shown on the switch page; the main pricing page shows only Full Service and Full Service + SureHR.
-- December 4, 2026: now shown (plan): Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.
-- December 4, 2026: now shown (offer): Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.
-- December 4, 2026: no longer shown (offer): Site banner: 'GET 9 MONTHS FREE. START BY 12/31.' Page says 'Switch by Dec. 31 and get 9 months FREE': every alternating month is free during the first 18 months, with no commitment and cancel anytime. Links to the disclaimer page for terms.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -61,6 +66,8 @@ Household pricing page: banner 'Get your FREE months when you start today' and '
 Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading. Source: [surepayroll.com](https://www.surepayroll.com), read December 11, 2026.
 
 Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: "9 months free, ends 12/31". Source: [surepayroll.com/small-business-payroll](https://www.surepayroll.com/small-business-payroll/), read December 14, 2026.
+
+Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
 
 **Terms of the offer.** Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
 
@@ -84,6 +91,8 @@ Household pricing page, for household employers only: Nanny & Household Payroll,
 
 The household plan lists: state tax ID registration assistance; federal and state taxes filed and deposited automatically; unlimited payroll runs and free 2-day direct deposit; signature-ready Schedule H; free onboarding assistance; W-2 employees and 1099 contractors; payroll from a phone or on a schedule. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 9, 2026.
 
+Page appears to show two pricing sections side-by-side or as an A/B test: a promo section (Full Service $29/mo) and a standard section (Full Service $39/mo). Both sections display the 9-months-free offer. The 'Starting at' claim reads $29/month in one section and $39/month in another. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+
 ## Setup and implementation: who does it, and what SurePayroll says it costs
 
 Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge. The customer enters company, employee, tax ID and bank details and confirms accuracy before going live. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
@@ -103,6 +112,14 @@ Full Service: $29/month base + $7/month per employee. Payroll taxes filed and de
 Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
 No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 9, 2026.
+
+Full Service plan (most popular, in promo pricing section): $29/mo + $7 per employee. Payroll taxes filed and deposited, award-winning support, W-2/1099, unlimited runs, 2-day direct deposit. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+
+Full Service plan (standard pricing section): $39/mo + $7 per employee. Same features as promo section. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+
+No Tax Filing / Self Service plan: $20/mo + $4 per employee (promo section) or $29/mo + $4 per employee (standard section). Customer responsible for filing and depositing all payroll taxes. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+
+Full Service + SureHR bundle: $49/mo + $7 per employee. Adds employment law platform (SureHR) to Full Service payroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
 
 At the listed rate, SurePayroll's listed base fee plus its per-person fee comes to:
 
@@ -137,6 +154,8 @@ Household pricing page: banner 'Get your FREE months when you start today' and '
 Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading. Source: [surepayroll.com](https://www.surepayroll.com), read December 11, 2026.
 
 Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: "9 months free, ends 12/31". Source: [surepayroll.com/small-business-payroll](https://www.surepayroll.com/small-business-payroll/), read December 14, 2026.
+
+Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
 
 **Terms of the offer.** Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
 

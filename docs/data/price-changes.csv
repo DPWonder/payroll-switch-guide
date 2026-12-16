@@ -60,3 +60,79 @@ date,provider,change
 2026-12-14,surepayroll,now shown (plan): Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included.
 2026-12-14,surepayroll,"now shown (plan): Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page."
 2026-12-14,surepayroll,now shown (plan): No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.
+2026-12-15,rippling,"no longer shown (confirmed): Small-business page: Starting at $8 per user per month, plus a $40 per month base fee (shown on the small-business solutions page)."
+2026-12-15,rippling,now shown (offer): No new-customer offer on pricing page today (Dec 11). Plans start at $8 per employee per month plus a monthly base fee; custom quote. Small-businesses landing page returns 200. No change from Dec 9.
+2026-12-15,rippling,"now shown (offer): Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages."
+2026-12-15,rippling,now shown (offer): Startup offer (6 months free for VC-backed startups) still referenced in pricing page FAQ text. No other general offer visible.
+2026-12-15,rippling,"now shown (plan): No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote."
+2026-12-15,rippling,"now shown (plan): Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added."
+2026-12-15,onpay,no longer shown (confirmed): Payroll Essentials: $49/month base + $6/worker per month. First month free offer still showing.
+2026-12-15,onpay,now shown (offer): First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration.
+2026-12-15,onpay,now shown (offer): First month free offer still showing in navigation: Get one month free. Pricing page still shows $49 + $6 with no end date on the offer.
+2026-12-15,onpay,now shown (plan): Base plan: $49/month base + $6 per worker/month. Confirmed unchanged from 2026-12-09.
+2026-12-15,onpay,"now shown (plan): Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only"
+2026-12-15,onpay,"now shown (plan): Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker"
+2026-12-15,onpay,"now shown (plan): Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker"
+2026-12-15,onpay,"now shown (plan): Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker"
+2026-12-15,onpay,now shown (plan): Compliance Resources add-on: + $10/month base (no per-worker fee shown)
+2026-12-15,onpay,now shown (plan): HR add-on: + $15/month base and $2/month per worker
+2026-12-15,onpay,now shown (plan): Live HR Support add-on: + $65/month base (no per-worker fee shown)
+2026-12-15,onpay,now shown (plan): Payroll Essentials (base plan): $49/month base + $6/month per worker. Confirmed unchanged from 2026-12-09.
+2026-12-15,onpay,now shown (plan): Payroll Essentials (the one base plan): $49/month base + $6/month per worker
+2026-12-15,onpay,now shown (plan): Time Tracking add-on: + $15/month base and $4/month per worker
+2026-12-15,square-payroll,no longer shown (confirmed): Full-service payroll: $35/mo + $6/person. Contractors only: $6/mo per person. Unchanged.
+2026-12-15,square-payroll,now shown (plan): Contractor-only payroll: $6/mo per person paid (no base fee). Confirmed unchanged from 2026-12-09.
+2026-12-15,square-payroll,now shown (plan): Contractor-only payroll: $6/month per person paid (no base fee shown)
+2026-12-15,square-payroll,now shown (plan): Full-service payroll: $35/mo + $6 monthly fee per person paid. Confirmed unchanged from 2026-12-09.
+2026-12-15,square-payroll,now shown (plan): Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09.
+2026-12-15,square-payroll,now shown (plan): Full-service payroll: $35/month base + $6/month per person paid
+2026-12-15,patriot,"no longer shown (confirmed): Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Features: free direct deposit, employee portal, unlimited payrolls, auto payroll, pay contractors, free health"
+2026-12-15,patriot,"no longer shown (confirmed): Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state, and local payroll tax filings and payments."
+2026-12-15,patriot,now shown (offer): 30 days free + 50% off for 3 months still showing. Basic Payroll $17/mo + $4/worker; Full Service $37/mo + $5/worker. 50% promo prices: $8.50 and $18.50 base. Partner landing page returns 200. No change from Dec 9.
+2026-12-15,patriot,"now shown (offer): 30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee."
+2026-12-15,patriot,"now shown (offer): A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated."
+2026-12-15,patriot,now shown (plan): Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes.
+2026-12-15,patriot,now shown (plan): Basic Payroll: $17/month base + $4 per worker paid per month. Confirmed unchanged from 2026-12-09.
+2026-12-15,patriot,now shown (plan): Full Service Payroll: $37/month base + $5 per worker paid per month. Confirmed unchanged from 2026-12-09.
+2026-12-15,patriot,"now shown (plan): Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state."
+2026-12-15,surepayroll,now shown (offer): Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged.
+2026-12-15,surepayroll,now shown (plan): Full Service + SureHR bundle: $49/mo + $7 per employee. Adds employment law platform (SureHR) to Full Service payroll.
+2026-12-15,surepayroll,"now shown (plan): Full Service plan (most popular, in promo pricing section): $29/mo + $7 per employee. Payroll taxes filed and deposited, award-winning support, W-2/1099, unlimited runs, 2-day direct deposit."
+2026-12-15,surepayroll,now shown (plan): Full Service plan (standard pricing section): $39/mo + $7 per employee. Same features as promo section.
+2026-12-15,surepayroll,now shown (plan): No Tax Filing / Self Service plan: $20/mo + $4 per employee (promo section) or $29/mo + $4 per employee (standard section). Customer responsible for filing and depositing all payroll taxes.
+2026-12-15,remote,no longer shown (confirmed): Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month.
+2026-12-15,remote,now shown (offer): Remote says it will reimburse up to $500 per employee to help offset switching costs.
+2026-12-15,remote,"now shown (plan): Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company."
+2026-12-15,remote,"now shown (plan): Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee."
+2026-12-15,remote,now shown (plan): Contractor Management: starting at $29/contractor/month. Confirmed unchanged from 2026-12-09.
+2026-12-15,remote,now shown (plan): Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor.
+2026-12-15,remote,now shown (plan): Contractor of Record: starting at $325/contractor/month. Confirmed unchanged from 2026-12-09.
+2026-12-15,remote,"now shown (plan): Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity."
+2026-12-15,remote,now shown (plan): Employer of Record: starting at $599/employee/month for annual contracts. Confirmed unchanged from 2026-12-09.
+2026-12-15,remote,now shown (plan): Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09.
+2026-12-15,remote,"now shown (plan): Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity."
+2026-12-15,remote,now shown (plan): Global Payroll: starting at $19/employee/month. Confirmed unchanged from 2026-12-09.
+2026-12-15,remote,now shown (plan): PEO (US): starting at $99/employee/month. Confirmed unchanged from 2026-12-09.
+2026-12-15,remote,"now shown (plan): Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included."
+2026-12-15,paycor,no longer shown (confirmed): Basic/Essential/Core/Complete: no price shown; quote only. Under-50 page: Limited Time Offer 50% OFF for 6 months still showing.
+2026-12-15,paycor,"now shown (offer): Under-50 pricing page: ""Limited Time Offer: Get 50% OFF for 6 months"" for new customers still showing (confirmed Dec 11). No end date stated on page."
+2026-12-15,paycor,"now shown (offer): Under-50 pricing page: ""Limited Time Offer: Get 50% OFF for 6 months"" for new customers, repeated at the pricing request form as 50% off the first 6 months."
+2026-12-15,paycor,now shown (plan): Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price).
+2026-12-15,paycor,now shown (plan): Basic: no price shown on the plan card; pricing is given through the request form.
+2026-12-15,paycor,now shown (plan): COR (Core): $199/month + $8 per employee per month (plan card). CHANGED from 2026-12-09 (previously showed no price).
+2026-12-15,paycor,now shown (plan): Complete +ASO: no price shown on the plan card; pricing is given through the request form.
+2026-12-15,paycor,now shown (plan): Complete: $199/month + $7 per employee per month (pricing form). CHANGED from 2026-12-09 (previously showed no price). Complete + ASO shown as most popular.
+2026-12-15,paycor,now shown (plan): Cor: no price shown on the plan card; pricing is given through the request form.
+2026-12-15,paycor,now shown (plan): Essential: $149/month + $6 per employee per month (pricing form) / $7 per employee per month (plan card; discrepancy may reflect page variant). CHANGED from 2026-12-09 (previously showed no price).
+2026-12-15,paycor,now shown (plan): Essential: no price shown on the plan card; pricing is given through the request form.
+2026-12-15,paycor,now shown (plan): HCM (highest tier): $199/month + $12 per employee per month (pricing form). CHANGED from 2026-12-09.
+2026-12-15,buddy-punch,no longer shown (confirmed): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month
+2026-12-15,buddy-punch,"no longer shown (confirmed): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $"
+2026-12-15,buddy-punch,"now shown (offer): 14 days free trial, no credit card required. No change. Annual prices confirmed: Starter $4.99, Pro $6.99, Advanced $12.99/user/mo + $19 base. Payroll add-on $8/user/mo + $49 base. Partner landing page returns 200."
+2026-12-15,buddy-punch,"now shown (offer): 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated."
+2026-12-15,buddy-punch,now shown (plan): Payroll (as shown on the payroll product page): $39/month base + $6/month per user
+2026-12-15,buddy-punch,now shown (plan): Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Confirmed unchanged from 2026-12-09.
+2026-12-15,buddy-punch,now shown (plan): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month
+2026-12-15,buddy-punch,now shown (plan): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Confirmed unchanged from 2026-12-09.
+2026-12-15,buddy-punch,"now shown (plan): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month"
+2026-12-15,buddy-punch,"now shown (plan): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99, Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Confirmed unchanged."
