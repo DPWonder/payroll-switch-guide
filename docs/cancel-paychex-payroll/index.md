@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
 Checked: 2026-12-15
+Updated: 2026-12-16
 
 On December 15, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
@@ -76,6 +77,22 @@ Each line repeats a reading above.
 - For Paychex HR PEO, the terms tie the fees at the end to the notice given and to the end of a Term. The notice period is in the customer's signature packet.
 - Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
+## If the next provider is Rippling: its own setup time, beside Paychex's notice
+
+The Rippling button on this page is a disclosed referral link, labelled as one. Rippling's pricing page shows no plan table; it gives a price by quote after a demo request. This site has referral links with a few providers, ranks none of them, and reads each one's facts from its own pages either way. What Rippling's own pages state about how long a move takes, with the day each was read:
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+On a January 1 start, Rippling's own pages say this:
+
+No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+Rippling's own [guide to switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026, suggests at least one full parallel payroll (two is better), ideally about four weeks before go-live, with the last December pay period run on the old system. While that setup and any parallel run happen, Paychex's notice, under "Notice and fees Paychex states" above, runs on Paychex's own terms, so the two overlap. This page does not work out dates for any one business: Rippling's implementation team and the business's own Paychex agreement set them.
+
 ## Who should not switch now
 
 - An employer with a payroll still in progress in Paychex, or with a payday due before another way to pay employees is ready.
@@ -135,8 +152,8 @@ Every statement from Paychex above links the page of Paychex's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paychex? Paychex to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-paychex-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving Paychex? How a move to Rippling works, from its own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
 
-The full HTML page at [https://payrollswitchguide.com/cancel-paychex-payroll/](https://payrollswitchguide.com/cancel-paychex-payroll/) has a disclosed Gusto referral link.
+The full HTML page at [https://payrollswitchguide.com/cancel-paychex-payroll/](https://payrollswitchguide.com/cancel-paychex-payroll/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.

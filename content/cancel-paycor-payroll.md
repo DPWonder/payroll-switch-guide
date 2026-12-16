@@ -2,6 +2,7 @@
 title: How do I cancel Paycor payroll, and is there a fee?
 slug: cancel-paycor-payroll
 type: question
+demo: rippling
 dated: reading
 checked: 2026-12-05
 description: What Paycor's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
@@ -58,6 +59,18 @@ Each line repeats something in the readings above. None of it is advice.
 - The terms said information and reports can be downloaded before the termination date, and give a period of reporting access after it. The period is under the records heading above.
 - The terms said Paycor is not responsible for further payroll tax deposits or filings once the agreement ends, and that it may prepare outstanding tax forms and W-2s on request where the client has paid for that.
 - The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## If the next provider is Rippling: its own setup time, beside Paycor's notice
+
+The Rippling button on this page is a disclosed referral link, labelled as one. Rippling's pricing page shows no plan table; it gives a price by quote after a demo request. This site has referral links with a few providers, ranks none of them, and reads each one's facts from its own pages either way. What Rippling's own pages state about how long a move takes, with the day each was read:
+
+{{pfacts:rippling,time_stated}}
+
+On a January 1 start, Rippling's own pages say this:
+
+{{pfacts:rippling,jan1_cutoff}}
+
+Rippling's own [guide to switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026, suggests at least one full parallel payroll (two is better), ideally about four weeks before go-live, with the last December pay period run on the old system. While that setup and any parallel run happen, Paycor's notice, under "Notice and fees Paycor states" above, runs on Paycor's own terms, so the two overlap. This page does not work out dates for any one business: Rippling's implementation team and the business's own Paycor agreement set them.
 
 ## Who should not switch now
 

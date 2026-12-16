@@ -1816,6 +1816,19 @@ def all_pages():
         # on this site, not a referral link; that page carries the disclosed button). Counted as "<approved>-pair".
         cm = re.fullmatch(r"cancel-(.+?)(?:-payroll)?", pg["slug"])
         px = cm and next((p for p in PROVIDERS if p["slug"] in (cm.group(1), cm.group(1) + "-payroll")), None)
+        # Demo test, owner 2026-12-16 (Dom's goal of that day): a cancel page with "demo: <slug>" in its front matter
+        # carries that provider's disclosed referral button first (exactly as links.json issues it) and, second, this
+        # site's page on moving from the provider being left to it (the pair page if it is in search, else its
+        # switch-to page). Started on Paycor, Paychex and Paylocity, where search visitors already land.
+        dp = pg.get("demo") and next((p for p in PROVIDERS if p["slug"] == pg["demo"]), None)
+        if px and dp and not pg.get("cta") and LINKS.get(dp["slug"], {}).get("approved") and dp["slug"] != px["slug"]:
+            pg["cta"] = cta_for(dp)
+            pair = f"switch-from-{px['slug']}-to-{dp['slug']}"
+            inside = any(h["slug"] == pair and not is_noindex(h) for h in hand)
+            pg["cta2"] = {"url": f"{SITE}{pair if inside else dp['page']}/",
+                          "label": f"Leaving {px['name']}? How a move to {dp['name']} works, from its own pages",
+                          "note": f"A page on this site, not a referral link. Its {dp['name']} button is a referral link and says so.",
+                          "sponsored": False, "key": f"{dp['slug']}-{'pair' if inside else 'to'}"}
         if px and not pg.get("cta"):
             for ap in (p for p in PROVIDERS if LINKS.get(p["slug"], {}).get("approved")):
                 other = f"switch-from-{px['slug']}-to-{ap['slug']}"

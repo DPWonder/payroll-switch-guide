@@ -2,6 +2,7 @@
 title: How do I cancel Paylocity payroll, and is there a fee?
 slug: cancel-paylocity-payroll
 type: question
+demo: rippling
 dated: reading
 checked: 2026-12-02
 description: What Paylocity's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
@@ -58,6 +59,18 @@ Each line repeats something in the readings above. None of it is advice.
 - The terms said On-Demand Pay may be switched off ahead of the end date, and that leased timekeeping equipment goes back at the client's cost.
 - No public Paylocity page said who files the quarter's returns or the year's W-2s after a client leaves, which leaves that to be settled with Paylocity in writing.
 - The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## If the next provider is Rippling: its own setup time, beside Paylocity's notice
+
+The Rippling button on this page is a disclosed referral link, labelled as one. Rippling's pricing page shows no plan table; it gives a price by quote after a demo request. This site has referral links with a few providers, ranks none of them, and reads each one's facts from its own pages either way. What Rippling's own pages state about how long a move takes, with the day each was read:
+
+{{pfacts:rippling,time_stated}}
+
+On a January 1 start, Rippling's own pages say this:
+
+{{pfacts:rippling,jan1_cutoff}}
+
+Rippling's own [guide to switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026, suggests at least one full parallel payroll (two is better), ideally about four weeks before go-live, with the last December pay period run on the old system. While that setup and any parallel run happen, Paylocity's notice, under "Notice and fees Paylocity states" above, runs on Paylocity's own terms, so the two overlap. This page does not work out dates for any one business: Rippling's implementation team and the business's own Paylocity agreement set them.
 
 ## Who should not switch now
 

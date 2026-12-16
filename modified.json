@@ -52,20 +52,20 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "cancel-paychex-payroll": {
-  "hash": "306688edc5030a4d588c1ce1628e4a8a",
-  "modified": "2026-12-15T12:53:54-08:00"
+  "hash": "3bfcf12b1bc3a78b11ff8b30eed0fe41",
+  "modified": "2026-12-16T12:27:14-08:00"
  },
  "cancel-paycom-payroll": {
   "hash": "1a14e79ae05d5a0978ef113d6e58e48f",
   "modified": "2026-12-11T22:16:22-08:00"
  },
  "cancel-paycor-payroll": {
-  "hash": "fb17a73166f0c07603114dc9cca55f77",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "3fd6a4b65f63f21c35caccfdc46923d9",
+  "modified": "2026-12-16T12:27:14-08:00"
  },
  "cancel-paylocity-payroll": {
-  "hash": "739f1a2034ed75b7d2e10f11adcc884f",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "80d31e8141363d37b5cdb4c9e819e25d",
+  "modified": "2026-12-16T12:27:14-08:00"
  },
  "cancel-quickbooks-payroll": {
   "hash": "649d743721f5f996ce5b7b8105e0bd4c",
@@ -416,8 +416,8 @@
   "modified": "2026-12-14T22:06:56-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "e325baa7809ce1bad1c0a2ff7c40557b",
-  "modified": "2026-12-12T11:59:32-08:00"
+  "hash": "eb8ba34f9f3b8b8e13f90b0876ba86cb",
+  "modified": "2026-12-16T12:27:14-08:00"
  },
  "switch-from-adp-to-justworks": {
   "hash": "bb6744241880f6c1bb21019c27e19259",
@@ -760,8 +760,8 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-rippling-before-january-1": {
-  "hash": "4f9aaa9fc4da6ac49d5ab923abf74e95",
-  "modified": "2026-12-10T16:50:32-08:00"
+  "hash": "63b3604a88dba4f08fb20e479084ba8a",
+  "modified": "2026-12-16T12:27:14-08:00"
  },
  "switch-to-square-payroll": {
   "hash": "e4a6b3c5ef44e6ae2a834c4d077ed1e5",
@@ -852,8 +852,8 @@
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "45df8c4cfe7381994eebe16bb34ff538",
-  "modified": "2026-12-13T22:06:37-08:00"
+  "hash": "bff8f579963471e407e3faa38822464e",
+  "modified": "2026-12-16T12:27:14-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
   "hash": "5037d3b0dd36cca7989caa1ceaf7cbfb",

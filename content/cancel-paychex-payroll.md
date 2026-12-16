@@ -3,6 +3,7 @@ title: What is Paychex's cancellation policy, and how do I cancel Paychex payrol
 seo_title: What is Paychex's cancellation policy, and is there a fee?
 slug: cancel-paychex-payroll
 type: question
+demo: rippling
 dated: reading
 checked: 2026-12-15
 description: What Paychex's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
@@ -61,6 +62,18 @@ Each line repeats something in the readings above. None of it is advice.
 - Paychex's 401(k) services agreement said ending payroll services with Paychex does not end that agreement; it has its own 30 days' written notice.
 - For Paychex HR PEO, the terms tie the fees at the end to the notice given and to the end of a Term. The notice period is in the customer's signature packet.
 - The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## If the next provider is Rippling: its own setup time, beside Paychex's notice
+
+The Rippling button on this page is a disclosed referral link, labelled as one. Rippling's pricing page shows no plan table; it gives a price by quote after a demo request. This site has referral links with a few providers, ranks none of them, and reads each one's facts from its own pages either way. What Rippling's own pages state about how long a move takes, with the day each was read:
+
+{{pfacts:rippling,time_stated}}
+
+On a January 1 start, Rippling's own pages say this:
+
+{{pfacts:rippling,jan1_cutoff}}
+
+Rippling's own [guide to switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026, suggests at least one full parallel payroll (two is better), ideally about four weeks before go-live, with the last December pay period run on the old system. While that setup and any parallel run happen, Paychex's notice, under "Notice and fees Paychex states" above, runs on Paychex's own terms, so the two overlap. This page does not work out dates for any one business: Rippling's implementation team and the business's own Paychex agreement set them.
 
 ## Who should not switch now
 
