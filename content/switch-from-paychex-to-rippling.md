@@ -3,7 +3,7 @@ title: How do I switch from Paychex to Rippling?
 slug: switch-from-paychex-to-rippling
 type: question
 dated: reading
-checked: 2026-12-02
+checked: 2026-12-16
 description: How payroll history moves from Paychex to Rippling, by Rippling's own pages, then Paychex's notice, records and who files after you leave, each dated.
 ---
 On {{pday:rippling,history_migration}}, Rippling's own pages said this about moving payroll history over from another provider such as Paychex ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:rippling,history_migration}}
