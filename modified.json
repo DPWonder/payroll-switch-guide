@@ -200,8 +200,8 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "37e08d4b8011233f8a18bbee36f5d5ce",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "399c231b8f16908889ddcc741fd308c0",
+  "modified": "2026-12-17T11:50:03-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
   "hash": "8457b279c6a941b9d77d1e636354b0f9",
@@ -416,8 +416,8 @@
   "modified": "2026-12-14T22:06:56-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "f66637793f35f2028e9f50fbe7be6c1f",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "62ccee95d4f1c91a22a09449287a4c00",
+  "modified": "2026-12-17T11:50:03-08:00"
  },
  "switch-from-adp-to-justworks": {
   "hash": "bb6744241880f6c1bb21019c27e19259",
@@ -648,8 +648,8 @@
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-surepayroll-to-rippling": {
-  "hash": "35bbdf820178e28883bd7aaa58eef162",
-  "modified": "2026-12-09T10:14:23-08:00"
+  "hash": "a4ef5bf2fc35512090bf18ddfd3868bb",
+  "modified": "2026-12-17T11:50:03-08:00"
  },
  "switch-from-toast-payroll-to-rippling": {
   "hash": "068c22c753f2f052527abc7ab8e6206f",
@@ -760,20 +760,20 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-rippling": {
-  "hash": "ae438e379dbdec5bd596d0ab7672a4d4",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "4d5077bd1f0f164531b9a04ff34e38e6",
+  "modified": "2026-12-17T11:50:03-08:00"
  },
  "switch-to-rippling-before-january-1": {
-  "hash": "8ee3a14b42e743affd37657e7b502a77",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "672c12a71791e5e867385c5320cff370",
+  "modified": "2026-12-17T11:50:03-08:00"
  },
  "switch-to-square-payroll": {
   "hash": "e4a6b3c5ef44e6ae2a834c4d077ed1e5",
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-surepayroll": {
-  "hash": "1ddd9f2d8d0da5da59d10920e51fa5a4",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "734b08ea7976c3de6ae8920634c5ac0e",
+  "modified": "2026-12-17T11:50:03-08:00"
  },
  "switch-to-surepayroll-before-december-31": {
   "hash": "db4df958fdc7a73d9f26f08e3920bfde",
@@ -856,8 +856,8 @@
   "modified": "2026-12-08T06:41:08-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "108d3a4f41c1719919a1ea712d5db59c",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "b0b033031ec97357ddcc92c9f911bc8a",
+  "modified": "2026-12-17T11:50:03-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
   "hash": "5037d3b0dd36cca7989caa1ceaf7cbfb",

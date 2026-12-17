@@ -1,18 +1,27 @@
 ---
 title: How do I switch from SurePayroll to Rippling?
-noindex: true
-noindex_reason: thin, Boardroom 12-09; review due 2026-12-16 (owner/ai-queue.md)
 slug: switch-from-surepayroll-to-rippling
 type: question
 dated: reading
-checked: 2026-12-02
-description: What SurePayroll's own pages say about leaving it, and what Rippling's own pages say about switching to it: notice, records, setup, timing and W-2s.
+checked: 2026-12-17
+description: SurePayroll to Rippling, in order: what SurePayroll's own pages say about cancelling and what Rippling's own pages say about switching, with notice period, records access and who files after.
 ---
 On {{pday:surepayroll,leaving_how_to_cancel}}, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:surepayroll,leaving_how_to_cancel}}
 
 This page puts two sets of statements side by side and stops there: what SurePayroll's own public pages say about leaving SurePayroll, and what Rippling's own public pages say about switching to Rippling. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own SurePayroll agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 Everything this site has read from each provider is on [How do I switch to Rippling, and what does it need from my old provider?](/switch-to-rippling/) and [How do I switch to SurePayroll, and what does it need from my old provider?](/switch-to-surepayroll/). Cancelling SurePayroll on its own is on [How do I cancel SurePayroll, and is there a fee?](/cancel-surepayroll-payroll/).
+
+## SurePayroll to Rippling, in order, from both providers' own pages
+
+In short: SurePayroll's pricing page says "billed monthly, cancel anytime" but does not state how to cancel or any notice period on a public page; a 2013 form on its enrollment site named thirty days' written notice, but SurePayroll has not confirmed this applies today. Rippling's pricing page says it can import and analyze year-to-date payroll data from the previous provider. The steps below put those statements together; each step names the page it comes from.
+
+1. **Read your SurePayroll agreement for any notice or fee before you do anything else.** SurePayroll's pricing page plan cards say "billed monthly, cancel anytime" and name no cancellation fee or notice period ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 9, 2026). An enrollment form marked 2013 on SurePayroll's own site listed thirty days' prior written notice for either side to end the service, but it is not confirmed as the current agreement ([SurePayroll: enrollment form, Rev. 3/13](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf)). How to cancel is not stated on any public SurePayroll page this site found.
+2. **Download your SurePayroll records before you close the account.** SurePayroll's year-end switching article advises downloading payroll records before formally cancelling: opening a new account does not close the old one, and its article advises against changing providers in the middle of a pay period ([SurePayroll: how to switch at year-end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026).
+3. **Set up Rippling before SurePayroll's last payroll.** Rippling's pricing page says you can switch at any time, including mid-year, and that it can import and analyze year-to-date payroll data from the previous provider ([Rippling: pricing FAQ](https://www.rippling.com/pricing), read December 7, 2026). Rippling's small-business page says an Implementation Manager guides the import of employee data, benefits setup and the first payroll run, free of charge ([Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026).
+4. **Agree in writing which provider files the quarter.** One Form 941 is filed per quarter per employer; two providers cannot each file one for the same quarter. Confirm in writing with both SurePayroll and Rippling which one files the quarter of the switch and which one issues that year's W-2s. SurePayroll's public pages do not state who files after a customer leaves; ask SurePayroll directly.
+
+Not stated on the public pages this site read: SurePayroll's exact cancellation process or how long you can reach your records after leaving. Rippling's help centre needs a sign-in, so ask both providers for the specifics of your account.
 
 ## Leaving SurePayroll: what SurePayroll's own pages say
 

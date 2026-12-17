@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/
 Checked: 2026-12-16
+Updated: 2026-12-17
 
 On December 9, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
@@ -10,6 +11,17 @@ Not stated: the public Terms of Use (effective June 5, 2026) cover use of the we
 Each line below is dated and links the SurePayroll or Rippling page it came from; where a page was silent, this page says so. It ranks neither, and your own SurePayroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). Cancelling SurePayroll alone: [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/).
+
+## SurePayroll to Rippling, in order, from both providers' own pages
+
+In short: SurePayroll's pricing page says "billed monthly, cancel anytime" but does not state how to cancel or any notice period on a public page; a 2013 form on its enrollment site named thirty days' written notice, but SurePayroll has not confirmed this applies today. Rippling's pricing page says it can import and analyze year-to-date payroll data from the previous provider. The steps below put those statements together; each step names the page it comes from.
+
+1. **Read your SurePayroll agreement for any notice or fee before you do anything else.** SurePayroll's pricing page plan cards say "billed monthly, cancel anytime" and name no cancellation fee or notice period ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 9, 2026). An enrollment form marked 2013 on SurePayroll's own site listed thirty days' prior written notice for either side to end the service, but it is not confirmed as the current agreement ([SurePayroll: enrollment form, Rev. 3/13](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf)). How to cancel is not stated on any public SurePayroll page this site found.
+2. **Download your SurePayroll records before you close the account.** SurePayroll's year-end switching article advises downloading payroll records before formally cancelling: opening a new account does not close the old one, and its article advises against changing providers in the middle of a pay period ([SurePayroll: how to switch at year-end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026).
+3. **Set up Rippling before SurePayroll's last payroll.** Rippling's pricing page says you can switch at any time, including mid-year, and that it can import and analyze year-to-date payroll data from the previous provider ([Rippling: pricing FAQ](https://www.rippling.com/pricing), read December 7, 2026). Rippling's small-business page says an Implementation Manager guides the import of employee data, benefits setup and the first payroll run, free of charge ([Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026).
+4. **Agree in writing which provider files the quarter.** One Form 941 is filed per quarter per employer; two providers cannot each file one for the same quarter. Confirm in writing with both SurePayroll and Rippling which one files the quarter of the switch and which one issues that year's W-2s. SurePayroll's public pages do not state who files after a customer leaves; ask SurePayroll directly.
+
+Not stated on the public pages this site read: SurePayroll's exact cancellation process or how long you can reach your records after leaving. Rippling's help centre needs a sign-in, so ask both providers for the specifics of your account.
 
 ## The switch from SurePayroll to Rippling in order, from their own pages
 
@@ -30,7 +42,7 @@ Rows 1 to 4 are from SurePayroll's own pages, the rest from Rippling's: the firs
 - Leaving SurePayroll in full: [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/)
 - Joining Rippling in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
 - Rippling's prices: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
-- SurePayroll and Rippling side by side: [Rippling vs SurePayroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-surepayroll/)
+- SurePayroll and Rippling side by side: Rippling vs SurePayroll: how do their own pages compare?
 - Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 - Year-end forms, every provider: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 - Mid-year, every provider: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
@@ -52,6 +64,16 @@ More IRS lines: [Do I need a new Form 8655 when I switch payroll providers?](htt
 - An employer that has not yet saved its payroll reports and tax forms out of SurePayroll.
 - An employer mid-quarter with nothing in writing from SurePayroll and Rippling on who files that quarter's Form 941 and state returns and the year's W-2s.
 - Anyone unsure what a switch does to their own taxes or filings: a question for an accountant.
+
+## Time clock hours into Rippling
+
+Hours tracked in a time clock have to reach Rippling each pay period. If your team clocks in with Buddy Punch, here is what Buddy Punch's own pages say about that:
+
+Buddy Punch's Rippling article says the integration "is done through an export/import process": a Rippling Format file, with Holiday Hours and PTO Hours as "the only mappable categories that Rippling accepts". Each worker needs an Employee ID. Source: [docs.buddypunch.com/en/articles/5955367-how-to-integrate-...](https://docs.buddypunch.com/en/articles/5955367-how-to-integrate-with-rippling), read December 9, 2026.
+
+Buddy Punch's integrations page says "all of our payroll and accounting integrations are included in all of our plans. There is no additional cost to use any of our payroll integrations". Source: [buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/), read December 9, 2026.
+
+Every payroll provider Buddy Punch's pages name, in one table: [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/)
 
 ## Quick answers
 

@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-15
+Updated: 2026-12-17
 
 On December 9, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
@@ -126,6 +127,7 @@ Cancelling SurePayroll, notice, fees, records and who files, in full: [How do I 
 Leaving one, joining the other, from both providers' own pages:
 
 - [How do I switch from SurePayroll to Gusto?](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/)
+- [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
 
 ## Who should not switch now
 

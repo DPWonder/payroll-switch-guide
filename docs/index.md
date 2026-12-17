@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/
 Checked: 2026-12-16
+Updated: 2026-12-17
 
 On December 16, 2026, 15 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -134,6 +135,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/)
 - [How do I switch from QuickBooks Payroll to Rippling?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/)
 - [How do I switch from SurePayroll to Gusto?](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/)
+- [How do I switch from SurePayroll to Rippling?](https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/)
 
 ## Payroll basics {#basics}
 
