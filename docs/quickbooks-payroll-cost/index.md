@@ -1,7 +1,7 @@
 # How much does QuickBooks Payroll cost per month?
 
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee.
 
@@ -37,8 +37,15 @@ Leaving QuickBooks Payroll, step by step from both providers' own pages: [How do
 
 ## How has QuickBooks Payroll's published price changed?
 
-This site has read QuickBooks Payroll's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+This site has read QuickBooks Payroll's pages on 10 days, from December 2, 2026 to December 16, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
 
+- December 16, 2026: now shown (plan): Workforce Premium: $88/month base + $13/month per employee
+- December 16, 2026: now shown (plan): Workforce Payroll: $50/month base + $7/month per employee
+- December 16, 2026: now shown (plan): Workforce Elite: $134/month base + $17/month per employee
+- December 16, 2026: now shown (offer): Limited-time promotion: "$1/mo for 3 months" on all three Workforce Payroll plans; exact end date not visible in page text; promo applies to base fee only (per-employee fee unchanged).
+- December 16, 2026: now shown (offer): Banner now reads "Limited time: Get QuickBooks Workforce for $1/mo for 3 months*" (the 70% off sale that said "Ends 12/07" is no longer shown). Each plan card shows "$1 /mo" with its per-employee fee ($7, $13, $17) "for 3 months*". The offer terms say it is "available on December 8, 2026 and expires on or before February 8, 2027", so it ends by February 8, 2027 at the latest.
+- December 16, 2026: now shown (offer): Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount).
+- December 16, 2026: no longer shown (confirmed): could not be read (curl HTTP 000, connection failure)
 - December 8, 2026: now shown (plan): Workforce Premium: $88/month base + $13/month per employee
 - December 8, 2026: now shown (plan): Workforce Payroll: $50/month base + $7/month per employee
 - December 8, 2026: now shown (plan): Workforce Elite: $134/month base + $17/month per employee
@@ -61,6 +68,8 @@ $1 a month base for 3 months (regular $50, $88, $134). Plan cards show the $7, $
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
 Banner now reads "Limited time: Get QuickBooks Workforce for $1/mo for 3 months*" (the 70% off sale that said "Ends 12/07" is no longer shown). Each plan card shows "$1 /mo" with its per-employee fee ($7, $13, $17) "for 3 months*". The offer terms say it is "available on December 8, 2026 and expires on or before February 8, 2027", so it ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
+
+Limited-time promotion: "$1/mo for 3 months" on all three Workforce Payroll plans; exact end date not visible in page text; promo applies to base fee only (per-employee fee unchanged). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 16, 2026.
 
 **Terms of the offer.** $1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
@@ -127,6 +136,8 @@ $1 a month base for 3 months (regular $50, $88, $134). Plan cards show the $7, $
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
 Banner now reads "Limited time: Get QuickBooks Workforce for $1/mo for 3 months*" (the 70% off sale that said "Ends 12/07" is no longer shown). Each plan card shows "$1 /mo" with its per-employee fee ($7, $13, $17) "for 3 months*". The offer terms say it is "available on December 8, 2026 and expires on or before February 8, 2027", so it ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
+
+Limited-time promotion: "$1/mo for 3 months" on all three Workforce Payroll plans; exact end date not visible in page text; promo applies to base fee only (per-employee fee unchanged). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 16, 2026.
 
 **Terms of the offer.** $1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 

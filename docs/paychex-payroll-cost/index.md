@@ -1,7 +1,7 @@
 # How much does Paychex cost per month?
 
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed these prices: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Page hero still shows starting at $65/mo + $8 per employee. (That line is from [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 11, 2026.) All 5 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -23,7 +23,17 @@ Switching to Paychex: [How do I switch to Paychex, and what does it need from my
 
 ## How has Paychex's published price changed?
 
-This site has read Paychex's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paychex's pages changed between those readings.
+This site has read Paychex's pages on 10 days, from December 2, 2026 to December 16, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+
+- December 16, 2026: now shown (plan): Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'.
+- December 16, 2026: now shown (plan): Complete (described as premium services): no price shown, button 'Request Pricing'.
+- December 16, 2026: now shown (plan): Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee.
+- December 16, 2026: now shown (plan): Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan.
+- December 16, 2026: now shown (plan): Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'.
+- December 16, 2026: now shown (offer): Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers.
+- December 16, 2026: now shown (offer): Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee.
+- December 16, 2026: now shown (offer): Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year.
+- December 16, 2026: no longer shown (confirmed): Packages start at $65/month + $8 per employee. Named plans (Basic, Foundations, Advanced, Complete) all show Request Pricing.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -34,6 +44,8 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 **Offer for new or switching customers.** Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
 
 Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 9, 2026.
+
+Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 16, 2026.
 
 Not stated. No general offer for new or switching customers (free months, discount, waived fee, credit) is shown on the switching page, pricing page, small-business page, one-employee page or home page read today. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
 
@@ -90,6 +102,8 @@ What Paychex's own pages showed on the day they were read. An offer can end or c
 **Offer for new or switching customers.** Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
 
 Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 9, 2026.
+
+Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 16, 2026.
 
 Not stated. No general offer for new or switching customers (free months, discount, waived fee, credit) is shown on the switching page, pricing page, small-business page, one-employee page or home page read today. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
 

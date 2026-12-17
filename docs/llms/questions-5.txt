@@ -4,12 +4,127 @@
 
 The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
+# What do payroll providers offer accountants and bookkeepers who move clients' payroll?
+
+Source: https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/
+Checked: 2026-12-16
+
+On December 9, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026).
+
+An accountant or bookkeeper who moves several clients from one payroll provider to another meets the same switch many times: the same records to bring, the same year-end filings to settle, and a new provider's own setup. Most providers run a programme for firms, and what it gives differs: free payroll for the firm, a portal that shows every client, a discount passed to the client, or a revenue share or referral fee paid to the firm. This page lists what each provider's own page for accountants said on the day it was read, with a link. A firm that takes a revenue share or referral fee from a provider it recommends may owe its clients a disclosure under its own professional rules. It is information, not tax, legal or payroll advice; ask your accountant or your professional body about your own case.
+
+What every provider asks a new customer to bring is on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/), and the timing of a January start is on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+## What each provider's page for accountants said
+
+### Rippling
+
+The Rippling Partner Program for accounting firms gives the firm free payroll for itself, free certifications, CPE and SHRM credits, preferred Rippling discounts for its clients that are only available through Rippling Partners, and a progressive revenue share or a reseller programme with partner billing; higher partner tiers bring higher revenue share or reseller discounts. Source: [rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026.
+
+### OnPay
+
+OnPay's Partner Program gives accountants and bookkeepers free payroll for their own firm, a choice between passing a discount to clients or taking a revenue share, free CPE credits and an accountant dashboard; OnPay says its payroll team handles setup and migration of client data for free. Source: [onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/), read December 9, 2026.
+
+### Patriot Software
+
+Patriot gives accounting firms discounted pricing tiers that deepen as the firm has more clients; with six or more active clients the firm's own accounting and payroll software is free. Co-branding and 2-day expedited direct deposit for the firm and its approved clients are free. Source: [patriotsoftware.com/accountants](https://www.patriotsoftware.com/accountants/), read December 9, 2026.
+
+### QuickBooks Payroll
+
+Intuit's partner program for accountants is free and open to any accounting, bookkeeping or tax professional that uses Intuit products; members sign up for the free Intuit Accountant Suite. Higher tiers need at least one active certification a year (QuickBooks Online Level 1, QuickBooks Payroll or Intuit Enterprise Suite) and at least one client on QuickBooks Online or Intuit Enterprise Suite. The page names three years of revenue share and a Client Transfer Tool for consolidating consoles. Source: [quickbooks.intuit.com/accountants/propartner-program](https://quickbooks.intuit.com/accountants/propartner-program/), read December 9, 2026.
+
+### ADP
+
+ADP's Accountant Revenue Share Program is for accounting and bookkeeping practices: up to 75% revenue share for referring eligible ADP solutions (payroll, HR, benefits, tax credits, Clover point of sale and more) to their clients, paid over a twelve-month period and excluding discounts, with one portal to track referral status and incoming payments. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 12, 2026.
+
+### Paychex
+
+Enrollment in the AICPA/Paychex Partner Program is free for accounting professionals. New Paychex payroll clients referred by their CPA through the program get a credit of up to one month free on a Paychex Flex payroll package for their first 30 days. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
+
+### Paylocity
+
+Paylocity's Accountant Advantage Program offers discounts on products, services and integration setup, a choice of partnering as a reseller or through revenue share, and a partner portal with dashboards of clients' new hires, terminations, 401(k), headcount and turnover. Source: [paylocity.com/who-we-serve/partners/accountants](https://www.paylocity.com/who-we-serve/partners/accountants/), read December 9, 2026.
+
+### Deel
+
+There is no cost to become a Deel Partner. Certified Deel Partners get a Partner Portal for moving between client accounts and tracking deadlines and payroll runs, can create new client organizations from it, and clients can grant them access to their organization for onboarding and payroll operations. Source: [deel.com/partner/accounting](https://www.deel.com/partner/accounting/), read December 9, 2026.
+
+### SurePayroll
+
+SurePayroll's programme for accountants is a reseller (white-label) arrangement: clients see the firm's logo and colours in their payroll portal, the firm manages all client payrolls from one dashboard, and onboarding support is free. Source: [surepayroll.com/industry/accountants](https://www.surepayroll.com/industry/accountants), read December 9, 2026.
+
+### TriNet
+
+TriNet lets accountants offer clients discounted pricing on TriNet administrative fees, or earn referral fees instead. Source: [trinet.com/partners/accountants](https://www.trinet.com/partners/accountants), read December 9, 2026.
+
+### Gusto
+
+Gusto Pro is Gusto's free platform for accounting firms: one dashboard to run payroll, benefits and HR for clients. Firms get training and migration support from day one, free payroll for the firm when it adds a client each year (terms apply), and revenue share of up to 20% as they grow. Source: [gusto.com/partners/accountants](https://gusto.com/partners/accountants), read December 12, 2026.
+
+### Paycor
+
+Paycor's CPA Partners page lets firms pick how to work with it: plan an exit strategy, process payroll for their clients, or offer fully outsourced payroll. It names no fee, discount or revenue share; firms are asked to talk to a Paycor sales leader. Source: [paycor.com/partners/cpas](https://www.paycor.com/partners/cpas/), read December 9, 2026.
+
+### Paycom
+
+Paycom's Preferred Partners page is aimed at franchises, private equity firms, professional associations and tech partners. It names no accountant or CPA programme and states no fee, discount or revenue share; partners request a meeting. Source: [paycom.com/partners/preferred-partners](https://www.paycom.com/partners/preferred-partners/), read December 9, 2026.
+
+Justworks also has a page for accountants; it could not be read on December 9, 2026, so its programme is not described here.
+
+## Who should not switch now
+
+- A firm moving a client in December that has not agreed, in writing, with the old provider who files that client's W-2s and fourth-quarter returns. What each provider says about that is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+- A firm that has not read the programme terms behind a revenue share or discount: the pages above describe the programmes, and the terms set who qualifies and when anything is paid.
+- A client whose own contract with its old provider sets a notice period or a renewal date that has not been checked. The notice each provider states is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+- Anyone unsure what a switch does to a client's own taxes or filings: a question for an accountant.
+
+## Quick answers
+
+### Do payroll providers give accountants free payroll for their own firm?
+
+Some say so on their pages for accountants, read December 8 and 9, 2026: Rippling and OnPay name free payroll for the partner firm, Gusto names free payroll for the firm when it adds a client each year (terms apply), and Patriot Software says a firm with six or more active clients uses its accounting and payroll software free. The other pages read named discounts, portals, revenue share or referral fees instead.
+
+### Can an accountant manage several clients' payroll from one login?
+
+Several providers' pages, read December 8, 2026, describe one: Deel's Partner Portal for moving between client accounts, Paylocity's partner portal with client dashboards, SurePayroll's single dashboard for all client payrolls, and OnPay's accountant dashboard. What each portal does is on the provider's page linked above.
+
+### Do payroll providers pay accountants for referring clients?
+
+Several pages read December 8 and 9, 2026 name a revenue share or referral fee: ADP (up to 75% revenue share, paid over twelve months), Gusto (up to 20%), Rippling, OnPay, Paylocity, QuickBooks and TriNet. Others name a discount for the client instead, and OnPay lets the firm choose. The amounts and conditions are set in each programme's terms.
+
+## Does your provider's partner page say something this page does not? {#tell-us}
+
+If you run a bookkeeping or accounting firm and a provider's own partner page states something missing or out of date here, write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com?subject=Accountant%20programs%20page) with the page's address. We read the provider's page ourselves and add what it says, with the date it was read.
+
+## Sources
+
+- [Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program)
+- [OnPay: payroll for accountants](https://onpay.com/payroll/software/accountants/)
+- [Patriot Software: accountants](https://www.patriotsoftware.com/accountants/)
+- [Intuit: QuickBooks partner program for accountants](https://quickbooks.intuit.com/accountants/propartner-program/)
+- [ADP: Accountant Revenue Share Program](https://info.adp.com/lp=11737)
+- [Paychex: partner program for accounting professionals](https://www.paychex.com/accounting-professionals/partner-program)
+- [Paylocity: accountants](https://www.paylocity.com/who-we-serve/partners/accountants/)
+- [Deel: accounting partners](https://www.deel.com/partner/accounting/)
+- [SurePayroll: accountants and partners](https://www.surepayroll.com/industry/accountants)
+- [TriNet: accountants](https://www.trinet.com/partners/accountants)
+- [Gusto: Gusto Pro for accountants](https://gusto.com/partners/accountants)
+- [Paycor: CPA partners](https://www.paycor.com/partners/cpas/)
+- [Paycom: preferred partners](https://www.paycom.com/partners/preferred-partners/)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/) has a disclosed Rippling referral link.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # What is on a payroll provider switching checklist?
 
 Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
-On December 15, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 16, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 | # | Step | Providers whose own list names it |
 |---|---|---|
@@ -146,7 +261,7 @@ This page is information, not tax, legal or payroll advice.
 # Does my new payroll provider need my federal tax deposit schedule when I switch?
 
 Source: https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 2, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
 
@@ -268,7 +383,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge for year-end W-2s and 1099s?
 
 Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 7, 2026, 7 of the 19 payroll providers this site reads named a dollar fee for year-end W-2 or 1099 forms on their own pages, and SurePayroll was the only one that bills its year-end forms as a yearly charge of their own: $50 plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026).
 
@@ -501,7 +616,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Roll by ADP cost per month?
 
 Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 12, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
 
@@ -577,9 +692,9 @@ This page is information, not tax, legal or payroll advice.
 # What payroll switch offers expire before January 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
-On December 12, 2026, three payroll providers' own pages showed offers that require action before January 1, 2027: ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); SurePayroll and Paylocity each have offers that end December 31, 2026. Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 12, 2026, three payroll providers' own pages showed offers that require action before January 1, 2027: ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); SurePayroll and Paylocity each have offers that end December 31, 2026. Paychex's pricing page, confirmed December 16, 2026, showed a six-month free payroll promotion for new clients that also ends December 31, 2026 (see the Paychex section below). Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 For each provider's setup time and whether a January 1 start is still possible, see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/).
 
@@ -600,6 +715,8 @@ Migration offer now ends January 31, 2027 (extended from December 11). Free migr
 Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 12, 2026.
+
+Switch by December 24th and get up to 6 months FREE!* Countdown timer shows 8 days on Dec 16. Terms: sign and start by Dec 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 16, 2026.
 
 ## SurePayroll: offer runs until December 31, 2026
 
@@ -622,6 +739,14 @@ Small-business new-client offer, labelled Limited-Time Only: one month of payrol
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
 Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 16, 2026.
+
+## Paychex: six-month free payroll for 1–49 employees, starts by December 31, 2026
+
+Paychex's pricing page, read December 16, 2026, showed the Six Months Free Payroll promotion: new clients with 1-49 employees that select an eligible package and process their first payroll by December 31, 2026 receive six months of payroll credits applied in months 4-9 of their first 12 months. The promotion runs from June 1, 2026 to December 31, 2026. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 16, 2026.
+
+For full details on Paychex's setup time and what a business needs to claim this offer, see [What is Paychex's December 31, 2026 switching offer, and what does it cover?](https://payrollswitchguide.com/switch-to-paychex-before-december-31/)
 
 ## What switching before January 1 means for year-end forms
 
@@ -659,6 +784,7 @@ SurePayroll's pricing page showed a "9 months free + free W-2s" offer for new cu
 - [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 9, 2026
 - [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer), December 9, 2026
 - [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 9, 2026
+- [Paychex pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), December 16, 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
@@ -670,7 +796,7 @@ This page is information, not tax, legal or payroll advice.
 # I missed January 1. Can I still switch payroll providers in the first quarter of 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
 
@@ -742,7 +868,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ### Can I switch payroll providers after January 1?
 
-None of the provider pages read on December 15, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
+None of the provider pages read on December 16, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
 
 ### When is the first-quarter Form 941 due if I switch in 2027?
 
@@ -764,7 +890,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch payroll providers to start on April 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-to-start-april-1/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 7, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
 
@@ -860,9 +986,9 @@ This page is information, not tax, legal or payroll advice.
 # When is my next payday, and which payroll providers say they can be set up by then?
 
 Source: https://payrollswitchguide.com/switch-planner/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
-On December 15, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 16, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Providers are listed in alphabetical order, not by how well their stated time fits. This page is information, not tax, legal or payroll advice.
 
@@ -924,109 +1050,5 @@ No. Providers are listed alphabetically, and the planner only compares the time 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - Each provider's own page is linked beside its reading in the planner above.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What is ADP's December 24, 2026 offer deadline, and can I still switch in time?
-
-Source: https://payrollswitchguide.com/switch-to-adp-before-december-24/
-Checked: 2026-12-15
-
-On December 12, 2026, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## What is ADP's December 24, 2026 offer?
-
-Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
-
-Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 12, 2026.
-
-"6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 12, 2026.
-
-Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 12, 2026.
-
-Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 12, 2026.
-
-## How long does ADP say switching takes?
-
-Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
-
-Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 12, 2026.
-
-## Is there a stated January 1 deadline to sign up?
-
-Not stated: no January 1 cutoff or year-end deadline. The article says there is no single best time to switch; businesses can switch at the start of a year, a quarter, or mid-year with the right payroll information. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
-
-## What data does ADP say it needs to switch?
-
-Business information (legal name, address, tax IDs); employee details (names, addresses, pay rates); recent payroll data (year-to-date wages, taxes, deductions); bank account information. Mid-year or mid-quarter also needs recent payroll history. No old-provider report is named. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-Not stated: page only says ADP will tell you what forms and documents to provide. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
-
-For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who does the setup?
-
-ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
-
-Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-## What about switching mid-December?
-
-ADP says it can support a move at any time of year, though some people prefer to wait for a new quarter or a new year; a provider should give a clear list of forms and information needed. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 7, 2026.
-
-You can switch at any point in the year. Mid-year or mid-quarter needs year-to-date wages, taxes and deductions, and recent payroll history, and may take a few weeks. Extra steps if payroll is already processed, tax filings already submitted, or records need reconciling. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-## Who files W-2s and quarterly forms after the switch?
-
-RUN product page: generates and e-files W-2 and 1099 year-end forms, and can file federal, state and local payroll taxes with authorisation. Pricing page: ADP creates and delivers W-2 and 1099 forms for an additional fee. Nothing about a switching year. Source: [adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp), read December 12, 2026.
-
-Not stated: neither switching page says who files W-2s or quarterly forms (old provider or ADP) for the part of the year before the switch. The article only says the extra payroll details keep payroll and tax filings accurate after the transition. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-For more on quarterly and year-end filing responsibilities, see [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
-
-## Who should not switch now
-
-- A business that has not confirmed with ADP that its setup can be completed and first payroll run by December 24, 2026 (the offer's hard deadline).
-- A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
-
-For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
-
-## Quick answers
-
-### What is ADP's December 24, 2026 offer?
-
-Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
-
-Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 12, 2026.
-
-### How long does ADP say it takes to switch?
-
-Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
-
-Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 12, 2026.
-
-### Does ADP charge a setup fee when switching?
-
-ADP implementation experts guide the move and ADP says it helps with data transfers and setup. No setup, implementation or migration fee is stated; the cost FAQ only says costs vary with payroll frequency, headcount and services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
-
-Split stated: ADP helps organise data, guides setup and supports tax-related configuration; the customer provides business details, employee information and prior payroll data. A single point of contact through onboarding. No fee or cost is stated. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
-
-## Sources
-
-- [ADP: switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), December 2026
-- [ADP: switching to ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), December 2026
-- [ADP: 6-month offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 2026
-- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

@@ -1,7 +1,7 @@
 # How do I switch from Deel to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-deel-to-rippling/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 15, 2026, Deel's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Deleting (closing) a Deel organization account: 'Only organization admins can submit an organization account deletion request.' Deel checks eligibility when deletion is requested and shows each requirement as clear or blocking. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 15, 2026.
 

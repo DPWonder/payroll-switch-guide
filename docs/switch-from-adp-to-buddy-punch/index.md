@@ -1,7 +1,7 @@
 # How do I switch from ADP to Buddy Punch?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 

@@ -193,7 +193,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to ADP, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-adp/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 12, 2026, ADP's own [article on switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) said that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider.
 
@@ -282,6 +282,8 @@ Every ADP plan, offer and fee outside the plan price: [How much does ADP cost pe
 Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
 Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 12, 2026.
+
+Switch by December 24th and get up to 6 months FREE!* Countdown timer shows 8 days on Dec 16. Terms: sign and start by Dec 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 16, 2026.
 
 "6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 12, 2026.
 
@@ -372,7 +374,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Paychex, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paychex/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
 
@@ -461,6 +463,8 @@ Every Paychex plan, offer and fee outside the plan price: [How much does Paychex
 Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
 
 Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 9, 2026.
+
+Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 16, 2026.
 
 Not stated. No general offer for new or switching customers (free months, discount, waived fee, credit) is shown on the switching page, pricing page, small-business page, one-employee page or home page read today. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
 
@@ -552,7 +556,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to QuickBooks Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
-Checked: 2026-12-13
+Checked: 2026-12-16
 
 On December 9, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
 
@@ -645,6 +649,8 @@ Every QuickBooks Payroll plan, offer and fee outside the plan price: [How much d
 Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
 Banner now reads "Limited time: Get QuickBooks Workforce for $1/mo for 3 months*" (the 70% off sale that said "Ends 12/07" is no longer shown). Each plan card shows "$1 /mo" with its per-employee fee ($7, $13, $17) "for 3 months*". The offer terms say it is "available on December 8, 2026 and expires on or before February 8, 2027", so it ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
+
+Limited-time promotion: "$1/mo for 3 months" on all three Workforce Payroll plans; exact end date not visible in page text; promo applies to base fee only (per-employee fee unchanged). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 16, 2026.
 
 $1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
@@ -1116,7 +1122,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Justworks, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-justworks/
-Checked: 2026-12-14
+Checked: 2026-12-16
 
 On December 12, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.
 

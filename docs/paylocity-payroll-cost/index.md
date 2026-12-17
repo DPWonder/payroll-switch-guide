@@ -1,7 +1,7 @@
 # How much does Paylocity cost per month?
 
 Source: https://payrollswitchguide.com/paylocity-payroll-cost/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Paylocity's own [pricing page](https://www.paylocity.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: No prices shown. Page lists product areas and has Get Pricing and Request Pricing buttons that open a demo/quote form. No dollar figure appears anywhere on the page.
 
@@ -21,7 +21,16 @@ Switching to Paylocity: [How do I switch to Paylocity, and what does it need fro
 
 ## How has Paylocity's published price changed?
 
-This site has read Paylocity's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Paylocity's pages changed between those readings.
+This site has read Paylocity's pages on 10 days, from December 2, 2026 to December 16, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+
+- December 16, 2026: now shown (plan): Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page.
+- December 16, 2026: now shown (plan): Enrich (Payroll + HR + Time + General Ledger), marked Most Popular: price not shown, Get Started opens a pop-up, not a price.
+- December 16, 2026: now shown (plan): Elite (Payroll + HR + Time + Talent + Compliance + Expense): price not shown, Get Started opens a pop-up, not a price.
+- December 16, 2026: now shown (offer): Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027.
+- December 16, 2026: now shown (offer): Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026.
+- December 16, 2026: now shown (offer): Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11.
+- December 16, 2026: now shown (offer): Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients.
+- December 16, 2026: no longer shown (confirmed): No public pricing (contact sales). Offer: one month free + W-2s free until December 31, 2026 - still active.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -34,6 +43,8 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
 Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 16, 2026.
 
 **Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
@@ -94,6 +105,8 @@ What Paylocity's own pages showed on the day they were read. An offer can end or
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
 Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 16, 2026.
 
 **Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 

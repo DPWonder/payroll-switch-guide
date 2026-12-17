@@ -1,7 +1,7 @@
 # What is Paylocity's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-paylocity-before-december-31/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Paylocity's own pages showed a limited-time offer for new clients: one month of payroll free plus complimentary W-2 processing for businesses whose first payroll is implemented by December 31, 2026 ([Paylocity small-business offer](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 2026). This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -12,6 +12,8 @@ Small-business new-client offer, labelled Limited-Time Only: one month of payrol
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
 Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 16, 2026.
 
 New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
@@ -78,6 +80,8 @@ Small-business new-client offer, labelled Limited-Time Only: one month of payrol
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
 Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 16, 2026.
 
 ### How long does Paylocity say it takes to switch?
 

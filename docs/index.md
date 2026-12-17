@@ -1,9 +1,9 @@
 # What does each payroll provider say about switching to it?
 
 Source: https://payrollswitchguide.com/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
-On December 15, 2026, 15 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 16, 2026, 15 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -95,6 +95,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
 - [What is ADP's December 24, 2026 offer deadline, and can I still switch in time?](https://payrollswitchguide.com/switch-to-adp-before-december-24/)
 - [What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?](https://payrollswitchguide.com/switch-to-gusto-before-january-31/)
+- [What is Paychex's December 31, 2026 switching offer, and what does it cover?](https://payrollswitchguide.com/switch-to-paychex-before-december-31/)
 - [What is Paylocity's December 31 offer, and can I still switch in time?](https://payrollswitchguide.com/switch-to-paylocity-before-december-31/)
 - [Can I switch to Rippling in time to start on January 1, 2027?](https://payrollswitchguide.com/switch-to-rippling-before-january-1/)
 - [What is SurePayroll's December 31 offer, and can I still switch in time?](https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/)
@@ -196,11 +197,11 @@ A switch is not always the right move this month. Each provider page lists the c
 
 ### Can I switch payroll providers at any time of year?
 
-Of the 19 providers read on December 15, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Of the 19 providers read on December 16, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 15, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+It depends on the provider. On December 16, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ### Does this site earn money from the providers it lists?
 

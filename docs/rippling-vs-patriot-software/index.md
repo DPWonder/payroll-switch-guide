@@ -1,7 +1,7 @@
 # Rippling vs Patriot Software: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-patriot-software/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/), read December 9, 2026, said this: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Patriot Software's [own page](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/) said, on December 9, 2026: Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll.
 

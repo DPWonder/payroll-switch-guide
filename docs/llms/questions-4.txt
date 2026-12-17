@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # How do I enter prior payroll history when I switch payroll providers?
 
@@ -403,7 +403,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch PEO providers?
 
 Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
 
@@ -537,7 +537,7 @@ This page is information, not tax, legal or payroll advice.
 # Is it too late to switch payroll providers before January 1, 2027?
 
 Source: https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Whether a January 1, 2027 payroll start is still possible depends on the provider's own stated setup time, which each states differently. This page shows what four providers say; the [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own first payroll date, and [the January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) counts the days left from the day it was built. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -627,9 +627,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
-Updated: 2026-12-15
+Updated: 2026-12-16
 
-On December 15, 2026, none of the 15 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 16, 2026, none of the 15 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -679,6 +679,8 @@ Alternative to the discount: free 30-day trial of the monthly base price for new
 
 Banner now reads "Limited time: Get QuickBooks Workforce for $1/mo for 3 months*" (the 70% off sale that said "Ends 12/07" is no longer shown). Each plan card shows "$1 /mo" with its per-employee fee ($7, $13, $17) "for 3 months*". The offer terms say it is "available on December 8, 2026 and expires on or before February 8, 2027", so it ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
+Limited-time promotion: "$1/mo for 3 months" on all three Workforce Payroll plans; exact end date not visible in page text; promo applies to base fee only (per-employee fee unchanged). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 16, 2026.
+
 $1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
 End date: the banner shows none. The terms say the $1/month offer is available on December 8, 2026 and expires on or before February 8, 2027, and that Intuit may modify or terminate it at any time. The free 30-day trial excludes per-employee, per-contractor and state tax filing fees and charges automatically when it ends. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
@@ -701,6 +703,8 @@ Site banner: switch by December 24th and get up to 6 months free, with a countdo
 
 Main page still shows "Switch your payroll & HR by December 24th and get up to 6 months FREE!". Terms page confirms: sign and start by December 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Still active on Dec 11. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 12, 2026.
 
+Switch by December 24th and get up to 6 months FREE!* Countdown timer shows 8 days on Dec 16. Terms: sign and start by Dec 24, 2026 to get up to 6 non-consecutive free months of RUN payroll. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx), read December 16, 2026.
+
 "6 Months Free Offer": up to six non-consecutive free months. New ADP clients using RUN in the Continental U.S. with 5-49 employees, paying by Direct Debit of Fees. Sales order signed and payroll started by December 24,2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 12, 2026.
 
 Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 12, 2026.
@@ -714,6 +718,8 @@ Small-business new-client offer, labelled Limited-Time Only: one month of payrol
 Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
 Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+
+Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 16, 2026.
 
 New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
@@ -762,7 +768,7 @@ An employer can run payroll itself and file with the IRS directly. What the IRS 
 
 ### Is there payroll software that is free forever?
 
-Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 15, 2026. 15 publish a monthly price and 4 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 16, 2026. 15 publish a monthly price and 4 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
 
 ### Which payroll providers have a free trial?
 
@@ -791,7 +797,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge to pay only 1099 contractors?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026).
 
@@ -860,9 +866,9 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge for one employee?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
-On December 15, 2026, 15 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 16, 2026, 15 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -944,7 +950,7 @@ This page is information, not tax, legal or payroll advice.
 # What does payroll cost for an S corp owner paying only themselves?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 8, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
@@ -1007,7 +1013,7 @@ This page is information, not tax, legal or payroll advice.
 # How much notice do I have to give to cancel my payroll provider, and is there a contract?
 
 Source: https://payrollswitchguide.com/payroll-provider-cancellation-notice/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 9, 2026).
 
@@ -1089,120 +1095,5 @@ No. Gusto's pricing page, read December 7, 2026, says plans are month-to-month w
 - [Rippling: legal terms](https://app.rippling.com/legal)
 - [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What do payroll providers offer accountants and bookkeepers who move clients' payroll?
-
-Source: https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/
-Checked: 2026-12-15
-
-On December 9, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026).
-
-An accountant or bookkeeper who moves several clients from one payroll provider to another meets the same switch many times: the same records to bring, the same year-end filings to settle, and a new provider's own setup. Most providers run a programme for firms, and what it gives differs: free payroll for the firm, a portal that shows every client, a discount passed to the client, or a revenue share or referral fee paid to the firm. This page lists what each provider's own page for accountants said on the day it was read, with a link. A firm that takes a revenue share or referral fee from a provider it recommends may owe its clients a disclosure under its own professional rules. It is information, not tax, legal or payroll advice; ask your accountant or your professional body about your own case.
-
-What every provider asks a new customer to bring is on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/), and the timing of a January start is on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
-
-## What each provider's page for accountants said
-
-### Rippling
-
-The Rippling Partner Program for accounting firms gives the firm free payroll for itself, free certifications, CPE and SHRM credits, preferred Rippling discounts for its clients that are only available through Rippling Partners, and a progressive revenue share or a reseller programme with partner billing; higher partner tiers bring higher revenue share or reseller discounts. Source: [rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026.
-
-### OnPay
-
-OnPay's Partner Program gives accountants and bookkeepers free payroll for their own firm, a choice between passing a discount to clients or taking a revenue share, free CPE credits and an accountant dashboard; OnPay says its payroll team handles setup and migration of client data for free. Source: [onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/), read December 9, 2026.
-
-### Patriot Software
-
-Patriot gives accounting firms discounted pricing tiers that deepen as the firm has more clients; with six or more active clients the firm's own accounting and payroll software is free. Co-branding and 2-day expedited direct deposit for the firm and its approved clients are free. Source: [patriotsoftware.com/accountants](https://www.patriotsoftware.com/accountants/), read December 9, 2026.
-
-### QuickBooks Payroll
-
-Intuit's partner program for accountants is free and open to any accounting, bookkeeping or tax professional that uses Intuit products; members sign up for the free Intuit Accountant Suite. Higher tiers need at least one active certification a year (QuickBooks Online Level 1, QuickBooks Payroll or Intuit Enterprise Suite) and at least one client on QuickBooks Online or Intuit Enterprise Suite. The page names three years of revenue share and a Client Transfer Tool for consolidating consoles. Source: [quickbooks.intuit.com/accountants/propartner-program](https://quickbooks.intuit.com/accountants/propartner-program/), read December 9, 2026.
-
-### ADP
-
-ADP's Accountant Revenue Share Program is for accounting and bookkeeping practices: up to 75% revenue share for referring eligible ADP solutions (payroll, HR, benefits, tax credits, Clover point of sale and more) to their clients, paid over a twelve-month period and excluding discounts, with one portal to track referral status and incoming payments. Source: [info.adp.com/lp=11737](https://info.adp.com/lp=11737), read December 12, 2026.
-
-### Paychex
-
-Enrollment in the AICPA/Paychex Partner Program is free for accounting professionals. New Paychex payroll clients referred by their CPA through the program get a credit of up to one month free on a Paychex Flex payroll package for their first 30 days. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
-
-### Paylocity
-
-Paylocity's Accountant Advantage Program offers discounts on products, services and integration setup, a choice of partnering as a reseller or through revenue share, and a partner portal with dashboards of clients' new hires, terminations, 401(k), headcount and turnover. Source: [paylocity.com/who-we-serve/partners/accountants](https://www.paylocity.com/who-we-serve/partners/accountants/), read December 9, 2026.
-
-### Deel
-
-There is no cost to become a Deel Partner. Certified Deel Partners get a Partner Portal for moving between client accounts and tracking deadlines and payroll runs, can create new client organizations from it, and clients can grant them access to their organization for onboarding and payroll operations. Source: [deel.com/partner/accounting](https://www.deel.com/partner/accounting/), read December 9, 2026.
-
-### SurePayroll
-
-SurePayroll's programme for accountants is a reseller (white-label) arrangement: clients see the firm's logo and colours in their payroll portal, the firm manages all client payrolls from one dashboard, and onboarding support is free. Source: [surepayroll.com/industry/accountants](https://www.surepayroll.com/industry/accountants), read December 9, 2026.
-
-### TriNet
-
-TriNet lets accountants offer clients discounted pricing on TriNet administrative fees, or earn referral fees instead. Source: [trinet.com/partners/accountants](https://www.trinet.com/partners/accountants), read December 9, 2026.
-
-### Gusto
-
-Gusto Pro is Gusto's free platform for accounting firms: one dashboard to run payroll, benefits and HR for clients. Firms get training and migration support from day one, free payroll for the firm when it adds a client each year (terms apply), and revenue share of up to 20% as they grow. Source: [gusto.com/partners/accountants](https://gusto.com/partners/accountants), read December 12, 2026.
-
-### Paycor
-
-Paycor's CPA Partners page lets firms pick how to work with it: plan an exit strategy, process payroll for their clients, or offer fully outsourced payroll. It names no fee, discount or revenue share; firms are asked to talk to a Paycor sales leader. Source: [paycor.com/partners/cpas](https://www.paycor.com/partners/cpas/), read December 9, 2026.
-
-### Paycom
-
-Paycom's Preferred Partners page is aimed at franchises, private equity firms, professional associations and tech partners. It names no accountant or CPA programme and states no fee, discount or revenue share; partners request a meeting. Source: [paycom.com/partners/preferred-partners](https://www.paycom.com/partners/preferred-partners/), read December 9, 2026.
-
-Justworks also has a page for accountants; it could not be read on December 9, 2026, so its programme is not described here.
-
-## Who should not switch now
-
-- A firm moving a client in December that has not agreed, in writing, with the old provider who files that client's W-2s and fourth-quarter returns. What each provider says about that is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-- A firm that has not read the programme terms behind a revenue share or discount: the pages above describe the programmes, and the terms set who qualifies and when anything is paid.
-- A client whose own contract with its old provider sets a notice period or a renewal date that has not been checked. The notice each provider states is on [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
-- Anyone unsure what a switch does to a client's own taxes or filings: a question for an accountant.
-
-## Quick answers
-
-### Do payroll providers give accountants free payroll for their own firm?
-
-Some say so on their pages for accountants, read December 8 and 9, 2026: Rippling and OnPay name free payroll for the partner firm, Gusto names free payroll for the firm when it adds a client each year (terms apply), and Patriot Software says a firm with six or more active clients uses its accounting and payroll software free. The other pages read named discounts, portals, revenue share or referral fees instead.
-
-### Can an accountant manage several clients' payroll from one login?
-
-Several providers' pages, read December 8, 2026, describe one: Deel's Partner Portal for moving between client accounts, Paylocity's partner portal with client dashboards, SurePayroll's single dashboard for all client payrolls, and OnPay's accountant dashboard. What each portal does is on the provider's page linked above.
-
-### Do payroll providers pay accountants for referring clients?
-
-Several pages read December 8 and 9, 2026 name a revenue share or referral fee: ADP (up to 75% revenue share, paid over twelve months), Gusto (up to 20%), Rippling, OnPay, Paylocity, QuickBooks and TriNet. Others name a discount for the client instead, and OnPay lets the firm choose. The amounts and conditions are set in each programme's terms.
-
-## Does your provider's partner page say something this page does not? {#tell-us}
-
-If you run a bookkeeping or accounting firm and a provider's own partner page states something missing or out of date here, write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com?subject=Accountant%20programs%20page) with the page's address. We read the provider's page ourselves and add what it says, with the date it was read.
-
-## Sources
-
-- [Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program)
-- [OnPay: payroll for accountants](https://onpay.com/payroll/software/accountants/)
-- [Patriot Software: accountants](https://www.patriotsoftware.com/accountants/)
-- [Intuit: QuickBooks partner program for accountants](https://quickbooks.intuit.com/accountants/propartner-program/)
-- [ADP: Accountant Revenue Share Program](https://info.adp.com/lp=11737)
-- [Paychex: partner program for accounting professionals](https://www.paychex.com/accounting-professionals/partner-program)
-- [Paylocity: accountants](https://www.paylocity.com/who-we-serve/partners/accountants/)
-- [Deel: accounting partners](https://www.deel.com/partner/accounting/)
-- [SurePayroll: accountants and partners](https://www.surepayroll.com/industry/accountants)
-- [TriNet: accountants](https://www.trinet.com/partners/accountants)
-- [Gusto: Gusto Pro for accountants](https://gusto.com/partners/accountants)
-- [Paycor: CPA partners](https://www.paycor.com/partners/cpas/)
-- [Paycom: preferred partners](https://www.paycom.com/partners/preferred-partners/)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-The full HTML page at [https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.

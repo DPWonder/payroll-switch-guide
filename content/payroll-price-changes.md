@@ -18,7 +18,7 @@ A change here means the provider's public page said something different from the
 
 Each line is what the provider's own page showed on the reading before ("Before") and on the date read ("After"), in the provider's own terms; the pages are read each morning. "Not shown" means the page did not show it on that reading. The provider's name opens this site's page on switching to that provider; "price page" opens its plans and prices.
 
-{{changelog}}
+{{changelog:100}}
 
 ## Offers with an end date coming up
 

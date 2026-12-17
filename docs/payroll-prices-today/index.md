@@ -1,7 +1,7 @@
 # What do payroll providers charge per month today?
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 15, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 15 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 4 (ADP, Paycom, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 12, 2026).
 
@@ -156,14 +156,14 @@ These totals add up each provider's listed base and per-person fee only; taxes, 
 
 The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)](https://payrollswitchguide.com/data/price-changes.csv), and every change, before and after, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
 
-- December 15, 2026: Buddy Punch: now shown (plan): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99, Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month. Confirmed unchanged.
-- December 15, 2026: Buddy Punch: now shown (plan): Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month
-- December 15, 2026: Buddy Punch: now shown (plan): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: Buddy Punch: now shown (plan): Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month
-- December 15, 2026: Buddy Punch: now shown (plan): Payroll (as shown on the payroll product page): $39/month base + $6/month per user. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: Buddy Punch: now shown (plan): Payroll (as shown on the payroll product page): $39/month base + $6/month per user
-- December 15, 2026: Buddy Punch: now shown (offer): 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated.
-- December 15, 2026: Buddy Punch: now shown (offer): 14 days free trial, no credit card required. No change. Annual prices confirmed: Starter $4.99, Pro $6.99, Advanced $12.99/user/mo + $19 base. Payroll add-on $8/user/mo + $49 base. Partner landing page returns 200.
+- December 16, 2026: Toast Payroll: now shown (plan): POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract
+- December 16, 2026: Toast Payroll: now shown (offer): The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'
+- December 16, 2026: Toast Payroll: now shown (offer): New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated.
+- December 16, 2026: Toast Payroll: now shown (offer): New Restaurant Offer: POS + Payroll bundle at $69/mo + $9/emp/mo (discount from $90/mo). Applies to restaurants. No expiration date visible on pricing page.
+- December 16, 2026: Toast Payroll: no longer shown (confirmed): New restaurant offer: POS + Payroll Plan starting at $90 $69/mo + $9 per employee (unchanged).
+- December 16, 2026: Deel: now shown (plan): PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity.
+- December 16, 2026: Deel: now shown (plan): Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown.
+- December 16, 2026: Deel: now shown (plan): Deel Payroll: US: $29 per employee per month (self-service). Confirmed unchanged from 2026-12-09. PEO Starter: $125 per employee per month also confirmed.
 
 ## Limited-time prices the providers state
 

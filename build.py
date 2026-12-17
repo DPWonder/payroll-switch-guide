@@ -1421,12 +1421,16 @@ def change_log():
     return out
 
 
-def change_table():
-    """{{changelog}}: the change log as a table, newest first. Internal links only (the provider's switch and cost pages)
-    and the provider's own page as the source; no referral link."""
+def change_table(limit=None):
+    """{{changelog}} / {{changelog:N}}: the change log as a table, newest first. Internal links only (the provider's
+    switch and cost pages) and the provider's own page as the source; no referral link. When limit is set, only the
+    newest N rows are shown; older entries are in the full CSV."""
     rows_ = change_log()
     if not rows_:
         return "No change has been logged yet."
+    total = len(rows_)
+    if limit is not None:
+        rows_ = rows_[:limit]
     out = ["| Date read | Provider | What | Before | After | Source |", "|---|---|---|---|---|---|"]
     for r in rows_:
         who = f"[{r['provider']}]({r['switch_page'].replace(SITE, '/')})" if r["switch_page"] else r["provider"]
@@ -1436,6 +1440,8 @@ def change_table():
         out.append(f"| {long(r['date_observed'])} | {who} | {r['kind']}, {r['change']} | {md_cell(r['old_value'] or 'not shown')} "
                    f"| {md_cell(r['new_value'] or 'not shown')}{still} "
                    f"| [{r['provider']}'s page]({r['source_url']}) |")
+    if limit is not None and total > limit:
+        out.append(f"\nShowing the {limit} most recent of {total} changes. All {total} are in the [full change log (CSV)]({SITE}data/price-changes.csv).")
     return "\n".join(out)
 
 
@@ -1592,7 +1598,7 @@ def expand(body, pages_by_type):
         if kind == "changes":
             return history_changes(int(arg) if arg.isdigit() else 40)
         if kind == "changelog":
-            return change_table()
+            return change_table(int(arg) if arg and arg.isdigit() else None)
         if kind == "list" and arg == "providers":
             return provider_list()
         if kind == "list" and arg in ("questions", "pairs"):      # B: the switch-from-<a>-to-<b> pages are their own list

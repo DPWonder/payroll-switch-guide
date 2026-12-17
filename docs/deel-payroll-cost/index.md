@@ -1,7 +1,7 @@
 # How much does Deel cost per month?
 
 Source: https://payrollswitchguide.com/deel-payroll-cost/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Deel's own [pricing page](https://www.deel.com/pricing/) showed these prices: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 9, 2026.) Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 9, 2026.) All 8 lines read from Deel's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -26,8 +26,20 @@ Switching to Deel: [How do I switch to Deel, and what does it need from my old p
 
 ## How has Deel's published price changed?
 
-This site has read Deel's pages on 9 days, from December 2, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+This site has read Deel's pages on 10 days, from December 2, 2026 to December 16, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
 
+- December 16, 2026: now shown (plan): PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity.
+- December 16, 2026: now shown (plan): Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown.
+- December 16, 2026: now shown (plan): Deel Payroll: US: $29 per employee per month (self-service). Confirmed unchanged from 2026-12-09. PEO Starter: $125 per employee per month also confirmed.
+- December 16, 2026: now shown (plan): Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included).
+- December 16, 2026: now shown (plan): Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools.
+- December 16, 2026: now shown (plan): Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk).
+- December 16, 2026: now shown (plan): Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys.
+- December 16, 2026: now shown (plan): Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5.
+- December 16, 2026: now shown (offer): Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.
+- December 16, 2026: now shown (offer): PEO promotion through 12/31/2026: new PEO Order Forms with execution date between 7/15/2026 and 12/31/2026 and minimum 2-year term receive 3 months of complimentary Platform Fees, credited at end of initial term. Early termination requires paying full list price for entire term. Deel may revoke at any time.
+- December 16, 2026: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
+- December 16, 2026: no longer shown (confirmed): US Payroll: $29/employee/month (self-service). PEO Starter: $125/employee/month. EOR not US-focused.
 - December 5, 2026: now shown (offer): Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.
 - December 5, 2026: no longer shown (offer): On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.
 - December 4, 2026: now shown (offer): Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.
@@ -44,6 +56,8 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 **Offer for new or switching customers.** Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
 
 Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
+
+PEO promotion through 12/31/2026: new PEO Order Forms with execution date between 7/15/2026 and 12/31/2026 and minimum 2-year term receive 3 months of complimentary Platform Fees, credited at end of initial term. Early termination requires paying full list price for entire term. Deel may revoke at any time. Source: [deel.com/pricing](https://www.deel.com/pricing), read December 16, 2026.
 
 **Terms of the offer.** PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
 
@@ -105,6 +119,8 @@ What Deel's own pages showed on the day they were read. An offer can end or chan
 
 Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
 
+PEO promotion through 12/31/2026: new PEO Order Forms with execution date between 7/15/2026 and 12/31/2026 and minimum 2-year term receive 3 months of complimentary Platform Fees, credited at end of initial term. Early termination requires paying full list price for entire term. Deel may revoke at any time. Source: [deel.com/pricing](https://www.deel.com/pricing), read December 16, 2026.
+
 **Terms of the offer.** PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
 
 ## Sources
@@ -114,6 +130,7 @@ Every line from Deel above links the page of Deel's it was read from. The pages 
 - [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 9, 2026)
 - [Deel: deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 9, 2026)
+- [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/52166402743569-White-...](https://help.letsdeel.com/hc/en-gb/articles/52166402743569-White-Glove-Implementation) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)

@@ -1,7 +1,7 @@
 # How do I switch to Deel, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-deel/
-Checked: 2026-12-15
+Checked: 2026-12-16
 
 On December 9, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
@@ -93,6 +93,8 @@ Deel PEO only, per the pricing page's conditions: three (3) months of Platform F
 
 Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
 
+PEO promotion through 12/31/2026: new PEO Order Forms with execution date between 7/15/2026 and 12/31/2026 and minimum 2-year term receive 3 months of complimentary Platform Fees, credited at end of initial term. Early termination requires paying full list price for entire term. Deel may revoke at any time. Source: [deel.com/pricing](https://www.deel.com/pricing), read December 16, 2026.
+
 PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
@@ -145,6 +147,7 @@ Deel's own page, read December 9, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report) (read December 9, 2026)
 - [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 9, 2026)
+- [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 15, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-...](https://help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-I-delete-my-account-on-Deel) (read December 15, 2026)
 - [Deel: deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/) (read December 15, 2026)

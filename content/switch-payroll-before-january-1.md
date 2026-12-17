@@ -4,10 +4,10 @@ seo_title: What payroll switch offers expire before January 1, 2027?
 slug: switch-payroll-before-january-1
 type: question
 dated: reading
-checked: 2026-12-11
-description: Payroll switch offers expiring before January 1, 2027: ADP (by Dec 24), SurePayroll and Paylocity (by Dec 31). Gusto's offer extended to January 31, 2027.
+checked: 2026-12-16
+description: Payroll switch offers expiring before Jan 1, 2027: ADP (by Dec 24), SurePayroll, Paylocity, Paychex (by Dec 31). Gusto offer extended to Jan 31, 2027.
 ---
-On December 12, 2026, three payroll providers' own pages showed offers that require action before January 1, 2027: ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); SurePayroll and Paylocity each have offers that end December 31, 2026. Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 12, 2026, three payroll providers' own pages showed offers that require action before January 1, 2027: ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); SurePayroll and Paylocity each have offers that end December 31, 2026. Paychex's pricing page, confirmed December 16, 2026, showed a six-month free payroll promotion for new clients that also ends December 31, 2026 (see the Paychex section below). Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 For each provider's setup time and whether a January 1 start is still possible, see [When do I have to switch payroll to start on January 1?](/when-to-switch-payroll-to-start-january-1/).
 
@@ -28,6 +28,12 @@ For each provider's setup time and whether a January 1 start is still possible, 
 ## Paylocity: offer for first payroll by December 31, 2026
 
 {{pfacts:paylocity,current_offer}}
+
+## Paychex: six-month free payroll for 1–49 employees, starts by December 31, 2026
+
+{{pfacts:paychex,offer_december_2026}}
+
+For full details on Paychex's setup time and what a business needs to claim this offer, see [What is Paychex's December 31, 2026 switching offer, and what does it cover?](/switch-to-paychex-before-december-31/)
 
 ## What switching before January 1 means for year-end forms
 
@@ -65,4 +71,5 @@ SurePayroll's pricing page showed a "9 months free + free W-2s" offer for new cu
 - [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 9, 2026
 - [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer), December 9, 2026
 - [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 9, 2026
+- [Paychex pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), December 16, 2026
 - [Every provider reading on this site]({{site}}data/provider-facts.csv)
