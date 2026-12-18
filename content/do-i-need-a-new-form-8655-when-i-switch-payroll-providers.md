@@ -2,6 +2,7 @@
 title: Do I need a new Form 8655 when I switch payroll providers?
 slug: do-i-need-a-new-form-8655-when-i-switch-payroll-providers
 type: question
+button: gusto
 checked: 2026-12-02
 description: What the IRS's Form 8655 says happens to the old payroll provider's authority when you name a new one, and what three states ask for separately.
 ---

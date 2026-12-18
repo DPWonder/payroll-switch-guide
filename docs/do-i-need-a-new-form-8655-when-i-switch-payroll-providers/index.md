@@ -94,4 +94,6 @@ The form says line 19 can also authorize the agent to sign and file related stat
 - [Texas Workforce Commission: Form C-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
+The full HTML page at [https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
