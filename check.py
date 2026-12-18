@@ -166,6 +166,11 @@ for p in pages:
     for u in re.findall(r"\]\((https?://[^)]+)\)", body):
         if re.search(r"(partnerstack|impact\.com|sjv\.io|pxf\.io|shareasale|cj\.com|anrdoezrs|dpbolvw|jdoqocy|tkqlhce|[?&](ref|referral|via|aff|affiliate|utm_source)=)", u, re.I) and u not in approved:
             bad(f"link looks like a referral or tracked link and is not approved in links.json: {u}")
+    # a partner link is only ever made by build.py (disclosed button: rel sponsored, data-out, data-pos, tracked press);
+    # one typed into a page's text is untracked and undisclosed (12-18: a plain Rippling link on the questions page)
+    for u in re.findall(r"\]\((https?://[^)\s]+)", body):
+        if u.split("?")[0] in {a.split("?")[0] for a in approved}:
+            bad(f"partner link typed into the page text (use 'button:' in the front matter instead): {u}")
     for target in re.findall(r"\]\((/[^)#]*)", body):
         t = target.strip("/")
         if t and t not in slugs:
