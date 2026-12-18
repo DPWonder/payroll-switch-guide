@@ -1,7 +1,7 @@
 # How do I switch to TriNet, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-trinet/
-Checked: 2026-12-15
+Checked: 2026-12-17
 
 On December 9, 2026, TriNet's own [payroll page](https://www.trinet.com/payroll) said that TriNet PEO is co-employment, with payroll taxes reported under TriNet's federal tax ID numbers, and that its HR Plus service has no co-employment and reports taxes under the client's own EIN. Its implementation article gives an example plan of around 8 weeks.
 
@@ -27,7 +27,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 ## Whether TriNet brings over your payroll history
 
-TriNet's pages read on December 15, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 17, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider on this: [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
 
@@ -39,13 +39,13 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ## Starting on January 1: any cutoff or date TriNet states
 
-TriNet's pages read on December 15, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 17, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to TriNet mid-year or mid-quarter
 
-TriNet's pages read on December 15, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+TriNet's pages read on December 17, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 Every provider on this: [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
@@ -77,7 +77,7 @@ Every TriNet plan, offer and fee outside the plan price: [How much does TriNet c
 
 ## Any offer TriNet states for new or switching customers
 
-TriNet's pages read on December 15, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+Not stated for customers. The referrals page no longer shows the Nov 16-Dec 4 referrer promotion; it shows $100 per worksite employee (up to $15,000) plus a $100 Visa gift card for a referral completing a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 17, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

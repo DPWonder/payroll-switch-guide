@@ -1,7 +1,7 @@
 # How much does Paychex cost per month?
 
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed these prices: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Page hero still shows starting at $65/mo + $8 per employee. (That line is from [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 11, 2026.) All 5 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -23,8 +23,9 @@ Switching to Paychex: [How do I switch to Paychex, and what does it need from my
 
 ## How has Paychex's published price changed?
 
-This site has read Paychex's pages on 10 days, from December 2, 2026 to December 16, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+This site has read Paychex's pages on 11 days, from December 2, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
 
+- December 17, 2026: now shown (offer): Page banner reads 'Start 2027 with 6 months of free payroll.*' with a countdown. Six Months Free Payroll Over One Year Promotion runs from 6/1/2026 until 12/31/2026; six free months, credited in months 4, 5, 6, 7, 8 and 9 after payroll starts.
 - December 16, 2026: now shown (plan): Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'.
 - December 16, 2026: now shown (plan): Complete (described as premium services): no price shown, button 'Request Pricing'.
 - December 16, 2026: now shown (plan): Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee.

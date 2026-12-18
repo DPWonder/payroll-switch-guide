@@ -7,7 +7,7 @@ The full text of 10 pages, one after another. Every page: https://payrollswitchg
 # Rippling vs ADP: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-adp/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. ADP's own [page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026, said this: Essential Payroll: no price shown, get a quote. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, ADP's [own page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) said, on December 12, 2026: Most businesses can switch in just a few days.
 
@@ -117,7 +117,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Deel: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-deel/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Deel's own [pricing page](https://www.deel.com/pricing/), read December 9, 2026, said this: Deel Payroll: US: $29 per employee per month (self-service). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Deel's [own page](https://www.deel.com/blog/switching-payroll-companies/) said, on December 9, 2026: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity.
 
@@ -233,9 +233,9 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Gusto: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-gusto/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
-On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Gusto's own [pricing page](https://gusto.com/product/pricing), read December 12, 2026, said this: Simple: $49/month base + $7/month per person (basic payroll in one state). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Gusto's [own page](https://gusto.com/product/solutions/switch-providers) said, on December 12, 2026: Headline says less than seven days, and 'ready to go by your next payroll cycle'.
+On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Gusto's own [pricing page](https://gusto.com/product/pricing), read December 17, 2026, said this: Simple: $49/month base + $7/month per person (basic payroll in one state). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Gusto's [own page](https://gusto.com/product/solutions/switch-providers) said, on December 12, 2026: Headline says less than seven days, and 'ready to go by your next payroll cycle'.
 
 Those are plain links, not referral links; a referral button on this page says so beside it. The table below has every topic side by side.
 
@@ -252,9 +252,9 @@ Rippling's page said its final cost depends on the other products added. Both si
 
 At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
-- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 - **Plus** ($99 base + $12 per person): 5 people $159, 10 people $219, 25 people $399 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
-- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement. Rippling's figure is a "starting at" price, so this page gives it no total.
 
@@ -268,7 +268,7 @@ Each cell is what that provider's own public page said, with the page linked and
 
 | Topic | Rippling | Gusto |
 |---|---|---|
-| Price as its pricing page showed it | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026; [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026) | Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
+| Price as its pricing page showed it | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026; [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026) | Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12 and 17, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
 | Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 9, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. ([gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 12, 2026; [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 12, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
 | Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Headline says less than seven days, and 'ready to go by your next payroll cycle'. The page's footnote sources the time to a Techvalidate survey of 712 Gusto customers, October 2023. ([gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 12, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
 | Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. ([gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026) 2 more readings on [this site's Gusto page](https://payrollswitchguide.com/switch-to-gusto/). |
@@ -318,11 +318,11 @@ No named plans. Plans start at $8 per employee per month, with a monthly base fe
 
 Gusto:
 
-Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 
 Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE') Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
 
-Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 
 Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 8, 2026.
 
@@ -376,9 +376,9 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Justworks: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-justworks/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
-On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Justworks's own [pricing page](https://www.justworks.com/pricing), read December 12, 2026, said this: Payroll: $50/month base fee + $8/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Justworks's [own page](https://www.justworks.com/platform/payroll) said, on December 7, 2026: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team.
+On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Justworks's own [pricing page](https://www.justworks.com/pricing), read December 17, 2026, said this: Payroll: $50/month base fee + $8/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Justworks's [own page](https://www.justworks.com/platform/payroll) said, on December 7, 2026: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team.
 
 Those are plain links, not referral links; a referral button on this page says so beside it. The table below has every topic side by side.
 
@@ -392,7 +392,7 @@ Each cell is what that provider's own public page said, with the page linked and
 
 | Topic | Rippling | Justworks |
 |---|---|---|
-| Price as its pricing page showed it | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026; [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026) | Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. ([justworks.com/pricing](https://www.justworks.com/pricing), read December 12, 2026) 2 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
+| Price as its pricing page showed it | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026; [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026) | Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. ([justworks.com/pricing](https://www.justworks.com/pricing), read December 17, 2026) 2 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
 | Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 9, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Not stated on Justworks's pages read December 12, 2026. |
 | Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team. ([justworks.com/platform/payroll](https://www.justworks.com/platform/payroll), read December 7, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
 | Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. ([justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026) 3 more readings on [this site's Justworks page](https://payrollswitchguide.com/switch-to-justworks/). |
@@ -428,9 +428,9 @@ No named plans. Plans start at $8 per employee per month, with a monthly base fe
 
 Justworks:
 
-Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 12, 2026.
+Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 17, 2026.
 
-PEO Basic: $79/month per employee, no base fee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 12, 2026.
+PEO Basic: $79/month per employee, no base fee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 17, 2026.
 
 PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA) Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 12, 2026.
 
@@ -486,7 +486,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs OnPay: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-onpay/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026, said this: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, OnPay's [own page](https://onpay.com/payroll/software/payroll-software-and-free-setup/) said, on December 9, 2026: Says setup takes a few minutes and that its team can have a customer up and running in a matter of days.
 
@@ -610,7 +610,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Paychex: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paychex/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paychex's own [page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026, said this: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paychex's [own page](https://www.paychex.com/payroll/switch-payroll-companies) said, on December 9, 2026: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
 
@@ -720,7 +720,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Paylocity: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paylocity/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paylocity's own [page](https://www.paylocity.com/who-we-serve/company-size/small/), read December 9, 2026, said this: Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paylocity's [own page](https://www.paylocity.com/resources/learn/articles/hris-implementation/) said, on December 9, 2026: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks.
 
@@ -826,7 +826,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs QuickBooks Payroll: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026, said this: Workforce Payroll: $50/month base + $7/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks.
 
@@ -932,7 +932,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Buddy Punch?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 
@@ -1041,8 +1041,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-gusto/
-Checked: 2026-12-16
-Updated: 2026-12-17
+Checked: 2026-12-17
 
 On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 

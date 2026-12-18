@@ -1,9 +1,9 @@
 # How much does Wave Payroll cost per month?
 
 Source: https://payrollswitchguide.com/wave-payroll-cost/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
-On December 9, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 9, 2026.)
+On December 17, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 9, 2026.)
 
 Each line below is dated and links the Wave Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Wave Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -15,12 +15,19 @@ Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it ne
 
 | Plan and price, as Wave Payroll's page showed it | Read | Source |
 |---|---|---|
-| US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). | December 9, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
+| US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). | December 17, 2026 | [waveapps.com/payroll](https://www.waveapps.com/payroll) |
 | Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. | December 9, 2026 | [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) |
 
 ## How has Wave Payroll's published price changed?
 
-This site has read Wave Payroll's pages on 8 days, from December 3, 2026 to December 11, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price or offer line it read from Wave Payroll's pages changed between those readings.
+This site has read Wave Payroll's pages on 9 days, from December 3, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+
+- December 17, 2026: now shown (plan): US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)
+- December 17, 2026: now shown (plan): Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it.
+- December 17, 2026: now shown (offer): Payroll page: 'Try payroll software free for 30 days.'
+- December 17, 2026: now shown (offer): Payroll page: "Try payroll software free for 30 days."
+- December 17, 2026: now shown (offer): Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor.
+- December 17, 2026: no longer shown (confirmed): US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid; 30-day free trial offer still showing.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -56,7 +63,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Wave Payroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
 
-US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 9, 2026.
+US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 17, 2026.
 
 ### Does Wave Payroll have hidden fees or a setup fee?
 

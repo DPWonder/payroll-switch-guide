@@ -1,7 +1,7 @@
 # What is Paychex's December 31, 2026 switching offer, and what does it cover?
 
 Source: https://payrollswitchguide.com/switch-to-paychex-before-december-31/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 16, 2026, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits for businesses that start by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 2026). Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as a few days. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

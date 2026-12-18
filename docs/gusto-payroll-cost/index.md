@@ -1,17 +1,17 @@
 # How much does Gusto cost per month?
 
 Source: https://payrollswitchguide.com/gusto-payroll-cost/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
-On December 12, 2026, Gusto's own [pricing page](https://gusto.com/product/pricing) showed these prices: Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
+On December 17, 2026, Gusto's own [pricing page](https://gusto.com/product/pricing) showed these prices: Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). (That line is from [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.) Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
 
 ## How much does Gusto cost per month, plan by plan?
 
 At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
-- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 - **Plus** ($99 base + $12 per person): 5 people $159, 10 people $219, 25 people $399 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
-- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -27,17 +27,19 @@ Switching to Gusto: [How do I switch to Gusto, and what does it need from my old
 
 | Plan and price, as Gusto's page showed it | Read | Source |
 |---|---|---|
-| Simple: $49/month base + $7/month per person (basic payroll in one state). | December 12, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing) |
+| Simple: $49/month base + $7/month per person (basic payroll in one state). | December 17, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing) |
 | Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). | December 12, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing) |
-| Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). | December 12, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing) |
+| Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). | December 17, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing) |
 | Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan). | December 8, 2026 | [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself) |
 
 Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only package, is on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 
 ## How has Gusto's published price changed?
 
-This site has read Gusto's pages on 10 days, from December 2, 2026 to December 12, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
+This site has read Gusto's pages on 11 days, from December 2, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
 
+- December 17, 2026: now shown (plan): Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay)
+- December 17, 2026: now shown (offer): Offer page 'Switch to Gusto by January 31' shows free migration support, valued at $149 (under 10 employees) or $349 (10 or more), with 'Offer ends January 31, 2027'. Open to businesses switching from another provider that speak to Sales about migration support and create an account by January 31, 2027.
 - December 12, 2026: now shown (offer): Migration offer now ends January 31, 2027 (extended from December 11). Free migration support for businesses switching from another payroll provider that speak to Sales and create an account by January 31, 2027. Under 10 employees: Free Priority Migration Support (valued at $149). 10 or more employees: Free Dedicated Migration Support (valued at $349, specialist enters employee data, payroll history and deductions). Page title: 'Switch to Gusto by January 31 — migration support is on us.'
 - December 12, 2026: no longer shown (offer): Offer page still shows free migration support ending December 11, 2026 (confirmed this morning, the last day). Under 10 employees: Free Priority Migration Support (valued at $149); 10 or more employees: Free Dedicated Migration Support (valued at $349). Requires speaking to Sales and creating an account by December 11, 2026.
 - December 12, 2026: no longer shown (offer): No discount, free month or limited-time price is shown on the pricing page itself. The offer is advertised by a banner inside the switching guides: 'Switch to Gusto by December 11. Migration support is on us (terms apply)', with a 'Get offer' link.
@@ -91,19 +93,19 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Gusto's own pages that name a fee per employee, per person or per worker, as read.
 
-Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 
 Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
 
-Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 
 Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 8, 2026.
 
 At the listed rate, Gusto's listed base fee plus its per-person fee comes to:
 
-- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+- **Simple** ($49 base + $7 per person): 5 people $84, 10 people $119, 25 people $224 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 - **Plus** ($99 base + $12 per person): 5 people $159, 10 people $219, 25 people $399 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
-- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 12, 2026.
+- **Premium** ($179 base + $22 per person): 5 people $289, 10 people $399, 25 people $729 a month. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 17, 2026.
 
 These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 

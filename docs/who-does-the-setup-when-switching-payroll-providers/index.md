@@ -1,9 +1,9 @@
 # Who does the setup when you switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
-On December 16, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 17, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 The range is wide. Some providers assign a migration specialist who enters employee data and payroll history for the customer. Others guide the customer through self-service onboarding. The provider's own page is the place to confirm before choosing: some providers only describe the setup clearly on their enterprise or premium pages, and what applies at the small-business tier can differ. This page contains only what each provider's public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

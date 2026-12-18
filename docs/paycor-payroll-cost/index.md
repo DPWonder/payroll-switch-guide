@@ -1,7 +1,7 @@
 # How much does Paycor cost per month?
 
 Source: https://payrollswitchguide.com/paycor-payroll-cost/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 15, 2026, Paycor's own [page](https://www.paycor.com/plans-pricing/small-business/) showed these prices: Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price). Essential: $149/month + $6 per employee per month (pricing form) / $7 per employee per month (plan card; discrepancy may reflect page variant). CHANGED from 2026-12-09 (previously showed no price). COR (Core): $199/month + $8 per employee per month (plan card). CHANGED from 2026-12-09 (previously showed no price). All 9 lines read from Paycor's pages about its plans and prices are in the table below, each with the day it was read.
 

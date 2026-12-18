@@ -1,7 +1,7 @@
 # What is Paylocity's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-paylocity-before-december-31/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Paylocity's own pages showed a limited-time offer for new clients: one month of payroll free plus complimentary W-2 processing for businesses whose first payroll is implemented by December 31, 2026 ([Paylocity small-business offer](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 2026). This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

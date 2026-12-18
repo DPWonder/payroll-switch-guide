@@ -178,3 +178,37 @@ date,provider,change
 2026-12-16,toast-payroll,now shown (offer): New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated.
 2026-12-16,toast-payroll,now shown (offer): The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'
 2026-12-16,toast-payroll,"now shown (plan): POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract"
+2026-12-17,gusto,"now shown (offer): Offer page 'Switch to Gusto by January 31' shows free migration support, valued at $149 (under 10 employees) or $349 (10 or more), with 'Offer ends January 31, 2027'. Open to businesses switching from another provider that speak to Sales about migration support and create an account by January 31, 2027."
+2026-12-17,gusto,"now shown (plan): Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay)"
+2026-12-17,paychex,"now shown (offer): Page banner reads 'Start 2027 with 6 months of free payroll.*' with a countdown. Six Months Free Payroll Over One Year Promotion runs from 6/1/2026 until 12/31/2026; six free months, credited in months 4, 5, 6, 7, 8 and 9 after payroll starts."
+2026-12-17,justworks,"now shown (plan): PEO Plus: $124/month per employee, no base fee"
+2026-12-17,surepayroll,"now shown (offer): Banner and plan section read 'Get 9 months free + free W-2s. Start by 12/31.*'; page also says 'Get your FREE months when you start today'. Terms: promotion runs December 1, 2026 until December 31, 2026."
+2026-12-17,surepayroll,"now shown (offer): Terms: nine (9) months of free payroll fees over an eighteen (18) month period, credited in months 1, 3, 5, 7, 9, 11, 13, 15 and 17; also free 2026 W2s for full-service payroll only. Run December 1, 2026 until December 31, 2026, unless terminated earlier by SurePayroll."
+2026-12-17,surepayroll,now shown (plan): Full Service payroll + SureHR: $49/mo plus $7 per employee.
+2026-12-17,surepayroll,now shown (plan): Full Service: $29/mo plus $7 per employee in the promo section; $39/mo plus $7 per employee in the standard section. Page header shows 'Starting at $29/month' and 'Starting at $39/month' in two blocks.
+2026-12-17,surepayroll,now shown (plan): No Tax Filing: $20/mo plus $4 per employee in the promo section; $29/mo plus $4 per employee in the standard section.
+2026-12-17,surepayroll,"now shown (plan): Switch page small-business plans: Full-Service $29 $39 / month plus $7 per employee; No Tax Filing $20 $29 / month plus $4 per employee. Household Payroll $39 / month, includes one employee, each additional employee is $10."
+2026-12-17,deel,"now shown (offer): PEO only: new PEO Order Forms executed between July 15, 2026 and December 31, 2026 with a minimum two-year term get three months of complimentary Platform Fees."
+2026-12-17,deel,"now shown (plan): Deel HR + Deel Payroll US bundles: Core $22, Advanced $39, Elite $49 per employee per month."
+2026-12-17,deel,now shown (plan): Deel HR + PEO Starter bundles: $110 / $127 / $137 per employee per month; Deel HR + PEO Pro: $120 / $137 / $147 (values in page data JSON).
+2026-12-17,deel,"now shown (plan): Deel Payroll: US: $29 per employee per month (value seen in page data JSON in raw HTML, not in visible text)"
+2026-12-17,deel,now shown (plan): PEO Starter: $125 per employee per month; PEO Pro: $139 per employee per month; PEO card shows Starting at $125 per employee per month.
+2026-12-17,remote,now shown (offer): Remote will reimburse up to $500 per employee to help offset switching costs.
+2026-12-17,remote,"now shown (plan): Contractor Management Plus: starting at $99 contractor per month; $100,000 indemnity per contractor"
+2026-12-17,remote,now shown (plan): Contractor Management: starting at $29 contractor per month
+2026-12-17,remote,now shown (plan): Contractor of Record: starting at $325 contractor per month
+2026-12-17,remote,"now shown (plan): Employer of Record: starting at $599 employee per month, for annual contracts"
+2026-12-17,remote,now shown (plan): Global Payroll: starting at $19 employee per month
+2026-12-17,remote,now shown (plan): PEO (US): starting at $99 per employee/month
+2026-12-17,paycom,"no longer shown (confirmed): No plans or prices published; 'Core' is the minimum used by all clients, more tools add cost. Quote only."
+2026-12-17,paycom,"now shown (plan): No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees."
+2026-12-17,paycom,now shown (plan): No published plans or prices. 'Core' is described as the minimum used by all Paycom clients; a Core vs Complete payroll comparison is shown without prices.
+2026-12-17,trinet,"no longer shown (confirmed): No list prices: flat PEPM admin fee, never % of payroll; pricing depends on size, industry, location. Quote via 3-step process."
+2026-12-17,trinet,"now shown (plan): No list prices: page says TriNet does not publish standard list pricing; flat PEPM fee set in a quote (illustration: 20 employees at $150 PEPM = $3,000/month, marked as an example)."
+2026-12-17,trinet,"now shown (plan): No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price."
+2026-12-17,wave-payroll,no longer shown (confirmed): US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid; 30-day free trial offer still showing.
+2026-12-17,wave-payroll,now shown (offer): Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor.
+2026-12-17,wave-payroll,"now shown (offer): Payroll page: ""Try payroll software free for 30 days."""
+2026-12-17,wave-payroll,now shown (offer): Payroll page: 'Try payroll software free for 30 days.'
+2026-12-17,wave-payroll,"now shown (plan): Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it."
+2026-12-17,wave-payroll,now shown (plan): US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)

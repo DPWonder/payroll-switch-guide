@@ -1,7 +1,7 @@
 # Rippling vs Paycom: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paycom/
-Checked: 2026-12-16
+Checked: 2026-12-17
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paycom's own [pricing page](https://www.paycom.com/pricing/), read December 9, 2026, said this: No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paycom's [own page](https://www.paycom.com/implementation/) said, on December 9, 2026: Implementation page: most organizations are implemented within three months.
 

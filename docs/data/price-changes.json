@@ -1,11 +1,11 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 16, 2026",
+ "newest_reading": "December 17, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-price-changes/",
- "newest_change": "2026-12-16",
- "count": 144,
+ "newest_change": "2026-12-17",
+ "count": 175,
  "fields": {
   "date_observed": "the day the provider's page was read and showed the change",
   "old_value": "what the page said on the reading before (null: not shown before)",
@@ -13,6 +13,378 @@
   "source_url": "the provider's own page that was read"
  },
  "changes": [
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Deel",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "PEO only: new PEO Order Forms executed between July 15, 2026 and December 31, 2026 with a minimum two-year term get three months of complimentary Platform Fees.",
+   "source_url": "https://www.deel.com/pricing/",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
+   "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Deel",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Deel HR + Deel Payroll US bundles: Core $22, Advanced $39, Elite $49 per employee per month.",
+   "source_url": "https://www.deel.com/solutions/payroll/us/",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
+   "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Deel",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Deel HR + PEO Starter bundles: $110 / $127 / $137 per employee per month; Deel HR + PEO Pro: $120 / $137 / $147 (values in page data JSON).",
+   "source_url": "https://www.deel.com/pricing/",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
+   "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Deel",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Deel Payroll: US: $29 per employee per month (value seen in page data JSON in raw HTML, not in visible text)",
+   "source_url": "https://www.deel.com/pricing/",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
+   "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Deel",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "PEO Starter: $125 per employee per month; PEO Pro: $139 per employee per month; PEO card shows Starting at $125 per employee per month.",
+   "source_url": "https://www.deel.com/pricing/",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
+   "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Gusto",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Offer page 'Switch to Gusto by January 31' shows free migration support, valued at $149 (under 10 employees) or $349 (10 or more), with 'Offer ends January 31, 2027'. Open to businesses switching from another provider that speak to Sales about migration support and create an account by January 31, 2027.",
+   "source_url": "https://gusto.com/go/limited-time-migration",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
+   "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Gusto",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay)",
+   "source_url": "https://gusto.com/product/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
+   "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Justworks",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "PEO Plus: $124/month per employee, no base fee",
+   "source_url": "https://www.justworks.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-justworks/",
+   "cost_page": "https://payrollswitchguide.com/justworks-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Paychex",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Page banner reads 'Start 2027 with 6 months of free payroll.*' with a countdown. Six Months Free Payroll Over One Year Promotion runs from 6/1/2026 until 12/31/2026; six free months, credited in months 4, 5, 6, 7, 8 and 9 after payroll starts.",
+   "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
+   "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Paycom",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees.",
+   "source_url": "https://www.paycom.com/pricing/",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-paycom/",
+   "cost_page": "https://payrollswitchguide.com/paycom-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Paycom",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "No published plans or prices. 'Core' is described as the minimum used by all Paycom clients; a Core vs Complete payroll comparison is shown without prices.",
+   "source_url": "https://www.paycom.com/pricing/",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-paycom/",
+   "cost_page": "https://payrollswitchguide.com/paycom-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Remote",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Remote will reimburse up to $500 per employee to help offset switching costs.",
+   "source_url": "https://remote.com/global-hr/switching-to-remote-hr",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
+   "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Remote",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Contractor Management Plus: starting at $99 contractor per month; $100,000 indemnity per contractor",
+   "source_url": "https://remote.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
+   "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Remote",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Contractor Management: starting at $29 contractor per month",
+   "source_url": "https://remote.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
+   "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Remote",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Contractor of Record: starting at $325 contractor per month",
+   "source_url": "https://remote.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
+   "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Remote",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Employer of Record: starting at $599 employee per month, for annual contracts",
+   "source_url": "https://remote.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
+   "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Remote",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Global Payroll: starting at $19 employee per month",
+   "source_url": "https://remote.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
+   "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Remote",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "PEO (US): starting at $99 per employee/month",
+   "source_url": "https://remote.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
+   "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "SurePayroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Banner and plan section read 'Get 9 months free + free W-2s. Start by 12/31.*'; page also says 'Get your FREE months when you start today'. Terms: promotion runs December 1, 2026 until December 31, 2026.",
+   "source_url": "https://www.surepayroll.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "SurePayroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Terms: nine (9) months of free payroll fees over an eighteen (18) month period, credited in months 1, 3, 5, 7, 9, 11, 13, 15 and 17; also free 2026 W2s for full-service payroll only. Run December 1, 2026 until December 31, 2026, unless terminated earlier by SurePayroll.",
+   "source_url": "https://www.surepayroll.com/legal/disclaimer",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Full Service payroll + SureHR: $49/mo plus $7 per employee.",
+   "source_url": "https://www.surepayroll.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Full Service: $29/mo plus $7 per employee in the promo section; $39/mo plus $7 per employee in the standard section. Page header shows 'Starting at $29/month' and 'Starting at $39/month' in two blocks.",
+   "source_url": "https://www.surepayroll.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "No Tax Filing: $20/mo plus $4 per employee in the promo section; $29/mo plus $4 per employee in the standard section.",
+   "source_url": "https://www.surepayroll.com/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "SurePayroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Switch page small-business plans: Full-Service $29 $39 / month plus $7 per employee; No Tax Filing $20 $29 / month plus $4 per employee. Household Payroll $39 / month, includes one employee, each additional employee is $10.",
+   "source_url": "https://www.surepayroll.com/switch",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
+   "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "TriNet",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "No list prices: page says TriNet does not publish standard list pricing; flat PEPM fee set in a quote (illustration: 20 employees at $150 PEPM = $3,000/month, marked as an example).",
+   "source_url": "https://www.trinet.com/peo/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-trinet/",
+   "cost_page": "https://payrollswitchguide.com/trinet-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "TriNet",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.",
+   "source_url": "https://www.trinet.com/peo/pricing",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-trinet/",
+   "cost_page": "https://payrollswitchguide.com/trinet-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Wave Payroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor.",
+   "source_url": "https://www.waveapps.com/payroll",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-wave-payroll/",
+   "cost_page": "https://payrollswitchguide.com/wave-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Wave Payroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Payroll page: \"Try payroll software free for 30 days.\"",
+   "source_url": "https://www.waveapps.com/payroll",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-wave-payroll/",
+   "cost_page": "https://payrollswitchguide.com/wave-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Wave Payroll",
+   "kind": "offer",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Payroll page: 'Try payroll software free for 30 days.'",
+   "source_url": "https://www.waveapps.com/payroll",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-wave-payroll/",
+   "cost_page": "https://payrollswitchguide.com/wave-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Wave Payroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it.",
+   "source_url": "https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-wave-payroll/",
+   "cost_page": "https://payrollswitchguide.com/wave-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-17",
+   "provider": "Wave Payroll",
+   "kind": "plan price",
+   "change": "now shown",
+   "old_value": null,
+   "new_value": "US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)",
+   "source_url": "https://www.waveapps.com/payroll",
+   "still_shown_on": "2026-12-17",
+   "switch_page": "https://payrollswitchguide.com/switch-to-wave-payroll/",
+   "cost_page": "https://payrollswitchguide.com/wave-payroll-cost/"
+  },
   {
    "date_observed": "2026-12-16",
    "provider": "ADP",
@@ -33,7 +405,7 @@
    "old_value": null,
    "new_value": "Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -45,7 +417,7 @@
    "old_value": null,
    "new_value": "PEO promotion through 12/31/2026: new PEO Order Forms with execution date between 7/15/2026 and 12/31/2026 and minimum 2-year term receive 3 months of complimentary Platform Fees, credited at end of initial term. Early termination requires paying full list price for entire term. Deel may revoke at any time.",
    "source_url": "https://www.deel.com/pricing",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -57,7 +429,7 @@
    "old_value": null,
    "new_value": "Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.",
    "source_url": "https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -69,7 +441,7 @@
    "old_value": null,
    "new_value": "Add-ons shown on the US tab, each per employee per month: Benefits Management $10; Expense Management starting at $8; Treasury Services $10; Payroll Connect $5.",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -81,7 +453,7 @@
    "old_value": null,
    "new_value": "Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys.",
    "source_url": "https://www.deel.com/solutions/payroll/us/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -93,7 +465,7 @@
    "old_value": null,
    "new_value": "Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk).",
    "source_url": "https://www.deel.com/solutions/payroll/us/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -105,7 +477,7 @@
    "old_value": null,
    "new_value": "Deel HR + Deel Payroll - US (Elite) bundle: $49 per employee per month. Advanced plus compensation and headcount planning tools.",
    "source_url": "https://www.deel.com/solutions/payroll/us/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -117,7 +489,7 @@
    "old_value": null,
    "new_value": "Deel HR + PEO Starter bundles: Core $110, Advanced $127, Elite $137 per employee per month (no PEO-sponsored health benefits). Deel HR + PEO Pro bundles: Core $120, Advanced $137, Elite $147 per employee per month (health benefits included).",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -129,7 +501,7 @@
    "old_value": null,
    "new_value": "Deel Payroll: US: $29 per employee per month (self-service). Confirmed unchanged from 2026-12-09. PEO Starter: $125 per employee per month also confirmed.",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -141,7 +513,7 @@
    "old_value": null,
    "new_value": "Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown.",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -153,7 +525,7 @@
    "old_value": null,
    "new_value": "PEO Starter: $125 per employee per month; does not include PEO-sponsored health benefits. PEO Pro: $139 per employee per month. The Hire tab shows the $125 as 'Starting at'. PEO is co-employment and needs a US legal entity.",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -165,7 +537,7 @@
    "old_value": null,
    "new_value": "Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year.",
    "source_url": "https://www.paychex.com/payroll/payroll-protection",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -177,7 +549,7 @@
    "old_value": null,
    "new_value": "Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee.",
    "source_url": "https://www.paychex.com/accounting-professionals/partner-program",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -189,7 +561,7 @@
    "old_value": null,
    "new_value": "Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -201,7 +573,7 @@
    "old_value": null,
    "new_value": "Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -213,7 +585,7 @@
    "old_value": null,
    "new_value": "Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -225,7 +597,7 @@
    "old_value": null,
    "new_value": "Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -237,7 +609,7 @@
    "old_value": null,
    "new_value": "Complete (described as premium services): no price shown, button 'Request Pricing'.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -249,7 +621,7 @@
    "old_value": null,
    "new_value": "Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -933,7 +1305,7 @@
    "old_value": null,
    "new_value": "Remote says it will reimburse up to $500 per employee to help offset switching costs.",
    "source_url": "https://remote.com/global-hr/switching-to-remote-hr",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -945,7 +1317,7 @@
    "old_value": null,
    "new_value": "Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -957,7 +1329,7 @@
    "old_value": null,
    "new_value": "Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -969,7 +1341,7 @@
    "old_value": null,
    "new_value": "Contractor Management: starting at $29/contractor/month. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -981,7 +1353,7 @@
    "old_value": null,
    "new_value": "Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -993,7 +1365,7 @@
    "old_value": null,
    "new_value": "Contractor of Record: starting at $325/contractor/month. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1005,7 +1377,7 @@
    "old_value": null,
    "new_value": "Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1017,7 +1389,7 @@
    "old_value": null,
    "new_value": "Employer of Record: starting at $599/employee/month for annual contracts. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1029,7 +1401,7 @@
    "old_value": null,
    "new_value": "Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1041,7 +1413,7 @@
    "old_value": null,
    "new_value": "Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1053,7 +1425,7 @@
    "old_value": null,
    "new_value": "Global Payroll: starting at $19/employee/month. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1065,7 +1437,7 @@
    "old_value": null,
    "new_value": "PEO (US): starting at $99/employee/month. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1077,7 +1449,7 @@
    "old_value": null,
    "new_value": "Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included.",
    "source_url": "https://remote.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-remote/",
    "cost_page": "https://payrollswitchguide.com/remote-payroll-cost/"
   },
@@ -1149,7 +1521,7 @@
    "old_value": null,
    "new_value": "Contractor-only payroll: $6/mo per person paid (no base fee). Confirmed unchanged from 2026-12-09.",
    "source_url": "https://squareup.com/us/en/payroll",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-square-payroll/",
    "cost_page": "https://payrollswitchguide.com/square-payroll-cost/"
   },
@@ -1161,7 +1533,7 @@
    "old_value": null,
    "new_value": "Contractor-only payroll: $6/month per person paid (no base fee shown)",
    "source_url": "https://squareup.com/us/en/payroll/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-square-payroll/",
    "cost_page": "https://payrollswitchguide.com/square-payroll-cost/"
   },
@@ -1173,7 +1545,7 @@
    "old_value": null,
    "new_value": "Full-service payroll: $35/mo + $6 monthly fee per person paid. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://squareup.com/us/en/payroll",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-square-payroll/",
    "cost_page": "https://payrollswitchguide.com/square-payroll-cost/"
   },
@@ -1185,7 +1557,7 @@
    "old_value": null,
    "new_value": "Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09.",
    "source_url": "https://squareup.com/us/en/payroll",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-square-payroll/",
    "cost_page": "https://payrollswitchguide.com/square-payroll-cost/"
   },
@@ -1197,7 +1569,7 @@
    "old_value": null,
    "new_value": "Full-service payroll: $35/month base + $6/month per person paid",
    "source_url": "https://squareup.com/us/en/payroll/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-square-payroll/",
    "cost_page": "https://payrollswitchguide.com/square-payroll-cost/"
   },
@@ -1209,7 +1581,7 @@
    "old_value": null,
    "new_value": "Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1221,7 +1593,7 @@
    "old_value": null,
    "new_value": "Full Service + SureHR bundle: $49/mo + $7 per employee. Adds employment law platform (SureHR) to Full Service payroll.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1233,7 +1605,7 @@
    "old_value": null,
    "new_value": "Full Service plan (most popular, in promo pricing section): $29/mo + $7 per employee. Payroll taxes filed and deposited, award-winning support, W-2/1099, unlimited runs, 2-day direct deposit.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1245,7 +1617,7 @@
    "old_value": null,
    "new_value": "Full Service plan (standard pricing section): $39/mo + $7 per employee. Same features as promo section.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1257,7 +1629,7 @@
    "old_value": null,
    "new_value": "No Tax Filing / Self Service plan: $20/mo + $4 per employee (promo section) or $29/mo + $4 per employee (standard section). Customer responsible for filing and depositing all payroll taxes.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1269,7 +1641,7 @@
    "old_value": null,
    "new_value": "'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026.",
    "source_url": "https://www.surepayroll.com/legal/disclaimer",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1281,7 +1653,7 @@
    "old_value": null,
    "new_value": "Banner still shows \"9 months free + free W-2s, start by 12/31\". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading.",
    "source_url": "https://www.surepayroll.com",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1293,7 +1665,7 @@
    "old_value": null,
    "new_value": "Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing-household",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1305,7 +1677,7 @@
    "old_value": null,
    "new_value": "Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1317,7 +1689,7 @@
    "old_value": null,
    "new_value": "Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: \"9 months free, ends 12/31\".",
    "source_url": "https://www.surepayroll.com/small-business-payroll/",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1329,7 +1701,7 @@
    "old_value": null,
    "new_value": "Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1341,7 +1713,7 @@
    "old_value": null,
    "new_value": "Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1353,7 +1725,7 @@
    "old_value": null,
    "new_value": "Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1365,7 +1737,7 @@
    "old_value": null,
    "new_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1449,7 +1821,7 @@
    "old_value": "Free migration support for switching by December 11, 2026. Under 10 employees: Free Priority Migration Support, 'Valued at $149'. 10 or more employees: Free Dedicated Migration Support, 'Valued at $349' (specialist enters employee data, payroll history, deductions).",
    "new_value": "Migration offer now ends January 31, 2027 (extended from December 11). Free migration support for businesses switching from another payroll provider that speak to Sales and create an account by January 31, 2027. Under 10 employees: Free Priority Migration Support (valued at $149). 10 or more employees: Free Dedicated Migration Support (valued at $349, specialist enters employee data, payroll history and deductions). Page title: 'Switch to Gusto by January 31 — migration support is on us.'",
    "source_url": "https://gusto.com/go/limited-time-migration",
-   "still_shown_on": "2026-12-12",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
    "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
   },
@@ -1485,7 +1857,7 @@
    "old_value": null,
    "new_value": "EOR: $599/month per employee, no base fee (for hiring employees outside the US; not a US payroll plan)",
    "source_url": "https://www.justworks.com/pricing",
-   "still_shown_on": "2026-12-12",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-justworks/",
    "cost_page": "https://payrollswitchguide.com/justworks-payroll-cost/"
   },
@@ -1497,7 +1869,7 @@
    "old_value": null,
    "new_value": "PEO Basic: $79/month per employee, no base fee",
    "source_url": "https://www.justworks.com/pricing",
-   "still_shown_on": "2026-12-12",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-justworks/",
    "cost_page": "https://payrollswitchguide.com/justworks-payroll-cost/"
   },
@@ -1509,7 +1881,7 @@
    "old_value": null,
    "new_value": "PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA)",
    "source_url": "https://www.justworks.com/pricing",
-   "still_shown_on": "2026-12-12",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-justworks/",
    "cost_page": "https://payrollswitchguide.com/justworks-payroll-cost/"
   },
@@ -1521,7 +1893,7 @@
    "old_value": null,
    "new_value": "Payroll: $50/month base fee + $8/month per employee",
    "source_url": "https://www.justworks.com/pricing",
-   "still_shown_on": "2026-12-12",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-justworks/",
    "cost_page": "https://payrollswitchguide.com/justworks-payroll-cost/"
   },
@@ -1545,7 +1917,7 @@
    "old_value": null,
    "new_value": "Separate offer: 3 months of free payroll, called 'our best offer of the year'. For new customers only who create a Gusto account by 1/31/2027 and run payroll by 2/28/2027. Terms apply.",
    "source_url": "https://gusto.com/go/limited-time",
-   "still_shown_on": "2026-12-12",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
    "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
   },
@@ -1605,7 +1977,7 @@
    "old_value": "Site banner now reads 'Get your FREE months when you start today', with no date. Pricing page: 9 months free, every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
    "new_value": "Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1617,7 +1989,7 @@
    "old_value": null,
    "new_value": "Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026.",
    "source_url": "https://www.surepayroll.com/pricing-household",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1629,7 +2001,7 @@
    "old_value": "On 2026-12-03 the site-wide PEO 'Special Offer' banner is gone (the top banner now promotes an event). The pricing page PEO card still says Deel PEO is 3 months free for a limited time*. It is for PEO, not Deel Payroll - US; no offer for new or switching US Payroll customers is stated.",
    "new_value": "Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated.",
    "source_url": "https://www.deel.com/pricing/",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -1653,7 +2025,7 @@
    "old_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. Shown on the switch page; the main pricing page shows only Full Service and Full Service + SureHR.",
    "new_value": "No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
@@ -1677,7 +2049,7 @@
    "old_value": "Through an existing user's referral link, a new customer gets $500 in Prepaid Billing Credits once it qualifies. This is the only stated new-customer benefit that can apply to US Payroll.",
    "new_value": "Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.",
    "source_url": "https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel",
-   "still_shown_on": "2026-12-16",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-deel/",
    "cost_page": "https://payrollswitchguide.com/deel-payroll-cost/"
   },
@@ -1701,7 +2073,7 @@
    "old_value": null,
    "new_value": "Household Payroll (for household employers, not small businesses): $39 a month including one employee; each additional employee $10. Shown on the switch page.",
    "source_url": "https://www.surepayroll.com/switch",
-   "still_shown_on": "2026-12-15",
+   "still_shown_on": "2026-12-17",
    "switch_page": "https://payrollswitchguide.com/switch-to-surepayroll/",
    "cost_page": "https://payrollswitchguide.com/surepayroll-payroll-cost/"
   },
