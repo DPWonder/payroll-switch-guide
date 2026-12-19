@@ -1,8 +1,7 @@
 # How do I switch to SurePayroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
-Checked: 2026-12-15
-Updated: 2026-12-17
+Checked: 2026-12-18
 
 On December 9, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 

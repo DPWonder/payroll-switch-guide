@@ -1,7 +1,7 @@
 # What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
-Checked: 2026-12-17
+Checked: 2026-12-18
 
 On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto says most businesses can switch in less than seven days. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

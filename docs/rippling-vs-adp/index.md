@@ -1,7 +1,7 @@
 # Rippling vs ADP: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-adp/
-Checked: 2026-12-17
+Checked: 2026-12-18
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. ADP's own [page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026, said this: Essential Payroll: no price shown, get a quote. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, ADP's [own page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) said, on December 12, 2026: Most businesses can switch in just a few days.
 

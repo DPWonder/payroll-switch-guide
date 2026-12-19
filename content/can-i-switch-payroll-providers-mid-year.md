@@ -3,7 +3,7 @@ title: Can I switch payroll providers mid-year?
 slug: can-i-switch-payroll-providers-mid-year
 type: question
 dated: reading
-checked: 2026-12-02
+checked: 2026-12-18
 description: What each payroll provider's own pages say about switching mid-year or mid-quarter, and what the IRS says about one Form 941 per quarter.
 ---
 On {{n:day}}, the pages read said yes: {{n:mid}} of the {{n:n}} payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
@@ -26,6 +26,18 @@ What providers' own pages said, read on {{pday:rippling,mid_year_mid_quarter}} (
 | Mid-quarter | Filing is split, so who files is agreed. Paycom: decide in writing who files the 941. OnPay's guide: the old and new providers each handle part of the tax work. | [Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), [OnPay](https://onpay.com/insights/switch-payroll-software-mid-year-guide/) |
 | Mid-quarter | The quarter's taxes move to the new provider. OnPay makes the current quarter's unemployment filing. Justworks Payroll asks for a wire for FUTA, SUI and other quarterly taxes already collected that quarter. Toast Payroll debits FUTA and SUTA within two weeks of the first payroll. Square's blog says to have the old provider refund quarterly taxes collected but not submitted, and the new provider collects and submits them again. | [OnPay](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), [Justworks Payroll](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), [Toast Payroll](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), [Square Payroll](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers) |
 | Mid-quarter | More records for the open quarter. SurePayroll: quarter-to-date totals as well as year-to-date. QuickBooks Payroll: per-payday company totals for the current quarter. Paycor: a [parallel run](/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/) and extra reconciliation time. | [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), [Paycor](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) |
+
+## A worked example: who files what when the first new paycheck is in January 2027
+
+This example applies the one filer per quarter rule Gusto's own page states (read {{pday:gusto,mid_year_mid_quarter}}), together with the due dates in the IRS pages linked below. It shows how one rule sorts the filings; other providers' rules can differ, so ask yours. Say a business's first check date with a new provider falls in January 2027, and the old provider ran every payroll through December 2026.
+
+| Filing | Who files it under Gusto's rule | Date the IRS pages give |
+|---|---|---|
+| Form 941 for the fourth quarter of 2026 | The old provider, because Gusto's page says the prior provider files completed quarters. | Form 941 is due by the last day of the month after the quarter ends, so January 31 for the fourth quarter (10 more days if all deposits were timely and in full). The IRS instructions print no specific 2027 date; a weekend or holiday due date moves to the next business day. |
+| Form 941 for the first quarter of 2027 | The new provider, because Gusto files from the quarter that holds its first check date. | April 30, by the same table. |
+| 2026 Forms W-2 | Gusto's page says to file one set only and to tell the prior provider not to file W-2s, provided the full year-to-date history was entered. | {{official:w2_due_date_2026,0}} |
+
+A second filing for the same quarter is rejected, according to Gusto's page, which is why agreeing the split in writing comes first. The same page says that if the first new check date falls inside a quarter that the old provider already started, the old provider should refund state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and the new provider then collects and pays them. For the other providers' versions of this rule, see the table above.
 
 ## What each provider says about a mid-year or mid-quarter switch
 

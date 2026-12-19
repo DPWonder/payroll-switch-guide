@@ -7,7 +7,7 @@ The full text of 3 pages, one after another. Every page: https://payrollswitchgu
 # How do I switch from QuickBooks Payroll to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-rippling/
-Checked: 2026-12-17
+Checked: 2026-12-18
 
 On December 9, 2026, Rippling's own pages said this about moving payroll history over from another provider such as QuickBooks Payroll ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
 
@@ -131,8 +131,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from SurePayroll to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/
-Checked: 2026-12-17
-Updated: 2026-12-18
+Checked: 2026-12-18
 
 On December 9, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
@@ -254,7 +253,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from SurePayroll to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-surepayroll-to-rippling/
-Checked: 2026-12-17
+Checked: 2026-12-18
 
 On December 9, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
