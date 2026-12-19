@@ -114,4 +114,6 @@ That is a question for the two providers and your accountant. The IRS instructio
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.

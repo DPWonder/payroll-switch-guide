@@ -2,6 +2,7 @@
 title: How long does it take to switch payroll providers?
 slug: how-long-does-it-take-to-switch-payroll-providers
 type: question
+button: gusto
 dated: reading
 checked: 2026-12-02
 description: Payroll providers' own pages state switching times from 2 days (ADP, some customers) to three months (Paycom). Each one's wording, dated and linked.
