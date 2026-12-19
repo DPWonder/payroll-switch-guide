@@ -78,6 +78,18 @@ An employer leaving its payroll provider at year end: what each provider's own p
 [Cancel ADP payroll](/cancel-adp-payroll/) · [Cancel Buddy Punch payroll](/cancel-buddy-punch-payroll/) · [Cancel Deel payroll](/cancel-deel-payroll/) · [Cancel Gusto payroll](/cancel-gusto-payroll/) · [Cancel Justworks payroll](/cancel-justworks-payroll/) · [Cancel OnPay payroll](/cancel-onpay-payroll/) · [Cancel Patriot Software payroll](/cancel-patriot-payroll/) · [Cancel Paychex payroll](/cancel-paychex-payroll/) · [Cancel Paycor payroll](/cancel-paycor-payroll/) · [Cancel Paylocity payroll](/cancel-paylocity-payroll/) · [Cancel QuickBooks Payroll](/cancel-quickbooks-payroll/) · [Cancel Remote payroll](/cancel-remote-payroll/) · [Cancel Rippling payroll](/cancel-rippling-payroll/) · [Cancel Square Payroll](/cancel-square-payroll/) · [Cancel SurePayroll](/cancel-surepayroll-payroll/) · [Cancel Toast Payroll](/cancel-toast-payroll/) · [Cancel TriNet payroll](/cancel-trinet-payroll/) · [Cancel Wave Payroll](/cancel-wave-payroll/)
 
 
+## Worked example: three employees, three dates
+
+The rule is the IRS's, as read on {{oday:w2_due_date_2026,0}}: an employee whose job ends before December 31, 2026 may be given the form any time after that, no later than February 1, 2027, and an employee who asks for it gets it within 30 days of the request or of the final wage payment, whichever is later. The employees and dates below are made up to show the arithmetic; the day counts are plain calendar math on the IRS's 30 days.
+
+| Employee | Last wages paid | Asks for the W-2 | 30 days after last wages | 30 days after the request | Later of the two | Still no later than |
+|---|---|---|---|---|---|---|
+| A, still employed on December 31, 2026 | none ended | no request needed | not applicable | not applicable | not applicable | February 1, 2027 |
+| B, left in October | October 15, 2026 | December 1, 2026 | November 14, 2026 | December 31, 2026 | December 31, 2026 | February 1, 2027 |
+| C, left in October | October 15, 2026 | November 3, 2026 | November 14, 2026 | December 3, 2026 | December 3, 2026 | February 1, 2027 |
+
+Why February 1 and not January 31: January 31, 2027 falls on a Sunday, and the IRS due-dates page read on {{oday:w2_due_date_2026,0}} moves a date that falls on a weekend to the next business day, which is Monday, February 1, 2027. A properly addressed form mailed on or before that day meets the date, so employee A's copy can arrive a few days after it. These are federal dates; a state may set its own.
+
 ## Who should not switch now
 
 The IRS pages read give no later W-2 date for an employer that is changing payroll providers. So the official pages point to these cases:

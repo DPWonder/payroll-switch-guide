@@ -1245,7 +1245,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/when-are-w2s-due/
 Checked: 2026-12-04
-Updated: 2026-12-08
+Updated: 2026-12-19
 
 On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
 
@@ -1316,6 +1316,18 @@ Which provider issues the forms after a switch is in each provider's own words o
 An employer leaving its payroll provider at year end: what each provider's own pages say about cancelling, the notice they ask for, and who issues the year's W-2s after you leave, is on its cancel page:
 
 [Cancel ADP payroll](https://payrollswitchguide.com/cancel-adp-payroll/) · [Cancel Buddy Punch payroll](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) · [Cancel Deel payroll](https://payrollswitchguide.com/cancel-deel-payroll/) · [Cancel Gusto payroll](https://payrollswitchguide.com/cancel-gusto-payroll/) · [Cancel Justworks payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) · [Cancel OnPay payroll](https://payrollswitchguide.com/cancel-onpay-payroll/) · [Cancel Patriot Software payroll](https://payrollswitchguide.com/cancel-patriot-payroll/) · [Cancel Paychex payroll](https://payrollswitchguide.com/cancel-paychex-payroll/) · [Cancel Paycor payroll](https://payrollswitchguide.com/cancel-paycor-payroll/) · [Cancel Paylocity payroll](https://payrollswitchguide.com/cancel-paylocity-payroll/) · [Cancel QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) · [Cancel Remote payroll](https://payrollswitchguide.com/cancel-remote-payroll/) · [Cancel Rippling payroll](https://payrollswitchguide.com/cancel-rippling-payroll/) · [Cancel Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) · [Cancel SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) · [Cancel Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) · [Cancel TriNet payroll](https://payrollswitchguide.com/cancel-trinet-payroll/) · [Cancel Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/)
+
+## Worked example: three employees, three dates
+
+The rule is the IRS's, as read on December 4, 2026: an employee whose job ends before December 31, 2026 may be given the form any time after that, no later than February 1, 2027, and an employee who asks for it gets it within 30 days of the request or of the final wage payment, whichever is later. The employees and dates below are made up to show the arithmetic; the day counts are plain calendar math on the IRS's 30 days.
+
+| Employee | Last wages paid | Asks for the W-2 | 30 days after last wages | 30 days after the request | Later of the two | Still no later than |
+|---|---|---|---|---|---|---|
+| A, still employed on December 31, 2026 | none ended | no request needed | not applicable | not applicable | not applicable | February 1, 2027 |
+| B, left in October | October 15, 2026 | December 1, 2026 | November 14, 2026 | December 31, 2026 | December 31, 2026 | February 1, 2027 |
+| C, left in October | October 15, 2026 | November 3, 2026 | November 14, 2026 | December 3, 2026 | December 3, 2026 | February 1, 2027 |
+
+Why February 1 and not January 31: January 31, 2027 falls on a Sunday, and the IRS due-dates page read on December 4, 2026 moves a date that falls on a weekend to the next business day, which is Monday, February 1, 2027. A properly addressed form mailed on or before that day meets the date, so employee A's copy can arrive a few days after it. These are federal dates; a state may set its own.
 
 ## Who should not switch now
 
