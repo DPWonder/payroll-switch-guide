@@ -40,6 +40,19 @@ One line per provider, A to Z, with the page and the day it was read. "Not state
 
 {{facts:who_does_setup_and_cost}}
 
+## Worked example: who enters this year's pay history
+
+Free setup is not the same as free entry of this year's payrolls. Two providers' own help pages, read on the days shown, say it differently. This is each page's wording, not a quote for your business.
+
+| Question | Gusto | Patriot Software |
+|---|---|---|
+| Must this year's earlier payrolls be entered? | Yes, during account setup, so year-to-date filings and W-2s are right | Yes, so W-2s and wage-base limits are right; the step can be skipped if no payroll was run yet this year |
+| Who enters them? | The customer, check date by check date; Gusto's offer page says a specialist enters payroll history for businesses with 10 or more employees who speak to Sales and create an account by January 31, 2027 | The customer, one employee at a time, oldest pay date first |
+| File import? | Payroll transfer automation from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta), during onboarding only | Only from QuickBooks Online Payroll and QuickBooks Desktop; any other previous provider is entered manually |
+| Source, read | [Gusto: enter previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), [payroll transfer automation](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants) and [migration offer](https://gusto.com/go/limited-time-migration), read December 12, 2026 | [Patriot: entering payroll history](https://help.patriotsoftware.com/en/articles/15426963-entering-payroll-history-in-the-wizard) and [import from QuickBooks](https://help.patriotsoftware.com/en/articles/18548274-how-to-import-payroll-history-from-quickbooks-online-or-quickbooks-desktop), read December 9, 2026 |
+
+For a business that paid three quarters of payrolls elsewhere, these two pages describe entering or importing those pay dates during setup. The other providers' wording is in the table above.
+
 ## Costs a switch can bring that are not a setup fee
 
 The readings above and the providers' other pages point to a few more places where money can come into a switch.
