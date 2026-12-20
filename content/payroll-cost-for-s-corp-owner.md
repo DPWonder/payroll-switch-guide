@@ -3,6 +3,7 @@ title: What does payroll cost for an S corp owner paying only themselves?
 seo_title: Payroll cost for an S corp owner: what do providers charge?
 slug: payroll-cost-for-s-corp-owner
 type: question
+button: gusto
 dated: reading
 checked: 2026-12-06
 description: The owner-only payroll plans Gusto and ADP publish for an S corp owner, as read on {{pday:gusto,owner_only_plan}}, and what the IRS says about officer wages.
