@@ -6,6 +6,7 @@ type: question
 dated: reading
 checked: 2026-12-12
 description: What Paylocity's own pages say about its December 31 offer (1 month free plus W-2s), switching timeline, and what a business needs to claim it.
+google_noindex: true
 ---
 
 On {{pday:paylocity,current_offer}}, Paylocity's own pages showed a limited-time offer for new clients: one month of payroll free plus complimentary W-2 processing for businesses whose first payroll is implemented by December 31, 2026 ([Paylocity small-business offer](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 2026). This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.

@@ -5,6 +5,7 @@ type: question
 dated: reading
 checked: 2026-12-02
 description: What ADP's own pages say about leaving it, and what Buddy Punch's own pages say about switching to it: notice, records, setup, timing and W-2s.
+google_noindex: true
 ---
 On {{pday:adp,leaving_how_to_cancel}}, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:adp,leaving_how_to_cancel}}
 

@@ -5,6 +5,7 @@ type: question
 dated: reading
 checked: 2026-12-02
 description: What Gusto's own pages say about leaving it, and what Rippling's own pages say about switching to it: notice, records, setup, timing and W-2s.
+google_noindex: true
 ---
 On {{pday:rippling,from_gusto}}, Rippling's own page comparing itself with Gusto said this about a move from Gusto to Rippling ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:rippling,from_gusto}}
 

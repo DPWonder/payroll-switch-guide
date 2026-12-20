@@ -2496,6 +2496,14 @@ def own_description(pg):
     return None
 
 
+def is_google_noindex(pg):
+    """Front matter `google_noindex: true` (owner, 2026-12-20): Google stopped keeping the site's pages on 12-14, most likely
+    judging the near-copy templates (pairs, Rippling-vs, before-date) as scaled content. These pages carry a Googlebot-only
+    noindex: Bing, ChatGPT and Perplexity ignore it, so the page stays in the sitemap, llms files, internal links and their
+    indexes. Diagnosis: _work/payroll-switch/scratch/1220/google-drop.md. Take the line out to undo."""
+    return str(pg.get("google_noindex", "")).strip().lower() in ("true", "yes", "1") and not is_noindex(pg)
+
+
 def is_noindex(pg):
     """Front matter `noindex: true` (outside audit, 2026-12-05): a page that is mostly the same rows as other pages stays
     reachable and readable but is kept out of search indexes, the sitemap, urls.txt, llms.txt and the blocks under pages,
@@ -2780,7 +2788,8 @@ def page_html(pg, published, modified=None):
                                 f'<link rel="alternate" type="text/markdown" href="{md_url}">\n'
                                 f'<link rel="alternate" type="application/rss+xml" title="{e(NAME)}: price and offer changes" href="{SITE}feed.xml">\n')
     robots = ('<meta name="robots" content="noindex">\n' if nf else
-              '<meta name="robots" content="noindex,follow">\n' if is_noindex(pg) else "")
+              '<meta name="robots" content="noindex,follow">\n' if is_noindex(pg) else
+              '<meta name="googlebot" content="noindex,follow">\n' if is_google_noindex(pg) else "")
     og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
     md_link = "" if nf else f'<li><a href="{md_url}">This page as Markdown</a></li>'
     og_alt = f"{NAME}. {STRAP}"

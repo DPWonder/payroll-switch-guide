@@ -5,6 +5,7 @@ type: question
 dated: reading
 checked: 2026-12-14
 description: What ADP's own pages say about leaving it and Gusto's about joining it, with a worked January 1, 2027 example: Gusto's setup time, the day ADP's 30 days' notice ends, and the overlap.
+google_noindex: true
 ---
 On {{pday:adp,leaving_how_to_cancel}}, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:adp,leaving_how_to_cancel}}
 

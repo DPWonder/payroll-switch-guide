@@ -5,6 +5,7 @@ type: question
 dated: reading
 checked: 2026-12-12
 description: What Paycor's own pages say about leaving it, and what Paychex's own pages say about switching to it: notice, records, setup, timing and W-2s.
+google_noindex: true
 ---
 On {{pday:paycor,leaving_how_to_cancel}}, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:paycor,leaving_how_to_cancel}}
 

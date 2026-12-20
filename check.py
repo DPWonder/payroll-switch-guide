@@ -527,8 +527,10 @@ if "--built" in sys.argv:
                 problems.append(f"{p['slug']}: not in sitemap")
             if p["slug"] != "index" and f"Source: {url}\n" not in LLMS_FULL:      # every page is in llms-full.txt (llms.txt is a short map since 12-09)
                 problems.append(f"{p['slug']}: not in llms-full.txt")
-            if 'content="noindex' in h:
+            if 'name="robots" content="noindex' in h:
                 problems.append(f"{p['slug']}: its head says noindex but the page is not marked noindex")
+            if build.is_google_noindex(p) != ('<meta name="googlebot" content="noindex,follow">' in h):
+                problems.append(f"{p['slug']}: google_noindex in front matter and the Googlebot-only meta in its head do not match")
         if 'name="viewport"' not in h or f'rel="canonical" href="{url}"' not in h:
             problems.append(f"{p['slug']}: viewport or canonical missing")
         if h.count("<h1>") != 1:

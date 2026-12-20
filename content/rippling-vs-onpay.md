@@ -5,6 +5,7 @@ type: question
 dated: reading
 checked: 2026-12-04
 description: Rippling and OnPay side by side from their own pages: price, offer, switch time, setup, cancelling and notice. Dated and linked, no ranking.
+google_noindex: true
 ---
 On {{pday:rippling,plan}}, this site read Rippling's own [pricing page]({{purl:rippling,plan}}) and OnPay's own [pricing page]({{purl:onpay,plan}}), along with each one's pages on switching and cancelling (the links in this sentence are plain links, not referral links; a provider button on this page that is a referral link says so beside it). This page puts what those pages say next to each other, topic by topic, and stops there.
 

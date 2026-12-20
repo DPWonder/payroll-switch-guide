@@ -416,7 +416,7 @@
   "modified": "2026-12-14T22:06:56-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "6517816b3412a7355b40c32d1481d74d",
+  "hash": "1612c0f3744f75898b676a1545db7380",
   "modified": "2026-12-19T22:00:17-08:00"
  },
  "switch-from-adp-to-justworks": {
@@ -764,7 +764,7 @@
   "modified": "2026-12-17T11:50:03-08:00"
  },
  "switch-to-rippling-before-january-1": {
-  "hash": "986bfe197adcd13e162e4e604231f498",
+  "hash": "6988d91da1ad39982aea59be379fe6f8",
   "modified": "2026-12-19T22:00:17-08:00"
  },
  "switch-to-square-payroll": {
@@ -856,7 +856,7 @@
   "modified": "2026-12-19T11:34:46-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "53ba4021bbce907b3ac51eb9c3aa06ab",
+  "hash": "081354707dc8908b8ce85e332cfad6bc",
   "modified": "2026-12-19T22:00:17-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
