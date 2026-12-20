@@ -324,6 +324,38 @@ def cta_for(p):
             "note": "This is not a referral link. This site earns nothing if you use it.", "sponsored": False, "key": p["slug"]}
 
 
+
+# Owner 2026-12-20 (Dom: "find another way to get sales this month"): what the BUSINESS gets for using a referral link,
+# in the programme's own referee terms, dated and linked, shown beside that link until the offer ends. Never this site's fee.
+REFEREE_GETS = {
+    "gusto": {"until": "2027-01-31", "url": "https://gusto.com/legal/promotions/referral-rewards-terms",
+              "text": "What your business gets: Gusto's referral terms (last updated October 13, 2026, read December 20, 2026) "
+                      "say a business that signs up for Gusto payroll through a current customer's referral link, as this one is, "
+                      "between October 22, 2026 and January 31, 2027 and runs one or more paid payrolls gets a $100 Visa gift "
+                      "card from Gusto within 30 days of its first paid payroll invoice."},
+}
+# Pages whose Gusto button is inside a dated test keep the button as it was until the read: how-long (12-25), S corp (12-26).
+REFEREE_HOLD = {"how-long-does-it-take-to-switch-payroll-providers": "2026-12-25", "payroll-cost-for-s-corp-owner": "2026-12-26"}
+
+
+def referee_html(slug):
+    """The referee line for provider slug, between <!--rg--> markers (so a held page can drop it), or ''."""
+    r = REFEREE_GETS.get(slug)
+    if not r or TODAY.isoformat() > r["until"]:
+        return ""
+    return (f'<!--rg--> {html.escape(r["text"])} <a href="{html.escape(r["url"])}" target="_blank">'
+            f'Gusto\'s referral terms</a><!--/rg-->') if slug == "gusto" else ""
+
+
+def drop_referee(slug, h):
+    """The referee line shows once per page, beside the first Gusto link (later links keep their own disclosure only).
+    On a page whose button is inside a dated test it is left out until the read day."""
+    held = REFEREE_HOLD.get(slug)
+    if held and TODAY.isoformat() <= held:
+        return re.sub(r"<!--rg-->.*?<!--/rg-->", "", h)
+    first = re.search(r"<!--rg-->.*?<!--/rg-->", h)
+    return h if not first else h[:first.end()] + re.sub(r"<!--rg-->.*?<!--/rg-->", "", h[first.end():])
+
 # B. Internal links (audit items 3 and 8). Each section of a provider page links the question page that holds the same
 # reading for every provider, and a provider page lists the switch-from-<a>-to-<b> pages that start or end at it.
 # Both are made from the pages that exist, so a page that is added or removed is picked up by the next build.
@@ -1176,7 +1208,7 @@ def ref_link(p, pos):
     # Boardroom 12-09 (FTC proximity): the disclosure sits right beside the link, not under the block or table.
     return (f'<br><a class="ref" href="{html.escape(link["url"])}" rel="sponsored nofollow noopener" target="_blank" data-out="{p["slug"]}" '
             f'data-pos="{pos}">{html.escape(words)}</a> <span class="ref-note">Paid link: {html.escape(p["name"])} may pay this site a fee. '
-            f'The facts come from {html.escape(p["name"])}\'s own pages either way.</span>')
+            f'The facts come from {html.escape(p["name"])}\'s own pages either way.{referee_html(p["slug"])}</span>')
 
 
 TIMECLOCK = "buddy-punch"          # Z, 2026-12-09: the time clock whose own pages say how its hours reach each payroll provider
@@ -2000,7 +2032,8 @@ def cta_html(c, pos):
     rel = "sponsored nofollow noopener" if c["sponsored"] else "noopener"
     tgt = "" if c["url"].startswith(SITE) else ' target="_blank"'
     return (f'<aside class="cta{"" if c["sponsored"] else " cta--sec"}"><a class="btn" href="{html.escape(c["url"])}" rel="{rel}"{tgt} data-out="{c["key"]}" data-pos="{pos}">'
-            f'{html.escape(c["label"])}</a><p class="note">{html.escape(c["note"])}</p></aside>')
+            f'{html.escape(c["label"])}</a><p class="note">{html.escape(c["note"])}'
+            f'{referee_html(c["key"]) if c["sponsored"] else ""}</p></aside>')
 
 
 EYEBROW = {"provider": "Switching to one provider", "question": "Questions about switching", "tracker": "Read every day",
@@ -3099,7 +3132,7 @@ def main():
                 seen[slug] = {"hash": h, "modified": now}
         pg["modified"] = seen[slug]["modified"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(page_html(pg, published[slug], pg["modified"]))
+        (d / "index.html").write_text(drop_referee(slug, page_html(pg, published[slug], pg["modified"])))
         (d / "index.md").write_text(md_copy(pg))
     # Folded pages (redirects.json: {"old-slug": "new-slug"}): the old address stays as a stub whose canonical is the new
     # page and that sends a reader there (no noindex: beside a canonical to another page it would be a second, different order). It is in no list, sitemap or llms.txt.
