@@ -7,7 +7,7 @@ The full text of 10 pages, one after another. Every page: https://payrollswitchg
 # How do I switch from ADP to Patriot Software?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-patriot-software/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 
@@ -116,7 +116,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-rippling/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 
@@ -252,7 +252,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Gusto to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-gusto-to-rippling/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 9, 2026, Rippling's own page comparing itself with Gusto said this about a move from Gusto to Rippling ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Asked how long a move from Gusto to Rippling takes, Rippling's comparison page says most companies migrate quickly with the help of a Rippling implementation manager, and that Rippling imports historical data, configures payroll and benefits, connects integrations and runs a parallel payroll for accuracy. It states no number of days or weeks there. Source: [rippling.com/compare/rippling-vs-gusto](https://www.rippling.com/compare/rippling-vs-gusto), read December 9, 2026.
 
@@ -380,7 +380,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paychex to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-gusto/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 15, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
@@ -523,7 +523,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paychex to Justworks?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-justworks/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 15, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
@@ -664,7 +664,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paychex to Paycor?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-paycor/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 15, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
@@ -789,7 +789,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paychex to Rippling?
 
 Source: https://payrollswitchguide.com/switch-from-paychex-to-rippling/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 9, 2026, Rippling's own pages said this about moving payroll history over from another provider such as Paychex ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
 
@@ -931,7 +931,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paycom to Justworks?
 
 Source: https://payrollswitchguide.com/switch-from-paycom-to-justworks/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 9, 2026, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -1081,7 +1081,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from Paycor to Paychex?
 
 Source: https://payrollswitchguide.com/switch-from-paycor-to-paychex/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 9, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
@@ -1196,7 +1196,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from QuickBooks Payroll to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 9, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 

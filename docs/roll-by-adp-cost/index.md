@@ -1,7 +1,7 @@
 # How much does Roll by ADP cost per month?
 
 Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 12, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
 

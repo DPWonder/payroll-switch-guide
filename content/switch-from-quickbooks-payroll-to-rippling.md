@@ -3,7 +3,7 @@ title: How do I switch from QuickBooks Payroll to Rippling?
 slug: switch-from-quickbooks-payroll-to-rippling
 type: question
 dated: reading
-checked: 2026-12-02
+checked: 2026-12-19
 description: Leaving QuickBooks Payroll: no notice period stated, and $150.00 if Intuit prepares year-end filings. Joining Rippling: live in as fast as two weeks.
 keep_description: true
 ---
@@ -86,6 +86,19 @@ These lines are from the IRS pages this site reads. They apply whichever two pro
 - {{official:records_keep,0}}
 
 More on the authorization form is on [Do I need a new Form 8655 when I switch payroll providers?](/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
+
+## A worked example: which QuickBooks Payroll reports are needed for each start quarter
+
+QuickBooks' own help article on adding pay history ([Add pay history to QuickBooks Online Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 9, 2026) says that a business starting in the second, third or fourth quarter needs pay stubs or reports dated on or before the last day of the closed quarter, plus company totals for each payday in the current quarter. Its own example: a start on July 15 means the last payday shown must be on or before June 30. The table applies that same rule to each start quarter. The right-hand column is this site's arithmetic on QuickBooks' sentence, not a QuickBooks statement, and QuickBooks gave no rule for a first-quarter start in the text read.
+
+| First pay date in | Reports dated on or before | Plus company totals for each payday in |
+|---|---|---|
+| Q1 (January to March) | Not stated in the text read | Not stated in the text read |
+| Q2 (April to June) | March 31 | April 1 to the day before the first pay date |
+| Q3 (July to September) | June 30 (QuickBooks' own July 15 example) | July 1 to the day before the first pay date |
+| Q4 (October to December) | September 30 | October 1 to the day before the first pay date |
+
+The same article says the current-year totals entered this way go onto employees' W-2s, and that some federal or state annual forms need totals by quarter, taken from the old provider's quarterly tax liability report if asked ([QuickBooks help article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 9, 2026). Who files the quarters before the switch is not stated there, so settle it in writing with both providers. It is information, not tax, legal or payroll advice.
 
 ## Who should not switch now
 

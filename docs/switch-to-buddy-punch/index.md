@@ -1,11 +1,11 @@
 # How do I switch to Buddy Punch, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-buddy-punch/
-Checked: 2026-12-18
+Checked: 2026-12-19
 
 On December 9, 2026, Buddy Punch's own [help article on payroll company onboarding](https://docs.buddypunch.com/en/articles/6945961-payroll-company-onboarding) said that payroll setup is done by the customer inside the account: accept partner Check Payroll's terms, enter company details, link the bank account, complete tax setup for each agency and sign filing authorizations before the first payroll. A second Buddy Punch help article says unpaid tax liabilities from payrolls the previous provider ran in the current tax period are debited and paid to the agencies 10 days after the first payday.
 
-**How long a switch takes:** the Buddy Punch pages read on December 18, 2026 gave no time for a switch. Ask Buddy Punch directly.
+**How long a switch takes:** the Buddy Punch pages read on December 19, 2026 gave no time for a switch. Ask Buddy Punch directly.
 
 Each line below is dated and links the Buddy Punch page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
@@ -105,7 +105,7 @@ Leaving one, joining the other, from both providers' own pages:
 
 ## Who should not switch now
 
-- An employer with a payday in the next few days. Buddy Punch's pages read on December 18, 2026 did not state how long a switch takes, so there is no stated time to plan around.
+- An employer with a payday in the next few days. Buddy Punch's pages read on December 19, 2026 did not state how long a switch takes, so there is no stated time to plan around.
 - An employer that cannot yet get its records out of the old system (what Buddy Punch asks for is under "What Buddy Punch says it needs from your old provider" above).
 - An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
