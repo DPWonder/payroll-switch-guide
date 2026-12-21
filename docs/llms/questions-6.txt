@@ -8,8 +8,9 @@ The full text of 12 pages, one after another. Every page: https://payrollswitchg
 
 Source: https://payrollswitchguide.com/switch-to-adp-before-december-24/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
-On December 12, 2026, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 12, 2026, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days, some within 2 days and others over a few weeks. The offer needs payroll started, not only an order signed, by Thursday, December 24. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is ADP's December 24, 2026 offer?
 
@@ -116,8 +117,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
-On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto says most businesses can switch in less than seven days. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto's switching page says less than seven days; its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Gusto's January 31, 2027 offer?
 
@@ -169,7 +171,7 @@ If you switch mid-quarter, the old provider should refund state/local taxes paid
 
 ## Who should not switch now
 
-- A business that has not confirmed with Gusto that its setup can be completed before January 31, 2027.
+- A business counting on the free migration support that has not spoken to Sales and created an account by January 31, 2027. The offer page asks for those two steps by that date, not for a finished setup ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 21, 2026).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
@@ -216,8 +218,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-paychex-before-december-31/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
-On December 16, 2026, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits for businesses that start by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 2026). Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as a few days. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 16, 2026, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits for businesses that start by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 2026). Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Paychex's December 31, 2026 offer?
 
@@ -273,7 +276,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 ## Who should not switch now
 
-- A business that has not confirmed with Paychex that setup can be completed and first payroll run by December 31, 2026 (the offer's deadline).
+- A business counting on the offer that has not asked Paychex which date applies to its first payroll. The terms read on December 21, 2026 give two: "on or before 6/25/2027", and during a promotion period that ends December 31, 2026 ([Paychex pricing page, offer terms](https://www.paychex.com/payroll/compare-payroll-solutions)).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
@@ -469,7 +472,7 @@ Small businesses can self-serve with guided tools or get hands-on help from the 
 
 ## Who should not switch now
 
-- A business that has not confirmed with Rippling that setup can be completed by December 31, 2026.
+- A business that has not asked Rippling whether setup can be done before its first January payday, and by what day that payroll has to be approved. January 1, 2027 is a bank holiday ([the dates by payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
@@ -517,8 +520,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
-On December 9, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching guide said most payroll transitions take two to four weeks, though a year-end switch can be done in days. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is SurePayroll's December 31, 2026 offer?
 
@@ -586,7 +590,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 ## Who should not switch now
 
-- A business that has not confirmed with SurePayroll that its setup and first payroll run can be completed before December 31, 2026 (required to claim the 9-months-free offer).
+- A business counting on the 9-months-free offer that has not started enrollment and signed a service agreement with SurePayroll by December 31, 2026. The offer's terms ask for those two steps by that date; they do not ask for a first payroll run by then ([SurePayroll's offer terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 

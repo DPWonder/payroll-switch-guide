@@ -7,7 +7,7 @@ dated: reading
 checked: 2026-12-14
 description: On {{n:day}}, {{n:cutoff}} of {{n:n}} payroll providers stated a date for a January 1 start; the rest gave a setup time to count back from the first January payday.
 ---
-On {{n:day}}, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and {{n:cutoff}} of the {{n:n}} payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Each provider's own wording is listed below with its source and the day it was read.
+On {{n:day}}, there was no single deadline to switch payroll so you start on January 1: it depends on the new provider's setup time and your first January payday. Payroll Switch Guide's free [switch planner](/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read set a deadline, and {{n:cutoff}} of the {{n:n}} payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Each provider's own wording is listed below with its source and the day it was read.
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -23,7 +23,7 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027?
 
-Counted from {{j1:from}}, the day this page was last built, there are {{j1:cal}} calendar days to January 1, 2027, and {{j1:bd}} business days (Monday to Friday, {{j1:first}} to December 31, with {{j1:off}} off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+Counted from {{j1:from}}, the day this page was last built, January 1, 2027 is {{j1:cal}} calendar days away, with {{j1:bd}} business days left in 2026 (Monday to Friday, bank holidays left out). January 1 is a bank holiday, so this counts to the start of the year and not to a payday; [the dates by payday are here](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
 
 | Provider | Shortest time its page states | Longest time its page states | Inside the {{j1:cal}} calendar days ({{j1:bd}} business days) left? |
 |---|---|---|---|
@@ -36,10 +36,10 @@ Counted from {{j1:from}}, the day this page was last built, there are {{j1:cal}}
 | [Paychex](/switch-to-paychex/) | As few as two business days | "Up to a few weeks" (no number) | {{j1fit:2bd,?}} |
 | [Paycom](/switch-to-paycom/) | Not stated | Most organizations within three months | {{j1fit:-,93d}} |
 | [Paycor](/switch-to-paycor/) | Not stated | For a January 1 go-live, start no later than October | No, by its own cutoff |
-| [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | Plan at least one month ahead | Not stated | {{j1fit:31d,-}} |
+| [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | Not stated as a setup time. Its blog's general advice is to plan at least one month ahead | Not stated | The blog's one month: {{j1fit:31d,-}} |
 | [Remote](/switch-to-remote/) | 8 weeks | 12 weeks | {{j1fit:56d,84d}} |
 | [Rippling](/switch-to-rippling/) | One week, the short end of the 1-3 weeks most small businesses take (small-business page); as fast as two weeks for a first pay run (implementation page) | Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch | {{j1fit:7d,21d}}. The blog's eight-week plan: {{j1fit:56d,-}} |
-| [SurePayroll](/switch-to-surepayroll/) | Two weeks | Four weeks | {{j1fit:14d,28d}} |
+| [SurePayroll](/switch-to-surepayroll/) | Two weeks (switching article). Its year-end article says "in days, not weeks" of mid-year switches, with no number | Four weeks | {{j1fit:14d,28d}} |
 | [Toast Payroll](/switch-to-toast-payroll/) | Four weeks, for the whole Toast system (none for payroll alone) | Six weeks, for the whole Toast system | {{j1fit:28d,42d}} |
 | [TriNet](/switch-to-trinet/) | Not stated | Around 8 weeks (article example) | {{j1fit:-,56d}} |
 | [Wave Payroll](/switch-to-wave-payroll/) | Not stated for a whole switch | Not stated; the application review alone takes about 1-2 business days | {{j1fit:-,-}} |
@@ -84,7 +84,7 @@ These come from the IRS, not from any provider, and they apply whoever runs your
 
 - {{official:w2_due_date_2026,0}}
 - {{official:w2_due_date_2026,1}}
-- {{official:form_941_due,0}}
+- {{official:form_941_due,0}} January 31, 2027 is a Sunday, so the fourth-quarter 2026 return is due Monday, February 1, 2027.
 - {{official:form_940_due,0}}
 - {{official:employer_stays_liable,4}}
 

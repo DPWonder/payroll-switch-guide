@@ -8,7 +8,7 @@ The full text of 13 pages, one after another. Every page: https://payrollswitchg
 
 Source: https://payrollswitchguide.com/how-do-i-pay-employees/
 Checked: 2026-12-04
-Updated: 2026-12-08
+Updated: 2026-12-21
 
 On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -23,6 +23,8 @@ This page sets out what US government pages say about paying employees: what has
 - All U.S. employers must complete Form I-9 for every person they hire, citizens and noncitizens alike, to verify identity and employment authorization. The employee and the employer (or its authorized representative) each complete part of the form. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
 - The employer is required to get each employee's name and social security number and to enter them on Form W-2. Pub. 15 says to ask to see the social security card, but the employee is not required to show it if it is not available. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - All 50 states and most territories have a new hire registry, and an employer is required to report each new employee to its state's registry. Many states accept a copy of Form W-4 with the employer's information added. This Pub. 15 paragraph gives no deadline and points to acf.gov/css/employers. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+Still hiring for the role? [Aethel](https://aethel.pro/for-companies) gives candidates one link to a first interview with an AI interviewer, and an employer can add up to three must-ask questions. On December 21, 2026 its page said the first 2 interviews are free, with no card. Some places have laws on using AI in hiring; Aethel lists them on [its AI hiring laws page](https://aethel.pro/hire/law-compliance). Aethel and this site have the same owner.
 
 ## What comes out of each paycheck
 

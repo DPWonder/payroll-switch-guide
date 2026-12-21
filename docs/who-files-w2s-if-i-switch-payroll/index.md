@@ -114,4 +114,6 @@ The IRS allows more than one Form W-2 for an employee when necessary, as long as
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
+
 This page is information, not tax, legal or payroll advice.

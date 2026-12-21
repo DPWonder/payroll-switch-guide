@@ -20,6 +20,8 @@ This page sets out what US government pages say about paying employees: what has
 - {{official:before_first_paycheck,6}}
 - {{official:before_first_paycheck,7}}
 
+Still hiring for the role? [Aethel](https://aethel.pro/for-companies) gives candidates one link to a first interview with an AI interviewer, and an employer can add up to three must-ask questions. On December 21, 2026 its page said the first 2 interviews are free, with no card. Some places have laws on using AI in hiring; Aethel lists them on [its AI hiring laws page](https://aethel.pro/hire/law-compliance). Aethel and this site have the same owner.
+
 ## What comes out of each paycheck
 
 - {{official:each_payday,0}}

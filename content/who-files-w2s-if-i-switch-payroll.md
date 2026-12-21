@@ -2,6 +2,7 @@
 title: Who files the W-2s if I switch payroll in December or January?
 seo_title: Who files W-2s if I switch payroll? Due Feb. 1, 2027
 slug: who-files-w2s-if-i-switch-payroll
+button: planner
 type: question
 dated: reading
 checked: 2026-12-02

@@ -9,7 +9,7 @@ description: What ADP's own pages say about its December 24, 2026 offer deadline
 google_noindex: true
 ---
 
-On {{pday:adp,current_offer}}, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:adp,current_offer}}, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days, some within 2 days and others over a few weeks. The offer needs payroll started, not only an order signed, by Thursday, December 24. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is ADP's December 24, 2026 offer?
 

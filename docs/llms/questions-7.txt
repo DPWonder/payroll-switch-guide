@@ -10,7 +10,7 @@ Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1
 Checked: 2026-12-20
 Updated: 2026-12-21
 
-On December 20, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
+On December 20, 2026, there was no single deadline to switch payroll so you start on January 1: it depends on the new provider's setup time and your first January payday. Payroll Switch Guide's free [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read set a deadline, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -26,7 +26,7 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027?
 
-Counted from December 21, 2026, the day this page was last built, there are 11 calendar days to January 1, 2027, and 7 business days (Monday to Friday, December 22 to December 31, with December 25 off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+Counted from December 21, 2026, the day this page was last built, January 1, 2027 is 11 calendar days away, with 7 business days left in 2026 (Monday to Friday, bank holidays left out). January 1 is a bank holiday, so this counts to the start of the year and not to a payday; [the dates by payday are here](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
 
 | Provider | Shortest time its page states | Longest time its page states | Inside the 11 calendar days (7 business days) left? |
 |---|---|---|---|
@@ -39,10 +39,10 @@ Counted from December 21, 2026, the day this page was last built, there are 11 c
 | [Paychex](https://payrollswitchguide.com/switch-to-paychex/) | As few as two business days | "Up to a few weeks" (no number) | Short end yes; long end not a number |
 | [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | Not stated | Most organizations within three months | No |
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Not stated | For a January 1 go-live, start no later than October | No, by its own cutoff |
-| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | Plan at least one month ahead | Not stated | No |
+| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | Not stated as a setup time. Its blog's general advice is to plan at least one month ahead | Not stated | The blog's one month: No |
 | [Remote](https://payrollswitchguide.com/switch-to-remote/) | 8 weeks | 12 weeks | No |
 | [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | One week, the short end of the 1-3 weeks most small businesses take (small-business page); as fast as two weeks for a first pay run (implementation page) | Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch | Short end yes; long end no. The blog's eight-week plan: No |
-| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Two weeks | Four weeks | No |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Two weeks (switching article). Its year-end article says "in days, not weeks" of mid-year switches, with no number | Four weeks | No |
 | [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Four weeks, for the whole Toast system (none for payroll alone) | Six weeks, for the whole Toast system | No |
 | [TriNet](https://payrollswitchguide.com/switch-to-trinet/) | Not stated | Around 8 weeks (article example) | No |
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Not stated for a whole switch | Not stated; the application review alone takes about 1-2 business days | No number to compare |
@@ -106,7 +106,7 @@ These come from the IRS, not from any provider, and they apply whoever runs your
 
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). January 31, 2027 is a Sunday, so the fourth-quarter 2026 return is due Monday, February 1, 2027.
 - The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 
@@ -482,5 +482,7 @@ The IRS allows more than one Form W-2 for an employee when necessary, as long as
 - [IRS: Instructions for Form 940 (PDF)](https://www.irs.gov/pub/irs-pdf/i940.pdf)
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
 
 This page is information, not tax, legal or payroll advice.

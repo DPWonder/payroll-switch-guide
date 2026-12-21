@@ -9,7 +9,7 @@ description: What SurePayroll's own pages say about its December 31, 2026 offer 
 google_noindex: true
 ---
 
-On {{pday:surepayroll,current_offer}}, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching guide said most payroll transitions take two to four weeks, though a year-end switch can be done in days. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:surepayroll,current_offer}}, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is SurePayroll's December 31, 2026 offer?
 
@@ -47,7 +47,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 ## Who should not switch now
 
-- A business that has not confirmed with SurePayroll that its setup and first payroll run can be completed before December 31, 2026 (required to claim the 9-months-free offer).
+- A business counting on the 9-months-free offer that has not started enrollment and signed a service agreement with SurePayroll by December 31, 2026. The offer's terms ask for those two steps by that date; they do not ask for a first payroll run by then ([SurePayroll's offer terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 

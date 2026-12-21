@@ -2,8 +2,9 @@
 
 Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
-On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto says most businesses can switch in less than seven days. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto's switching page says less than seven days; its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Gusto's January 31, 2027 offer?
 
@@ -55,7 +56,7 @@ If you switch mid-quarter, the old provider should refund state/local taxes paid
 
 ## Who should not switch now
 
-- A business that has not confirmed with Gusto that its setup can be completed before January 31, 2027.
+- A business counting on the free migration support that has not spoken to Sales and created an account by January 31, 2027. The offer page asks for those two steps by that date, not for a finished setup ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 21, 2026).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 

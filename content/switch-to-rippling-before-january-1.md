@@ -38,7 +38,7 @@ For a list of the reports each provider asks for, see [What reports do I need fr
 
 ## Who should not switch now
 
-- A business that has not confirmed with Rippling that setup can be completed by December 31, 2026.
+- A business that has not asked Rippling whether setup can be done before its first January payday, and by what day that payroll has to be approved. January 1, 2027 is a bank holiday ([the dates by payday](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 

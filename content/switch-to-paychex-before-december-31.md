@@ -8,7 +8,7 @@ checked: 2026-12-16
 description: What Paychex's own pages say about its six-month free payroll offer for new clients starting by December 31, 2026, and what a business needs.
 ---
 
-On {{pday:paychex,offer_december_2026}}, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits for businesses that start by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 2026). Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as a few days. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:paychex,offer_december_2026}}, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits for businesses that start by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 2026). Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Paychex's December 31, 2026 offer?
 
@@ -48,7 +48,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 ## Who should not switch now
 
-- A business that has not confirmed with Paychex that setup can be completed and first payroll run by December 31, 2026 (the offer's deadline).
+- A business counting on the offer that has not asked Paychex which date applies to its first payroll. The terms read on December 21, 2026 give two: "on or before 6/25/2027", and during a promotion period that ends December 31, 2026 ([Paychex pricing page, offer terms](https://www.paychex.com/payroll/compare-payroll-solutions)).
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
