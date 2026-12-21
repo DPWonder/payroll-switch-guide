@@ -8759,8 +8759,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
-On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 20, 2026, the day this page was last built, January 1, 2027 is 12 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 21, 2026, the day this page was last built, January 1, 2027 is 11 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## How long does Rippling say setup takes?
 
@@ -8818,7 +8819,7 @@ For more on year-end timing, see [What payroll switch offers expire before Janua
 
 ### Can I still switch to Rippling in time for a January 1, 2027 start?
 
-Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from December 20, 2026, January 1, 2027 is 12 calendar days away; against one to three weeks: Short end yes; long end no. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
+Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from December 21, 2026, January 1, 2027 is 11 calendar days away; against one to three weeks: Short end yes; long end no. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
 
 ### Does Rippling charge to get set up?
 
@@ -10225,6 +10226,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 20, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
@@ -10242,9 +10244,9 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027?
 
-Counted from December 20, 2026, the day this page was last built, there are 12 calendar days to January 1, 2027, and 8 business days (Monday to Friday, December 21 to December 31, with December 25 off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+Counted from December 21, 2026, the day this page was last built, there are 11 calendar days to January 1, 2027, and 7 business days (Monday to Friday, December 22 to December 31, with December 25 off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
 
-| Provider | Shortest time its page states | Longest time its page states | Inside the 12 calendar days (8 business days) left? |
+| Provider | Shortest time its page states | Longest time its page states | Inside the 11 calendar days (7 business days) left? |
 |---|---|---|---|
 | [ADP](https://payrollswitchguide.com/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | Short end yes; long end not a number |
 | [Deel](https://payrollswitchguide.com/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | Short end yes; long end no |
@@ -10376,6 +10378,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 20, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -10413,6 +10416,23 @@ Each provider's switching page describes setup differently, but across the 19 pr
 - Connecting bank accounts and tax accounts
 
 Whether the customer or the provider's staff enters this data is the main question the readings above answer.
+
+## Worked example: who enters the year-to-date pay history
+
+If a business paid people earlier this year with another provider, the new provider needs those totals for W-2s and filings. Eight providers' own pages, read on the days shown, put that job in different hands. This is each page's wording, not a quote for your business; Gusto and Patriot are in the table on [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/).
+
+| Provider | Who the page says enters or loads the history | Source, read |
+|---|---|---|
+| OnPay | OnPay's implementation team enters it from the year-to-date payroll reports the customer sends | [OnPay: let OnPay enter your workers](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), December 9, 2026 |
+| SurePayroll | Its onboarding team moves existing payroll data mid-year; a later section says "you or your new payroll provider" imports year-to-date data | [SurePayroll: switching at year end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), December 9, 2026 |
+| Remote | A specialist loads history from the start of the tax year for go-lives during the tax year | [Remote: implementation process](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), December 9, 2026 |
+| Deel | Deel's Payroll Implementation Manager imports from a CSV of the previous provider's payroll data; year-to-date is not named in that step | [Deel: setting up US payroll](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), December 9, 2026 |
+| QuickBooks Payroll | The customer uploads reports exported from ADP, Paychex or Gusto; an expert reviews the import before the customer confirms it | [QuickBooks: import pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto), December 9, 2026 |
+| Square Payroll | The customer enters each W-2 employee's exact year-to-date gross wages and uploads the old provider's reports during setup | [Square: sign up for Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), December 9, 2026 |
+| Wave | The customer enters history during setup; answering Yes to having paid people this year means setup cannot finish without it | [Wave: enter your payroll history](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), December 9, 2026 |
+| Justworks (payroll-only) | The customer uploads past payroll reports in an onboarding task | [Justworks: payroll history reports](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), December 12, 2026 |
+
+Three of the eight pages say provider staff load the history, four say the customer enters or uploads it, and SurePayroll's pages describe both. A start date after January 1 changes this: several providers say no prior-year wages need entering for a January 1 start.
 
 ## Who should not switch now
 
@@ -17746,6 +17766,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-gusto/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 
@@ -17773,13 +17794,13 @@ Not stated on the pages read: how many days ADP takes to answer a written notice
 
 ## Worked example: ADP RUN to Gusto for a January 1, 2027 start {#jan1-worked-example}
 
-Counted from December 20, 2026, the day this page was last built. Being set up on Gusto in time and being free of ADP are two different dates, and the time between them is a third. Each line below comes from a dated reading of the provider's own page; the sums are this site's.
+Counted from December 21, 2026, the day this page was last built. Being set up on Gusto in time and being free of ADP are two different dates, and the time between them is a third. Each line below comes from a dated reading of the provider's own page; the sums are this site's.
 
 | What | The date, worked out | From |
 |---|---|---|
-| Gusto set up in time | Gusto's switch page says less than seven days; its offer page says switch within 2 weeks (Day 1 kickoff to Day 14 ready). January 1, 2027 is 12 calendar days away: Short end yes; long end no | [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers) and [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026 |
-| The earliest day the ADP RUN agreement can end | The RUN terms ask for at least 30 days' prior written notice. Notice sent on December 20, 2026 ends it no earlier than January 19, 2027. To end by January 1, 2027, notice had to go by December 2, 2026 | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), effective February 12, 2026, read December 12, 2026 |
-| The overlap | The earliest end falls 18 calendar days after January 1, 2027, so Gusto can be running payroll while the ADP agreement is still open. The terms say invoiced fees stay payable, and a client may owe maintenance fees for any 30-day period in which it processed no payroll (no amount given; not for digital purchasers of online payroll subscriptions) | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026 |
+| Gusto set up in time | Gusto's switch page says less than seven days; its offer page says switch within 2 weeks (Day 1 kickoff to Day 14 ready). January 1, 2027 is 11 calendar days away: Short end yes; long end no | [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers) and [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026 |
+| The earliest day the ADP RUN agreement can end | The RUN terms ask for at least 30 days' prior written notice. Notice sent on December 21, 2026 ends it no earlier than January 20, 2027. To end by January 1, 2027, notice had to go by December 2, 2026 | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), effective February 12, 2026, read December 12, 2026 |
+| The overlap | The earliest end falls 19 calendar days after January 1, 2027, so Gusto can be running payroll while the ADP agreement is still open. The terms say invoiced fees stay payable, and a client may owe maintenance fees for any 30-day period in which it processed no payroll (no amount given; not for digital purchasers of online payroll subscriptions) | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026 |
 
 ADP's pricing page FAQ says there is no long-term contract and you can cancel at any time; it does not mention notice ([ADP: RUN packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026). The two pages differ, and your own signed ADP agreement decides which applies. Ask ADP in writing the day your notice takes effect.
 

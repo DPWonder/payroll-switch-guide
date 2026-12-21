@@ -1042,6 +1042,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-gusto/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 15, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's client support page gives no cancel steps. For former clients: 'For any other items please contact your previous service center.' Client administrators are asked to have their client ID number ready. Live payroll support for small business clients is 24/7/365 by regional support center: (866) 873-0386 Southeast, (877) 815-6427 West, (877) 544-6003 Central, (866) 989-0196 Northeast and mid-Atlantic. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), read December 15, 2026.
 
@@ -1069,13 +1070,13 @@ Not stated on the pages read: how many days ADP takes to answer a written notice
 
 ## Worked example: ADP RUN to Gusto for a January 1, 2027 start {#jan1-worked-example}
 
-Counted from December 20, 2026, the day this page was last built. Being set up on Gusto in time and being free of ADP are two different dates, and the time between them is a third. Each line below comes from a dated reading of the provider's own page; the sums are this site's.
+Counted from December 21, 2026, the day this page was last built. Being set up on Gusto in time and being free of ADP are two different dates, and the time between them is a third. Each line below comes from a dated reading of the provider's own page; the sums are this site's.
 
 | What | The date, worked out | From |
 |---|---|---|
-| Gusto set up in time | Gusto's switch page says less than seven days; its offer page says switch within 2 weeks (Day 1 kickoff to Day 14 ready). January 1, 2027 is 12 calendar days away: Short end yes; long end no | [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers) and [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026 |
-| The earliest day the ADP RUN agreement can end | The RUN terms ask for at least 30 days' prior written notice. Notice sent on December 20, 2026 ends it no earlier than January 19, 2027. To end by January 1, 2027, notice had to go by December 2, 2026 | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), effective February 12, 2026, read December 12, 2026 |
-| The overlap | The earliest end falls 18 calendar days after January 1, 2027, so Gusto can be running payroll while the ADP agreement is still open. The terms say invoiced fees stay payable, and a client may owe maintenance fees for any 30-day period in which it processed no payroll (no amount given; not for digital purchasers of online payroll subscriptions) | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026 |
+| Gusto set up in time | Gusto's switch page says less than seven days; its offer page says switch within 2 weeks (Day 1 kickoff to Day 14 ready). January 1, 2027 is 11 calendar days away: Short end yes; long end no | [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers) and [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026 |
+| The earliest day the ADP RUN agreement can end | The RUN terms ask for at least 30 days' prior written notice. Notice sent on December 21, 2026 ends it no earlier than January 20, 2027. To end by January 1, 2027, notice had to go by December 2, 2026 | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), effective February 12, 2026, read December 12, 2026 |
+| The overlap | The earliest end falls 19 calendar days after January 1, 2027, so Gusto can be running payroll while the ADP agreement is still open. The terms say invoiced fees stay payable, and a client may owe maintenance fees for any 30-day period in which it processed no payroll (no amount given; not for digital purchasers of online payroll subscriptions) | [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026 |
 
 ADP's pricing page FAQ says there is no long-term contract and you can cancel at any time; it does not mention notice ([ADP: RUN packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026). The two pages differ, and your own signed ADP agreement decides which applies. Ask ADP in writing the day your notice takes effect.
 

@@ -27,6 +27,23 @@ Each provider's switching page describes setup differently, but across the {{n:n
 
 Whether the customer or the provider's staff enters this data is the main question the readings above answer.
 
+## Worked example: who enters the year-to-date pay history
+
+If a business paid people earlier this year with another provider, the new provider needs those totals for W-2s and filings. Eight providers' own pages, read on the days shown, put that job in different hands. This is each page's wording, not a quote for your business; Gusto and Patriot are in the table on [Do payroll providers charge a setup fee when I switch?](/do-payroll-providers-charge-a-setup-fee-to-switch/).
+
+| Provider | Who the page says enters or loads the history | Source, read |
+|---|---|---|
+| OnPay | OnPay's implementation team enters it from the year-to-date payroll reports the customer sends | [OnPay: let OnPay enter your workers](https://help.onpay.com/hc/en-us/articles/115002803203-Let-OnPay-enter-your-workers-for-you), December 9, 2026 |
+| SurePayroll | Its onboarding team moves existing payroll data mid-year; a later section says "you or your new payroll provider" imports year-to-date data | [SurePayroll: switching at year end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), December 9, 2026 |
+| Remote | A specialist loads history from the start of the tax year for go-lives during the tax year | [Remote: implementation process](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), December 9, 2026 |
+| Deel | Deel's Payroll Implementation Manager imports from a CSV of the previous provider's payroll data; year-to-date is not named in that step | [Deel: setting up US payroll](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), December 9, 2026 |
+| QuickBooks Payroll | The customer uploads reports exported from ADP, Paychex or Gusto; an expert reviews the import before the customer confirms it | [QuickBooks: import pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto), December 9, 2026 |
+| Square Payroll | The customer enters each W-2 employee's exact year-to-date gross wages and uploads the old provider's reports during setup | [Square: sign up for Square Payroll](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), December 9, 2026 |
+| Wave | The customer enters history during setup; answering Yes to having paid people this year means setup cannot finish without it | [Wave: enter your payroll history](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), December 9, 2026 |
+| Justworks (payroll-only) | The customer uploads past payroll reports in an onboarding task | [Justworks: payroll history reports](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), December 12, 2026 |
+
+Three of the eight pages say provider staff load the history, four say the customer enters or uploads it, and SurePayroll's pages describe both. A start date after January 1 changes this: several providers say no prior-year wages need entering for a January 1 start.
+
 ## Who should not switch now
 
 This page does not recommend a time to switch. For timing guidance, see [When do I have to switch payroll to start on January 1?](/when-to-switch-payroll-to-start-january-1/) and [How long does it take to switch payroll providers?](/how-long-does-it-take-to-switch-payroll-providers/)

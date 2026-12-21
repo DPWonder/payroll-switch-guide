@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 20, 2026, there was no single deadline to switch payroll so you start on January 1: no IRS page this site has read set one, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
@@ -19,9 +20,9 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027?
 
-Counted from December 20, 2026, the day this page was last built, there are 12 calendar days to January 1, 2027, and 8 business days (Monday to Friday, December 21 to December 31, with December 25 off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+Counted from December 21, 2026, the day this page was last built, there are 11 calendar days to January 1, 2027, and 7 business days (Monday to Friday, December 22 to December 31, with December 25 off as a bank holiday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
 
-| Provider | Shortest time its page states | Longest time its page states | Inside the 12 calendar days (8 business days) left? |
+| Provider | Shortest time its page states | Longest time its page states | Inside the 11 calendar days (7 business days) left? |
 |---|---|---|---|
 | [ADP](https://payrollswitchguide.com/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | Short end yes; long end not a number |
 | [Deel](https://payrollswitchguide.com/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | Short end yes; long end no |
