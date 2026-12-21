@@ -24,8 +24,8 @@
   "modified": "2026-12-18T22:05:55-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "05eb7621d808e180d472610847192cad",
-  "modified": "2026-12-21T15:52:22-08:00"
+  "hash": "893ca5cb6198ddd118e92874cdfc2ff0",
+  "modified": "2026-12-21T15:56:35-08:00"
  },
  "cancel-buddy-punch-payroll": {
   "hash": "7be33fd7f0cccb81ce84a0ef7178ee1d",
@@ -132,8 +132,8 @@
   "modified": "2026-12-07T16:29:08-08:00"
  },
  "do-payroll-providers-charge-a-setup-fee-to-switch": {
-  "hash": "d068fe86d41446d7e594e02f55f211f6",
-  "modified": "2026-12-20T11:42:30-08:00"
+  "hash": "59b6e98b45bfc36a424e2401f572c1d7",
+  "modified": "2026-12-21T15:56:35-08:00"
  },
  "do-payroll-providers-charge-after-you-cancel": {
   "hash": "7496243c7f23c4d5a5f961f5b349db69",
@@ -220,8 +220,8 @@
   "modified": "2026-12-07T15:13:31-08:00"
  },
  "offers": {
-  "hash": "5b626ab3aad2f3431ed65a484d96b393",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "913e0e64eb4dda7e6f8f4416502e6ec0",
+  "modified": "2026-12-21T15:56:35-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "935e4d5e0612d087773e95c4a95a22fb",
@@ -760,8 +760,8 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-rippling": {
-  "hash": "4d5077bd1f0f164531b9a04ff34e38e6",
-  "modified": "2026-12-17T11:50:03-08:00"
+  "hash": "7d4ed342e16d8bce6e8b0f67b409ca35",
+  "modified": "2026-12-21T15:56:35-08:00"
  },
  "switch-to-rippling-before-january-1": {
   "hash": "334c742f1106cc2a2c8b405082127a67",
@@ -860,8 +860,8 @@
   "modified": "2026-12-21T14:10:09-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
-  "hash": "1e16487b8a3f07f0512edcbcc6bed57f",
-  "modified": "2026-12-21T12:29:51-08:00"
+  "hash": "50fc3dd1d459a3d9fbbfe23536615a62",
+  "modified": "2026-12-21T15:56:35-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
   "hash": "2e03765ccf53c0b7c5b9477e832741c2",

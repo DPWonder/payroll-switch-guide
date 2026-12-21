@@ -5,11 +5,11 @@ slug: switch-to-paylocity-before-december-31
 type: question
 dated: reading
 checked: 2026-12-12
-description: What Paylocity's own pages say about its December 31 offer (1 month free plus W-2s), switching timeline, and what a business needs to claim it.
+description: {{when:..2026-12-31|What Paylocity's own pages say about its December 31 offer (1 month free plus W-2s), switching timeline, and what a business needs to claim it.}}{{when:2027-01-01..|Paylocity's December offer (1 month free plus W-2s) ended December 31, 2026: what its own pages said, and what they say for payroll that starts in 2027.}}
 google_noindex: true
 ---
 
-On {{pday:paylocity,current_offer}}, Paylocity's own pages showed a limited-time offer for new clients: one month of payroll free plus complimentary W-2 processing for businesses whose first payroll is implemented by December 31, 2026 ([Paylocity small-business offer](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 2026). This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:paylocity,current_offer}}, Paylocity's own pages showed a limited-time offer for new clients: one month of payroll free plus complimentary W-2 processing for businesses whose first payroll is implemented by December 31, 2026 ([Paylocity small-business offer](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 2026). {{when:2027-01-01..|**That part of the offer ended on December 31, 2026.** For payroll that starts January 1 to June 30, 2027, its terms gave the second month free, without the free W-2s. }}This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Paylocity's December 31, 2026 offer?
 

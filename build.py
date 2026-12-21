@@ -106,32 +106,46 @@ TODAY = date.fromisoformat(os.environ.get("BUILD_TODAY") or date.today().isoform
 _MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                          "september", "october", "november", "december"], 1)}
 _END_MDY = re.compile(r"\b(?:ends?|ending|by|until|through|thru|and|to)\s+(january|february|march|april|may|june|july|"
-                      r"august|september|october|november|december)\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?", re.I)
-_END_NUM = re.compile(r"\bends?\s+(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?", re.I)
+                      r"august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sept?|oct|nov|dec)\b\.?\s+"
+                      r"(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s*(\d{4}))?", re.I)
+# 2026-12-21: "running through 12/31/2026", "start by 12/31" and "by Dec. 31" were not read as ends, so four offers would
+# have stayed on the pages as current in January
+_END_NUM = re.compile(r"\b(?:ends?|ending|by|until|through|thru|and|to)\s+(\d{1,2})/(\d{1,2})(?:/(\d{4}|\d{2}))?(?![\d/])", re.I)
 
 
 def offer_end(value, date_read):
-    """The latest end date an offer row states in words ('by December 11, 2026', 'Ends 12/07', 'between ... and
-    January 31, 2027'); a date with no year takes the year it was read. None when no end is stated."""
-    year = int(date_read[:4]) if date_read else TODAY.year
+    """The latest end date an offer row states ('by December 11, 2026', 'Ends 12/07', 'between ... and January 31,
+    2027', 'through 12/31/2026'); a date with no year is the next such day after the reading. When the row says by when
+    an account has to be created, that is the end for a new customer, not the later first payroll. None when no end is
+    stated, or when the row itself says so."""
+    if re.search(r"\bno end date\b", value, re.I):
+        return None
+    read = date.fromisoformat(date_read) if date_read else TODAY
     found = []
-    for m in _END_MDY.finditer(value):
+    for m, mo, d, y in ([(m, next(i for k, i in _MONTHS.items() if k.startswith(m[1].lower()[:3])), int(m[2]), m[3]) for m in _END_MDY.finditer(value)]
+                        + [(m, int(m[1]), int(m[2]), m[3]) for m in _END_NUM.finditer(value)]):
         try:
-            found.append(date(int(m[3] or year), _MONTHS[m[1].lower()], int(m[2])))
+            e = date(int(y) + (2000 if len(y) == 2 else 0) if y else read.year, mo, d)
+            if not y and (read - e).days > 180:      # 'by January 5' read in December is next January
+                e = e.replace(year=e.year + 1)
         except ValueError:
-            pass
-    for m in _END_NUM.finditer(value):
-        y = int(m[3]) if m[3] else year
-        try:
-            found.append(date(y + 2000 if y < 100 else y, int(m[1]), int(m[2])))
-        except ValueError:
-            pass
-    return max(found) if found else None
+            continue
+        found.append((e, value[:m.start()].rstrip().lower().endswith("account")))
+    join = [e for e, acc in found if acc]
+    return min(join) if join else max(e for e, _ in found) if found else None
 
 
 def ended(r):
     e = offer_end(r["value"], r.get("date_read"))
     return e is not None and e < TODAY
+
+
+def ended_rows(slug, field):
+    """The readings of an offer that has passed the end date its own row states, when nothing newer is on file; else []."""
+    kept = rows(slug, field)
+    if any(not silent(r["value"]) for r in kept):
+        return []
+    return [r for r in FACTS.get(slug, {}).get(field, []) if r not in kept and not silent(r["value"])]
 
 
 OFFER_URLS = {s: ({r["url"] for f in OFFER_FIELDS for r in d.get(f, [])},
@@ -197,6 +211,10 @@ def fact_paragraphs(p, field):
     # a row that opens "not stated" but goes on to say what the page did say is still worth showing, in its own words
     detail = [r for r in rows(p["slug"], field) if silent(r["value"]) and len(r["value"]) > 70
               and not r["value"].lower().startswith("could not be read")]
+    past = max(ended_rows(p["slug"], field), key=lambda r: r["date_read"], default=None)
+    if past:        # never "did not state this" about an offer that was read and has ended (12-21)
+        return (f"{n}'s offer ended on {long(offer_end(past['value'], past['date_read']).isoformat())}, the date its own page gave. "
+                f"Source: {src(past)}, read {long(past['date_read'])}. No other offer is on file from {n}'s pages, last read {day}.")
     if not stated and not detail:
         unread = [r for r in rows(p["slug"], field) if r["value"].lower().startswith("could not be read")]
         if unread:
@@ -1610,8 +1628,19 @@ def jan1_fit(spec):
         return "Yes" if fits(l) else "No"
     return "No number to compare"
 
+# {{when:2026-12-25..2026-12-31|words}}: the words show only on builds inside those days (either end may be left out), so a
+# sentence about an offer or a deadline is written once, ahead of time, and changes by itself (2026-12-21).
+_WHEN = re.compile(r"\{\{when:(\d{4}-\d\d-\d\d)?\.\.(\d{4}-\d\d-\d\d)?\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}")
+
+
+def _when(m):
+    a, b, words = m.groups()
+    return words if (not a or date.fromisoformat(a) <= TODAY) and (not b or TODAY <= date.fromisoformat(b)) else ""
+
+
 def expand(body, pages_by_type):
     c = counts()
+    body = _WHEN.sub(_when, body)
     def tok(m):
         kind, _, arg = m.group(1).partition(":")
         if kind == "table" and arg == "prices":
@@ -1688,7 +1717,7 @@ def expand(body, pages_by_type):
                 raise SystemExit(f"{m.group(0)}: needs the slug of a provider that has been read and a field its public rows use")
             if kind == "pfacts":
                 return fact_paragraphs(p, field)
-            first = (rows(slug, field, True) or rows(slug, field) or [{}])[0]
+            first = (rows(slug, field, True) or ended_rows(slug, field) or rows(slug, field) or [{}])[0]
             if kind == "purl":
                 return first.get("url") or SITE
             return long(first.get("date_read") or read_day(slug))
@@ -3035,7 +3064,6 @@ def content_hash(pg):
     # the page's own words, so changing them no longer moves every page's lastmod.
     body = re.sub(r"(?s)\n*## Time clock hours into .*?(?=\n## |\Z)", "\n", pg["body"])
     body = re.sub(r'(?s)(?:<br>)?<a class="ref"[^>]*>.*?</a>(?: <span class="ref-note">.*?</span>)?', "", body)
-    body = re.sub(r"(?s)<!--switchbox-->.*?<!--/switchbox-->\n*", "", body)       # the date-and-cost box is template too
     text = "\n".join([pg["title"], pg.get("seo_title", ""), pg["description"], body])
     days = {r["date_read"] for d in FACTS.values() for rs in d.values() for r in rs} | {pg["checked"]}
     days |= {r["date_read"] for rs in OFFICIAL.values() for r in rs}

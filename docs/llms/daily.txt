@@ -653,6 +653,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/offers/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 20, 2026, 15 of the 19 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -662,15 +663,12 @@ On December 20, 2026, 15 of the 19 payroll providers this site reads stated an o
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
-## What changed this week (read December 9, 2026)
+## What changed in December (read December 9, 2026)
 
 Each line is the provider's own wording, from its own page, with the day it was read. Dates are the provider's; ask it to confirm in writing.
 
 - **QuickBooks Payroll:** the 70% off sale marked "Ends 12/07" is no longer shown. The pricing page now offers QuickBooks Workforce for $1/mo for 3 months (per-employee fees still apply), and its offer terms say the offer expires on or before February 8, 2027 ([QuickBooks pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026).
 - **Gusto:** migration support offer extended to January 31, 2027 (was December 11, 2026). Free Priority Migration Support (under 10 employees, valued at $149) or Free Dedicated Migration Support (10 or more, valued at $349) for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 11, 2026).
-- **Homebase:** 6 months of payroll free for customers who complete payroll setup by December 15, 2026 and run their first payroll between September 15, 2026 and January 20, 2027 ([Homebase's offer terms](https://joinhomebase.com/terms-eoy6-plus), read December 9, 2026).
-- **ADP:** up to 6 months free for businesses that switch by December 24, 2026, per its terms page.
-- **SurePayroll, Paylocity and Deel:** each offer's own terms end on December 31, 2026 (Deel's applies to Deel PEO only).
 
 The full wording and source of each provider this site reads every day is in the list just below.
 
@@ -680,6 +678,7 @@ Offers whose own page states an end date, by that date (not a ranking):
 
 - **ADP**, ends December 24, 2026: Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 - **Deel**, ends December 31, 2026: Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
+- **Paychex**, ends December 31, 2026: Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 16, 2026.
 - **Paylocity**, ends December 31, 2026: Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
 - **SurePayroll**, ends December 31, 2026: 'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
 - **Gusto**, ends January 31, 2027: New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 12, 2026.

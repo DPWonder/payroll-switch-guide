@@ -23,9 +23,9 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027?
 
-Counted from {{j1:from}}, the day this page was last built, January 1, 2027 is {{j1:cal}} calendar days away, with {{j1:bd}} business days left in 2026 (Monday to Friday, bank holidays left out). January 1 is a bank holiday, so this counts to the start of the year and not to a payday; [the dates by payday are here](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+{{when:..2026-12-31|Counted from {{j1:from}}, the day this page was last built, January 1, 2027 is {{j1:cal}} calendar days away, with {{j1:bd}} business days left in 2026 (Monday to Friday, bank holidays left out).}}{{when:2027-01-01..|January 1, 2027 has passed, so the last column reads no for every provider.}} January 1 is a bank holiday, so this counts to the start of the year and not to a payday; [the dates by payday are here](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
 
-| Provider | Shortest time its page states | Longest time its page states | Inside the {{j1:cal}} calendar days ({{j1:bd}} business days) left? |
+| Provider | Shortest time its page states | Longest time its page states | {{when:..2026-12-31|Inside the {{j1:cal}} calendar days ({{j1:bd}} business days) left?}}{{when:2027-01-01..|Time left before January 1, 2027?}} |
 |---|---|---|---|
 | [ADP](/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | {{j1fit:2d,?}} |
 | [Deel](/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | {{j1fit:10d,93d}} |

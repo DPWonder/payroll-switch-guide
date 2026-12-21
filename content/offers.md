@@ -11,15 +11,12 @@ On {{n:day}}, {{n:offers}} of the {{n:n}} payroll providers this site reads stat
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
-## What changed this week (read December 9, 2026)
+## What changed in December (read December 9, 2026)
 
 Each line is the provider's own wording, from its own page, with the day it was read. Dates are the provider's; ask it to confirm in writing.
 
 - **QuickBooks Payroll:** the 70% off sale marked "Ends 12/07" is no longer shown. The pricing page now offers QuickBooks Workforce for $1/mo for 3 months (per-employee fees still apply), and its offer terms say the offer expires on or before February 8, 2027 ([QuickBooks pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026).
 - **Gusto:** migration support offer extended to January 31, 2027 (was December 11, 2026). Free Priority Migration Support (under 10 employees, valued at $149) or Free Dedicated Migration Support (10 or more, valued at $349) for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 11, 2026).
-- **Homebase:** 6 months of payroll free for customers who complete payroll setup by December 15, 2026 and run their first payroll between September 15, 2026 and January 20, 2027 ([Homebase's offer terms](https://joinhomebase.com/terms-eoy6-plus), read December 9, 2026).
-- **ADP:** up to 6 months free for businesses that switch by December 24, 2026, per its terms page.
-- **SurePayroll, Paylocity and Deel:** each offer's own terms end on December 31, 2026 (Deel's applies to Deel PEO only).
 
 The full wording and source of each provider this site reads every day is in the list just below.
 

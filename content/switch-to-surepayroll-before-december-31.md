@@ -5,11 +5,11 @@ slug: switch-to-surepayroll-before-december-31
 type: question
 dated: reading
 checked: 2026-12-12
-description: What SurePayroll's own pages say about its December 31, 2026 offer (9 months free), how long switching takes, and what a business needs to switch in time.
+description: {{when:..2026-12-31|What SurePayroll's own pages say about its December 31, 2026 offer (9 months free), how long switching takes, and what a business needs to switch in time.}}{{when:2027-01-01..|SurePayroll's 9-months-free offer ended December 31, 2026: what its own pages said about it, how long switching takes, and what a business needs.}}
 google_noindex: true
 ---
 
-On {{pday:surepayroll,current_offer}}, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:surepayroll,current_offer}}, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). {{when:2027-01-01..|**That offer ended on December 31, 2026.** }}SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is SurePayroll's December 31, 2026 offer?
 
