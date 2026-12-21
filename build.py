@@ -2483,6 +2483,20 @@ def first_say(slug, *fields):
     return re.split(r"(?<=[.!?])\s", sentence(r["value"]))[0] if r else ""
 
 
+# 2026-12-21: the newest Paychex row is about its 401(k) contract, and Paycom's opens with the name of a report, so the
+# descriptions and llms.txt said nothing (or the wrong thing) about leaving payroll. Short forms of the payroll row; each
+# is used only while a reading still says "30 days'" and "annual report".
+LEAVE_SHORT = {"paychex": "Generally 30 days' notice, per its 2026 annual report.",
+               "paycom": "30 days' notice for many clients, per its 2025 annual report."}
+
+
+def leave_say(slug):
+    said = [r["value"] for r in public_rows(slug, "leaving_notice_or_fees", True)]
+    if slug in LEAVE_SHORT and any("30 days'" in v and "annual report" in v for v in said):
+        return LEAVE_SHORT[slug]
+    return first_say(slug, "leaving_notice_or_fees", "leaving_how_to_cancel")
+
+
 def price_say(slug):
     """The first sentence of a provider's price readings that shows a dollar figure; else its first sentence."""
     for r in public_rows(slug, "plan", True) + public_rows(slug, "pricing_note", True):
@@ -2510,7 +2524,7 @@ def own_description(pg):
         return clip(f"{name(s)} pricing on {long(first_row(s, 'plan', 'pricing_note')['date_read'])}: {say}", 160) if say else None
     if pg.get("pair"):
         a, b = pg["pair"]
-        x = first_say(a, "leaving_notice_or_fees", "leaving_how_to_cancel")
+        x = leave_say(a)
         timed = [t for r in public_rows(b, "time_stated", True) for t in re.split(r"(?<=[.!?])\s", sentence(r["value"]))
                  if re.search(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|few)\b", t, re.I) and not t.lower().startswith("no ")]
         y = timed[0] if timed else first_say(b, "steps", "time_stated")
@@ -3286,12 +3300,27 @@ def main():
     # Boardroom 12-09: llms.txt was 45 KB, every page with its description. It is now a short map (<= 20 KB): five
     # pinned pages, the data files, about 55 core pages by title only, then the full-text parts. Every page is still in
     # llms-full.txt and the parts (check.py --built checks that).
-    PIN = ["payroll-price-changes", "offers", "when-to-switch-payroll-to-start-january-1", "payroll-prices-today", "payroll-switching-data", "switch-planner"]
+    # 2026-12-21: the core list is alphabetical and cut off, so the W-2 pages and the calculator were never in the map; the
+    # pages employers need first are pinned, the January answer comes before them, and side topics are left out.
+    PIN = ["is-it-too-late-to-switch-payroll-before-january-1", "when-to-switch-payroll-to-start-january-1", "switch-planner",
+           "payroll-cost-calculator", "payroll-prices-today", "who-files-w2s-if-i-switch-payroll", "when-are-w2s-due",
+           "payroll-provider-cancellation-notice", "who-does-the-setup-when-switching-payroll-providers",
+           "switch-payroll-providers-in-first-quarter", "offers", "payroll-price-changes", "payroll-switching-data"]
+    SIDE = {"buddy-punch-payroll-integrations", "difference-between-a-payroll-provider-a-peo-and-a-cpeo", "how-to-switch-peo-providers",
+            "do-wage-bases-restart-when-i-join-or-leave-a-peo", "how-much-does-a-peo-cost", "is-there-free-payroll-software",
+            "payroll-provider-programs-for-accountants-and-bookkeepers", "can-i-change-my-pay-schedule-when-i-switch-payroll-providers"}
     byslug = {p["slug"]: p for p in pages if not is_noindex(p)}
     def short(p):
         return f"- [{p['title']}]({SITE}{p['slug']}/index.md)"
-    S = L[:5] + [L[6], "", "## Start here", ""] + [short(byslug[x]) for x in PIN if x in byslug]
-    S.insert(S.index(short(byslug["payroll-price-changes"])) + 1, f"- [Price and offer change log (JSON)]({SITE}data/price-changes.json)") if "payroll-price-changes" in byslug else None
+    jan = []
+    if date.today() < date(2027, 1, 8):     # the same facts, dates and sources as the page they link to; gone by itself on January 8
+        late = f"{SITE}is-it-too-late-to-switch-payroll-before-january-1/index.md"
+        jan = ["## Switching payroll for January 2027: the short answer", "",
+               "- January 1, 2027 is a bank holiday, so direct deposit does not arrive that day. What counts is the first January payday. No IRS page this site has read sets a deadline to switch.",
+               "- For a payday on Friday, January 8, 2027, the last day to send payroll, at the longest lead time each provider's own pages state (read December 21, 2026): "
+               f"QuickBooks Payroll December 31; Gusto, OnPay, Patriot Software and Square Payroll January 4; SurePayroll January 6. The bank check comes before that. [Every date, with sources]({late})",
+               "- Wages paid in 2026 go on 2026 Forms W-2, due February 1, 2027. The employer stays responsible for them, whoever runs payroll.", ""]
+    S = L[:5] + [L[6], ""] + jan + ["## Start here", ""] + [short(byslug[x]) for x in PIN if x in byslug]
     S += ["", "## Data files", ""] + [x for x in L if x.startswith("- [") and ("(CSV)" in x or "(JSON)" in x or "(RSS)" in x)]
     # AI desk 2026-12-10: prices at a glance so Claude finds dollar figures by name in the short map (claude-price-questions)
     _ph = ROOT / "research" / "pricing-history.csv"
@@ -3323,11 +3352,12 @@ def main():
             _plines.append(f"- Roll by ADP: {_rv} (read {_rr['date_read'][:10]}, {_rr['url']}). [Full pricing]({SITE}roll-by-adp-cost/index.md)")
         if _plines:
             S += ["", "## Prices at a glance (from each provider's own published page)", ""] + _plines
-    core = [p for p in plain + costs + by.get("provider", []) if p["slug"] not in PIN][:55 - len(PIN)]
+    core = [p for p in plain + costs + by.get("provider", []) if p["slug"] not in PIN and p["slug"] not in SIDE][:55 - len(PIN)]
     S += ["", "## Core pages", ""] + [short(p) for p in core]
     # AI desk 2026-12-10: in-order pair pages with descriptions so engines see the steps (rippling-pairs-rival)
     _pair_steps = [(p, howto_steps(p["body"])) for p in twos]
-    _ordered = [p for p, (h, st) in _pair_steps if len(st) >= 2][:12]
+    _first = ["switch-from-paycom-to-justworks", "switch-from-adp-to-gusto", "switch-from-paychex-to-gusto", "switch-from-quickbooks-payroll-to-gusto"]     # asked by real searchers
+    _ordered = sorted([p for p, (h, st) in _pair_steps if len(st) >= 2][:12], key=lambda p: p["slug"] not in _first)[:8]
     if _ordered:
         S += ["", "## In-order switching guides", ""] + [item(p) for p in _ordered]
     S += ["", "## Full text in parts", ""] + [f"- [{head}]({u})" for u, head, c, n in parts]

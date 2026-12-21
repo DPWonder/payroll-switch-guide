@@ -5,15 +5,27 @@
 Newest reading: December 20, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
 The full text of every page is also in 18 files of under 200 KB each, listed under "Full text in parts" below.
 
+## Switching payroll for January 2027: the short answer
+
+- January 1, 2027 is a bank holiday, so direct deposit does not arrive that day. What counts is the first January payday. No IRS page this site has read sets a deadline to switch.
+- For a payday on Friday, January 8, 2027, the last day to send payroll, at the longest lead time each provider's own pages state (read December 21, 2026): QuickBooks Payroll December 31; Gusto, OnPay, Patriot Software and Square Payroll January 4; SurePayroll January 6. The bank check comes before that. [Every date, with sources](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/index.md)
+- Wages paid in 2026 go on 2026 Forms W-2, due February 1, 2027. The employer stays responsible for them, whoever runs payroll.
+
 ## Start here
 
-- [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/index.md)
-- [Price and offer change log (JSON)](https://payrollswitchguide.com/data/price-changes.json)
-- [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/index.md)
+- [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/index.md)
 - [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/index.md)
-- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md)
-- [Is there a free data file of payroll provider prices, offers and switch times?](https://payrollswitchguide.com/payroll-switching-data/index.md)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/index.md)
+- [What would payroll cost each month for my number of employees?](https://payrollswitchguide.com/payroll-cost-calculator/index.md)
+- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/index.md)
+- [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/index.md)
+- [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/index.md)
+- [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/index.md)
+- [Who does the setup when you switch payroll providers?](https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/index.md)
+- [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/index.md)
+- [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/index.md)
+- [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/index.md)
+- [Is there a free data file of payroll provider prices, offers and switch times?](https://payrollswitchguide.com/payroll-switching-data/index.md)
 
 ## Data files
 
@@ -49,8 +61,6 @@ The full text of every page is also in 18 files of under 200 KB each, listed und
 
 ## Core pages
 
-- [Which payroll providers does Buddy Punch connect to?](https://payrollswitchguide.com/buddy-punch-payroll-integrations/index.md)
-- [Can I change my pay schedule when I switch payroll providers?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/index.md)
 - [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/index.md)
 - [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/index.md)
 - [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/index.md)
@@ -71,48 +81,39 @@ The full text of every page is also in 18 files of under 200 KB each, listed und
 - [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/index.md)
 - [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/index.md)
 - [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/index.md)
-- [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/index.md)
 - [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/index.md)
 - [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/index.md)
 - [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/index.md)
 - [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/index.md)
 - [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/index.md)
 - [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/index.md)
-- [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/index.md)
 - [My employer switched payroll and I have two W-2s. Is that right?](https://payrollswitchguide.com/employer-switched-payroll-two-w2s/index.md)
 - [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/index.md)
-- [How much does a PEO cost per employee per month?](https://payrollswitchguide.com/how-much-does-a-peo-cost/index.md)
 - [How do I check my payroll taxes were paid when I switch providers?](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/index.md)
 - [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/index.md)
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/index.md)
 - [How do I move from in-house payroll to a payroll provider?](https://payrollswitchguide.com/how-to-move-from-in-house-payroll-to-a-payroll-provider/index.md)
-- [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/index.md)
-- [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/index.md)
-- [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/index.md)
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/index.md)
 - [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/index.md)
 - [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/index.md)
-- [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/index.md)
-- [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/index.md)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/index.md)
 - [Does my new payroll provider need my federal tax deposit schedule when I switch?](https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/index.md)
 - [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/index.md)
 - [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/index.md)
+- [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
+- [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/index.md)
+- [How do I switch payroll providers to start on April 1, 2027?](https://payrollswitchguide.com/switch-payroll-to-start-april-1/index.md)
 
 ## In-order switching guides
 
-- [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/index.md): Leaving ADP: At least 30 days prior written notice. Joining Buddy Punch: Company onboarding inside the account (Payroll > Company…
 - [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Leaving ADP: At least 30 days prior written notice. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
+- [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/index.md): Leaving Paychex: Generally 30 days' notice, per its 2026 annual report. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
+- [How do I switch from Paycom to Justworks?](https://payrollswitchguide.com/switch-from-paycom-to-justworks/index.md): Leaving Paycom: 30 days' notice for many clients, per its 2025 annual report. Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
+- [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/index.md): Leaving QuickBooks Payroll: Workforce Payroll, Premium or Elite: Intuit charges $150.00… Joining Gusto: Headline says less than seven days, and 'ready to go…
+- [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/index.md): Leaving ADP: At least 30 days prior written notice. Joining Buddy Punch: Company onboarding inside the account (Payroll > Company…
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/index.md): Leaving ADP: At least 30 days prior written notice. Joining Patriot Software: Patriot's blog guide says a switch can take a few days or…
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/index.md): Leaving ADP: At least 30 days prior written notice. Joining Rippling: Small businesses can be live for their first scheduled pay…
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/index.md): Leaving Gusto: No notice period or cancellation fee is stated; plans are… Joining Rippling: Small businesses can be live for their first scheduled pay…
-- [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/index.md): Leaving Paychex: Paychex Retirement (401(k)) Services Agreement only (RS0060… Joining Gusto: Headline says less than seven days, and 'ready to go by your…
-- [How do I switch from Paychex to Justworks?](https://payrollswitchguide.com/switch-from-paychex-to-justworks/index.md): Leaving Paychex: Paychex Retirement (401(k)) Services Agreement only (RS0060… Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
-- [How do I switch from Paychex to Paycor?](https://payrollswitchguide.com/switch-from-paychex-to-paycor/index.md): Leaving Paychex: Paychex Retirement (401(k)) Services Agreement only (RS0060… Joining Paycor: Paycor implementation phases: Gather, Understand, Import…
-- [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/index.md): Leaving Paychex: Paychex Retirement (401(k)) Services Agreement only (RS0060… Joining Rippling: Small businesses can be live for their first scheduled pay…
-- [How do I switch from Paycom to Justworks?](https://payrollswitchguide.com/switch-from-paycom-to-justworks/index.md): Leaving Paycom: Paycom's 2025 annual report (fiscal year ended December 31… Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
-- [How do I switch from Paycor to Paychex?](https://payrollswitchguide.com/switch-from-paycor-to-paychex/index.md): Leaving Paycor: General Terms (effective May 2025): sixty (60) days advance… Joining Paychex: The switching page's FAQ, worded generally and not as a…
-- [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/index.md): Leaving QuickBooks Payroll: Workforce Payroll, Premium or Elite: Intuit charges $150.00… Joining Gusto: Headline says less than seven days, and 'ready to go…
 
 ## Full text in parts
 
