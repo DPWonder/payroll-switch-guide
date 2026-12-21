@@ -7,7 +7,7 @@ The full text of 5 pages, one after another. Every page: https://payrollswitchgu
 # What would payroll cost each month for my number of employees?
 
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 17, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
@@ -80,7 +80,7 @@ Every plan in this calculator lists one: a monthly fee for the account, charged 
 
 ### Which payroll providers do not publish a price?
 
-On December 19, 2026, 4 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
+On December 20, 2026, 4 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
 
 ## Sources
 
@@ -96,9 +96,9 @@ This page is information, not tax, legal or payroll advice.
 # What changed in payroll prices and offers?
 
 Source: https://payrollswitchguide.com/payroll-price-changes/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
-On December 19, 2026, this site read the pricing and offer pages of 19 US payroll providers. Each time a page said something different from the reading before, the change is logged below, newest first, with the day it was read, the words before and after, and a link to the provider's page ([every daily reading, with its page](https://payrollswitchguide.com/data/pricing-history.csv)). The newest change in the log:
+On December 20, 2026, this site read the pricing and offer pages of 19 US payroll providers. Each time a page said something different from the reading before, the change is logged below, newest first, with the day it was read, the words before and after, and a link to the provider's page ([every daily reading, with its page](https://payrollswitchguide.com/data/pricing-history.csv)). The newest change in the log:
 
 - December 17, 2026: Wave Payroll: now shown (plan): US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)
 
@@ -345,7 +345,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge per month today?
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 17, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 15 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 4 (ADP, Paycom, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 12, 2026).
 
@@ -586,9 +586,9 @@ This page is information, not tax, legal or payroll advice.
 # Is there a free data file of payroll provider prices, offers and switch times?
 
 Source: https://payrollswitchguide.com/payroll-switching-data/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
-On December 19, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 15 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
+On December 20, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 15 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
 Yes: the readings behind this site are free to download as plain CSV files that open in any spreadsheet. Every row carries the provider's own words in short, the date the page was read and the address of that page, so each figure can be checked at its source. The files are rewritten whenever the pages are read again. They are information, not tax, legal or payroll advice, and they are not a ranking: a provider's own statement is not a measurement, and plans differ in what they include.
 
@@ -652,9 +652,9 @@ This page is information, not tax, legal or payroll advice.
 # Which payroll providers have an offer for new or switching customers?
 
 Source: https://payrollswitchguide.com/offers/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
-On December 19, 2026, 15 of the 19 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 20, 2026, 15 of the 19 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
@@ -731,7 +731,7 @@ The provider links in the table on this page are plain links to each provider's 
 
 ### Do payroll providers give free months for switching?
 
-On December 19, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
+On December 20, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
 
 ### When do these offers end?
 

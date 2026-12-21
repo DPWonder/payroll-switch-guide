@@ -403,7 +403,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch PEO providers?
 
 Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 9, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
 
@@ -537,7 +537,7 @@ This page is information, not tax, legal or payroll advice.
 # Is it too late to switch payroll providers before January 1, 2027?
 
 Source: https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 9, 2026, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Whether a January 1, 2027 payroll start is still possible depends on the provider's own stated setup time, which each states differently. This page shows what four providers say; the [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own first payroll date, and [the January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) counts the days left from the day it was built. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -629,7 +629,7 @@ Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
 Updated: 2026-12-16
 
-On December 19, 2026, none of the 15 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 20, 2026, none of the 15 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -768,7 +768,7 @@ An employer can run payroll itself and file with the IRS directly. What the IRS 
 
 ### Is there payroll software that is free forever?
 
-Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 19, 2026. 15 publish a monthly price and 4 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 20, 2026. 15 publish a monthly price and 4 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
 
 ### Which payroll providers have a free trial?
 
@@ -797,7 +797,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge to pay only 1099 contractors?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 9, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026).
 
@@ -866,9 +866,9 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge for one employee?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
-On December 19, 2026, 15 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 20, 2026, 15 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -950,7 +950,7 @@ This page is information, not tax, legal or payroll advice.
 # What does payroll cost for an S corp owner paying only themselves?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 8, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
@@ -1015,7 +1015,7 @@ This page is information, not tax, legal or payroll advice.
 # How much notice do I have to give to cancel my payroll provider, and is there a contract?
 
 Source: https://payrollswitchguide.com/payroll-provider-cancellation-notice/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 9, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 9, 2026).
 

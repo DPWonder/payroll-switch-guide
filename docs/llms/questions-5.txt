@@ -7,7 +7,7 @@ The full text of 10 pages, one after another. Every page: https://payrollswitchg
 # What do payroll providers offer accountants and bookkeepers who move clients' payroll?
 
 Source: https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 9, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026).
 
@@ -122,9 +122,9 @@ This page is information, not tax, legal or payroll advice.
 # What is on a payroll provider switching checklist?
 
 Source: https://payrollswitchguide.com/payroll-provider-switching-checklist/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
-On December 19, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 20, 2026, eight steps turned up on more than one of the 19 payroll providers' own switching lists: set the switch date, read the contract and tell the old provider, gather the old system's records, set up the new account with this year's pay history, settle who files which tax return, run a test payroll, tell employees, then run the first payroll and close the old account ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 | # | Step | Providers whose own list names it |
 |---|---|---|
@@ -261,7 +261,7 @@ This page is information, not tax, legal or payroll advice.
 # Does my new payroll provider need my federal tax deposit schedule when I switch?
 
 Source: https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 2, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
 
@@ -385,7 +385,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge for year-end W-2s and 1099s?
 
 Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 7, 2026, 7 of the 19 payroll providers this site reads named a dollar fee for year-end W-2 or 1099 forms on their own pages, and SurePayroll was the only one that bills its year-end forms as a yearly charge of their own: $50 plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 7, 2026).
 
@@ -612,7 +612,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Roll by ADP cost per month?
 
 Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 12, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
 
@@ -688,7 +688,7 @@ This page is information, not tax, legal or payroll advice.
 # What payroll switch offers expire before January 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 12, 2026, three payroll providers' own pages showed offers that require action before January 1, 2027: ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026 ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); SurePayroll and Paylocity each have offers that end December 31, 2026. Paychex's pricing page, confirmed December 16, 2026, showed a six-month free payroll promotion for new clients that also ends December 31, 2026 (see the Paychex section below). Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -792,7 +792,7 @@ This page is information, not tax, legal or payroll advice.
 # I missed January 1. Can I still switch payroll providers in the first quarter of 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
 
@@ -864,7 +864,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ### Can I switch payroll providers after January 1?
 
-None of the provider pages read on December 19, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
+None of the provider pages read on December 20, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
 
 ### When is the first-quarter Form 941 due if I switch in 2027?
 
@@ -886,7 +886,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch payroll providers to start on April 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-to-start-april-1/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 7, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
 
@@ -982,9 +982,9 @@ This page is information, not tax, legal or payroll advice.
 # When is my next payday, and which payroll providers say they can be set up by then?
 
 Source: https://payrollswitchguide.com/switch-planner/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
-On December 19, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 20, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Providers are listed in alphabetical order, not by how well their stated time fits. This page is information, not tax, legal or payroll advice.
 

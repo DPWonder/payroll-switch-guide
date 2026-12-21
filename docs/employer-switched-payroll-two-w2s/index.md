@@ -1,7 +1,7 @@
 # My employer switched payroll and I have two W-2s. Is that right?
 
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history; their own words are below.
 
@@ -16,6 +16,19 @@ Each row points to a reading further down. It cannot say whether the two forms i
 | The same employer number in box b, each form covering different paydays | The IRS instructions allow more than one Form W-2 to an employee, as long as the same federal tax data is not reported on more than one Copy A. See "What the IRS says about more than one Form W-2". |
 | A different employer number in box b on one of the forms | A professional employer organization (PEO) can pay wages and report them under its own number, while a payroll service reports under the employer's. See "When one of the forms comes from a PEO". |
 | The same paydays on both forms | Those wages would be reported twice, which the IRS line says must not happen. The IRS names the correction, a Form W-2c, and says the employer stays responsible for correct Forms W-2 even when a provider prepares them, so the employer is the one to ask. |
+
+## A worked example: checking two forms against the IRS's own rules
+
+Take an employee who holds two 2026 Forms W-2 from one employer, because the employer changed payroll providers during the year. The table sets out what the IRS instructions, read on December 4, 2026, say about each thing a reader can check on the two forms. It is information about what the IRS pages say, not a finding about any one employee's forms.
+
+| Step | What to look at | What the IRS instructions say |
+|---|---|---|
+| 1 | Is a second form allowed at all? | An employer may issue more than one Form W-2 to an employee if necessary. A second form repeats boxes a to f and shows only items not on the first. The same federal tax data must not be reported to SSA on more than one Copy A. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3). |
+| 2 | Is the employer number in box b the employer's own? | Box b must show the employer's own EIN, the same number used on its Forms 941, 943 or 944; the payer name and EIN on Forms W-2 and W-3 should match those returns. A prior owner's EIN must not be used. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3). |
+| 3 | Do the two forms cover the same paydays? | If they do, the same wages are on both forms. The IRS instructions give a correction for that: If two Forms W-2 were filed for one employee under the same EIN and year when only one should have been, the fix is one Form W-2c with a Form W-3c. The instructions give a worked example ($20,000 correct, $30,000 wrong) with two ways to enter it. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3). |
+| 4 | When must the employee have the forms? | Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3). |
+
+Step 3 is the one that separates a normal pair of forms from a mistake: two forms covering different paydays are the allowed case in step 1, and two forms covering the same paydays are the case the correction in step 3 exists for. The employer that issued the forms is the one that can say which case an employee's pair is.
 
 ## What the IRS says about more than one Form W-2
 

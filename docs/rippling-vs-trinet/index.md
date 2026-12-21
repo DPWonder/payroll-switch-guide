@@ -1,7 +1,7 @@
 # Rippling vs TriNet: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-trinet/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. TriNet's own [pricing page](https://www.trinet.com/peo/pricing), read December 9, 2026, said this: No list prices: the pricing page says TriNet does not publish standard list pricing. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, TriNet's [own page](https://www.trinet.com/insights/peo-implementation) said, on December 9, 2026: Article example: 'around 8 weeks', each organization different.
 

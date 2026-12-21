@@ -1,7 +1,7 @@
 # How do I switch to Paycom, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycom/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
 On December 9 and 14, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
@@ -71,7 +71,7 @@ Every Paycom plan, offer and fee outside the plan price: [How much does Paycom c
 
 ## Any offer Paycom states for new or switching customers
 
-Paycom's pages read on December 19, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+Paycom's pages read on December 20, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

@@ -1,9 +1,9 @@
 # What changed in payroll prices and offers?
 
 Source: https://payrollswitchguide.com/payroll-price-changes/
-Checked: 2026-12-19
+Checked: 2026-12-20
 
-On December 19, 2026, this site read the pricing and offer pages of 19 US payroll providers. Each time a page said something different from the reading before, the change is logged below, newest first, with the day it was read, the words before and after, and a link to the provider's page ([every daily reading, with its page](https://payrollswitchguide.com/data/pricing-history.csv)). The newest change in the log:
+On December 20, 2026, this site read the pricing and offer pages of 19 US payroll providers. Each time a page said something different from the reading before, the change is logged below, newest first, with the day it was read, the words before and after, and a link to the provider's page ([every daily reading, with its page](https://payrollswitchguide.com/data/pricing-history.csv)). The newest change in the log:
 
 - December 17, 2026: Wave Payroll: now shown (plan): US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)
 
