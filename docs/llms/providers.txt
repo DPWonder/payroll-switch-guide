@@ -354,9 +354,9 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 12, 2026)
 - [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 12, 2026)
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) (read December 12, 2026)
+- [ADP: ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos) (read December 12, 2026)
 - [ADP: adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators) (read December 15, 2026)
 - [ADP: adp.com/-/media/adp/resourcehub/pdf/buyersguide_midyear_p...](https://www.adp.com/-/media/adp/resourcehub/pdf/buyersguide_midyear_payroll_conversion_brochure_final.pdf) (read December 15, 2026)
-- [ADP: ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos) (read December 12, 2026)
 - [ADP: adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees) (read December 15, 2026)
 - [ADP: rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms) (read December 12, 2026)
 - [ADP: rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs) (read December 12, 2026)
@@ -735,6 +735,10 @@ Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-20
 
 On December 9, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
+
+**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
+**Before the last day with the old provider:** [which reports to download](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) and [each provider's own list of steps](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
 
 **How long a switch takes, from Rippling's own pages:** Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Every reading on timing, with its link, is under "How long Rippling says a switch takes" below.
 

@@ -63,6 +63,8 @@
     }).join("");
     return days;
   }
+  var asked=/[?&]date=(\d{4}-\d{2}-\d{2})(?:&|$)/.exec(location.search);   // the date-and-cost box sends the reader's date (12-21)
+  if(asked)input.value=asked[1];
   draw();
   input.addEventListener("change",function(){
     var days=draw();

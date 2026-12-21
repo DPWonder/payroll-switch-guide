@@ -5,6 +5,10 @@ Checked: 2026-12-20
 
 On December 20, 2026, 15 of the 19 payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
+**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
+**Before the last day with the old provider:** [which reports to download](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) and [each provider's own list of steps](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
+
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
 ## What changed this week (read December 9, 2026)

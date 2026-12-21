@@ -1109,6 +1109,7 @@ def calc_html(body):
     js = (
         '(function(){var R=window.CALC||[],d=document,n=d.getElementById("calc-n"),o=d.getElementById("calc-out"),'
         's=d.getElementById("calc-say"),st=d.getElementById("calc-static"),tm=null,sent=false;'
+        'var q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search);if(q)n.value=q[1];'
         'd.getElementById("calc-form").hidden=false;d.getElementById("calc-off").hidden=true;if(st)st.hidden=true;'
         'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,'
         'maximumFractionDigits:2}).replace(".00","")}'
@@ -1725,6 +1726,56 @@ def planner_html(body):
                          f'<script src="{BASE}planner.js?v={JS_V}" defer></script>', 1))
 
 
+# ---------------------------------------------------------------- the date-and-cost box (2026-12-21)
+# Assistants quote these pages and few readers come through, because the answer is whole without the page. The box works
+# out the reader's own dates and price from the planner's and the calculator's readings, and the sentence under the opening
+# (also in the Markdown copy) says so, because an assistant repeats words, not a tool. Neutral: A to Z, no partner link.
+# The five pages were the most linked by assistants 12-15..12-21 with no running test on them. Undo: empty SWITCHBOX.
+SWITCHBOX = ("switch-to-rippling", "offers", "do-payroll-providers-charge-a-setup-fee-to-switch",
+             "who-does-the-setup-when-switching-payroll-providers", "cancel-adp-payroll")
+SWITCHBOX_MD = ("**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit "
+                "before the first payday you pick, and what the listed plans come to a month for the number of people you pay. "
+                "Both tools also have pages of their own: the [switch planner](/switch-planner/) and the "
+                "[payroll cost calculator](/payroll-cost-calculator/).")
+SWITCHBOX_LEAVE = ("**Before the last day with the old provider:** [which reports to download](/what-reports-do-i-need-from-my-old-payroll-provider/) "
+                   "and [each provider's own list of steps](/payroll-provider-switching-checklist/).")
+
+
+def with_switchbox(body):
+    """The sentence, between two markers that switchbox_split() turns into the box, right after the opening paragraph."""
+    head, gap, rest = body.partition("\n\n")
+    return f"{head}\n\n<!--switchbox-->\n\n{SWITCHBOX_MD}\n\n{SWITCHBOX_LEAVE}\n\n<!--/switchbox-->\n\n{rest}" if gap else body
+
+
+def switchbox_data():
+    times = [{"n": r["name"], "p": r["page"], "d": r["max_days"], "b": r.get("lead_bd")}
+             for r in sorted(make_planner.planner(), key=lambda x: x["name"].lower()) if r.get("max_days") is not None]
+    rates = [[b, e] for p in PROVIDERS for _, _, b, e, _ in listed_rates(p["slug"])]
+    return {"k": len(PROVIDERS), "t": times, "r": rates, "h": list(BANK_HOLIDAYS)}
+
+
+def switchbox_split(body):
+    """(body without the box, the box). page_html() puts the box after the page's top button."""
+    m = re.search(r"<!--switchbox-->(.*?)<!--/switchbox-->\s*", body, re.S)
+    if not m:
+        return body, ""
+    data = json.dumps(switchbox_data(), ensure_ascii=False).replace("</", "<\\/")
+    tool, _, leave = m.group(1).strip().partition("</p>")       # the leaving line shows with the box and without it
+    box = (f'<section class="pl sb" id="your-dates" aria-label="Your own dates and cost"><div id="sb-off">{tool}</p></div>'
+           '<div id="sb-on" class="sb-on" hidden><div class="sb-col"><p class="eyebrow">Your own dates</p>'
+           '<label for="sb-date">First payday with the new provider</label><input type="date" id="sb-date">'
+           '<p class="sb-q" id="sb-q">Or the start of a quarter:</p><div class="sb-a" id="sb-when" aria-live="polite"></div>'
+           f'<a class="btn btn--sec" id="sb-go-when" href="{BASE}switch-planner/">What each provider says</a></div>'
+           '<div class="sb-col"><p class="eyebrow">Your own cost</p>'
+           '<label for="sb-n">People you pay in a month</label>'
+           '<input id="sb-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="5">'
+           '<div class="sb-a" id="sb-cost" aria-live="polite"></div>'
+           f'<a class="btn btn--sec" id="sb-go-cost" href="{BASE}payroll-cost-calculator/">Each plan\'s price</a></div></div>'
+           + leave.strip().replace("<p>", '<p class="sb-x">', 1) + '</section>\n'
+           f'<script>window.SB={data};</script><script src="{BASE}switchbox.js?v={SB_V}" defer></script>\n')
+    return body[:m.start()] + body[m.end():], box
+
+
 # ---------------------------------------------------------------- hand-written pages
 def parse(path):
     text = path.read_text()
@@ -1965,6 +2016,9 @@ def all_pages():
             for k in ("cta", "cta2"):
                 if pg.get(k) and pg[k].get("sponsored"):
                     pg[k] = dict(PLANNER_CTA)
+    for pg in hand + prov:          # the date-and-cost box, last, so no step above reads its sentence as the page's own
+        if pg["slug"] in SWITCHBOX and not is_noindex(pg):
+            pg["body"] = with_switchbox(pg["body"])
     SITE_PAGES[:] = hand + prov
     HOME_IDS.clear()               # the home page's section anchors, for the breadcrumb's middle step
     HOME_IDS.update(i for pg in hand if pg["slug"] == "index" for i in re.findall(r'id="([^"]+)"', to_html(pg["body"])))
@@ -2777,13 +2831,13 @@ AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* sid
 
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = calc_html(planner_html(to_html(pg["body"])))
+    body, box = switchbox_split(calc_html(planner_html(to_html(pg["body"]))))
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
-        body = body.replace("</p>", "</p>\n" + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + yes_no_html(url), 1)
+        body = body.replace("</p>", "</p>\n" + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + box + yes_no_html(url), 1)
     # press2 helper 2026-12-07: on a page with a referral button, the next button after the top one sat below the
     # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
     # The same buttons now also sit where the answer a searcher came for ends (the in-order switch, the side-by-side
@@ -2810,7 +2864,7 @@ def page_html(pg, published, modified=None):
     home = pg["slug"] == "index"
     if not nf and not home and kind in ASK_KINDS:     # V: the one-press box where the quick answers end
         if not pg.get("cta") and body.lstrip().startswith("<p>"):   # the one-line Yes/No under the opening, where missing
-            body = body.replace("</p>", "</p>\n" + yes_no_html(url), 1)
+            body = body.replace("</p>", "</p>\n" + box + yes_no_html(url), 1)
         q = body.find('id="quick-answers"')
         n = body.find("<h2", q) if q >= 0 else -1
         n = n if n >= 0 else body.find('<h2 id="sources">')
@@ -2937,7 +2991,7 @@ def updated_html(pg, modified):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
@@ -2969,6 +3023,7 @@ ROBOTS_BOTS = ["*", "Googlebot", "bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-
                "Amazonbot", "MistralAI-User", "cohere-ai"]
 CSS_V = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8]
 JS_V = hashlib.md5((ROOT / "planner.js").read_bytes()).hexdigest()[:8]
+SB_V = hashlib.md5((ROOT / "switchbox.js").read_bytes()).hexdigest()[:8]
 
 
 # G. Dates (audit item 4). The visible "Checked" date moves whenever a page is re-read. The machine dates (JSON-LD
@@ -2980,6 +3035,7 @@ def content_hash(pg):
     # the page's own words, so changing them no longer moves every page's lastmod.
     body = re.sub(r"(?s)\n*## Time clock hours into .*?(?=\n## |\Z)", "\n", pg["body"])
     body = re.sub(r'(?s)(?:<br>)?<a class="ref"[^>]*>.*?</a>(?: <span class="ref-note">.*?</span>)?', "", body)
+    body = re.sub(r"(?s)<!--switchbox-->.*?<!--/switchbox-->\n*", "", body)       # the date-and-cost box is template too
     text = "\n".join([pg["title"], pg.get("seo_title", ""), pg["description"], body])
     days = {r["date_read"] for d in FACTS.values() for rs in d.values() for r in rs} | {pg["checked"]}
     days |= {r["date_read"] for rs in OFFICIAL.values() for r in rs}
@@ -3167,6 +3223,7 @@ def main():
     mod_path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     shutil.copy(ROOT / "style.css", OUT / "style.css")
     shutil.copy(ROOT / "planner.js", OUT / "planner.js")
+    shutil.copy(ROOT / "switchbox.js", OUT / "switchbox.js")
     for name in (OG_IMAGE, LOGO, "favicon.ico"):  # D: the link-preview image, the square logo, and /favicon.ico
                                                   # (16/32/48 px from logo.png; crawlers ask for it, 12-07 it was a 404)
         shutil.copy(ROOT / name, OUT / name)
