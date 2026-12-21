@@ -1355,14 +1355,21 @@ def price_table():
 
 def offer_table():
     lines = ["| Provider | Offer its own page stated | Terms it stated | Source |", "|---|---|---|---|"]
-    quiet = []
+    quiet, gone = [], []
     for p in PROVIDERS:
         st = rows(p["slug"], "current_offer", True)
         if not st:
-            quiet.append(p["name"])
+            past = max(ended_rows(p["slug"], "current_offer"), key=lambda r: r["date_read"], default=None)
+            if past:        # an offer that was read and has ended is not "no offer was shown" (2026-12-21)
+                gone.append(f"{p['name']}'s offer ended on {long(offer_end(past['value'], past['date_read']).isoformat())}, "
+                            f"the date its own page gave ({src(past)}, read {long(past['date_read'])}).")
+            else:
+                quiet.append(p["name"])
             continue
         lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, 'current_offer'))} | {md_cell(one_line(p, 'offer_terms')) or 'Not stated'} | {src(st[0])}, read {days_long(st + rows(p['slug'], 'offer_terms', True))} |")
     out = "\n".join(lines) if len(lines) > 2 else "No provider read showed an offer for new or switching customers."
+    if gone:
+        out += "\n\n" + " ".join(gone)
     if quiet:
         out += "\n\nNo offer for new or switching customers was shown on the pages read for: " + ", ".join(quiet) + "."
     return out
@@ -1522,7 +1529,10 @@ def counts():
     no_time = ("no overall", "no fixed", "no payroll-only")
     timed = [p for p in PROVIDERS if (lambda rs: bool(rs) and not silent(rs[0]["value"])
                                       and not rs[0]["value"].strip().lower().startswith(no_time))(rows(p["slug"], "time_stated"))]
-    offers = [p for p in PROVIDERS if rows(p["slug"], "current_offer", True)]
+    # the sentence reads "On {{n:day}}, N of ... stated an offer": count the offers running on that day, not on the build day
+    newest = date.fromisoformat(max(read_day(p["slug"]) for p in PROVIDERS)) if PROVIDERS else TODAY
+    offers = [p for p in PROVIDERS if any(not silent(r["value"]) and (offer_end(r["value"], r["date_read"]) or newest) >= newest
+                                          for r in FACTS.get(p["slug"], {}).get("current_offer", []))]
     mid = [p for p in PROVIDERS if rows(p["slug"], "mid_year_mid_quarter", True)]
     w2 = [p for p in PROVIDERS if rows(p["slug"], "w2_and_tax_forms", True)]
     return {"n": len(PROVIDERS), "priced": len(priced), "unpriced": len(PROVIDERS) - len(priced), "cutoff": len(cut),
