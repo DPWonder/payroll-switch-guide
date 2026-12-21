@@ -3318,7 +3318,7 @@ def main():
         jan = ["## Switching payroll for January 2027: the short answer", "",
                "- January 1, 2027 is a bank holiday, so direct deposit does not arrive that day. What counts is the first January payday. No IRS page this site has read sets a deadline to switch.",
                "- For a payday on Friday, January 8, 2027, the last day to send payroll, at the longest lead time each provider's own pages state (read December 21, 2026): "
-               f"QuickBooks Payroll December 31; Gusto, OnPay, Patriot Software and Square Payroll January 4; SurePayroll January 6. The bank check comes before that. [Every date, with sources]({late})",
+               f"QuickBooks Payroll December 31; Gusto, OnPay, Patriot Software and Square Payroll January 4; SurePayroll January 6. The bank check has to start earlier: December 24 (OnPay), December 28 (Gusto, QuickBooks Payroll), December 29 (Square Payroll) or December 31 (SurePayroll). Patriot Software's direct deposit application has to be in by December 21 to 23. [Every date, with sources]({late})",
                "- Wages paid in 2026 go on 2026 Forms W-2, due February 1, 2027. The employer stays responsible for them, whoever runs payroll.", ""]
     S = L[:5] + [L[6], ""] + jan + ["## Start here", ""] + [short(byslug[x]) for x in PIN if x in byslug]
     S += ["", "## Data files", ""] + [x for x in L if x.startswith("- [") and ("(CSV)" in x or "(JSON)" in x or "(RSS)" in x)]
