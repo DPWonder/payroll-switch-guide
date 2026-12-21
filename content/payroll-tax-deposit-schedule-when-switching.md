@@ -2,6 +2,7 @@
 title: Does my new payroll provider need my federal tax deposit schedule when I switch?
 seo_title: Does a new payroll provider need my deposit schedule?
 slug: payroll-tax-deposit-schedule-when-switching
+button: planner
 type: question
 dated: reading
 checked: 2026-12-09

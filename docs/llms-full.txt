@@ -7446,6 +7446,8 @@ Publication 15 explains how the schedule follows from the taxes reported in the 
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - [Every provider reading on this site, with each provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
+
 This page is information, not tax, legal or payroll advice.
 
 ---
