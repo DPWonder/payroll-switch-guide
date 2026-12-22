@@ -73,7 +73,7 @@ Source: https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switc
 Checked: 2026-12-07
 Updated: 2026-12-22
 
-On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2026) did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
+On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2027), read on December 22, 2026, did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
 
 A pay schedule is how often employees are paid and on which days. A switch of payroll provider is one of the moments a business sets it again, because every provider asks for it during setup. This page lists who sets the limits on a pay schedule, what a different schedule changes for federal withholding and deposits, and what payroll providers' own pages say about the schedule at a switch, each with the day it was read. It does not cover every state's rule; the Department of Labor itself says to check with the state labor office. It is information, not tax, legal or payroll advice; ask your accountant or your state labor office about your own case.
 
@@ -81,7 +81,7 @@ A pay schedule is how often employees are paid and on which days. A switch of pa
 
 The IRS pages read leave pay frequency to others, and the Department of Labor's table puts it state by state:
 
-- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 (2027) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The Department of Labor's Wage and Hour Division table 'State Payday Requirements', last revised January 1, 2023, marks for each state which of weekly, bi-weekly, semi-monthly and monthly paydays are listed, with footnotes; the page does not say what a mark means. Its footnote 1 reads: Alabama and Florida, no regulations or not specified. The page says individuals should consult the relevant state labor office for official information. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
 
 ## What the Department of Labor table says for some states
@@ -110,8 +110,8 @@ The readings behind the table:
 Federal income tax withholding is figured per payroll period, so a new schedule changes the period the withholding tables use. The deposit schedule is a separate rule:
 
 - A payroll period is the period of service for which an employer usually pays wages. With a regular payroll period, income tax is withheld for that period even if the employee does not work all of it. The section does not say how often employees must be paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Pub. 15-T (2026): for employees who complete only Step 1 and Step 5 of Form W-4, employers withhold an amount based on the filing status, wage amounts and payroll period. Its Table 3 gives the number of pay periods per year: semiannually 2, quarterly 4, monthly 12, semimonthly 24, biweekly 26, weekly 52, daily 260. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
-- Pub. 15 (2026), section 11: the terms 'monthly schedule depositor' and 'semiweekly schedule depositor' don't refer to how often a business pays its employees or even how often it is required to make deposits. The deposit rules are based on the dates when wages are paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15-T (2027): for employees who complete only Step 1 and Step 5 of Form W-4, employers withhold an amount based on the filing status, wage amounts and payroll period. Its Table 3 gives the number of pay periods per year: semiannually 2, quarterly 4, monthly 12, semimonthly 24, biweekly 26, weekly 52, daily 260. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
+- Pub. 15 (2027), section 11: the terms 'monthly schedule depositor' and 'semiweekly schedule depositor' don't refer to how often a business pays its employees or even how often it is required to make deposits. The deposit rules are based on the dates when wages are paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
 Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The paydays of 2027 for each schedule, and the deposit dates, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
@@ -154,7 +154,7 @@ This page is about the pay schedule, not about whether to change providers. The 
 
 ### Can I change my pay schedule when I switch payroll providers?
 
-The pages read set no federal bar to it: IRS Publication 15 (2026), read on December 7, 2026, does not say how often employees must be paid, and each of the eight providers read on it asks for the pay schedule during setup. The limits come from each state; the Department of Labor's State Payday Requirements table, last revised January 1, 2023, lists them state by state and says to confirm with the state labor office. A new schedule also changes the payroll period used for federal income tax withholding.
+The pages read set no federal bar to it: IRS Publication 15 (2027), read on December 22, 2026, does not say how often employees must be paid, and each of the eight providers read on it asks for the pay schedule during setup. The limits come from each state; the Department of Labor's State Payday Requirements table, last revised January 1, 2023, lists them state by state and says to confirm with the state labor office. A new schedule also changes the payroll period used for federal income tax withholding.
 
 ### Can an employer change paydays without notice?
 
@@ -162,13 +162,13 @@ The Department of Labor's State Payday Requirements table, read on December 7, 2
 
 ### How many pay periods are in a year?
 
-IRS Publication 15-T (2026), read on December 7, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
+IRS Publication 15-T (2027), read on December 22, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
 
 ## Sources
 
 - [U.S. Department of Labor, Wage and Hour Division: State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)
-- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 8 and 11](https://www.irs.gov/publications/p15)
-- [IRS: Publication 15-T (2026), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
+- [IRS: Publication 15 (2027), Employer's Tax Guide, sections 8 and 11](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
 - [IRS: Topic no. 758](https://www.irs.gov/taxtopics/tc758)
 - [SurePayroll: How to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
 - [Square: Switch payroll providers](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers)
@@ -255,7 +255,7 @@ How the history goes into the new system, typed in, uploaded from reports or ent
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 

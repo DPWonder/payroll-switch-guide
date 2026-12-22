@@ -124,7 +124,7 @@ IRS Publication 15-A, read on December 8, 2026, says each employee must consent 
 - [CA Labor Commissioner: Paydays, pay periods and final wages FAQ](https://www.dir.ca.gov/dlse/faq_paydays.htm)
 - [New York State Department of Labor: Wage Theft Prevention Act FAQ (PDF)](https://dol.ny.gov/system/files/documents/2021/03/wage-theft-prevention-act-frequently-asked-questions_0.pdf)
 - [U.S. Department of Labor: State payday requirements](https://www.dol.gov/agencies/whd/state/payday)
-- [IRS: Publication 15-A (2026), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
+- [IRS: Publication 15-A (2027), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
 - [eCFR: 26 CFR 31.6051-1, Statements for employees](https://www.ecfr.gov/current/title-26/section-31.6051-1)
 - [CFPB: Regulation E, 12 CFR 1005.10](https://www.consumerfinance.gov/rules-policy/regulations/1005/10/)
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)

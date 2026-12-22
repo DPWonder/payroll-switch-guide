@@ -16,11 +16,11 @@
   "modified": "2026-12-09T10:14:40-08:00"
  },
  "can-i-change-my-pay-schedule-when-i-switch-payroll-providers": {
-  "hash": "acd6cf8c321c409d71a6b8de03e39590",
-  "modified": "2026-12-22T07:05:58-08:00"
+  "hash": "68c3d1b6494b314563603797795a1a9e",
+  "modified": "2026-12-22T07:13:48-08:00"
  },
  "can-i-switch-payroll-providers-mid-year": {
-  "hash": "86dc097a9513495692943b380681a143",
+  "hash": "810e67534f6e92c8f6622495db68a96e",
   "modified": "2026-12-18T22:05:55-08:00"
  },
  "cancel-adp-payroll": {
@@ -116,11 +116,11 @@
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "do-employees-need-a-new-w4-when-you-switch-payroll-providers": {
-  "hash": "ead0c42193e284f6199ab72f3ceb511b",
-  "modified": "2026-12-08T05:07:56-08:00"
+  "hash": "bb9192a5d5b34d60127ea9bc32e29f87",
+  "modified": "2026-12-22T07:12:05-08:00"
  },
  "do-i-have-to-tell-employees-when-i-change-payroll-providers": {
-  "hash": "5cfc9e5501f67f19287dc294d34d1974",
+  "hash": "5f87d23262ee07408e6ff98a493aa3ae",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "do-i-need-a-new-form-8655-when-i-switch-payroll-providers": {
@@ -140,11 +140,11 @@
   "modified": "2026-12-11T12:34:27-08:00"
  },
  "do-wage-bases-restart-when-i-join-or-leave-a-peo": {
-  "hash": "fff4397acbd4333d44d74fad3b2779dc",
+  "hash": "67e5f0222f70d83485b9a8428b2b8cf8",
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "employer-switched-payroll-two-w2s": {
-  "hash": "23b8a0585ab2fcf8e604dc231a1b6bb4",
+  "hash": "9d4e38ac455215c34f737a6fe3933f75",
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "gusto-payroll-cost": {
@@ -152,35 +152,35 @@
   "modified": "2026-12-22T06:01:16-08:00"
  },
  "how-do-i-pay-employees": {
-  "hash": "4552cfbfe6ef94037370d78ba2c85a38",
-  "modified": "2026-12-22T07:05:58-08:00"
+  "hash": "9a10eed65da293519a8a55cc8c46d1d7",
+  "modified": "2026-12-22T07:13:48-08:00"
  },
  "how-long-does-it-take-to-switch-payroll-providers": {
-  "hash": "127330c70a4e49562e78cc60a3483248",
+  "hash": "f8251132c3598ad67b4977738db0b8a4",
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "how-long-to-keep-payroll-records": {
-  "hash": "10487cc95fe2fce29e1e20868407ee42",
-  "modified": "2026-12-09T13:52:12-08:00"
+  "hash": "2db17e62dc6687fd8a38300d75ee2b8d",
+  "modified": "2026-12-22T07:12:05-08:00"
  },
  "how-much-are-payroll-taxes": {
-  "hash": "06695f8fafe1dc9fabd0ca326537fc87",
-  "modified": "2026-12-08T06:41:08-08:00"
+  "hash": "501192e6ed931e8a60b3d6957c9caac7",
+  "modified": "2026-12-22T07:12:46-08:00"
  },
  "how-much-does-a-peo-cost": {
   "hash": "bfc4adcf9728dd6ef04f18ac6e960a3d",
   "modified": "2026-12-07T14:48:17-08:00"
  },
  "how-to-check-payroll-taxes-were-paid-when-switching-providers": {
-  "hash": "0fe5f491b5a130f4b3693e2e0185f229",
+  "hash": "5d270d4ae02cf2b3b39eb9ab7665fa67",
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "how-to-do-payroll-yourself": {
-  "hash": "9cca6ecdb10775426159bf43b5d876f3",
-  "modified": "2026-12-08T07:32:12-08:00"
+  "hash": "43e4a61adc50e915e5cb0e71db166837",
+  "modified": "2026-12-22T07:13:48-08:00"
  },
  "how-to-enter-prior-payroll-history-when-switching-payroll-providers": {
-  "hash": "39b645c9c1ea25c8a3e65f271b56fb59",
+  "hash": "ba92ffb6bef28d8b932b7c4f9f77a161",
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "how-to-give-a-new-payroll-provider-access-to-state-tax-accounts": {
@@ -200,7 +200,7 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "index": {
-  "hash": "06db522d87a1c6eb7db48e66deffdaa3",
+  "hash": "026051559e5834b9fb82989679b29c99",
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
@@ -216,8 +216,8 @@
   "modified": "2026-12-22T06:01:16-08:00"
  },
  "nanny-payroll": {
-  "hash": "0ea7494782aa63d061bbd7329cdbdf9a",
-  "modified": "2026-12-07T15:13:31-08:00"
+  "hash": "137118399a971437c81c032e2d9a6a95",
+  "modified": "2026-12-22T07:13:48-08:00"
  },
  "offers": {
   "hash": "cace1ff8aa48c0a629c296a8e4186db1",
@@ -292,7 +292,7 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "payroll-tax-deposit-schedule-when-switching": {
-  "hash": "a164d8623dc80340e1595f8d9e77e05e",
+  "hash": "55f5af93ab43669649168d71024415b8",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-w2-1099-fees": {
@@ -300,15 +300,15 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "47deaaef01012c9584139ebe940e4714",
-  "modified": "2026-12-22T07:05:58-08:00"
+  "hash": "2b7dbd354b970bc30b6f32e2adccd4a1",
+  "modified": "2026-12-22T07:13:48-08:00"
  },
  "privacy": {
   "hash": "28fa600afbcf290b1f564be02cded8cb",
   "modified": "2026-12-22T04:55:27-08:00"
  },
  "questions-to-ask-when-switching-payroll-providers": {
-  "hash": "588e3001737740a1ec929500d92baf8a",
+  "hash": "ea3a7c3fbbc75cd4fb4de4b7b1db0f58",
   "modified": "2026-12-18T13:57:21-08:00"
  },
  "quickbooks-payroll-cost": {
@@ -396,8 +396,8 @@
   "modified": "2026-12-07T15:45:34-08:00"
  },
  "social-security-wage-base-2027": {
-  "hash": "0ddba399f69ab00746a371a3c3190c41",
-  "modified": "2026-12-07T15:12:02-08:00"
+  "hash": "db270bea6be09d593b81b110081b3fcb",
+  "modified": "2026-12-22T07:12:46-08:00"
  },
  "square-payroll-cost": {
   "hash": "2f66bbde61d58f3355cd2e87e6cad832",
@@ -688,7 +688,7 @@
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "switch-planner": {
-  "hash": "412e8aedbdc51c8649e460d284cac1c1",
+  "hash": "dc425c368ac1e34dc8c8d6cb22173ace",
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "switch-to-adp": {
@@ -824,20 +824,20 @@
   "modified": "2026-12-08T07:32:12-08:00"
  },
  "what-is-a-peo": {
-  "hash": "bdc699dce32b2d53d27e23853c2e88fc",
-  "modified": "2026-12-07T14:48:17-08:00"
+  "hash": "f0a12cfb3fdd52b61bbba8e9ed81ebed",
+  "modified": "2026-12-22T07:13:48-08:00"
  },
  "what-is-futa-tax": {
-  "hash": "013057bd55640f1ff9bd5f02c41fd29a",
-  "modified": "2026-12-07T15:13:31-08:00"
+  "hash": "776a52a28a900e673ee879073c170827",
+  "modified": "2026-12-22T07:12:05-08:00"
  },
  "what-is-payroll-software": {
   "hash": "6b73b9cfd950aa7da33a7ec4ce738e7b",
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "what-payroll-taxes-does-an-employer-pay": {
-  "hash": "31e3aba8d3c705b8b55600b8de6544d9",
-  "modified": "2026-12-08T06:41:08-08:00"
+  "hash": "1ca62110b0d0f522892f110c94192098",
+  "modified": "2026-12-22T07:12:46-08:00"
  },
  "what-reports-do-i-need-from-my-old-payroll-provider": {
   "hash": "347701ca09e77b1d11b3f052a220820e",
@@ -848,11 +848,11 @@
   "modified": "2026-12-11T22:16:22-08:00"
  },
  "when-are-payroll-tax-deposits-and-forms-due": {
-  "hash": "e1683af01fc7bd846340febf2eabe8dd",
-  "modified": "2026-12-22T07:08:36-08:00"
+  "hash": "ab0009ca3829f37a6b83ab9eba6046e5",
+  "modified": "2026-12-22T07:12:46-08:00"
  },
  "when-are-w2s-due": {
-  "hash": "55a4c2f43086c7884e5a1d06f04f664c",
+  "hash": "767b8e5892ac3ac8a13f4485b3645cbb",
   "modified": "2026-12-19T11:34:46-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {

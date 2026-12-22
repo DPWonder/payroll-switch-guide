@@ -30,7 +30,7 @@ The two IRS pages give different lengths for the payment history you can view on
 
 The due dates come from the IRS deposit schedule, not from either provider's setup calendar.
 
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 

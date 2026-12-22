@@ -1,16 +1,15 @@
 # What is FUTA tax, and how much does an employer pay?
 
 Source: https://payrollswitchguide.com/what-is-futa-tax/
-Checked: 2026-12-04
-Updated: 2026-12-07
+Checked: 2026-12-22
 
-On December 4, 2026, IRS Publication 15 said that for 2026 the federal unemployment (FUTA) tax rate is 6.0% on the first $7,000 paid to each employee in the year, and that with the maximum 5.4% credit for state unemployment tax the rate is 0.6% ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 said that for 2027 the federal unemployment (FUTA) tax rate is 6.0% on the first $7,000 paid to each employee in the year, and that with the maximum 5.4% credit for state unemployment tax the rate is 0.6% ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The figures for 2026 are the same ([IRS, Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)).
 
-FUTA is the Federal Unemployment Tax Act. The tax is paid by the employer only and reported once a year on Form 940. This page gives the rate, the wage base, who owes it, when it is deposited and when Form 940 is due, each as the IRS page states it, read on December 4, 2026. State unemployment tax is separate and set by each state. Nothing here is worked out for a particular business. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+FUTA is the Federal Unemployment Tax Act. The tax is paid by the employer only and reported once a year on Form 940. This page gives the rate, the wage base, who owes it, when it is deposited and when Form 940 is due, each as the IRS page states it, read on December 22, 2026. State unemployment tax is separate and set by each state. Nothing here is worked out for a particular business. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-## FUTA tax rate and wage base for 2026
+## FUTA tax rate and wage base for 2026 and 2027
 
-| Item | What the IRS pages state for 2026 |
+| Item | What the IRS pages state for 2026 and for 2027 |
 |---|---|
 | Rate | 6.0% |
 | Wage base | The first $7,000 paid to each employee in the year |
@@ -20,7 +19,7 @@ FUTA is the Federal Unemployment Tax Act. The tax is paid by the employer only a
 
 The readings behind the table:
 
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 
@@ -28,7 +27,7 @@ FUTA next to the employer's share of social security and Medicare tax, in one ta
 
 ## Which employers owe FUTA tax
 
-- General test for 2026: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2025 or 2026, or had one or more employees for at least some part of a day in 20 or more different weeks of 2025 or of 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- General test for 2027: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2026 or 2027, or had one or more employees for at least some part of a day in 20 or more different weeks of 2026 or of 2027. The test for 2026 is the same with 2025 and 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 The household employer test, cash wages of $1,000 or more in any calendar quarter of 2025 or 2026, is on [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/)
 
@@ -59,21 +58,22 @@ Joining or leaving a PEO is a separate case, on [Do Social Security and FUTA wag
 
 ## Quick answers
 
-### What is the FUTA tax rate for 2026?
+### What is the FUTA tax rate for 2027?
 
-6.0% on the first $7,000 paid to each employee in the year. IRS Publication 15 (2026), read on December 4, 2026, says an employer entitled to the maximum 5.4% credit for state unemployment tax has a rate of 0.6% after the credit.
+6.0% on the first $7,000 paid to each employee in the year, the same as for 2026. IRS Publication 15 (2027), read on December 22, 2026, says an employer entitled to the maximum 5.4% credit for state unemployment tax has a rate of 0.6% after the credit.
 
 ### Do employees pay FUTA tax?
 
-No. The IRS page on employment taxes, read on December 4, 2026, says federal unemployment tax is paid only from the employer's own funds and is not withheld from an employee's pay.
+No. The IRS page on employment taxes, read on December 22, 2026, says federal unemployment tax is paid only from the employer's own funds and is not withheld from an employee's pay.
 
 ### When is Form 940 due for 2026?
 
-February 1, 2027. The IRS Instructions for Form 940 (2026), read on December 4, 2026, say an employer that deposited all its FUTA tax when it was due may file by February 10, 2027.
+February 1, 2027. The IRS Instructions for Form 940 (2026), read on December 22, 2026, say an employer that deposited all its FUTA tax when it was due may file by February 10, 2027.
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2026), Employer's Tax Guide (PDF)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)
 - [IRS: Topic no. 759, Form 940, FUTA tax return](https://www.irs.gov/taxtopics/tc759)
 - [IRS: Instructions for Form 940 (2026)](https://www.irs.gov/instructions/i940)
 - [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)

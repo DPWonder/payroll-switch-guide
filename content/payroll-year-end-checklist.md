@@ -133,7 +133,7 @@ For employees paid by direct deposit on Thursday, December 31, 2026, it depends 
 
 ### What payroll figures change for 2027?
 
-The Social Security Administration's notice in the Federal Register of October 26, 2026 sets the social security wage base at $192,300 for pay received in 2027, up from $184,500. The IRS pages read on December 4, 2026 were still the 2026 texts and gave no 2027 social security, Medicare or FUTA rate.
+The Social Security Administration's notice in the Federal Register of October 26, 2026 sets the social security wage base at $192,300 for pay received in 2027, up from $184,500. IRS Publication 15 (2027), read on December 22, 2026, gives the same wage base and a social security rate of 6.2% and a Medicare rate of 1.45%, each for the employer and the employee, and a FUTA rate of 6.0% for 2027.
 
 ### Does the deposit schedule change at the start of the year?
 
@@ -148,6 +148,6 @@ It can. The IRS page on depositing employment taxes, read on December 4, 2026, s
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
 - [IRS: Topic no. 757, Forms 941 and 944, deposit requirements](https://www.irs.gov/taxtopics/tc757)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
 - [Official facts from IRS, SSA and state pages (CSV)]({{site}}data/official.csv)

@@ -114,7 +114,7 @@ By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 4, 2
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
 - [IRS: Topic no. 154, Form W-2 and Form 1099-R (what to do if incorrect or not received)](https://www.irs.gov/taxtopics/tc154)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 [Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.

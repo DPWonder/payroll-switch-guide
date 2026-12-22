@@ -40,7 +40,7 @@ The two state pages allow the change to be shown on the next wage statement inst
 
 Gusto and SurePayroll, below, both name a new employee account or self-service portal for pay stubs and tax forms after a switch. The IRS rules on electronic Forms W-2 require consent and a set of disclosures, and a Treasury regulation names a new consent when the hardware or software needed to reach the form changes:
 
-- Publication 15-A (2026) says an employer may set up a system to furnish Forms W-2 electronically. Each employee taking part must consent, electronically or on paper, and the employer must notify the employee of all hardware and software requirements to receive the form. A Form W-2 may not be sent electronically to an employee who has not consented or who has revoked consent. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Publication 15-A (2027) says an employer may set up a system to furnish Forms W-2 electronically. Each employee taking part must consent, electronically or on paper, and the employer must notify the employee of all hardware and software requirements to receive the form. A Form W-2 may not be sent electronically to an employee who has not consented or who has revoked consent. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Publication 15-A lists what the employer must tell employees in a clear and conspicuous statement before furnishing Forms W-2 electronically: that a paper form comes if they do not consent; the scope and duration of the consent; how to get a paper copy; how to withdraw consent; when electronic forms will stop (for example, at termination of employment); how to update contact information; and any change to the employer's contact information. Electronic Forms W-2 are due by the same date as paper ones. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Regulations section 31.6051-1(j)(2)(iii): if a change in the hardware or software needed to access an electronic Form W-2 creates a material risk that the employee cannot access it, the furnisher must, before the change, give the employee a notice describing the revised hardware and software and saying a new consent is needed; after the change it must obtain a new consent or confirmation of consent. Source: [Treasury regulation (26 CFR), ecfr.gov/current/title-26/section-31.6051-1](https://www.ecfr.gov/current/title-26/section-31.6051-1).
 
@@ -121,7 +121,7 @@ IRS Publication 15-A, read on December 8, 2026, says each employee must consent 
 - [CA Labor Commissioner: Paydays, pay periods and final wages FAQ](https://www.dir.ca.gov/dlse/faq_paydays.htm)
 - [New York State Department of Labor: Wage Theft Prevention Act FAQ (PDF)](https://dol.ny.gov/system/files/documents/2021/03/wage-theft-prevention-act-frequently-asked-questions_0.pdf)
 - [U.S. Department of Labor: State payday requirements](https://www.dol.gov/agencies/whd/state/payday)
-- [IRS: Publication 15-A (2026), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
+- [IRS: Publication 15-A (2027), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
 - [eCFR: 26 CFR 31.6051-1, Statements for employees](https://www.ecfr.gov/current/title-26/section-31.6051-1)
 - [CFPB: Regulation E, 12 CFR 1005.10](https://www.consumerfinance.gov/rules-policy/regulations/1005/10/)
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)

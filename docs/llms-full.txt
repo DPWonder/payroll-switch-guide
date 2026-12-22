@@ -185,7 +185,7 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 
 - [How do I pay employees as a small business?](https://payrollswitchguide.com/how-do-i-pay-employees/)
 - [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
-- [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
+- [How much are payroll taxes in 2026 and 2027?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
 - [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
 - [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/)
 - [What is on a payroll year-end checklist for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/)
@@ -1138,7 +1138,7 @@ Source: https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switc
 Checked: 2026-12-07
 Updated: 2026-12-22
 
-On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2026) did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
+On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2027), read on December 22, 2026, did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
 
 A pay schedule is how often employees are paid and on which days. A switch of payroll provider is one of the moments a business sets it again, because every provider asks for it during setup. This page lists who sets the limits on a pay schedule, what a different schedule changes for federal withholding and deposits, and what payroll providers' own pages say about the schedule at a switch, each with the day it was read. It does not cover every state's rule; the Department of Labor itself says to check with the state labor office. It is information, not tax, legal or payroll advice; ask your accountant or your state labor office about your own case.
 
@@ -1146,7 +1146,7 @@ A pay schedule is how often employees are paid and on which days. A switch of pa
 
 The IRS pages read leave pay frequency to others, and the Department of Labor's table puts it state by state:
 
-- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 (2027) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The Department of Labor's Wage and Hour Division table 'State Payday Requirements', last revised January 1, 2023, marks for each state which of weekly, bi-weekly, semi-monthly and monthly paydays are listed, with footnotes; the page does not say what a mark means. Its footnote 1 reads: Alabama and Florida, no regulations or not specified. The page says individuals should consult the relevant state labor office for official information. Source: [DOL, dol.gov/agencies/whd/state/payday](https://www.dol.gov/agencies/whd/state/payday).
 
 ## What the Department of Labor table says for some states
@@ -1175,8 +1175,8 @@ The readings behind the table:
 Federal income tax withholding is figured per payroll period, so a new schedule changes the period the withholding tables use. The deposit schedule is a separate rule:
 
 - A payroll period is the period of service for which an employer usually pays wages. With a regular payroll period, income tax is withheld for that period even if the employee does not work all of it. The section does not say how often employees must be paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Pub. 15-T (2026): for employees who complete only Step 1 and Step 5 of Form W-4, employers withhold an amount based on the filing status, wage amounts and payroll period. Its Table 3 gives the number of pay periods per year: semiannually 2, quarterly 4, monthly 12, semimonthly 24, biweekly 26, weekly 52, daily 260. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
-- Pub. 15 (2026), section 11: the terms 'monthly schedule depositor' and 'semiweekly schedule depositor' don't refer to how often a business pays its employees or even how often it is required to make deposits. The deposit rules are based on the dates when wages are paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15-T (2027): for employees who complete only Step 1 and Step 5 of Form W-4, employers withhold an amount based on the filing status, wage amounts and payroll period. Its Table 3 gives the number of pay periods per year: semiannually 2, quarterly 4, monthly 12, semimonthly 24, biweekly 26, weekly 52, daily 260. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
+- Pub. 15 (2027), section 11: the terms 'monthly schedule depositor' and 'semiweekly schedule depositor' don't refer to how often a business pays its employees or even how often it is required to make deposits. The deposit rules are based on the dates when wages are paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
 Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The paydays of 2027 for each schedule, and the deposit dates, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
@@ -1219,7 +1219,7 @@ This page is about the pay schedule, not about whether to change providers. The 
 
 ### Can I change my pay schedule when I switch payroll providers?
 
-The pages read set no federal bar to it: IRS Publication 15 (2026), read on December 7, 2026, does not say how often employees must be paid, and each of the eight providers read on it asks for the pay schedule during setup. The limits come from each state; the Department of Labor's State Payday Requirements table, last revised January 1, 2023, lists them state by state and says to confirm with the state labor office. A new schedule also changes the payroll period used for federal income tax withholding.
+The pages read set no federal bar to it: IRS Publication 15 (2027), read on December 22, 2026, does not say how often employees must be paid, and each of the eight providers read on it asks for the pay schedule during setup. The limits come from each state; the Department of Labor's State Payday Requirements table, last revised January 1, 2023, lists them state by state and says to confirm with the state labor office. A new schedule also changes the payroll period used for federal income tax withholding.
 
 ### Can an employer change paydays without notice?
 
@@ -1227,13 +1227,13 @@ The Department of Labor's State Payday Requirements table, read on December 7, 2
 
 ### How many pay periods are in a year?
 
-IRS Publication 15-T (2026), read on December 7, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
+IRS Publication 15-T (2027), read on December 22, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
 
 ## Sources
 
 - [U.S. Department of Labor, Wage and Hour Division: State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)
-- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 8 and 11](https://www.irs.gov/publications/p15)
-- [IRS: Publication 15-T (2026), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
+- [IRS: Publication 15 (2027), Employer's Tax Guide, sections 8 and 11](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
 - [IRS: Topic no. 758](https://www.irs.gov/taxtopics/tc758)
 - [SurePayroll: How to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
 - [Square: Switch payroll providers](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers)
@@ -1320,7 +1320,7 @@ How the history goes into the new system, typed in, uploaded from reports or ent
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
 - The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 - Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -4093,9 +4093,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/
 Checked: 2026-12-07
-Updated: 2026-12-08
+Updated: 2026-12-22
 
-On December 7, 2026, IRS Publication 15 (2026) said a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 (2027) said a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
 A Form W-4 is the employee's withholding certificate, and it is given to the employer, not to the payroll provider. When a business moves its payroll from one provider to another, the employer and its employer identification number (EIN) stay the same; what changes is the company that runs the payroll for it. This page lists what IRS pages say about when an existing Form W-4 stays in effect and when a new one is needed, and what payroll providers' own pages ask for at a switch, each with the day it was read. It covers the federal Form W-4 only; state withholding forms come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -4103,9 +4103,9 @@ A Form W-4 is the employee's withholding certificate, and it is given to the emp
 
 The IRS rules on Form W-4 are written about the employer and the employee. None of the IRS pages read for this page lists a change of payroll provider as a reason for a new form:
 
-- Pub. 15 (2026), section 9: a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4. When an employee gives a Form W-4 that replaces an existing one, the employer begins withholding under it no later than the start of the first payroll period ending on or after the 30th day from the date it was received. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Pub. 15 (2026), section 9: an employee who submitted Form W-4 in any year before 2020 isn't required to submit a new form merely because of the redesign, and employers keep figuring withholding from the employee's most recently submitted Form W-4. An employer may ask such an employee for a new form but should explain that it is not required. All newly hired employees must use the redesigned form. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Pub. 15 (2026), section 9: to know how much federal income tax to withhold, an employer should have a Form W-4 on file for each employee. It tells employers to encourage employees to file an updated Form W-4 for 2026, especially if they owed taxes or received a large refund when filing their 2025 tax return. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4. When an employee gives a Form W-4 that replaces an existing one, the employer begins withholding under it no later than the start of the first payroll period ending on or after the 30th day from the date it was received. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: an employee who submitted Form W-4 in any year before 2020 isn't required to submit a new form merely because of the redesign, and employers keep figuring withholding from the employee's most recently submitted Form W-4. An employer may ask such an employee for a new form but should explain that it is not required. All newly hired employees must use the redesigned form. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: to know how much federal income tax to withhold, an employer should have a Form W-4 on file for each employee. It tells employers to encourage employees to file an updated Form W-4 for 2027, especially if they owed taxes or received a large refund when filing their 2026 tax return. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The IRS page on hiring says to ask every new employee for a signed Form W-4 when they start work and to make it effective with the first wage payment. Income tax withholding is based on the filing status and adjustments on the form, and a Form W-4 stays in effect until the employee gives a new one. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
 
 What has to move is the information. The new provider needs each employee's filing status and entries from the current Form W-4 to figure withholding, and the employer keeps the signed forms. What to ask the old provider for, W-4s included, is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
@@ -4115,7 +4115,7 @@ What has to move is the information. The new provider needs each employee's fili
 The IRS treats a new payroll provider and a new employer differently. A payroll service works under the employer's own number, while a business that takes over another business is a successor employer with rules of its own:
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Pub. 15 (2026), section 9: a successor employer secures new Forms W-4 from the transferred employees unless the 'Alternative Procedure' in section 5 of Revenue Procedure 2004-53 applies. Section 1 says an employer should have only one EIN, and one that took over another employer's business does not use that employer's EIN. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: a successor employer secures new Forms W-4 from the transferred employees unless the 'Alternative Procedure' in section 5 of Revenue Procedure 2004-53 applies. Section 1 says an employer should have only one EIN, and one that took over another employer's business does not use that employer's EIN. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 ## When the IRS says a new W-4 is needed
 
@@ -4123,9 +4123,9 @@ The IRS treats a new payroll provider and a new employer differently. A payroll 
 |---|---|---|
 | A new employee | Ask for a signed Form W-4 when they start work, effective with the first wage payment | [IRS, Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees) |
 | An employee who claims exemption from withholding | The exemption lasts one calendar year; a new Form W-4 is due by February 15 to keep it | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An IRS lock-in letter for an employee | Forms W-4 that lower withholding below the letter are disregarded until the IRS says otherwise | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
 
 The readings behind the table:
@@ -4139,7 +4139,7 @@ The readings behind the table:
 Many payroll services have employees enter their withholding details in the service's own app during setup. The IRS allows electronic Forms W-4 and substitute forms, with conditions:
 
 - Topic no. 753: after the employee completes and signs Form W-4, the employer keeps it in its records for at least 4 years, and it must be able to supply a hardcopy of an electronic Form W-4. An employer may set up an electronic system to receive Forms W-4 from its employees. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
-- Pub. 15 (2026), section 9: an employer may use a substitute version of Form W-4, but it must contain language identical to the official Form W-4 and meet current IRS rules for substitute forms, and when it is given to the employee all tables, instructions and worksheets from the current Form W-4 go with it. An employer can't accept a substitute Form W-4 developed by an employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: an employer may use a substitute version of Form W-4, but it must contain language identical to the official Form W-4 and meet current IRS rules for substitute forms, and when it is given to the employee all tables, instructions and worksheets from the current Form W-4 go with it. An employer can't accept a substitute Form W-4 developed by an employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 How long the signed forms are kept, next to every other payroll record, is on [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
@@ -4160,7 +4160,7 @@ The lines read ask for the forms or their details; none of them says the IRS req
 
 Publication 15 covers federal income tax only:
 
-- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 (2027) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 Square Payroll and Toast Payroll, above, both name state withholding information next to the federal Form W-4.
 
@@ -4178,11 +4178,11 @@ This page is about Form W-4, not about whether to change providers. The pages re
 
 ### Do employees need to fill out a new W-4 when we change payroll companies?
 
-IRS Publication 15 (2026), read on December 7, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
+IRS Publication 15 (2027), read on December 22, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
 
 ### Do employees need to fill out a new W-4 every year?
 
-No, by IRS Publication 15 (2026), read on December 7, 2026: a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives a 2026 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
+No, by IRS Publication 15 (2027), read on December 22, 2026: a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives a 2027 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
 
 ### Does a W-4 expire?
 
@@ -4190,7 +4190,7 @@ Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: 
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
@@ -4248,7 +4248,7 @@ The two state pages allow the change to be shown on the next wage statement inst
 
 Gusto and SurePayroll, below, both name a new employee account or self-service portal for pay stubs and tax forms after a switch. The IRS rules on electronic Forms W-2 require consent and a set of disclosures, and a Treasury regulation names a new consent when the hardware or software needed to reach the form changes:
 
-- Publication 15-A (2026) says an employer may set up a system to furnish Forms W-2 electronically. Each employee taking part must consent, electronically or on paper, and the employer must notify the employee of all hardware and software requirements to receive the form. A Form W-2 may not be sent electronically to an employee who has not consented or who has revoked consent. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Publication 15-A (2027) says an employer may set up a system to furnish Forms W-2 electronically. Each employee taking part must consent, electronically or on paper, and the employer must notify the employee of all hardware and software requirements to receive the form. A Form W-2 may not be sent electronically to an employee who has not consented or who has revoked consent. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Publication 15-A lists what the employer must tell employees in a clear and conspicuous statement before furnishing Forms W-2 electronically: that a paper form comes if they do not consent; the scope and duration of the consent; how to get a paper copy; how to withdraw consent; when electronic forms will stop (for example, at termination of employment); how to update contact information; and any change to the employer's contact information. Electronic Forms W-2 are due by the same date as paper ones. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Regulations section 31.6051-1(j)(2)(iii): if a change in the hardware or software needed to access an electronic Form W-2 creates a material risk that the employee cannot access it, the furnisher must, before the change, give the employee a notice describing the revised hardware and software and saying a new consent is needed; after the change it must obtain a new consent or confirmation of consent. Source: [Treasury regulation (26 CFR), ecfr.gov/current/title-26/section-31.6051-1](https://www.ecfr.gov/current/title-26/section-31.6051-1).
 
@@ -4329,7 +4329,7 @@ IRS Publication 15-A, read on December 8, 2026, says each employee must consent 
 - [CA Labor Commissioner: Paydays, pay periods and final wages FAQ](https://www.dir.ca.gov/dlse/faq_paydays.htm)
 - [New York State Department of Labor: Wage Theft Prevention Act FAQ (PDF)](https://dol.ny.gov/system/files/documents/2021/03/wage-theft-prevention-act-frequently-asked-questions_0.pdf)
 - [U.S. Department of Labor: State payday requirements](https://www.dol.gov/agencies/whd/state/payday)
-- [IRS: Publication 15-A (2026), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
+- [IRS: Publication 15-A (2027), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
 - [eCFR: 26 CFR 31.6051-1, Statements for employees](https://www.ecfr.gov/current/title-26/section-31.6051-1)
 - [CFPB: Regulation E, 12 CFR 1005.10](https://www.consumerfinance.gov/rules-policy/regulations/1005/10/)
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
@@ -4762,7 +4762,7 @@ So with a certified PEO the bases do not restart for a work site employee, in ei
 
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 - The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 Whether a base restarts decides whether pay from earlier in the year counts toward it.
 
@@ -4792,7 +4792,7 @@ So for a PEO that is not certified, the IRS pages read leave the question open. 
 
 The CPEO regulation uses the words predecessor and successor. On the IRS pages read, those words belong to the rule for a business that is bought during the year:
 
-- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $190,300 ($192,300 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - FUTA: a successor employer may count wages the predecessor paid to continuing employees toward the $7,000 base only if the predecessor was a FUTA employer required to file Form 940. Example: $5,000 by predecessor plus $3,000 gives $1,000 over the base. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 
 ## Forms follow the same line
@@ -4992,7 +4992,7 @@ That is a different case from a change of payroll provider.
 
 - The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
-- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $190,300 ($192,300 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 
 The base for each year from 2023 to 2027 is on [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)
@@ -5080,9 +5080,9 @@ Source: https://payrollswitchguide.com/how-do-i-pay-employees/
 Checked: 2026-12-04
 Updated: 2026-12-22
 
-On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
-This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4 or December 22, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Before the first paycheck
 
@@ -5100,7 +5100,8 @@ Still hiring for the role? [Aethel](https://aethel.pro/for-companies) gives cand
 
 - Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
-- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -5109,7 +5110,7 @@ The rates and wage bases for each year, in one table, are on [How much are payro
 ## What the employer pays on top of the wages
 
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
 
 More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
@@ -5123,7 +5124,7 @@ More on each tax is on [What payroll taxes does an employer pay?](https://payrol
 
 ## Check, cash or direct deposit
 
-- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 (2027) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 The federal tax pages read for this page deal with the tax on wages, not with the form the payment takes. The U.S. Department of Labor's pages could not be read on December 4, 2026, so this page gives nothing from them.
 
@@ -5161,15 +5162,15 @@ IRS pages read on December 4, 2026 list these steps before the first wage paymen
 
 ### What do I have to take out of an employee's paycheck?
 
-IRS Publication 15 (2026), read on December 4, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $184,500 in 2026; Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
+IRS Publication 15 (2027), read on December 22, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $192,300 in 2027 ($184,500 in 2026); Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
 
 ### Can I pay employees by check, cash or direct deposit?
 
-IRS Publication 15 (2026), read on December 4, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
+IRS Publication 15 (2027), read on December 22, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
@@ -5271,7 +5272,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 - Bank account verification with the new provider.
 - State tax account numbers and rates, which the new provider needs before it can file.
 - Your own access to federal tax deposits, if you want to check them yourself: EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
-- Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 ## Who should not switch now
 
@@ -5311,9 +5312,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-long-to-keep-payroll-records/
 Checked: 2026-12-04
-Updated: 2026-12-09
+Updated: 2026-12-22
 
-On December 4, 2026, IRS Publication 15 said to keep all records of employment taxes for at least 4 years and to have them available for IRS review ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 said to keep all records of employment taxes for at least 4 years and to have them available for IRS review ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
 The employer keeps the records, whoever ran the payroll. This page gives how long the IRS and USCIS pages say to keep each kind of record, what the IRS says the records include, and what each payroll provider's own pages say about reaching records after an account is cancelled. Federal pages only: a state may set a longer period for its own records. Every line was read on the date shown with it or on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -5321,7 +5322,7 @@ The employer keeps the records, whoever ran the payroll. This page gives how lon
 
 | Record | How long | Where it was read |
 |---|---|---|
-| Employment tax records | At least 4 years | IRS Publication 15 (2026) |
+| Employment tax records | At least 4 years | IRS Publication 15 (2027) |
 | A copy of Form W-3 and of each Form W-2 Copy A | At least 4 years | IRS General Instructions for Forms W-2 and W-3 (2026) |
 | Employee copies of Form W-2 that could not be delivered | 4 years | IRS General Instructions for Forms W-2 and W-3 (2026) |
 | Form I-9 | Three years after the date of hire or one year after employment ends, whichever is later | USCIS, Form I-9 page |
@@ -5372,7 +5373,7 @@ What to download before the last day with a provider is on [What reports do I ne
 
 ### How long does the IRS say to keep payroll records?
 
-At least 4 years. IRS Publication 15 (2026), read on December 4, 2026, says to keep all records of employment taxes for at least 4 years and to have them available for IRS review.
+At least 4 years. IRS Publication 15 (2027), read on December 22, 2026, says to keep all records of employment taxes for at least 4 years and to have them available for IRS review.
 
 ### How long does an employer keep a Form I-9?
 
@@ -5380,11 +5381,11 @@ For three years after the date of hire or one year after employment ends, whiche
 
 ### What counts as a payroll record for the IRS?
 
-IRS Publication 15 (2026), read on December 4, 2026, lists the employer's EIN, the amounts and dates of all wage payments, employees' names, addresses, social security numbers and occupations, dates of employment, copies of Forms W-4, the dates and amounts of tax deposits with their acknowledgment numbers, and copies of returns filed.
+IRS Publication 15 (2027), read on December 22, 2026, lists the employer's EIN, the amounts and dates of all wage payments, employees' names, addresses, social security numbers and occupations, dates of employment, copies of Forms W-4, the dates and amounts of tax deposits with their acknowledgment numbers, and copies of returns filed.
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)
 - [USCIS: Form I-9, Employment Eligibility Verification](https://www.uscis.gov/i-9)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
@@ -5394,66 +5395,65 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
-# How much are payroll taxes?
+# How much are payroll taxes in 2026 and 2027?
 
 Source: https://payrollswitchguide.com/how-much-are-payroll-taxes/
-Checked: 2026-12-07
-Updated: 2026-12-08
+Checked: 2026-12-22
 
-On December 4, 2026, IRS Publication 15 said that for 2026 social security tax is 6.2% each for the employer and the employee on wages up to $184,500, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 said that for 2027 social security tax is 6.2% each for the employer and the employee on wages up to $192,300, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The rates for 2026 are the same, with social security tax on wages up to $184,500 ([IRS, Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)).
 
-The tables below give each federal rate and wage base as the IRS and SSA pages printed it, with the year it applies to. Nothing here is worked out for a particular business, and federal income tax withholding has no single rate: it is figured from each employee's Form W-4. Every rate and wage base was read on December 4, 2026; the rules for nonprofit employers were read on December 7, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+The tables below give each federal rate and wage base as the IRS and SSA pages printed it, with the year it applies to. Nothing here is worked out for a particular business, and federal income tax withholding has no single rate: it is figured from each employee's Form W-4. The 2027 figures were read on December 22, 2026, the 2026 ones on December 4, 2026, and the rules for nonprofit employers on December 22, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-## Federal payroll tax rates for 2026
+## Federal payroll tax rates for 2026 and 2027
 
 | Tax | Employer's rate | Employee's rate | Wages it applies to |
 |---|---|---|---|
-| Social security | 6.2% | 6.2% | Up to the wage base limit of $184,500 |
+| Social security | 6.2% | 6.2% | Up to the wage base limit: $184,500 in 2026, $192,300 in 2027 |
 | Medicare | 1.45% | 1.45% | All covered wages; no wage base limit |
 | Additional Medicare Tax | No employer share | 0.9%, withheld by the employer | Wages above $200,000 in a calendar year |
 | Federal unemployment (FUTA) | 6.0%; 0.6% after the maximum 5.4% state credit | Not withheld from pay | The first $7,000 paid to each employee in the year |
 
-Source for every row: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), sections 9 and 14, read December 4, 2026. The readings behind the table:
+Source for every row: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), sections 9 and 14, read December 22, 2026, and for 2026 [Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), read December 4, 2026. The readings behind the table:
 
-- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Topic no. 751 gives the same rates: social security 6.2% for the employer and 6.2% for the employee, Medicare 1.45% and 1.45%, a 0.9% Additional Medicare Tax above $200,000 with no employer match, and a social security wage base limit of $184,500 for earnings in 2026. Source: [IRS, irs.gov/taxtopics/tc751](https://www.irs.gov/taxtopics/tc751).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Topic no. 751 gives the same rates: social security 6.2% for the employer and 6.2% for the employee, Medicare 1.45% and 1.45%, a 0.9% Additional Medicare Tax above $200,000 with no employer match, and a social security wage base limit of $192,300 for earnings in 2027. Source: [IRS, irs.gov/taxtopics/tc751](https://www.irs.gov/taxtopics/tc751).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
 
 ## Social security wage base by year
 
 | Year | Social security wage base | Rate published with it | Where it is published |
 |---|---|---|---|
-| 2023 | $160,200 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
-| 2024 | $168,600 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
-| 2025 | $176,100 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), Table 3 |
-| 2026 | $184,500 | 6.2% each, 12.4% total | [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 9 |
-| 2027 | $192,300 | Not stated on the pages read | [SSA notice in the Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027) |
+| 2023 | $160,200 | 12.4% combined | [IRS, Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), Table 3 |
+| 2024 | $168,600 | 12.4% combined | [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), Table 3 |
+| 2025 | $176,100 | 12.4% combined | [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), Table 3 |
+| 2026 | $184,500 | 12.4% combined | [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), Table 3 |
+| 2027 | $192,300 | 6.2% each, 12.4% total | [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), section 9, and [SSA notice in the Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027) |
 
-- Pub. 15 (2026) Table 3 lists the social security wage base limit for the three prior years: $176,100 for 2025, $168,600 for 2024 and $160,200 for 2023, each at a combined rate of 12.4%. Medicare applied to all wages at a combined 2.9% in each of those years. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027) Table 3 lists the social security wage base limit for the three prior years: $184,500 for 2026, $176,100 for 2025 and $168,600 for 2024, each at a combined rate of 12.4%. Medicare applied to all wages at a combined 2.9% in each of those years. The 2026 edition's Table 3 also gives $160,200 for 2023. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - SSA's notice published October 26, 2026 sets the Social Security (OASDI) contribution and benefit base at $192,300 for pay received in 2027, up from the current base of $184,500. The base is the most annual earnings on which the tax is paid. Source: [SSA, federalregister.gov/documents/2026/10/26/2026-21796/cost-...](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027).
 
-Table 3 carries a footnote to its 2023 rate about certain sick and family leave wages for leave taken in 2020 and 2021.
+Table 3 of the 2026 edition carries a footnote to its 2023 rate about certain sick and family leave wages for leave taken in 2020 and 2021.
 
 ## What the official pages do not give
 
-- Not stated. Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 - A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
 
-The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base could not be read on December 4, 2026; the 2027 figure above comes from SSA's notice in the Federal Register.
+The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base could not be read on December 4, 2026; the 2027 figure above is in SSA's notice in the Federal Register and in Publication 15 (2027).
 
 ## Who pays which tax
 
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 
-For nonprofit employers, IRS Publication 15-A (2026), section 3, read on December 7, 2026, gives these rules:
+For nonprofit employers, IRS Publication 15-A (2027), section 3, read on December 22, 2026, gives these rules:
 
-- Pub. 15-A (2026), section 3: "Many nonprofit organizations are exempt from federal income tax. Although they don't have to pay federal income tax themselves, they must still withhold federal income tax from the pay of their employees". Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
-- Pub. 15-A (2026), section 3: "Wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes unless" the organization pays an employee "less than $100 in a calendar year", or it is a church or church-controlled organization that has filed Form 8274 to elect exemption from social security and Medicare taxes. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
-- Pub. 15-A (2026), section 3: "An organization that is exempt from federal income tax under section 501(c)(3) of the Internal Revenue Code is also exempt from FUTA tax. This exemption can't be waived." It is subject to FUTA tax when it pays wages to employees on behalf of a non-section 501(c)(3) organization, for example as a section 3504 agent or a common paymaster. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
-- Pub. 15-A (2026), section 3: nonprofit organizations that aren't section 501(c)(3) organizations "aren't exempt from withholding federal income, social security, or Medicare tax from their employees' pay, or from paying FUTA tax." Two special rules apply: wages under $100 in a calendar year are not subject to social security and Medicare taxes, and wages under $50 in a calendar quarter are not subject to FUTA tax for that quarter. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Pub. 15-A (2027), section 3: "Many nonprofit organizations are exempt from federal income tax. Although they don't have to pay federal income tax themselves, they must still withhold federal income tax from the pay of their employees". Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Pub. 15-A (2027), section 3: "Wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes unless" the organization pays an employee "less than $100 in a calendar year", or it is a church or church-controlled organization that has filed Form 8274 to elect exemption from social security and Medicare taxes. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Pub. 15-A (2027), section 3: "An organization that is exempt from federal income tax under section 501(c)(3) of the Internal Revenue Code is also exempt from FUTA tax. This exemption can't be waived." It is subject to FUTA tax when it pays wages to employees on behalf of a non-section 501(c)(3) organization, for example as a section 3504 agent or a common paymaster. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Pub. 15-A (2027), section 3: nonprofit organizations that aren't section 501(c)(3) organizations "aren't exempt from withholding federal income, social security, or Medicare tax from their employees' pay, or from paying FUTA tax." Two special rules apply: wages under $100 in a calendar year are not subject to social security and Medicare taxes, and wages under $50 in a calendar quarter are not subject to FUTA tax for that quarter. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 
 More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -5461,28 +5461,29 @@ More on each tax is on [What payroll taxes does an employer pay?](https://payrol
 
 This page is about tax rates, not about changing providers. The pages read state the rates with no difference for who runs the payroll. An IRS reading held on this site says the annual wage base applies employer by employer, so the official pages point to these cases:
 
-- An employer with an employee near the $184,500 social security wage base, or still under the $7,000 FUTA wage base, that is moving to or from an arrangement that files under a different employer identification number, and has not asked what happens to the wages already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- An employer with an employee near the social security wage base ($184,500 in 2026, $192,300 in 2027), or still under the $7,000 FUTA wage base, that is moving to or from an arrangement that files under a different employer identification number, and has not asked what happens to the wages already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 - Anyone unsure what a change does to their own filings: ask your accountant first.
 
 ## Quick answers
 
-### How much are payroll taxes for an employer in 2026?
+### How much are payroll taxes for an employer in 2027?
 
-IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federal rates as 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, which is 0.6% after the maximum 5.4% credit for state unemployment tax. State unemployment tax is separate and varies by state.
+IRS Publication 15 (2027), read on December 22, 2026, gives the employer's federal rates as 6.2% social security tax on each employee's wages up to $192,300, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, which is 0.6% after the maximum 5.4% credit for state unemployment tax. The rates for 2026 are the same, with social security tax on wages up to $184,500. State unemployment tax is separate and varies by state.
 
 ### What is the social security wage base for 2026 and 2027?
 
-The social security wage base limit is $184,500 for 2026, in IRS Publication 15 (2026). [For 2027 it is $192,300](https://payrollswitchguide.com/social-security-wage-base-2027/), in the Social Security Administration's notice published in the Federal Register on October 26, 2026. Both were read on December 4, 2026.
+The social security wage base limit is $184,500 for 2026 and [$192,300 for 2027](https://payrollswitchguide.com/social-security-wage-base-2027/), both in IRS Publication 15 (2027), read on December 22, 2026. The 2027 figure is also in the Social Security Administration's notice published in the Federal Register on October 26, 2026.
 
 ### Do nonprofits pay payroll taxes?
 
-IRS Publication 15-A (2026), read on December 7, 2026, says wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes, unless an employee is paid less than $100 in a calendar year or the organization is a church or church-controlled organization that has filed Form 8274 to elect exemption. A section 501(c)(3) organization is exempt from FUTA tax. Nonprofits that are not section 501(c)(3) organizations are not exempt from social security, Medicare or FUTA tax, apart from two small-wage rules, and the publication says exempt organizations must still withhold federal income tax from their employees' pay. More on FUTA is on [What is FUTA tax?](https://payrollswitchguide.com/what-is-futa-tax/)
+IRS Publication 15-A (2027), read on December 22, 2026, says wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes, unless an employee is paid less than $100 in a calendar year or the organization is a church or church-controlled organization that has filed Form 8274 to elect exemption. A section 501(c)(3) organization is exempt from FUTA tax. Nonprofits that are not section 501(c)(3) organizations are not exempt from social security, Medicare or FUTA tax, apart from two small-wage rules, and the publication says exempt organizations must still withhold federal income tax from their employees' pay. More on FUTA is on [What is FUTA tax?](https://payrollswitchguide.com/what-is-futa-tax/)
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2026), Employer's Tax Guide (PDF)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)
 - [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
-- [IRS: Publication 15-A (2026), Employer's Supplemental Tax Guide, section 3](https://www.irs.gov/publications/p15a)
+- [IRS: Publication 15-A (2027), Employer's Supplemental Tax Guide, section 3](https://www.irs.gov/publications/p15a)
 - [IRS: Topic no. 759, Form 940 and FUTA tax](https://www.irs.gov/taxtopics/tc759)
 - [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
 - [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
@@ -5606,7 +5607,7 @@ The two IRS pages give different lengths for the payment history you can view on
 
 The due dates come from the IRS deposit schedule, not from either provider's setup calendar.
 
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -5665,9 +5666,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
-Updated: 2026-12-08
+Updated: 2026-12-22
 
-On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
 None of the official pages read treats doing payroll yourself as a separate set of rules: the duties are the employer's, with or without a payroll service. This page puts those duties in the order they come up, each with the official page that states it, read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -5693,7 +5694,8 @@ None of the official pages read treats doing payroll yourself as a separate set 
 
 - Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
-- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
@@ -5704,7 +5706,7 @@ The rates and wage bases for each year are on [How much are payroll taxes?](http
 - All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - A new employer that indicated a federal tax obligation when it asked for its EIN is pre-enrolled in EFTPS. It is mailed an EFTPS personal identification number (PIN) with instructions for activating it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - A new employer's tax liability for any lookback quarter before it started the business is treated as zero, so a Form 941 filer is a monthly schedule depositor for its first calendar year, unless the $100,000 next-day deposit rule applies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - No deposit is required when Form 941 total tax for the current quarter or for the prior quarter is less than $2,500 and no $100,000 next-day deposit obligation arose in the current quarter: the tax may be paid with a timely filed Form 941 without penalty. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -5762,7 +5764,7 @@ Nothing in the IRS pages read on December 4, 2026 requires a payroll service. Pu
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
 - [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
@@ -5842,9 +5844,9 @@ Providers whose pages did not state this when read: TriNet.
 
 A payroll service provider files under your own employer identification number, so the year's wages are one employer's wages, whichever system paid them. The new system can only stop or start a tax at the right point if it knows what was paid before it:
 
-- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2027 reach $192,300, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. The 2026 edition says the same with $184,500 for tax year 2026. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 At year end the Forms W-2 for the whole year have to agree with the four quarterly Forms 941, including the quarters the old provider filed. The IRS instructions for Forms W-2 and W-3, read on December 8, 2026, say:
 
@@ -6580,6 +6582,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/nanny-payroll/
 Checked: 2026-12-07
+Updated: 2026-12-22
 
 On December 7, 2026, IRS Publication 926 (2026) said a household employer that pays one household employee, such as a nanny, cash wages of $3,000 or more in 2026 withholds and pays social security and Medicare taxes of 15.3% of cash wages, 7.65% from each side, and one that pays household employees $1,000 or more in cash wages in any calendar quarter of 2025 or 2026 pays FUTA tax on the first $7,000 of each employee's wages ([IRS, Publication 926 (2026)](https://www.irs.gov/publications/p926)).
 
@@ -6593,6 +6596,8 @@ Nanny payroll is ordinary payroll run by a family instead of a business: the IRS
 | Less than $3,000 in cash wages in 2026 to that employee | None of the wages are social security or Medicare wages | [IRS, Pub. 926](https://www.irs.gov/publications/p926) |
 | $1,000 or more in total cash wages in any calendar quarter of 2025 or 2026 | FUTA tax of 6% on cash wages up to $7,000 per employee a year, paid by the employer, not withheld | [IRS, Pub. 926, Table 1](https://www.irs.gov/publications/p926) |
 | Any wages, when the employee asks and the employer agrees | Federal income tax withholding, from a completed Form W-4; not required otherwise | [IRS, Pub. 926](https://www.irs.gov/publications/p926) |
+
+**For 2027 the $3,000 becomes $3,100.** Publication 15 (2027), the IRS employer's tax guide for use in 2027, is posted. Its What's New says social security and Medicare taxes apply to the wages of household workers paid $3,100 or more in cash wages in 2027 and to election workers paid $2,700 or more. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 The readings behind the table:
 
@@ -7297,13 +7302,13 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/
 Checked: 2026-12-22
 
-On December 2, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
+On December 22, 2026, IRS Publication 15 said an employer deposits federal employment taxes on one of two schedules, monthly or semiweekly, set by the taxes it reported in a lookback period ([IRS, Publication 15](https://www.irs.gov/publications/p15)). Several providers' own switching pages list that schedule among what they ask for when you move payroll to them; their words are below, each with its page and the day it was read.
 
 The schedule belongs to the business, not to the provider: the IRS sets it from the business's own past filings, so it does not change because the payroll provider changes. This page does not work out which schedule applies to any business. It is information, not tax, legal or payroll advice; ask your accountant which schedule is yours, or look at your last IRS notice or Form 941.
 
 ## What the IRS says about the two schedules
 
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - $100,000 next-day rule: $100,000 or more of tax accumulated on any day in a deposit period must be deposited by the next business day. A monthly depositor that hits it becomes semiweekly for the rest of that year and the following year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
@@ -7564,7 +7569,7 @@ The last day to send the first payroll of 2027 at a new provider is on [Is it to
 
 ## Before the last payday of 2026
 
-- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2027 reach $192,300, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. The 2026 edition says the same with $184,500 for tax year 2026. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The IRS due-dates page puts the three deposit rules side by side: monthly, by the 15th day of the following month; semi-weekly, by the following Wednesday or Friday depending on the payday; and by the next business day once $100,000 or more in taxes accumulates on any day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
 - Deposit due dates are often different from return due dates, and depositing the taxes does not report them or remove the duty to file a return. A deposit date that falls on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
@@ -7590,8 +7595,8 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 ## What changes for 2027
 
 - SSA's notice published October 26, 2026 sets the Social Security (OASDI) contribution and benefit base at $192,300 for pay received in 2027, up from the current base of $184,500. The base is the most annual earnings on which the tax is paid. Source: [SSA, federalregister.gov/documents/2026/10/26/2026-21796/cost-...](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027).
-- Not stated. Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- The final Pub. 15 for 2027 was not posted yet (irs.gov/publications/p15 was the 2026 edition). An early-release DRAFT marked 'For use in 2027' shows a social security wage base limit of $192,300; IRS says drafts may change. Source: [IRS, irs.gov/pub/irs-dft/p15--dft.pdf](https://www.irs.gov/pub/irs-dft/p15--dft.pdf).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Publication 15 (2027), the IRS employer's tax guide for use in 2027, is posted. Its What's New says social security and Medicare taxes apply to the wages of household workers paid $3,100 or more in cash wages in 2027 and to election workers paid $2,700 or more. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
 - For an employer that has filed only Form 941, the lookback period is the 12 months from July 1 of the second preceding year to June 30 of the prior year. Taxes of $50,000 or less reported in that period mean monthly deposits; more than $50,000, semiweekly. Source: [IRS, irs.gov/taxtopics/tc757](https://www.irs.gov/taxtopics/tc757).
 
@@ -7629,7 +7634,7 @@ For employees paid by direct deposit on Thursday, December 31, 2026, it depends 
 
 ### What payroll figures change for 2027?
 
-The Social Security Administration's notice in the Federal Register of October 26, 2026 sets the social security wage base at $192,300 for pay received in 2027, up from $184,500. The IRS pages read on December 4, 2026 were still the 2026 texts and gave no 2027 social security, Medicare or FUTA rate.
+The Social Security Administration's notice in the Federal Register of October 26, 2026 sets the social security wage base at $192,300 for pay received in 2027, up from $184,500. IRS Publication 15 (2027), read on December 22, 2026, gives the same wage base and a social security rate of 6.2% and a Medicare rate of 1.45%, each for the employer and the employee, and a FUTA rate of 6.0% for 2027.
 
 ### Does the deposit schedule change at the start of the year?
 
@@ -7644,7 +7649,7 @@ It can. The IRS page on depositing employment taxes, read on December 4, 2026, s
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
 - [IRS: Topic no. 757, Forms 941 and 944, deposit requirements](https://www.irs.gov/taxtopics/tc757)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
@@ -7774,7 +7779,7 @@ The IRS page on outsourcing payroll duties, read on December 8, 2026, strongly s
 
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
 - [IRS: Tax Tip 2023-65, Picking the right third-party payroll service provider helps protect businesses](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
@@ -7871,43 +7876,42 @@ This page is information, not tax, legal or payroll advice.
 # What is the Social Security wage base for 2027?
 
 Source: https://payrollswitchguide.com/social-security-wage-base-2027/
-Checked: 2026-12-04
-Updated: 2026-12-07
+Checked: 2026-12-22
 
-On December 4, 2026, the Social Security Administration's notice in the Federal Register, published October 26, 2026, set the Social Security wage base at $192,300 for pay received in 2027, up from $184,500 for 2026 ([SSA notice, Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)).
+On December 4, 2026, the Social Security Administration's notice in the Federal Register, published October 26, 2026, set the Social Security wage base at $192,300 for pay received in 2027, up from $184,500 for 2026 ([SSA notice, Federal Register](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)). The IRS employer's guide for 2027 gives the same limit ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), read December 22, 2026).
 
-The wage base, which SSA calls the contribution and benefit base, is the most pay in a year on which Social Security tax is paid for one employee. This page gives the base for 2023 to 2027 as the SSA and IRS pages printed it, the 2026 tax rates from IRS Publication 15, and what IRS pages say happens when an employee passes the base. Nothing here is worked out for a particular business. Every figure was read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+The wage base, which SSA calls the contribution and benefit base, is the most pay in a year on which Social Security tax is paid for one employee. This page gives the base for 2023 to 2027 as the SSA and IRS pages printed it, the tax rates for 2026 and 2027 from IRS Publication 15, and what IRS pages say happens when an employee passes the base. Nothing here is worked out for a particular business. The figures for 2027 and the three years before it were read on December 22, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Social Security wage base by year
 
 | Year | Wage base for each employee | Where it was read |
 |---|---|---|
-| 2027 | $192,300 | SSA notice in the Federal Register, published October 26, 2026 |
-| 2026 | $184,500 | IRS Publication 15 (2026) |
-| 2025 | $176,100 | IRS Publication 15 (2026), Table 3 |
-| 2024 | $168,600 | IRS Publication 15 (2026), Table 3 |
+| 2027 | $192,300 | SSA notice in the Federal Register, published October 26, 2026, and IRS Publication 15 (2027) |
+| 2026 | $184,500 | IRS Publication 15 (2027), Table 3 |
+| 2025 | $176,100 | IRS Publication 15 (2027), Table 3 |
+| 2024 | $168,600 | IRS Publication 15 (2027), Table 3 |
 | 2023 | $160,200 | IRS Publication 15 (2026), Table 3 |
 
 The readings behind the table:
 
 - SSA's notice published October 26, 2026 sets the Social Security (OASDI) contribution and benefit base at $192,300 for pay received in 2027, up from the current base of $184,500. The base is the most annual earnings on which the tax is paid. Source: [SSA, federalregister.gov/documents/2026/10/26/2026-21796/cost-...](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027).
-- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Pub. 15 (2026) Table 3 lists the social security wage base limit for the three prior years: $176,100 for 2025, $168,600 for 2024 and $160,200 for 2023, each at a combined rate of 12.4%. Medicare applied to all wages at a combined 2.9% in each of those years. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
+- Pub. 15 (2027) Table 3 lists the social security wage base limit for the three prior years: $184,500 for 2026, $176,100 for 2025 and $168,600 for 2024, each at a combined rate of 12.4%. Medicare applied to all wages at a combined 2.9% in each of those years. The 2026 edition's Table 3 also gives $160,200 for 2023. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 ## The tax rate on wages up to the base
 
-- Topic no. 751 gives the same rates: social security 6.2% for the employer and 6.2% for the employee, Medicare 1.45% and 1.45%, a 0.9% Additional Medicare Tax above $200,000 with no employer match, and a social security wage base limit of $184,500 for earnings in 2026. Source: [IRS, irs.gov/taxtopics/tc751](https://www.irs.gov/taxtopics/tc751).
-- Not stated. Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Topic no. 751 gives the same rates: social security 6.2% for the employer and 6.2% for the employee, Medicare 1.45% and 1.45%, a 0.9% Additional Medicare Tax above $200,000 with no employer match, and a social security wage base limit of $192,300 for earnings in 2027. Source: [IRS, irs.gov/taxtopics/tc751](https://www.irs.gov/taxtopics/tc751).
 
 Medicare tax has no wage base, and a further tax starts at a fixed amount of pay:
 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-Which federal taxes the employer pays itself and which it withholds from pay, with the 2026 rates, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+Which federal taxes the employer pays itself and which it withholds from pay, with the rates for 2026 and 2027, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## When an employee passes the base during the year
 
-- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2027 reach $192,300, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. The 2026 edition says the same with $184,500 for tax year 2026. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 What the IRS says when too much was withheld:
 
@@ -7919,7 +7923,7 @@ What the IRS says when too much was withheld:
 The IRS pages read tie the base to the employer, not to the software or service that runs its payroll:
 
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
-- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $190,300 ($192,300 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 Joining or leaving a PEO is a separate case, on [Do Social Security and FUTA wage bases restart when I join or leave a PEO?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/) All the federal rates are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
 
@@ -7933,7 +7937,7 @@ Joining or leaving a PEO is a separate case, on [Do Social Security and FUTA wag
 
 ### What is the Social Security wage base for 2027?
 
-$192,300. SSA's notice in the Federal Register, published October 26, 2026 and read on December 4, 2026, sets the contribution and benefit base at that amount for pay received in 2027, up from $184,500 for 2026.
+$192,300. SSA's notice in the Federal Register, published October 26, 2026 and read on December 22, 2026, sets the contribution and benefit base at that amount for pay received in 2027, up from $184,500 for 2026.
 
 ### What was the Social Security wage base in 2026?
 
@@ -7941,12 +7945,13 @@ $184,500. IRS Publication 15 (2026), read on December 4, 2026, gives a social se
 
 ### Is there a wage base for Medicare tax?
 
-No. IRS Publication 15 (2026), read on December 4, 2026, says the Medicare tax rate is 1.45% each for the employer and the employee on all covered wages, and that the employer withholds a 0.9% Additional Medicare Tax from wages above $200,000 in a calendar year, with no employer share.
+No. IRS Publication 15 (2027), read on December 22, 2026, says the Medicare tax rate is 1.45% each for the employer and the employee on all covered wages, and that the employer withholds a 0.9% Additional Medicare Tax from wages above $200,000 in a calendar year, with no employer share.
 
 ## Sources
 
 - [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2026), Employer's Tax Guide (PDF)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)
 - [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
 - [IRS: Topic no. 608, Excess Social Security and RRTA tax withheld](https://www.irs.gov/taxtopics/tc608)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
@@ -8306,7 +8311,7 @@ Providers are listed in alphabetical order, not by how well their stated time fi
 - **The number the planner compares.** Where a provider's pages state a longest time in days, weeks or months, the planner turns it into days (a week is 7 days, a month is counted as 31) and compares it with the days from today to your date. A shortest time ("as little as", "as fast as"), a single step such as bank verification, or words a page quotes from a customer is not used. Where the longest time a provider states has no number, such as "a few weeks", the planner says there is no number to compare.
 - **What the three answers mean.** "Its stated time fits before your date" means only that the longest time its own pages state is no more than the days you have. "Its stated time is longer than the days you have" means the opposite. Neither is a promise by the provider or by this site.
 - **Confirm the date.** A provider's stated time is what its page says in general, not a commitment for your business. Ask the provider to confirm your first payroll date in writing, and ask your accountant how the date fits your tax deposits and filings.
-- **What sets the pace besides the provider.** Your current contract's notice period, the reports the new provider asks for, bank verification and state tax account numbers. Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- **What sets the pace besides the provider.** Your current contract's notice period, the reports the new provider asks for, bank verification and state tax account numbers. Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Every provider's full reading on timing is also on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/), and what each asks for first is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now, or rely on this planner
@@ -9370,7 +9375,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-a-peo/
 Checked: 2026-12-04
-Updated: 2026-12-07
+Updated: 2026-12-22
 
 On December 4, 2026, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
 
@@ -9410,7 +9415,7 @@ For comparison, an ordinary payroll service takes on no liability:
 | Third party designated by the IRS under section 3504 (its service agreement says it is the employer of the workers) | The third party's own | The third party and the employer, jointly |
 | Certified PEO (CPEO) | The CPEO's own | Generally the CPEO alone for pay it remits to work site employees; both may be liable for other covered employees |
 
-Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 16, and [IRS, CPEO customers: what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know), read December 4, 2026. A longer comparison is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+Source: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), section 16, read December 22, 2026, and [IRS, CPEO customers: what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know), read December 4, 2026. A longer comparison is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
 
 ## What a PEO costs
 
@@ -9443,7 +9448,7 @@ It depends on the kind. IRS pages read on December 4, 2026 say an employer that 
 - [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
 - [IRS: Outsourcing payroll and third party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.
@@ -9453,16 +9458,15 @@ This page is information, not tax, legal or payroll advice.
 # What is FUTA tax, and how much does an employer pay?
 
 Source: https://payrollswitchguide.com/what-is-futa-tax/
-Checked: 2026-12-04
-Updated: 2026-12-07
+Checked: 2026-12-22
 
-On December 4, 2026, IRS Publication 15 said that for 2026 the federal unemployment (FUTA) tax rate is 6.0% on the first $7,000 paid to each employee in the year, and that with the maximum 5.4% credit for state unemployment tax the rate is 0.6% ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 said that for 2027 the federal unemployment (FUTA) tax rate is 6.0% on the first $7,000 paid to each employee in the year, and that with the maximum 5.4% credit for state unemployment tax the rate is 0.6% ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The figures for 2026 are the same ([IRS, Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)).
 
-FUTA is the Federal Unemployment Tax Act. The tax is paid by the employer only and reported once a year on Form 940. This page gives the rate, the wage base, who owes it, when it is deposited and when Form 940 is due, each as the IRS page states it, read on December 4, 2026. State unemployment tax is separate and set by each state. Nothing here is worked out for a particular business. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+FUTA is the Federal Unemployment Tax Act. The tax is paid by the employer only and reported once a year on Form 940. This page gives the rate, the wage base, who owes it, when it is deposited and when Form 940 is due, each as the IRS page states it, read on December 22, 2026. State unemployment tax is separate and set by each state. Nothing here is worked out for a particular business. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-## FUTA tax rate and wage base for 2026
+## FUTA tax rate and wage base for 2026 and 2027
 
-| Item | What the IRS pages state for 2026 |
+| Item | What the IRS pages state for 2026 and for 2027 |
 |---|---|
 | Rate | 6.0% |
 | Wage base | The first $7,000 paid to each employee in the year |
@@ -9472,7 +9476,7 @@ FUTA is the Federal Unemployment Tax Act. The tax is paid by the employer only a
 
 The readings behind the table:
 
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 
@@ -9480,7 +9484,7 @@ FUTA next to the employer's share of social security and Medicare tax, in one ta
 
 ## Which employers owe FUTA tax
 
-- General test for 2026: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2025 or 2026, or had one or more employees for at least some part of a day in 20 or more different weeks of 2025 or of 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- General test for 2027: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2026 or 2027, or had one or more employees for at least some part of a day in 20 or more different weeks of 2026 or of 2027. The test for 2026 is the same with 2025 and 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 The household employer test, cash wages of $1,000 or more in any calendar quarter of 2025 or 2026, is on [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/)
 
@@ -9511,21 +9515,22 @@ Joining or leaving a PEO is a separate case, on [Do Social Security and FUTA wag
 
 ## Quick answers
 
-### What is the FUTA tax rate for 2026?
+### What is the FUTA tax rate for 2027?
 
-6.0% on the first $7,000 paid to each employee in the year. IRS Publication 15 (2026), read on December 4, 2026, says an employer entitled to the maximum 5.4% credit for state unemployment tax has a rate of 0.6% after the credit.
+6.0% on the first $7,000 paid to each employee in the year, the same as for 2026. IRS Publication 15 (2027), read on December 22, 2026, says an employer entitled to the maximum 5.4% credit for state unemployment tax has a rate of 0.6% after the credit.
 
 ### Do employees pay FUTA tax?
 
-No. The IRS page on employment taxes, read on December 4, 2026, says federal unemployment tax is paid only from the employer's own funds and is not withheld from an employee's pay.
+No. The IRS page on employment taxes, read on December 22, 2026, says federal unemployment tax is paid only from the employer's own funds and is not withheld from an employee's pay.
 
 ### When is Form 940 due for 2026?
 
-February 1, 2027. The IRS Instructions for Form 940 (2026), read on December 4, 2026, say an employer that deposited all its FUTA tax when it was due may file by February 10, 2027.
+February 1, 2027. The IRS Instructions for Form 940 (2026), read on December 22, 2026, say an employer that deposited all its FUTA tax when it was due may file by February 10, 2027.
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2026), Employer's Tax Guide (PDF)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)
 - [IRS: Topic no. 759, Form 940, FUTA tax return](https://www.irs.gov/taxtopics/tc759)
 - [IRS: Instructions for Form 940 (2026)](https://www.irs.gov/instructions/i940)
 - [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
@@ -9612,32 +9617,32 @@ This page is information, not tax, legal or payroll advice.
 # What payroll taxes does an employer pay?
 
 Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
-Checked: 2026-12-04
-Updated: 2026-12-08
+Checked: 2026-12-22
 
-On December 4, 2026, IRS Publication 15 (2026) said an employer pays 6.2% social security tax on each employee's wages up to $184,500, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)). It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
+On December 22, 2026, IRS Publication 15 (2027) said an employer pays 6.2% social security tax on each employee's wages up to $192,300 in 2027, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). For 2026 the rates are the same and the social security limit is $184,500. It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
 
 ## How much is the employer payroll tax?
 
-| Federal tax, 2026 | Employer pays | On which wages | Also withheld from the employee? |
+| Federal tax, 2026 and 2027 | Employer pays | On which wages | Also withheld from the employee? |
 |---|---|---|---|
-| Social security | 6.2% | Each employee's wages up to $184,500 | Yes, 6.2% |
+| Social security | 6.2% | Each employee's wages up to $184,500 in 2026, $192,300 in 2027 | Yes, 6.2% |
 | Medicare | 1.45% | All wages; no wage base limit | Yes, 1.45% |
 | Additional Medicare Tax | No employer share | Wages above $200,000 in a calendar year | Yes, 0.9% |
 | Federal unemployment (FUTA) | 6.0%, or 0.6% after the maximum 5.4% state credit | The first $7,000 paid to each employee in the year | No |
 | Federal income tax | No employer share | Figured from each employee's Form W-4 | Yes |
 
-Source for every rate and wage base: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), read December 4, 2026; the FUTA credit rule is also on [IRS, Topic no. 759](https://www.irs.gov/taxtopics/tc759) and who pays which tax on [IRS, Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes). For 2027 the social security wage base is $192,300, in [SSA's notice in the Federal Register of October 26, 2026](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027); the IRS pages read on December 4, 2026 gave no 2027 rates. State unemployment tax comes on top: Publication 15 says most employers pay both a federal and a state unemployment tax, and the federal pages read give no state rates. The IRS pages give rates, not one dollar total per employee, and this page does not add one up.
+Source for every rate and wage base: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), read December 22, 2026, and for 2026 [Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), read December 4, 2026; the FUTA credit rule is also on [IRS, Topic no. 759](https://www.irs.gov/taxtopics/tc759) and who pays which tax on [IRS, Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes). The 2027 wage base is also in [SSA's notice in the Federal Register of October 26, 2026](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027). State unemployment tax comes on top: Publication 15 says most employers pay both a federal and a state unemployment tax, and the federal pages read give no state rates. The IRS pages give rates, not one dollar total per employee, and this page does not add one up.
 
-So there are two groups: taxes the employer pays on top of the wages, and taxes it takes out of the wages and passes on. This page lists each one with the IRS page that states it, read on December 4, 2026. It covers federal taxes; for state taxes it gives only what the federal pages said. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+So there are two groups: taxes the employer pays on top of the wages, and taxes it takes out of the wages and passes on. This page lists each one with the IRS page that states it, read on December 22, 2026. It covers federal taxes; for state taxes it gives only what the federal pages said. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Taxes the employer pays itself
 
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
-- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
-- General test for 2026: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2025 or 2026, or had one or more employees for at least some part of a day in 20 or more different weeks of 2025 or of 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- General test for 2027: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2026 or 2027, or had one or more employees for at least some part of a day in 20 or more different weeks of 2026 or of 2027. The test for 2026 is the same with 2025 and 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 A family that employs a nanny or other household employee has its own thresholds and reports on Schedule H; those are on [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/)
 
@@ -9677,26 +9682,27 @@ What a professional employer organization is, and who is liable with one, is on 
 This page is about the taxes, not about changing providers. For an employer that is thinking of moving its payroll, the official pages read point to these cases:
 
 - An employer that has not checked, with its own EFTPS access, that the taxes on this page were deposited for the quarters already run. The IRS says the employer is ultimately responsible for them even when a provider makes the deposits.
-- An employer moving to or from an arrangement that files under a different employer identification number that has not asked what happens to the $184,500 and $7,000 wage bases already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- An employer moving to or from an arrangement that files under a different employer identification number that has not asked what happens to the social security and FUTA wage bases already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
 - Anyone unsure what a change does to their own filings: ask your accountant first.
 
 ## Quick answers
 
 ### What are employer payroll taxes?
 
-On the IRS pages read on December 4, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and [federal unemployment (FUTA) tax](https://payrollswitchguide.com/what-is-futa-tax/). The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
+On the IRS pages read on December 22, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and [federal unemployment (FUTA) tax](https://payrollswitchguide.com/what-is-futa-tax/). The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
 
 ### Does the employer pay half of social security and Medicare?
 
-IRS Publication 15 (2026), read on December 4, 2026, gives the same rate for each side: social security tax is 6.2% each for the employer and the employee (12.4% total) and Medicare tax is 1.45% each (2.9% total). The 0.9% Additional Medicare Tax on wages above $200,000 is imposed only on the employee; there is no employer share.
+IRS Publication 15 (2027), read on December 22, 2026, gives the same rate for each side in 2027, as in 2026: social security tax is 6.2% each for the employer and the employee (12.4% total) and Medicare tax is 1.45% each (2.9% total). The 0.9% Additional Medicare Tax on wages above $200,000 is imposed only on the employee; there is no employer share.
 
 ### How much does an employer pay in payroll taxes per employee?
 
-IRS Publication 15 (2026), read on December 4, 2026, gives the employer's federal share for each employee as 6.2% social security tax on that employee's wages up to $184,500, 1.45% Medicare tax on all of that employee's wages, and 6.0% FUTA tax on the first $7,000 paid to that employee in the year, or 0.6% after the maximum 5.4% credit for state unemployment tax. State unemployment tax is separate and set by each state.
+IRS Publication 15 (2027), read on December 22, 2026, gives the employer's federal share for each employee as 6.2% social security tax on that employee's wages up to $192,300 in 2027 ($184,500 in 2026), 1.45% Medicare tax on all of that employee's wages, and 6.0% FUTA tax on the first $7,000 paid to that employee in the year, or 0.6% after the maximum 5.4% credit for state unemployment tax. State unemployment tax is separate and set by each state.
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2026), Employer's Tax Guide (PDF)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)
 - [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
 - [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
 - [IRS: Topic no. 759, Form 940 and FUTA tax](https://www.irs.gov/taxtopics/tc759)
@@ -9984,10 +9990,10 @@ On December 4, 2026, IRS pages said monthly schedule depositors deposit payroll 
 | Semiweekly | Taxes of more than $50,000 reported in the lookback period | Payday on Wednesday, Thursday or Friday: the following Wednesday. Payday on Saturday, Sunday, Monday or Tuesday: the following Friday |
 | Next day | $100,000 or more in taxes accumulated on any day | The next business day |
 
-Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 11, read December 4, 2026. The readings behind the table:
+Source: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), section 11, read December 22, 2026. The readings behind the table:
 
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - For an employer that has filed only Form 941, the lookback period is the 12 months from July 1 of the second preceding year to June 30 of the prior year. Taxes of $50,000 or less reported in that period mean monthly deposits; more than $50,000, semiweekly. Source: [IRS, irs.gov/taxtopics/tc757](https://www.irs.gov/taxtopics/tc757).
 - Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - $100,000 next-day rule: $100,000 or more of tax accumulated on any day in a deposit period must be deposited by the next business day. A monthly depositor that hits it becomes semiweekly for the rest of that year and the following year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
@@ -10051,7 +10057,7 @@ The IRS pages read state these dates with no exception for an employer that is c
 
 ### What is the payroll tax deposit schedule?
 
-IRS Publication 15 (2026), read on December 4, 2026, gives two schedules. A monthly schedule depositor, with $50,000 or less of taxes in the lookback period, deposits by the 15th day of the following month. A semiweekly schedule depositor, with more than $50,000, deposits by the following Wednesday for paydays on Wednesday to Friday and by the following Friday for paydays on Saturday to Tuesday. Either one deposits by the next business day once $100,000 or more accumulates on any day.
+IRS Publication 15 (2027), read on December 22, 2026, gives two schedules. A monthly schedule depositor, with $50,000 or less of taxes in the lookback period, deposits by the 15th day of the following month. A semiweekly schedule depositor, with more than $50,000, deposits by the following Wednesday for paydays on Wednesday to Friday and by the following Friday for paydays on Saturday to Tuesday. Either one deposits by the next business day once $100,000 or more accumulates on any day.
 
 ### How many pay periods are there in 2027?
 
@@ -10067,7 +10073,7 @@ IRS Publication 509 (2027), read on December 22, 2026, lists Form 941 due on Feb
 - [Federal Reserve Financial Services: holiday schedules](https://www.frbservices.org/about/holiday-schedules)
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509) and its [PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 757, Forms 941 and 944 deposit requirements](https://www.irs.gov/taxtopics/tc757)
 - [IRS: Topic no. 758, Form 941 and Form 944](https://www.irs.gov/taxtopics/tc758)
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
@@ -10199,7 +10205,7 @@ By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 4, 2
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
 - [IRS: Topic no. 154, Form W-2 and Form 1099-R (what to do if incorrect or not received)](https://www.irs.gov/taxtopics/tc154)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 [Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.

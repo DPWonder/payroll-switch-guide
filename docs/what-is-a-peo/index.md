@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/what-is-a-peo/
 Checked: 2026-12-04
-Updated: 2026-12-07
+Updated: 2026-12-22
 
 On December 4, 2026, the IRS described professional employer organizations (PEOs) as organizations that take on payroll administration and tax reporting duties for their business clients, usually for a fee based on payroll costs ([IRS, Certified professional employer organization](https://www.irs.gov/tax-professionals/certified-professional-employer-organization)).
 
@@ -42,7 +42,7 @@ For comparison, an ordinary payroll service takes on no liability:
 | Third party designated by the IRS under section 3504 (its service agreement says it is the employer of the workers) | The third party's own | The third party and the employer, jointly |
 | Certified PEO (CPEO) | The CPEO's own | Generally the CPEO alone for pay it remits to work site employees; both may be liable for other covered employees |
 
-Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 16, and [IRS, CPEO customers: what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know), read December 4, 2026. A longer comparison is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
+Source: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), section 16, read December 22, 2026, and [IRS, CPEO customers: what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know), read December 4, 2026. A longer comparison is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
 
 ## What a PEO costs
 
@@ -75,7 +75,7 @@ It depends on the kind. IRS pages read on December 4, 2026 say an employer that 
 - [IRS: CPEO customers, what you need to know](https://www.irs.gov/tax-professionals/cpeo-customers-what-you-need-to-know)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
 - [IRS: Outsourcing payroll and third party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.

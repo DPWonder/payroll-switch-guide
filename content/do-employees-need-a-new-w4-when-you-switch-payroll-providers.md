@@ -6,7 +6,7 @@ type: question
 checked: 2026-12-07
 description: IRS pages on whether a Form W-4 stays in effect when an employer changes payroll providers, when a new one is needed, and what providers ask for.
 ---
-On {{oday:w4_in_effect,0}}, IRS Publication 15 (2026) said a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On {{oday:w4_in_effect,0}}, IRS Publication 15 (2027) said a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
 A Form W-4 is the employee's withholding certificate, and it is given to the employer, not to the payroll provider. When a business moves its payroll from one provider to another, the employer and its employer identification number (EIN) stay the same; what changes is the company that runs the payroll for it. This page lists what IRS pages say about when an existing Form W-4 stays in effect and when a new one is needed, and what payroll providers' own pages ask for at a switch, each with the day it was read. It covers the federal Form W-4 only; state withholding forms come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -34,9 +34,9 @@ The IRS treats a new payroll provider and a new employer differently. A payroll 
 |---|---|---|
 | A new employee | Ask for a signed Form W-4 when they start work, effective with the first wage payment | [IRS, Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees) |
 | An employee who claims exemption from withholding | The exemption lasts one calendar year; a new Form W-4 is due by February 15 to keep it | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An IRS lock-in letter for an employee | Forms W-4 that lower withholding below the letter are disregarded until the IRS says otherwise | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
 
 The readings behind the table:
@@ -89,11 +89,11 @@ This page is about Form W-4, not about whether to change providers. The pages re
 
 ### Do employees need to fill out a new W-4 when we change payroll companies?
 
-IRS Publication 15 (2026), read on December 7, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
+IRS Publication 15 (2027), read on December 22, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
 
 ### Do employees need to fill out a new W-4 every year?
 
-No, by IRS Publication 15 (2026), read on December 7, 2026: a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives a 2026 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
+No, by IRS Publication 15 (2027), read on December 22, 2026: a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives a 2027 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
 
 ### Does a W-4 expire?
 
@@ -101,7 +101,7 @@ Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: 
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)

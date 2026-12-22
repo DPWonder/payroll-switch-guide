@@ -75,7 +75,7 @@ On December 4, 2026, IRS pages said monthly schedule depositors deposit payroll 
 | Semiweekly | Taxes of more than $50,000 reported in the lookback period | Payday on Wednesday, Thursday or Friday: the following Wednesday. Payday on Saturday, Sunday, Monday or Tuesday: the following Friday |
 | Next day | $100,000 or more in taxes accumulated on any day | The next business day |
 
-Source: [IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15), section 11, read December 4, 2026. The readings behind the table:
+Source: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), section 11, read December 22, 2026. The readings behind the table:
 
 - {{official:deposit_basics,0}}
 - {{official:deposit_schedule,0}}
@@ -142,7 +142,7 @@ The IRS pages read state these dates with no exception for an employer that is c
 
 ### What is the payroll tax deposit schedule?
 
-IRS Publication 15 (2026), read on December 4, 2026, gives two schedules. A monthly schedule depositor, with $50,000 or less of taxes in the lookback period, deposits by the 15th day of the following month. A semiweekly schedule depositor, with more than $50,000, deposits by the following Wednesday for paydays on Wednesday to Friday and by the following Friday for paydays on Saturday to Tuesday. Either one deposits by the next business day once $100,000 or more accumulates on any day.
+IRS Publication 15 (2027), read on December 22, 2026, gives two schedules. A monthly schedule depositor, with $50,000 or less of taxes in the lookback period, deposits by the 15th day of the following month. A semiweekly schedule depositor, with more than $50,000, deposits by the following Wednesday for paydays on Wednesday to Friday and by the following Friday for paydays on Saturday to Tuesday. Either one deposits by the next business day once $100,000 or more accumulates on any day.
 
 ### How many pay periods are there in 2027?
 
@@ -158,7 +158,7 @@ IRS Publication 509 (2027), read on {{oday:calendar_2027,0}}, lists Form 941 due
 - [Federal Reserve Financial Services: holiday schedules](https://www.frbservices.org/about/holiday-schedules)
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509) and its [PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 757, Forms 941 and 944 deposit requirements](https://www.irs.gov/taxtopics/tc757)
 - [IRS: Topic no. 758, Form 941 and Form 944](https://www.irs.gov/taxtopics/tc758)
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)

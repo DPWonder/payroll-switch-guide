@@ -12,7 +12,7 @@ So with a certified PEO the bases do not restart for a work site employee, in ei
 
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 - The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 Whether a base restarts decides whether pay from earlier in the year counts toward it.
 
@@ -42,7 +42,7 @@ So for a PEO that is not certified, the IRS pages read leave the question open. 
 
 The CPEO regulation uses the words predecessor and successor. On the IRS pages read, those words belong to the rule for a business that is bought during the year:
 
-- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $190,300 ($192,300 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - FUTA: a successor employer may count wages the predecessor paid to continuing employees toward the $7,000 base only if the predecessor was a FUTA employer required to file Form 940. Example: $5,000 by predecessor plus $3,000 gives $1,000 over the base. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 
 ## Forms follow the same line

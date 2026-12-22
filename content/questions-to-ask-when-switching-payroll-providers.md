@@ -121,7 +121,7 @@ The IRS page on outsourcing payroll duties, read on December 8, 2026, strongly s
 
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
 - [IRS: Tax Tip 2023-65, Picking the right third-party payroll service provider helps protect businesses](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
 - [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)

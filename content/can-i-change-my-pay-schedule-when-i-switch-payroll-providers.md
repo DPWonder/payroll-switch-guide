@@ -6,7 +6,7 @@ type: question
 checked: 2026-12-07
 description: Who sets how often employees are paid (states, in the DOL payday table), what a new pay frequency changes for federal withholding, and what providers say.
 ---
-On {{oday:state_payday,0}}, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2026) did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
+On {{oday:state_payday,0}}, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2027), read on December 22, 2026, did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
 
 A pay schedule is how often employees are paid and on which days. A switch of payroll provider is one of the moments a business sets it again, because every provider asks for it during setup. This page lists who sets the limits on a pay schedule, what a different schedule changes for federal withholding and deposits, and what payroll providers' own pages say about the schedule at a switch, each with the day it was read. It does not cover every state's rule; the Department of Labor itself says to check with the state labor office. It is information, not tax, legal or payroll advice; ask your accountant or your state labor office about your own case.
 
@@ -87,7 +87,7 @@ This page is about the pay schedule, not about whether to change providers. The 
 
 ### Can I change my pay schedule when I switch payroll providers?
 
-The pages read set no federal bar to it: IRS Publication 15 (2026), read on December 7, 2026, does not say how often employees must be paid, and each of the eight providers read on it asks for the pay schedule during setup. The limits come from each state; the Department of Labor's State Payday Requirements table, last revised January 1, 2023, lists them state by state and says to confirm with the state labor office. A new schedule also changes the payroll period used for federal income tax withholding.
+The pages read set no federal bar to it: IRS Publication 15 (2027), read on December 22, 2026, does not say how often employees must be paid, and each of the eight providers read on it asks for the pay schedule during setup. The limits come from each state; the Department of Labor's State Payday Requirements table, last revised January 1, 2023, lists them state by state and says to confirm with the state labor office. A new schedule also changes the payroll period used for federal income tax withholding.
 
 ### Can an employer change paydays without notice?
 
@@ -95,13 +95,13 @@ The Department of Labor's State Payday Requirements table, read on December 7, 2
 
 ### How many pay periods are in a year?
 
-IRS Publication 15-T (2026), read on December 7, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
+IRS Publication 15-T (2027), read on December 22, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
 
 ## Sources
 
 - [U.S. Department of Labor, Wage and Hour Division: State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)
-- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 8 and 11](https://www.irs.gov/publications/p15)
-- [IRS: Publication 15-T (2026), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
+- [IRS: Publication 15 (2027), Employer's Tax Guide, sections 8 and 11](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
 - [IRS: Topic no. 758](https://www.irs.gov/taxtopics/tc758)
 - [SurePayroll: How to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers)
 - [Square: Switch payroll providers](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers)

@@ -90,7 +90,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 - Bank account verification with the new provider.
 - State tax account numbers and rates, which the new provider needs before it can file.
 - Your own access to federal tax deposits, if you want to check them yourself: EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
-- Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 ## Who should not switch now
 
@@ -239,7 +239,7 @@ The two IRS pages give different lengths for the payment history you can view on
 
 The due dates come from the IRS deposit schedule, not from either provider's setup calendar.
 
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Semiweekly: taxes on Wednesday to Friday paydays are due the following Wednesday; Saturday to Tuesday paydays, the following Friday. A deposit due on a non-business day is timely by the close of the next business day. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Late deposit penalties: 2% for 1 to 5 days late, 5% for 6 to 15 days, 10% for 16 or more days, 15% if still unpaid more than 10 days after the first IRS notice. Days are calendar days from the due date. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -355,9 +355,9 @@ Providers whose pages did not state this when read: TriNet.
 
 A payroll service provider files under your own employer identification number, so the year's wages are one employer's wages, whichever system paid them. The new system can only stop or start a tax at the right point if it knows what was paid before it:
 
-- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2027 reach $192,300, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. The 2026 edition says the same with $184,500 for tax year 2026. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 At year end the Forms W-2 for the whole year have to agree with the four quarterly Forms 941, including the quarters the old provider filed. The IRS instructions for Forms W-2 and W-3, read on December 8, 2026, say:
 

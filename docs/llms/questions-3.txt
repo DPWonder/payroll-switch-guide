@@ -111,9 +111,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/
 Checked: 2026-12-07
-Updated: 2026-12-08
+Updated: 2026-12-22
 
-On December 7, 2026, IRS Publication 15 (2026) said a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 (2027) said a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
 A Form W-4 is the employee's withholding certificate, and it is given to the employer, not to the payroll provider. When a business moves its payroll from one provider to another, the employer and its employer identification number (EIN) stay the same; what changes is the company that runs the payroll for it. This page lists what IRS pages say about when an existing Form W-4 stays in effect and when a new one is needed, and what payroll providers' own pages ask for at a switch, each with the day it was read. It covers the federal Form W-4 only; state withholding forms come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -121,9 +121,9 @@ A Form W-4 is the employee's withholding certificate, and it is given to the emp
 
 The IRS rules on Form W-4 are written about the employer and the employee. None of the IRS pages read for this page lists a change of payroll provider as a reason for a new form:
 
-- Pub. 15 (2026), section 9: a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives the employer a 2026 Form W-4. When an employee gives a Form W-4 that replaces an existing one, the employer begins withholding under it no later than the start of the first payroll period ending on or after the 30th day from the date it was received. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Pub. 15 (2026), section 9: an employee who submitted Form W-4 in any year before 2020 isn't required to submit a new form merely because of the redesign, and employers keep figuring withholding from the employee's most recently submitted Form W-4. An employer may ask such an employee for a new form but should explain that it is not required. All newly hired employees must use the redesigned form. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Pub. 15 (2026), section 9: to know how much federal income tax to withhold, an employer should have a Form W-4 on file for each employee. It tells employers to encourage employees to file an updated Form W-4 for 2026, especially if they owed taxes or received a large refund when filing their 2025 tax return. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4. When an employee gives a Form W-4 that replaces an existing one, the employer begins withholding under it no later than the start of the first payroll period ending on or after the 30th day from the date it was received. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: an employee who submitted Form W-4 in any year before 2020 isn't required to submit a new form merely because of the redesign, and employers keep figuring withholding from the employee's most recently submitted Form W-4. An employer may ask such an employee for a new form but should explain that it is not required. All newly hired employees must use the redesigned form. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: to know how much federal income tax to withhold, an employer should have a Form W-4 on file for each employee. It tells employers to encourage employees to file an updated Form W-4 for 2027, especially if they owed taxes or received a large refund when filing their 2026 tax return. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The IRS page on hiring says to ask every new employee for a signed Form W-4 when they start work and to make it effective with the first wage payment. Income tax withholding is based on the filing status and adjustments on the form, and a Form W-4 stays in effect until the employee gives a new one. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/hiring-...](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees).
 
 What has to move is the information. The new provider needs each employee's filing status and entries from the current Form W-4 to figure withholding, and the employer keeps the signed forms. What to ask the old provider for, W-4s included, is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
@@ -133,7 +133,7 @@ What has to move is the information. The new provider needs each employee's fili
 The IRS treats a new payroll provider and a new employer differently. A payroll service works under the employer's own number, while a business that takes over another business is a successor employer with rules of its own:
 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Pub. 15 (2026), section 9: a successor employer secures new Forms W-4 from the transferred employees unless the 'Alternative Procedure' in section 5 of Revenue Procedure 2004-53 applies. Section 1 says an employer should have only one EIN, and one that took over another employer's business does not use that employer's EIN. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: a successor employer secures new Forms W-4 from the transferred employees unless the 'Alternative Procedure' in section 5 of Revenue Procedure 2004-53 applies. Section 1 says an employer should have only one EIN, and one that took over another employer's business does not use that employer's EIN. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 ## When the IRS says a new W-4 is needed
 
@@ -141,9 +141,9 @@ The IRS treats a new payroll provider and a new employer differently. A payroll 
 |---|---|---|
 | A new employee | Ask for a signed Form W-4 when they start work, effective with the first wage payment | [IRS, Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees) |
 | An employee who claims exemption from withholding | The exemption lasts one calendar year; a new Form W-4 is due by February 15 to keep it | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2026)](https://www.irs.gov/publications/p15) |
+| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An IRS lock-in letter for an employee | Forms W-4 that lower withholding below the letter are disregarded until the IRS says otherwise | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
 
 The readings behind the table:
@@ -157,7 +157,7 @@ The readings behind the table:
 Many payroll services have employees enter their withholding details in the service's own app during setup. The IRS allows electronic Forms W-4 and substitute forms, with conditions:
 
 - Topic no. 753: after the employee completes and signs Form W-4, the employer keeps it in its records for at least 4 years, and it must be able to supply a hardcopy of an electronic Form W-4. An employer may set up an electronic system to receive Forms W-4 from its employees. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
-- Pub. 15 (2026), section 9: an employer may use a substitute version of Form W-4, but it must contain language identical to the official Form W-4 and meet current IRS rules for substitute forms, and when it is given to the employee all tables, instructions and worksheets from the current Form W-4 go with it. An employer can't accept a substitute Form W-4 developed by an employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027), section 9: an employer may use a substitute version of Form W-4, but it must contain language identical to the official Form W-4 and meet current IRS rules for substitute forms, and when it is given to the employee all tables, instructions and worksheets from the current Form W-4 go with it. An employer can't accept a substitute Form W-4 developed by an employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 How long the signed forms are kept, next to every other payroll record, is on [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 
@@ -178,7 +178,7 @@ The lines read ask for the forms or their details; none of them says the IRS req
 
 Publication 15 covers federal income tax only:
 
-- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 (2027) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 Square Payroll and Toast Payroll, above, both name state withholding information next to the federal Form W-4.
 
@@ -196,11 +196,11 @@ This page is about Form W-4, not about whether to change providers. The pages re
 
 ### Do employees need to fill out a new W-4 when we change payroll companies?
 
-IRS Publication 15 (2026), read on December 7, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
+IRS Publication 15 (2027), read on December 22, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
 
 ### Do employees need to fill out a new W-4 every year?
 
-No, by IRS Publication 15 (2026), read on December 7, 2026: a Form W-4 for 2025 or earlier years remains in effect for 2026 unless the employee gives a 2026 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
+No, by IRS Publication 15 (2027), read on December 22, 2026: a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives a 2027 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
 
 ### Does a W-4 expire?
 
@@ -208,7 +208,7 @@ Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: 
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
@@ -266,7 +266,7 @@ The two state pages allow the change to be shown on the next wage statement inst
 
 Gusto and SurePayroll, below, both name a new employee account or self-service portal for pay stubs and tax forms after a switch. The IRS rules on electronic Forms W-2 require consent and a set of disclosures, and a Treasury regulation names a new consent when the hardware or software needed to reach the form changes:
 
-- Publication 15-A (2026) says an employer may set up a system to furnish Forms W-2 electronically. Each employee taking part must consent, electronically or on paper, and the employer must notify the employee of all hardware and software requirements to receive the form. A Form W-2 may not be sent electronically to an employee who has not consented or who has revoked consent. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+- Publication 15-A (2027) says an employer may set up a system to furnish Forms W-2 electronically. Each employee taking part must consent, electronically or on paper, and the employer must notify the employee of all hardware and software requirements to receive the form. A Form W-2 may not be sent electronically to an employee who has not consented or who has revoked consent. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Publication 15-A lists what the employer must tell employees in a clear and conspicuous statement before furnishing Forms W-2 electronically: that a paper form comes if they do not consent; the scope and duration of the consent; how to get a paper copy; how to withdraw consent; when electronic forms will stop (for example, at termination of employment); how to update contact information; and any change to the employer's contact information. Electronic Forms W-2 are due by the same date as paper ones. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Regulations section 31.6051-1(j)(2)(iii): if a change in the hardware or software needed to access an electronic Form W-2 creates a material risk that the employee cannot access it, the furnisher must, before the change, give the employee a notice describing the revised hardware and software and saying a new consent is needed; after the change it must obtain a new consent or confirmation of consent. Source: [Treasury regulation (26 CFR), ecfr.gov/current/title-26/section-31.6051-1](https://www.ecfr.gov/current/title-26/section-31.6051-1).
 
@@ -347,7 +347,7 @@ IRS Publication 15-A, read on December 8, 2026, says each employee must consent 
 - [CA Labor Commissioner: Paydays, pay periods and final wages FAQ](https://www.dir.ca.gov/dlse/faq_paydays.htm)
 - [New York State Department of Labor: Wage Theft Prevention Act FAQ (PDF)](https://dol.ny.gov/system/files/documents/2021/03/wage-theft-prevention-act-frequently-asked-questions_0.pdf)
 - [U.S. Department of Labor: State payday requirements](https://www.dol.gov/agencies/whd/state/payday)
-- [IRS: Publication 15-A (2026), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
+- [IRS: Publication 15-A (2027), Employer's Supplemental Tax Guide](https://www.irs.gov/publications/p15a)
 - [eCFR: 26 CFR 31.6051-1, Statements for employees](https://www.ecfr.gov/current/title-26/section-31.6051-1)
 - [CFPB: Regulation E, 12 CFR 1005.10](https://www.consumerfinance.gov/rules-policy/regulations/1005/10/)
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
@@ -780,7 +780,7 @@ So with a certified PEO the bases do not restart for a work site employee, in ei
 
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 - The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 Whether a base restarts decides whether pay from earlier in the year counts toward it.
 
@@ -810,7 +810,7 @@ So for a PEO that is not certified, the IRS pages read leave the question open. 
 
 The CPEO regulation uses the words predecessor and successor. On the IRS pages read, those words belong to the rule for a business that is bought during the year:
 
-- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $190,300 ($192,300 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - FUTA: a successor employer may count wages the predecessor paid to continuing employees toward the $7,000 base only if the predecessor was a FUTA employer required to file Form 940. Example: $5,000 by predecessor plus $3,000 gives $1,000 over the base. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 
 ## Forms follow the same line
@@ -1010,7 +1010,7 @@ That is a different case from a change of payroll provider.
 
 - The contribution and benefit base (taxable maximum) for 2026 is $184,500. Source: [SSA, ssa.gov/oact/cola/cbb.html](https://www.ssa.gov/oact/cola/cbb.html).
 - General rule in IRS's CPEO regulation preamble: the annual wage base applies employer by employer. Only pay an employee received from the same employer counts toward that employer's base, unless the predecessor-successor rule applies. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
-- Pub. 15 (2026): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $182,500 ($184,500 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027): when an acquisition meets the requirements, predecessor wages count toward the successor's social security wage base and the $200,000 Additional Medicare Tax threshold. Example: $2,000 paid before purchase leaves $190,300 ($192,300 minus $2,000). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Entering a CPEO contract for a work site employee: the customer is treated as predecessor and the CPEO as successor for the social security and FUTA wage bases, so wages already paid that year carry over. On termination the roles reverse. Source: [IRS, irs.gov/irb/2019-24_IRB](https://www.irs.gov/irb/2019-24_IRB).
 
 The base for each year from 2023 to 2027 is on [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/)

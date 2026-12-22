@@ -6,9 +6,9 @@ group: basics
 checked: 2026-12-04
 description: What IRS pages say an employer does to pay employees: the forms before the first paycheck, what is withheld each payday, and where the tax goes.
 ---
-On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
-This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4 or December 22, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Before the first paycheck
 
@@ -26,6 +26,7 @@ Still hiring for the role? [Aethel](https://aethel.pro/for-companies) gives cand
 
 - {{official:each_payday,0}}
 - {{official:each_payday,1}}
+- {{official:employer_tax_rates_2027,0}}
 - {{official:employer_tax_rates,0}}
 - {{official:employer_tax_rates,1}}
 - {{official:each_payday,2}}
@@ -87,15 +88,15 @@ IRS pages read on December 4, 2026 list these steps before the first wage paymen
 
 ### What do I have to take out of an employee's paycheck?
 
-IRS Publication 15 (2026), read on December 4, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $184,500 in 2026; Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
+IRS Publication 15 (2027), read on December 22, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $192,300 in 2027 ($184,500 in 2026); Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
 
 ### Can I pay employees by check, cash or direct deposit?
 
-IRS Publication 15 (2026), read on December 4, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
+IRS Publication 15 (2027), read on December 22, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)

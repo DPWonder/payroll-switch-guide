@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/nanny-payroll/
 Checked: 2026-12-07
+Updated: 2026-12-22
 
 On December 7, 2026, IRS Publication 926 (2026) said a household employer that pays one household employee, such as a nanny, cash wages of $3,000 or more in 2026 withholds and pays social security and Medicare taxes of 15.3% of cash wages, 7.65% from each side, and one that pays household employees $1,000 or more in cash wages in any calendar quarter of 2025 or 2026 pays FUTA tax on the first $7,000 of each employee's wages ([IRS, Publication 926 (2026)](https://www.irs.gov/publications/p926)).
 
@@ -15,6 +16,8 @@ Nanny payroll is ordinary payroll run by a family instead of a business: the IRS
 | Less than $3,000 in cash wages in 2026 to that employee | None of the wages are social security or Medicare wages | [IRS, Pub. 926](https://www.irs.gov/publications/p926) |
 | $1,000 or more in total cash wages in any calendar quarter of 2025 or 2026 | FUTA tax of 6% on cash wages up to $7,000 per employee a year, paid by the employer, not withheld | [IRS, Pub. 926, Table 1](https://www.irs.gov/publications/p926) |
 | Any wages, when the employee asks and the employer agrees | Federal income tax withholding, from a completed Form W-4; not required otherwise | [IRS, Pub. 926](https://www.irs.gov/publications/p926) |
+
+**For 2027 the $3,000 becomes $3,100.** Publication 15 (2027), the IRS employer's tax guide for use in 2027, is posted. Its What's New says social security and Medicare taxes apply to the wages of household workers paid $3,100 or more in cash wages in 2027 and to election workers paid $2,700 or more. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 The readings behind the table:
 

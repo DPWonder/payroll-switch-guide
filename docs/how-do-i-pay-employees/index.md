@@ -4,9 +4,9 @@ Source: https://payrollswitchguide.com/how-do-i-pay-employees/
 Checked: 2026-12-04
 Updated: 2026-12-22
 
-On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
-This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4 or December 22, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Before the first paycheck
 
@@ -24,7 +24,8 @@ Still hiring for the role? [Aethel](https://aethel.pro/for-companies) gives cand
 
 - Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
-- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -33,7 +34,7 @@ The rates and wage bases for each year, in one table, are on [How much are payro
 ## What the employer pays on top of the wages
 
 - Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
 
 More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
@@ -47,7 +48,7 @@ More on each tax is on [What payroll taxes does an employer pay?](https://payrol
 
 ## Check, cash or direct deposit
 
-- Not stated. Pub. 15 (2026) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 (2027) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 The federal tax pages read for this page deal with the tax on wages, not with the form the payment takes. The U.S. Department of Labor's pages could not be read on December 4, 2026, so this page gives nothing from them.
 
@@ -85,15 +86,15 @@ IRS pages read on December 4, 2026 list these steps before the first wage paymen
 
 ### What do I have to take out of an employee's paycheck?
 
-IRS Publication 15 (2026), read on December 4, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $184,500 in 2026; Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
+IRS Publication 15 (2027), read on December 22, 2026, lists federal income tax, figured from the employee's Form W-4 and Publication 15-T; social security tax at 6.2% of wages up to $192,300 in 2027 ($184,500 in 2026); Medicare tax at 1.45% of all wages; and a 0.9% Additional Medicare Tax on wages above $200,000 in the calendar year. For state or local income tax it says to contact the state or local tax department.
 
 ### Can I pay employees by check, cash or direct deposit?
 
-IRS Publication 15 (2026), read on December 4, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
+IRS Publication 15 (2027), read on December 22, 2026, does not say how wages must be paid. It says wages subject to federal employment taxes include pay in cash or in other forms, and that for those taxes it does not matter how the payments are measured or made.
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)

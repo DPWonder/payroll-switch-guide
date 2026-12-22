@@ -84,7 +84,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 - Bank account verification with the new provider.
 - State tax account numbers and rates, which the new provider needs before it can file.
 - Your own access to federal tax deposits, if you want to check them yourself: EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
-- Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 ## Who should not switch now
 

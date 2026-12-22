@@ -118,5 +118,5 @@ By February 1, 2027 for 2026 wages. The 2026 instructions, read on {{oday:w2_due
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Topic no. 752, Filing Forms W-2 and W-3](https://www.irs.gov/taxtopics/tc752)
 - [IRS: Topic no. 154, Form W-2 and Form 1099-R (what to do if incorrect or not received)](https://www.irs.gov/taxtopics/tc154)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)]({{site}}data/official.csv)

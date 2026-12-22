@@ -59,9 +59,9 @@ Providers whose pages did not state this when read: TriNet.
 
 A payroll service provider files under your own employer identification number, so the year's wages are one employer's wages, whichever system paid them. The new system can only stop or start a tax at the right point if it knows what was paid before it:
 
-- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2027 reach $192,300, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. The 2026 edition says the same with $184,500 for tax year 2026. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- For 2026 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base limit may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 At year end the Forms W-2 for the whole year have to agree with the four quarterly Forms 941, including the quarters the old provider filed. The IRS instructions for Forms W-2 and W-3, read on December 8, 2026, say:
 

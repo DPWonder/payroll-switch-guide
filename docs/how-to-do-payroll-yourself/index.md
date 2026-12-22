@@ -2,9 +2,9 @@
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
-Updated: 2026-12-08
+Updated: 2026-12-22
 
-On December 4, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
 None of the official pages read treats doing payroll yourself as a separate set of rules: the duties are the employer's, with or without a payroll service. This page puts those duties in the order they come up, each with the official page that states it, read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -30,7 +30,8 @@ None of the official pages read treats doing payroll yourself as a separate set 
 
 - Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
-- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
@@ -41,7 +42,7 @@ The rates and wage bases for each year are on [How much are payroll taxes?](http
 - All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - A new employer that indicated a federal tax obligation when it asked for its EIN is pre-enrolled in EFTPS. It is mailed an EFTPS personal identification number (PIN) with instructions for activating it. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - A new employer's tax liability for any lookback quarter before it started the business is treated as zero, so a Form 941 filer is a monthly schedule depositor for its first calendar year, unless the $100,000 next-day deposit rule applies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2026 is July 1, 2024 to June 30, 2025. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - No deposit is required when Form 941 total tax for the current quarter or for the prior quarter is less than $2,500 and no $100,000 next-day deposit obligation arose in the current quarter: the tax may be paid with a timely filed Form 941 without penalty. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -99,7 +100,7 @@ Nothing in the IRS pages read on December 4, 2026 requires a payroll service. Pu
 
 ## Sources
 
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Businesses with employees](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees)
 - [IRS: Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)

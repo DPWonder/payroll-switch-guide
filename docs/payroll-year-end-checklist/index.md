@@ -57,7 +57,7 @@ The last day to send the first payroll of 2027 at a new provider is on [Is it to
 
 ## Before the last payday of 2026
 
-- Pub. 15 (2026) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2026 reach $184,500, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15 (2027) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2027 reach $192,300, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. The 2026 edition says the same with $184,500 for tax year 2026. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - The IRS due-dates page puts the three deposit rules side by side: monthly, by the 15th day of the following month; semi-weekly, by the following Wednesday or Friday depending on the payday; and by the next business day once $100,000 or more in taxes accumulates on any day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
 - Deposit due dates are often different from return due dates, and depositing the taxes does not report them or remove the duty to file a return. A deposit date that falls on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/employm...](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates).
@@ -83,8 +83,8 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 ## What changes for 2027
 
 - SSA's notice published October 26, 2026 sets the Social Security (OASDI) contribution and benefit base at $192,300 for pay received in 2027, up from the current base of $184,500. The base is the most annual earnings on which the tax is paid. Source: [SSA, federalregister.gov/documents/2026/10/26/2026-21796/cost-...](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027).
-- Not stated. Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- The final Pub. 15 for 2027 was not posted yet (irs.gov/publications/p15 was the 2026 edition). An early-release DRAFT marked 'For use in 2027' shows a social security wage base limit of $192,300; IRS says drafts may change. Source: [IRS, irs.gov/pub/irs-dft/p15--dft.pdf](https://www.irs.gov/pub/irs-dft/p15--dft.pdf).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Publication 15 (2027), the IRS employer's tax guide for use in 2027, is posted. Its What's New says social security and Medicare taxes apply to the wages of household workers paid $3,100 or more in cash wages in 2027 and to election workers paid $2,700 or more. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
 - For an employer that has filed only Form 941, the lookback period is the 12 months from July 1 of the second preceding year to June 30 of the prior year. Taxes of $50,000 or less reported in that period mean monthly deposits; more than $50,000, semiweekly. Source: [IRS, irs.gov/taxtopics/tc757](https://www.irs.gov/taxtopics/tc757).
 
@@ -122,7 +122,7 @@ For employees paid by direct deposit on Thursday, December 31, 2026, it depends 
 
 ### What payroll figures change for 2027?
 
-The Social Security Administration's notice in the Federal Register of October 26, 2026 sets the social security wage base at $192,300 for pay received in 2027, up from $184,500. The IRS pages read on December 4, 2026 were still the 2026 texts and gave no 2027 social security, Medicare or FUTA rate.
+The Social Security Administration's notice in the Federal Register of October 26, 2026 sets the social security wage base at $192,300 for pay received in 2027, up from $184,500. IRS Publication 15 (2027), read on December 22, 2026, gives the same wage base and a social security rate of 6.2% and a Medicare rate of 1.45%, each for the employer and the employee, and a FUTA rate of 6.0% for 2027.
 
 ### Does the deposit schedule change at the start of the year?
 
@@ -137,7 +137,7 @@ It can. The IRS page on depositing employment taxes, read on December 4, 2026, s
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
 - [IRS: Topic no. 757, Forms 941 and 944, deposit requirements](https://www.irs.gov/taxtopics/tc757)
-- [IRS: Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 

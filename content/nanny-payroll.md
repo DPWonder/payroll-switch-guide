@@ -20,6 +20,8 @@ Nanny payroll is ordinary payroll run by a family instead of a business: the IRS
 | $1,000 or more in total cash wages in any calendar quarter of 2025 or 2026 | FUTA tax of 6% on cash wages up to $7,000 per employee a year, paid by the employer, not withheld | [IRS, Pub. 926, Table 1](https://www.irs.gov/publications/p926) |
 | Any wages, when the employee asks and the employer agrees | Federal income tax withholding, from a completed Form W-4; not required otherwise | [IRS, Pub. 926](https://www.irs.gov/publications/p926) |
 
+**For 2027 the $3,000 becomes $3,100.** {{official:pub15_2027,0}}
+
 The readings behind the table:
 
 - {{official:household_ss_medicare,0}}
