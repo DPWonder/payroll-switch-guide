@@ -3,16 +3,17 @@ title: Privacy policy
 seo_title: Privacy policy | Payroll Switch Guide
 slug: privacy
 type: site
-checked: 2026-12-09
+checked: 2026-12-21
 description: What Payroll Switch Guide collects about a visit, which outside services handle it, and how to reach the site's team about it.
 ---
-This policy covers payrollswitchguide.com. It was last changed on December 9, 2026. If it changes, the date above changes with it.
+This policy covers payrollswitchguide.com. It was last changed on December 21, 2026. If it changes, the date above changes with it.
 
 ## What this site collects
 
 - **Visit counts.** Since December 2, 2026 the site counts visits with Google Analytics. It sets two cookies, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number, not a name or an email address. The count covers which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, and presses on a button that leads to a provider's own site.
 - **The one-question form.** The foot of every page links to a [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform) form that asks what the page did not answer. It asks for no name and no email address. What is typed there, and the address of the page it was opened from, go to a spreadsheet only this site's team reads.
-- **Email you send us.** If you write to team@payrollswitchguide.com, the message is kept so it can be answered, and is not added to any mailing list. This site sends no newsletters and no marketing email.
+- **Email you send us.** If you write to team@payrollswitchguide.com, the message is kept so it can be answered, and is not added to any mailing list.
+- **Email we send.** From December 22, 2026 we may write once to a bookkeeping or accounting firm, at the address it publishes on its own website, to point to a page here. If it answers "no thanks", we do not write again. We keep the firm's name, that address and the date, so that nobody is written to twice. This site sends no newsletters.
 
 The site has no accounts, no sign-up and no payment forms, and it shows no ads.
 
@@ -31,4 +32,4 @@ Switch on Do Not Track or Global Privacy Control in your browser and the site do
 
 ## Questions or deletion
 
-Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com). To have an email you sent us or a form answer deleted, say which, and it is deleted.
+Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com). To have an email you sent us or a form answer deleted, say which, and it is deleted. A firm we wrote to can ask the same; we then keep only its address, on the list of those we do not write to.
