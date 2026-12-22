@@ -26,6 +26,8 @@ None of the official pages read treats doing payroll yourself as a separate set 
 - The employer is required to get each employee's name and social security number and to enter them on Form W-2. Pub. 15 says to ask to see the social security card, but the employee is not required to show it if it is not available. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - All 50 states and most territories have a new hire registry, and an employer is required to report each new employee to its state's registry. Many states accept a copy of Form W-4 with the employer's information added. This Pub. 15 paragraph gives no deadline and points to acf.gov/css/employers. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
+New employees in 2027 fill in the 2027 form: [what changed on Form W-4, and who has to give a new one](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 ## Step 3: each payday, figure the pay and withhold
 
 - Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).

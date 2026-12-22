@@ -38,7 +38,7 @@ Sources: [IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf) an
 |---|---|---|
 | An employee with a Form W-4 on file who changes nothing | No new form: one for 2026 or earlier years remains in effect for 2027 | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | A new employee | The 2027 form, signed, when they start work; effective with the first wage payment | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
-| An employee who claimed exemption from withholding for 2026 | A new form by February 16, 2027 to stay exempt; February 15 is a holiday that year | [IRS, Form W-4 (2026)](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf), [Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+| An employee who claimed exemption from withholding for 2026 | A new form by February 16, 2027 to stay exempt; February 15 is a holiday that year. Without it, you begin withholding on February 17 | [IRS, Form W-4 (2026)](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf), [Pub. 509 (2027)](https://www.irs.gov/publications/p509) |
 | An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
 | Your payroll provider changes | None of the IRS pages read names it as a reason for a new form | The next section |
@@ -50,6 +50,7 @@ Sources: [IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf) an
 The readings behind the table:
 
 - {{official:w4_new_hire_2027,0}}
+- {{official:calendar_2027,5}}
 - {{official:w4_exempt,0}}
 - {{official:w4_invalid,0}}
 - {{official:w4_lock_in,0}}
@@ -133,6 +134,7 @@ Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: 
 - [IRS: Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf)
 - [IRS: Form W-4 (2026), PDF](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf)
 - [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
+- [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)

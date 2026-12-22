@@ -26,6 +26,8 @@ This page sets out what US government pages say about paying employees: what has
 
 Still hiring for the role? [Aethel](https://aethel.pro/for-companies) gives candidates one link to a first interview with an AI interviewer, and an employer can add up to three must-ask questions. On December 21, 2026 its page said the first 2 interviews are free, with no card. Some places have laws on using AI in hiring; Aethel lists them on [its AI hiring laws page](https://aethel.pro/hire/law-compliance). Aethel and this site have the same owner.
 
+New employees in 2027 fill in the 2027 form: [what changed on Form W-4, and who has to give a new one](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 ## What comes out of each paycheck
 
 - Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
@@ -329,6 +331,8 @@ None of the official pages read treats doing payroll yourself as a separate set 
 - Form I-9 is not filed with USCIS or ICE. The employer keeps a completed Form I-9 for each person on its payroll who must complete one, for three years after the date of hire or one year after employment ends, whichever is later, and shows it to authorized government officials on request. Source: [USCIS, uscis.gov/i-9](https://www.uscis.gov/i-9).
 - The employer is required to get each employee's name and social security number and to enter them on Form W-2. Pub. 15 says to ask to see the social security card, but the employee is not required to show it if it is not available. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - All 50 states and most territories have a new hire registry, and an employer is required to report each new employee to its state's registry. Many states accept a copy of Form W-4 with the employer's information added. This Pub. 15 paragraph gives no deadline and points to acf.gov/css/employers. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+New employees in 2027 fill in the 2027 form: [what changed on Form W-4, and who has to give a new one](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 
 ## Step 3: each payday, figure the pay and withhold
 
@@ -644,7 +648,7 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
 - For an employer that has filed only Form 941, the lookback period is the 12 months from July 1 of the second preceding year to June 30 of the prior year. Taxes of $50,000 or less reported in that period mean monthly deposits; more than $50,000, semiweekly. Source: [IRS, irs.gov/taxtopics/tc757](https://www.irs.gov/taxtopics/tc757).
 
-Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/). The 2027 wage base is on [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/) The 2026 rates are on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) The 2027 wage base is on [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/) The 2026 rates are on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## Records to keep after year-end
 
@@ -1156,6 +1160,8 @@ IRS Publication 509 (2027), Tax Calendars, read on December 22, 2026, prints the
 
 Monthly schedule depositors' dates in the same calendar: January 15, February 16, March 15, April 15, May 17, June 15, July 15, August 16, September 15, October 15, November 15 and December 15, each for the payments made in the month before. Semiweekly schedule depositors use Table 2 of the publication instead. The 2027 calendar lists no Form 941 date for the fourth quarter of 2027.
 
+February 17 is the day to begin withholding income tax for an employee who claimed exemption in 2026 and gave no new form. [What changed on the 2027 Form W-4, and who has to give a new one](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/pub/irs-pdf/p509.pdf), Employer's Tax Calendar, and the [web version](https://www.irs.gov/publications/p509), read December 22, 2026. The readings behind the table:
 
 - Pub. 509 (2027), Employer's Tax Calendar: file Form 941 for the fourth quarter of 2026 by February 1, 2027; for the first quarter of 2027 by April 30; for the second quarter of 2027 by August 2; and for the third quarter of 2027 by November 1. Each entry says that if the tax for the quarter was deposited "timely, properly, and in full", the return may be filed by February 10, May 10, August 10 or November 10. The 2027 calendar lists no Form 941 date for the fourth quarter of 2027. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
@@ -1163,6 +1169,7 @@ Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/p
 - Pub. 509 (2027), Employer's Tax Calendar: "If the monthly deposit rule applies, deposit the tax" (social security, Medicare and withheld income tax) on January 15 for payments made in December 2026, then on February 16, March 15, April 15, May 17, June 15, July 15, August 16, September 15, October 15, November 15 and December 15, 2027, each for the payments made in the month before. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
 - Pub. 509 (2027), Employer's Tax Calendar, federal unemployment (FUTA) tax: "Deposit the tax owed through March if more than $500" by April 30, 2027; the tax owed through June by August 2; and the tax owed through September by November 1. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
 - Pub. 509 (2027): "The calendars provided in this publication make the adjustments for Saturdays, Sundays, and legal holidays." A semiweekly schedule depositor uses Table 2 near the end of the publication for its deposit dates, but "if you accumulate $100,000 or more of taxes on any day during a deposit period, you must deposit the tax by the next business day instead of the date shown in Table 2". Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
+- Pub. 509 (2027), Employer's Tax Calendar, February 17, 2027, all employers: "Begin withholding income tax from the pay of any employee who claimed exemption from withholding in 2026, but didn't give you Form W-4 to continue the exemption this year." Its calendar for individuals gives February 16 as the last day for that new form. Source: [IRS, irs.gov/pub/irs-pdf/p509.pdf](https://www.irs.gov/pub/irs-pdf/p509.pdf).
 
 ## Bank holidays in 2027: which days can direct deposit not arrive?
 

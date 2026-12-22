@@ -28,6 +28,8 @@ None of the official pages read treats doing payroll yourself as a separate set 
 - {{official:before_first_paycheck,6}}
 - {{official:before_first_paycheck,7}}
 
+New employees in 2027 fill in the 2027 form: [what changed on Form W-4, and who has to give a new one](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 ## Step 3: each payday, figure the pay and withhold
 
 - {{official:each_payday,0}}

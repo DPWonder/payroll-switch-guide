@@ -20,6 +20,8 @@ This page sets out what US government pages say about paying employees: what has
 
 Still hiring for the role? [Aethel](https://aethel.pro/for-companies) gives candidates one link to a first interview with an AI interviewer, and an employer can add up to three must-ask questions. On December 21, 2026 its page said the first 2 interviews are free, with no card. Some places have laws on using AI in hiring; Aethel lists them on [its AI hiring laws page](https://aethel.pro/hire/law-compliance). Aethel and this site have the same owner.
 
+New employees in 2027 fill in the 2027 form: [what changed on Form W-4, and who has to give a new one](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 ## What comes out of each paycheck
 
 - Pub. 15's checklist gives three jobs for each payday: withhold federal income tax based on each employee's Form W-4; withhold the employee's share of social security and Medicare taxes; and deposit the withheld tax together with the employer's social security and Medicare taxes. The deposit's due date generally depends on the deposit schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).

@@ -26,6 +26,8 @@ IRS Publication 509 (2027), Tax Calendars, read on {{oday:calendar_2027,0}}, pri
 
 Monthly schedule depositors' dates in the same calendar: January 15, February 16, March 15, April 15, May 17, June 15, July 15, August 16, September 15, October 15, November 15 and December 15, each for the payments made in the month before. Semiweekly schedule depositors use Table 2 of the publication instead. The 2027 calendar lists no Form 941 date for the fourth quarter of 2027.
 
+February 17 is the day to begin withholding income tax for an employee who claimed exemption in 2026 and gave no new form. [What changed on the 2027 Form W-4, and who has to give a new one](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
+
 Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/pub/irs-pdf/p509.pdf), Employer's Tax Calendar, and the [web version](https://www.irs.gov/publications/p509), read {{oday:calendar_2027,0}}. The readings behind the table:
 
 - {{official:calendar_2027,0}}
@@ -33,6 +35,7 @@ Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/p
 - {{official:calendar_2027,2}}
 - {{official:calendar_2027,3}}
 - {{official:calendar_2027,4}}
+- {{official:calendar_2027,5}}
 
 ## Bank holidays in 2027: which days can direct deposit not arrive?
 

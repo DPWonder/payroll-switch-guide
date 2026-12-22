@@ -99,7 +99,7 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 - {{official:deposit_basics,0}}
 - {{official:deposit_basics,1}}
 
-Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). The 2027 wage base is on [What is the Social Security wage base for 2027?](/social-security-wage-base-2027/) The 2026 rates are on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
+Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) The 2027 wage base is on [What is the Social Security wage base for 2027?](/social-security-wage-base-2027/) The 2026 rates are on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
 
 ## Records to keep after year-end
 
