@@ -605,6 +605,12 @@ if "--built" in sys.argv:
     sm = (docs / "sitemap.xml").read_text() if (docs / "sitemap.xml").exists() else ""
     llms = (docs / "llms.txt").read_text() if (docs / "llms.txt").exists() else ""
     LLMS_FULL = (docs / "llms-full.txt").read_text() if (docs / "llms-full.txt").exists() else ""
+    squeeze = lambda s: re.sub(r"\s+", " ", build.html.unescape(s)).strip()
+    READINGS = {}                       # what a reading says -> the pages it was read on
+    for r in [r for by in [*build.FACTS.values(), build.OFFICIAL] for rs in by.values() for r in rs]:
+        said = squeeze(r.get("value") or r.get("fact") or "").rstrip(".")
+        if len(said) >= 70 and r["url"].startswith("http"):
+            READINGS.setdefault(said, set()).add(r["url"])
     if len(llms.encode()) > 20000:
         problems.append(f"llms.txt is {len(llms.encode()) // 1000} KB (20 KB at most)")
     for p in pages:
@@ -650,13 +656,13 @@ if "--built" in sys.argv:
             if not re.search(r"may (?:pay this site a fee|earn a fee)", near):
                 problems.append(f"{p['slug']}: a sponsored link has no disclosure within 300 characters after it")
                 break
-        # 12-22: a row of the offers table links every page its facts were read on, not only the first (Gusto's came from four)
-        if p["slug"] == "offers":
-            for q in build.PROVIDERS:
-                now = build.rows(q["slug"], "current_offer", True)
-                for u in dict.fromkeys(r["url"] for r in now + (build.rows(q["slug"], "offer_terms", True) if now else [])):
-                    if f'href="{build.html.escape(u)}"' not in h:
-                        problems.append(f"offers: {q['name']}'s row does not link {u}, where one of its facts was read")
+        # 12-22: a reading that stands word for word on a page has the page it was read on linked there. The offers table named only the first of
+        # up to four, and one quick answer none. Readings of 70 characters and more; the same words read on two pages: one of them is enough.
+        words = squeeze(re.sub(r"<[^>]+>", "", re.sub(r"</(?:td|th|p|li|h\d|div|tr)>", " ", re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", h))))
+        linked = {build.html.unescape(u) for u in re.findall(r'href="([^"]+)"', h)}
+        for said, urls in READINGS.items():
+            if said in words and not urls & linked:
+                problems.append(f"{p['slug']}: prints a reading without a link to its page: {said[:70]}... ({sorted(urls)[0]})")
         # 12-22: a business that signs up through Gusto's referral link could lose its free months; the condition stands on every page with that link
         for k in build.REFEREE_LIMIT:
             if build.referee_limit(k) and build.LINKS[k]["url"] in h and "cannot be combined unless otherwise indicated" not in h:

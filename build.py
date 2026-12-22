@@ -305,7 +305,7 @@ def leaving_said(slug):
         raise SystemExit(f"SEARCHED_AS: {slug} has no leaving rows")
     d = long(max(r["date_read"] for r in every))
     if stated:
-        return f"On leaving, {n}'s own page, read {days_long(stated[:2])}, said: " + " ".join(sentence(r["value"]) for r in stated[:2])
+        return f"On leaving {n}, read {days_long(stated[:2])}: " + " ".join(sentence(r["value"]) for r in stated[:2]) + f" Source: {srcs(stated[:2])}."
     return (f"{n}'s own pages, read {d}, did not state how to cancel or what notice it asks; ask {n} directly "
             f"([{n} on this site](/switch-to-{slug}/)).")
 
