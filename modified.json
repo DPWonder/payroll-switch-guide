@@ -204,8 +204,8 @@
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
-  "hash": "5551b45fed542120628e1eb37aa977a8",
-  "modified": "2026-12-21T22:17:35-08:00"
+  "hash": "b153963f74c81fa050276c44eb8147ed",
+  "modified": "2026-12-21T22:35:31-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "d92d90e65c084484f5e83933746f9d04",
@@ -676,11 +676,11 @@
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-payroll-before-january-1": {
-  "hash": "9bf91f989f7280d5d414eac638d23e2f",
+  "hash": "edc16c4e87ba3bd2dcd05804bef24605",
   "modified": "2026-12-21T14:10:09-08:00"
  },
  "switch-payroll-providers-in-first-quarter": {
-  "hash": "ab42fbd1c1647bbe0f7cb0aa1730f70b",
+  "hash": "352314b1a78e43725853b95755463aa4",
   "modified": "2026-12-21T22:06:10-08:00"
  },
  "switch-payroll-to-start-april-1": {
@@ -708,11 +708,11 @@
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "switch-to-gusto": {
-  "hash": "f0223db1739b3797e80c4d562409c360",
+  "hash": "848ae09ef841eba897dc5153e9ca777a",
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "switch-to-gusto-before-january-31": {
-  "hash": "c9ffc76ed7dcf7e804bd368eee4eb22b",
+  "hash": "fb850268b20620faf8cebf7015d1a57e",
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "switch-to-justworks": {
@@ -856,8 +856,8 @@
   "modified": "2026-12-19T11:34:46-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "4bb9446a32f95107b5a0cb989bfbf097",
-  "modified": "2026-12-21T22:17:35-08:00"
+  "hash": "2473ceae5cba115a1f4ca9de721b9cf1",
+  "modified": "2026-12-21T22:35:31-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
   "hash": "50fc3dd1d459a3d9fbbfe23536615a62",

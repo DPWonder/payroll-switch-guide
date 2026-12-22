@@ -6,16 +6,17 @@ type: question
 dated: reading
 checked: 2026-12-14
 button: planner
-description: What Rippling, Gusto, ADP and SurePayroll say about their own setup times and January 1 cutoffs, so you can judge from your own date.
+opening: answer
+description: {{jan:late_short}}
 ---
 
-On {{pday:rippling,time_stated}}, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked]({{site}}data/provider-facts.csv)). January 1, 2027 is a bank holiday, so what counts is the first January payday: [the dates by payday, provider by provider, are below](#first-january-payday). Whether a start is still possible also depends on the provider's own stated setup time, which each states differently. This page shows what four providers say; the [switch planner](/switch-planner/) sets every provider's stated time against your own first payroll date, and [the January 1 page](/when-to-switch-payroll-to-start-january-1/) counts the days left from the day it was built. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+{{jan:late}}. [The table by provider is just below](#first-january-payday). That is the latest day, for the bank setup and the payroll itself. The whole switch can take longer: the pages of these six give from under seven days ([Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read {{pday:gusto,time_stated}}) to at least one month of planning ([QuickBooks's blog](https://quickbooks.intuit.com/r/payroll/switching-providers/), read {{pday:quickbooks-payroll,time_stated}}). If that gives an earlier day, the earlier day counts. January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](/switch-planner/) sets every provider's stated time against your own date. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Is there still time before the first January 2027 payday? {#first-january-payday}
 
-Yes, by the times six providers publish, if each step is done by its last day. Depending on the provider, the last day to start is December 21 to 31 for a payday on January 8, and December 29 to January 8 for one on January 15. For January 5, some have passed.
+{{jan:table}}
 
-Each cell gives the last day to start the bank check (for Patriot, to apply for direct deposit) and to send payroll. "Passed": that day is over.
+First date in a cell: the last day to start the bank setup. Second: the last day to send payroll. "Passed": that day is over.
 
 | Provider | Payday Tuesday, January 5 | Payday Friday, January 8 | Payday Friday, January 15 | Times its own pages give |
 | --- | --- | --- | --- | --- |
@@ -28,7 +29,7 @@ Each cell gives the last day to start the bank check (for Patriot, to apply for 
 
 <!--paste-->
 
-**If a bank-check day has passed:** Gusto, OnPay, QuickBooks and Square also describe an instant bank link, which skips the bank test. The dates shown for Patriot already assume one.
+**Bank setup** is the bank check, in which the provider verifies the company's bank account; at Patriot it is the application for direct deposit. **If that day has passed:** Gusto, OnPay, QuickBooks and Square also describe an instant bank link, which skips the bank test. The dates shown for Patriot already assume one.
 
 **What each of the six charges:** the [payroll cost calculator](/payroll-cost-calculator/) works out their listed prices for the number of people paid.
 
@@ -36,7 +37,7 @@ All pages in the table were read December 21, 2026. Providers A to Z; this is a 
 
 A payday on January 1 is different. January 1, 2027 is a Friday and a Federal Reserve holiday ([Federal Reserve holiday schedule](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 21, 2026), so direct deposit does not arrive that day. OnPay's help page moves a January 1 check date to Thursday, December 31 ([OnPay's New Year's Day article](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), read December 21, 2026), and Paychex says a payroll moved to December 31 counts toward 2026 Forms W-2 ([Paychex's 2027 payroll calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar), read December 21, 2026). The first payday of 2027 is then the one after it.
 
-**These dates cover the bank and payroll steps only.** Company, tax account and employee details have to be in as well. [The January 1 page](/when-to-switch-payroll-to-start-january-1/) lists each provider's stated time for the whole setup. Counting back from a January 8 payday, two weeks (Gusto's offer page) is December 25, three weeks (the long end on Rippling's small-business page) is December 18 and four weeks (the long end in SurePayroll's switching article) is December 11. From a January 15 payday, the same three are January 1, December 25 and December 18.
+**Which date counts?** The earlier one. The table gives the latest day for the bank setup and the payroll itself. Company, tax account and employee details have to be in by then too, and most of the six give a time for all of it: Gusto under seven days on its switching page and two weeks on its offer page, OnPay a first payday at least one week away, Patriot a few days or weeks, QuickBooks at least one month of planning, SurePayroll two to four weeks (the last three as general advice, not as a promise about their own service). Square gives none. If a provider's time is longer than the days left, only that provider can confirm that your payday still works; ask for it in writing. [The January 1 page](/when-to-switch-payroll-to-start-january-1/) sets every provider's figure, with its source, against the next January payday.
 
 ADP, Paychex and Rippling are not in the table: the pages read do not say how many days before payday a new customer has to send payroll. Ask for that date in writing, for your own first payday.
 
@@ -56,7 +57,7 @@ Rippling's full year-end answer, with its own setup data: [Can I switch to Rippl
 
 {{pfacts:gusto,time_stated}}
 
-Gusto's pages read state no sign-up cutoff for a January 1 start. December 11, 2026 was the end of its free migration support offer, not a payroll start deadline, and its offer page read on December 12, 2026 had moved that offer to January 31, 2027: [Can I switch to Gusto before January 31, 2027?](/switch-to-gusto-before-january-31/)
+Gusto's pages read state no sign-up cutoff for a January 1 start. January 31, 2027 is the last day of its free migration support offer, not a start deadline: [Can I switch to Gusto before January 31, 2027?](/switch-to-gusto-before-january-31/)
 
 ## What ADP says about setup time
 
@@ -95,7 +96,7 @@ SurePayroll's December 31, 2026 offer and what a business needs to meet it: [Sur
 ## Sources
 
 - [Rippling: setup time and switching guide](https://www.rippling.com) (read {{pday:rippling,time_stated}})
-- [Gusto: switching page](https://gusto.com/product/switch-to-gusto) (read {{pday:gusto,time_stated}})
+- [Gusto: switching page](https://gusto.com/product/solutions/switch-providers) (read {{pday:gusto,time_stated}})
 - [ADP: setup and switching FAQ](https://www.adp.com) (read {{pday:adp,time_stated}})
 - [SurePayroll: switching guide](https://www.surepayroll.com) (read {{pday:surepayroll,time_stated}})
 - [All readings, with the page linked]({{site}}data/provider-facts.csv)

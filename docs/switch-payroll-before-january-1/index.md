@@ -9,9 +9,7 @@ For each provider's setup time and whether a January 1 start is still possible, 
 
 ## Gusto: migration offer extended to January 31, 2027
 
-Offer page updated to January 31, 2027 as the sign-up cutoff for free migration support. Page now says 'Switch to Gusto by January 31' and 'Start the new year with your account already set up.' The page says most switchers run their first Gusto payroll in January; creating an account by January 31 gets migration support and account set up before first payroll. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
-
-Not stated in the help centre: no hard sign-up cutoff for a January 1 start (the end-of-year article is for existing customers). Its guide says the first check date of a calendar year is often simplest, but year-end is busy so setup must begin early. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026.
+Gusto's offer ended on December 11, 2026, the date its own page gave. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026. No other offer is on file from Gusto's pages, last read December 21, 2026.
 
 New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 12, 2026.
 

@@ -187,8 +187,16 @@ for p in pages:
     if words < 300 or words > max_words:
         bad(f"{words} words (300 to {max_words})")
     first = body.split("\n\n", 1)[0]
-    if not re.match(r"On [A-Z][a-z]+ \d{1,2}(?:(?:, | and | to )(?:[A-Z][a-z]+ )?\d{1,2}(?!\d))*, \d{4}, ", first):
-        bad("first sentence is not a dated fact (must start 'On <Month D, YYYY>, ' or 'On <Month D and D, YYYY>, ')")
+    # Two ways to open. "opening: answer" in the front matter (owner, 2026-12-21): the first sentence answers the title and the day
+    # a source was read stands in brackets after it. An assistant had taken a reading day at the start of a sentence for a
+    # deadline and told its reader that this site "has inconsistent dates". The older way opens with "On <the day we read it>, ".
+    if p.get("opening") == "answer":
+        if re.match(r"(?:On|As of|In|By) (?:[A-Z][a-z]+ \d|\d)", first):
+            bad("marked 'opening: answer', but it starts with a date; the answer comes first, the day it was read last, in brackets")
+        if not re.search(r"\([^()]*(?:\([^()]*\)[^()]*)*\bread [A-Z][a-z]+ \d{1,2}[^()]*\)", first):
+            bad("marked 'opening: answer', but no source in its first paragraph says in brackets when it was read")
+    elif not re.match(r"On [A-Z][a-z]+ \d{1,2}(?:(?:, | and | to )(?:[A-Z][a-z]+ )?\d{1,2}(?!\d))*, \d{4}, ", first):
+        bad("first sentence is not a dated fact (must start 'On <Month D, YYYY>, ' or 'On <Month D and D, YYYY>, '), and the page is not marked 'opening: answer'")
     if "](http" not in first:
         bad("first paragraph does not link its source")
     if len(first.split()) < 14:
@@ -315,7 +323,7 @@ for p in pages:
 # and called ADP's offer date its "deadline for a January 1 start" beside "no January 1 cutoff". Four checks:
 #  1. no day count typed next to a month ("22 days from December 10", "Counted from December 9"): use {{j1:...}};
 #  2. a built "Counted from <date>" is the build day;
-#  3. a {{j1fit}} verdict on a provider's row never contradicts the switch planner at the same date (the planner's
+#  3. a {{j1fit}} (or {{p1fit}}, to the next January payday) verdict on a provider's row never contradicts the switch planner at the same date (the planner's
 #     longest stated days fit, but the row says No; or they do not fit, but the row says the long end fits);
 #  4. no sentence calls a dated cutoff a deadline for a January 1 start unless it says it is an offer's date.
 MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
@@ -335,18 +343,23 @@ for p in pages:
             problems.append(f"{p['slug']}: calls a dated cutoff a deadline for a January 1 start without saying whose offer it is: {sent[:110]!r}")
 _PLAN = {r["page"]: r for r in build.make_planner.planner()}
 _CAL = build.jan1_left()[0]
+_LEFT = {"j1fit": (build.JAN1, *build.jan1_left()), "p1fit": build.payday_left()}     # (the day counted to, calendar days, business days)
+_FIT = re.compile(r"\{\{(j1fit|p1fit):([^}]+)\}\}")
 for f in sorted((ROOT / "content").glob("*.md")):
     for line in f.read_text().splitlines():
         m = re.match(r"\| \[[^\]]+\]\(/([^/)]+)/\) \|", line)
         r = m and _PLAN.get(m.group(1))
-        if not r or r.get("max_days") is None or _CAL <= 0:
+        if not r or r.get("max_days") is None:
             continue
-        fits = r["max_days"] <= _CAL
-        for spec in re.findall(r"\{\{j1fit:([^}]+)\}\}", line):
-            v = build.jan1_fit(spec)
+        for kind, spec in _FIT.findall(line):
+            end, cal, _ = _LEFT[kind]
+            if cal <= 0:
+                continue
+            fits = r["max_days"] <= cal
+            v = build.jan1_fit(spec, _LEFT[kind])
             if (fits and v.startswith("No")) or (not fits and v.startswith(("Yes", "Short end yes; long end not"))):
-                problems.append(f"{f.stem}: {r['name']} row says {v!r} for January 1, but the switch planner's {r['max_days']} days "
-                                f"{'fit' if fits else 'do not fit'} in {_CAL}")
+                problems.append(f"{f.stem}: {r['name']} row says {v!r} for {end}, but the switch planner's {r['max_days']} days "
+                                f"{'fit' if fits else 'do not fit'} in {cal}")
 
 # SECOND READ (operator, 2026-12-14 2:27 PM): three more of the same kind. Each now has its own check:
 #  5. a sentence about the switch planner says only what planner.js does: never "the same count"; business days or
@@ -394,21 +407,21 @@ def _stated(t):
     return out
 for f in sorted((ROOT / "content").glob("*.md")):
     for line in f.read_text().splitlines():
-        if "{{j1fit:" not in line:
+        if not _FIT.search(line):
             continue
         row = line.startswith("| ")
-        scopes = [line] if row else [x for x in re.split(r"(?<=[.!?])\s+", line) if "{{j1fit:" in x]
+        scopes = [line] if row else [x for x in re.split(r"(?<=[.!?])\s+", line) if _FIT.search(x)]
         for sc in scopes:
             said = _stated(re.sub(r"\{\{[^}]+\}\}", " ", sc))
-            for spec in re.findall(r"\{\{j1fit:([^}]+)\}\}", sc):
+            for kind, spec in _FIT.findall(sc):
                 for end in spec.split(","):
                     if re.fullmatch(r"\d+b?d", end.strip()) and end.strip() not in said:
-                        problems.append(f"{f.stem}: {{{{j1fit:{spec}}}}} uses {end.strip()}, a number its {'row' if row else 'sentence'} does not state")
+                        problems.append(f"{f.stem}: {{{{{kind}:{spec}}}}} uses {end.strip()}, a number its {'row' if row else 'sentence'} does not state")
         m = re.match(r"\| \[[^\]]+\]\(/([^/)]+)/\) \|", line)
         r = m and _PLAN.get(m.group(1))
-        first = re.search(r"\{\{j1fit:([^}]+)\}\}", line)
+        first = _FIT.search(line)
         if r and first:
-            long_ = first.group(1).split(",")[1].strip()
+            long_ = first.group(2).split(",")[1].strip()
             want = f"{r['max_days']}d" if r.get("max_days") is not None else None
             if (want and long_ != want) or (not want and long_ not in ("?", "-")):
                 problems.append(f"{f.stem}: {r['name']} row's long end is {long_}, but the switch planner's longest days are {r.get('max_days')}")
@@ -422,13 +435,12 @@ for f in sorted((ROOT / "content").glob("*.md")):
 #  8c. its January 1 verdict agrees with make_planner.status() at the same calendar and business days;
 #  8d. planner.js's own status() gives the same verdict as make_planner.status() for every provider at a spread of
 #      dates (run in node), and never "no time" for a provider that carries a number.
-_BD = build.jan1_left()[1]
 _BYNAME = sorted(((pr["name"], pr["slug"]) for pr in build.PROVIDERS), key=lambda x: -len(x[0]))
 _PSLUG = {r["slug"]: r for r in _PLAN.values()}
 _SPECS = {}
 for f in sorted((ROOT / "content").glob("*.md")):
     for line in f.read_text().splitlines():
-        if "{{j1fit:" not in line:
+        if not _FIT.search(line):
             continue
         m = re.match(r"\| \[[^\]]+\]\(/([^/)]+)/\) \|", line)
         if m:
@@ -436,15 +448,15 @@ for f in sorted((ROOT / "content").glob("*.md")):
             scopes = [(r["slug"] if r else None, line)]
         else:
             scopes = []
-            for sc in (x for x in re.split(r"(?<=[.!?])\s+", line) if "{{j1fit:" in x):
+            for sc in (x for x in re.split(r"(?<=[.!?])\s+", line) if _FIT.search(x)):
                 plain = re.sub(r"\{\{[^}]+\}\}|\([^)]*\)", " ", sc)
                 named = {slug for name, slug in _BYNAME if re.search(rf"\b{re.escape(name)}\b", plain)}
                 scopes.append((named.pop() if len(named) == 1 else None, sc))
         for slug, sc in scopes:
-            first = re.search(r"\{\{j1fit:([^}]+)\}\}", sc)
+            first = _FIT.search(sc)
             if not slug or not first:
                 continue
-            spec = first.group(1).replace(" ", "")
+            spec = first.group(2).replace(" ", "")
             _SPECS.setdefault(slug, []).append((f.stem, spec))
             r = _PSLUG.get(slug)
             if not r:
@@ -453,11 +465,12 @@ for f in sorted((ROOT / "content").glob("*.md")):
             want = f"{r['max_days']}d" if r.get("max_days") is not None else None
             if (want and long_ != want) or (not want and long_ not in ("?", "-")):
                 problems.append(f"{f.stem}: {r['name']}'s long end is {long_} here, but the switch planner's longest days are {r.get('max_days')}")
-            if _CAL > 0:
-                st = build.make_planner.status(r, _CAL, _BD)
-                v = build.jan1_fit(spec)
+            end, cal, bd = _LEFT[first.group(1)]
+            if cal > 0:
+                st = build.make_planner.status(r, cal, bd)
+                v = build.jan1_fit(spec, _LEFT[first.group(1)])
                 if (st == "fits" and v.startswith("No")) or (st == "long" and v.startswith(("Yes", "Short end yes; long end not"))):
-                    problems.append(f"{f.stem}: {r['name']} says {v!r} for January 1, but the switch planner says {st!r} at {_CAL} days, {_BD} business days")
+                    problems.append(f"{f.stem}: {r['name']} says {v!r} for {end}, but the switch planner says {st!r} at {cal} days, {bd} business days")
 for slug, uses in _SPECS.items():
     if len({sp for _, sp in uses}) > 1:
         problems.append(f"{slug}: worked out with different numbers on different pages: " + "; ".join(f"{st} {sp}" for st, sp in uses))

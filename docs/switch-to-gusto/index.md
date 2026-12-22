@@ -55,9 +55,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ## Starting on January 1: any cutoff or date Gusto states
 
-Offer page updated to January 31, 2027 as the sign-up cutoff for free migration support. Page now says 'Switch to Gusto by January 31' and 'Start the new year with your account already set up.' The page says most switchers run their first Gusto payroll in January; creating an account by January 31 gets migration support and account set up before first payroll. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026.
-
-Not stated in the help centre: no hard sign-up cutoff for a January 1 start (the end-of-year article is for existing customers). Its guide says the first check date of a calendar year is often simplest, but year-end is busy so setup must begin early. Source: [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026.
+Gusto's offer ended on December 11, 2026, the date its own page gave. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 12, 2026. No other offer is on file from Gusto's pages, last read December 21, 2026.
 
 Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 

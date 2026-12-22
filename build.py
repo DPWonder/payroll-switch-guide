@@ -1581,6 +1581,22 @@ def jan1_left():
     return (JAN1 - TODAY).days, business_days(TODAY, JAN1 - timedelta(days=1))
 
 
+def payday_left():
+    """(the next of the Friday paydays January 8 and 15, 2027, calendar days to it, business days before it), from the build day.
+    January 1 is a bank holiday: a count to it said No where the payday table said there was still time (2026-12-21)."""
+    d = next((x for x in (date(2027, 1, 8), date(2027, 1, 15)) if x > TODAY), date(2027, 1, 15))
+    return d, (d - TODAY).days, business_days(TODAY, d - timedelta(days=1))
+
+
+def payday_token(arg):
+    """{{p1:day}} the payday counted to ("January 8"); {{p1:cal}} calendar days to it; {{p1:bd}} business days before it."""
+    d, cal, bd = payday_left()
+    out = {"day": d.strftime("%B %-d"), "cal": str(max(cal, 0)), "bd": str(max(bd, 0)), "from": long(TODAY.isoformat())}
+    if arg not in out:
+        raise SystemExit(f"{{{{p1:{arg}}}}}: unknown part")
+    return out[arg]
+
+
 def jan1_token(arg):
     """{{j1:from}} the build day; {{j1:cal}} calendar days to JAN1; {{j1:bd}} business days; {{j1:first}} the first of
     those business days; {{j1:off}} the bank holidays inside them, or 'no bank holiday'."""
@@ -1609,13 +1625,13 @@ def jan1_token(arg):
     return out[arg]
 
 
-def jan1_fit(spec):
+def jan1_fit(spec, to=None):
     """{{j1fit:<short>,<long>}}: does each end of a provider's own stated setup time fit in the days left to JAN1? An end
     is '<n>d' (calendar days), '<n>bd' (business days), '?' (stated with no number) or '-' (not stated). Worked out from
     the same count as {{j1:cal}} and {{j1:bd}}, so the column and the sentence above it cannot disagree."""
-    cal, bd = jan1_left()
+    end, cal, bd = to or (JAN1, *jan1_left())      # {{p1fit:...}} is the same question for the payday in payday_left()
     if cal <= 0:
-        return f"{long(JAN1.isoformat())} has passed"
+        return f"{long(end.isoformat())} has passed"
     ends = [x.strip() for x in spec.split(",")]
     if len(ends) != 2 or not all(re.fullmatch(r"\d+b?d|\?|-", x) for x in ends):
         raise SystemExit(f"{{{{j1fit:{spec}}}}}: needs two ends, each <n>d, <n>bd, ? or -")
@@ -1700,6 +1716,12 @@ def expand(body, pages_by_type):
             return jan1_token(arg)
         if kind == "j1fit":
             return jan1_fit(arg)
+        if kind == "p1":
+            return payday_token(arg)
+        if kind == "p1fit":
+            return jan1_fit(arg, payday_left())
+        if kind == "jan":
+            return jan_token(arg)
         if kind == "site":
             return SITE
         if kind == "official":
@@ -3106,6 +3128,94 @@ LAST_DAYS_JS = ("<script>(function(){var d=document,k=new Date(Date.now()-162e5)
                 "if(v.slice(0,2)===' (')n.nodeValue=' (passed; '+v.slice(2);else e.insertAdjacentText('afterend',' (passed)')});"
                 "d.querySelectorAll('[data-text]').forEach(function(e){e.setAttribute('data-text',e.getAttribute('data-text').replace(/\\[\\[(.+?)\\]\\]/g,"
                 "function(m,x){return x<k?' (passed)':''}))})})();</script>\n")
+
+
+# ---------------------------------------------------------------- the January answer, from the payday table itself (owner, 2026-12-21)
+# An assistant told a reader that this site "has inconsistent dates and wording": one page answered two headings down, the next
+# said only that there is no deadline, and a paragraph under the table counted a second set of days. Every sentence that names
+# the last days to start now comes from here, out of the table on JAN_PAGE, and moves by itself as days pass:
+#   {{jan:5}} {{jan:8}} {{jan:15}}      the days still open for that payday, over the six providers: "between December 23 and 31"
+#   {{jan:over5}}                       at how many of the six the last day for that payday is over, in words
+#   {{jan:late}} {{jan:when}}           the first sentence of the "too late" page and of the January 1 page (no full stop)
+#   {{jan:table}}                       the answer above the table itself, with January 5
+#   {{jan:late_short}} {{jan:when_short}}  the same, for the description lines
+JAN_PAGE = "is-it-too-late-to-switch-payroll-before-january-1"
+JAN_WORDS = ("none", "one", "two", "three", "four", "five", "six")
+
+
+def jan_open(day):
+    """(the last days to start that are still open for the payday on January <day>, how many providers have none left)."""
+    table = PASTE.search((ROOT / "content" / f"{JAN_PAGE}.md").read_text(encoding="utf-8")).group(1)
+    lines = [[c.strip() for c in ln.strip().strip("|").split("|")] for ln in table.strip().splitlines()]
+    col = next((i for i, c in enumerate(lines[0]) if re.fullmatch(rf"Payday \w+, January {day}", c)), None)
+    first = first_open_day()
+    if col is None:
+        if date(2027, 1, day) > first:
+            raise SystemExit(f"{{{{jan:{day}}}}}: the table on {JAN_PAGE} has no column for January {day}")
+        return [], len(lines) - 2
+    left, over = [], 0
+    for c in lines[2:]:
+        ok = [d for d in [_last_day(m) for m in _LASTDAY.finditer(c[col])][:-1] if d >= first]     # the last date is the day to send payroll
+        left += ok
+        over += not ok
+    return sorted(left), over
+
+
+def jan_token(arg):
+    f = lambda d: d.strftime("%B %-d")
+    def span(day, lead=True):
+        left, _ = jan_open(day)
+        if not left:
+            return ""
+        a, b = left[0], left[-1]
+        if a == b:
+            return ("on " if lead else "") + f(a)
+        end = str(b.day) if a.month == b.month else f(b)
+        return f"between {f(a)} and {end}" if lead else f"{f(a)} to {end}"
+    if arg in ("5", "8", "15"):
+        return span(int(arg))
+    if arg.startswith("over"):
+        return JAN_WORDS[jan_open(int(arg[4:]))[1]]
+    who, last = "by the times six payroll providers publish", "the last day to start the bank setup"
+    s5, s8, s15 = span(5), span(8), span(15)
+    over = jan_open(8)[1]
+    if s8 and over >= 3:        # near the end the span is no longer that of "six providers"
+        s8 += f" at the {JAN_WORDS[6 - over]} still open"
+    if arg == "table":          # the answer above the table itself
+        if s8:
+            gone = jan_open(5)[1]
+            five = (f"For January 5 it is {s5}" + (f"; at {JAN_WORDS[gone]} of the six it has passed" if gone else "") if s5 else "For January 5 it has passed at all six")
+            return (f"Yes, by the times six providers publish: the last day to start is {s8} for a payday on January 8 and {s15} for January 15, "
+                    f"depending on the provider. {five}.")
+        if s15:
+            return (f"For January 15, yes, by the times six providers publish, if each step is done by its last day: depending on the provider, "
+                    f"the last day to start is {s15}. For January 5 and 8 it has passed.")
+        return "No: by the times six providers publish, the last day to start has passed for paydays up to January 15."
+    if arg == "late":
+        if s8:
+            return (f"No, not if your first January payday is January 8 or later: {who}, {last} falls {s8} for a payday on January 8 "
+                    f"and {s15} for one on January 15, depending on the provider")
+        if s15:
+            return f"For a payday on January 8 it is, for one on January 15 not yet: {who}, {last} for January 15 falls {s15}, depending on the provider"
+        return f"For a first payday up to January 15, 2027 it is: {who}, {last} has passed"
+    if arg == "when":
+        if s8:
+            return (f"There is no single deadline, but your first January payday sets one: {who}, {last} falls {s8} for a payday on January 8 "
+                    f"and {s15} for one on January 15, depending on the provider")
+        if s15:
+            return (f"There is no single deadline, but your first January payday sets one: {who}, {last} has passed for a payday on January 8 "
+                    f"and falls {s15} for one on January 15, depending on the provider")
+        return f"There was no single deadline, but the first January payday set one: {who}, {last} has passed for paydays up to January 15, 2027"
+    s8, s15 = span(8, False), span(15, False)
+    if arg == "late_short":
+        return (f"Not if your first January payday is January 8 or later. Last day to start: {s8} for January 8, {s15} for January 15." if s8 else
+                f"For January 8 it is. For a payday on January 15 the last day to start is {s15}, by the times six providers publish." if s15 else
+                "The last days to start for the January 8 and 15 paydays have passed. The dates six providers gave, and the routes that are left.")
+    if arg == "when_short":
+        return (f"No single deadline. Last day to start, by provider: {s8} for a January 8 payday, {s15} for a January 15 payday." if s8 else
+                f"No single deadline. For a payday on January 15, 2027 the last day to start is {s15}, by the times six providers publish." if s15 else
+                "The last days to start for the January 8 and 15 paydays have passed. What each provider's own pages say about its setup time.")
+    raise SystemExit(f"{{{{jan:{arg}}}}}: unknown part")
 
 
 # ---------------------------------------------------------------- the copy button under a payday table (owner, 2026-12-21)
