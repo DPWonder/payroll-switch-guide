@@ -650,6 +650,13 @@ if "--built" in sys.argv:
             if not re.search(r"may (?:pay this site a fee|earn a fee)", near):
                 problems.append(f"{p['slug']}: a sponsored link has no disclosure within 300 characters after it")
                 break
+        # 12-22: a row of the offers table links every page its facts were read on, not only the first (Gusto's came from four)
+        if p["slug"] == "offers":
+            for q in build.PROVIDERS:
+                now = build.rows(q["slug"], "current_offer", True)
+                for u in dict.fromkeys(r["url"] for r in now + (build.rows(q["slug"], "offer_terms", True) if now else [])):
+                    if f'href="{build.html.escape(u)}"' not in h:
+                        problems.append(f"offers: {q['name']}'s row does not link {u}, where one of its facts was read")
         # 12-22: a business that signs up through Gusto's referral link could lose its free months; the condition stands on every page with that link
         for k in build.REFEREE_LIMIT:
             if build.referee_limit(k) and build.LINKS[k]["url"] in h and "cannot be combined unless otherwise indicated" not in h:

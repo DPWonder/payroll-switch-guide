@@ -218,6 +218,12 @@ def src(r):
     return f"[{short_url(r['url'])}]({r['url']})"
 
 
+def srcs(rs):
+    """Every page the facts of a line or a table row were read on, each once, in the order the facts stand there. Until 12-22 such a row named
+    only the first page: Gusto's offers came from four."""
+    return ", ".join({r["url"]: src(r) for r in reversed(rs)}[u] for u in dict.fromkeys(r["url"] for r in rs))
+
+
 def fact_paragraphs(p, field):
     """Markdown paragraphs for one field of one provider: each stated row with its source, or one honest 'not stated'."""
     n, day = p["name"], long(read_day(p["slug"]))
@@ -619,7 +625,7 @@ def provider_page(p):
         b.append(f"{sentence(first['value'])} Source: {src(first)}, read {long(first['date_read'])}.")
     elif plans:
         b.append("\n".join(f"- {sentence(r['value'])}" for r in plans))
-        b.append(f"Source: {src(plans[0])}, read {days_long(plans)}.")
+        b.append(f"Source: {srcs(plans)}, read {days_long(plans)}.")
     else:
         b.append(fact_paragraphs(p, "plan"))
     for f in ("limited_time_price", "pricing_note"):
@@ -1445,7 +1451,7 @@ def field_table(field, head="What its own page said"):
         if not st:
             quiet.append(p["name"])
             continue
-        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, field))} | {src(st[0])}, read {days_long(st)} |")
+        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, field))} | {srcs(st)}, read {days_long(st)} |")
     out = "\n".join(lines) if len(lines) > 2 else ""
     if quiet:
         out += ("\n\n" if out else "") + "Pages read that did not state this: " + ", ".join(quiet) + "."
@@ -1515,7 +1521,8 @@ def offer_table():
             else:
                 quiet.append(p["name"])
             continue
-        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, 'current_offer'))} | {md_cell(one_line(p, 'offer_terms')) or 'Not stated'} | {src(st[0])}, read {days_long(st + rows(p['slug'], 'offer_terms', True))} |")
+        both = st + rows(p["slug"], "offer_terms", True)
+        lines.append(f"| [{p['name']}](/{p['page']}/) | {md_cell(one_line(p, 'current_offer'))} | {md_cell(one_line(p, 'offer_terms')) or 'Not stated'} | {srcs(both)}, read {days_long(both)} |")
     out = "\n".join(lines) if len(lines) > 2 else "No provider read showed an offer for new or switching customers."
     if gone:
         out += "\n\n" + " ".join(gone)

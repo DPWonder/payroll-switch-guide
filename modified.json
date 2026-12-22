@@ -148,7 +148,7 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "9fe7ba160dcdb204e3aad68e7b53fe1f",
+  "hash": "d668305cf8ac4ee17f3487799dce6010",
   "modified": "2026-12-22T14:23:24-08:00"
  },
  "how-do-i-pay-employees": {
@@ -220,8 +220,8 @@
   "modified": "2026-12-22T07:13:48-08:00"
  },
  "offers": {
-  "hash": "b15820dc8a4327b4ceb60e371740f3e0",
-  "modified": "2026-12-22T14:23:24-08:00"
+  "hash": "c7e86f75b8f22666f1e902e489d8ea3b",
+  "modified": "2026-12-22T14:32:18-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "292744592b6f5715c9198e620f75468f",
@@ -332,7 +332,7 @@
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "rippling-vs-gusto": {
-  "hash": "3929a18d628c68b1308045434804ee01",
+  "hash": "68d488b2fa6b8f65474bd5456c62860f",
   "modified": "2026-12-17T22:02:32-08:00"
  },
  "rippling-vs-justworks": {
@@ -708,11 +708,11 @@
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "switch-to-gusto": {
-  "hash": "401fa12b9b012c89bab25125736d573f",
+  "hash": "c7f080327f5ae2515abcf82fcb084564",
   "modified": "2026-12-22T14:23:24-08:00"
  },
  "switch-to-gusto-before-january-31": {
-  "hash": "1b0f5039dc9a845c9177fb74c97541b4",
+  "hash": "58cdad4e7855ddad61ccf8faa28fc259",
   "modified": "2026-12-22T14:23:24-08:00"
  },
  "switch-to-justworks": {
