@@ -38,7 +38,11 @@ Five of the twelve providers below promise at least 30 days' notice before a pri
 
 Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
 
-If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/).
+
+## My payroll bill went up: what do other providers list for the same number of people? {#my-bill}
+
+For five people, nine providers list $62 to $94 a month for their lowest plan that files federal and state payroll taxes, before add-ons and offers ([every plan with its source](https://payrollswitchguide.com/payroll-cost-calculator/), read December 21, 2026). Type what you pay now and how many people you pay, and the table sets each one next to your own bill, also when your provider lists no price.
 
 ## What counts as a change here?
 

@@ -31,7 +31,7 @@ ADP's own RUN terms let it raise the price at any time with at least 30 days' no
 - A maintenance fee for a 30-day period without a payroll, except for a client who bought online; tax filing amendments; and bank fees, for example for insufficient funds (RUN terms, section 4).
 - The end of a free-months offer. ADP's current one is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and what other providers list for your number of people is in [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/). How much notice ten other providers give before a price goes up is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
+The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and [one box](https://payrollswitchguide.com/payroll-price-changes/#my-bill) sets the amount on your ADP invoice next to what nine providers list for the same number of people. How much notice ten other providers give before a price goes up is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## What this page covers
 

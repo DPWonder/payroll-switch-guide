@@ -38,7 +38,13 @@ Five of the twelve providers below promise at least 30 days' notice before a pri
 
 Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
 
-If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](/payroll-cost-calculator/).
+If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](/payroll-provider-cancellation-notice/).
+
+## My payroll bill went up: what do other providers list for the same number of people? {#my-bill}
+
+{{mybill:lead}} Type what you pay now and how many people you pay, and the table sets each one next to your own bill, also when your provider lists no price.
+
+<!--my-bill-->
 
 ## What counts as a change here?
 

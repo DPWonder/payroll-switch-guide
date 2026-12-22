@@ -4,8 +4,8 @@
   "modified": "2026-12-09T14:30:28-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "b0bd554a34a2c7b5cc29350c7740606c",
-  "modified": "2026-12-22T06:01:16-08:00"
+  "hash": "0fcbe5333595b3f88f134d1094a24d28",
+  "modified": "2026-12-22T06:50:43-08:00"
  },
  "buddy-punch-payroll-cost": {
   "hash": "634cf8c2a91dc258dd9215bb0d4b7083",
@@ -264,16 +264,16 @@
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "payroll-price-changes": {
-  "hash": "7ad0552350eb7d35bf5d6941a2686037",
-  "modified": "2026-12-22T06:09:31-08:00"
+  "hash": "48f71cf8ad86f37bfc01c8cbf384ce22",
+  "modified": "2026-12-22T06:50:43-08:00"
  },
  "payroll-price-changes-this-week": {
   "hash": "2986909551199cc3e6d4c60395380a0c",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "5732019aceccce630762948b06178d63",
-  "modified": "2026-12-22T06:01:16-08:00"
+  "hash": "28597f04380a413d0c32ba797a9b3ffa",
+  "modified": "2026-12-22T06:50:43-08:00"
  },
  "payroll-provider-cancellation-notice": {
   "hash": "eec9bc824dc17f19cedaff03b8a5cc68",

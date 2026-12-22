@@ -1813,6 +1813,8 @@ def expand(body, pages_by_type):
             return listed_range()
         if kind == "one":                                         # one employee, the lowest listed price first
             return one_token(arg)
+        if kind == "mybill" and arg == "lead":                    # the listed range for five people, above the box that takes the reader's own bill
+            return my_bill_lead()
         if kind == "bill":                                        # {{bill:adp}}: what a cost page works out for its reader
             return bill_sentence(arg)
         if kind == "table" and arg == "offers":
@@ -2104,6 +2106,11 @@ def all_pages():
                 pg["cta2"] = {"url": f"{SITE}payroll-cost-calculator/", "label": "Work out your own monthly cost (free calculator)",
                               "note": "A page on this site, not a referral link: put in your headcount and see each provider's published price for it.",
                               "sponsored": False, "key": "calculator"}
+                if not any("$" in r["value"] for r in public_rows(pg["cost"], "plan")):     # no price listed at all: the reader's own bill is the only one there is
+                    who = next(p for p in PROVIDERS if p["slug"] == pg["cost"])["name"]
+                    pg["cta2"] |= {"url": f"{SITE}payroll-price-changes/#my-bill", "label": f"Set your {who} bill next to {_words(len(bill_others('')))} listed prices",
+                                   "note": f"A box on this site, not a referral link: type what {who} charges you a month and how many people you pay. The amount stays in your browser.",
+                                   "key": "my-bill"}
         if pg["slug"].endswith("-payroll-fees") or pg["slug"].endswith("-fees"):   # M: a fees page carries its provider's button too
             fp = next((p for p in PROVIDERS if pg["slug"] in (f"{p['slug']}-fees", f"{p['slug']}-payroll-fees")), None)
             if fp:
@@ -3093,6 +3100,8 @@ def page_html(pg, published, modified=None):
     for mark in ("<!--january-box-->", "<!--january-line-->"):
         if mark in body:
             body = body.replace(mark, january_box(mark == "<!--january-box-->", pg["slug"]), 1)
+    if "<!--my-bill-->" in body:
+        body = body.replace("<!--my-bill-->", my_bill_box(), 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -3649,6 +3658,46 @@ def bill_box(slug):
               f"<script>window.YB={data};</script>\n<script>{BILL_JS}</script>\n")
 
 
+# ---------------------------------------------------------------- the reader's own bill next to the listed prices (owner, 2026-12-22)
+# For the employer whose bill went up, or whose provider lists no price (ADP RUN, Paychex, Paycom, TriNet): only the reader knows that figure, so no
+# assistant can finish the sum. <!--my-bill--> stands on one page only, and the others link to it. The same plans, order and readings as "others" in
+# the bill box above, A to Z. The amount typed stays in the browser: it is in no event, no link and no address (check.py looks).
+# Undo: take the marker, its section and the links to #my-bill out.
+def my_bill_lead():
+    rows, n = bill_others(""), BILL_PEOPLE
+    sums = [b + e * n for _, _, b, e, _ in rows]
+    read = and_list(long(d) for d in sorted({r["date_read"] for *_, r in rows}))
+    return (f"For {_words(n)} people, {_words(len(rows))} providers list {money(min(sums))} to {money(max(sums))} a month for their lowest plan that files federal and state "
+            f"payroll taxes, before add-ons and offers ([every plan with its source](/payroll-cost-calculator/), read {read}).")
+
+
+def my_bill_box():
+    rows, n = bill_others(""), BILL_PEOPLE
+    read = and_list(long(d) for d in sorted({r["date_read"] for *_, r in rows}))
+    return ('<section class="jb yb mb" id="my-bill-box" aria-label="Your bill next to nine listed prices">'.replace("nine", _words(len(rows)))
+            + '<div class="jb-f" id="mb-f" hidden><p><label for="mb-b">You pay now, a month</label><input id="mb-b" type="text" inputmode="decimal" autocomplete="off" maxlength="12" placeholder="$"></p>'
+              f'<p><label for="mb-n">People you pay</label><input id="mb-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="{n}"></p></div>'
+              f'<div class="tw"><table><thead><tr><th scope="col">Provider</th><th scope="col"><span id="mb-h">{n} people</span>, a month</th></tr></thead><tbody id="mb-t">'
+            + "".join(f'<tr><th scope="row"><a href="{u}">{o}</a></th><td>{money(b + e * n)}</td></tr>' for o, u, b, e, _ in rows)
+            + f'</tbody></table></div><p class="jb-s">A to Z: the lowest listed plan that files federal and state payroll taxes, read {read}, before add-ons and offers. Your bill may '
+              f'hold things these plans charge extra for or leave out, such as W-2 forms, time tracking or HR help; the invoice shows them line by line. The amount you type stays in this browser. '
+              f'<a id="mb-c" href="{BASE}payroll-cost-calculator/">Every plan with its source</a>.</p></section>\n'
+              f"<script>window.MB={json.dumps([[b, e] for _, _, b, e, _ in rows])};</script>\n<script>{MY_BILL_JS}</script>\n")
+
+
+MY_BILL_JS = (
+    '(function(){var d=document,R=window.MB,g=function(i){return d.getElementById(i)},b=g("mb-b"),n=g("mb-n"),T=g("mb-t"),C=g("mb-c"),tm,sent=false;if(!R||!b)return;'
+    'var q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),A=[].map.call(T.rows,function(r){return r.cells[0].firstChild}).concat(C),H=A.map(function(a){return a.getAttribute("href")}),h=d.createElement("th");'
+    'if(q&&+q[1]>0&&+q[1]<1001)n.value=+q[1];g("mb-f").hidden=false;h.scope="col";h.textContent="Next to your bill";T.parentNode.tHead.rows[0].appendChild(h);[].forEach.call(T.rows,function(r){r.insertCell(-1)});'
+    'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
+    'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,t=b.value.replace(/[$,\\s]/g,""),p=+t,has=ok&&/^\\d+(\\.\\d{1,2})?$/.test(t)&&p>0&&p<=1e6;'
+    'g("mb-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";'
+    'R.forEach(function(r,i){var x=r[0]+r[1]*c,y=Math.round((x-p)*100)/100,w=T.rows[i].cells;w[1].textContent=ok?m(x):"\\u2013";w[2].textContent=!has?"\\u2013":y===0?"the same":m(Math.abs(y))+(y<0?" less":" more")});'
+    'A.forEach(function(a,i){a.setAttribute("href",H[i]+(ok&&c!==5?"?people="+c:""))})}'
+    'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","mybill_used",{people:+n.value})}},1500)}'
+    'n.addEventListener("input",used);b.addEventListener("input",used);draw()})();')
+
+
 BILL_JS = (
     '(function(){var d=document,R=window.YB,g=function(i){return d.getElementById(i)},n=g("yb-n"),T=g("yb-t"),O=g("yb-o"),C=g("yb-c"),tm,sent=false;if(!R||!n)return;'
     'var q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),A=[].slice.call(O.querySelectorAll("a")).concat(C),H=A.map(function(a){return a.getAttribute("href")});'
@@ -3733,7 +3782,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

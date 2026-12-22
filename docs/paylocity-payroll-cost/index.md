@@ -114,6 +114,6 @@ Every line from Paylocity above links the page of Paylocity's it was read from. 
 
 [Open Paylocity's own pricing page](https://www.paylocity.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your Paylocity bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what Paylocity charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.

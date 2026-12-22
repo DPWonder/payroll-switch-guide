@@ -137,7 +137,11 @@ Five of the twelve providers below promise at least 30 days' notice before a pri
 
 Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
 
-If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/).
+
+## My payroll bill went up: what do other providers list for the same number of people? {#my-bill}
+
+For five people, nine providers list $62 to $94 a month for their lowest plan that files federal and state payroll taxes, before add-ons and offers ([every plan with its source](https://payrollswitchguide.com/payroll-cost-calculator/), read December 21, 2026). Type what you pay now and how many people you pay, and the table sets each one next to your own bill, also when your provider lists no price.
 
 ## What counts as a change here?
 
@@ -272,7 +276,7 @@ At listed prices, the plans that file the payroll taxes for you are $48 a month 
 | 10 | $87, Patriot Software's Full Service Payroll | $220, Deel's HR and US payroll bundle (sold through a demo) | $133 |
 | 25 | $162, Patriot Software's Full Service Payroll | $550, Deel's HR and US payroll bundle (sold through a demo) | $388 |
 
-The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice, set beside [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), and [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice).
+The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice: [type its amount next to the listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), and [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## Published plans and prices
 

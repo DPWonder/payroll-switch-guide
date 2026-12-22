@@ -37,7 +37,7 @@ ADP's own RUN terms let it raise the price at any time with at least 30 days' no
 - A maintenance fee for a 30-day period without a payroll, except for a client who bought online; tax filing amendments; and bank fees, for example for insufficient funds (RUN terms, section 4).
 - The end of a free-months offer. ADP's current one is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and what other providers list for your number of people is in [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/). How much notice ten other providers give before a price goes up is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
+The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and [one box](https://payrollswitchguide.com/payroll-price-changes/#my-bill) sets the amount on your ADP invoice next to what nine providers list for the same number of people. How much notice ten other providers give before a price goes up is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## What this page covers
 
@@ -1160,7 +1160,7 @@ Every line from Paycom above links the page of Paycom's it was read from. The pa
 
 [Open Paycom's own pricing page](https://www.paycom.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your Paycom bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what Paycom charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1262,7 +1262,7 @@ Every line from Paycor above links the page of Paycor's it was read from. The pa
 
 [Open Paycor's own pricing page](https://www.paycor.com/plans-pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your Paycor bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what Paycor charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1384,7 +1384,7 @@ Every line from Paylocity above links the page of Paylocity's it was read from. 
 
 [Open Paylocity's own pricing page](https://www.paylocity.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your Paylocity bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what Paylocity charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.
 

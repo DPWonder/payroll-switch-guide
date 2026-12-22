@@ -282,6 +282,12 @@ for p in pages:
         sums.add("$" + tot.replace(",", ""))
     if "listed base and per-person fee only; taxes, add-ons, state fees and offers are not included" not in main and sums and not (gap_rows or worked):
         bad("listed-rate lines without their label")
+    # the listed range above the box for the reader's own bill ({{mybill:lead}}): the lowest and the highest sum, worked out again
+    for n, who, lo, hi in re.findall(r"For (\w+) people, (\w+) providers list \$([\d,.]+) to \$([\d,.]+) a month for their lowest plan that files", main):
+        tot = sorted(b + e * build.BILL_PEOPLE for _, _, b, e, _ in build.bill_others(""))
+        if (n, who, f"${lo}", f"${hi}") != (build._words(build.BILL_PEOPLE), build._words(len(tot)), build.money(tot[0]), build.money(tot[-1])):
+            bad(f"the listed range above the bill box is wrong: ${lo} to ${hi}")
+        sums |= {"$" + lo.replace(",", ""), "$" + hi.replace(",", "")}
     if p["type"] != "provider":            # provider pages are generated from the readings, so their figures are readings
         for m in re.finditer(r"\$\d[\d,]*(?:\.\d+)?", main):
             if m.group(0).replace(",", "") in sums:
@@ -731,6 +737,21 @@ if "--built" in sys.argv:
                 if ([m for *_, m in them] != [build.money(b + e * n) for b, e in got["e"]] or who in [slugs.get(u) for u, _, _ in them] or len(them) != len(build.BILL_NAMES) - (who in build.BILL_NAMES)
                         or [x[1].lower() for x in them] != sorted(x[1].lower() for x in them) or not all(said_(slugs[u], b, e) for (u, _, _), (b, e) in zip(them, got["e"]))):
                     problems.append(f"{p['slug']}: the other providers in the bill box are not A to Z, not complete, or differ from their own readings")
+        if "<!--my-bill-->" in p["body"]:                 # the reader's own bill next to the listed prices: sums worked out again, and the amount goes nowhere
+            h, n = (docs / p["slug"] / "index.html").read_text(), build.BILL_PEOPLE
+            box, js = re.search(r'<section class="jb yb mb" id="my-bill-box".*?</section>', h, re.S), re.search(r"<script>window\.MB=(\[.*?\]);</script>\n<script>(.*?)</script>", h, re.S)
+            slugs = {f"/{build.cost_slug(k)}/": k for k in build.BILL_NAMES}
+            rows = re.findall(r'<tr><th scope="row"><a href="([^"]+)">([^<]+)</a></th><td>(\$[\d,.]+)</td></tr>', box.group(0)) if box else []
+            fees = json.loads(js.group(1)) if js else []
+            listed_ = lambda slug, b, e: any(f"${b:g}" in r["value"] and re.search(rf"\${e:g}(?:/month)? per ", r["value"]) for f in ("plan", "roll_price") for r in build.public_rows(slug, f))
+            if not box or not js or "<!--my-bill-->" in h or "sponsored" in box.group(0) or h.count('id="my-bill-box"') != 1 or 'id="my-bill"' not in h:
+                problems.append(f"{p['slug']}: the box for the reader's own bill is missing, twice there, or holds a partner link")
+            elif ([x[1].lower() for x in rows] != sorted(x[1].lower() for x in rows) or {slugs.get(u) for u, _, _ in rows} != set(build.BILL_NAMES) or len(rows) != len(fees)
+                    or [m for *_, m in rows] != [build.money(b + e * n) for b, e in fees] or not all(listed_(slugs[u], b, e) for (u, _, _), (b, e) in zip(rows, fees))):
+                problems.append(f"{p['slug']}: the box for the reader's own bill is not A to Z, not complete, or a sum is not the provider's own listed price")
+            elif (js.group(2).count("gtag(") != 1 or 'window.gtag("event","mybill_used",{people:+n.value})' not in js.group(2) or js.group(2).count("b.value") != 1
+                    or re.search(r"fetch\(|sendBeacon|XMLHttp|Storage|cookie|<form", js.group(2) + box.group(0))):
+                problems.append(f"{p['slug']}: the page says the amount stays in the browser, and its script does more with it than the sum")
         for mark in ("january-box", "january-line"):      # last day to start and listed price: worked out here again, from the two tables' own readings
             if f"<!--{mark}-->" not in p["body"]:
                 continue

@@ -601,7 +601,11 @@ Five of the twelve providers below promise at least 30 days' notice before a pri
 
 Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
 
-If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/).
+
+## My payroll bill went up: what do other providers list for the same number of people? {#my-bill}
+
+For five people, nine providers list $62 to $94 a month for their lowest plan that files federal and state payroll taxes, before add-ons and offers ([every plan with its source](https://payrollswitchguide.com/payroll-cost-calculator/), read December 21, 2026). Type what you pay now and how many people you pay, and the table sets each one next to your own bill, also when your provider lists no price.
 
 ## What counts as a change here?
 
@@ -736,7 +740,7 @@ At listed prices, the plans that file the payroll taxes for you are $48 a month 
 | 10 | $87, Patriot Software's Full Service Payroll | $220, Deel's HR and US payroll bundle (sold through a demo) | $133 |
 | 25 | $162, Patriot Software's Full Service Payroll | $550, Deel's HR and US payroll bundle (sold through a demo) | $388 |
 
-The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice, set beside [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), and [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice).
+The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice: [type its amount next to the listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), and [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## Published plans and prices
 
@@ -10705,7 +10709,7 @@ ADP's own RUN terms let it raise the price at any time with at least 30 days' no
 - A maintenance fee for a 30-day period without a payroll, except for a client who bought online; tax filing amendments; and bank fees, for example for insufficient funds (RUN terms, section 4).
 - The end of a free-months offer. ADP's current one is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
-The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and what other providers list for your number of people is in [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/). How much notice ten other providers give before a price goes up is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
+The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and [one box](https://payrollswitchguide.com/payroll-price-changes/#my-bill) sets the amount on your ADP invoice next to what nine providers list for the same number of people. How much notice ten other providers give before a price goes up is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## What this page covers
 
@@ -11828,7 +11832,7 @@ Every line from Paycom above links the page of Paycom's it was read from. The pa
 
 [Open Paycom's own pricing page](https://www.paycom.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your Paycom bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what Paycom charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -11930,7 +11934,7 @@ Every line from Paycor above links the page of Paycor's it was read from. The pa
 
 [Open Paycor's own pricing page](https://www.paycor.com/plans-pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your Paycor bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what Paycor charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -12052,7 +12056,7 @@ Every line from Paylocity above links the page of Paylocity's it was read from. 
 
 [Open Paylocity's own pricing page](https://www.paylocity.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your Paylocity bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what Paylocity charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -12892,7 +12896,7 @@ Every line from TriNet above links the page of TriNet's it was read from. The pa
 
 [Open TriNet's own pricing page](https://www.trinet.com/peo/pricing). This is not a referral link. This site earns nothing if you use it.
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
+[Set your TriNet bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill). A box on this site, not a referral link: type what TriNet charges you a month and how many people you pay. The amount stays in your browser.
 
 This page is information, not tax, legal or payroll advice.
 
