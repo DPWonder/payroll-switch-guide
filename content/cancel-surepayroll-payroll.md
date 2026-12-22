@@ -14,7 +14,11 @@ SurePayroll's public pages said little about cancelling. Its pricing page said "
 
 What SurePayroll's pages say about switching to it, with its prices, is on [How do I switch to SurePayroll, and what does it need from my old provider?](/switch-to-surepayroll/). What SurePayroll's own pages show about its price, with the day it was read, is on [How much does SurePayroll cost per month?](/surepayroll-payroll-cost/).
 
-## How SurePayroll says to cancel
+{{when:..2027-01-10|## What is the last day to run payroll in SurePayroll for 2026?
+
+SurePayroll prints no date. Its article calls the last business day before year end the practical cutoff, because standard processing takes 1-2 business days, and says a run submitted on December 31 may not process in time for 2026 ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end), read {{pday:surepayroll,last_2026_payroll}}). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## How SurePayroll says to cancel
 
 {{pfacts:surepayroll,leaving_how_to_cancel}}
 

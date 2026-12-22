@@ -14,7 +14,11 @@ On December 15, 2026, Toast's help article on removing an FEIN from Toast Payrol
 
 What Toast Payroll's pages say about switching to it, with its prices, is on [How do I switch to Toast Payroll, and what does it need from my old provider?](/switch-to-toast-payroll/). What Toast Payroll's own pages show about its price, with the day it was read, is on [How much does Toast Payroll cost per month?](/toast-payroll-cost/).
 
-## How Toast Payroll says to cancel
+{{when:..2027-01-10|## What is the last day to run payroll in Toast Payroll for 2026?
+
+Toast's checklist names no December day; off-cycle payrolls go in before the last payroll of the year. January 6, 2027 is the last day for 2026 changes: what reaches Toast later is not on the fourth-quarter or annual filings ([Toast's year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read {{pday:toast-payroll,last_2026_payroll}}). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## How Toast Payroll says to cancel
 
 {{pfacts:toast-payroll,leaving_how_to_cancel}}
 

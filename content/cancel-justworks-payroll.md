@@ -16,7 +16,11 @@ Justworks sells two services, Justworks Payroll and Justworks PEO. The readings 
 
 What Justworks's pages say about switching to it, with its prices, is on [How do I switch to Justworks, and what does it need from my old provider?](/switch-to-justworks/). What Justworks's own pages show about its price, with the day it was read, is on [How much does Justworks cost per month?](/justworks-payroll-cost/).
 
-## How Justworks says to cancel
+{{when:..2027-01-10|## What is the last day to run payroll in Justworks Payroll for 2026?
+
+Justworks Payroll prints no single date. Each company's own final off-cycle processing date stands at the top of its End of Year task list, and a correction asked for after that day needs a Form W-2c ([Justworks Payroll's task list](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026), read {{pday:justworks,last_2026_payroll}}). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## How Justworks says to cancel
 
 {{pfacts:justworks,leaving_how_to_cancel}}
 

@@ -13,6 +13,10 @@ Wave's help articles gave the steps, and one of them says the month a customer c
 
 Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/). Wave Payroll's price, with the day it was read: [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/).
 
+## What is the last day to run payroll in Wave Payroll for 2026?
+
+December 31, 2026: every payroll with a 2026 payday has to be submitted by then to be in the original 2026 filings ([Wave's year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read December 21, 2026). The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done as corrections after filing. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## How Wave Payroll says to cancel
 
 Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.

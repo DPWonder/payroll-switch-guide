@@ -23,6 +23,10 @@ Switching to ADP: [How do I switch to ADP, and what does it need from my old pro
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
 
+## What is the last day to run payroll in ADP RUN for 2026?
+
+December 30, 2026 for a bonus payroll, with a check date by December 31, 2026 so that it counts on the 2026 Form W-2 ([ADP's year-end article](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026), read December 21, 2026). ADP starts producing Forms W-2 on January 1, 2027 and asks for the information before that. The article gives no day for a regular payroll. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## Is there a fee to cancel ADP RUN? What ADP's own pages name
 
 The RUN terms in force on December 7, 2026 were effective February 12, 2026. The charges ADP's own pages named around leaving are in this table, each with its page and the day it was read. The fee that applies to a business is the one in its own ADP agreement.

@@ -8,7 +8,11 @@ description: What QuickBooks Payroll's own pages say about cancelling: how to ca
 ---
 On {{pday:quickbooks-payroll,leaving_how_to_cancel}}, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:quickbooks-payroll,leaving_how_to_cancel}}
 
-## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
+{{when:..2027-01-10|## What is the last day to run payroll in QuickBooks Payroll for 2026?
+
+In QuickBooks Online Payroll, December 29 to 31, 2026; in QuickBooks Desktop Payroll, December 29 to 30, both within the account's own direct deposit lead time ([Online checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US), [Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US), read {{pday:quickbooks-payroll,last_2026_payroll}}). An error in the W-2 preview has to be fixed by January 3, 2027 on one Intuit page and by January 6 on another; the earlier day meets both ([final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US)). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
 
 These steps are for QuickBooks Workforce, the online payroll, from [Intuit's help article on cancelling payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. The same article has separate steps for QuickBooks Desktop Payroll, which this site has not read.
 

@@ -15,7 +15,11 @@ Paycor publishes its General Terms and Conditions as a document on its own site,
 
 What Paycor's pages say about switching to it, with its prices, is on [How do I switch to Paycor, and what does it need from my old provider?](/switch-to-paycor/). What Paycor's own pages show about its price, with the day it was read, is on [How much does Paycor cost per month?](/paycor-payroll-cost/).
 
-## How Paycor says to cancel
+{{when:..2027-01-10|## What is the last day to run payroll in Paycor for 2026?
+
+December 29, 2026 is Paycor's deadline to process the last payroll check of the year ([Paycor's year-end kit, PDF](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), read {{pday:paycor,last_2026_payroll}}). Notice to hold the 2026 books open was due December 4, 2026, and reopening the 2026 payroll records costs at least $750. [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## How Paycor says to cancel
 
 {{pfacts:paycor,leaving_how_to_cancel}}
 

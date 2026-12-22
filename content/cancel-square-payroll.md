@@ -14,7 +14,11 @@ Square's help article gave the steps. It named no notice period and no cancellat
 
 What Square Payroll's pages say about switching to it, with its prices, is on [How do I switch to Square Payroll, and what does it need from my old provider?](/switch-to-square-payroll/). What Square Payroll's own pages show about its price, with the day it was read, is on [How much does Square Payroll cost per month?](/square-payroll-cost/).
 
-## How Square Payroll says to cancel
+{{when:..2027-01-10|## What is the last day to run payroll in Square Payroll for 2026?
+
+Square's pages read name no December day. For a December 31, 2026 payday its lead times give December 24 at 4 business days, and December 29 once two-day payroll is approved, by 8 PM PT; this site counted the days ([Square on two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [on running payroll](https://squareup.com/help/us/en/article/5855-run-payroll)). Every 2026 payment has to be submitted and recorded by the third business day of the new year, January 6, 2027 by the same count ([Square's W-2 page](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read {{pday:square-payroll,last_2026_payroll}}). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## How Square Payroll says to cancel
 
 {{pfacts:square-payroll,leaving_how_to_cancel}}
 

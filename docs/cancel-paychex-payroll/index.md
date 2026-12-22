@@ -15,6 +15,10 @@ Paychex's public pages did not give steps for cancelling Paychex payroll. On Dec
 
 Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, How do I switch from Paychex to QuickBooks Payroll?, [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
 
+## What is the last day to run payroll in Paychex Flex for 2026?
+
+December 31, 2026 at 4 PM local time, or before your first payroll with a 2027 check date if that comes first: this is Paychex's deadline for fourth-quarter and year-end payroll information and changes ([Paychex's tax and year-end page](https://go.paychex.com/tax-filing), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## How Paychex says to cancel
 
 No cancel steps stated. A customer who needs to reach Paychex is pointed to the customer support page, or to 'call 833-299-0168 for additional support options.'. Source: [paychex.com/contact](https://www.paychex.com/contact), read December 15, 2026.

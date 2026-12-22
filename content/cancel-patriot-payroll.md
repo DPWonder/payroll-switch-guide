@@ -14,7 +14,11 @@ This page states what Patriot Software's own public pages say about cancelling i
 
 What Patriot Software's pages say about switching to it, with its prices, is on [How do I switch to Patriot Software, and what does it need from my old provider?](/switch-to-patriot-software/). What Patriot Software's own pages show about its price, with the day it was read, is on [How much does Patriot Software cost per month?](/patriot-payroll-cost/).
 
-## How Patriot Software says to cancel
+{{when:..2027-01-10|## What is the last day to run payroll in Patriot for 2026?
+
+For a direct deposit payday on December 31, 2026, by 8 PM ET: December 24 at 4 banking days, December 29 at 2, December 30 when the payroll is funded ahead. Patriot gives the lead times and this site counted the days ([Patriot's direct deposit timing](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options), read {{pday:patriot,last_2026_payroll}}). After the quarter ends, changes go through Patriot's support, and one that affects the tax filings may bring a fee for each amended quarter ([Patriot on late changes](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings)). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## How Patriot Software says to cancel
 
 {{pfacts:patriot,leaving_how_to_cancel}}
 

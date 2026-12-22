@@ -11,6 +11,10 @@ Each line below is dated and links the OnPay page it came from; where a page was
 
 Switching to OnPay: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). OnPay's price, with the day it was read: [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/).
 
+## What is the last day to run payroll in OnPay for 2026?
+
+December 22, 2026 for year-end bonus and supplemental pay runs; OnPay's list says "before" that day ([OnPay's year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 21, 2026). For a regular run with a December 31, 2026 payday, OnPay's lead times give December 24 at 4 business days and December 29 at 2, by 11:30 PM ET; OnPay sets which one applies. This site counted those two days ([OnPay on processing time](https://help.onpay.com/hc/en-us/articles/46752598130075-Payroll-processing-turnaround)). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## How OnPay says to cancel
 
 In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.

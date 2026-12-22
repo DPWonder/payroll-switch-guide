@@ -1442,7 +1442,7 @@ def price_history():
 def change_log():
     """Every real change in a listed price or an offer, newest first. research/price-changes.csv holds one line a change,
     written by whoever compared the provider's page on the two days: date, provider, kind (plan price or offer), before,
-    before_read, after, url. Until 2026-12-21 a script made the lines from our own wording: 174 of the 177 it published
+    before_read, after, url. Until 2026-12-21 a script made the lines from our own wording: 173 of the 177 it published
     were no change at the provider (kept in the owner's own files). A line stands only when each amount,
     percentage and calendar day in "before" and "after" is in that provider's readings of those two days in
     research/pricing-history.csv; one that fails is left out and named."""

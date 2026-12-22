@@ -11,6 +11,10 @@ Paycor publishes its General Terms and Conditions as a document on its own site,
 
 Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Paycor's price, with the day it was read: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/).
 
+## What is the last day to run payroll in Paycor for 2026?
+
+December 29, 2026 is Paycor's deadline to process the last payroll check of the year ([Paycor's year-end kit, PDF](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), read December 21, 2026). Notice to hold the 2026 books open was due December 4, 2026, and reopening the 2026 payroll records costs at least $750. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## How Paycor says to cancel
 
 General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.

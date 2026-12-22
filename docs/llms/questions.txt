@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # Which payroll providers does Buddy Punch connect to?
 
@@ -322,6 +322,10 @@ ADP's public pages gave terms, not steps. No step-by-step cancellation page was 
 Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). ADP's price, with the day it was read: [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto, and how long does it take?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, How do I switch from ADP to QuickBooks Payroll?, How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
+
+## What is the last day to run payroll in ADP RUN for 2026?
+
+December 30, 2026 for a bonus payroll, with a check date by December 31, 2026 so that it counts on the 2026 Form W-2 ([ADP's year-end article](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026), read December 21, 2026). ADP starts producing Forms W-2 on January 1, 2027 and asks for the information before that. The article gives no day for a regular payroll. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## Is there a fee to cancel ADP RUN? What ADP's own pages name
 
@@ -749,6 +753,10 @@ On December 12, 2026, Gusto's own pages said this about how a customer cancels (
 
 You cannot cancel while a payroll is in progress (submitted, with a check date of today or later); cancel after the last check date passes. Turn off Payroll on AutoPilot first. There is no option to pause a subscription. Source: [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 12, 2026.
 
+## What is the last day to run payroll in Gusto for 2026?
+
+For a regular payroll with a 2026 check date: December 24, 2026 at 4-day speed, December 29 at 2-day, December 30 for next-day direct deposit with next-day approval or an expedite request ([Gusto's year-end dates](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections), read December 21, 2026). January 3, 2027 is the last day to change 2026 payroll; later changes may need amended forms. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## Cancelling Gusto in order, as Gusto's article puts it
 
 These steps are from [Gusto's help article on cancelling](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 2, 2026. Gusto's own screens are the ones to follow.
@@ -903,6 +911,10 @@ Justworks sells two services, Justworks Payroll and Justworks PEO. The readings 
 
 Switching to Justworks: [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). Justworks's price, with the day it was read: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/).
 
+## What is the last day to run payroll in Justworks Payroll for 2026?
+
+Justworks Payroll prints no single date. Each company's own final off-cycle processing date stands at the top of its End of Year task list, and a correction asked for after that day needs a Form W-2c ([Justworks Payroll's task list](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## How Justworks says to cancel
 
 Justworks Payroll: email support@payroll.justworks.com. The team asks for the reason, the final pay date, a primary contact name and forwarding address, whether it should complete quarterly and/or year-end filings, and whether to close state tax accounts, then confirms the account is closed. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 12, 2026.
@@ -1027,6 +1039,10 @@ Terms of Service (updated December 3, 2026): the customer may cancel the account
 Each line below is dated and links the OnPay page it came from; where a page was silent or could not be read, this page says so. Your own OnPay agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Switching to OnPay: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). OnPay's price, with the day it was read: [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/).
+
+## What is the last day to run payroll in OnPay for 2026?
+
+December 22, 2026 for year-end bonus and supplemental pay runs; OnPay's list says "before" that day ([OnPay's year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 21, 2026). For a regular run with a December 31, 2026 payday, OnPay's lead times give December 24 at 4 business days and December 29 at 2, by 11:30 PM ET; OnPay sets which one applies. This site counted those two days ([OnPay on processing time](https://help.onpay.com/hc/en-us/articles/46752598130075-Payroll-processing-turnaround)). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How OnPay says to cancel
 
@@ -1155,6 +1171,10 @@ Each line below is dated and links the Patriot Software page it came from; where
 
 Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Patriot Software's price, with the day it was read: [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/).
 
+## What is the last day to run payroll in Patriot for 2026?
+
+For a direct deposit payday on December 31, 2026, by 8 PM ET: December 24 at 4 banking days, December 29 at 2, December 30 when the payroll is funded ahead. Patriot gives the lead times and this site counted the days ([Patriot's direct deposit timing](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options), read December 21, 2026). After the quarter ends, changes go through Patriot's support, and one that affects the tax filings may bring a fee for each amended quarter ([Patriot on late changes](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings)). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## How Patriot Software says to cancel
 
 In the account, at any time: Settings > Manage Subscription > Add or Cancel Software, click the active product, pick a reason, answer the follow-up questions and Save Changes. Enter every payroll you still need first; after cancelling, no more payrolls can be entered. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 9, 2026.
@@ -1278,166 +1298,5 @@ Every statement from Patriot Software above links the page of Patriot Software's
 [Leaving Patriot Software? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-patriot-payroll/](https://payrollswitchguide.com/cancel-patriot-payroll/) has a disclosed Gusto referral link.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
-
-Source: https://payrollswitchguide.com/cancel-paychex-payroll/
-Checked: 2026-12-21
-
-On December 15, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
-
-Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
-
-Paychex's public pages did not give steps for cancelling Paychex payroll. On December 15, 2026, they did give the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and said a former client's W-2s are printed and shipped to the employer or to its employees. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
-
-Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, How do I switch from Paychex to QuickBooks Payroll?, [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
-
-## How Paychex says to cancel
-
-No cancel steps stated. A customer who needs to reach Paychex is pointed to the customer support page, or to 'call 833-299-0168 for additional support options.'. Source: [paychex.com/contact](https://www.paychex.com/contact), read December 15, 2026.
-
-No cancel steps stated. Phone support listed for Paychex Flex clients: Payroll & HR 877-PAYCHEX (877-729-2439); PEO 800-741-6277. For Paychex Oasis clients: 888-627-4735. Source: [paychex.com/support](https://www.paychex.com/support), read December 15, 2026.
-
-Not stated: no page with steps for cancelling Paychex payroll was found on paychex.com. Its switching page has a general answer on ending a payroll contract (review your terms, a charge may apply if you end before the contract ends, contact the company) that is not written about leaving Paychex. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
-
-## Notice and fees Paychex states
-
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
-
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
-
-## Your records and your employees' access after you cancel Paychex
-
-A former employee can see a 2026 W-2 in Paychex Flex only if the former employer used Paychex and 'has an active account with Paychex Flex'. Otherwise the employee asks the employer; Paychex says it can act only at the employer's direction. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
-
-Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 9, 2026.
-
-Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who files the quarter's returns and the year's W-2s after you leave Paychex
-
-Payroll: 'If you are no longer a Paychex client, your W-2s will be printed and shipped to you or directly to your employees.' If unsure how they will arrive, call 833-299-0168. The page does not say who files the W-2s with the SSA or who files the quarter's Form 941. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
-
-Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
-
-The IRS and every provider on these two filings: [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/) and [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) Year-end form fees for every provider, including leaving before December 31: [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
-
-## What the IRS says stays with the employer
-
-From the IRS pages this site reads; they hold for any provider.
-
-- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-
-Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
-
-## Before you cancel
-
-Each line repeats a reading above.
-
-- Paychex's annual report described notice in general terms. The notice in a customer's own service agreement is the one that applies.
-- No public Paychex page said how long pay records or W-2s stay reachable in Paychex Flex after the service ends, so the readings give no date to plan a download around.
-- Paychex's W-2 FAQ said that for a former client, W-2s are printed and shipped to the employer or straight to its employees. No public Paychex page said who files the quarter's Form 941 after a payroll client leaves, which leaves that to be settled with Paychex in writing.
-- Paychex's pages gave no cancel steps, but its support page lists the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and its contact page gives 833-299-0168.
-- Paychex's 401(k) services agreement said ending payroll services with Paychex does not end that agreement; it has its own 30 days' written notice.
-- For Paychex HR PEO, the terms tie the fees at the end to the notice given and to the end of a Term. The notice period is in the customer's signature packet.
-- Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## If the next provider is Rippling: its own setup time, beside Paychex's notice
-
-The Rippling button on this page is a disclosed referral link, labelled as one. Rippling's pricing page shows no plan table; it gives a price by quote after a demo request. This site has referral links with a few providers, ranks none of them, and reads each one's facts from its own pages either way. What Rippling's own pages state about how long a move takes, with the day each was read:
-
-Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
-
-Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
-
-Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
-
-On a January 1 start, Rippling's own pages say this:
-
-No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
-
-Rippling's own [guide to switching HR systems](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026, suggests at least one full parallel payroll (two is better), ideally about four weeks before go-live, with the last December pay period run on the old system. While that setup and any parallel run happen, Paychex's notice, under "Notice and fees Paychex states" above, runs on Paychex's own terms, so the two overlap. This page does not work out dates for any one business: Rippling's implementation team and the business's own Paychex agreement set them.
-
-## Who should not switch now
-
-- An employer with a payroll still in progress in Paychex, or with a payday due before another way to pay employees is ready.
-- An employer that has not read its own Paychex agreement for the notice it has to give and anything charged at the end.
-- An employer that has not yet saved its payroll reports, its tax returns and its employees' forms out of Paychex.
-- An employer mid-quarter with nothing in writing on who files that quarter's Form 941 and state returns and the year's W-2s.
-- Anyone unsure what cancelling does to their own taxes or filings: a question for an accountant.
-
-## Quick answers
-
-### What is Paychex's cancellation policy?
-
-No public Paychex page set out a cancellation policy for payroll customers. What Paychex's own pages said about notice and fees:
-
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
-
-The policy that binds a business is the one in its own Paychex service agreement, which this site has not read.
-
-### Is there a fee to cancel Paychex?
-
-What Paychex's own pages said about notice and fees:
-
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
-
-### Can I still get W-2s after cancelling Paychex?
-
-What Paychex's own pages said about records and forms after a customer cancels:
-
-A former employee can see a 2026 W-2 in Paychex Flex only if the former employer used Paychex and 'has an active account with Paychex Flex'. Otherwise the employee asks the employer; Paychex says it can act only at the employer's direction. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
-
-Not stated: no public Paychex page found says how long an employer or its employees can reach pay records or W-2s in Paychex Flex after the payroll service ends. Source: [paychex.com/support](https://www.paychex.com/support), read December 9, 2026.
-
-What Paychex's own pages said about who files after a customer leaves:
-
-Payroll: 'If you are no longer a Paychex client, your W-2s will be printed and shipped to you or directly to your employees.' If unsure how they will arrive, call 833-299-0168. The page does not say who files the W-2s with the SSA or who files the quarter's Form 941. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), read December 15, 2026.
-
-Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
-
-Not stated for Paychex payroll: no public page found says who files the quarter's returns or the year's W-2s after a payroll client leaves. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
-
-## Sources
-
-Every statement from Paychex above links the page of Paychex's it was read from.
-
-- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
-- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
-- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Leaving Paychex? How a move to Rippling works, from its own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
-
-The full HTML page at [https://payrollswitchguide.com/cancel-paychex-payroll/](https://payrollswitchguide.com/cancel-paychex-payroll/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.

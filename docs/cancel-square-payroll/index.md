@@ -13,6 +13,10 @@ Square's help article gave the steps. It named no notice period and no cancellat
 
 Switching to Square Payroll: [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). Square Payroll's price, with the day it was read: [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/).
 
+## What is the last day to run payroll in Square Payroll for 2026?
+
+Square's pages read name no December day. For a December 31, 2026 payday its lead times give December 24 at 4 business days, and December 29 once two-day payroll is approved, by 8 PM PT; this site counted the days ([Square on two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [on running payroll](https://squareup.com/help/us/en/article/5855-run-payroll)). Every 2026 payment has to be submitted and recorded by the third business day of the new year, January 6, 2027 by the same count ([Square's W-2 page](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
 ## How Square Payroll says to cancel
 
 In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.

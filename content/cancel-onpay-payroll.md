@@ -12,7 +12,11 @@ This page states what OnPay's own public pages say about cancelling its payroll 
 
 What OnPay's pages say about switching to it, with its prices, is on [How do I switch to OnPay, and what does it need from my old provider?](/switch-to-onpay/). What OnPay's own pages show about its price, with the day it was read, is on [How much does OnPay cost per month?](/onpay-payroll-cost/).
 
-## How OnPay says to cancel
+{{when:..2027-01-10|## What is the last day to run payroll in OnPay for 2026?
+
+December 22, 2026 for year-end bonus and supplemental pay runs; OnPay's list says "before" that day ([OnPay's year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read {{pday:onpay,last_2026_payroll}}). For a regular run with a December 31, 2026 payday, OnPay's lead times give December 24 at 4 business days and December 29 at 2, by 11:30 PM ET; OnPay sets which one applies. This site counted those two days ([OnPay on processing time](https://help.onpay.com/hc/en-us/articles/46752598130075-Payroll-processing-turnaround)). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+
+}}## How OnPay says to cancel
 
 {{pfacts:onpay,leaving_how_to_cancel}}
 
