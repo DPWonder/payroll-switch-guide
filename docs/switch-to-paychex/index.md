@@ -81,6 +81,8 @@ Paychex has no public help-centre article on switching that could be found: its 
 
 Related companies seen on Paychex's pages: SurePayroll is described as a Paychex subsidiary aimed at small businesses and household employers, and the site menu links a 'Paycor Acquisition' page. Neither was read for this file. Source: [paychex.com](https://www.paychex.com/), read December 9, 2026.
 
+For QuickBooks Desktop, Paychex Flex General Ledger makes an import-ready file after each payroll, which the customer imports; QuickBooks Online has a direct connection. The page names no plan or price for it. Source: [paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks), read December 22, 2026.
+
 ## What Paychex charges, as its pricing page showed on December 21, 2026
 
 Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
@@ -172,6 +174,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf) (read December 15, 2026)
 - [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 9, 2026)
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
+- [Paychex: paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

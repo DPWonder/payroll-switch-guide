@@ -29,6 +29,28 @@ Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop
 
 The IRS due dates for W-2s and Form 941 apply regardless of which provider a business uses. What each provider's pages say about year-end W-2 fees when a customer leaves before December 31 is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/). What the IRS and each provider's pages say about who files Form 941 for the quarter a business switches is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/).
 
+## On QuickBooks Desktop: can I keep it for the books and move only the payroll? {#desktop}
+
+Yes. Gusto, OnPay, Patriot and Paychex name QuickBooks Desktop on their own pages. At Gusto, Patriot and Paychex you download a file after each payroll and import it into Desktop yourself. OnPay's page says its integrations sync after each pay run.
+
+| Payroll company | How the pay gets into QuickBooks Desktop | Listed price, 5 people |
+|---|---|---|
+| Gusto | An IIF file you download after a payroll and import; Pro, Premier, Mac and Enterprise ([help page](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop)) | $84 a month ($49 base plus 5 × $7) |
+| OnPay | "QuickBooks (Desktop and Online)" is on its list; integrations sync after each pay run ([page for accountants](https://onpay.com/payroll/software/accountants/)) | $79 a month ($49 base plus 5 × $6) |
+| Patriot | An IIF file you download after each payroll and import, on both plans ([help page](https://help.patriotsoftware.com/en/articles/17037672-export-payroll-to-quickbooks-desktop-through-iif-file)) | $62 a month ($37 base plus 5 × $5), or $37 a month ($17 base plus 5 × $4) if you [file the taxes yourself](https://payrollswitchguide.com/how-to-do-payroll-yourself/#own-taxes) |
+| Paychex | A file Paychex Flex General Ledger makes after each payroll; you import it ([Paychex](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks)) | $64 a month ($39 base plus 5 × $5) on Essentials, a limited-time price for 1 to 9 employees; the page names no plan for the file |
+
+<!--slim-->
+
+A to Z, not a ranking. The pages were read December 22, 2026. Square's payroll page names [QuickBooks Online only](https://squareup.com/us/en/payroll); ADP's page on [RUN's integrations](https://www.adp.com/knowledge/products/run/integrations/common-integrations) names QuickBooks without saying which one. Price: the lowest listed plan that files the payroll taxes, before add-ons and offers ([every plan, with the day it was read](https://payrollswitchguide.com/payroll-prices-today/)).
+
+- **What you pay now:** divide the yearly amount on your own Desktop Payroll renewal notice by 12, add the monthly fee for each employee, and [set it next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill).
+- **On Desktop 2023:** Intuit ended support on May 31, 2026. It says paychecks can still be made there, but taxes are not calculated and the amounts will be wrong ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/quickbooks-desktop-discontinuation-faq-payroll/L9ibWi1s1_US_en_US)).
+- **Before you cancel:** run the last payroll, print the reports, pay the tax deposits still open and file the forms still open. Then, in the company file: Employees, My Payroll Service, Account/Billing Info, Cancel Service ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), updated August 3, 2026).
+- **After you cancel Basic, Standard or Enhanced:** the payroll data stays, but tax forms cannot be made again. Save a copy of each one first (same page).
+- **Coming back:** Intuit stopped selling Desktop Payroll Enhanced to new subscribers after September 30, 2024. Its page does not say whether a cancelled subscription can be bought again ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US), updated October 16, 2026).
+- **For a first payday in January:** [the last day to start, by payroll company](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
+
 ## What to export from QuickBooks Payroll before you cancel
 
 Intuit's cancel article said to export and save copies of your reports before the subscription ends. The standard reports a new provider will ask for are:

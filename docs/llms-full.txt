@@ -6,13 +6,14 @@ This file is long. The same pages in parts of under 200 KB each:
 
 - The home page and about this site: https://payrollswitchguide.com/llms/start.txt
 - Prices and offers, each with the day it was read: https://payrollswitchguide.com/llms/daily.txt
-- Questions about switching payroll (part 1 of 7): https://payrollswitchguide.com/llms/questions.txt
-- Questions about switching payroll (part 2 of 7): https://payrollswitchguide.com/llms/questions-2.txt
-- Questions about switching payroll (part 3 of 7): https://payrollswitchguide.com/llms/questions-3.txt
-- Questions about switching payroll (part 4 of 7): https://payrollswitchguide.com/llms/questions-4.txt
-- Questions about switching payroll (part 5 of 7): https://payrollswitchguide.com/llms/questions-5.txt
-- Questions about switching payroll (part 6 of 7): https://payrollswitchguide.com/llms/questions-6.txt
-- Questions about switching payroll (part 7 of 7): https://payrollswitchguide.com/llms/questions-7.txt
+- Questions about switching payroll (part 1 of 8): https://payrollswitchguide.com/llms/questions.txt
+- Questions about switching payroll (part 2 of 8): https://payrollswitchguide.com/llms/questions-2.txt
+- Questions about switching payroll (part 3 of 8): https://payrollswitchguide.com/llms/questions-3.txt
+- Questions about switching payroll (part 4 of 8): https://payrollswitchguide.com/llms/questions-4.txt
+- Questions about switching payroll (part 5 of 8): https://payrollswitchguide.com/llms/questions-5.txt
+- Questions about switching payroll (part 6 of 8): https://payrollswitchguide.com/llms/questions-6.txt
+- Questions about switching payroll (part 7 of 8): https://payrollswitchguide.com/llms/questions-7.txt
+- Questions about switching payroll (part 8 of 8): https://payrollswitchguide.com/llms/questions-8.txt
 - Payroll basics (part 1 of 2): https://payrollswitchguide.com/llms/basics.txt
 - Payroll basics (part 2 of 2): https://payrollswitchguide.com/llms/basics-2.txt
 - What one provider charges (part 1 of 2): https://payrollswitchguide.com/llms/costs.txt
@@ -2944,10 +2945,10 @@ For direct deposit on December 31, 2026: December 23 when it takes 5 banking day
 
 ## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
 
-These steps are for QuickBooks Workforce, the online payroll, from [Intuit's help article on cancelling payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. The same article has separate steps for QuickBooks Desktop Payroll, which this site has not read.
+These steps are for QuickBooks Workforce, the online payroll, from [Intuit's help article on cancelling payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. The same article has separate steps for QuickBooks Desktop Payroll: [they are here, with the companies that work with Desktop](https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/#desktop).
 
 1. Run and process the final payroll, and print the reports you need.
-2. If you pay or file your own payroll taxes, pay any outstanding tax deposits and file any outstanding quarterly or annual forms first.
+2. If you pay or file your own payroll taxes, pay any outstanding tax deposits and file any outstanding quarterly or annual forms first. Since July 1, 2026 QuickBooks Workforce pays and files the payroll taxes itself (local taxes only on Premium and Elite), and that can no longer be turned off ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US), read December 22, 2026): [two plans that leave the taxes to you](https://payrollswitchguide.com/how-to-do-payroll-yourself/#own-taxes).
 3. Sign in as the Master Administrator or Company Administrator; the article said only they see the cancel option. Where QuickBooks was bought through an accountant, the accountant cancels.
 4. Go to Settings, then Subscriptions and billing, find the Payroll section and select Cancel.
 5. Fill out the online cancelation form. The article said it cannot be edited or changed once submitted.
@@ -5724,6 +5725,28 @@ Updated: 2026-12-22
 On December 22, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
 None of the official pages read treats doing payroll yourself as a separate set of rules: the duties are the employer's, with or without a payroll service. This page puts those duties in the order they come up, each with the official page that states it, read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Which payroll services let me pay and file my own payroll taxes? {#own-taxes}
+
+Of the 19 payroll companies this site reads, two sell an online plan that works out the pay and the taxes and leaves the deposits and returns to you: Patriot Software's Basic Payroll, $17 a month plus $4 for each worker paid, and SurePayroll's No Tax Filing, $20 a month plus $4 for each employee. QuickBooks' online payroll no longer offers that choice: since July 1, 2026 it pays and files the taxes itself, and the option to turn that off is gone ([Intuit's notice](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/updates-to-quickbooks-workforce-taxes-287441), updated November 16, 2026, and [its help page](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US), both read December 22, 2026).
+
+| | Patriot: Basic Payroll | SurePayroll: No Tax Filing |
+|---|---|---|
+| Listed price, 5 people | $37 a month ($17 base plus 5 × $4) ([pricing](https://www.patriotsoftware.com/pricing/)) | $40 a month ($20 base plus 5 × $4) ([plans](https://www.surepayroll.com/switch)) |
+| Tax deposits and returns | You | You |
+| Same company, taxes done for you | $62 a month ($37 base plus 5 × $5) | $64 a month ($29 base plus 5 × $7) |
+| Direct deposit | Free; 4 banking days for a new customer | Free; 4 days, or 2 days for $7.99 a month more ([plan comparison](https://www.surepayroll.com/compare-switch)); its plan page says 2 days |
+| Books in QuickBooks Online | Entries are sent after each payroll, contractor pay is not ([Patriot](https://help.patriotsoftware.com/en/articles/15427452-enhanced-integration-with-quickbooks-online)) | Accounting integration for $4.99 a month more; the page does not name QuickBooks |
+
+<!--slim-->
+
+A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers. More on each: [what Patriot costs](https://payrollswitchguide.com/patriot-payroll-cost/), [what SurePayroll costs](https://payrollswitchguide.com/surepayroll-payroll-cost/).
+
+- **What stays with you on such a plan:** the deposits in Step 4 and the returns in Step 5 below, on [these dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
+- **When QuickBooks takes the tax money:** on each pay date; it holds the money until the tax is due. Local taxes are automated on Premium and Elite only, so on Workforce Payroll they stay with the employer ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US)).
+- **QuickBooks Desktop is different:** with Desktop Payroll Enhanced the employer still files and pays ([Intuit's Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-desktop-payroll/L72tiQmbn_US_en_US)). Intuit stopped selling it to new subscribers after September 30, 2024, outside its Enterprise packages ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US)). [Keeping Desktop and moving only the payroll](https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/#desktop)
+- **For a first payday on January 15:** at Patriot, apply by December 29 (7-day review) or December 31 (5-day); payroll by January 11. At SurePayroll, counted with 4 days: bank check by January 6, payroll by January 11. [How the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
+- **Leaving QuickBooks:** [its cancel steps, in order](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ## Step 1: set up before the first payday
 
@@ -9201,6 +9224,28 @@ Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to pre
 Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 9, 2026.
 
 The IRS due dates for W-2s and Form 941 apply regardless of which provider a business uses. What each provider's pages say about year-end W-2 fees when a customer leaves before December 31 is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/). What the IRS and each provider's pages say about who files Form 941 for the quarter a business switches is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/).
+
+## On QuickBooks Desktop: can I keep it for the books and move only the payroll? {#desktop}
+
+Yes. Gusto, OnPay, Patriot and Paychex name QuickBooks Desktop on their own pages. At Gusto, Patriot and Paychex you download a file after each payroll and import it into Desktop yourself. OnPay's page says its integrations sync after each pay run.
+
+| Payroll company | How the pay gets into QuickBooks Desktop | Listed price, 5 people |
+|---|---|---|
+| Gusto | An IIF file you download after a payroll and import; Pro, Premier, Mac and Enterprise ([help page](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop)) | $84 a month ($49 base plus 5 × $7) |
+| OnPay | "QuickBooks (Desktop and Online)" is on its list; integrations sync after each pay run ([page for accountants](https://onpay.com/payroll/software/accountants/)) | $79 a month ($49 base plus 5 × $6) |
+| Patriot | An IIF file you download after each payroll and import, on both plans ([help page](https://help.patriotsoftware.com/en/articles/17037672-export-payroll-to-quickbooks-desktop-through-iif-file)) | $62 a month ($37 base plus 5 × $5), or $37 a month ($17 base plus 5 × $4) if you [file the taxes yourself](https://payrollswitchguide.com/how-to-do-payroll-yourself/#own-taxes) |
+| Paychex | A file Paychex Flex General Ledger makes after each payroll; you import it ([Paychex](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks)) | $64 a month ($39 base plus 5 × $5) on Essentials, a limited-time price for 1 to 9 employees; the page names no plan for the file |
+
+<!--slim-->
+
+A to Z, not a ranking. The pages were read December 22, 2026. Square's payroll page names [QuickBooks Online only](https://squareup.com/us/en/payroll); ADP's page on [RUN's integrations](https://www.adp.com/knowledge/products/run/integrations/common-integrations) names QuickBooks without saying which one. Price: the lowest listed plan that files the payroll taxes, before add-ons and offers ([every plan, with the day it was read](https://payrollswitchguide.com/payroll-prices-today/)).
+
+- **What you pay now:** divide the yearly amount on your own Desktop Payroll renewal notice by 12, add the monthly fee for each employee, and [set it next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill).
+- **On Desktop 2023:** Intuit ended support on May 31, 2026. It says paychecks can still be made there, but taxes are not calculated and the amounts will be wrong ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/quickbooks-desktop-discontinuation-faq-payroll/L9ibWi1s1_US_en_US)).
+- **Before you cancel:** run the last payroll, print the reports, pay the tax deposits still open and file the forms still open. Then, in the company file: Employees, My Payroll Service, Account/Billing Info, Cancel Service ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), updated August 3, 2026).
+- **After you cancel Basic, Standard or Enhanced:** the payroll data stays, but tax forms cannot be made again. Save a copy of each one first (same page).
+- **Coming back:** Intuit stopped selling Desktop Payroll Enhanced to new subscribers after September 30, 2024. Its page does not say whether a cancelled subscription can be bought again ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US), updated October 16, 2026).
+- **For a first payday in January:** [the last day to start, by payroll company](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
 ## What to export from QuickBooks Payroll before you cancel
 
@@ -13284,6 +13329,8 @@ Gusto's guides warn not to run the same live payroll through both providers: a p
 
 The migration checklist guide (18 min read, three phases: prepare, migrate, verify and go live) states no number of days or weeks. It repeats that Gusto files from the quarter of the first Gusto check date and prepares year-end forms when given full prior data. Source: [gusto.com/resources/guides/switch-payroll-providers/check...](https://gusto.com/resources/guides/switch-payroll-providers/checklist), read December 12, 2026.
 
+For QuickBooks Desktop the customer downloads an IIF file from Gusto after a payroll and imports it; it does not sync by itself. Works with versions that support IIF, including Mac, Pro, Premier and Enterprise. Source: [support.gusto.com/article/102994477100000/integrate-with-...](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop), read December 22, 2026.
+
 ## What Gusto charges, as its pricing page showed on December 21, 2026
 
 Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 21, 2026.
@@ -13380,6 +13427,7 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/quick...](https://gusto.com/resources/guides/switch-payroll-providers/quickbooks) (read December 22, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/rippling](https://gusto.com/resources/guides/switch-payroll-providers/rippling) (read December 22, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/trinet](https://gusto.com/resources/guides/switch-payroll-providers/trinet) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/102994477100000/integrate-with-...](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -13651,6 +13699,8 @@ Paychex has no public help-centre article on switching that could be found: its 
 
 Related companies seen on Paychex's pages: SurePayroll is described as a Paychex subsidiary aimed at small businesses and household employers, and the site menu links a 'Paycor Acquisition' page. Neither was read for this file. Source: [paychex.com](https://www.paychex.com/), read December 9, 2026.
 
+For QuickBooks Desktop, Paychex Flex General Ledger makes an import-ready file after each payroll, which the customer imports; QuickBooks Online has a direct connection. The page names no plan or price for it. Source: [paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks), read December 22, 2026.
+
 ## What Paychex charges, as its pricing page showed on December 21, 2026
 
 Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
@@ -13742,6 +13792,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf) (read December 15, 2026)
 - [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 9, 2026)
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
+- [Paychex: paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -13836,6 +13887,10 @@ Fine print: automated tax payments and filings cover federal and state only; loc
 
 Help articles still use the old plan names (Payroll Core, Premium, Elite); the pricing page now sells Workforce Payroll, Workforce Premium, Workforce Elite. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 9, 2026.
 
+Since July 1, 2026 QuickBooks Workforce, the online payroll, pays and files all payroll taxes that are set up, for every customer; the employer can no longer pay or file them itself, and automated taxes can no longer be turned off. Source: [quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/updates-to-quickbooks-workforce-taxes-287441), read December 22, 2026.
+
+QuickBooks Workforce withdraws the payroll taxes on each pay date and holds the money until they are due. Local taxes are automated only on Premium and Elite. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US), read December 22, 2026.
+
 ## What QuickBooks Payroll charges, as its pricing page showed on December 21, 2026
 
 Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
@@ -13912,6 +13967,8 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/r/payroll/switching-providers](https://quickbooks.intuit.com/r/payroll/switching-providers/) (read December 9, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/di...](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US) (read December 9, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) (read December 9, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/updates-to-quickbooks-workforce-taxes-287441) (read December 22, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US) (read December 22, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) (read December 9, 2026)
 - [QuickBooks Payroll: intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/) (read December 9, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US) (read December 9, 2026)
@@ -13923,6 +13980,9 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pr...](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US) (read December 21, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548) (read December 21, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US) (read December 21, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-desktop-payroll/L72tiQmbn_US_en_US) (read December 22, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/ne...](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US) (read December 22, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/quickbooks-desktop-discontinuation-faq-payroll/L9ibWi1s1_US_en_US) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -14234,6 +14294,8 @@ Every provider on this: [Who files the W-2s if I switch payroll in December or J
 Billing starts on the 1st or 15th of the first calendar month after enrollment, or after prior wage entry is completed when prior wages had to be entered. Source: [help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing), read December 9, 2026.
 
 Employees default to a Single/0 tax election unless they or an admin set otherwise. Employee direct deposits show the employer's company name. The help article on year-to-date payroll details (115002801183) could not be read. Source: [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 9, 2026.
+
+OnPay lists integrations with QuickBooks (Desktop and Online) and Xero, and says its integrations sync payroll data after each pay run. Source: [onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/), read December 22, 2026.
 
 ## What OnPay charges, as its pricing page showed on December 21, 2026
 
@@ -14821,6 +14883,10 @@ QuickBooks import: Patriot recalculates Social Security, Medicare, FUTA and SUTA
 
 Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist" guide (form; not opened). Does not handle Schedule H for household employers under Full Service; does not remit garnishments or child support. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 9, 2026.
 
+Payroll entries are sent to QuickBooks Online after each payroll, on Basic Payroll and Full Service Payroll. Contractor payroll is not sent. Source: [help.patriotsoftware.com/en/articles/15427452-enhanced-in...](https://help.patriotsoftware.com/en/articles/15427452-enhanced-integration-with-quickbooks-online), read December 22, 2026.
+
+For QuickBooks Desktop the customer downloads an IIF file and imports it after each payroll, on Basic Payroll and Full Service Payroll; it is not automatic. Source: [help.patriotsoftware.com/en/articles/17037672-export-payr...](https://help.patriotsoftware.com/en/articles/17037672-export-payroll-to-quickbooks-desktop-through-iif-file), read December 22, 2026.
+
 ## What Patriot Software charges, as its pricing page showed on December 21, 2026
 
 Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
@@ -14905,6 +14971,8 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15400739-direct-depo...](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options) (read December 21, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383639-how-do-i-ma...](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings) (read December 21, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383584-adding-a-s-...](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update) (read December 21, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15427452-enhanced-in...](https://help.patriotsoftware.com/en/articles/15427452-enhanced-integration-with-quickbooks-online) (read December 22, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/17037672-export-payr...](https://help.patriotsoftware.com/en/articles/17037672-export-payroll-to-quickbooks-desktop-through-iif-file) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -15000,6 +15068,8 @@ Advises downloading payroll records before closing the old account and formally 
 Advises checking the old contract for cancellation terms, notice requirements and early termination fees. Says SurePayroll charges nothing extra for additional (off-cycle) payroll runs. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
 
 Product page FAQ: payroll data can be transferred and the customer can start online, with team help at no extra cost; mid-year switchers need the wages and taxes already paid this year. Source: [surepayroll.com/payroll](https://www.surepayroll.com/payroll), read December 9, 2026.
+
+Accounting software integration costs $4.99 a month more on both plans of the comparison page, which does not name QuickBooks. No Tax Filing has 4-day processing there, 2-day for $7.99 a month more. Source: [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), read December 22, 2026.
 
 ## What SurePayroll charges, as its pricing page showed on December 21, 2026
 

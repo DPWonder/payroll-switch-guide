@@ -575,10 +575,10 @@ def provider_page(p):
         b.append(fact_paragraphs(p, field))
         if see_also(field):                 # B: the same reading for every provider
             b.append(see_also(field))
-    other = rows(slug, "other_switching_note", True)
+    other = [f for f in ("other_switching_note", "accounting_export") if rows(slug, f, True)]     # accounting_export (12-22): how the pay gets into QuickBooks; a field of its own, because PAIR_ONLY_FIELDS would index a pair page for the name
     if other:
         b.append(f"## Other things {n}'s pages say about switching")
-        b.append(fact_paragraphs(p, "other_switching_note"))
+        b += [fact_paragraphs(p, f) for f in other]
     leaving = [f for f in ("leaving_how_to_cancel", "leaving_notice_or_fees", "leaving_record_access_after", "leaving_who_files_after") if rows(slug, f, True)]
     # price
     plans = rows(slug, "plan", True)

@@ -85,6 +85,8 @@ Advises checking the old contract for cancellation terms, notice requirements an
 
 Product page FAQ: payroll data can be transferred and the customer can start online, with team help at no extra cost; mid-year switchers need the wages and taxes already paid this year. Source: [surepayroll.com/payroll](https://www.surepayroll.com/payroll), read December 9, 2026.
 
+Accounting software integration costs $4.99 a month more on both plans of the comparison page, which does not name QuickBooks. No Tax Filing has 4-day processing there, 2-day for $7.99 a month more. Source: [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), read December 22, 2026.
+
 ## What SurePayroll charges, as its pricing page showed on December 21, 2026
 
 Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 21, 2026.

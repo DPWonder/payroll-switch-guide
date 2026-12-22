@@ -91,6 +91,10 @@ QuickBooks import: Patriot recalculates Social Security, Medicare, FUTA and SUTA
 
 Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist" guide (form; not opened). Does not handle Schedule H for household employers under Full Service; does not remit garnishments or child support. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 9, 2026.
 
+Payroll entries are sent to QuickBooks Online after each payroll, on Basic Payroll and Full Service Payroll. Contractor payroll is not sent. Source: [help.patriotsoftware.com/en/articles/15427452-enhanced-in...](https://help.patriotsoftware.com/en/articles/15427452-enhanced-integration-with-quickbooks-online), read December 22, 2026.
+
+For QuickBooks Desktop the customer downloads an IIF file and imports it after each payroll, on Basic Payroll and Full Service Payroll; it is not automatic. Source: [help.patriotsoftware.com/en/articles/17037672-export-payr...](https://help.patriotsoftware.com/en/articles/17037672-export-payroll-to-quickbooks-desktop-through-iif-file), read December 22, 2026.
+
 ## What Patriot Software charges, as its pricing page showed on December 21, 2026
 
 Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
@@ -175,6 +179,8 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15400739-direct-depo...](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options) (read December 21, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383639-how-do-i-ma...](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings) (read December 21, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383584-adding-a-s-...](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update) (read December 21, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15427452-enhanced-in...](https://help.patriotsoftware.com/en/articles/15427452-enhanced-integration-with-quickbooks-online) (read December 22, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/17037672-export-payr...](https://help.patriotsoftware.com/en/articles/17037672-export-payroll-to-quickbooks-desktop-through-iif-file) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

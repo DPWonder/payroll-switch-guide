@@ -124,6 +124,8 @@ Gusto's guides warn not to run the same live payroll through both providers: a p
 
 The migration checklist guide (18 min read, three phases: prepare, migrate, verify and go live) states no number of days or weeks. It repeats that Gusto files from the quarter of the first Gusto check date and prepares year-end forms when given full prior data. Source: [gusto.com/resources/guides/switch-payroll-providers/check...](https://gusto.com/resources/guides/switch-payroll-providers/checklist), read December 12, 2026.
 
+For QuickBooks Desktop the customer downloads an IIF file from Gusto after a payroll and imports it; it does not sync by itself. Works with versions that support IIF, including Mac, Pro, Premier and Enterprise. Source: [support.gusto.com/article/102994477100000/integrate-with-...](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop), read December 22, 2026.
+
 ## What Gusto charges, as its pricing page showed on December 21, 2026
 
 Simple: $49/month base + $7/month per person (basic payroll in one state) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 21, 2026.
@@ -220,6 +222,7 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/quick...](https://gusto.com/resources/guides/switch-payroll-providers/quickbooks) (read December 22, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/rippling](https://gusto.com/resources/guides/switch-payroll-providers/rippling) (read December 22, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/trinet](https://gusto.com/resources/guides/switch-payroll-providers/trinet) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/102994477100000/integrate-with-...](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

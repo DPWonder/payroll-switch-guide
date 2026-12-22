@@ -14,10 +14,10 @@ For direct deposit on December 31, 2026: December 23 when it takes 5 banking day
 
 }}## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
 
-These steps are for QuickBooks Workforce, the online payroll, from [Intuit's help article on cancelling payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. The same article has separate steps for QuickBooks Desktop Payroll, which this site has not read.
+These steps are for QuickBooks Workforce, the online payroll, from [Intuit's help article on cancelling payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. The same article has separate steps for QuickBooks Desktop Payroll: [they are here, with the companies that work with Desktop](/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/#desktop).
 
 1. Run and process the final payroll, and print the reports you need.
-2. If you pay or file your own payroll taxes, pay any outstanding tax deposits and file any outstanding quarterly or annual forms first.
+2. If you pay or file your own payroll taxes, pay any outstanding tax deposits and file any outstanding quarterly or annual forms first. Since July 1, 2026 QuickBooks Workforce pays and files the payroll taxes itself (local taxes only on Premium and Elite), and that can no longer be turned off ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US), read December 22, 2026): [two plans that leave the taxes to you](/how-to-do-payroll-yourself/#own-taxes).
 3. Sign in as the Master Administrator or Company Administrator; the article said only they see the cancel option. Where QuickBooks was bought through an accountant, the accountant cancels.
 4. Go to Settings, then Subscriptions and billing, find the Payroll section and select Cancel.
 5. Fill out the online cancelation form. The article said it cannot be edited or changed once submitted.

@@ -89,6 +89,8 @@ Billing starts on the 1st or 15th of the first calendar month after enrollment, 
 
 Employees default to a Single/0 tax election unless they or an admin set otherwise. Employee direct deposits show the employer's company name. The help article on year-to-date payroll details (115002801183) could not be read. Source: [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 9, 2026.
 
+OnPay lists integrations with QuickBooks (Desktop and Online) and Xero, and says its integrations sync payroll data after each pay run. Source: [onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/), read December 22, 2026.
+
 ## What OnPay charges, as its pricing page showed on December 21, 2026
 
 Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.

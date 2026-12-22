@@ -8,6 +8,28 @@ On December 22, 2026, the IRS employer's tax guide listed the payroll jobs that 
 
 None of the official pages read treats doing payroll yourself as a separate set of rules: the duties are the employer's, with or without a payroll service. This page puts those duties in the order they come up, each with the official page that states it, read on December 4, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+## Which payroll services let me pay and file my own payroll taxes? {#own-taxes}
+
+Of the 19 payroll companies this site reads, two sell an online plan that works out the pay and the taxes and leaves the deposits and returns to you: Patriot Software's Basic Payroll, $17 a month plus $4 for each worker paid, and SurePayroll's No Tax Filing, $20 a month plus $4 for each employee. QuickBooks' online payroll no longer offers that choice: since July 1, 2026 it pays and files the taxes itself, and the option to turn that off is gone ([Intuit's notice](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/updates-to-quickbooks-workforce-taxes-287441), updated November 16, 2026, and [its help page](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US), both read December 22, 2026).
+
+| | Patriot: Basic Payroll | SurePayroll: No Tax Filing |
+|---|---|---|
+| Listed price, 5 people | $37 a month ($17 base plus 5 × $4) ([pricing](https://www.patriotsoftware.com/pricing/)) | $40 a month ($20 base plus 5 × $4) ([plans](https://www.surepayroll.com/switch)) |
+| Tax deposits and returns | You | You |
+| Same company, taxes done for you | $62 a month ($37 base plus 5 × $5) | $64 a month ($29 base plus 5 × $7) |
+| Direct deposit | Free; 4 banking days for a new customer | Free; 4 days, or 2 days for $7.99 a month more ([plan comparison](https://www.surepayroll.com/compare-switch)); its plan page says 2 days |
+| Books in QuickBooks Online | Entries are sent after each payroll, contractor pay is not ([Patriot](https://help.patriotsoftware.com/en/articles/15427452-enhanced-integration-with-quickbooks-online)) | Accounting integration for $4.99 a month more; the page does not name QuickBooks |
+
+<!--slim-->
+
+A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers. More on each: [what Patriot costs](https://payrollswitchguide.com/patriot-payroll-cost/), [what SurePayroll costs](https://payrollswitchguide.com/surepayroll-payroll-cost/).
+
+- **What stays with you on such a plan:** the deposits in Step 4 and the returns in Step 5 below, on [these dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
+- **When QuickBooks takes the tax money:** on each pay date; it holds the money until the tax is due. Local taxes are automated on Premium and Elite only, so on Workforce Payroll they stay with the employer ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US)).
+- **QuickBooks Desktop is different:** with Desktop Payroll Enhanced the employer still files and pays ([Intuit's Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-desktop-payroll/L72tiQmbn_US_en_US)). Intuit stopped selling it to new subscribers after September 30, 2024, outside its Enterprise packages ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US)). [Keeping Desktop and moving only the payroll](https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/#desktop)
+- **For a first payday on January 15:** at Patriot, apply by December 29 (7-day review) or December 31 (5-day); payroll by January 11. At SurePayroll, counted with 4 days: bank check by January 6, payroll by January 11. [How the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
+- **Leaving QuickBooks:** [its cancel steps, in order](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+
 ## Step 1: set up before the first payday
 
 - The first step the IRS names is to classify the worker correctly as an employee or an independent contractor. For an employee, the employer must have an EIN, and its tax duties include withholding, depositing, reporting and paying employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/busines...](https://www.irs.gov/businesses/small-businesses-self-employed/businesses-with-employees).
