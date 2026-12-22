@@ -54,7 +54,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does Paycor cost per employee?
 
-No line read from Paycor's pages on December 21, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from Paycor's pages on December 22, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Basic: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026.
 

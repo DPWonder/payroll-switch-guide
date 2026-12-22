@@ -25,9 +25,9 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer Paycom states
 
-**Limited-time price.** Paycom's pages read on December 21, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+**Limited-time price.** Paycom's pages read on December 22, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
-**Offer for new or switching customers.** Paycom's pages read on December 21, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+**Offer for new or switching customers.** Paycom's pages read on December 22, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
 Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -47,7 +47,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does Paycom cost per employee?
 
-No line read from Paycom's pages on December 21, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from Paycom's pages on December 22, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 9, 2026.
 
@@ -63,9 +63,9 @@ Dedicated Paycom implementation team, training of whole company 'at no added cos
 
 What Paycom's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Paycom's pages read on December 21, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+**Limited-time price.** Paycom's pages read on December 22, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
-**Offer for new or switching customers.** Paycom's pages read on December 21, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+**Offer for new or switching customers.** Paycom's pages read on December 22, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
 ## Sources
 

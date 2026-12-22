@@ -111,6 +111,28 @@ No listed plan price changed at the 19 US payroll providers this site reads, in 
 
 The provider's name opens this site's page on switching to that provider; "price page" opens its plans and prices. The same log is a [CSV file](https://payrollswitchguide.com/data/price-changes.csv), a [JSON file](https://payrollswitchguide.com/data/price-changes.json) and an [RSS feed](https://payrollswitchguide.com/feed.xml).
 
+## My payroll company is raising its price: how much notice does it have to give? {#notice}
+
+Five of the eleven providers below promise at least 30 days' notice before a price goes up: ADP (RUN), Buddy Punch, Gusto, Paycor and Remote. OnPay, Patriot Software and Square promise "reasonable advance notice", Paycom and QuickBooks "notice", and Wave says it will try to give 30 days. Each line is from the provider's own terms, read December 22, 2026. Your own agreement decides.
+
+| Provider | Notice before a price goes up | Also in its terms |
+|---|---|---|
+| ADP (RUN) | At least 30 days; for a new client, only after the first six months ([RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos)) | Either side can end the agreement with 30 days' written notice |
+| Buddy Punch | At least 30 days, by a message or by a new fee list on its website ([terms](https://buddypunch.com/terms-of-use/)) | Not stated beside it |
+| Gusto | At least 30 days ([terms](https://gusto.com/legal/terms)) | Using the service after the change counts as accepting it |
+| OnPay | "Reasonable advance notice", no number of days ([terms](https://onpay.com/terms-of-service/)) | Using the service after the change counts as accepting it |
+| Patriot Software | "Reasonable advance notice", no number of days ([terms](https://www.patriotsoftware.com/about/terms/)) | Not stated beside it |
+| Paycom | "Prior written or electronic notice", no number of days ([terms](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)) | Its pricing to a client is treated as confidential |
+| Paycor | At least 30 days ([terms](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)) | "Miscellaneous fees" can change without notice |
+| QuickBooks Payroll | "Notice", no number of days ([terms](https://www.intuit.com/legal/terms/en-us/quickbooks/online/)) | The new price starts with the next subscription period; you can unsubscribe before it does |
+| Remote | At least 30 days, in writing ([terms](https://remote.com/policy/terms-of-service)) | The increase does not apply if you end the service within those 30 days |
+| Square Payroll | "Reasonable advance notice", no number of days ([terms](https://squareup.com/us/en/legal/general/ua)) | You can cancel the subscription at any time |
+| Wave Payroll | It will try to tell you at least 30 days before ([terms](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf)) | You may cancel before the increase takes effect |
+
+Not in the table: Deel, Justworks, Paychex, Paylocity, Rippling, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
+
+If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
 ## What counts as a change here?
 
 A change is a different amount for the same plan, or a different amount, length or end date for the same offer, on the provider's own page, seen the way a visitor sees it. A page that says the same in other words is not a change. Neither is a page that shows two sets of prices on the same day, as Gusto's pricing page has done: $49 plus $7, $99 plus $12 and $179 plus $22 per person on some loads, $49 plus $6, $80 plus $12 and $180 plus $22 on others. Both are on [the Gusto price page](https://payrollswitchguide.com/gusto-payroll-cost/). The price history starts on December 2, 2026, so nothing before that day is in the log.
@@ -157,9 +179,9 @@ Any figure here may be quoted or reused free, under Creative Commons Attribution
 
 No listed plan price changed at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 21, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll. The price history starts on December 2, 2026, so an increase before that day is not in it.
 
-### Do these changes mean my price changed?
+### Can my payroll provider raise its price during my agreement?
 
-No. These lines are what each provider's public page showed on the day it was read. A provider's quote or your own contract can differ.
+Yes, by the terms of all eleven providers in [the table above](#notice), with notice first. Five of them promise at least 30 days. The terms were read December 22, 2026; your own agreement decides.
 
 ### Can I download this log?
 
@@ -171,7 +193,7 @@ Yes. The same changes are in [price-changes.json](https://payrollswitchguide.com
 - [SurePayroll pricing page](https://www.surepayroll.com/pricing)
 - [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
 - [Gusto switching offer](https://gusto.com/legal/promotions/promotional-terms)
-- Each change's own source is linked on its line in the log above.
+- Each change's own source is linked on its line in the log above, and each provider's terms on its line in the table.
 - [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.
@@ -231,6 +253,18 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+## Is it worth switching payroll companies to save money? {#save}
+
+At listed prices, the plans that file the payroll taxes for you are $48 a month apart for five employees, from the lowest to the highest:
+
+| Employees | Lowest | Highest | Apart, a month |
+|---|---|---|---|
+| 5 | $62, Patriot Software's Full Service Payroll | $110, Deel's HR and US payroll bundle (sold through a demo) | $48 |
+| 10 | $87, Patriot Software's Full Service Payroll | $220, Deel's HR and US payroll bundle (sold through a demo) | $133 |
+| 25 | $162, Patriot Software's Full Service Payroll | $550, Deel's HR and US payroll bundle (sold through a demo) | $388 |
+
+The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice, set beside [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), and [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## Published plans and prices
 

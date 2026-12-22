@@ -7,7 +7,7 @@ The full text of 8 pages, one after another. Every page: https://payrollswitchgu
 # How do I switch to Gusto, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-gusto/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 12 and 21, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
 
@@ -179,6 +179,7 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins) (read December 12, 2026)
 - [Gusto: gusto.com/partners/accountants](https://gusto.com/partners/accountants) (read December 12, 2026)
 - [Gusto: support.gusto.com/article/179147571483347/end-of-year-tas...](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) (read December 21, 2026)
+- [Gusto: gusto.com/legal/terms](https://gusto.com/legal/terms) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -547,7 +548,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to QuickBooks Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
 
@@ -936,7 +937,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to OnPay, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-onpay/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
 
@@ -1116,7 +1117,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Justworks, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-justworks/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 12, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs) said that joining starts with a trial account and an application, and an onboarding associate then helps the customer to first payroll. The PEO asks for a year-to-date payroll report for each employee; the payroll-only product asks for the old provider's payroll history reports.
 

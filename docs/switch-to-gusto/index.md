@@ -1,7 +1,7 @@
 # How do I switch to Gusto, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-gusto/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 12 and 21, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
 
@@ -173,6 +173,7 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins) (read December 12, 2026)
 - [Gusto: gusto.com/partners/accountants](https://gusto.com/partners/accountants) (read December 12, 2026)
 - [Gusto: support.gusto.com/article/179147571483347/end-of-year-tas...](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) (read December 21, 2026)
+- [Gusto: gusto.com/legal/terms](https://gusto.com/legal/terms) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

@@ -1,7 +1,7 @@
 # How do I switch to Patriot Software, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 

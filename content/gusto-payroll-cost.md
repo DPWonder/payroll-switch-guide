@@ -41,6 +41,10 @@ The offers every provider states, with their terms and end dates, are on [Which 
 
 {{cost:gusto,setup}}
 
+## Is Gusto or ADP cheaper for 5 employees?
+
+For five employees, Gusto's Simple plan lists {{one:worked,gusto,Simple,5}} ([Gusto's pricing page]({{purl:gusto,plan}}), read {{pday:gusto,plan}}). ADP shows no price for RUN, its payroll for small businesses, on the pages this site reads, so only ADP's own quote can settle that one. Its separate product, Roll by ADP, lists {{one:worked,adp,Roll by ADP,5}} ([Roll by ADP's pricing page]({{purl:adp,roll_price}}), read {{pday:adp,roll_price}}). Both sums are before taxes, add-ons and offers. What ADP's pages do say about its price is on [the ADP page](/adp-payroll-cost/), and both providers' current offers are on [the offers page](/offers/).
+
 ## Quick answers
 
 ### How much does Gusto cost per employee?

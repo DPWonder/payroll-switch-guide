@@ -29,7 +29,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer Buddy Punch states
 
-**Limited-time price.** Buddy Punch's pages read on December 21, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
+**Limited-time price.** Buddy Punch's pages read on December 22, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 21, 2026.
 
@@ -98,7 +98,7 @@ Payroll built into the Buddy Punch time clock: hours and time off imported from 
 
 What Buddy Punch's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Buddy Punch's pages read on December 21, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
+**Limited-time price.** Buddy Punch's pages read on December 22, 2026 did not state this. Ask Buddy Punch directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** 14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 21, 2026.
 

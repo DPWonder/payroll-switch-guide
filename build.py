@@ -1144,16 +1144,49 @@ def one_token(arg):
                 + " (" + ", ".join(f"[{n}]({u})" for n, u, _ in {(n, u): (n, u, d) for n, u, d in pages}.values())
                 + f", read {long(min(d for _, _, d in pages))})")
     if arg == "table":
-        lines = ["| Provider: plan | One employee, a month | Listed price | Files the payroll taxes for you | W-2s at year-end | Read on its own page |", "|---|---|---|---|---|---|"]
+        # on a phone the first three columns show: who, what it costs, and whether the taxes are filed (the difference between $21 and $42)
+        lines = ["| Provider: plan | A month | Files the payroll taxes for you | W-2s at year-end | Listed price | Read on its own page |", "|---|---|---|---|---|---|"]
         for t, name, slug, plan, b, e, tax, w2, r in rows_:
             shown = name if name not in plan else ""
             label = f"[{name}](/{cost_slug(slug)}/): {plan}" if cost_slug(slug) in HAND else f"{name}: {plan}"
             price = f"{money(b)} base + {money(e)} per person" if b else f"{money(e)} per employee, no base fee"
-            lines.append(f"| {label} | {money(t)} | {price} | {tax} | {w2} | [{long(r['date_read'])}]({r['url']}) |")
+            lines.append(f"| {label} | {money(t)} | {tax} | {w2} | {price} | [{long(r['date_read'])}]({r['url']}) |")
         return ("\n".join(lines) + "\n\nLowest price first. The order is the price only, not a judgement of the service, and who pays this site plays "
                 "no part in it. These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers "
                 "are not included, and the price a business pays is the one in its own quote or agreement.")
+    if arg.startswith("sum,"):                      # {{one:sum,gusto,Simple,5}}: base + 5 x per-person fee of that plan
+        _, slug, plan, n = arg.split(",")
+        return money(one_total(slug, plan, int(n)))
+    if arg.startswith("worked,"):                   # {{one:worked,gusto,Simple,5}}: "$84 a month ($49 base plus 5 × $7)"
+        _, slug, plan, n = arg.split(",")
+        x = next(x for x in rows_ if x[2] == slug and x[3] == plan)
+        return f"{money(x[4] + x[5] * int(n))} a month ({money(x[4])} base plus {n} × {money(x[5])})"
+    if arg in ("gap", "gap5"):                      # lowest and highest of the plans that file the payroll taxes and need no second plan
+        lines = []
+        for n in ONE_GAPS:
+            (lo, a), (hi, z) = one_gap(n)
+            if arg == "gap5":
+                return money(hi - lo)
+            lines.append(f"| {n} | {money(lo)}, {who(a)} | {money(hi)}, {who(z)} | {money(hi - lo)} |")
+        return "\n".join(["| Employees | Lowest | Highest | Apart, a month |", "|---|---|---|---|"] + lines)
     raise SystemExit(f"{{{{one:{arg}}}}}: unknown part")
+
+
+ONE_GAPS = (5, 10, 25)
+
+
+def one_total(slug, plan, n):
+    """Listed base + n x listed per-person fee of one plan in ONE."""
+    _, _, _, _, b, e, _, _, _ = next(x for x in one_rows() if x[2] == slug and x[3] == plan)
+    return b + e * n
+
+
+def one_gap(n):
+    """((lowest, row), (highest, row)) at n people, of the plans that file the payroll taxes for you; not a limited-time price, and not an
+    add-on that needs another plan."""
+    all_ = sorted(((x[4] + x[5] * n, x) for x in one_rows() if x[6].startswith("Yes") and "limited-time" not in x[3] and "on top" not in x[3]),
+                  key=lambda y: (y[0], y[1][1].lower()))
+    return all_[0], all_[-1]
 
 
 # /payroll-cost-calculator/ (calculator helper 2026-12-07). The same plan lines as {{table:listed}} (listed_rates), no
@@ -3030,7 +3063,11 @@ def page_html(pg, published, modified=None):
         table = live_days(head[i:])
         if pg["slug"] != "index":     # columns of words: the last day itself fits on a phone, and the headings wrap
             table = '<div class="tw-l">' + table.rstrip() + "</div>\n"
-        body = head[:i] + table + LAST_DAYS_JS + tail
+        if "<!--paste-days-->" in tail:     # the copy button stands under the table's note; the script marks both, so it comes after
+            note, tail = tail.split("<!--paste-days-->", 1)
+            body = head[:i] + table + note + paste_days_box(pg["body"], url) + LAST_DAYS_JS + tail
+        else:
+            body = head[:i] + table + LAST_DAYS_JS + tail
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -3281,6 +3318,8 @@ def jan_token(arg):
         return span(int(arg))
     if arg.startswith("over"):
         return JAN_WORDS[jan_open(int(arg[4:]))[1]]
+    if arg == "cell":           # both paydays in one table cell; a payday whose last day to start has passed drops out
+        return "; ".join(f"payday January {d}: {span(d)}" for d in (8, 15) if span(d)) or "passed for paydays up to January 15"
     who, last = "by the times six payroll providers publish", "the last day to start the bank setup"
     s5, s8, s15 = span(5), span(8), span(15)
     over = jan_open(8)[1]
@@ -3399,9 +3438,14 @@ def paste_box(body, url):
            + "".join(f'<th scope="col" style="{cell}">Payday {d}</th>' for d in days) + "</tr></thead><tbody>" + "".join(tr) + "</tbody></table>"
            f'<p style="margin:8px 0 0;{small}">{note} Source: <a href="{here}">Payroll Switch Guide</a>.</p>')
     text = title + "\n\n" + "\n\n".join(tx) + f"\n\n{note}\nSource: Payroll Switch Guide, {here}\n"
+    return copy_box("Copy the January 8 and 15 dates into an email, a newsletter or a web page. Each date comes with the provider's own page "
+                    "and the day we read it.", text, out)
+
+
+def copy_box(words, text, out):
+    """The box with the button: what it says, the plain text it copies and the HTML it copies."""
     return ('<section class="cp" id="copy-table" aria-label="Copy this table">'
-            '<p><b>Passing this on to clients or readers?</b> Copy the January 8 and 15 dates into an email, a newsletter or a web page. Each date '
-            'comes with the provider\'s own page and the day we read it. Free to use; please keep the source line.</p>'
+            f'<p><b>Passing this on to clients or readers?</b> {words} Free to use; please keep the source line.</p>'
             '<p class="cp-b"><button type="button" class="btn btn--sec" id="cp-b" hidden>Copy the table</button> <span id="cp-s" role="status" aria-live="polite"></span></p>'
             f'<details id="cp-d"><summary>See what you paste</summary><div class="cp-t" id="cp-t" data-text="{html.escape(text)}">{out}</div></details></section>\n'
             "<script>(function(){var d=document,b=d.getElementById('cp-b'),t=d.getElementById('cp-t'),s=d.getElementById('cp-s'),x=d.getElementById('cp-d');if(!b||!t)return;b.hidden=false;"
@@ -3415,9 +3459,42 @@ def paste_box(body, url):
             "'text/html':new Blob([t.innerHTML],{type:'text/html'}),'text/plain':new Blob([t.getAttribute('data-text')],{type:'text/plain'})})]).then(function(){done(true)},old)}else old()})})();</script>\n")
 
 
+def paste_days_box(body, url):
+    """<!--paste-days--> below a <!--lastdays--> table and its note (owner, 2026-12-22): the same button, copying that table as it stands, with
+    each row's own source pages. Letters to news desks say "run the table as it is"; this is how."""
+    lines = [[c.strip() for c in ln.strip().strip("|").split("|")] for ln in
+             re.search(r"((?:^\|.*\n)+)\n*<!--lastdays-->", body, re.M).group(1).strip().splitlines()]
+    read = re.search(r"All pages in the table were read (\w+ \d+(?: or \d+)?, \d{4})", body).group(1)
+    here = url + "?utm_source=table#last-day-2026-payroll"
+    plain = lambda c: re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", c)
+    links = lambda c: re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", c)
+    iso = lambda m: str(_last_day(m))
+    cell = "border:1px solid #bbb;padding:8px 10px;text-align:left;vertical-align:top"
+    tr, tx = [], []
+    for c in lines[2:]:
+        name, src = plain(c[0]), links(c[-1])
+        if not src or any(u in REF_URLS for _, u in src):
+            raise SystemExit(f"copy button: {name} has no source page of its own, or a partner link")
+        tr.append(f'<tr><th scope="row" style="{cell}">{name}</th>'
+                  + "".join(f'<td style="{cell}">{_LASTDAY.sub(lambda m: f"<span data-d={chr(34)}{iso(m)}{chr(34)}>{m.group(0)}</span>", html.escape(x, quote=False))}</td>' for x in c[1:-1])
+                  + f'<td style="{cell}">' + ", ".join(f'<a href="{html.escape(u)}" rel="noopener">{html.escape(w, quote=False)}</a>' for w, u in src) + "</td></tr>")
+        tx.append(f"{name}\n" + "\n".join(f"{h}: {_LASTDAY.sub(lambda m: m.group(0) + f'[[{iso(m)}]]', x)}" for h, x in zip(lines[0][1:-1], c[1:-1]))
+                  + "\nSource: " + ", ".join(u for _, u in src))
+    title = "Last day to run a payroll with a 2026 payday, by payroll provider"
+    note = (f"For employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. † Counted from the provider's own lead "
+            f"time, with weekends and December 25 left out; the other days are printed on the provider's page. If an account shows an earlier day, that day "
+            f"counts. Providers' pages read {read}.")
+    small = "font-size:12px;color:#555"
+    out = (f'<p style="margin:0 0 8px"><b>{title}</b></p><table style="border-collapse:collapse;font-size:14px;line-height:1.45"><thead><tr>'
+           + "".join(f'<th scope="col" style="{cell}">{h}</th>' for h in lines[0]) + "</tr></thead><tbody>" + "".join(tr) + "</tbody></table>"
+           f'<p style="margin:8px 0 0;{small}">{note} Source: <a href="{here}">Payroll Switch Guide</a>.</p>')
+    text = title + "\n\n" + "\n\n".join(tx) + f"\n\n{note}\nSource: Payroll Switch Guide, {here}\n"
+    return copy_box("Copy the table into an email, a newsletter or a web page. Each provider's own pages are linked in it.", text, out)
+
+
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|lastdays)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

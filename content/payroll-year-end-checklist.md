@@ -58,6 +58,8 @@ The payday decides the year, not the days worked: pay with a check date up to De
 
 † Counted by this site from the provider's own lead time, back from December 31, with weekends and December 25 left out. The other days are printed on the provider's page. If your own account shows an earlier day, that day counts. All pages in the table were read December 21 or 22, 2026. Providers A to Z; this is a list, not a ranking. The January column is for recording or correcting pay that already had a 2026 payday, not for paying 2026 wages late: pay handed over in January belongs to 2027. Gusto says a backdated payroll may bring penalties and interest for late taxes. No such day was found on the Paycom and Rippling pages read; Buddy Punch, Deel, Paylocity, Remote and TriNet were not read for this table.
 
+<!--paste-days-->
+
 The last day to send the first payroll of 2027 at a new provider is on [Is it too late to switch payroll providers before January 1, 2027?](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
 ## Before the last payday of 2026

@@ -5,7 +5,7 @@ slug: payroll-price-changes
 type: tracker
 feed: changes
 dated: reading
-checked: 2026-12-21
+checked: 2026-12-22
 opening: answer
 description: {{changes:short}}
 ---
@@ -16,6 +16,28 @@ description: {{changes:short}}
 {{changelog}}
 
 The provider's name opens this site's page on switching to that provider; "price page" opens its plans and prices. The same log is a [CSV file]({{site}}data/price-changes.csv), a [JSON file]({{site}}data/price-changes.json) and an [RSS feed]({{site}}feed.xml).
+
+## My payroll company is raising its price: how much notice does it have to give? {#notice}
+
+Five of the eleven providers below promise at least 30 days' notice before a price goes up: ADP (RUN), Buddy Punch, Gusto, Paycor and Remote. OnPay, Patriot Software and Square promise "reasonable advance notice", Paycom and QuickBooks "notice", and Wave says it will try to give 30 days. Each line is from the provider's own terms, read December 22, 2026. Your own agreement decides.
+
+| Provider | Notice before a price goes up | Also in its terms |
+|---|---|---|
+| ADP (RUN) | At least 30 days; for a new client, only after the first six months ([RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos)) | Either side can end the agreement with 30 days' written notice |
+| Buddy Punch | At least 30 days, by a message or by a new fee list on its website ([terms](https://buddypunch.com/terms-of-use/)) | Not stated beside it |
+| Gusto | At least 30 days ([terms](https://gusto.com/legal/terms)) | Using the service after the change counts as accepting it |
+| OnPay | "Reasonable advance notice", no number of days ([terms](https://onpay.com/terms-of-service/)) | Using the service after the change counts as accepting it |
+| Patriot Software | "Reasonable advance notice", no number of days ([terms](https://www.patriotsoftware.com/about/terms/)) | Not stated beside it |
+| Paycom | "Prior written or electronic notice", no number of days ([terms](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)) | Its pricing to a client is treated as confidential |
+| Paycor | At least 30 days ([terms](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)) | "Miscellaneous fees" can change without notice |
+| QuickBooks Payroll | "Notice", no number of days ([terms](https://www.intuit.com/legal/terms/en-us/quickbooks/online/)) | The new price starts with the next subscription period; you can unsubscribe before it does |
+| Remote | At least 30 days, in writing ([terms](https://remote.com/policy/terms-of-service)) | The increase does not apply if you end the service within those 30 days |
+| Square Payroll | "Reasonable advance notice", no number of days ([terms](https://squareup.com/us/en/legal/general/ua)) | You can cancel the subscription at any time |
+| Wave Payroll | It will try to tell you at least 30 days before ([terms](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf)) | You may cancel before the increase takes effect |
+
+Not in the table: Deel, Justworks, Paychex, Paylocity, Rippling, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
+
+If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](/payroll-cost-calculator/).
 
 ## What counts as a change here?
 
@@ -54,9 +76,9 @@ Any figure here may be quoted or reused free, under Creative Commons Attribution
 
 {{changes:summary}}. The price history starts on December 2, 2026, so an increase before that day is not in it.
 
-### Do these changes mean my price changed?
+### Can my payroll provider raise its price during my agreement?
 
-No. These lines are what each provider's public page showed on the day it was read. A provider's quote or your own contract can differ.
+Yes, by the terms of all eleven providers in [the table above](#notice), with notice first. Five of them promise at least 30 days. The terms were read December 22, 2026; your own agreement decides.
 
 ### Can I download this log?
 
@@ -68,5 +90,5 @@ Yes. The same changes are in [price-changes.json]({{site}}data/price-changes.jso
 - [SurePayroll pricing page]({{purl:surepayroll,plan}})
 - [ADP offer terms]({{purl:adp,offer_terms}})
 - [Gusto switching offer]({{purl:gusto,offer_terms}})
-- Each change's own source is linked on its line in the log above.
+- Each change's own source is linked on its line in the log above, and each provider's terms on its line in the table.
 - [Every reading, with the provider's page linked]({{site}}data/provider-facts.csv)

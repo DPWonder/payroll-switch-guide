@@ -79,6 +79,10 @@ Offer page: under 10 employees get free Priority Migration Support (scheduled ca
 
 Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
+## Is Gusto or ADP cheaper for 5 employees?
+
+For five employees, Gusto's Simple plan lists $84 a month ($49 base plus 5 × $7) ([Gusto's pricing page](https://gusto.com/product/pricing), read December 21, 2026). ADP shows no price for RUN, its payroll for small businesses, on the pages this site reads, so only ADP's own quote can settle that one. Its separate product, Roll by ADP, lists $94 a month ($59 base plus 5 × $7) ([Roll by ADP's pricing page](https://www.rollbyadp.com/pricing), read December 21, 2026). Both sums are before taxes, add-ons and offers. What ADP's pages do say about its price is on [the ADP page](https://payrollswitchguide.com/adp-payroll-cost/), and both providers' current offers are on [the offers page](https://payrollswitchguide.com/offers/).
+
 ## Quick answers
 
 ### How much does Gusto cost per employee?

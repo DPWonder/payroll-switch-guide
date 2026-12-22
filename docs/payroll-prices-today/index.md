@@ -52,6 +52,18 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
+## Is it worth switching payroll companies to save money? {#save}
+
+At listed prices, the plans that file the payroll taxes for you are $48 a month apart for five employees, from the lowest to the highest:
+
+| Employees | Lowest | Highest | Apart, a month |
+|---|---|---|---|
+| 5 | $62, Patriot Software's Full Service Payroll | $110, Deel's HR and US payroll bundle (sold through a demo) | $48 |
+| 10 | $87, Patriot Software's Full Service Payroll | $220, Deel's HR and US payroll bundle (sold through a demo) | $133 |
+| 25 | $162, Patriot Software's Full Service Payroll | $550, Deel's HR and US payroll bundle (sold through a demo) | $388 |
+
+The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice, set beside [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), and [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice).
+
 ## Published plans and prices
 
 | Provider | Plan and price as its page showed it | Read | Source |

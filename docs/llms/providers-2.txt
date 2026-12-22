@@ -7,7 +7,7 @@ The full text of 10 pages, one after another. Every page: https://payrollswitchg
 # How do I switch to Patriot Software, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
 
@@ -705,7 +705,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Remote, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-remote/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Remote's own [help article on US payroll implementation](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) said that US setup starts with creating the legal entity in its platform, then tax details, a US bank account, a pay schedule and employees. A move after the first January payroll needs a year-to-date payroll register for every employee paid this year, plus filed returns for closed quarters.
 
@@ -881,7 +881,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Paycor, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycor/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Paycor's own [implementation page](https://www.paycor.com/implementation-onboarding/) said that its implementation runs in five phases (Gather, Understand, Import, Deliver, Evaluate), with a comparison payroll run and training before go-live, and that Paycor loads year-to-date wage and tax data itself. Its switching article says to start no later than October for a January 1 go-live.
 
@@ -1030,7 +1030,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Paycom, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paycom/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 14 and 21, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
@@ -1100,7 +1100,7 @@ Every Paycom plan, offer and fee outside the plan price: [How much does Paycom c
 
 ## Any offer Paycom states for new or switching customers
 
-Paycom's pages read on December 21, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
+Paycom's pages read on December 22, 2026 did not state this. Ask Paycom directly before you rely on a date or a figure.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 

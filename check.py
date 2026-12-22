@@ -255,9 +255,9 @@ for p in pages:
             if abs(float(tot.replace(",", "")) - (b + e * k)) > 0.001:
                 bad(f"listed-rate row sum is wrong: {k} people ${tot} (base ${m.group(1)} + ${m.group(2)} each)")
             sums.add("$" + tot.replace(",", ""))
-    # one employee, the lowest listed price first ({{one:table}}, owner 2026-12-22): | Provider: plan | $T | $B base + $P per person | ...
+    # one employee, the lowest listed price first ({{one:table}}, owner 2026-12-22): | Provider: plan | $T | taxes | W-2s | $B base + $P per person | ...
     last = 0.0
-    for m in re.finditer(r"\| \$([\d,]+(?:\.\d\d)?) \| \$([\d,]+(?:\.\d\d)?) (?:base \+ \$([\d,]+(?:\.\d\d)?) per person|per employee, no base fee) \|", main):
+    for m in re.finditer(r"\| \$([\d,]+(?:\.\d\d)?) \|(?: [^|\n$]+ \|)? (?:[^|\n]+) \| \$([\d,]+(?:\.\d\d)?) (?:base \+ \$([\d,]+(?:\.\d\d)?) per person|per employee, no base fee) \|", main):
         tot, b, e = (float((x or "0").replace(",", "")) for x in m.groups())
         if f"${m.group(2)}" not in readings_norm or (m.group(3) and f"${m.group(3)}" not in readings_norm):
             bad(f"one-employee row uses a fee that is not a reading: {m.group(0)[:60]}")
@@ -267,7 +267,20 @@ for p in pages:
             bad(f"one-employee rows are not in the order of their price: {m.group(0)[:60]}")
         last = tot
         sums.add("$" + m.group(1).replace(",", ""))
-    if "listed base and per-person fee only; taxes, add-ons, state fees and offers are not included" not in main and sums:
+    # "is it worth switching to save money" ({{one:gap}}) and "Gusto or ADP for 5 employees" ({{one:worked}}): every sum is worked out again
+    gap_rows = re.findall(r"\| (\d+) \| \$([\d,]+), [^|]+ \| \$([\d,]+), [^|]+ \| \$([\d,]+) \|", main)
+    for n, lo, hi, gap in gap_rows:
+        lo, hi, gap = (float(x.replace(",", "")) for x in (lo, hi, gap))
+        tot = sorted(x[4] + x[5] * int(n) for x in build.one_rows() if x[6].startswith("Yes") and "limited-time" not in x[3] and "on top" not in x[3])
+        if (lo, hi) != (tot[0], tot[-1]) or abs(hi - lo - gap) > 0.001:
+            bad(f"savings row does not add up: {n} employees, ${lo:g} to ${hi:g}, ${gap:g} apart")
+        sums |= {f"${x:g}" for x in (lo, hi, gap)}
+    worked = re.findall(r"\$([\d,.]+\d) a month \(\$([\d,.]+\d) base plus (\d+) × \$([\d,.]*\d)\)", main)
+    for tot, b, n, e in worked:
+        if f"${b}" not in readings_norm or f"${e}" not in readings_norm or abs(float(tot.replace(",", "")) - float(b) - int(n) * float(e)) > 0.001:
+            bad(f"worked sum is wrong or uses a fee that is not a reading: ${tot} = ${b} + {n} x ${e}")
+        sums.add("$" + tot.replace(",", ""))
+    if "listed base and per-person fee only; taxes, add-ons, state fees and offers are not included" not in main and sums and not (gap_rows or worked):
         bad("listed-rate lines without their label")
     if p["type"] != "provider":            # provider pages are generated from the readings, so their figures are readings
         for m in re.finditer(r"\$\d[\d,]*(?:\.\d+)?", main):
@@ -688,6 +701,14 @@ if "--built" in sys.argv:
             want = len(build.PASTE.search(p["body"]).group(1).strip().splitlines()) - 2
             if not box or box.group(0).count('<th scope="row"') != want or "<!--paste-->" in h or "sponsored" in box.group(0):
                 problems.append(f"{p['slug']}: the copy button is missing or does not hold the {want} providers of its table")
+        if "<!--paste-days-->" in p["body"]:        # the same button under a table of last days: every row, every source page
+            h = (docs / p["slug"] / "index.html").read_text()
+            box = re.search(r'<section class="cp".*?</section>', h, re.S)
+            rows = re.search(r"((?:^\|.*\n)+)\n*<!--lastdays-->", p["body"], re.M).group(1).strip().splitlines()[2:]
+            pages_named = {u for r in rows for u in re.findall(r"\((https?://[^)\s]+)\)", r)}
+            if (not box or box.group(0).count('<th scope="row"') != len(rows) or "<!--paste-days-->" in h or "sponsored" in box.group(0)
+                    or any(f'href="{u}"' not in box.group(0) for u in pages_named)):
+                problems.append(f"{p['slug']}: the copy button is missing or does not hold the {len(rows)} rows of its table with their source pages")
     # sitemap dates carry a time zone and every page listed in llms.txt points at a Markdown copy that was built
     if re.search(r"<lastmod>(?![^<]*T\d\d:\d\d:\d\d[+-]\d\d:\d\d<)", sm):
         problems.append("sitemap.xml: a lastmod has no time and zone")

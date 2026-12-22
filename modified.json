@@ -4,8 +4,8 @@
   "modified": "2026-12-09T14:30:28-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "8910fd4c1b5df3102ea5bfbfc2876042",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "1ce58bb66470970ad06be05d0a127521",
+  "modified": "2026-12-22T05:31:43-08:00"
  },
  "buddy-punch-payroll-cost": {
   "hash": "1354fbe11d8cf88a9a80bb06bb813a5c",
@@ -148,8 +148,8 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "e06ddb1db4f3009d109a1b91235c8945",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "d246815920009068eee753cc4bb6f1ed",
+  "modified": "2026-12-22T05:31:43-08:00"
  },
  "how-do-i-pay-employees": {
   "hash": "721754da09ede6d401352c0c9db72aff",
@@ -256,24 +256,24 @@
   "modified": "2026-12-07T14:13:08-08:00"
  },
  "payroll-cost-for-one-employee": {
-  "hash": "20479804c448f7528ca726529169df69",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "991497544da91b896bd8b3f2505e0ffb",
+  "modified": "2026-12-22T05:31:43-08:00"
  },
  "payroll-cost-for-s-corp-owner": {
   "hash": "f804fe68285bc054b39148f04973c1b4",
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "payroll-price-changes": {
-  "hash": "299d28a5df1cd0f38b84e934eeb47027",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "8c3106b4bbc58a14be1e38e0d7901aab",
+  "modified": "2026-12-22T05:31:43-08:00"
  },
  "payroll-price-changes-this-week": {
   "hash": "2986909551199cc3e6d4c60395380a0c",
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "dd9eb0e1530c62c8bb749d46dbae4eef",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "bc62d505d0d37000d5cff5ae21aaa442",
+  "modified": "2026-12-22T05:31:43-08:00"
  },
  "payroll-provider-cancellation-notice": {
   "hash": "eec9bc824dc17f19cedaff03b8a5cc68",
@@ -300,7 +300,7 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "2ba670630c201f23ef25fb21fbf94cc5",
+  "hash": "5908bb6f9b5116262906dcd62b958add",
   "modified": "2026-12-22T04:55:27-08:00"
  },
  "privacy": {
@@ -700,7 +700,7 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "switch-to-buddy-punch": {
-  "hash": "7d922b30a9d538240b0eaa49a62ea4d9",
+  "hash": "c6bf5ccc41355379b75963d1207dbe02",
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-deel": {
@@ -708,7 +708,7 @@
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "switch-to-gusto": {
-  "hash": "d68791d1bca29594efe2c3a3fd89ddfb",
+  "hash": "4e83d80294c11c9d34e87b1eb8d30147",
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "switch-to-gusto-before-january-31": {
@@ -736,11 +736,11 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "switch-to-paycom": {
-  "hash": "34f8bcbb22843cab77bc093f95eeba41",
+  "hash": "20dc8ed199206e6ae6b4704512cc4005",
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-paycor": {
-  "hash": "c6d2c98d7d1a665863b1a2b31ec2b5f0",
+  "hash": "e97d6b55d6a05d4e1e28df7418ac01b8",
   "modified": "2026-12-18T22:05:55-08:00"
  },
  "switch-to-paylocity": {
@@ -752,11 +752,11 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "switch-to-quickbooks-payroll": {
-  "hash": "f33296282ff5f7e2d60e3d4eec25e4ee",
+  "hash": "2c96f3786586d623fa7774b5f3537713",
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "switch-to-remote": {
-  "hash": "bf0aa00fac55af0e5c4c0fa6bf60fcf6",
+  "hash": "a6adc0d5b51ab268fc5fd6cf89e16c63",
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-rippling": {
@@ -856,8 +856,8 @@
   "modified": "2026-12-19T11:34:46-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "177bb60da59583d131498cbdf429f592",
-  "modified": "2026-12-21T22:35:31-08:00"
+  "hash": "08aa70e3e7237f544515fcb5c78b223d",
+  "modified": "2026-12-22T05:31:43-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
   "hash": "b058288a991139fbae876c335a6d8e72",
