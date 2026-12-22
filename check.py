@@ -764,7 +764,7 @@ if "--built" in sys.argv:
                          "<br>".join((lambda z: f"{z.strftime('%a %b')} {z.day}")(work[work.index(d) - 4]) for d in pays if d.month == m)] for m in range(1, 13)]
                 if lost or len(pays) != 26 or cells != want:
                     problems.append(f"{url_}: the calendar's table is not the 26 paydays from January 8, sent 4 banking days ahead")
-                if ('"?utm_source=table#pay-calendar-box"' not in js.group(2) or js.group(2).count("Source: ") != 2 or got_.get("r") != build.long(build.OFFICIAL["bank_holidays_2027"][0]["date_read"])
+                if ('"#pay-calendar-box"' not in js.group(2) or 'link("table")' not in js.group(2) or js.group(2).count("Source: ") != 2 or "?every=weekly&amp;payday=2027-01-07&amp;send=2" not in box.group(0) or got_.get("k") != {"7": "weekly", "14": "biweekly", "15l": "15th-and-last", "1-15": "1st-and-15th", "m": "monthly"} or got_.get("r") != build.long(build.OFFICIAL["bank_holidays_2027"][0]["date_read"])
                         or any(u in js.group(2) for u in build.REF_URLS)):
                     problems.append(f"{url_}: the copied calendar lost its source line, its reading day, or holds a partner link")
                 if "26 paydays in 2027; April and October have three." not in box.group(0):

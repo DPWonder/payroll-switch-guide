@@ -3709,6 +3709,7 @@ MY_BILL_JS = (
 # file for the reader's own calendar with both and the IRS dates of that page's table. Banking days are Monday to Friday less BANK_HOLIDAYS.
 # No partner link in it; the event says how often, nothing else. Undo: take the marker and its section out.
 PC_EVERY = (("7", "every week"), ("14", "every 2 weeks"), ("15l", "on the 15th and the last day"), ("1-15", "on the 1st and the 15th"), ("m", "once a month, on the last day"))
+PC_LINK = {"7": "weekly", "14": "biweekly", "15l": "15th-and-last", "1-15": "1st-and-15th", "m": "monthly"}      # the same in a link: ?every=weekly&payday=2027-01-07&send=2 opens the calendar already set
 PC_START = ("14", date(2027, 1, 8), 4)      # what the page shows before anyone touches it: every 2 weeks from January 8, sent 4 banking days ahead
 PC_IRS = (("2027-02-01", "IRS: Form 941 for the last quarter of 2026, Form 940 and Forms W-2 for 2026 due"), ("2027-04-30", "IRS: Form 941 for the first quarter due"),
           ("2027-08-02", "IRS: Form 941 for the second quarter due"), ("2027-11-01", "IRS: Form 941 for the third quarter due"))      # official.csv, calendar_2027
@@ -3766,7 +3767,7 @@ def pay_calendar_box():
                  + "<br>".join(r[2].strftime("%a %b %-d") for r in rows if r[1].month == m) + "</td></tr>" for m in range(1, 13))
     opts = lambda o, on: "".join(f'<option value="{v}"{" selected" if v == on else ""}>{w}</option>' for v, w in o)
     read = long(OFFICIAL["bank_holidays_2027"][0]["date_read"])
-    data = json.dumps({"h": [h for h in BANK_HOLIDAYS if "2026-12-01" <= h < "2028-02-01"], "i": PC_IRS, "r": read})
+    data = json.dumps({"h": [h for h in BANK_HOLIDAYS if "2026-12-01" <= h < "2028-02-01"], "i": PC_IRS, "r": read, "k": PC_LINK})
     return ('<section class="jb pc" id="pay-calendar-box" aria-label="Your 2027 payroll calendar">'
             f'<div class="jb-f" id="pc-f" hidden><p><label for="pc-e">You pay</label><select id="pc-e">{opts(PC_EVERY, every)}</select></p>'
             f'<p id="pc-w"><label for="pc-d">One of your paydays</label><input id="pc-d" type="date" value="{day.isoformat()}"></p>'
@@ -3774,11 +3775,12 @@ def pay_calendar_box():
             '<p class="pc-h">2027 payroll calendar, made on payrollswitchguide.com</p>'
             f'<p class="jb-a" id="pc-s" aria-live="polite">{pay_calendar_words(every, rows)}</p>'
             f'<div class="tw"><table><thead><tr><th scope="col">2027</th><th scope="col">Paydays</th><th scope="col">Send payroll by</th></tr></thead><tbody id="pc-t">{tr}</tbody></table></div>'
-            '<p class="pc-b" id="pc-b" hidden><button type="button" id="pc-i">Save to my calendar</button><button type="button" id="pc-p">Print</button><button type="button" id="pc-c">Copy the table</button><span id="pc-k" role="status" aria-live="polite"></span></p>'
+            '<p class="pc-b" id="pc-b" hidden><button type="button" id="pc-i">Save to my calendar</button><button type="button" id="pc-p">Print</button><button type="button" id="pc-c">Copy the table</button><button type="button" id="pc-l">Copy a link to it</button><span id="pc-k" role="status" aria-live="polite"></span></p>'
             '<p class="jb-s"><span id="pc-m"' + ("" if any(r[0] != r[1] for r in rows) else " hidden") + '>* Moved to the banking day before a weekend or a bank holiday. </span>'
             f'Banking days are Monday to Friday, less the <a href="https://www.federalreserve.gov/aboutthefed/k8.htm" rel="noopener">holidays the Federal Reserve Banks keep</a>, read {read}. '
             'Your provider\'s own deadline counts; <a href="' + BASE + JAN_PAGE + '/#first-january-payday">six providers\' times, each from its own page</a>. '
-            'The saved file also holds the four Form 941 dates below. Free to pass on to clients or readers; please keep the source line.</p></section>\n'
+            'The saved file also holds the four Form 941 dates below. Free to pass on to clients or readers; please keep the source line. '
+            'A link can open it already set: put <span class="pc-u">?every=weekly&amp;payday=2027-01-07&amp;send=2</span> after this page\'s address (weekly, biweekly, 1st-and-15th, 15th-and-last or monthly).</p></section>\n'
             f"<script>window.PC={data};</script>\n<script>{PAY_CALENDAR_JS}</script>\n")
 
 
@@ -3812,15 +3814,20 @@ PAY_CALENDAR_JS = (
     'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent){sent=true;tell("paycal_used")}},1500)}'
     'g("pc-i").addEventListener("click",function(){var l=d.createElement("a"),h=URL.createObjectURL(new Blob([file()],{type:"text/calendar"}));l.href=h;l.download="payroll-calendar-2027.ics";d.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(h)},6e4);tell("paycal_saved")});'
     'g("pc-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("pcp");window.addEventListener("afterprint",function f(){c.remove("pcp");window.removeEventListener("afterprint",f)});tell("paycal_printed");window.print()});'
-    'function copied(){var b=\' style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top"\',o_=function(x){return x.options[x.selectedIndex].text},h="https://payrollswitchguide.com"+location.pathname+"?utm_source=table#pay-calendar-box",'
+    'function link(x){var w=e.value==="7"||e.value==="14";return"https://payrollswitchguide.com"+location.pathname+"?every="+P.k[e.value]+(w&&a.value?"&payday="+a.value:"")+"&send="+n.value+"&utm_source="+x+"#pay-calendar-box"}'
+    'function copied(){var b=\' style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top"\',o_=function(x){return x.options[x.selectedIndex].text},h=link("table").replace(/&/g,"&amp;"),'
     't="2027 payroll calendar, paid "+o_(e),m=(g("pc-m").hidden?"":"* Moved to the banking day before a weekend or a bank holiday. ")+"Payroll is sent "+o_(n)+" payday. Banking days are Monday to Friday, less the holidays the Federal Reserve Banks keep, read "+P.r+". The payroll provider\'s own deadline counts.",'
     'q=[].map.call(T.rows,function(r){return[].map.call(r.cells,function(c){return[c.innerHTML,c.innerHTML.replace(/<br>/g,", ")]})});'
     'return["<p><b>"+t+"</b></p><p>"+say()+\'</p><table style="border-collapse:collapse"><thead><tr>\'+["2027","Paydays","Send payroll by"].map(function(x){return"<th"+b+">"+x+"</th>"}).join("")+"</tr></thead><tbody>"+q.map(function(r){return"<tr>"+r.map(function(c,i){return(i?"<td":"<th")+b+">"+c[0]+(i?"</td>":"</th>")}).join("")+"</tr>"}).join("")'
-    '+"</tbody></table><p>"+m+\' Source: <a href="\'+h+\'">Payroll Switch Guide</a>.</p>\',t+"\\n"+say()+"\\n\\n"+q.map(function(r){return r[0][1]+": paid "+r[1][1]+"; send by "+r[2][1]}).join("\\n")+"\\n\\n"+m+"\\nSource: Payroll Switch Guide, "+h+"\\n"]}'
-    'g("pc-c").addEventListener("click",function(){var x=copied(),c=navigator.clipboard,k=g("pc-k"),done=function(ok){k.textContent=ok?"Copied, with its source line.":"Your browser did not allow it: select the table and copy it.";if(ok)tell("paycal_copied")},'
+    '+"</tbody></table><p>"+m+\' Source: <a href="\'+h+\'">Payroll Switch Guide</a>.</p>\',t+"\\n"+say()+"\\n\\n"+q.map(function(r){return r[0][1]+": paid "+r[1][1]+"; send by "+r[2][1]}).join("\\n")+"\\n\\n"+m+"\\nSource: Payroll Switch Guide, "+link("table")+"\\n"]}'
+    'function put(x){var c=navigator.clipboard,k=g("pc-k"),done=function(ok){k.textContent=ok?(x[2]?"Link copied. It opens this calendar.":"Copied, with its source line."):"Your browser did not allow it: select the table and copy it.";if(ok)tell(x[2]?"paycal_linked":"paycal_copied")},'
     'old=function(){var v=d.createElement("div"),r=d.createRange(),w=window.getSelection(),ok=false;v.innerHTML=x[0];v.style.cssText="position:absolute;left:-9999px;top:"+window.pageYOffset+"px;background:#fff;color:#141412";d.body.appendChild(v);r.selectNodeContents(v);w.removeAllRanges();w.addRange(r);try{ok=d.execCommand("copy")}catch(_){}w.removeAllRanges();v.remove();done(ok)};'
-    'if(c&&c.write&&window.ClipboardItem)c.write([new ClipboardItem({"text/html":new Blob([x[0]],{type:"text/html"}),"text/plain":new Blob([x[1]],{type:"text/plain"})})]).then(function(){done(true)},old);else old()});'
-    '[e,a,n].forEach(function(x){x.addEventListener("input",function(){g("pc-k").textContent="";used()})});g("pc-f").hidden=false;draw()})();')
+    'if(x[2])return c&&c.writeText?c.writeText(x[1]).then(function(){done(true)},old):old();'
+    'if(c&&c.write&&window.ClipboardItem)c.write([new ClipboardItem({"text/html":new Blob([x[0]],{type:"text/html"}),"text/plain":new Blob([x[1]],{type:"text/plain"})})]).then(function(){done(true)},old);else old()}'
+    'g("pc-c").addEventListener("click",function(){put(copied())});g("pc-l").addEventListener("click",function(){var u=link("shared");put([u.replace(/&/g,"&amp;"),u,1])});'
+    '[e,a,n].forEach(function(x){x.addEventListener("input",function(){g("pc-k").textContent="";used()})});'
+    'if(window.URLSearchParams){var Q=new URLSearchParams(location.search),z,v=Q.get("payday");for(z in P.k)if(P.k[z]===Q.get("every"))e.value=z;if(/^202[678]-\\d\\d-\\d\\d$/.test(v)){a.value=v;if(!a.value)a.value="2027-01-08"}if(/^[1-5]$/.test(Q.get("send")))n.value=Q.get("send")}'
+    'g("pc-f").hidden=false;draw()})();')
 
 
 BILL_JS = (
@@ -4274,7 +4281,8 @@ def main():
     PIN = ["is-it-too-late-to-switch-payroll-before-january-1", "when-to-switch-payroll-to-start-january-1", "switch-planner",
            "payroll-cost-calculator", "payroll-prices-today", "who-files-w2s-if-i-switch-payroll", "when-are-w2s-due",
            "payroll-provider-cancellation-notice", "who-does-the-setup-when-switching-payroll-providers",
-           "switch-payroll-providers-in-first-quarter", "offers", "payroll-price-changes", "payroll-switching-data"]
+           "switch-payroll-providers-in-first-quarter", "offers", "payroll-price-changes", "payroll-switching-data",
+           "when-are-payroll-tax-deposits-and-forms-due"]
     SIDE = {"buddy-punch-payroll-integrations", "difference-between-a-payroll-provider-a-peo-and-a-cpeo", "how-to-switch-peo-providers",
             "do-wage-bases-restart-when-i-join-or-leave-a-peo", "how-much-does-a-peo-cost", "is-there-free-payroll-software",
             "payroll-provider-programs-for-accountants-and-bookkeepers", "can-i-change-my-pay-schedule-when-i-switch-payroll-providers"}
@@ -4290,6 +4298,11 @@ def main():
                f"QuickBooks Payroll December 31; Gusto, OnPay, Patriot Software and Square Payroll January 4; SurePayroll January 6. The bank check has to start earlier: December 24 (OnPay), December 28 (Gusto, QuickBooks Payroll), December 29 (Square Payroll) or December 31 (SurePayroll). Patriot Software's direct deposit application has to be in by December 21 to 23. [Every date, with sources]({late})",
                "- Wages paid in 2026 go on 2026 Forms W-2, due February 1, 2027. The employer stays responsible for them, whoever runs payroll.", ""]
     S = L[:5] + [L[6], ""] + jan + ["## Start here", ""] + [short(byslug[x]) for x in PIN if x in byslug]
+    # 2026-12-22: two tools a link can open already set, so an assistant can hand a reader their own numbers instead of a general page
+    S += ["", "## Tools a link opens already set", "",
+          f"- The month for N people at each provider that lists a price: {SITE}payroll-cost-calculator/?people=N",
+          f"- A business's own 2027 payroll calendar (paydays on banking days, the day to send payroll): {SITE}when-are-payroll-tax-deposits-and-forms-due/?every=weekly&payday=2027-01-07&send=2 "
+          "(every: " + ", ".join(PC_LINK.values()) + "; payday: any one payday; send: banking days ahead, 1 to 5)"]
     S += ["", "## Data files", ""] + [x for x in L if x.startswith("- [") and ("(CSV)" in x or "(JSON)" in x or "(RSS)" in x)]
     # AI desk 2026-12-10: prices at a glance so Claude finds dollar figures by name in the short map (claude-price-questions)
     _ph = ROOT / "research" / "pricing-history.csv"

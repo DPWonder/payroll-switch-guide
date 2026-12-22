@@ -26,6 +26,12 @@ The full text of every page is also in 19 files of under 200 KB each, listed und
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/index.md)
 - [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/index.md)
 - [Is there a free data file of payroll provider prices, offers and switch times?](https://payrollswitchguide.com/payroll-switching-data/index.md)
+- [2027 payroll calendar: when are paydays and taxes due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/index.md)
+
+## Tools a link opens already set
+
+- The month for N people at each provider that lists a price: https://payrollswitchguide.com/payroll-cost-calculator/?people=N
+- A business's own 2027 payroll calendar (paydays on banking days, the day to send payroll): https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/?every=weekly&payday=2027-01-07&send=2 (every: weekly, biweekly, 15th-and-last, 1st-and-15th, monthly; payday: any one payday; send: banking days ahead, 1 to 5)
 
 ## Data files
 
@@ -101,7 +107,6 @@ The full text of every page is also in 19 files of under 200 KB each, listed und
 - [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/index.md)
 - [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
 - [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/index.md)
-- [How do I switch payroll providers to start on April 1, 2027?](https://payrollswitchguide.com/switch-payroll-to-start-april-1/index.md)
 
 ## In-order switching guides
 
