@@ -90,6 +90,8 @@ PY
 # Brave (the search behind Claude) takes pages only by hand, so publishing does it: the new pages and the ones whose
 # title or description changed since Brave last got them, 8 at most, in the background, 100 s apart, through the line.
 B=$(python3 owner/tools/weak_spots.py brave-pending --max 8 2>/dev/null || true)
+# owner/BRAVE_HOLD (its first line says why) keeps every page back and counts none: Brave reads only so many hand-ins a day from one computer.
+if [ -f owner/BRAVE_HOLD ]; then echo "Brave: on hold ($(head -1 owner/BRAVE_HOLD))"; B=""; fi
 # Boardroom 12-09: Brave gets 20 pages a day at most, and one page at most once in 7 days (owner/brave-cap.json).
 B=$(echo "$B" | python3 -c '
 import sys, json, time, datetime
