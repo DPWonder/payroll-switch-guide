@@ -403,7 +403,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch PEO providers?
 
 Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
 
@@ -537,8 +537,7 @@ This page is information, not tax, legal or payroll advice.
 # Is it too late to switch payroll providers before January 1, 2027?
 
 Source: https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/
-Checked: 2026-12-20
-Updated: 2026-12-21
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own pages said setup takes one to three weeks with no stated cutoff date for a January 1 start, while Gusto's switching page said less than seven days ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). January 1, 2027 is a bank holiday, so what counts is the first January payday: [the dates by payday, provider by provider, are below](#first-january-payday). Whether a start is still possible also depends on the provider's own stated setup time, which each states differently. This page shows what four providers say; the [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own first payroll date, and [the January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) counts the days left from the day it was built. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -661,7 +660,7 @@ Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
 Updated: 2026-12-16
 
-On December 20, 2026, none of the 15 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 21, 2026, none of the 15 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -800,7 +799,7 @@ An employer can run payroll itself and file with the IRS directly. What the IRS 
 
 ### Is there payroll software that is free forever?
 
-Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 20, 2026. 15 publish a monthly price and 4 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 21, 2026. 15 publish a monthly price and 4 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
 
 ### Which payroll providers have a free trial?
 
@@ -829,7 +828,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge to pay only 1099 contractors?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026).
 
@@ -898,9 +897,9 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge for one employee?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
-On December 20, 2026, 15 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 21, 2026, 15 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -914,7 +913,7 @@ Each priced provider's first published plan line, in alphabetical order (a list,
 - **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 17, 2026.
 - **[OnPay](https://payrollswitchguide.com/onpay-payroll-cost/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
 - **[Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/):** Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
-- **[Paychex](https://payrollswitchguide.com/paychex-payroll-cost/):** The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
+- **[Paychex](https://payrollswitchguide.com/paychex-payroll-cost/):** The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 - **[Paycor](https://payrollswitchguide.com/paycor-payroll-cost/):** Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price). Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 15, 2026.
 - **[QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/):** Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 - **[Remote](https://payrollswitchguide.com/remote-payroll-cost/):** Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
@@ -931,7 +930,7 @@ An owner paying only themselves through an S corporation is a narrower case; the
 
 - **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Simple: $49/month base + $7/month per person (basic payroll in one state) Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE') Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay) Solo: $49/month base + $7/month per person (for solopreneurs paying themselves, S corp support; not a team plan) Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/product/pricing](https://gusto.com/product/pricing#tab-pay-myself), read December 8, 12 and 17, 2026.
 - **[ADP](https://payrollswitchguide.com/switch-to-adp/):** Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Enhanced Payroll (marked most popular): no price shown, get a quote. Adds ZipRecruiter, State Unemployment Insurance management, garnishment payment service, check signing, job costing, labor law posters, electronic Form I-9. Complete Payroll & HR+: no price shown, get a quote. Adds HR HelpDesk, employee handbook wizard, salary benchmarks, HR forms and documents, HR training and toolkits. HR Pro Payroll & HR: no price shown, get a quote. Adds applicant tracking (CareerPlug), learning management system, sexual harassment prevention training, legal assistance from Upnetic Legal Services. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
-- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. Complete (described as premium services): no price shown, button 'Request Pricing'. Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9 and 11, 2026.
+- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. Complete (described as premium services): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026.
 - **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 - **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
 - **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. Compliance Resources add-on: + $10/month base (no per-worker fee shown) Live HR Support add-on: + $65/month base (no per-worker fee shown) Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only. Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Payroll Essentials (base plan): $49/month base + $6/month per worker. Confirmed unchanged from 2026-12-09. Base plan: $49/month base + $6 per worker/month. Confirmed unchanged from 2026-12-09. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), [onpay.com/payroll/pricing](https://onpay.com/payroll/pricing/), read December 9, 11 and 15, 2026.
@@ -982,7 +981,7 @@ This page is information, not tax, legal or payroll advice.
 # What does payroll cost for an S corp owner paying only themselves?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 8, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
@@ -1047,7 +1046,7 @@ This page is information, not tax, legal or payroll advice.
 # How much notice do I have to give to cancel my payroll provider, and is there a contract?
 
 Source: https://payrollswitchguide.com/payroll-provider-cancellation-notice/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 9, 2026).
 

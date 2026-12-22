@@ -1158,7 +1158,7 @@ def cost_per(p):
         if hits:
             lr = listed_rate_md(p) if f == "plan" else ""
             return (f"These are the lines on {n}'s own pages that name a fee per employee, per person or per worker, as read."
-                    + ("" if lr else " This site works out no total from them.") + "\n\n" + "\n\n".join(sourced(r) for r in hits)
+                    + ("" if lr or slug == "paychex" else " This site works out no total from them.") + "\n\n" + "\n\n".join(sourced(r) for r in hits)
                     + ("\n\n" + lr if lr else ""))
     return (f"No line read from {n}'s pages on {long(read_day(slug))} named a fee per employee, per person or per worker. "
             f"What its pages showed for its plans:\n\n" + fact_paragraphs(p, "plan"))

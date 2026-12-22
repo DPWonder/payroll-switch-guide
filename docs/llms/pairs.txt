@@ -7,7 +7,7 @@ The full text of 11 pages, one after another. Every page: https://payrollswitchg
 # Rippling vs ADP: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-adp/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. ADP's own [page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026, said this: Essential Payroll: no price shown, get a quote. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, ADP's [own page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) said, on December 12, 2026: Most businesses can switch in just a few days.
 
@@ -117,7 +117,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Deel: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-deel/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Deel's own [pricing page](https://www.deel.com/pricing/), read December 9, 2026, said this: Deel Payroll: US: $29 per employee per month (self-service). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Deel's [own page](https://www.deel.com/blog/switching-payroll-companies/) said, on December 9, 2026: Blog FAQ: small businesses and mid-size companies can set up payroll in as little as 10 days through self-guided onboarding; enterprises go live in one to three months per entity.
 
@@ -233,7 +233,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Gusto: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-gusto/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Gusto's own [pricing page](https://gusto.com/product/pricing), read December 17, 2026, said this: Simple: $49/month base + $7/month per person (basic payroll in one state). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Gusto's [own page](https://gusto.com/product/solutions/switch-providers) said, on December 12, 2026: Headline says less than seven days, and 'ready to go by your next payroll cycle'.
 
@@ -376,7 +376,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Justworks: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-justworks/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Justworks's own [pricing page](https://www.justworks.com/pricing), read December 17, 2026, said this: Payroll: $50/month base fee + $8/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Justworks's [own page](https://www.justworks.com/platform/payroll) said, on December 7, 2026: Payroll-only: as little as 30 minutes to set up the account and as few as two business days to start paying the team.
 
@@ -486,7 +486,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs OnPay: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-onpay/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026, said this: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, OnPay's [own page](https://onpay.com/payroll/software/payroll-software-and-free-setup/) said, on December 9, 2026: Says setup takes a few minutes and that its team can have a customer up and running in a matter of days.
 
@@ -610,9 +610,9 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Paychex: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paychex/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
-On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paychex's own [page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026, said this: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paychex's [own page](https://www.paychex.com/payroll/switch-payroll-companies) said, on December 9, 2026: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
+On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paychex's own [page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026, said this: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paychex's [own page](https://www.paychex.com/payroll/switch-payroll-companies) said, on December 9, 2026: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
 
 Those are plain links, not referral links; a referral button on this page says so beside it. The table below has every topic side by side.
 
@@ -626,7 +626,7 @@ Each cell is what that provider's own public page said, with the page linked and
 
 | Topic | Rippling | Paychex |
 |---|---|---|
-| Price as its pricing page showed it | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026; [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026) | Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee. ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9 and 11, 2026) 3 more readings on [this site's Paychex page](https://payrollswitchguide.com/switch-to-paychex/). |
+| Price as its pricing page showed it | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026; [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026) | Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. ([paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026; [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026) 3 more readings on [this site's Paychex page](https://payrollswitchguide.com/switch-to-paychex/). |
 | Offer it stated for new or switching customers | Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. ([rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 9, 2026; [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. CPA-referral offer: credit is the client's actual first-month fees or $2,500, whichever is less. Guarantee refund is capped at fees paid in the first six months or $5,000, whichever is less; written request by end of month six; client must be ending that service. No end date stated. ([paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026) 2 more readings on [this site's Paychex page](https://payrollswitchguide.com/switch-to-paychex/). |
 | Time to switch, as it stated | Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. ([rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. ([paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026) |
 | Who does the setup, as it stated | A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026) 1 more reading on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). | Paychex staff do it: sales representatives help gather the information; implementation specialists set up the account and process the first few payrolls. Any fee for setup or for bringing over history: not stated. ([paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026) 1 more reading on [this site's Paychex page](https://payrollswitchguide.com/switch-to-paychex/). |
@@ -662,15 +662,15 @@ No named plans. Plans start at $8 per employee per month, with a monthly base fe
 
 Paychex:
 
-Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
-Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
+Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. Source: [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026.
 
-Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
+Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
-Complete (described as premium services): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
+Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
-Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 11, 2026.
+Complete (described as premium services): no price shown, button 'Request Pricing'. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
 ### How long do Rippling and Paychex say a switch takes?
 
@@ -720,7 +720,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs Paylocity: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paylocity/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paylocity's own [page](https://www.paylocity.com/who-we-serve/company-size/small/), read December 9, 2026, said this: Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Paylocity's [own page](https://www.paylocity.com/resources/learn/articles/hris-implementation/) said, on December 9, 2026: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks.
 
@@ -826,7 +826,7 @@ This page is information, not tax, legal or payroll advice.
 # Rippling vs QuickBooks Payroll: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026, said this: Workforce Payroll: $50/month base + $7/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks.
 
@@ -932,7 +932,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Buddy Punch?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
@@ -1039,8 +1039,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Gusto?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-gusto/
-Checked: 2026-12-20
-Updated: 2026-12-21
+Checked: 2026-12-21
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
@@ -1199,7 +1198,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch from ADP to Patriot Software?
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-patriot-software/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 

@@ -1,7 +1,7 @@
 # How do I switch to ADP, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-adp/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 12, 2026, ADP's own [article on switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) said that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider.
 
@@ -160,7 +160,7 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 12, 2026)
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx) (read December 12, 2026)
 - [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 12, 2026)
-- [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 12, 2026)
+- [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 21, 2026)
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) (read December 12, 2026)
 - [ADP: ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos) (read December 12, 2026)
 - [ADP: adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators) (read December 15, 2026)

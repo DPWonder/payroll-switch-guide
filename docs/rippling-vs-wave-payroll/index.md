@@ -1,7 +1,7 @@
 # Rippling vs Wave Payroll: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-wave-payroll/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Wave Payroll's own [page](https://www.waveapps.com/payroll), read December 17, 2026, said this: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, Wave Payroll's [own page](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) said, on December 9, 2026: After the application is submitted, the review 'typically takes about 1-2 business days'.
 

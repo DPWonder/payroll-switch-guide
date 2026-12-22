@@ -1,7 +1,7 @@
 # How do I switch to Paychex, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paychex/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
 
@@ -77,9 +77,9 @@ Paychex has no public help-centre article on switching that could be found: its 
 
 Related companies seen on Paychex's pages: SurePayroll is described as a Paychex subsidiary aimed at small businesses and household employers, and the site menu links a 'Paycor Acquisition' page. Neither was read for this file. Source: [paychex.com](https://www.paychex.com/), read December 9, 2026.
 
-## What Paychex charges, as its pricing page showed on December 9, 2026
+## What Paychex charges, as its pricing page showed on December 21, 2026
 
-Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
 Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -91,15 +91,11 @@ Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Par
 
 Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 9, 2026.
 
-Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 16, 2026.
-
-Not stated. No general offer for new or switching customers (free months, discount, waived fee, credit) is shown on the switching page, pricing page, small-business page, one-employee page or home page read today. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
+Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
 CPA-referral offer: credit is the client's actual first-month fees or $2,500, whichever is less. Guarantee refund is capped at fees paid in the first six months or $5,000, whichever is less; written request by end of month six; client must be ending that service. No end date stated. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
 
 Paychex Promise: free for the first three months of service, then a fixed fee; subject to eligibility; void where restricted by law. No end date stated. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 9, 2026.
-
-Not stated for any general new-customer offer, because none is shown. The pricing page says a sales call will cover 'pricing, discounts and product demos', with no figures. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 9, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -159,9 +155,10 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll) (read December 9, 2026)
 - [Paychex: go.paychex.com/tax-filing](https://go.paychex.com/tax-filing) (read December 9, 2026)
 - [Paychex: paychex.com](https://www.paychex.com/) (read December 9, 2026)
-- [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 9, 2026)
 - [Paychex: paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program) (read December 9, 2026)
 - [Paychex: paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection) (read December 9, 2026)
+- [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 21, 2026)
+- [Paychex: paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials) (read December 21, 2026)
 - [Paychex: paychex.com/contact](https://www.paychex.com/contact) (read December 15, 2026)
 - [Paychex: paychex.com/support](https://www.paychex.com/support) (read December 15, 2026)
 - [Paychex: paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) (read December 15, 2026)

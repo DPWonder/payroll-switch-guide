@@ -1,8 +1,7 @@
 # How do I switch to Rippling, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-rippling/
-Checked: 2026-12-20
-Updated: 2026-12-21
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 

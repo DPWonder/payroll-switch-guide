@@ -1,7 +1,7 @@
 # How do I cancel Toast Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-toast-payroll/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 15, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Toast Payroll is ended per FEIN with Toast's 'FEIN deactivation form', sent with the POS access code through the blue chat button on any Toast Payroll page. The article adds that Toast Payroll can also be deactivated from the Subscriptions page in Toast Web. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
 

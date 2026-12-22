@@ -1,9 +1,9 @@
 # How much does ADP cost per month?
 
 Source: https://payrollswitchguide.com/adp-payroll-cost/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
-On December 12, 2026, ADP's own pages showed a monthly price for two of its payroll products and none for RUN Powered by ADP, its payroll for 1-49 employees: [Roll by ADP](https://www.rollbyadp.com/pricing) was $59 per month plus $7 per employee, and [ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), for a single employee, started at $500 per year, which its page calls approximately $42 per month (read December 12, 2026). RUN's four packages showed no dollar price on [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 12, 2026); each has a "Get Pricing" button, so a RUN price comes from an ADP quote.
+On December 21, 2026, ADP's own pages showed a monthly price for two of its payroll products and none for RUN Powered by ADP, its payroll for 1-49 employees: [Roll by ADP](https://www.rollbyadp.com/pricing) was $59 per month plus $7 per employee, and [ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), for a single employee, started at $500 per year, which its page calls approximately $42 per month (read December 12, 2026). RUN's four packages showed no dollar price on [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 21, 2026); each has a "Get Pricing" button, so a RUN price comes from an ADP quote.
 
 ## How much does ADP payroll cost per month, product by product?
 
@@ -11,8 +11,8 @@ ADP sells more than one payroll product, and its own pages price each one differ
 
 | ADP product | Price on ADP's own page | Source, read |
 |---|---|---|
-| RUN Powered by ADP (1-49 employees): Essential Payroll, Enhanced Payroll, Complete Payroll & HR+, HR Pro Payroll & HR | No dollar price for any of the four packages; each has a "Get Pricing" button | [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026 |
-| Roll by ADP, ADP's separate payroll app | $59 per month plus $7 per employee. Roll's terms call the $59 a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month | [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 12, 2026; [Roll's terms](https://www.rollbyadp.com/en/terms), read December 6, 2026 |
+| RUN Powered by ADP (1-49 employees): Essential Payroll, Enhanced Payroll, Complete Payroll & HR+, HR Pro Payroll & HR | No dollar price for any of the four packages; each has a "Get Pricing" button | [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026 |
+| Roll by ADP, ADP's separate payroll app | $59 per month plus $7 per employee. Roll's terms call the $59 a base fee for the whole company and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month | [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 21, 2026; [Roll's terms](https://www.rollbyadp.com/en/terms), read December 6, 2026 |
 | ADP for One, payroll for one employee | Packages start at $500 per year for one-time annual payroll, billed annually, which the page calls approximately $42 per month | [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 12, 2026 |
 
 What ADP's own pages say changes the amount:
@@ -27,7 +27,7 @@ Switching to ADP: [How do I switch to ADP, and what does it need from my old pro
 
 ## ADP's plans and prices, in its own terms: Essential Payroll, Enhanced Payroll, Complete Payroll & HR+ and HR Pro Payroll & HR
 
-**The page read.** Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales). Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+**The page read.** Package comparison page for RUN (1-49 employees). No dollar price anywhere on the page; each of the four packages has a "Get Pricing" button (quote from sales). Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026.
 
 | Plan and price, as ADP's page showed it | Read | Source |
 |---|---|---|
@@ -38,7 +38,7 @@ Switching to ADP: [How do I switch to ADP, and what does it need from my old pro
 
 **Other ADP products with a price on ADP's own pages.** These are separate products, not the plans above.
 
-Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 12, 2026.
+Roll by ADP, ADP's separate payroll app: $59 per month plus $7 per employee. The same page lists 'Unlimited payroll', 'Three months free*' (with a link to terms) and 'No long-term contracts'. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 21, 2026.
 
 ADP for One, payroll for one employee, described as built for S corps and solopreneurs: 'Packages start at $500 per year for one-time annual payroll, billed annually', which the page calls approximately $42 per month. Source: [adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 12, 2026.
 
@@ -65,7 +65,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer ADP states
 
-**Limited-time price.** Not stated: no price is shown, so no limited-time price. The only time-limited item is the up-to-6-months-free offer dated December 24th. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+**Limited-time price.** Not stated: no price is shown, so no limited-time price. The only time-limited item is the up-to-6-months-free offer dated December 24th. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026.
 
 **Offer for new or switching customers.** Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
@@ -101,7 +101,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does ADP cost per employee?
 
-No line read from ADP's pages on December 20, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from ADP's pages on December 21, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
@@ -125,7 +125,7 @@ Split stated: ADP helps organise data, guides setup and supports tax-related con
 
 What ADP's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Not stated: no price is shown, so no limited-time price. The only time-limited item is the up-to-6-months-free offer dated December 24th. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
+**Limited-time price.** Not stated: no price is shown, so no limited-time price. The only time-limited item is the up-to-6-months-free offer dated December 24th. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026.
 
 **Offer for new or switching customers.** Site banner: switch by December 24th and get up to 6 months free, with a countdown clock and a terms link. The banner shows no year; the terms page gives December 24, 2026. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
@@ -143,8 +143,8 @@ Not combinable with other promotions, except free 2026 W2s when available. Cover
 
 Every line from ADP above links the page of ADP's it was read from. The pages read:
 
-- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 12, 2026)
-- [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 12, 2026)
+- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 21, 2026)
+- [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 21, 2026)
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) (read December 12, 2026)
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees....](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees.aspx) (read December 12, 2026)
 - [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 12, 2026)

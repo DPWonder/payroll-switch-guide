@@ -1,7 +1,7 @@
 # Rippling vs Paycor: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-paycor/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 9, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Paycor's own [pricing page](https://www.paycor.com/plans-pricing/small-business/), read December 15, 2026, said this: Basic: $99/month + $5 per employee per month. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks.
 

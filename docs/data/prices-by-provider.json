@@ -1,7 +1,7 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 20, 2026",
+ "newest_reading": "December 21, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-prices-today/",
  "providers": [
@@ -67,27 +67,27 @@
    "plans": [
     {
      "value": "Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-21",
      "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
     },
     {
+     "value": "Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated.",
+     "date_read": "2026-12-21",
+     "source_url": "https://www.paychex.com/payroll/paychex-flex-essentials"
+    },
+    {
      "value": "Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-21",
      "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
     },
     {
      "value": "Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'.",
-     "date_read": "2026-12-09",
+     "date_read": "2026-12-21",
      "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
     },
     {
      "value": "Complete (described as premium services): no price shown, button 'Request Pricing'.",
-     "date_read": "2026-12-09",
-     "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
-    },
-    {
-     "value": "Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee.",
-     "date_read": "2026-12-11",
+     "date_read": "2026-12-21",
      "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
     }
    ],

@@ -1,10 +1,9 @@
 # Who does the setup when you switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/
-Checked: 2026-12-20
-Updated: 2026-12-21
+Checked: 2026-12-21
 
-On December 20, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 21, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 

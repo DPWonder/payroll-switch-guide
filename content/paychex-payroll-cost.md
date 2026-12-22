@@ -4,7 +4,7 @@ seo_title: Paychex pricing {{n:year}}: how much does it cost per month?
 slug: paychex-payroll-cost
 type: question
 dated: reading
-checked: 2026-12-04
+checked: 2026-12-21
 description: Paychex pricing per month in {{n:year}}: what Paychex's own pages showed on {{pday:paychex,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:paychex,lead}}
@@ -16,6 +16,24 @@ This page states what Paychex's own public pages show about its price, in Payche
 ## {{cost:paychex,planheading}}
 
 {{cost:paychex,plans}}
+
+## Paychex Flex Essentials or the $65 starting line: 1 to 9 employees
+
+On {{pday:paychex,limited_time_price}}, Paychex's pages showed two listed rates. [Paychex Flex Essentials](https://www.paychex.com/payroll/paychex-flex-essentials) was $39 per month plus $5 per employee, a limited-time offer for businesses with 1 to 9 employees that sign up online. The [packages page](https://www.paychex.com/payroll/compare-payroll-solutions) said plans start at $65 per month plus $8 per employee, without tying that line to a named package. At the listed rate, each base fee plus its per-employee fee comes to:
+
+- **Paychex Flex Essentials, 1 to 9 employees only** ($39 base + $5 per person): 2 people $49, 3 people $54, 5 people $64, 7 people $74, 9 people $84 a month.
+- **The packages page's starting line** ($65 base + $8 per person): 2 people $81, 3 people $89, 5 people $105, 7 people $121, 9 people $137, 10 people $145 a month.
+
+These lines add up Paychex's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+What the pages add around those figures:
+
+- **How long the price lasts:** Paychex calls it a limited time. No end date, and no price for afterwards, was found on the page. That is a question to put to Paychex in writing.
+- **Taxes:** the page lists federal, state and local payroll tax filing as included, with a footnote that payroll tax administration fees may apply. No amount is given.
+- **Switching in:** the page says payroll history is moved over at no extra cost, that a switch can happen at any point in the year, and that recent payroll reports and year-to-date totals are needed.
+- **When the first payroll can run:** after setup and an account review by Paychex, in some cases the same day.
+- **Setup:** online and guided, done by the customer. The page points a business that wants a payroll specialist for setup to the other packages.
+- **The six-months-free offer:** the packages its terms name do not include Essentials, and the terms say it cannot be combined with another offer.
 
 ## How has Paychex's published price changed?
 

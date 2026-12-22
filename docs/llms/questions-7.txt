@@ -7,10 +7,9 @@ The full text of 4 pages, one after another. Every page: https://payrollswitchgu
 # When do I have to switch payroll to start on January 1?
 
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
-Checked: 2026-12-20
-Updated: 2026-12-21
+Checked: 2026-12-21
 
-On December 20, 2026, there was no single deadline to switch payroll so you start on January 1: it depends on the new provider's setup time and your first January payday. Payroll Switch Guide's free [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read set a deadline, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
+On December 21, 2026, there was no single deadline to switch payroll so you start on January 1: it depends on the new provider's setup time and your first January payday. Payroll Switch Guide's free [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read set a deadline, and 1 of the 19 payroll providers this site reads stated a date or cutoff tied to a January 1 start on their own public pages ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). What sets the date in practice is the new provider's setup time counted back from the first January payday, because the IRS bases each Form W-2 on the wages paid in that calendar year, so wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
 So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. The [switch planner](https://payrollswitchguide.com/switch-planner/) lists each provider's stated setup time side by side. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -133,7 +132,7 @@ Payroll is reported by the date wages are paid. A switch "for January 1" is real
 
 ### Is there a deadline to switch payroll providers for January 1?
 
-No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 20, 2026, 1 of the 19 providers read stated a cutoff for a January 1 start on their own pages: Paycor. Gusto's January 31, 2027 date ends a free migration support offer (extended from December 11, 2026), so it is not counted. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
+No IRS page this site has read sets one; the practical deadline is the new provider's setup time and payroll submission deadline, counted back from the first January payday. On December 21, 2026, 1 of the 19 providers read stated a cutoff for a January 1 start on their own pages: Paycor. Gusto's January 31, 2027 date ends a free migration support offer (extended from December 11, 2026), so it is not counted. The others gave a setup time, not a deadline. Each provider's wording is listed on this page with a link to its source.
 
 ### When are 2026 W-2s due if I switch at year-end?
 
@@ -159,10 +158,9 @@ This page is information, not tax, legal or payroll advice.
 # Who does the setup when you switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/
-Checked: 2026-12-20
-Updated: 2026-12-21
+Checked: 2026-12-21
 
-On December 20, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 21, 2026, the 19 payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -255,7 +253,7 @@ This page is information, not tax, legal or payroll advice.
 # Who files Form 941 for the quarter I switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 7, 2026, payroll providers' own pages described four ways to settle the quarter of a switch: the employer settles which provider files it (Paychex, Paylocity), in writing for Paycom and Patriot Software; each provider files for the payrolls it ran (SurePayroll); the new provider takes the quarter's unemployment taxes (OnPay, Justworks Payroll, Toast Payroll); or the old provider refunds the quarter's tax money and the new one collects it again (Rippling's 2021 switch guide, Square's blog) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -374,7 +372,7 @@ This page is information, not tax, legal or payroll advice.
 # Who files the W-2s if I switch payroll in December or January?
 
 Source: https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/
-Checked: 2026-12-20
+Checked: 2026-12-21
 
 On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 

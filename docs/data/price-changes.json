@@ -1,11 +1,11 @@
 {
  "source": "Payroll Switch Guide (https://payrollswitchguide.com/)",
  "license": "CC-BY-4.0",
- "newest_reading": "December 20, 2026",
+ "newest_reading": "December 21, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-price-changes/",
- "newest_change": "2026-12-17",
- "count": 175,
+ "newest_change": "2026-12-21",
+ "count": 177,
  "fields": {
   "date_observed": "the day the provider's page was read and showed the change",
   "old_value": "what the page said on the reading before (null: not shown before)",
@@ -13,6 +13,30 @@
   "source_url": "the provider's own page that was read"
  },
  "changes": [
+  {
+   "date_observed": "2026-12-21",
+   "provider": "Paychex",
+   "kind": "offer",
+   "change": "no longer shown",
+   "old_value": "Page banner reads 'Start 2027 with 6 months of free payroll.*' with a countdown. Six Months Free Payroll Over One Year Promotion runs from 6/1/2026 until 12/31/2026; six free months, credited in months 4, 5, 6, 7, 8 and 9 after payroll starts.",
+   "new_value": null,
+   "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
+   "still_shown_on": null,
+   "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
+   "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
+  },
+  {
+   "date_observed": "2026-12-21",
+   "provider": "Paychex",
+   "kind": "plan price",
+   "change": "changed",
+   "old_value": "Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee.",
+   "new_value": "Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated.",
+   "source_url": "https://www.paychex.com/payroll/paychex-flex-essentials",
+   "still_shown_on": "2026-12-21",
+   "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
+   "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
+  },
   {
    "date_observed": "2026-12-17",
    "provider": "Deel",
@@ -117,7 +141,7 @@
    "old_value": null,
    "new_value": "Page banner reads 'Start 2027 with 6 months of free payroll.*' with a countdown. Six Months Free Payroll Over One Year Promotion runs from 6/1/2026 until 12/31/2026; six free months, credited in months 4, 5, 6, 7, 8 and 9 after payroll starts.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -537,7 +561,7 @@
    "old_value": null,
    "new_value": "Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year.",
    "source_url": "https://www.paychex.com/payroll/payroll-protection",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": "2026-12-21",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -549,7 +573,7 @@
    "old_value": null,
    "new_value": "Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee.",
    "source_url": "https://www.paychex.com/accounting-professionals/partner-program",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": "2026-12-21",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -561,7 +585,7 @@
    "old_value": null,
    "new_value": "Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": "2026-12-21",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -573,7 +597,7 @@
    "old_value": null,
    "new_value": "Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": "2026-12-21",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -585,7 +609,7 @@
    "old_value": null,
    "new_value": "Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": "2026-12-21",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -597,7 +621,7 @@
    "old_value": null,
    "new_value": "Basic (essential payroll & HR): no price on card, button Request Pricing. Page hero still shows starting at $65/mo + $8 per employee.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -609,7 +633,7 @@
    "old_value": null,
    "new_value": "Complete (described as premium services): no price shown, button 'Request Pricing'.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": "2026-12-21",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -621,7 +645,7 @@
    "old_value": null,
    "new_value": "Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'.",
    "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions",
-   "still_shown_on": "2026-12-17",
+   "still_shown_on": "2026-12-21",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },

@@ -1,8 +1,7 @@
 # What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
-Checked: 2026-12-20
-Updated: 2026-12-21
+Checked: 2026-12-21
 
 On December 12, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto's switching page says less than seven days; its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
