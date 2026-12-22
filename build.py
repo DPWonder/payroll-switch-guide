@@ -567,6 +567,9 @@ def provider_page(p):
         b.append(f"**How long a switch takes:** the {n} pages read on {day} gave no time for a switch. Ask {n} directly.")
     # U, dedupe helper 2026-12-08: the method lines are one sentence now; how the site reads pages is on /how-we-check-facts/
     b.append(f"Each line below is dated and links the {n} page it came from; where a page was silent, this page says so. {ADVICE}")
+    part = ROOT / "parts" / f"{p['page']}.md"      # hand-written sections of this one page (12-22: which company the reader has now)
+    if part.exists():
+        b.append(_WHEN.sub(_when, part.read_text(encoding="utf-8")).strip())
     for field, head in SECTIONS:
         b.append(f"## {head.format(n=n)}")
         b.append(fact_paragraphs(p, field))
@@ -3074,7 +3077,7 @@ def handoff_req_html(pg, url):
 ASK_KINDS = ("question", "provider", "tracker", "offers")
 
 
-AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* side by side|How much does [^<]* cost per month"
+AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|How do I switch to [^<]* from the payroll company I have now\?|[^<]* side by side|How much does [^<]* cost per month"
                           r"|[^<]*plans and prices, in its own terms|What [^<]* charges, as its pricing page"
                           r"|How [^<]* says to cancel)")   # Boardroom 12-09: the 18 cancel-<x> pages too
 
@@ -3108,6 +3111,8 @@ def page_html(pg, published, modified=None):
         body = body.replace("<!--my-bill-->", my_bill_box(), 1)
     if "<!--w2-forms-->" in body:
         body = body.replace("<!--w2-forms-->", w2_forms_box(), 1)
+    if "<!--from-box-->" in body:
+        body = body.replace("<!--from-box-->", from_box(pg["provider"]), 1)
     if "<!--paycheck-->" in body:
         body = body.replace("<!--paycheck-->", paycheck_box(), 1).replace("<!--paycheck-table-->", paycheck_table(), 1)
     if "<!--pay-calendar-->" in body and not pg.get("cta"):
@@ -3843,7 +3848,7 @@ PAY_CALENDAR_JS = (
 # WITHHOLD: IRS Publication 15-T, "Percentage Method Tables for Automated Payroll Systems", 2026 and 2027 editions, read 2026-12-22: per filing status
 # (s single or married filing separately, m married filing jointly, h head of household) the standard schedule and the Step 2 checkbox schedule,
 # each as column A (from this adjusted annual wage) and column C (this much tax). Column D, the rates, is the same in both years. Compared that day with
-# every row of the wage bracket tables both editions print: 8,592 of 8,593 amounts equal, one half a cent off by the IRS's own rounding.
+# every row of the wage bracket tables both editions print: 8,591 of 8,592 amounts equal, one half a cent off by the IRS's own rounding.
 WITHHOLD_RATES = [0, .10, .12, .22, .24, .32, .35, .37]
 WITHHOLD = {
     2026: {"s": [[[0, 7500, 19900, 57900, 113200, 209275, 263725, 648100], [0, 0, 1240, 5800, 17966, 41024, 58448, 192979.25]], [[0, 8050, 14250, 33250, 60900, 108938, 136163, 328350], [0, 0, 620, 2900, 8983, 20512, 29224, 96489.63]]],
@@ -3923,6 +3928,43 @@ def paycheck_table():
 # the ones in that page's table, each from the provider's own page; check.py compares them with the table. A to Z, never by price.
 W2_YEARLY = ("SurePayroll", 50, 5)
 W2_MAILED = (("Buddy Punch", 4.99), ("OnPay", 10), ("Square Payroll", 3), ("Toast Payroll", 5))
+
+
+# "Which company do you have now?" on a joining provider's page (12-22): Google showed /switch-to-gusto/ at places 7 to 9 for
+# "how do I switch from TriNet / Namely / BambooHR to Gusto?", and the page never asked where the reader comes from. The box
+# holds no fact about a company of its own: it reads the row the reader picks out of the table under it.
+FROM_HELP = {"gusto": ("2027-01-31", "scheduled calls with Gusto's migration team", "a Gusto specialist enters employee data, payroll history and deductions")}
+
+
+def from_box(slug):
+    n = next(p["name"] for p in PROVIDERS if p["slug"] == slug)
+    r, plan, base, per = next(x[:4] for x in sorted(listed_rates(slug), key=lambda x: x[2] + 5 * x[3]))
+    end, small, large = FROM_HELP[slug]
+    tail = f", free if you speak to its Sales team and create an account by {long(end)}."
+    data = {"n": n, "p": plan, "b": base, "e": per, "d": long(r["date_read"]), "c": f"{BASE}{cost_slug(slug)}/",
+            "h": [small + tail, large + tail] if TODAY.isoformat() <= end else None}
+    return (f'<section class="jb jb--l fb" id="from-box" aria-label="Your own switch to {html.escape(n)}">'
+            '<p class="jb-f" id="fb-f" hidden><b>Which payroll company do you have now?</b><label for="fb-s">Company</label><select id="fb-s"><option value="">Choose one</option></select>'
+            '<label for="fb-n">People you pay</label><input id="fb-n" inputmode="numeric" autocomplete="off" value="5"></p>'
+            '<div id="fb-a" aria-live="polite" hidden></div></section>\n'
+            f"<script>{FROM_JS.replace('DATA', json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/'))}</script>\n")
+
+
+FROM_JS = (
+    '(function(){var d=document,g=function(i){return d.getElementById(i)},s=g("fb-s"),n=g("fb-n"),a=g("fb-a"),T=d.currentScript.nextElementSibling,D=DATA,tm,last="";'
+    'function start(){T=d.querySelector("#from-box~.tw table,#from-box~.tw-n table");if(!T||!s)return;var R=[].slice.call(T.tBodies[0].rows),H=T.tHead.rows[0].cells;'
+    'R.forEach(function(r,i){var o=d.createElement("option");o.value=i+1;o.textContent=r.cells[0].textContent.trim();s.appendChild(o)});'
+    'function m(x){return"$"+x.toLocaleString("en-US",{maximumFractionDigits:2})}'
+    'function draw(){var r=R[s.value-1],v=n.value.trim(),k=+v,ok=/^\\d+$/.test(v)&&k>0&&k<1001;a.hidden=!r;if(!r)return;var l=r.cells[0].querySelector("a"),w=r.cells[0].textContent.trim(),x=/^Another/.test(w)?"your present company":w,z=ok?k+(k===1?" person":" people"):"";'
+    'a.innerHTML="<p><b></b></p><ul>"+"<li><b></b> <span></span></li>".repeat(D.h?4:3)+"</ul>";a.querySelector("p b").textContent="From "+x+" to "+D.n+(z?", "+z:"");'
+    'var L=a.querySelectorAll("li"),i=0;function put(h,t,el){var q=L[i++];q.firstChild.textContent=h+":";q.lastChild.innerHTML=t;if(el){q.appendChild(d.createTextNode(" "));q.appendChild(el)}}'
+    'put(H[1].textContent,r.cells[1].innerHTML+".");'
+    'if(D.h)put("Help with it",ok?D.h[k<10?0:1]:"type how many people you pay.");'
+    'var c=null;if(l){c=l.cloneNode(false);c.textContent="Steps, records and last bill"}put("Leaving "+x,r.cells[2].innerHTML+".",c);'
+    'var e=d.createElement("a");e.href=D.c;e.textContent="Every plan";put(D.n+"\u2019s price"+(z?" for "+z:""),(ok?"<b>"+m(D.b+D.e*k)+"</b> a month on "+D.p+" (":"on "+D.p+", ")+m(D.b)+" and "+m(D.e)+" for each"+(ok?")":"")+", as its page showed on "+D.d+", before any offer.",e)}'
+    'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){var w=s.options[s.selectedIndex].textContent;if(s.value&&w!==last){last=w;if(typeof window.gtag==="function")window.gtag("event","from_used",{from:w})}},1200)}'
+    's.addEventListener("change",used);n.addEventListener("input",used);g("fb-f").hidden=false;draw()}'
+    'if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",start);else start()})();')
 
 
 def w2_forms_box():

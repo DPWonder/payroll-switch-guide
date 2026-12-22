@@ -138,7 +138,7 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf) (read December 15, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 9, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 9, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Electronic-...](https://support.toasttab.com/en/article/Toast-Payroll-Electronic-W-2-FAQs) (read December 22, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Wage-Garnis...](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/How-Does-Toast-Payroll-Re...](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP) (read December 9, 2026)

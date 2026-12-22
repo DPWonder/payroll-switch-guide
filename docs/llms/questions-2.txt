@@ -1255,7 +1255,7 @@ After the last filing Toast deactivates the FEIN; employee information and repor
 
 Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
-Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
+In 2027 former employees can see their Form W-2 in the MyToast app, as active employees do, during or after the week of January 18 to 22, 2027. They can also sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. Source: [support.toasttab.com/en/article/Toast-Payroll-Electronic-...](https://support.toasttab.com/en/article/Toast-Payroll-Electronic-W-2-FAQs), read December 22, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -1320,7 +1320,7 @@ After the last filing Toast deactivates the FEIN; employee information and repor
 
 Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
-Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
+In 2027 former employees can see their Form W-2 in the MyToast app, as active employees do, during or after the week of January 18 to 22, 2027. They can also sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. Source: [support.toasttab.com/en/article/Toast-Payroll-Electronic-...](https://support.toasttab.com/en/article/Toast-Payroll-Electronic-W-2-FAQs), read December 22, 2026.
 
 What Toast Payroll's own pages said about who files after a customer leaves:
 

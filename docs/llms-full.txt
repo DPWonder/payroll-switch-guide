@@ -3619,7 +3619,7 @@ After the last filing Toast deactivates the FEIN; employee information and repor
 
 Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
-Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
+In 2027 former employees can see their Form W-2 in the MyToast app, as active employees do, during or after the week of January 18 to 22, 2027. They can also sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. Source: [support.toasttab.com/en/article/Toast-Payroll-Electronic-...](https://support.toasttab.com/en/article/Toast-Payroll-Electronic-W-2-FAQs), read December 22, 2026.
 
 Reports to save while the account still opens: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -3684,7 +3684,7 @@ After the last filing Toast deactivates the FEIN; employee information and repor
 
 Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Source: [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 9, 2026.
 
-Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9, 2026.
+In 2027 former employees can see their Form W-2 in the MyToast app, as active employees do, during or after the week of January 18 to 22, 2027. They can also sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. Source: [support.toasttab.com/en/article/Toast-Payroll-Electronic-...](https://support.toasttab.com/en/article/Toast-Payroll-Electronic-W-2-FAQs), read December 22, 2026.
 
 What Toast Payroll's own pages said about who files after a customer leaves:
 
@@ -5411,7 +5411,7 @@ Each line below is from that provider's own page, with the day it was read. A pr
 - **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** Employees only, not employers: login help says whether a worker can still sign in after leaving a job depends on the former employer's policies and setup, and that pay stubs and tax forms must be asked for from that employer's HR or payroll team. Paycom's General Terms and Conditions (released April 17, 2026): 'Client shall be required to pay an additional fee for any post termination access' to its account and the data in it; the amount is not stated. The terms also say Paycom 'is not and shall not be Client's official record keeper', so the client keeps copies of what it needs. Source: [paycom.com/about/login-help](https://www.paycom.com/about/login-help/), [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 9 and 14, 2026.
 - **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** HR Platform and HR Plus (not the PEO): access ends at once on termination and the account may be deactivated or deleted. On a written request within 30 days after termination TriNet makes hosted content available to export; after that it need not keep it, except where law requires. HR Platform and HR Plus payroll (not the PEO): the payroll terms say year-end and other tax filings, W-2s included, are part of the service and are handed over only after all fees owed to TriNet are paid. Source: [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
 - **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** At the end of the month you cancel, you no longer have access to your payroll data. Wave says to download tax forms (Payroll > Tax forms) and employee data first; downloading tax forms needs an active payroll subscription. Terms: on termination Wave may, but need not, delete your information and payroll account data, and is not liable for deleting or exporting it. The terms also say to keep any payroll and tax records you need. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** After the last filing Toast deactivates the FEIN; employee information and reports stay available, and Toast recommends gathering data before access ends. When the business closes or all its FEINs end, access lasts 60 days into the following year or ends after 60 days; more access can be bought monthly (price not stated). Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. If sign-in fails, the article says to ask that employer. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms), read December 9 and 15, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** After the last filing Toast deactivates the FEIN; employee information and reports stay available, and Toast recommends gathering data before access ends. When the business closes or all its FEINs end, access lasts 60 days into the following year or ends after 60 days; more access can be bought monthly (price not stated). Billing article: an access fee (debited as 'Toast, Inc.') is taken when a customer needs access to a closed account; the amount is not stated. In 2027 former employees can see their Form W-2 in the MyToast app, as active employees do, during or after the week of January 18 to 22, 2027. They can also sign in at payroll.toasttab.com with the email tied to that employer, then My Profile > Taxes & Documents > Year End Documents. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), [support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [support.toasttab.com/en/article/Toast-Payroll-Electronic-...](https://support.toasttab.com/en/article/Toast-Payroll-Electronic-W-2-FAQs), read December 9, 15 and 22, 2026.
 - **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** After the paid period ends, access is restricted and you cannot view or export your data yourself; account data is kept up to 12 months after cancellation, then deleted (sooner on request). The Terms of Use (updated November 12, 2026) add that the customer may ask Buddy Punch for reasonable help retrieving or exporting data. A separate help article says Buddy Punch stores employee time and payroll-related records for a minimum of three years. Deactivated workers who can no longer sign in get W-2s and 1099s by mail. The pricing FAQ advises downloading time information before cancelling. Source: [docs.buddypunch.com/en/articles/4857855-how-to-cancel-you...](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account), [docs.buddypunch.com/en/articles/9091760-employer-record-r...](https://docs.buddypunch.com/en/articles/9091760-employer-record-retention), read December 9, 2026.
 
 What to download before the last day with a provider is on [What reports do I need from my old payroll provider?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
@@ -13141,6 +13141,47 @@ On December 12 and 21, 2026, Gusto's own [page about switching](https://gusto.co
 
 Each line below is dated and links the Gusto page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+## How do I switch to Gusto from the payroll company I have now? {#from}
+
+What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup, pay date by pay date ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 22, 2026).
+
+<!--from-box-->
+
+A first payday in January leaves little to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026).
+
+| You have now | This year's pay history | Notice and leaving fees its pages name |
+|---|---|---|
+| [ADP (RUN)](https://payrollswitchguide.com/cancel-adp-payroll/) | Import of two PDF reports: Employee Summary and Payroll Details | At least 30 days, in writing |
+| BambooHR | By hand; BambooHR exports it to Excel or CSV | 60 days before an extended subscription ends, says Gusto's guide |
+| [Buddy Punch](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) | By hand | None named; $300 if it files your year-end taxes after you stop |
+| [Deel](https://payrollswitchguide.com/cancel-deel-payroll/) | By hand | No notice named; your order form sets the minimum term |
+| [Justworks Payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) | By hand | None named; $200 for the tax returns of a company that left |
+| [OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/) | By hand | None named; a month begun is paid in full |
+| [Patriot Software](https://payrollswitchguide.com/cancel-patriot-payroll/) | By hand | None named; you pay for the days used |
+| [Paychex Flex](https://payrollswitchguide.com/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report |
+| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report |
+| [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise |
+| [Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/) | By hand | Not on a public page; it is in your agreement |
+| [QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) | Import of the employee report and the Payroll Summary by Employee | None named; $150 if Intuit prepares your year-end forms |
+| [Remote](https://payrollswitchguide.com/cancel-remote-payroll/) | By hand | 90 days, in writing |
+| [Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/) | By hand | 30 days before the term ends, in writing |
+| [Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) | By hand | None named |
+| [SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) | By hand | None named; cancel anytime |
+| [Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) | By hand | 30 days before the yearly term of its POS contract renews, in writing |
+| [TriNet](https://payrollswitchguide.com/cancel-trinet-payroll/) | Not on Gusto's import list; ask Gusto how it goes in | PEO contract not on a public page |
+| [Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/) | By hand | None named; a last bill comes the month after |
+| Another one, such as Namely | By hand | Read your own agreement |
+
+Gusto's side was read on December 22, 2026. Each other company's notice and fees come from its own pages, read between December 9 and 21, 2026; the page behind its name gives the source, the day, the steps and what happens to your records.
+
+### Moving from TriNet to Gusto {#from-trinet}
+
+Leaving TriNet as a PEO is more than a change of software. Gusto's guide says TriNet's benefit plans do not necessarily move with the employer, that employees may get two W-2s because TriNet generally issues federal W-2s under its own name and tax number, and that your signed agreement controls how you leave. It says January 1 may be the cleanest date, above all when leaving a certified PEO ([Gusto: leaving TriNet](https://gusto.com/resources/guides/switch-payroll-providers/trinet), read December 22, 2026). What to line up for any PEO: [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
+
+### Moving from BambooHR, Namely or another HR system to Gusto {#from-hr-system}
+
+Gusto's guide says no automatic transfer made for BambooHR should be assumed: earlier payrolls can be entered during setup, and BambooHR's Payroll History exports to Excel or CSV. It also says an extended BambooHR subscription may renew for another 12 months unless notice arrives at least 60 days before it ends ([Gusto: leaving BambooHR](https://gusto.com/resources/guides/switch-payroll-providers/bamboohr), read December 22, 2026). Namely is not on the import's list of four systems either, so its pay history goes in the same way.
+
 ## The steps Gusto describes
 
 Three steps on the switching page: 1) start Gusto's step-by-step onboarding, which says what forms and information each step needs; 2) lean on its team for benefits, deductions, PTO and integrations; 3) Gusto confirms setup is complete, then you run payroll in the next cycle. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 12, 2026.
@@ -13306,6 +13347,11 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: gusto.com/partners/accountants](https://gusto.com/partners/accountants) (read December 12, 2026)
 - [Gusto: support.gusto.com/article/179147571483347/end-of-year-tas...](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) (read December 21, 2026)
 - [Gusto: gusto.com/legal/terms](https://gusto.com/legal/terms) (read December 22, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers/bamboohr](https://gusto.com/resources/guides/switch-payroll-providers/bamboohr) (read December 22, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers/paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex) (read December 22, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers/quick...](https://gusto.com/resources/guides/switch-payroll-providers/quickbooks) (read December 22, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers/rippling](https://gusto.com/resources/guides/switch-payroll-providers/rippling) (read December 22, 2026)
+- [Gusto: gusto.com/resources/guides/switch-payroll-providers/trinet](https://gusto.com/resources/guides/switch-payroll-providers/trinet) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -16250,7 +16296,7 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf) (read December 15, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Where-can-I-get-a-copy-of...](https://support.toasttab.com/en/article/Where-can-I-get-a-copy-of-my-Toast-Merchant-Agreement) (read December 9, 2026)
-- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 9, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Electronic-...](https://support.toasttab.com/en/article/Toast-Payroll-Electronic-W-2-FAQs) (read December 22, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Wage-Garnis...](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/How-Does-Toast-Payroll-Re...](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP) (read December 9, 2026)
