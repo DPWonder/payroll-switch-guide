@@ -54,6 +54,8 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
+**For a January start,** the price beside the last day to start, [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), is on a page of this site where referral links are marked.
+
 ## Is it worth switching payroll companies to save money? {#save}
 
 At listed prices, the plans that file the payroll taxes for you are $48 a month apart for five employees, from the lowest to the highest:

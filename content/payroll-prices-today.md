@@ -23,6 +23,8 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 {{table:listed}}
 
+{{when:..2027-01-07|**For a January start,** the price beside the last day to start, [six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), is on a page of this site where referral links are marked.}}
+
 ## Is it worth switching payroll companies to save money? {#save}
 
 At listed prices, the plans that file the payroll taxes for you are {{one:gap5}} a month apart for five employees, from the lowest to the highest:

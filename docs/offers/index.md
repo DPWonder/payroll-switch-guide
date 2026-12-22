@@ -34,6 +34,8 @@ Offers whose own page states an end date, by that date (not a ranking):
 - **QuickBooks Payroll**, ends February 8, 2027: $1 a month for 3 months, with no per-employee fee in those months, on each QuickBooks Workforce payroll plan (regular: $50 + $7, $88 + $13 or $134 + $17 per employee). For new customers on the monthly plan. The offer ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 - **Paylocity**, ends June 30, 2027: A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
+**For a January start,** the last day to start comes before some of these offers end: [last day and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## Offers the providers state
 
 | Provider | Offer its own page stated | Terms it stated | Source |

@@ -97,4 +97,6 @@ Pricing page plan card lists 'Free onboarding support'; its sign-up steps say th
 - [SurePayroll: how to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), December 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+
 This page is information, not tax, legal or payroll advice.

@@ -21,6 +21,8 @@ The log, with every reading behind it, is on [What changed in payroll prices and
 
 {{list:offer_ends}}
 
+{{when:..2027-01-07|**For a January start,** the last day to start comes before some of these offers end: [last day and price, six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}
+
 ## Offers the providers state
 
 {{table:offers}}

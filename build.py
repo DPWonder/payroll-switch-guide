@@ -2291,7 +2291,8 @@ def all_pages():
 
 NO_REF_PAGES = ("offers", "payroll-prices-today", "payroll-price-changes")
 JAN1_BRIDGE_FROM = ("switch-payroll-before-january-1", "payroll-year-end-checklist", "when-are-w2s-due",
-                    "when-are-payroll-tax-deposits-and-forms-due", "switch-to-adp-before-december-24", "what-is-futa-tax")
+                    "when-are-payroll-tax-deposits-and-forms-due", "switch-to-adp-before-december-24", "what-is-futa-tax",
+                    "switch-to-surepayroll-before-december-31", "switch-to-paylocity-before-december-31")
 JAN1_CTA = {"url": f"{SITE}when-to-switch-payroll-to-start-january-1/",
             "label": "Starting payroll on January 1? Each provider's own cutoff, side by side",
             "note": "A page on this site, not a referral link. Some provider links on it are referral links and say so.",
@@ -3303,7 +3304,7 @@ def page_html(pg, published, modified=None):
 <div class="head">
 {eyebrow}
 <h1>{e(pg['title'])}</h1>
-<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page.{updated_html(pg, modified)} <a href="{BASE}how-we-check-facts/">How we check facts</a></p>
+<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page{checked_but(pg)}.{updated_html(pg, modified)} <a href="{BASE}how-we-check-facts/">How we check facts</a></p>
 </div>
 {home_strip() if home else ''}
 <div class="{layout}">
@@ -3336,6 +3337,12 @@ def updated_day(pg, modified):
     and the machine dates agree. The Checked date itself never moves without a re-check."""
     day = (modified or "")[:10]
     return day if re.fullmatch(r"\d{4}-\d\d-\d\d", day) and day > pg.get("checked", "") else ""
+
+
+def checked_but(pg):
+    """`checked_but: except where another date is given` in the front matter: a page whose table holds readings of other days
+    says so in its top line (owner, 2026-12-22, after a second reader found the W-2 page's single date untrue for its table)."""
+    return ", " + pg["checked_but"].strip() if pg.get("checked_but") else ""
 
 
 def updated_html(pg, modified):
