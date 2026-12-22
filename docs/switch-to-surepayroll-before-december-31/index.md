@@ -15,6 +15,8 @@ Credits show on the invoice. Covers only base and per-employee payroll fees; exc
 
 A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
+Six of the nine free months fall in the first year. What that leaves to pay for your own number of people, next to other companies' offers: [the first 12 months, company by company](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## How long does SurePayroll say switching takes?
 
 Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.

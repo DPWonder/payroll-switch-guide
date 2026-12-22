@@ -79,6 +79,8 @@ Marked 'Some Restrictions Apply'. No end date and no full terms are shown on the
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling Paycor
 
 General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.

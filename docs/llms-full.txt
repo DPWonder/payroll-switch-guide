@@ -8052,7 +8052,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
 Checked: 2026-12-22
 
-Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) is in the table below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026). If your first payroll with the new provider is in January, Gusto's two offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) and [what it leaves to pay in the first 12 months](#first-12-months) are in the tables below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026). If your first payroll with the new provider is in January, Gusto's two offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Which payroll offers end in December 2026, and what does each one need? {#offers-by-date}
 
@@ -8065,6 +8065,26 @@ In order of end date, then A to Z; this is not a ranking.
 | [Paychex](https://payrollswitchguide.com/switch-to-paychex-before-december-31/): December 31, 2026 | Six free months, as credits in months 4 to 9 | An eligible package chosen. New clients with 1 to 49 employees, for 12 months in a row ([terms on its pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026) | Not clear. The terms put the first payroll "on or before 6/25/2027" and also inside the promotion period, which ends on December 31 |
 | [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): December 31, 2026 | The second month free, plus free W-2s for 12 months | First payroll run. New clients with fewer than 100 employees ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026) | Yes for the free month (first payroll by June 30, 2027), but without the free W-2s |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/): December 31, 2026 | Nine free months over 18, plus free 2026 W-2s with full-service payroll | Enrollment started and the service agreement signed; the account then stays active for 18 months ([terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026) | Its terms name no date for the first payroll |
+
+## What do the first 12 months cost after each offer? {#first-12-months}
+
+For five people, the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
+
+| Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
+|---|---|---|
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
+| [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
+| [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/) Workforce Payroll: $1 a month for 3 months; on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
+| [Wave](https://payrollswitchguide.com/wave-payroll-cost/) US payroll: up to 30 days free; from the first payroll; no end date given | $770 | $840 |
+| [Square](https://payrollswitchguide.com/square-payroll-cost/) full-service payroll: no offer shown | $780 | $780 |
+| [Roll by ADP](https://payrollswitchguide.com/adp-payroll-cost/): 3 months free; for new Roll customers; no end date given | $846 | $1,128 |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/) Payroll Essentials: first month free; no end date given | $869 | $948 |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/) Payroll: no offer shown | $1,080 | $1,080 |
+
+Lowest first 12 months first; a sum, not a ranking of the services. Listed fees and offers read December 12, 21 and 22, 2026; [each offer with its source](https://payrollswitchguide.com/offers/).
+
+**"Free months" do not all fall in the first year.** SurePayroll's nine are spread over 18 months, every other month ([terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026). Of ADP RUN's up to six, three are months 4, 5 and 6 and three are months 13, 14 and 15 ([terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026). Deel's three, for its PEO only, come as a credit at the end of a term of at least two years ([terms](https://www.deel.com/pricing/), read December 21, 2026). Paychex's six are all in the first year, as credits in months 4 to 9 ([terms](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). Paycor's offer is half price for the first six months ([its small-business page](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026), and Paylocity's is the second month ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026). ADP RUN, Paychex, Paycor and Paylocity list no price for the plans these offers cover, so only a quote completes the sum.
 
 ## Which offers can a first payroll in January still get?
 
@@ -8452,6 +8472,8 @@ Must keep processing 3 consecutive months at the same bundle, frequency and disc
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026.
 
+Three of those six months fall in the first year. What that leaves to pay on your own quote, next to other companies' listed prices: [type its price for a month](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## How long does ADP say switching takes?
 
 Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
@@ -8649,6 +8671,8 @@ On December 21, 2026, Paychex's pricing page showed a promotion for new payroll 
 ## What is Paychex's December 31, 2026 offer?
 
 Six Months Free Payroll promotion, June 1 to December 31, 2026. For clients not currently receiving payroll services from Paychex, with 1 to 49 employees, that choose Paychex Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced or Complete and process payroll for 12 consecutive months. The six free months are credits in months 4 to 9, and the promotion cannot be combined with other offers. The terms put the first payroll 'on or before 6/25/2027' and also 'during the Promotion Period', and do not say which of the two dates counts. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
+
+What that leaves to pay in the first 12 months on your own quote, next to other companies' listed prices: [type its price for a month](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## How long does Paychex say switching takes?
 
@@ -8937,6 +8961,8 @@ Eligible client: not a household employer; no active SurePayroll payroll account
 Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
 A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+
+Six of the nine free months fall in the first year. What that leaves to pay for your own number of people, next to other companies' offers: [the first 12 months, company by company](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## How long does SurePayroll say switching takes?
 
@@ -10001,6 +10027,8 @@ Every statement above links the provider's page it was read from.
 - [Gusto: Payroll transfer automation for admins and Gusto Pro accountants](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), December 9, 2026
 - [Paychex: Form 8655, switching and reporting agents](https://www.paychex.com/articles/payroll-taxes/form-8655), December 9, 2026
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+The full HTML page at [https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/](https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/) has a disclosed Gusto referral link.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -12619,9 +12647,9 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** Not stated: no price on the page is marked as limited-time or introductory. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
 
-**Offer for new or switching customers.** Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 9, 2026.
+**Offer for new or switching customers.** Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: its pricing and features pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 22, 2026.
 
-Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
+Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
 Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 9, 2026.
 
@@ -12687,9 +12715,9 @@ What Square Payroll's own pages showed on the day they were read. An offer can e
 
 **Limited-time price.** Not stated: no price on the page is marked as limited-time or introductory. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
 
-**Offer for new or switching customers.** Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 9, 2026.
+**Offer for new or switching customers.** Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: its pricing and features pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 22, 2026.
 
-Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
+Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
 Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 9, 2026.
 
@@ -12702,7 +12730,7 @@ Not stated (no general offer shown). Square's affiliate terms (last updated Janu
 Every line from Square Payroll above links the page of Square Payroll's it was read from. The pages read:
 
 - [Square Payroll: squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) (read December 9, 2026)
-- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 9, 2026)
+- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 22, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 9, 2026)
@@ -13145,8 +13173,6 @@ Each line below is dated and links the Gusto page it came from; where a page was
 
 What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup, pay date by pay date ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 22, 2026).
 
-<!--from-box-->
-
 A first payday in January leaves little to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026).
 
 | You have now | This year's pay history | Notice and leaving fees its pages name |
@@ -13279,6 +13305,8 @@ The 'Terms apply' link goes to Gusto's general promotion terms (last updated Feb
 What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling Gusto
 
@@ -13459,6 +13487,8 @@ Must keep processing 3 consecutive months at the same bundle, frequency and disc
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling ADP
 
@@ -13643,6 +13673,8 @@ Paychex Promise: free for the first three months of service, then a fixed fee; s
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling Paychex
 
 Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
@@ -13823,6 +13855,8 @@ $1/month offer terms: new QuickBooks Workforce or Contractor Payments customers 
 End date: the banner shows none. The terms say the $1/month offer is available on December 8, 2026 and expires on or before February 8, 2027, and that Intuit may modify or terminate it at any time. The free 30-day trial excludes per-employee, per-contractor and state tax filing fees and charges automatically when it ends. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling QuickBooks Payroll
 
@@ -14218,6 +14252,8 @@ The free 30 days begin once the 7-step self-onboarding is done and the bank acco
 Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 9, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling OnPay
 
@@ -14616,9 +14652,9 @@ Every Square Payroll plan, offer and fee outside the plan price: [How much does 
 
 ## Any offer Square Payroll states for new or switching customers
 
-Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 9, 2026.
+Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: its pricing and features pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 22, 2026.
 
-Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
+Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
 Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 9, 2026.
 
@@ -14671,7 +14707,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 9, 2026)
 - [Square Payroll: community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5683-square-payroll-feder...](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings) (read December 9, 2026)
-- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 9, 2026)
+- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 22, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions) (read December 9, 2026)
@@ -14804,6 +14840,8 @@ No end date, eligibility rule or terms shown; page calls it "the current" offer.
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling Patriot Software
 
@@ -14983,6 +15021,8 @@ A separate household version has the same shape: 9 free months over 18 and free 
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling SurePayroll
 
 Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
@@ -15153,6 +15193,8 @@ Free W-2s means standard W-2 processing fees waived for the first applicable tax
 Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling Paylocity
 
@@ -15647,6 +15689,8 @@ Marked 'Some Restrictions Apply'. No end date and no full terms are shown on the
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling Paycor
 
 General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
@@ -16097,6 +16141,8 @@ Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/pa
 The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling Wave Payroll
 

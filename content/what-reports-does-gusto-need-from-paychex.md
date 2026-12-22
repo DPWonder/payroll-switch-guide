@@ -2,6 +2,7 @@
 title: What reports does Gusto need from Paychex when I switch?
 slug: what-reports-does-gusto-need-from-paychex
 type: question
+button: gusto
 dated: reading
 checked: 2026-12-09
 description: What Gusto's own pages say it needs from Paychex: the two automated-import reports, prior payroll history, and what Paychex says to gather before leaving.

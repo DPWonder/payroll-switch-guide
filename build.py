@@ -605,6 +605,8 @@ def provider_page(p):
         b.append(fact_paragraphs(p, "offer_terms"))
     if see_also("current_offer"):           # B
         b.append(see_also("current_offer"))
+    if rows(slug, "current_offer", True) and (FIRST_YEAR.get(slug, (12,))[0] < 12 or slug in {q[5] for q in FIRST_QUOTE}):      # (owner, 2026-12-22)
+        b.append("What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](/switch-payroll-before-january-1/#first-12-months).")
     if leaving and not cancel_page(slug):       # P: a provider with a cancel page shows one line and links it (pair_section)
         b.append(f"## If you later leave {n}: what its own pages say")
         heads = {"leaving_how_to_cancel": "How to cancel", "leaving_notice_or_fees": "Notice and fees",
@@ -1818,6 +1820,8 @@ def expand(body, pages_by_type):
             return one_token(arg)
         if kind == "mybill" and arg == "lead":                    # the listed range for five people, above the box that takes the reader's own bill
             return my_bill_lead()
+        if kind == "firstyear" and arg == "lead":                 # the first 12 months for five people, above the table that takes the reader's own number
+            return first_year_lead()
         if kind == "bill":                                        # {{bill:adp}}: what a cost page works out for its reader
             return bill_sentence(arg)
         if kind == "table" and arg == "offers":
@@ -2013,7 +2017,8 @@ def faq_pairs(body):
 def howto_steps(body):
     """AI desk 2026-12-09: the numbered steps under a '## <A> to <B>, in order, from both providers' own pages' heading
     (the shape Gemini cites on the Rippling pairs), as (heading, [(step name, step text)]). Nothing else is claimed."""
-    m = re.search(r"^## (.+?in order,? from (?:both providers'|their) own pages)\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    # the heading ends with its own line (2026-12-22: re.S had let it run from an earlier heading into a table)
+    m = re.search(r"^## ([^\n]+?in order,? from (?:both providers'|their) own pages)[ \t]*(?:\{#[\w-]+\})?[ \t]*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
     if not m:
         return None, []
     steps = re.findall(r"^\d+\. \*\*(.+?)\*\*\s*(.+)$", m.group(2), re.M)
@@ -2386,7 +2391,7 @@ def json_ld(pg, url, published, modified):
         ld = [{"@context": ctx, "@type": "WebSite", "@id": f"{SITE}#website", "name": NAME, "url": SITE,
                "description": TAGLINE, "inLanguage": "en", "publisher": {"@id": f"{SITE}#organization"}},
               {"@context": ctx, "@type": "Organization", "@id": f"{SITE}#organization", "name": NAME, "url": SITE,
-               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}"]}]  # LinkedIn company URL removed 12-09: it answered 404 (Boardroom audit)
+               "logo": f"{SITE}{LOGO}", "description": about, "sameAs": [f"https://github.com/{REPO}", "https://huggingface.co/payrollswitchguide", "https://www.kaggle.com/payrollswitchguide"]}]  # each opens for a stranger (looked at 12-22). LinkedIn company URL removed 12-09: it answered 404 (Boardroom audit)
     else:
         who = {"@type": "Organization", "name": NAME, "url": f"{SITE}about/"}
         trail = [(n, u) for n, u in crumb_trail(pg) if u]
@@ -3077,7 +3082,7 @@ def handoff_req_html(pg, url):
 ASK_KINDS = ("question", "provider", "tracker", "offers")
 
 
-AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|How do I switch to [^<]* from the payroll company I have now\?|[^<]* side by side|How much does [^<]* cost per month"
+AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* side by side|How much does [^<]* cost per month"
                           r"|[^<]*plans and prices, in its own terms|What [^<]* charges, as its pricing page"
                           r"|How [^<]* says to cancel)")   # Boardroom 12-09: the 18 cancel-<x> pages too
 
@@ -3109,6 +3114,8 @@ def page_html(pg, published, modified=None):
             body = body.replace(mark, january_box(mark == "<!--january-box-->", pg["slug"]), 1)
     if "<!--my-bill-->" in body:
         body = body.replace("<!--my-bill-->", my_bill_box(), 1)
+    if "<!--first-year-->" in body:
+        body = body.replace("<!--first-year-->", first_year_box(), 1)
     if "<!--w2-forms-->" in body:
         body = body.replace("<!--w2-forms-->", w2_forms_box(), 1)
     if "<!--from-box-->" in body:
@@ -3132,7 +3139,11 @@ def page_html(pg, published, modified=None):
     # table, the price), counted as data-pos "after-answer"; and the end buttons sit above Sources, not under it.
     # moneypath helper 2026-12-08: the same for a page whose buttons are plain links (switch-to-<x>, <x> cost and
     # pair pages with no referral link): its next button after the top one sat 10 to 20 phone screens down.
-    if pg.get("cta"):
+    k = body.find('<section class="jb jb--l fb"')
+    if pg.get("cta") and k >= 0:         # 12-22: under "Which payroll company do you have now?", right where the reader's own answer appears
+        k = body.find("</script>", k) + 9
+        body = body[:k] + "\n" + cta_html(pg["cta"], "from-box") + body[k:]
+    elif pg.get("cta"):
         m = AFTER_ANSWER.search(body)
         n = body.find("<h2", m.end()) if m else -1
         if n > 0:
@@ -3715,6 +3726,114 @@ MY_BILL_JS = (
     'n.addEventListener("input",used);b.addEventListener("input",used);draw()})();')
 
 
+# ---------------------------------------------------------------- the first 12 months after each company's own offer (owner, 2026-12-22)
+# <!--first-year--> stands on /switch-payroll-before-january-1/ only: what the nine plans of the bill box come to over 12 months once the company's own offer for
+# new customers is taken off, and the same for a bill or a quote the reader types. Each offer is held to the words of its newest reading: when a company changes
+# it, the build stops here until the line is written again; from the day after an offer's last day its months count in full, in the build and in the browser.
+# The amount typed is in no event, link or address (check.py looks). Undo: take the marker, its section and the links to #first-12-months out.
+FIRST_YEAR = {   # slug: months paid in full out of the first 12, dollars on top, the offer, what it asks for, its last day, field of the reading, words it must hold
+    "adp": (9, 0, "3 months free", "for new Roll customers; no end date given", None, "roll_free_trial", ("Three months free", "have not bought or processed payroll with Roll before")),
+    "gusto": (9, 0, "3 months free", "account by January 31, 2027, payroll run by February 28", "2027-01-31", "current_offer", ("Three months free on the Simple", "by January 31, 2027 and run payroll by February 28, 2027")),
+    "justworks": (12, 0, "no offer shown", "", None, "current_offer", ("shows no offer for new or switching customers",)),
+    "onpay": (11, 0, "first month free", "no end date given", None, "current_offer", ("First month free for new customers",)),
+    "patriot": (9.5, 0, "30 days free, then half price for 3 months", "no end date given", None, "current_offer", ("30 days free + 50% off for 3 months", "Full Service $18.50/mo plus $2.50")),
+    "quickbooks-payroll": (9, 3, "$1 a month for 3 months", "on the monthly plan; ends by February 8, 2027 at the latest", "2027-02-08", "current_offer", ("$1 a month for 3 months, with no per-employee fee", "by February 8, 2027 at the latest")),
+    "square-payroll": (12, 0, "no offer shown", "", None, "current_offer", ("no free months, discount, waived fee or credit",)),
+    "surepayroll": (6, 0, "9 free months over 18, 6 of them in the first 12", "agreement signed by December 31, 2026, account open for 18 months", "2026-12-31", "current_offer", ("months 1, 3, 5, 7, 9, 11, 13, 15 and 17", "between December 1 and December 31, 2026", "active account for 18 consecutive months")),
+    "wave-payroll": (11, 0, "up to 30 days free", "from the first payroll; no end date given", None, "current_offer", ("free for 30 days",)),
+}
+FIRST_QUOTE = (   # the reader's own amount: the name in the list, the name of its row, months paid in full, words under it, last day, slug and field of the reading, words it must hold
+    ("What I pay now", "What you pay now", 12, "no new customer's offer", None, None, None, ()),
+    ("A quote from ADP (RUN)", "Your ADP RUN quote", 9, "3 of up to 6 free months fall in the first 12 (months 4, 5 and 6); the others are months 13, 14 and 15", "2026-12-24", "adp", "offer_terms", ("Free months are 4, 5, 6 and 13, 14, 15",)),
+    ("A quote from Paychex", "Your Paychex quote", 6, "all 6 free months: credits in months 4 to 9", "2026-12-31", "paychex", "offer_december_2026", ("credits in months 4 to 9",)),
+    ("A quote from Paycor", "Your Paycor quote", 9, "half price for the first 6 months", None, "paycor", "current_offer", ("50% off for the first 6 months",)),
+    ("A quote from Paylocity", "Your Paylocity quote", 11, "the second month free", "2027-06-30", "paylocity", "current_offer", ("the second month of payroll free",)),
+)
+
+
+def first_year_reading(slug, field, words):
+    r = next((r for r in rows(slug, field, True) or rows(slug, field) if all(w in r["value"] for w in words)), None)      # "not stated ..." when no offer is shown
+    if not r:
+        raise SystemExit(f"the first-12-months table cannot use {slug}'s offer: the newest '{field}' readings no longer hold {words}. Read the offer and write its line in FIRST_YEAR or FIRST_QUOTE again")
+    return r
+
+
+def first_year():
+    """[(name, price page, plan, base, per person, months, dollars on top, words, last day, offer's reading, price's reading)], the lowest first 12 months at BILL_PEOPLE first."""
+    out, day = [], TODAY.isoformat()
+    plans = {x[2]: x[3] for x in one_rows() if x[6].startswith(("Yes", "Federal and state"))}
+    for name, url, b, e, price in bill_others(""):
+        slug = next(k for k, v in BILL_NAMES.items() if v == name)
+        months, extra, offer, needs, end, field, words = FIRST_YEAR[slug]
+        if end and day > end:
+            months, extra, said, r = 12, 0, f"its offer ended on {long(end)}", None
+        else:
+            r, said = first_year_reading(slug, field, words), offer + (f"; {needs}" if needs else "")
+        plan = "" if plans[slug] == name else plans[slug][0].lower() + plans[slug][1:] if slug == "square-payroll" else plans[slug]
+        out.append((name, url, plan, b, e, months, extra, said, end, r, price))
+    return sorted(out, key=lambda x: ((x[3] + x[4] * BILL_PEOPLE) * x[5] + x[6], x[0].lower()))
+
+
+def first_year_sum(x, n=BILL_PEOPLE):
+    return (x[3] + x[4] * n) * x[5] + x[6]
+
+
+def first_year_lead():
+    t = first_year()
+    lo, hi, listed = t[0], t[-1], [(x[3] + x[4] * BILL_PEOPLE) * 12 for x in t]
+    return (f"For {_words(BILL_PEOPLE)} people, the first 12 months come to {money(first_year_sum(lo))} ({lo[0]}) to {money(first_year_sum(hi))} ({hi[0]}) once each company's own offer for new customers "
+            f"is taken off its listed price. At the listed prices alone, 12 months are {money(min(listed))} to {money(max(listed))}.")
+
+
+def first_year_read(t):
+    return days_long([r for x in t for r in x[9:11] if r])
+
+
+def first_year_md():
+    """The same table in the text version of the page."""
+    t = first_year()
+    return (f"| Company, plan and its offer | First 12 months, {BILL_PEOPLE} people | 12 months at the listed price |\n|---|---|---|\n"
+            + "\n".join(f"| [{x[0]}]({x[1]}){' ' + x[2] if x[2] else ''}: {x[7]} | {money(first_year_sum(x))} | {money((x[3] + x[4] * BILL_PEOPLE) * 12)} |" for x in t)
+            + f"\n\nLowest first 12 months first; a sum, not a ranking of the services. Listed fees and offers read {first_year_read(t)}; [each offer with its source](/offers/).")
+
+
+def first_year_box():
+    t, day = first_year(), TODAY.isoformat()
+    quotes = []
+    for pick, name, months, said, end, slug, field, words in FIRST_QUOTE:
+        if end and day > end:
+            months, said = 12, f"its offer ended on {long(end)}"
+        elif slug:
+            first_year_reading(slug, field, words)
+        quotes.append((pick, [name, months, said, end]))
+    return ('<section class="jb yb mb fy" id="first-year-box" aria-label="The first 12 months after each offer">'
+            f'<div class="jb-f" id="fy-f" hidden><p><label for="fy-n">People you pay</label><input id="fy-n" inputmode="numeric" autocomplete="off" maxlength="5" value="{BILL_PEOPLE}"></p>'
+            '<p><label for="fy-s">Set next to them</label><select id="fy-s">' + "".join(f'<option value="{i}">{p}</option>' for i, (p, _) in enumerate(quotes)) + "</select></p>"
+            '<p><label for="fy-q">A month</label><input id="fy-q" inputmode="decimal" autocomplete="off" maxlength="12" placeholder="$"></p></div>'
+            f'<div class="tw-n"><div class="tw"><table><thead><tr><th scope="col">Company, plan and its offer</th><th scope="col">First 12 months, <span id="fy-h">{BILL_PEOPLE} people</span></th>'
+            '<th scope="col">12 months at the listed price</th></tr></thead><tbody id="fy-t">'
+            + "".join(f'<tr><th scope="row"><a href="{u}">{o}</a>{" " + plan if plan else ""}<small>{said}</small></th><td>{money(first_year_sum(x))}</td><td>{money((b + e * BILL_PEOPLE) * 12)}</td></tr>'
+                      for x in t for o, u, plan, b, e, _, _, said, *_ in [x])
+            + f'</tbody></table></div></div><p class="jb-s">Lowest first 12 months first; a sum, not a ranking of the services. Each is the lowest listed plan that files federal and state payroll taxes: base fee plus '
+              f'per-person fee, times the months paid. Taxes, add-ons, state fees and year-end forms are not in it. Read {first_year_read(t)}; <a href="{BASE}offers/">each offer with its source</a>. The amount you type stays in this browser.</p></section>\n'
+              f"<script>window.FY={json.dumps({'r': [[x[3], x[4], x[5], x[6], x[8]] for x in t], 'q': [q for _, q in quotes]}, ensure_ascii=False)};</script>\n<script>{FIRST_YEAR_JS}</script>\n")
+
+
+FIRST_YEAR_JS = (
+    '(function(){var d=document,F=window.FY,g=function(i){return d.getElementById(i)},n=g("fy-n"),s=g("fy-s"),q=g("fy-q"),T=g("fy-t"),Y=d.createElement("tr"),tm,sent=false;if(!F||!n)return;'
+    'var k=new Date(Date.now()-162e5).toISOString().slice(0,10),p=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search);'     # 11:30 PM EST, as LAST_DAYS_JS
+    'var R=[].map.call(T.rows,function(r,i){var f=F.r[i],a=r.querySelector("a");if(f[4]&&k>f[4]&&f[2]<12){f[2]=12;f[3]=0;r.querySelector("small").textContent="its offer has ended"}return[r,f,a,a.getAttribute("href")]});'
+    'if(p&&+p[1]>0&&+p[1]<1001)n.value=+p[1];g("fy-f").hidden=false;Y.className="fy-y";Y.innerHTML="<th scope=\\"row\\"><b></b><small></small></th><td></td><td></td>";'
+    'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
+    'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,t=q.value.replace(/[$,\\s]/g,""),u=+t,has=/^\\d+(\\.\\d{1,2})?$/.test(t)&&u>0&&u<=1e6,L=[];'
+    'g("fy-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";'
+    'R.forEach(function(x){var y=x[1][0]+x[1][1]*c,z=y*x[1][2]+x[1][3];x[0].cells[1].textContent=ok?m(z):"\\u2013";x[0].cells[2].textContent=ok?m(y*12):"\\u2013";x[2].setAttribute("href",x[3]+(ok&&c!==5?"?people="+c:""));L.push([ok?z:0,x[0]])});'
+    'if(has){var o=F.q[+s.value],e=o[3]&&k>o[3]&&o[1]<12;Y.querySelector("b").textContent=o[0];Y.querySelector("small").textContent=e?"its offer has ended":o[2];Y.cells[1].textContent=m(u*(e?12:o[1]));Y.cells[2].textContent=m(u*12);L.push([u*(e?12:o[1]),Y])}'
+    'else if(Y.parentNode)Y.parentNode.removeChild(Y);L.sort(function(a,b){return a[0]-b[0]}).forEach(function(x){T.appendChild(x[1])});return has}'
+    'function used(){var h=draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","firstyear_used",{people:+n.value,next_to:h?F.q[+s.value][0]:"nothing"})}},2500)}'
+    '[n,s,q].forEach(function(x){x.addEventListener("input",used)});draw()})();')
+
+
 # ---------------------------------------------------------------- the 2027 payday calendar (owner, 2026-12-22)
 # Bing's own US counts, week of December 18: "2027 payroll calendar" 343 searches, "payroll calendar 2027" 164, "how many pay periods in 2027" 116,
 # all rising since November. An assistant can repeat a list of holidays; it does not hold a reader's own paydays. <!--pay-calendar--> stands on one page:
@@ -4088,7 +4207,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

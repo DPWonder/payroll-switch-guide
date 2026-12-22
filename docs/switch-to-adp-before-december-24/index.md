@@ -15,6 +15,8 @@ Must keep processing 3 consecutive months at the same bundle, frequency and disc
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026.
 
+Three of those six months fall in the first year. What that leaves to pay on your own quote, next to other companies' listed prices: [type its price for a month](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## How long does ADP say switching takes?
 
 Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.

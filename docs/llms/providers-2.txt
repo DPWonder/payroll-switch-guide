@@ -115,9 +115,9 @@ Every Square Payroll plan, offer and fee outside the plan price: [How much does 
 
 ## Any offer Square Payroll states for new or switching customers
 
-Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 9, 2026.
+Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: its pricing and features pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 22, 2026.
 
-Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
+Not stated: pricing page shows only the standard prices; nothing is marked as an offer or promotion. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
 Not stated. Referral only, status unclear: Square Payroll Referral Program Terms (last updated February 6, 2023) give a referred new employer the first month of Square Payroll free. The help article for this programme (6366) now redirects to the help home page. Source: [squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral), read December 9, 2026.
 
@@ -170,7 +170,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 9, 2026)
 - [Square Payroll: community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5683-square-payroll-feder...](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings) (read December 9, 2026)
-- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 9, 2026)
+- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 22, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions) (read December 9, 2026)
@@ -303,6 +303,8 @@ No end date, eligibility rule or terms shown; page calls it "the current" offer.
 Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling Patriot Software
 
@@ -482,6 +484,8 @@ A separate household version has the same shape: 9 free months over 18 and free 
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling SurePayroll
 
 Pricing page: billed monthly, cancel anytime. No notice period and no cancellation fee are named on the page. The Service Agreement that would set these is not on a public page. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
@@ -652,6 +656,8 @@ Free W-2s means standard W-2 processing fees waived for the first applicable tax
 Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling Paylocity
 
@@ -1146,6 +1152,8 @@ Marked 'Some Restrictions Apply'. No end date and no full terms are shown on the
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling Paycor
 
 General Terms (effective May 2025): sixty (60) days advance written notice, unless the agreement provides otherwise. The client pays fees through the termination date; fees are not prorated and may be invoiced at the end of that month. No early-termination fee amount is named. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
@@ -1596,6 +1604,8 @@ Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/pa
 The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling Wave Payroll
 

@@ -85,6 +85,8 @@ The trial starts when the first payroll is approved (the FAQ says 'Upon processi
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling Wave Payroll
 
 No notice period or cancellation fee is stated. The final bill comes the month after cancelling and covers the employee and contractor fees for the final month of service. The terms say monthly billing is not prorated and ending the service does not cancel fees already owed. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.

@@ -107,6 +107,8 @@ Help centre pricing article says OnPay is unable to offer student or other disco
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling OnPay
 
 Terms of Service (updated December 3, 2026): no notice period for the customer and no cancellation fee named. Fees are not prorated, so an account cancelled mid-month pays the full month. Fees are non-refundable unless OnPay says otherwise. Source: [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.

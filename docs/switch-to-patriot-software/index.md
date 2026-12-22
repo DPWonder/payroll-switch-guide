@@ -111,6 +111,8 @@ Fees are charged monthly in arrears after any promotional period (Subscription A
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
+What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
 ## Cancelling Patriot Software
 
 Month-to-month, no contract and no cancellation fee. Billing is in arrears: cancel mid-month and you pay only for the days the product was active, on an invoice dated the first of the following month. No notice period is stated. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 9, 2026.

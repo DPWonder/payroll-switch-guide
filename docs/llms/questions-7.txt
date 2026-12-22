@@ -339,6 +339,8 @@ Every statement above links the provider's page it was read from.
 - [Paychex: Form 8655, switching and reporting agents](https://www.paychex.com/articles/payroll-taxes/form-8655), December 9, 2026
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
+The full HTML page at [https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/](https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/) has a disclosed Gusto referral link.
+
 This page is information, not tax, legal or payroll advice.
 
 ---

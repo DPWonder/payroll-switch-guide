@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
 Checked: 2026-12-22
 
-Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) is in the table below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026). If your first payroll with the new provider is in January, Gusto's two offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) and [what it leaves to pay in the first 12 months](#first-12-months) are in the tables below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026). If your first payroll with the new provider is in January, Gusto's two offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Which payroll offers end in December 2026, and what does each one need? {#offers-by-date}
 
@@ -16,6 +16,26 @@ In order of end date, then A to Z; this is not a ranking.
 | [Paychex](https://payrollswitchguide.com/switch-to-paychex-before-december-31/): December 31, 2026 | Six free months, as credits in months 4 to 9 | An eligible package chosen. New clients with 1 to 49 employees, for 12 months in a row ([terms on its pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026) | Not clear. The terms put the first payroll "on or before 6/25/2027" and also inside the promotion period, which ends on December 31 |
 | [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): December 31, 2026 | The second month free, plus free W-2s for 12 months | First payroll run. New clients with fewer than 100 employees ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026) | Yes for the free month (first payroll by June 30, 2027), but without the free W-2s |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/): December 31, 2026 | Nine free months over 18, plus free 2026 W-2s with full-service payroll | Enrollment started and the service agreement signed; the account then stays active for 18 months ([terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026) | Its terms name no date for the first payroll |
+
+## What do the first 12 months cost after each offer? {#first-12-months}
+
+For five people, the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
+
+| Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
+|---|---|---|
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
+| [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
+| [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/) Workforce Payroll: $1 a month for 3 months; on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
+| [Wave](https://payrollswitchguide.com/wave-payroll-cost/) US payroll: up to 30 days free; from the first payroll; no end date given | $770 | $840 |
+| [Square](https://payrollswitchguide.com/square-payroll-cost/) full-service payroll: no offer shown | $780 | $780 |
+| [Roll by ADP](https://payrollswitchguide.com/adp-payroll-cost/): 3 months free; for new Roll customers; no end date given | $846 | $1,128 |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/) Payroll Essentials: first month free; no end date given | $869 | $948 |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/) Payroll: no offer shown | $1,080 | $1,080 |
+
+Lowest first 12 months first; a sum, not a ranking of the services. Listed fees and offers read December 12, 21 and 22, 2026; [each offer with its source](https://payrollswitchguide.com/offers/).
+
+**"Free months" do not all fall in the first year.** SurePayroll's nine are spread over 18 months, every other month ([terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026). Of ADP RUN's up to six, three are months 4, 5 and 6 and three are months 13, 14 and 15 ([terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026). Deel's three, for its PEO only, come as a credit at the end of a term of at least two years ([terms](https://www.deel.com/pricing/), read December 21, 2026). Paychex's six are all in the first year, as credits in months 4 to 9 ([terms](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). Paycor's offer is half price for the first six months ([its small-business page](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026), and Paylocity's is the second month ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026). ADP RUN, Paychex, Paycor and Paylocity list no price for the plans these offers cover, so only a quote completes the sum.
 
 ## Which offers can a first payroll in January still get?
 

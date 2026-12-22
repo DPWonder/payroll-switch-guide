@@ -150,6 +150,38 @@ for p in pages:
         problems.append(f"{p['slug']}: its description is the same as {_seen[key]}'s with the provider's name swapped")
     _seen.setdefault(key, p["slug"])
 
+def months_paid(end, words):
+    """(months paid in full out of the first 12, dollars on top) read from an offer's own words, apart from the build's own table."""
+    if re.match(r"not stated", words):
+        return 12, 0
+    num = {"One": 1, "Two": 2, "Three": 3, "Four": 4, "Six": 6, "Nine": 9}
+    m = re.search(r"months (\d+(?:, \d+)+ and \d+)|Free months are ((?:\d+, )+\d+ and (?:\d+, )+\d+)", words)
+    if m:                                                          # months named one by one
+        return 12 - sum(int(x) <= 12 for x in re.findall(r"\d+", m.group(0))), 0
+    m = re.search(r"credits in months (\d+) to (\d+)", words)
+    if m:
+        return 12 - (int(m.group(2)) - int(m.group(1)) + 1), 0
+    m = re.search(r"\$(\d+) a month for (\d+) months, with no per-employee fee", words)
+    if m:
+        return 12 - int(m.group(2)), int(m.group(1)) * int(m.group(2))
+    left = 12 - sum(num[x] for x in re.findall(r"(One|Two|Three|Four|Six|Nine) months free", words)[:1])
+    left -= bool(re.search(r"First month free|free for 30 days|^30 days free|second month of payroll free", words))
+    left -= sum(int(a) / 100 * int(b) for a, b in re.findall(r"(\d+)% off for (?:the first )?(\d+) months", words)[:1])
+    return left, 0
+
+
+def first_year_again():
+    """[(name, page, first 12 months, 12 months at the listed price)], lowest first: from the listed prices and months_paid(), not from first_year()."""
+    out = []
+    for name, url, b, e, _ in build.bill_others(""):
+        slug = next(k for k, v in build.BILL_NAMES.items() if v == name)
+        end, field, words = build.FIRST_YEAR[slug][4:]
+        month = b + e * build.BILL_PEOPLE
+        m, extra = (12, 0) if end and str(build.TODAY) > end else months_paid(end, build.first_year_reading(slug, field, words)["value"])
+        out.append((name, url, month * m + extra, month * 12))
+    return sorted(out, key=lambda x: (x[2], x[0].lower()))
+
+
 for p in pages:
     s, body = p["slug"], p["body"]
 
@@ -288,6 +320,13 @@ for p in pages:
         if (n, who, f"${lo}", f"${hi}") != (build._words(build.BILL_PEOPLE), build._words(len(tot)), build.money(tot[0]), build.money(tot[-1])):
             bad(f"the listed range above the bill box is wrong: ${lo} to ${hi}")
         sums |= {"$" + lo.replace(",", ""), "$" + hi.replace(",", "")}
+    # the range above the table of the first 12 months ({{firstyear:lead}}): worked out again from the offers' own words
+    for n, lo, who, hi, who2, lo2, hi2 in re.findall(r"For (\w+) people, the first 12 months come to \$([\d,.]+\d) \(([^)]+)\) to \$([\d,.]+\d) \(([^)]+)\) once each company's own offer .*? 12 months are \$([\d,.]+\d) to \$([\d,.]+\d)", main):
+        t_ = first_year_again()
+        full = sorted(x[3] for x in t_)
+        if (n, "$" + lo, who, "$" + hi, who2, "$" + lo2, "$" + hi2) != (build._words(build.BILL_PEOPLE), build.money(t_[0][2]), t_[0][0], build.money(t_[-1][2]), t_[-1][0], build.money(full[0]), build.money(full[-1])):
+            bad(f"the range above the first-12-months table is wrong: ${lo} ({who}) to ${hi} ({who2}), ${lo2} to ${hi2}")
+        sums |= {"$" + x.replace(",", "") for x in (lo, hi, lo2, hi2)}
     if p["type"] != "provider":            # provider pages are generated from the readings, so their figures are readings
         for m in re.finditer(r"\$\d[\d,]*(?:\.\d+)?", main):
             if m.group(0).replace(",", "") in sums:
@@ -704,6 +743,18 @@ if "--built" in sys.argv:
         h = f.read_text()
         if re.search(r'href="[^"]*[?&]people=', h) or any("!==5?" not in h[max(0, m.start() - 24):m.start()] for m in re.finditer(r'"\?people="\+', h)):
             problems.append(f"{f.parent.name}: a link carries ?people= for the number every page starts with")
+    # the hidden data holds words, never our own marks (2026-12-22: a step list's name had run on into a table)
+    def marks(o, key=""):
+        if isinstance(o, dict):
+            return [x for k, v in o.items() for x in marks(v, k)]
+        if isinstance(o, list):
+            return [x for v in o for x in marks(v, key)]
+        bad = ("{#", "{{", "<!--", "|", "\n", "**") if key in ("name", "headline") else ("{#", "{{", "<!--") if key in ("text", "description") else ()
+        return [f"{key} {o[:60]!r}"] if isinstance(o, str) and any(b in o for b in bad) else []
+    for f in list(docs.glob("*/index.html")) + [docs / "index.html"]:
+        for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', f.read_text(), re.S):
+            for x in marks(json.loads(m.group(1))):
+                problems.append(f"{f.parent.name}: the JSON-LD carries a raw mark: {x}")
     # the copy button (<!--paste-->) is there where a page asks for it, with every provider of the table in it
     for p in pages:
         if "<!--paste-->" in p["body"]:
@@ -876,6 +927,20 @@ if "--built" in sys.argv:
                     or [m for *_, m in rows] != [build.money(b + e * n) for b, e in fees] or not all(listed_(slugs[u], b, e) for (u, _, _), (b, e) in zip(rows, fees))):
                 problems.append(f"{p['slug']}: the box for the reader's own bill is not A to Z, not complete, or a sum is not the provider's own listed price")
             elif (js.group(2).count("gtag(") != 1 or 'window.gtag("event","mybill_used",{people:+n.value})' not in js.group(2) or js.group(2).count("b.value") != 1
+                    or re.search(r"fetch\(|sendBeacon|XMLHttp|Storage|cookie|<form", js.group(2) + box.group(0))):
+                problems.append(f"{p['slug']}: the page says the amount stays in the browser, and its script does more with it than the sum")
+        if "<!--first-year-->" in p["body"]:             # the first 12 months after each offer: every sum worked out again, and the amount typed goes nowhere
+            h, n = (docs / p["slug"] / "index.html").read_text(), build.BILL_PEOPLE
+            box, js = re.search(r'<section class="jb yb mb fy" id="first-year-box".*?</section>', h, re.S), re.search(r"<script>window\.FY=(\{.*?\});</script>\n<script>(.*?)</script>", h, re.S)
+            rows = re.findall(r'<tr><th scope="row"><a href="([^"]+)">([^<]+)</a>[^<]*<small>([^<]+)</small></th><td>(\$[\d,.]+)</td><td>(\$[\d,.]+)</td></tr>', box.group(0)) if box else []
+            want, fy = [(u, name, build.money(a), build.money(b)) for name, u, a, b in first_year_again()], json.loads(js.group(1)) if js else {}
+            if not box or not js or "<!--first-year-->" in h or "sponsored" in box.group(0) or h.count('id="first-year-box"') != 1 or 'id="first-12-months"' not in h:
+                problems.append(f"{p['slug']}: the table of the first 12 months is missing, twice there, or holds a partner link")
+            elif [(u, name, a, b) for u, name, _, a, b in rows] != want or [build.money((b + e * n) * m + x) for b, e, m, x, _ in fy["r"]] != [w[2] for w in want]:
+                problems.append(f"{p['slug']}: the table of the first 12 months does not say what the listed prices and the offers' own words come to: {rows} instead of {want}")
+            elif [q[1] for q in fy["q"]] != [12] + [months_paid(q[4], build.first_year_reading(*q[5:])["value"])[0] if not q[4] or str(build.TODAY) <= q[4] else 12 for q in build.FIRST_QUOTE[1:]]:
+                problems.append(f"{p['slug']}: a quote's months in the table of the first 12 months are not what the offer's own words give")
+            elif (js.group(2).count("gtag(") != 1 or 'window.gtag("event","firstyear_used",{people:+n.value,next_to:h?F.q[+s.value][0]:"nothing"})' not in js.group(2) or js.group(2).count("q.value") != 1
                     or re.search(r"fetch\(|sendBeacon|XMLHttp|Storage|cookie|<form", js.group(2) + box.group(0))):
                 problems.append(f"{p['slug']}: the page says the amount stays in the browser, and its script does more with it than the sum")
         for mark in ("january-box", "january-line"):      # last day to start and listed price: worked out here again, from the two tables' own readings

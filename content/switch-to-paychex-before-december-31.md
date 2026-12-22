@@ -14,6 +14,8 @@ On {{pday:paychex,offer_december_2026}}, Paychex's pricing page showed a promoti
 
 {{pfacts:paychex,offer_december_2026}}
 
+{{when:..2026-12-31|What that leaves to pay in the first 12 months on your own quote, next to other companies' listed prices: [type its price for a month](/switch-payroll-before-january-1/#first-12-months).}}
+
 ## How long does Paychex say switching takes?
 
 {{pfacts:paychex,time_stated}}

@@ -17,6 +17,8 @@ On {{pday:surepayroll,current_offer}}, SurePayroll's own pages showed an offer o
 
 {{pfacts:surepayroll,offer_terms}}
 
+{{when:..2026-12-31|Six of the nine free months fall in the first year. What that leaves to pay for your own number of people, next to other companies' offers: [the first 12 months, company by company](/switch-payroll-before-january-1/#first-12-months).}}
+
 ## How long does SurePayroll say switching takes?
 
 {{pfacts:surepayroll,time_stated}}

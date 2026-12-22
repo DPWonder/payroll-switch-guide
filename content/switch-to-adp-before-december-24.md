@@ -17,6 +17,8 @@ On {{pday:adp,current_offer}}, ADP's own pages showed an offer requiring a signe
 
 {{pfacts:adp,offer_terms}}
 
+{{when:..2026-12-24|Three of those six months fall in the first year. What that leaves to pay on your own quote, next to other companies' listed prices: [type its price for a month](/switch-payroll-before-january-1/#first-12-months).}}
+
 ## How long does ADP say switching takes?
 
 {{pfacts:adp,time_stated}}
