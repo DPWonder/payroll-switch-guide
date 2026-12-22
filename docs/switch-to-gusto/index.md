@@ -223,6 +223,8 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/rippling](https://gusto.com/resources/guides/switch-payroll-providers/rippling) (read December 22, 2026)
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers/trinet](https://gusto.com/resources/guides/switch-payroll-providers/trinet) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/102994477100000/integrate-with-...](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/999877761000000/pay-your-team-b...](https://support.gusto.com/article/999877761000000/pay-your-team-by-check-and-print-checks-for-admins) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/106622100100000/Set-up-your-Gus...](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

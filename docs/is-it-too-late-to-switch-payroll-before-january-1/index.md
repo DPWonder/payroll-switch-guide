@@ -24,6 +24,8 @@ For January 5 it is between December 22 and 28; at two of the six it has passed.
 
 **The old provider's last 2026 payroll** has its own last day, December 22 to 31 where a day is given: [the last day by provider, from 12 providers' own pages](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
 
+**No payroll at all yet in 2026,** for example for the owner of an S corporation: [who can still be paid by December 31, and how](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/#by-december-31).
+
 **What each of the six charges:** the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) works out their listed prices for the number of people paid.
 
 All pages in the table were read December 21, 2026. Providers A to Z; this is a list, not a ranking. How the dates are counted: back from the payday, with weekends, December 25 and January 1 left out, at the longest time each page gives (Patriot's shorter review is shown too), and with the bank check or review finished the business day before payroll is due. Gusto, January 8: four business days back is January 4; the bank check has to be done by December 31; three business days before that is December 28. If a provider shows an earlier date in its own account, that date counts.

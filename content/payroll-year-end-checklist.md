@@ -62,6 +62,8 @@ Between December 23 and December 31, 2026, depending on the provider and the spe
 
 <!--paste-days-->
 
+{{when:..2026-12-31|**No payroll at all yet in 2026,** for example for the owner of an S corporation? Paid by check, a first payroll can still have a December 31 payday: [where, by which day, and what has to be ready first](/payroll-cost-for-s-corp-owner/#by-december-31).}}
+
 The payday decides the year, not the days worked: pay with a check date up to December 31, 2026 goes on the 2026 Form W-2 ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Direct deposit has to be sent days before that, so the last day depends on the provider. An employer leaving a provider at the end of the year needs that provider's day, bonuses included.
 
 The last day to send the first payroll of 2027 at a new provider is on [Is it too late to switch payroll providers before January 1, 2027?](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
