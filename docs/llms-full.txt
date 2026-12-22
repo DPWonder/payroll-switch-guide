@@ -7603,6 +7603,16 @@ The payday decides the year, not the days worked: pay with a check date up to De
 
 The last day to send the first payroll of 2027 at a new provider is on [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
+## Is December 24, 2026 a federal holiday, and does direct deposit run that day? {#december-24}
+
+Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on); banks are not covered by it, and direct deposit runs. The one bank holiday that week is Friday, December 25 ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/), read December 22, 2026).
+
+- Executive Order 14444 of December 11, 2026, section 1: "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2026, the day before Christmas Day." The order says nothing about banks or private employers. Source: [Federal Register, federalregister.gov/documents/2026/12/17/2026-25792/provi...](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on).
+- The Federal Reserve's ACH processing, which carries direct deposit, ends on December 24, 2026 at 11:30 PM ET for the Christmas Day holiday and resumes on December 27 at 5:30 PM ET. Source: [Federal Reserve Financial Services, frbservices.org/news/fed360/dates-to-remember](https://www.frbservices.org/news/fed360/dates-to-remember/).
+- For New Year's Day 2027 the same processing ends on December 31, 2026 at 11:30 PM ET and resumes on January 3, 2027 at 5:30 PM ET. Source: [Federal Reserve Financial Services, frbservices.org/about/holiday-schedules](https://www.frbservices.org/about/holiday-schedules).
+
+Your provider's office may keep shorter hours than the banks: its own page gives its day, in the table above.
+
 ## Before the last payday of 2026
 
 - Pub. 15 (2027) says to stop collecting the employee share of social security tax when an employee's wages and tips for tax year 2027 reach $192,300, and to keep collecting income tax and the employee's Medicare tax on all wages and tips for the whole year. The 2026 edition says the same with $184,500 for tax year 2026. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).

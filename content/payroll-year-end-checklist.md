@@ -66,6 +66,16 @@ The payday decides the year, not the days worked: pay with a check date up to De
 
 The last day to send the first payroll of 2027 at a new provider is on [Is it too late to switch payroll providers before January 1, 2027?](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
+## Is December 24, 2026 a federal holiday, and does direct deposit run that day? {#december-24}
+
+Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on); banks are not covered by it, and direct deposit runs. The one bank holiday that week is Friday, December 25 ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/), read {{oday:december_24_2026,1}}).
+
+- {{official:december_24_2026,0}}
+- {{official:december_24_2026,1}}
+- {{official:december_24_2026,2}}
+
+Your provider's office may keep shorter hours than the banks: its own page gives its day, in the table above.
+
 ## Before the last payday of 2026
 
 - {{official:ss_stop_collecting,0}}
