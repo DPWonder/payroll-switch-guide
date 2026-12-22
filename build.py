@@ -3106,6 +3106,8 @@ def page_html(pg, published, modified=None):
             body = body.replace(mark, january_box(mark == "<!--january-box-->", pg["slug"]), 1)
     if "<!--my-bill-->" in body:
         body = body.replace("<!--my-bill-->", my_bill_box(), 1)
+    if "<!--paycheck-->" in body:
+        body = body.replace("<!--paycheck-->", paycheck_box(), 1).replace("<!--paycheck-table-->", paycheck_table(), 1)
     if "<!--pay-calendar-->" in body and not pg.get("cta"):
         body = body.replace("<!--pay-calendar-->", pay_calendar_box(), 1)
     if "<!--handoff-->" in body and pg.get("pair"):
@@ -3832,6 +3834,106 @@ PAY_CALENDAR_JS = (
     '[e,a,n].forEach(function(x){x.addEventListener("input",function(){g("pc-k").textContent="";used()})});'
     'if(window.URLSearchParams){var Q=new URLSearchParams(location.search),z,v=Q.get("payday");for(z in P.k)if(P.k[z]===Q.get("every"))e.value=z;if(/^202[678]-\\d\\d-\\d\\d$/.test(v)){a.value=v;if(!a.value)a.value="2027-01-08"}if(/^[1-5]$/.test(Q.get("send")))n.value=Q.get("send")}'
     'g("pc-f").hidden=false;draw()})();')
+
+
+# One paycheck in 2026 next to 2027 (owner, 2026-12-22): "2027 w4" is typed 1,263 times a week at Bing, 162 a month before; the W-4 on file stays, but the
+# IRS's tables behind it change on January 1, and no assistant holds a reader's own pay. <!--paycheck--> stands on one page, the W-4 page.
+# WITHHOLD: IRS Publication 15-T, "Percentage Method Tables for Automated Payroll Systems", 2026 and 2027 editions, read 2026-12-22: per filing status
+# (s single or married filing separately, m married filing jointly, h head of household) the standard schedule and the Step 2 checkbox schedule,
+# each as column A (from this adjusted annual wage) and column C (this much tax). Column D, the rates, is the same in both years. Compared that day with
+# every row of the wage bracket tables both editions print: 8,592 of 8,593 amounts equal, one half a cent off by the IRS's own rounding.
+WITHHOLD_RATES = [0, .10, .12, .22, .24, .32, .35, .37]
+WITHHOLD = {
+    2026: {"s": [[[0, 7500, 19900, 57900, 113200, 209275, 263725, 648100], [0, 0, 1240, 5800, 17966, 41024, 58448, 192979.25]], [[0, 8050, 14250, 33250, 60900, 108938, 136163, 328350], [0, 0, 620, 2900, 8983, 20512, 29224, 96489.63]]],
+           "m": [[[0, 19300, 44100, 120100, 230700, 422850, 531750, 788000], [0, 0, 2480, 11600, 35932, 82048, 116896, 206583.5]], [[0, 16100, 28500, 66500, 121800, 217875, 272325, 400450], [0, 0, 1240, 5800, 17966, 41024, 58448, 103291.75]]],
+           "h": [[[0, 15550, 33250, 83000, 121250, 217300, 271750, 656150], [0, 0, 1770, 7740, 16155, 39207, 56631, 191171]], [[0, 12075, 20925, 45800, 64925, 112950, 140175, 332375], [0, 0, 885, 3870, 8077.5, 19603.5, 28315.5, 95585.5]]]},
+    2027: {"s": [[[0, 8000, 20800, 60025, 117125, 216325, 272550, 669375], [0, 0, 1280, 5987, 18549, 42357, 60349, 199237.75]], [[0, 8300, 14700, 34313, 62863, 112463, 140575, 338988], [0, 0, 640, 2993.5, 9274.5, 21178.5, 30174.5, 99618.88]]],
+           "m": [[[0, 20300, 45900, 124350, 238550, 436950, 549400, 813950], [0, 0, 2560, 11974, 37098, 84714, 120698, 213290.5]], [[0, 16600, 29400, 68625, 125725, 224925, 281150, 413425], [0, 0, 1280, 5987, 18549, 42357, 60349, 106645.25]]],
+           "h": [[[0, 16325, 34575, 85975, 125425, 224625, 280875, 677675], [0, 0, 1825, 7993, 16672, 40480, 58480, 197360]], [[0, 12463, 21588, 47288, 67013, 116613, 144738, 343138], [0, 0, 912.5, 3996.5, 8336, 20240, 29240, 98680]]]}}
+SS_BASE = {2026: 184500, 2027: 192300}
+PK_EVERY = (("52", "Every week"), ("26", "Every two weeks"), ("24", "Twice a month"), ("12", "Once a month"))
+PK_STATUS = (("s", "Single or married filing separately"), ("m", "Married filing jointly"), ("h", "Head of household"))
+PK_START = (2000, 26, "s")
+
+
+def withheld(year, pay, times, status, box=False, other=0, deductions=0, credits=0, extra=0):
+    """Worksheet 1A of Publication 15-T for a Form W-4 from 2020 or later: federal income tax for one payday."""
+    wage = max(0, pay * times + other - deductions - (0 if box else 12900 if status == "m" else 8600))
+    a, c = WITHHOLD[year][status][1 if box else 0]
+    i = max(k for k in range(8) if a[k] <= wage)
+    return max(0, (c[i] + (wage - a[i]) * WITHHOLD_RATES[i]) / times - credits / times) + extra
+
+
+def cents(x):
+    return f"${int(x * 100 + .5 + 1e-7) / 100:,.2f}"
+
+
+def paycheck_rows(pay, times, status):
+    """One payday, 2026 and 2027: income tax, Social Security, Medicare, what is left, and the employer's own share."""
+    r2 = lambda x: int(x * 100 + .5 + 1e-7) / 100
+    out = []
+    for y in (2026, 2027):
+        t, s, m = r2(withheld(y, pay, times, status)), r2(pay * .062), r2(pay * .0145)
+        out.append((t, s, m, pay - t - s - m, s + m))
+    return list(zip(*out))
+
+
+def paycheck_words(a, b):
+    d = round(b - a, 2)
+    if not d:
+        return f"This employee takes home the same in 2027 as in 2026: {cents(b)} a payday, if nothing else changes."
+    return f"From the first 2027 payday this employee takes home {cents(abs(d))} {'more' if d > 0 else 'less'}: {cents(b)} instead of {cents(a)}, if nothing else changes."
+
+
+def paycheck_box():
+    pay, times, status = PK_START
+    rows = paycheck_rows(pay, times, status)
+    names = ("Federal income tax withheld", "Social Security, 6.2%", "Medicare, 1.45%", "Left after these taxes", "You pay on top: Social Security and Medicare")
+    tr = "".join(f'<tr><th scope="row">{w}</th><td>{cents(a)}</td><td>{cents(b)}</td></tr>' for w, (a, b) in zip(names, rows))
+    opts = lambda o, on: "".join(f'<option value="{v}"{" selected" if v == str(on) else ""}>{w}</option>' for v, w in o)
+    field = lambda i, w: f'<p><label for="{i}">{w}</label><input id="{i}" inputmode="decimal" autocomplete="off" placeholder="0"></p>'
+    data = json.dumps({"t": [WITHHOLD[2026], WITHHOLD[2027]], "b": [SS_BASE[2026], SS_BASE[2027]]}, separators=(",", ":"))
+    read = long(OFFICIAL["withholding_2027"][0]["date_read"])
+    return ('<section class="jb pc pk" id="paycheck-box" aria-label="One paycheck in 2026 and in 2027">'
+            f'<div class="jb-f" id="pk-f" hidden><p><label for="pk-g">Pay before taxes, one payday</label><input id="pk-g" inputmode="decimal" autocomplete="off" value="{pay:,}"></p>'
+            f'<p><label for="pk-e">You pay</label><select id="pk-e">{opts(PK_EVERY, times)}</select></p>'
+            f'<p><label for="pk-s">Filing status on the Form W-4</label><select id="pk-s">{opts(PK_STATUS, status)}</select></p></div>'
+            '<details id="pk-x" hidden><summary>Other steps of the Form W-4, 401(k), health premium</summary><div class="jb-f">'
+            '<p class="pk-c"><label><input type="checkbox" id="pk-b"> The box in Step 2(c) is checked</label></p>'
+            + field("pk-3", "Step 3, credits for the year") + field("pk-a", "Step 4(a), other income for the year") + field("pk-d", "Step 4(b), deductions for the year")
+            + field("pk-c", "Step 4(c), extra tax each payday") + field("pk-k", "Traditional 401(k) from this pay") + field("pk-h", "Health premium before tax, this pay") + '</div></details>'
+            f'<p class="jb-a" id="pk-o" aria-live="polite">{paycheck_words(rows[3][0], rows[3][1])}</p>'
+            f'<div class="tw"><table><thead><tr><th scope="col">One payday</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody id="pk-t">{tr}</tbody></table></div>'
+            f'<p class="jb-s"><span id="pk-n" hidden></span>Worked out with Worksheet 1A and the percentage method tables of IRS Publication 15-T, <a href="https://www.irs.gov/pub/irs-prior/p15t--2026.pdf" rel="noopener">2026</a> and '
+            f'<a href="https://www.irs.gov/publications/p15t" rel="noopener">2027</a> editions, read {read}, for a Form W-4 from 2020 or later. Not in it: state and local tax. '
+            'A payroll system may round the income tax to the dollar. What you type stays in your browser. Information, not tax advice.</p></section>\n'
+            f"<script>window.PK={data};</script>\n<script>{PAYCHECK_JS}</script>\n")
+
+
+def paycheck_table():
+    """The same sum for six pays every two weeks and the three filing statuses: words and numbers an assistant or a reader without scripts can use."""
+    head = "".join(f'<th scope="col">{w} {y}</th>' for w in ("Single", "Married jointly", "Head of household") for y in (2026, 2027))
+    tr = "".join(f'<tr><th scope="row">${p:,}</th>' + "".join(f"<td>{cents(withheld(y, p, 26, s))}</td>" for s in "smh" for y in (2026, 2027)) + "</tr>" for p in (1000, 1500, 2000, 3000, 4000, 5000))
+    return f'<div class="tw"><table class="pk-m"><thead><tr><th scope="col">Pay every two weeks</th>{head}</tr></thead><tbody>{tr}</tbody></table></div>\n'
+
+
+PAYCHECK_JS = (
+    '(function(){var d=document,P=window.PK,g=function(i){return d.getElementById(i)},G=g("pk-g"),T=g("pk-t"),O=g("pk-o"),N=g("pk-n"),e=g("pk-e"),s=g("pk-s"),tm,sent=false;if(!P||!G)return;'
+    'var R=[0,.1,.12,.22,.24,.32,.35,.37],F=["pk-3","pk-a","pk-d","pk-c","pk-k","pk-h"];'
+    'function num(x){var v=x.value.replace(/[$,\\s]/g,"");return v===""?0:/^\\d*\\.?\\d+$|^\\d+\\.$/.test(v)?+v:NaN}'
+    'function r2(x){return Math.floor(x*100+.5+1e-7)/100}'
+    'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})}'
+    'function tax(t,w,n,v){var b=g("pk-b").checked,a=Math.max(0,w*n+v[1]-v[2]-(b?0:s.value==="m"?12900:8600)),k=t[s.value][b?1:0],i=7;while(k[0][i]>a)i--;return r2(Math.max(0,(k[1][i]+(a-k[0][i])*R[i])/n-v[0]/n)+v[3])}'
+    'function draw(){var p=num(G),n=+e.value,v=F.map(function(i){return num(g(i))}),bad=!(p>0)||p>1e6||v.some(function(x){return isNaN(x)}),f=p-v[5],over=!bad&&v[4]+v[5]>p,c=[];'
+    'if(!bad&&!over)c=[0,1].map(function(y){var t=tax(P.t[y],f-v[4],n,v),a=r2(f*.062),q=r2(f*.0145);return[t,a,q,p-v[4]-v[5]-t-a-q,a+q]});'
+    '[].forEach.call(T.rows,function(r,i){[0,1].forEach(function(y){r.cells[y+1].textContent=c.length?m(c[y][i]):"\\u2013"})});'
+    'T.rows[3].cells[0].textContent="Left after these taxes"+(v[4]>0&&v[5]>0?", the 401(k) and the premium":v[4]>0?" and the 401(k)":v[5]>0?" and the premium":"");'
+    'var h=c.length?r2(c[1][3])-r2(c[0][3]):0;h=Math.round(h*100)/100;'
+    'O.textContent=bad?"Type the pay for one payday, in dollars.":over?"The 401(k) and the premium are more than the pay.":h?"From the first 2027 payday this employee takes home "+m(Math.abs(h))+(h>0?" more: ":" less: ")+m(c[1][3])+" instead of "+m(c[0][3])+", if nothing else changes."'
+    ':"This employee takes home the same in 2027 as in 2026: "+m(c[1][3])+" a payday, if nothing else changes.";'
+    'var z=c.length&&f*n>P.b[0],u=c.length&&f*n>2e5;N.hidden=!z;N.textContent=z?"At this pay the yearly limit for Social Security tax ($"+P.b[0].toLocaleString("en-US")+" in 2026, $"+P.b[1].toLocaleString("en-US")+" in 2027) is reached during the year; the table shows a payday before that."+(u?" Above $200,000 in the year, 0.9% more Medicare tax is withheld; that is not in the table.":"")+" ":""}'
+    'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent){sent=true;if(typeof window.gtag==="function")window.gtag("event","paycheck_used",{every:e.value})}},1500)}'
+    '[G,e,s,g("pk-b")].concat(F.map(g)).forEach(function(x){x.addEventListener("input",used)});g("pk-f").hidden=false;g("pk-x").hidden=false;draw()})();')
 
 
 BILL_JS = (

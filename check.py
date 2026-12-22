@@ -772,6 +772,83 @@ if "--built" in sys.argv:
                 if (js.group(2).count("gtag(") != 1 or 'window.gtag("event",k,{every:e.value})' not in js.group(2)
                         or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|sessionStorage|cookie|<form", js.group(2) + box.group(0))):
                     problems.append(f"{url_}: the calendar's script sends or keeps more than how often the reader pays")
+        if "<!--paycheck-->" in p["body"]:                # one paycheck in 2026 and 2027: tested here on the IRS's own printed wage tables, not on build.py's sums
+            url_ = f"/{p['slug']}/"
+            h = (docs / p["slug"] / "index.html").read_text()
+            box, js = re.search(r'<section class="jb pc pk" id="paycheck-box".*?</section>', h, re.S), re.search(r"<script>window\.PK=(\{.*?\});</script>\n<script>(.*?)</script>", h, re.S)
+            if not box or not js or "<!--paycheck" in h or "sponsored" in box.group(0) or h.count('id="paycheck-box"') != 1:
+                problems.append(f"{url_}: the paycheck box is missing, doubled or holds a partner link")
+            else:
+                got_ = json.loads(js.group(1))
+                def tax_(y, pay, n, st, step2=0):         # bracket by bracket from column A alone, so a wrong base amount or a wrong bracket shows
+                    left = max(0, pay * n - (0 if step2 else 12900 if st == "m" else 8600)); a = got_["t"][y - 2026][st][step2][0] + [10 ** 9]
+                    return sum(max(0, min(left, a[i + 1]) - a[i]) * r for i, r in enumerate((0, .10, .12, .22, .24, .32, .35, .37))) / n
+                # IRS Publication 15-T, 2026 and 2027 editions, wage bracket tables: year, paydays a year, at least, less than, then married / head / single, each standard and Step 2 checkbox
+                irs_ = [(2026, 52, 345, 355, (0, 4, 0, 12, 4, 21)),
+                (2026, 52, 595, 605, (0, 30, 14, 41, 30, 51)),
+                (2026, 52, 1035, 1045, (42, 83, 62, 109, 83, 144)),
+                (2026, 52, 1475, 1485, (94, 156, 115, 211, 156, 247)),
+                (2026, 52, 1915, 1925, (147, 253, 184, 316, 253, 352)),
+                (2026, 26, 500, 510, (0, 0, 0, 4, 0, 20)),
+                (2026, 26, 850, 865, (0, 24, 0, 40, 24, 61)),
+                (2026, 26, 1585, 1605, (36, 108, 67, 129, 108, 181)),
+                (2026, 26, 2525, 2555, (137, 221, 180, 321, 221, 393)),
+                (2026, 26, 3845, 3875, (296, 510, 372, 638, 510, 710)),
+                (2026, 24, 540, 550, (0, 0, 0, 4, 0, 21)),
+                (2026, 24, 890, 905, (0, 23, 0, 40, 23, 62)),
+                (2026, 24, 1640, 1660, (31, 107, 64, 130, 107, 179)),
+                (2026, 24, 2575, 2610, (129, 220, 176, 312, 220, 387)),
+                (2026, 24, 4150, 4185, (318, 549, 400, 688, 549, 765)),
+                (2026, 12, 1075, 1095, (0, 0, 0, 8, 0, 41)),
+                (2026, 12, 1795, 1825, (0, 47, 0, 82, 47, 126)),
+                (2026, 12, 3305, 3345, (64, 217, 131, 264, 217, 364)),
+                (2026, 12, 5175, 5245, (262, 444, 354, 629, 444, 781)),
+                (2026, 12, 8325, 8395, (640, 1103, 805, 1381, 1103, 1537)),
+                (2027, 52, 350, 360, (0, 4, 0, 12, 4, 21)),
+                (2027, 52, 600, 610, (0, 29, 13, 40, 29, 51)),
+                (2027, 52, 1040, 1050, (41, 82, 61, 107, 82, 142)),
+                (2027, 52, 1480, 1490, (92, 151, 114, 207, 151, 245)),
+                (2027, 52, 1920, 1930, (145, 248, 177, 313, 248, 350)),
+                (2027, 26, 510, 520, (0, 0, 0, 4, 0, 20)),
+                (2027, 26, 840, 855, (0, 21, 0, 37, 21, 58)),
+                (2027, 26, 1540, 1560, (27, 100, 59, 121, 100, 166)),
+                (2027, 26, 2400, 2420, (116, 203, 160, 284, 203, 355)),
+                (2027, 26, 3650, 3680, (267, 456, 313, 582, 456, 656)),
+                (2027, 24, 540, 550, (0, 0, 0, 3, 0, 20)),
+                (2027, 24, 880, 895, (0, 20, 0, 37, 20, 60)),
+                (2027, 24, 1575, 1595, (20, 97, 55, 120, 97, 159)),
+                (2027, 24, 2455, 2475, (108, 202, 156, 275, 202, 352)),
+                (2027, 24, 3860, 3895, (278, 473, 325, 608, 473, 688)),
+                (2027, 12, 1075, 1095, (0, 0, 0, 5, 0, 39)),
+                (2027, 12, 1745, 1775, (0, 38, 0, 72, 38, 118)),
+                (2027, 12, 3125, 3165, (38, 190, 107, 238, 190, 312)),
+                (2027, 12, 4885, 4925, (214, 401, 309, 545, 401, 699)),
+                (2027, 12, 7695, 7765, (553, 941, 648, 1210, 941, 1371))]
+                for y, n, lo, hi, want in irs_:
+                    for (st, b), w in zip((("m", 0), ("m", 1), ("h", 0), ("h", 1), ("s", 0), ("s", 1)), want):
+                        if abs(tax_(y, (lo + hi) / 2, n, st, b) - w) > .51:
+                            problems.append(f"{url_}: the paycheck box gives {tax_(y, (lo + hi) / 2, n, st, b):.2f} where the IRS's {y} table prints ${w} ({n} paydays, {st}, {lo} to {hi})")
+                for y in (0, 1):
+                    for st in "smh":
+                        for b in (0, 1):
+                            a, c = got_["t"][y][st][b]      # the IRS prints half-dollar thresholds rounded up: its own base amounts are up to 17 cents off
+                            if any(abs(c[i] - c[i - 1] - (a[i] - a[i - 1]) * r) > .2 for i, r in zip(range(1, 8), (0, .10, .12, .22, .24, .32, .35))):
+                                problems.append(f"{url_}: a base amount in the paycheck box does not add up ({2026 + y}, {st})")
+                usd = lambda x: f"${x + 1e-7:,.2f}"
+                one_ = lambda y: (lambda t: (t, 124.0, 29.0, 2000 - 153 - t, 153.0))(round(tax_(y, 2000, 26, "s") + 1e-7, 2))
+                cells = re.findall(r"<td>(.*?)</td>", re.search(r'<tbody id="pk-t">(.*?)</tbody>', box.group(0), re.S).group(1))
+                if cells != [usd(x) for pair in zip(one_(2026), one_(2027)) for x in pair] or usd(one_(2027)[3] - one_(2026)[3]) + " more" not in box.group(0):
+                    problems.append(f"{url_}: the paycheck shown at first is not $2,000 every two weeks worked out again")
+                many = re.search(r'<table class="pk-m">(.*?)</table>', h, re.S)
+                for tr_ in re.findall(r"<tr>(.*?)</tr>", many.group(1).split("<tbody>")[1], re.S) if many else [""]:
+                    c_ = re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", tr_)
+                    if len(c_) != 7 or [usd(tax_(y, float(c_[0].strip("$").replace(",", "")), 26, st)) for st in "smh" for y in (2026, 2027)] != c_[1:]:
+                        problems.append(f"{url_}: a row of the paycheck table is not what the IRS's tables give: {c_}")
+                if got_["b"] != [184500, 192300]:
+                    problems.append(f"{url_}: the paycheck box has another Social Security limit than the tax pages")
+                if (js.group(2).count("gtag(") != 1 or 'window.gtag("event","paycheck_used",{every:e.value})' not in js.group(2)
+                        or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|sessionStorage|cookie|<form|location\.", js.group(2) + box.group(0))):
+                    problems.append(f"{url_}: the paycheck box sends or keeps more than how often the reader pays")
         if "<!--my-bill-->" in p["body"]:                 # the reader's own bill next to the listed prices: sums worked out again, and the amount goes nowhere
             h, n = (docs / p["slug"] / "index.html").read_text(), build.BILL_PEOPLE
             box, js = re.search(r'<section class="jb yb mb" id="my-bill-box".*?</section>', h, re.S), re.search(r"<script>window\.MB=(\[.*?\]);</script>\n<script>(.*?)</script>", h, re.S)

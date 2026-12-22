@@ -29,6 +29,23 @@ Sources: [IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf) an
 - The 2026 Form W-4 has 5 pages. Step 3(a) multiplies the number of qualifying children under age 17 by $2,200. Its Deductions Worksheet uses standard deductions of $32,200 (married filing jointly or a qualifying surviving spouse), $24,150 (head of household) and $16,100 (single or married filing separately). Source: [IRS, irs.gov/pub/irs-prior/fw4--2026.pdf](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf).
 - An employee who claimed exemption from withholding on the 2026 Form W-4 will need to submit a new one by February 16, 2027. Source: [IRS, irs.gov/pub/irs-prior/fw4--2026.pdf](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf).
 
+## Same Form W-4: does the paycheck change in 2027? {#paycheck-2027}
+
+It can. The Form W-4 on file stays in effect, but the IRS's withholding tables behind it are new for 2027 ([IRS, Publication 15-T (2027)](https://www.irs.gov/publications/p15t), read December 22, 2026). Type one employee's pay to see both years, or to check the first paycheck a new provider runs:
+
+<!--paycheck-->
+
+Federal income tax withheld from pay every two weeks, by filing status, with nothing else entered on the Form W-4:
+
+<!--paycheck-table-->
+
+- Pub. 15-T (2027), "For use in 2027", gives the 2027 withholding tables. Worksheet 1A figures the federal income tax for one payday from the pay, the number of paydays in a year, the filing status and the entries on a Form W-4 from 2020 or later. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
+- Pub. 15-T (2027), Rounding: an employer may round the tax for the pay period to the nearest dollar, and an employer that rounds has to do so consistently. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
+- Pub. 15 (2027), section 15: an employee's elective deferrals to a 401(k) are generally exempt from income tax withholding, and taxable for social security, Medicare and FUTA. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Pub. 15-B (2026): accident and health benefits are exempt from income tax withholding, social security, Medicare and FUTA (another rule holds for 2% shareholder-employees of S corporations), and a cafeteria plan gives employees such benefits on a pre-tax basis. Source: [IRS, irs.gov/publications/p15b](https://www.irs.gov/publications/p15b).
+
+What payroll services list for doing this each payday, for your number of people, is on the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
 ## Who has to give you a new Form W-4 for 2027?
 
 | Situation | What the IRS pages say | Source |
@@ -131,6 +148,8 @@ Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: 
 - [IRS: Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf)
 - [IRS: Form W-4 (2026), PDF](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf)
 - [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
+- [IRS: Publication 15-T (2026), PDF](https://www.irs.gov/pub/irs-prior/p15t--2026.pdf)
+- [IRS: Publication 15-B (2026), Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b)
 - [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)

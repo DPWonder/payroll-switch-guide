@@ -116,8 +116,8 @@
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "do-employees-need-a-new-w4-when-you-switch-payroll-providers": {
-  "hash": "d841809be2c86d20471d57e5ec3405e9",
-  "modified": "2026-12-22T07:34:52-08:00"
+  "hash": "3dc4ff457a26eb3d1507c280a38bfdd7",
+  "modified": "2026-12-22T07:49:19-08:00"
  },
  "do-i-have-to-tell-employees-when-i-change-payroll-providers": {
   "hash": "5f87d23262ee07408e6ff98a493aa3ae",
@@ -164,7 +164,7 @@
   "modified": "2026-12-22T07:12:05-08:00"
  },
  "how-much-are-payroll-taxes": {
-  "hash": "501192e6ed931e8a60b3d6957c9caac7",
+  "hash": "4978efb636d09e218f1120051d3d8c15",
   "modified": "2026-12-22T07:12:46-08:00"
  },
  "how-much-does-a-peo-cost": {
@@ -300,7 +300,7 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "eced70d2f19bbc7b2dd937687131260b",
+  "hash": "4336e0515c261149135d69c88ba306c4",
   "modified": "2026-12-22T07:39:21-08:00"
  },
  "privacy": {
@@ -396,7 +396,7 @@
   "modified": "2026-12-07T15:45:34-08:00"
  },
  "social-security-wage-base-2027": {
-  "hash": "db270bea6be09d593b81b110081b3fcb",
+  "hash": "1e0be6b55e39926e03ae41291accf751",
   "modified": "2026-12-22T07:12:46-08:00"
  },
  "square-payroll-cost": {

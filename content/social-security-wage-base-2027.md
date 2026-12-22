@@ -35,7 +35,7 @@ Medicare tax has no wage base, and a further tax starts at a fixed amount of pay
 
 - {{official:employer_tax_rates,1}}
 
-Which federal taxes the employer pays itself and which it withholds from pay, with the rates for 2026 and 2027, is on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
+Which federal taxes the employer pays itself and which it withholds from pay, with the rates for 2026 and 2027, is on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/) What all of them do to one paycheck, 2026 next to 2027: [type an employee's pay](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027).
 
 ## When an employee passes the base during the year
 

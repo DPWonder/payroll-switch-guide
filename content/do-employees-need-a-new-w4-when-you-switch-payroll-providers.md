@@ -32,6 +32,23 @@ Sources: [IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf) an
 - {{official:w4_form_2026,0}}
 - {{official:w4_form_2026,1}}
 
+## Same Form W-4: does the paycheck change in 2027? {#paycheck-2027}
+
+It can. The Form W-4 on file stays in effect, but the IRS's withholding tables behind it are new for 2027 ([IRS, Publication 15-T (2027)](https://www.irs.gov/publications/p15t), read {{oday:withholding_2027,0}}). Type one employee's pay to see both years, or to check the first paycheck a new provider runs:
+
+<!--paycheck-->
+
+Federal income tax withheld from pay every two weeks, by filing status, with nothing else entered on the Form W-4:
+
+<!--paycheck-table-->
+
+- {{official:withholding_2027,0}}
+- {{official:withholding_2027,1}}
+- {{official:withholding_2027,2}}
+- {{official:withholding_2027,3}}
+
+What payroll services list for doing this each payday, for your number of people, is on the [payroll cost calculator](/payroll-cost-calculator/).
+
 ## Who has to give you a new Form W-4 for 2027?
 
 | Situation | What the IRS pages say | Source |
@@ -134,6 +151,8 @@ Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: 
 - [IRS: Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf)
 - [IRS: Form W-4 (2026), PDF](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf)
 - [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
+- [IRS: Publication 15-T (2026), PDF](https://www.irs.gov/pub/irs-prior/p15t--2026.pdf)
+- [IRS: Publication 15-B (2026), Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b)
 - [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
