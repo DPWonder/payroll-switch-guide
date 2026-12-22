@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/adp-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, ADP's own pages showed a monthly price for two of its payroll products and none for RUN Powered by ADP, its payroll for 1-49 employees: [Roll by ADP](https://www.rollbyadp.com/pricing) was $59 per month plus $7 per employee, and [ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), for a single employee, started at $500 per year, which its page calls approximately $42 per month (read December 12, 2026). RUN's four packages showed no dollar price on [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 21, 2026); each has a "Get Pricing" button, so a RUN price comes from an ADP quote.
+ADP shows no price for RUN Powered by ADP, its payroll for 1 to 49 employees; a RUN price comes from an ADP quote ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026). Roll by ADP, its separate app, lists $59 a month plus $7 per employee ([Roll's pricing page](https://www.rollbyadp.com/pricing), read December 21, 2026), and ADP for One, for a single employee, starts at $500 a year ([ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read December 12, 2026). To hold next to a RUN quote, this page works out what Roll by ADP and eight other providers list a month for your number of people.
 
 ## How much does ADP payroll cost per month, product by product?
 
@@ -35,7 +35,7 @@ The terms print no amounts. They point to your own sales order for the rates and
 
 ## What this page covers
 
-Each line below is dated and links the ADP page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with ADP, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the ADP page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with ADP, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). Cancelling it, notice and end fees: [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -146,7 +146,5 @@ Every line from ADP above links the page of ADP's it was read from. The pages re
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open ADP's own pricing page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages). This is not a referral link. This site earns nothing if you use it.
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.

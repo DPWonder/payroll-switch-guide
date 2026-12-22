@@ -3,9 +3,11 @@
 Source: https://payrollswitchguide.com/justworks-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Justworks's own [pricing page](https://www.justworks.com/pricing) showed these prices: Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). All 4 lines read from Justworks's pages about its plans and prices are in the table below, each with the day it was read.
+At its listed price, Justworks costs $50 a month plus $8 per employee for payroll alone; its PEO plans, which add HR and benefits, are in the table below ([Justworks's pricing page](https://www.justworks.com/pricing), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-Each line below is dated and links the Justworks page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Justworks, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+All 4 lines read from Justworks's pages about its plans and prices are in the table below, each with the day it was read.
+
+Each line below is dated and links the Justworks page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Justworks, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Justworks: [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). Cancelling it, notice and end fees: [How do I cancel Justworks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-justworks-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -136,7 +138,5 @@ Every line from Justworks above links the page of Justworks's it was read from. 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.

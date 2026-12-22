@@ -3,9 +3,11 @@
 Source: https://payrollswitchguide.com/wave-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Wave Payroll's own [pricing page](https://www.waveapps.com/payroll) showed these prices: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Limited-access payroll subscription (US, for pausing payroll): $17 per month; no payroll can be approved or processed while on it. (That line is from [support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription), read December 21, 2026.)
+At its listed price, Wave Payroll costs $40 a month plus $6 per active employee in the US, with the payroll taxes filed for you ([Wave Payroll's pricing page](https://www.waveapps.com/payroll), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-Each line below is dated and links the Wave Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Wave Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+All 2 lines read from Wave Payroll's pages about its plans and prices are in the table below, each with the day it was read.
+
+Each line below is dated and links the Wave Payroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Wave Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/). Cancelling it, notice and end fees: [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -52,9 +54,15 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does Wave Payroll cost per employee?
 
-These are the lines on Wave Payroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
+These are the lines on Wave Payroll's own pages that name a fee per employee, per person or per worker, as read.
 
 US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
+
+At the listed rate, Wave Payroll's listed base fee plus its per-person fee comes to:
+
+- **US payroll** ($40 base + $6 per person): 5 people $70, 10 people $100, 25 people $190 a month. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
+
+These lines add up Wave Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
 ### Does Wave Payroll have hidden fees or a setup fee?
 
@@ -86,7 +94,5 @@ Every line from Wave Payroll above links the page of Wave Payroll's it was read 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open Wave Payroll's own pricing page](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.

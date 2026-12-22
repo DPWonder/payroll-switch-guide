@@ -249,7 +249,7 @@ for p in pages:
     # the same sums as table rows ({{table:listed}}): | ... | $B base + $P per person | $T | $T | $T | ... (5, 10, 25 people)
     for m in re.finditer(r"\| \$([\d,]+(?:\.\d\d)?) base \+ \$([\d,]+(?:\.\d\d)?) per person \|((?: \$[\d,]+(?:\.\d\d)? \|){3})", main):
         b, e = float(m.group(1).replace(",", "")), float(m.group(2).replace(",", ""))
-        if f"${m.group(1)}/month base" not in readings_norm or f"${m.group(2)}" not in readings_norm:
+        if not any(x in readings_norm for x in (f"${m.group(1)}/month base", f"${m.group(1)} USD base fee + ${m.group(2)} per", f"${m.group(1)} per month plus ${m.group(2)} per employee")) or f"${m.group(2)}" not in readings_norm:
             bad(f"listed-rate row uses a fee that is not a reading: {m.group(0)[:60]}")
         for k, tot in zip(build.LISTED_SIZES, re.findall(r"\$([\d,]+(?:\.\d\d)?)", m.group(3))):
             if abs(float(tot.replace(",", "")) - (b + e * k)) > 0.001:
@@ -701,6 +701,25 @@ if "--built" in sys.argv:
             want = len(build.PASTE.search(p["body"]).group(1).strip().splitlines()) - 2
             if not box or box.group(0).count('<th scope="row"') != want or "<!--paste-->" in h or "sponsored" in box.group(0):
                 problems.append(f"{p['slug']}: the copy button is missing or does not hold the {want} providers of its table")
+        if p.get("cost") in build.BILL:                   # the reader's own bill: every sum worked out here again from the provider's own words
+            h, who, n = (docs / p["slug"] / "index.html").read_text(), p["cost"], build.BILL_PEOPLE
+            box, rest = re.search(r'<section class="jb yb" id="your-bill".*?</section>', h, re.S), re.search(r'<section class="jb yb" id="others-bill".*?</section>', h, re.S)
+            said_ = lambda slug, b, e: any(f"${b:g}" in r["value"] and re.search(rf"\${e:g}(?:/month)? per ", r["value"])
+                                           for f in ("plan", "roll_price") for r in build.public_rows(slug, f))
+            first_ = h.find('<aside class="cta', h.find("<article"))
+            if (not box or not rest or h.count('id="your-bill"') != 1 or "sponsored" in box.group(0) + rest.group(0)
+                    or not h.find("<article") < box.start() < first_ < rest.start() < h.find("<h2", first_)):
+                problems.append(f"{p['slug']}: the bill box is missing, holds a partner link, or the order opening, own plans, button, other providers is broken")
+            else:
+                got = json.loads(re.search(r"window\.YB=(\{.*?\});</script>", h).group(1))
+                own = re.findall(r'<tr><th scope="row">([^<]+)</th><td>(\$[\d,.]+)</td></tr>', box.group(0))
+                them = re.findall(r'<li><a href="/([a-z-]+)/">([^<]+)</a> <span>(\$[\d,.]+)</span></li>', rest.group(0))
+                slugs = {build.cost_slug(k): k for k in build.BILL_NAMES}
+                if len(own) != len(got["o"]) or [m for _, m in own] != [build.money(b + e * n) for b, e in got["o"]] or not all(said_(who, b, e) for b, e in got["o"]):
+                    problems.append(f"{p['slug']}: a sum in the bill box is not the provider's own listed base plus {n} times its fee per person")
+                if ([m for *_, m in them] != [build.money(b + e * n) for b, e in got["e"]] or who in [slugs.get(u) for u, _, _ in them] or len(them) != len(build.BILL_NAMES) - 1
+                        or [x[1].lower() for x in them] != sorted(x[1].lower() for x in them) or not all(said_(slugs[u], b, e) for (u, _, _), (b, e) in zip(them, got["e"]))):
+                    problems.append(f"{p['slug']}: the other providers in the bill box are not A to Z, not complete, or differ from their own readings")
         for mark in ("january-box", "january-line"):      # last day to start and listed price: worked out here again, from the two tables' own readings
             if f"<!--{mark}-->" not in p["body"]:
                 continue

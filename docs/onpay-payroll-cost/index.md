@@ -3,9 +3,11 @@
 Source: https://payrollswitchguide.com/onpay-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
+At its listed price, OnPay costs $49 a month plus $6 per worker for Payroll Essentials, its one base plan; add-ons and bundles come on top ([OnPay's pricing page](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-Each line below is dated and links the OnPay page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with OnPay, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
+
+Each line below is dated and links the OnPay page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with OnPay, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to OnPay: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). Cancelling it, notice and end fees: [How do I cancel OnPay payroll, and is there a fee?](https://payrollswitchguide.com/cancel-onpay-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -118,7 +120,5 @@ Every line from OnPay above links the page of OnPay's it was read from. The page
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open OnPay's own pricing page](https://onpay.com/payroll/software/costs-pricing/). This is not a referral link. This site earns nothing if you use it.
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.

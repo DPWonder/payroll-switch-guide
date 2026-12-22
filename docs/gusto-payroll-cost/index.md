@@ -3,7 +3,9 @@
 Source: https://payrollswitchguide.com/gusto-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Gusto's own [pricing page](https://gusto.com/product/pricing) showed these prices: Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
+At its listed prices, Gusto costs $49 a month plus $7 per person on Simple, $99 plus $12 on Plus and $179 plus $22 on Premium ([Gusto's pricing page](https://gusto.com/product/pricing), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
+
+A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
 
 ## How much does Gusto cost per month, plan by plan?
 
@@ -17,7 +19,7 @@ These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, 
 
 What Gusto's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
-Each line below is dated and links the Gusto page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Gusto, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the Gusto page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Gusto, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Gusto: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). Cancelling it, notice and end fees: [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -146,8 +148,6 @@ Every line from Gusto above links the page of Gusto's it was read from. The page
 - [Gusto: gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers) (read December 12, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 The full HTML page at [https://payrollswitchguide.com/gusto-payroll-cost/](https://payrollswitchguide.com/gusto-payroll-cost/) has a disclosed Gusto referral link.
 

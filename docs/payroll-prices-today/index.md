@@ -3,13 +3,13 @@
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-22
 
-On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 21, 2026).
+On December 21, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 21, 2026).
 
 The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures; a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
 
-On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
+On December 21, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate)). Plans differ in what they include, so the two ends are not the same service. Each priced provider's first plan line is below, A to Z (not a ranking), in its own words, dated and sourced; these are starting lines, not totals.
 
 - **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 21, 2026.
 - **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
@@ -33,6 +33,7 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
+| [ADP](https://payrollswitchguide.com/adp-payroll-cost/): Roll by ADP | $59 base + $7 per person | $94 | $129 | $234 | [December 21, 2026](https://www.rollbyadp.com/pricing) |
 | [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 21, 2026](https://buddypunch.com/pricing/) |
 | [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 21, 2026](https://buddypunch.com/payroll/) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://gusto.com/product/pricing) |
@@ -49,6 +50,7 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 21, 2026](https://www.surepayroll.com/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://www.surepayroll.com/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 21, 2026](https://www.waveapps.com/payroll) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -199,7 +201,7 @@ Any figure here may be quoted or reused free, under Creative Commons Attribution
 
 ### How much does payroll cost per employee?
 
-On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person, the per-person fee on top of the base fee.
+On December 21, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person, the per-person fee on top of the base fee.
 
 ### What does it cost each month to have a company run paychecks for 5 employees?
 

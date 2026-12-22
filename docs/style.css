@@ -243,6 +243,14 @@ footer a:hover{text-decoration:underline}
 .jb--l .jb-f b{flex:1 0 100%}
 .jb--l label{margin:0;font-weight:400}
 .jb-a{margin:0}
+.yb .jb-f{align-items:center;gap:8px 14px}
+.yb label{margin:0}
+.yb td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.yb thead th:last-child{text-align:right}
+.yb-l{margin:0 0 2px;font-weight:600;font-size:13px}
+.yb-o{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:0 22px}
+.yb-o li{display:flex;justify-content:space-between;gap:8px;margin:0;padding:7px 0 6px;border-bottom:1px solid var(--rule)}
+.yb-o span{font-variant-numeric:tabular-nums}
 @media print{.jb-f{display:none}}
 .cp{margin:18px 0 24px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:14px 0 12px;font:15px/1.5 var(--sans)}
 .cp p{margin:0 0 10px}

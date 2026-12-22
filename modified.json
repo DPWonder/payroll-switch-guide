@@ -4,8 +4,8 @@
   "modified": "2026-12-09T14:30:28-08:00"
  },
  "adp-payroll-cost": {
-  "hash": "1ce58bb66470970ad06be05d0a127521",
-  "modified": "2026-12-22T05:31:43-08:00"
+  "hash": "b0bd554a34a2c7b5cc29350c7740606c",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "buddy-punch-payroll-cost": {
   "hash": "1354fbe11d8cf88a9a80bb06bb813a5c",
@@ -148,8 +148,8 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "d246815920009068eee753cc4bb6f1ed",
-  "modified": "2026-12-22T05:31:43-08:00"
+  "hash": "0b66cc4188347173bc5810047cc81c9f",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "how-do-i-pay-employees": {
   "hash": "721754da09ede6d401352c0c9db72aff",
@@ -188,7 +188,7 @@
   "modified": "2026-12-02T20:10:21-08:00"
  },
  "how-to-move-from-in-house-payroll-to-a-payroll-provider": {
-  "hash": "3dfd4b38863708946d7b183212d0a2af",
+  "hash": "d82ebd1123f0ab46d80760ea5185319f",
   "modified": "2026-12-08T07:32:12-08:00"
  },
  "how-to-switch-peo-providers": {
@@ -212,8 +212,8 @@
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "justworks-payroll-cost": {
-  "hash": "c9e36aaa7776b2af235828cfe3be7325",
-  "modified": "2026-12-17T22:02:32-08:00"
+  "hash": "a7457cfb0e9d3f5bab9393c510114cbb",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "nanny-payroll": {
   "hash": "0ea7494782aa63d061bbd7329cdbdf9a",
@@ -224,12 +224,12 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "onpay-payroll-cost": {
-  "hash": "65e37e412b44dd3a0e15fb8ea7bed0ae",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "292744592b6f5715c9198e620f75468f",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "patriot-payroll-cost": {
-  "hash": "98c8b1867ecc8f79fa7d99c471105aab",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "1714fbb4f318e8225f5f9958947eb7ab",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "paychex-payroll-cost": {
   "hash": "adc8cd90c494c2b19216a57b77536aac",
@@ -248,8 +248,8 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "payroll-cost-calculator": {
-  "hash": "c9a5befc6b5e035a98da4d46d57ca766",
-  "modified": "2026-12-22T05:34:13-08:00"
+  "hash": "5bd8ded92d8db95fde775f98dd9d8aba",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "payroll-cost-for-contractors-only": {
   "hash": "ec257e5caf86671dbf6b8c8fe9767033",
@@ -272,8 +272,8 @@
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "bc62d505d0d37000d5cff5ae21aaa442",
-  "modified": "2026-12-22T05:31:43-08:00"
+  "hash": "5732019aceccce630762948b06178d63",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "payroll-provider-cancellation-notice": {
   "hash": "eec9bc824dc17f19cedaff03b8a5cc68",
@@ -312,8 +312,8 @@
   "modified": "2026-12-18T13:57:21-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "c0702a6631fa94a4b6da8b482ac9fd59",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "10a80e48f3fe6b09a733cdd5fb4826b9",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "remote-payroll-cost": {
   "hash": "128985fb2e6aa08535fb0656e40f4d3f",
@@ -400,12 +400,12 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "square-payroll-cost": {
-  "hash": "2723e3cd1658c22b340aca24eecae1c9",
-  "modified": "2026-12-17T22:02:32-08:00"
+  "hash": "cb6ed91ace6168fb2defae982908995d",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "surepayroll-payroll-cost": {
-  "hash": "64e9d42ce092d289aa04619a2d0ee0d9",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "623397d92cb3ef334d913bb5a3acefa5",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "switch-from-adp-to-buddy-punch": {
   "hash": "158c55b04bb11fde6a39081a1358e0e7",
@@ -804,8 +804,8 @@
   "modified": "2026-12-17T22:02:32-08:00"
  },
  "wave-payroll-cost": {
-  "hash": "9aa0a87a2e670d098ee325544aeb0a02",
-  "modified": "2026-12-17T22:02:32-08:00"
+  "hash": "bd410c5cf0043ffd0abfe9d7f2eb00ff",
+  "modified": "2026-12-22T06:01:16-08:00"
  },
  "what-happens-to-401k-deductions-when-i-switch-payroll-providers": {
   "hash": "72ae981e452799d0bed20a3693fa9e64",

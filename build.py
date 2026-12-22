@@ -792,6 +792,8 @@ def cost_lead(p):
     """The opening: the answer in one dated, linked sentence, in the provider's own figures, or the plain statement
     that its page showed no dollar price, or that its page could not be read."""
     n, slug = p["name"], p["slug"]
+    if BILL.get(slug):
+        return bill_lead(p)
     plans = public_rows(slug, "plan")
     priced = [r for r in plans if "$" in r["value"]]
     page = (public_rows(slug, "pricing_page") or [None])[0]
@@ -1018,8 +1020,8 @@ def cost_extras(p):
 # "At the listed rate" (agreed with the outside reviewer 2026-12-06, plan item 5): only a plan line that reads exactly
 # "<Plan>: $B/month base + $P per person/employee/worker" gets three totals, B + P x 5, 10 and 25 people. A quote-only,
 # "starting at", sale, solo or contractor-only line gets none. check.py recomputes every figure from the readings.
-LISTED_RATE = re.compile(r"^(?P<plan>[^:$]{2,70}): \$(?P<base>\d+(?:\.\d\d)?)/month base(?: fee)? \+ "
-                         r"\$(?P<per>\d+(?:\.\d\d)?)(?:/month)? per (?:person|employee|worker|user)\b")
+LISTED_RATE = re.compile(r"^(?P<plan>[^:$]{2,70}): \$(?P<base>\d+(?:\.\d\d)?)(?:/month| USD) base(?: fee)? \+ "
+                         r"\$(?P<per>\d+(?:\.\d\d)?)(?:/month)? per (?:active )?(?:person|employee|worker|user)\b")
 LISTED_SIZES = (5, 10, 25)
 
 
@@ -1035,7 +1037,7 @@ def listed_rates(slug):
         if not m or re.search(r"\b(?:solo|contractor|bundle)", m["plan"], re.I) or "not a team plan" in r["value"]:
             continue
         b, e = float(m["base"]), float(m["per"])
-        plan = m["plan"].split(" (")[0].strip()
+        plan = {"US": "US payroll"}.get(m["plan"], m["plan"].split(" (")[0].strip())
         # 2026-12-14 (operators' audit): a re-read that adds a second row for the same plan listed it twice in the
         # calculator (OnPay Payroll Essentials, 12-09 and 12-11). One line per plan: the newest reading, in the first one's place.
         same = next((i for i, o in enumerate(out) if o[1].lower() == plan.lower()), None)
@@ -1044,6 +1046,9 @@ def listed_rates(slug):
                 out[same] = (r, plan, b, e, [(k, b + e * k) for k in LISTED_SIZES])
             continue
         out.append((r, plan, b, e, [(k, b + e * k) for k in LISTED_SIZES]))
+    if slug == "adp":           # ADP's one price of this form stands on Roll by ADP's own pricing page, not among RUN's packages (owner, 2026-12-22)
+        x = next(x for x in one_rows() if x[2] == slug)
+        out.append((x[8], x[3], x[4], x[5], [(k, x[4] + x[5] * k) for k in LISTED_SIZES]))
     return out
 
 
@@ -1205,9 +1210,9 @@ def calc_md():
 def calc_missing():
     """{{calc:missing}}: the providers this calculator leaves out, named from the readings, A to Z."""
     az = sorted(PROVIDERS, key=lambda x: x["name"].lower())
-    none = [p["name"] for p in az if not any("$" in r["value"] for r in rows(p["slug"], "plan", True))]
+    none = [p["name"] for p in az if not listed_rates(p["slug"]) and not any("$" in r["value"] for r in rows(p["slug"], "plan", True))]
     other = [p["name"] for p in az if p["name"] not in none and not listed_rates(p["slug"])]
-    out = []
+    out = ["- **ADP is shown with one product only:** Roll by ADP. The packages of RUN, its payroll for 1 to 49 employees, show no price."]
     if none:
         out.append(f"- **No dollar price on the pages this site reads:** {and_list(none)}. This site does not estimate one.")
     if other:
@@ -1248,7 +1253,7 @@ def calc_html(body):
         'var w=el("div"),t=el("table"),h=el("thead"),r=el("tr"),b=el("tbody");w.className="tw";'
         '["Provider: plan","Listed rate",who,"Read on the provider\'s page"].forEach(function(x){var c=el("th",x);c.scope="col";r.appendChild(c)});'
         'h.appendChild(r);t.appendChild(h);R.forEach(function(x){var tr=el("tr"),c=el("th"),td=el("td"),a=el("a",x.d);'
-        'if(x.c){var cl=el("a",x.p);cl.href=x.c;c.appendChild(cl);c.appendChild(d.createTextNode(": "+x.l))}else c.textContent=x.p+": "+x.l;'
+        'if(x.c){var cl=el("a",x.p);cl.href=x.c+"?people="+k;c.appendChild(cl);c.appendChild(d.createTextNode(": "+x.l))}else c.textContent=x.p+": "+x.l;'
         'c.scope="row";tr.appendChild(c);tr.appendChild(el("td",m(x.b)+" base + "+m(x.e)+" per person"));'
         'tr.appendChild(el("td",m(x.b+x.e*k)));a.href=x.u;a.rel="noopener";td.appendChild(a);tr.appendChild(td);b.appendChild(tr)});'
         't.appendChild(b);w.appendChild(t);o.appendChild(w);o.appendChild(el("p",' + json.dumps(label) + '))}'
@@ -1808,6 +1813,8 @@ def expand(body, pages_by_type):
             return listed_range()
         if kind == "one":                                         # one employee, the lowest listed price first
             return one_token(arg)
+        if kind == "bill":                                        # {{bill:adp}}: what a cost page works out for its reader
+            return bill_sentence(arg)
         if kind == "table" and arg == "offers":
             return offer_table()
         if kind == "table":
@@ -2048,6 +2055,8 @@ def all_pages():
             pg.setdefault("crumb", PAIR_HEAD)
     for pg in hand:                 # P: once every hand-written page is known (the slim pages link them by title)
         pg["body"] = slim_repeats(pg["slug"], pg["body"])[0]       # U: the shared sentences in their short form
+        if pg.get("cost") in BILL:                                 # the box adds up too
+            pg["body"] = pg["body"].replace('Its only sums are the labelled "At the listed rate" lines (', 'Its only sums are in the box at the top and in the labelled "At the listed rate" lines (', 1)
         if pg.get("pair"):
             pg["body"] = slim_pair(pg["body"], *pg["pair"])
         if pg.get("vs"):
@@ -2090,7 +2099,7 @@ def all_pages():
             pg["cta"] = cost_cta(next(p for p in PROVIDERS if p["slug"] == pg["cost"]))
             # J2, citation-to-click expert 2026-12-15: assistants quote a cost page's prices whole, so nobody needs to
             # click; the calculator (your own headcount and plan) is what an answer cannot carry, and no cost page linked it.
-            if not pg.get("cta2") and "payroll-cost-calculator" in HAND:
+            if not pg.get("cta2") and "payroll-cost-calculator" in HAND and pg["cost"] not in BILL:     # the bill box does this on the page itself
                 pg["cta2"] = {"url": f"{SITE}payroll-cost-calculator/", "label": "Work out your own monthly cost (free calculator)",
                               "note": "A page on this site, not a referral link: put in your headcount and see each provider's published price for it.",
                               "sponsored": False, "key": "calculator"}
@@ -2145,7 +2154,7 @@ def all_pages():
         pg["description"] = expand(pg["description"], by_type)
         if not pg.get("keep_description"):    # titles helper 12-07: a page may keep its hand-written description
             # a page that opens with its answer keeps the description written for it
-            pg["description"] = (None if pg.get("opening") == "answer" else own_description(pg)) or pg["description"]
+            pg["description"] = (None if pg.get("opening") == "answer" and pg.get("cost") not in BILL else own_description(pg)) or pg["description"]
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
             pg["seo_title"] = expand(pg["seo_title"], by_type)
     # T, press helper 2026-12-07: a switch-to-<x> page whose provider has no approved link had one button, to <x>'s own
@@ -2763,6 +2772,13 @@ def price_say(slug):
 def own_description(pg):
     name = lambda s: next(p["name"] for p in PROVIDERS if p["slug"] == s)
     day = lambda s: long(read_day(s))
+    if pg.get("cost") in BILL:         # the price, then what the page works out for the reader (owner, 2026-12-22)
+        s, n = pg["cost"], len(bill_others(pg["cost"]))
+        x = next(x for x in one_rows() if x[2] == s and x[6].startswith(("Yes", "Federal and state")))
+        rate = f"{money(x[4])} a month plus {money(x[5])} per person"
+        if s == "adp":
+            return clip(f"ADP shows no price for RUN. Roll by ADP lists {rate} (read {long(x[8]['date_read'])}). See what {n} others list for your number of people.", 160)
+        return clip(f"{name(s)} pricing, read {long(x[8]['date_read'])}: {rate} on {x[3]}. See your own monthly bill, next to {n} other providers.", 160)
     if pg.get("cost"):
         s = pg["cost"]
         say = price_say(s)
@@ -3076,7 +3092,8 @@ def page_html(pg, published, modified=None):
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
-        body = body.replace("</p>", "</p>\n" + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + box + yes_no_html(url), 1)
+        bill, rest = bill_box(pg["cost"]) if pg.get("cost") in BILL else ("", "")     # opening, the reader's own month, the button, the others
+        body = body.replace("</p>", "</p>\n" + bill + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + rest + box + yes_no_html(url), 1)
     # press2 helper 2026-12-07: on a page with a referral button, the next button after the top one sat below the
     # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
     # The same buttons now also sit where the answer a searcher came for ends (the in-order switch, the side-by-side
@@ -3510,9 +3527,103 @@ def january_box(full):
     return box + f"<script>window.JB={data};</script>\n<script>{JAN_BOX_JS}</script>\n"
 
 
+# ---------------------------------------------------------------- the bill box on the cost pages (owner, 2026-12-22)
+# A cost page's prices can be repeated whole in an assistant's answer; a reader's own bill cannot. Under the opening: type how many people
+# you pay, and see each of the provider's listed plans for that number. Then the page's button, then what the same number lists at the others.
+# The same order on every page, whoever pays this site.
+# "Others": every provider whose own page lists a regular monthly base fee plus a fee per person for a plan that files federal and state
+# payroll taxes, A to Z, never by price. No partner link in the box. The January box and the calculator hand their number over (?people=).
+# The two sentences that open the page come from the same readings. Undo: empty BILL, and take "opening: answer" out of the pages.
+BILL_NAMES = {"adp": "Roll by ADP", "gusto": "Gusto", "justworks": "Justworks", "onpay": "OnPay", "patriot": "Patriot", "quickbooks-payroll": "QuickBooks",
+              "square-payroll": "Square", "surepayroll": "SurePayroll", "wave-payroll": "Wave"}
+BILL = {    # provider: its opening, where f(plan, "person") is "$49 a month plus $7 per person" and f(plan) "$49 plus $7"; None: the page writes its own
+    "adp": None,
+    "gusto": lambda f: f"At its listed prices, Gusto costs {f('Simple', 'person')} on Simple, {f('Plus')} on Plus and {f('Premium')} on Premium",
+    "justworks": lambda f: f"At its listed price, Justworks costs {f('Payroll', 'employee')} for payroll alone; its PEO plans, which add HR and benefits, are in the table below",
+    "onpay": lambda f: f"At its listed price, OnPay costs {f('Payroll Essentials', 'worker')} for Payroll Essentials, its one base plan; add-ons and bundles come on top",
+    "patriot": lambda f: f"At its listed prices, Patriot Software costs {f('Full Service Payroll', 'worker')} on Full Service Payroll, where Patriot files the payroll taxes, or {f('Basic Payroll')} on Basic Payroll, where you file them yourself",
+    "quickbooks-payroll": lambda f: f"At its regular prices, QuickBooks Payroll costs {f('Workforce Payroll', 'employee')} on Workforce Payroll, {f('Workforce Premium')} on Workforce Premium and {f('Workforce Elite')} on Workforce Elite",
+    "square-payroll": lambda f: f"At its listed price, Square Payroll costs {f('Full-service payroll', 'person paid')} for full-service payroll, with the payroll taxes filed for you",
+    "wave-payroll": lambda f: f"At its listed price, Wave Payroll costs {f('US payroll', 'active employee')} in the US, with the payroll taxes filed for you",
+    "surepayroll": lambda f: f"At its listed prices, SurePayroll costs {f('Full Service', 'employee')} on Full Service, where it files the payroll taxes, or {f('No Tax Filing')} on No Tax Filing, where you file them yourself",
+}
+BILL_SELF = ("Basic Payroll", "No Tax Filing")      # plans where the employer files the payroll taxes
+BILL_PEOPLE = 5
+
+
+def bill_others(slug):
+    """[(name, price page, base, per person, reading)], A to Z, without this provider."""
+    out = [(BILL_NAMES[x[2]], f"/{cost_slug(x[2])}/", x[4], x[5], x[8]) for x in one_rows()
+           if x[2] != slug and x[2] in BILL_NAMES and x[6].startswith(("Yes", "Federal and state"))]
+    return sorted(out, key=lambda x: x[0].lower())
+
+
+def bill_sentence(slug):
+    if slug == "adp":
+        return (f"To hold next to a RUN quote, this page works out what Roll by ADP and {_words(len(bill_others(slug)))} other providers list a month "
+                f"for your number of people.")
+    return f"This page works out your month for the number of people you pay, next to {_words(len(bill_others(slug)))} other providers."
+
+
+def bill_lead(p):
+    """The opening of a cost page with the box: the listed prices, their source and day, and what the page works out."""
+    lr = {plan: (b, e, r) for r, plan, b, e, _ in listed_rates(p["slug"])}
+    used = []
+
+    def f(plan, unit=""):
+        b, e, r = lr[plan]
+        used.append(r)
+        return f"{money(b)} a month plus {money(e)} per {unit}" if unit else f"{money(b)} plus {money(e)}"
+    say, pages = BILL[p["slug"]](f), {}
+    for r in used:
+        pages.setdefault(r["url"], r)
+    src_ = "; ".join(f"[{p['name']}'s {'pricing' if i == 0 else 'switch'} page]({u}), read {long(r['date_read'])}" for i, (u, r) in enumerate(pages.items()))
+    more = "".join(f" A second {p['name']} page showed other figures for the same plans: {said(o)} (That line is from {src(o)}, read "
+                   f"{long(o['date_read'])}.)" for o in public_rows(p["slug"], "plan_on_other_page"))
+    n = len(public_rows(p["slug"], "plan"))
+    more += f" All {n} lines read from {p['name']}'s pages about its plans and prices are in the table below, each with the day it was read." if n > len(used) else ""
+    return f"{say} ({src_}). {bill_sentence(p['slug'])}" + (f"\n\n{more.strip()}" if more else "")
+
+
+def bill_box(slug):
+    """(the reader's month at this provider, the same number of people at the others); the page's button stands between the two."""
+    p, n = next(p for p in PROVIDERS if p["slug"] == slug), BILL_PEOPLE
+    own = [(plan, b, e, r) for r, plan, b, e, _ in listed_rates(slug)]
+    others = bill_others(slug)
+    name = "ADP" if slug == "adp" else BILL_NAMES[slug]
+    row = lambda plan, price: f'<tr><th scope="row">{html.escape(plan)}{" (you file the taxes)" if plan in BILL_SELF else ""}</th><td>{price}</td></tr>'
+    body = "".join(row(plan, money(b + e * n)) for plan, b, e, _ in own) + (row("RUN, 1 to 49 employees", "ADP gives a quote") if slug == "adp" else "")
+    read = and_list(long(d) for d in sorted({r["date_read"] for *_, r in own + others}))
+    data = json.dumps({"o": [[b, e] for _, b, e, _ in own], "e": [[b, e] for _, _, b, e, _ in others]})
+    return (f'<section class="jb yb" id="your-bill" aria-label="Your monthly bill at {name}">'
+            f'<p class="jb-f" id="yb-f" hidden><label for="yb-n">How many people do you pay?</label>'
+            f'<input id="yb-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="{n}"></p>'
+            f'<div class="tw"><table><thead><tr><th scope="col">{name} plan</th><th scope="col"><span class="yb-h">{n} people</span>, a month</th></tr></thead>'
+            f'<tbody id="yb-t">{body}</tbody></table></div>'
+            f'<p class="jb-s">Listed base fee plus the fee per person, before add-ons and offers, read {read}.</p></section>\n',
+            f'<section class="jb yb" id="others-bill" aria-label="The same number of people at other providers">'
+            f'<p class="yb-l">The same <span class="yb-h">{n} people</span> at other providers, a month:</p><ul class="yb-o" id="yb-o">'
+            + "".join(f'<li><a href="{u}">{o}</a> <span>{money(b + e * n)}</span></li>' for o, u, b, e, _ in others)
+            + f'</ul><p class="jb-s">A to Z: the lowest listed plan that files federal and state payroll taxes, before add-ons and offers. '
+              f'<a id="yb-c" href="{BASE}payroll-cost-calculator/">Every plan with its source</a>.</p></section>\n'
+              f"<script>window.YB={data};</script>\n<script>{BILL_JS}</script>\n")
+
+
+BILL_JS = (
+    '(function(){var d=document,R=window.YB,g=function(i){return d.getElementById(i)},n=g("yb-n"),T=g("yb-t"),O=g("yb-o"),C=g("yb-c"),tm,sent=false;if(!R||!n)return;'
+    'var q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),A=[].slice.call(O.querySelectorAll("a")).concat(C),H=A.map(function(a){return a.getAttribute("href")});'
+    'if(q&&+q[1]>0&&+q[1]<1001)n.value=+q[1];g("yb-f").hidden=false;'
+    'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
+    'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,s=function(r){return ok?m(r[0]+r[1]*c):"\\u2013"};'
+    '[].forEach.call(d.querySelectorAll(".yb-h"),function(e){e.textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people"});'
+    'R.o.forEach(function(r,i){T.rows[i].cells[1].textContent=s(r)});R.e.forEach(function(r,i){O.children[i].lastChild.textContent=s(r)});'
+    'A.forEach(function(a,i){a.setAttribute("href",H[i]+(ok?"?people="+c:""))})}'
+    'n.addEventListener("input",function(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","bill_used",{people:+n.value})}},1500)});draw()})();')
+
+
 JAN_BOX_JS = (
     '(function(){var d=document,R=window.JB,g=function(i){return d.getElementById(i)},n=g("jb-n"),f=g("jb-f"),T=g("jb-t"),go=g("jb-go"),tm,sent=false;if(!R||!n)return;'
-    'var k=new Date(Date.now()-162e5).toISOString().slice(0,10),D=["January 8","January 15"],q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),to=go&&go.getAttribute("href");'     # 11:30 PM EST, as LAST_DAYS_JS
+    'var k=new Date(Date.now()-162e5).toISOString().slice(0,10),D=["January 8","January 15"],q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),to=go&&go.getAttribute("href"),P=T?[].map.call(T.rows,function(r){return r.cells[2].firstChild.getAttribute("href")}):[];'     # 11:30 PM EST, as LAST_DAYS_JS
     'if(q&&+q[1]>0&&+q[1]<1001)n.value=+q[1];'
     'function day(s){return(s.slice(5,7)==="12"?"December ":"January ")+(+s.slice(8))}'
     'function open(a){return a.filter(function(x){return x>=k}).sort()}'
@@ -3523,7 +3634,7 @@ JAN_BOX_JS = (
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,x=R.map(function(r){return r[1]+r[2]*c}),lo=Math.min.apply(null,x),hi=Math.max.apply(null,x);'
     'g("jb-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";g("jb-p").textContent=D[p];'
     'if(T){[].forEach.call(f.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",+b.value===p?"true":"false")});'
-    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);tr.cells[2].firstChild.textContent=ok?m(x[i]):"\\u2013"})}'
+    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);var a=tr.cells[2].firstChild;a.textContent=ok?m(x[i]):"\\u2013";a.setAttribute("href",P[i]+(ok?"?people="+c:""))})}'
     'else{g("jb-w").textContent=when(all(p));g("jb-m").textContent=ok?m(lo)+" to "+m(hi):"\\u2013";go.setAttribute("href",ok?to.replace("#","?people="+c+"#"):to)}}'
     'function used(){clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","january_used",{people:+n.value,first_payday:D[p]})}},1500)}'
     'n.addEventListener("input",function(){draw();used()});'

@@ -4,6 +4,7 @@ seo_title: Patriot Software pricing {{n:year}}: what does it cost a month?
 slug: patriot-payroll-cost
 type: question
 dated: reading
+opening: answer
 checked: 2026-12-04
 description: Patriot Software pricing per month in {{n:year}}: what its own pages showed on {{pday:patriot,plan}} for each plan, any offer and the fees outside the plan price.
 ---

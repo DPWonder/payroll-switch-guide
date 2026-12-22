@@ -12,7 +12,9 @@ On {{n:priceday}}, the newest price reading, {{range:listed}}; this calculator a
 
 ## Work out the listed monthly price for your number of people {#work-it-out}
 
-{{when:..2027-01-08|Starting with a new provider in January? For a first payday on January 8, the last day to start falls {{jan:8}}: [the day for each provider](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+{{when:..2026-12-31|Starting with a new provider in January? For a first payday on January 8, the last day to start falls {{jan:8}}: [the day for each provider](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+
+}}{{when:2027-01-01..2027-01-08|Starting with a new provider in January? For a first payday on January 15, the last day to start falls {{jan:15}}: [the day for each provider](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
 
 }}{{calc}}
 

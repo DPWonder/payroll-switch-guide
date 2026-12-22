@@ -4,10 +4,11 @@ seo_title: How much does ADP payroll cost per month in {{n:year}}?
 slug: adp-payroll-cost
 type: question
 dated: reading
+opening: answer
 checked: 2026-12-04
 description: ADP pricing per month in {{n:year}}: what ADP's own pages showed on {{pday:adp,plan}} for each plan, any offer and the fees outside the plan price.
 ---
-On {{pday:adp,roll_price}}, ADP's own pages showed a monthly price for two of its payroll products and none for RUN Powered by ADP, its payroll for 1-49 employees: [Roll by ADP](https://www.rollbyadp.com/pricing) was $59 per month plus $7 per employee, and [ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), for a single employee, started at $500 per year, which its page calls approximately $42 per month (read {{pday:adp,owner_only_plan}}). RUN's four packages showed no dollar price on [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read {{pday:adp,pricing_page}}); each has a "Get Pricing" button, so a RUN price comes from an ADP quote.
+ADP shows no price for RUN Powered by ADP, its payroll for 1 to 49 employees; a RUN price comes from an ADP quote ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read {{pday:adp,pricing_page}}). Roll by ADP, its separate app, lists $59 a month plus $7 per employee ([Roll's pricing page](https://www.rollbyadp.com/pricing), read {{pday:adp,roll_price}}), and ADP for One, for a single employee, starts at $500 a year ([ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), read {{pday:adp,owner_only_plan}}). {{bill:adp}}
 
 ## How much does ADP payroll cost per month, product by product?
 

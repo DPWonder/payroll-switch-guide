@@ -3,9 +3,11 @@
 Source: https://payrollswitchguide.com/surepayroll-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, SurePayroll's own [pricing page](https://www.surepayroll.com/pricing) showed these prices: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Full Service payroll + SureHR: $49/month base + $7/month per employee. SureHR (employment-law tools) is subject to eligibility. No Tax Filing: $20/month base + $4/month per employee. The customer files and deposits payroll taxes itself. (That line is from [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 21, 2026.) All 4 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
+At its listed prices, SurePayroll costs $29 a month plus $7 per employee on Full Service, where it files the payroll taxes, or $20 plus $4 on No Tax Filing, where you file them yourself ([SurePayroll's pricing page](https://www.surepayroll.com/pricing), read December 21, 2026; [SurePayroll's switch page](https://www.surepayroll.com/switch), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-Each line below is dated and links the SurePayroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with SurePayroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+All 4 lines read from SurePayroll's pages about its plans and prices are in the table below, each with the day it was read.
+
+Each line below is dated and links the SurePayroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with SurePayroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). Cancelling it, notice and end fees: [How do I cancel SurePayroll, and is there a fee?](https://payrollswitchguide.com/cancel-surepayroll-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -122,7 +124,5 @@ Every line from SurePayroll above links the page of SurePayroll's it was read fr
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open SurePayroll's own pricing page](https://www.surepayroll.com/pricing). This is not a referral link. This site earns nothing if you use it.
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.

@@ -3,9 +3,9 @@
 Source: https://payrollswitchguide.com/patriot-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
+At its listed prices, Patriot Software costs $37 a month plus $5 per worker on Full Service Payroll, where Patriot files the payroll taxes, or $17 plus $4 on Basic Payroll, where you file them yourself ([Patriot Software's pricing page](https://www.patriotsoftware.com/pricing/), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-Each line below is dated and links the Patriot Software page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Patriot Software, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the Patriot Software page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Patriot Software, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Cancelling it, notice and end fees: [How do I cancel Patriot payroll, and is there a fee?](https://payrollswitchguide.com/cancel-patriot-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -105,8 +105,6 @@ Every line from Patriot Software above links the page of Patriot Software's it w
 - [Patriot Software: patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 The full HTML page at [https://payrollswitchguide.com/patriot-payroll-cost/](https://payrollswitchguide.com/patriot-payroll-cost/) has a disclosed Patriot Software referral link.
 

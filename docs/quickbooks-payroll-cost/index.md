@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee.
+At its regular prices, QuickBooks Payroll costs $50 a month plus $7 per employee on Workforce Payroll, $88 plus $13 on Workforce Premium and $134 plus $17 on Workforce Elite ([QuickBooks Payroll's pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
 ## How much does QuickBooks Payroll cost per month, plan by plan?
 
@@ -19,7 +19,7 @@ Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-F
 
 What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
-Each line below is dated and links the QuickBooks Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with QuickBooks Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the QuickBooks Payroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with QuickBooks Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). Cancelling it, notice and end fees: [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -130,7 +130,5 @@ Every line from QuickBooks Payroll above links the page of QuickBooks Payroll's 
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 This page is information, not tax, legal or payroll advice.

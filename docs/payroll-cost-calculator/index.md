@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
 Checked: 2026-12-22
 
-On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 21, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 ## Work out the listed monthly price for your number of people {#work-it-out}
 
@@ -11,6 +11,7 @@ Starting with a new provider in January? For a first payday on January 8, the la
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
+| [ADP](https://payrollswitchguide.com/adp-payroll-cost/): Roll by ADP | $59 base + $7 per person | $94 | $129 | $234 | [December 21, 2026](https://www.rollbyadp.com/pricing) |
 | [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 21, 2026](https://buddypunch.com/pricing/) |
 | [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 21, 2026](https://buddypunch.com/payroll/) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://gusto.com/product/pricing) |
@@ -27,6 +28,7 @@ Starting with a new provider in January? For a first payday on January 8, the la
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 21, 2026](https://www.surepayroll.com/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://www.surepayroll.com/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 21, 2026](https://www.waveapps.com/payroll) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -36,8 +38,9 @@ For each plan that a provider lists on its own pricing page as a monthly base fe
 
 The calculator shows only plans whose own pricing page lists a monthly base fee plus a fee per person. Out of the 19 payroll providers this site reads, these are not shown, and why:
 
-- **No dollar price on the pages this site reads:** ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate one.
-- **A dollar price, but not as a monthly base fee plus a fee per person:** Deel, Paychex, Remote, Rippling, Toast Payroll and Wave Payroll. Their plan lines (a "starting at" price, a price for one person, a plan for contractors only, or a different form) are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+- **ADP is shown with one product only:** Roll by ADP. The packages of RUN, its payroll for 1 to 49 employees, show no price.
+- **No dollar price on the pages this site reads:** Paycom, Paycor, Paylocity and TriNet. This site does not estimate one.
+- **A dollar price, but not as a monthly base fee plus a fee per person:** Deel, Paychex, Remote, Rippling and Toast Payroll. Their plan lines (a "starting at" price, a price for one person, a plan for contractors only, or a different form) are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## How the calculator works
 
@@ -67,7 +70,7 @@ Accountants, bookkeepers and anyone writing for small employers may show this ca
 
 ### How much does payroll cost per employee each month?
 
-At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
+At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 21, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
 
 ### Do payroll providers charge a base fee?
 

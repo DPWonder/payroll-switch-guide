@@ -4,6 +4,7 @@ seo_title: Justworks pricing {{n:year}}: how much does it cost per month?
 slug: justworks-payroll-cost
 type: question
 dated: reading
+opening: answer
 checked: 2026-12-04
 description: Justworks pricing per month in {{n:year}}: what Justworks's own pages showed on {{pday:justworks,plan}} for each plan, any offer and the fees outside the plan price.
 ---
