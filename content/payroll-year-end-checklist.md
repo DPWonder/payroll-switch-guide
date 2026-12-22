@@ -85,7 +85,7 @@ The last day to send the first payroll of 2027 at a new provider is on [Is it to
 
 {{when:..2027-02-01|## What if payday falls on Friday, January 1, 2027? {#payday-january-1}
 
-January 1 is a bank holiday, so direct deposit cannot arrive that day ([Federal Reserve](https://www.federalreserve.gov/aboutthefed/k8.htm), read {{oday:bank_holidays_2027,0}}). It comes on Thursday, December 31, or on Monday, January 4, and that decides the tax year: paid on December 31 it goes on the 2026 Form W-2, paid in January on the 2027 form, even for work done in December ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Gusto, and Square at four-day speed or with instant payments, move the payday to December 31 by themselves; Paycor's table moves it to January 4; Paychex does not say; at the other five the employer has to act. Some states require pay on the business day before ([ADP](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day)).
+January 1 is a bank holiday, so direct deposit cannot arrive that day ([Federal Reserve](https://www.federalreserve.gov/aboutthefed/k8.htm), read {{oday:bank_holidays_2027,0}}). It comes on Thursday, December 31, or on Monday, January 4, and that decides the tax year: paid on December 31 it goes on the 2026 Form W-2, paid in January on the 2027 form, even for work done in December ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Gusto, and Square at four-day speed or with instant payments, move the payday to December 31 by themselves; Paycor's table moves it to January 4; Paychex and QuickBooks tell you to send payroll early and do not say whether the payday moves; at the other four the employer has to act. Some states require pay on the business day before ([ADP](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day)).
 
 {{when:..2026-12-31|For money on December 31, send payroll by [the days in the table above](#last-day-2026-payroll), also where the payday moves by itself. "One day earlier than usual" can come a day short, because December 25 is a bank holiday too.}}
 
@@ -94,10 +94,10 @@ January 1 is a bank holiday, so direct deposit cannot arrive that day ([Federal 
 | ADP (RUN) | No, you change it | To pay the business day before, adjust the check date ([ADP](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day)) |
 | Gusto | Yes, to December 31 | The payday moves to the business day before ([pay schedules](https://support.gusto.com/article/100758806100000/add-change-or-remove-a-pay-schedule-for-admins)) |
 | OnPay | No, you change it | Change the check date to December 31; submit by December 25 at a 4-day turnaround, December 29 at 2-day ([New Year's Day](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027)) |
-| Patriot Software | No, you change it | Paid the next banking day, January 4†, unless you pay one day earlier ([bank holidays](https://help.patriotsoftware.com/en/articles/15383363-patriot-direct-deposit-bank-holidays)). Auto Payroll plans its run around bank holidays; whether the payday moves is not stated ([Auto Payroll](https://help.patriotsoftware.com/en/articles/15383477-how-to-set-up-and-manage-auto-payroll)) |
-| Paychex | Not stated | Many businesses pay on December 31 instead; that counts toward 2026 Forms W-2 ([2027 calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar)) |
+| Patriot Software | No, you change it | Paid the next banking day, January 4†, unless you pay one day earlier ([bank holidays](https://help.patriotsoftware.com/en/articles/15383363-patriot-direct-deposit-bank-holidays)). For Auto Payroll, whether the payday moves is not stated ([Auto Payroll](https://help.patriotsoftware.com/en/articles/15383477-how-to-set-up-and-manage-auto-payroll)) |
+| Paychex | Not stated; process it early | On a federal holiday, process payroll early ([year-end planning](https://www.paychex.com/articles/payroll-taxes/year-end-payroll-benefits-planning)). Many businesses pay on December 31 instead; that counts toward 2026 Forms W-2 ([2027 calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar)) |
 | Paycor | Yes, to January 4 by its table | January 4 is marked recommended; earlier or later is a setting (Pay Settings, Paygroups) ([holiday dates](https://www.paycor.com/holiday-paycheck-processing-dates/)). Its 2027 calendar says to plan it for December 31 ([calendar](https://www.paycor.com/resource-center/guides-white-papers/payroll-calendar-templates/)) |
-| QuickBooks Payroll | Not stated; you send it earlier | Sent early, the money is there the business day before. The date the paycheck carries is not stated ([holidays](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US)) |
+| QuickBooks Payroll | Not stated; send it early | Sent early, the money is there the business day before ([holidays](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US)). The pay date decides the W-2: December 31, 2026 is the 2026 form, January 1, 2027 the 2027 form ([Intuit, December 10](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/why-don-t-my-w-2-and-941-match-top-year-end-payroll-questions-for-quickbooks-workforce-377605)) |
 | Square Payroll | Yes, to December 31, at four-day speed or with instant payments | At two-day speed, and for contractor payments, submit one day early yourself ([payment schedule](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule)) |
 | SurePayroll | No, you send it earlier | Paid the next business day unless payroll is processed early, a full week early if monthly ([bank holidays](https://www.surepayroll.com/resources/article/what-is-a-bank-holiday)) |
 
@@ -128,7 +128,7 @@ Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 1
 - {{official:w2_efile_threshold,0}}
 - {{official:w2_filing,1}}
 
-More on each W-2 date is on [When are W-2s due for 2026 wages?](/when-are-w2s-due/)
+Each W-2 date: [When are W-2s due for 2026 wages?](/when-are-w2s-due/)
 
 ## FUTA and state unemployment at year-end
 
@@ -136,7 +136,7 @@ More on each W-2 date is on [When are W-2s due for 2026 wages?](/when-are-w2s-du
 - {{official:futa_wage_base,1}}
 - {{official:state_payroll_taxes,0}}
 
-The FUTA rate and wage base are on [What is FUTA tax, and how much does an employer pay?](/what-is-futa-tax/)
+More on [What is FUTA tax, and how much does an employer pay?](/what-is-futa-tax/)
 
 ## What changes for 2027
 
@@ -145,14 +145,14 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 - {{official:pub15_2027,0}}
 - {{official:deposit_basics,0}}
 
-Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). The 2027 wage base is on [What is the Social Security wage base for 2027?](/social-security-wage-base-2027/) The 2026 rates are on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
+Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). 2027 wage base: [What is the Social Security wage base for 2027?](/social-security-wage-base-2027/) 2026 rates: [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
 
 ## Records to keep after year-end
 
 - {{official:records_keep,0}}
 - {{official:records,1}}
 
-What they include, and how long each kind is kept: [How long do I have to keep payroll records?](/how-long-to-keep-payroll-records/)
+What they include, and for how long: [How long do I have to keep payroll records?](/how-long-to-keep-payroll-records/)
 
 ## If the payroll provider changes at year-end
 
@@ -161,15 +161,15 @@ The IRS pages read give the same due dates whoever prepares the forms, and the e
 - {{official:employer_stays_liable,0}}
 - {{official:eftps_verify,0}}
 
-Which provider files the 2026 forms after a switch is in each provider's own words on [Who files the W-2s if I switch payroll at year-end?](/who-files-w2s-if-i-switch-payroll/) The timing of a January 1 start is on [When do I have to switch payroll to start on January 1?](/when-to-switch-payroll-to-start-january-1/), and what to save from the old system is on [What reports do I need from my old payroll provider?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+Which provider files the 2026 forms after a switch: [Who files the W-2s if I switch payroll at year-end?](/who-files-w2s-if-i-switch-payroll/) The timing of a January 1 start: [When do I have to switch payroll to start on January 1?](/when-to-switch-payroll-to-start-january-1/). What to save from the old system: [What reports do I need from my old payroll provider?](/what-reports-do-i-need-from-my-old-payroll-provider/)
 
 ## Who should not switch now
 
-The IRS pages read give no later date for an employer that changes payroll providers at year-end. They point to these cases:
+The IRS pages read give no later date for a change at year-end. They point to these cases:
 
 - An employer changing providers in December or January that has no written answer on which provider files the 2026 Forms W-2, the fourth-quarter Form 941 and the 2026 Form 940.
-- An employer that has not checked, with its own EFTPS access, that the 2026 deposits were made. How to check is on [How do I check payroll taxes were paid when I switch?](/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
-- Anyone unsure what a change does to their own filings: ask your accountant first.
+- An employer that has not checked, with its own EFTPS access, that the 2026 deposits were made. See [How do I check payroll taxes were paid when I switch?](/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
+- Anyone unsure what a change does to their filings: ask your accountant first.
 
 ## Quick answers
 
