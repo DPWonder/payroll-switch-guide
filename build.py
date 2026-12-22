@@ -2644,6 +2644,27 @@ def is_google_noindex(pg):
     return str(pg.get("google_noindex", "")).strip().lower() in ("true", "yes", "1") and not is_noindex(pg)
 
 
+def recheck_rows(pages):
+    """[(address, date)] for sitemap-recheck.xml: the pages we hid from Google that it has not visited since
+    (google-recheck.csv: slug, hidden_on). On 2026-12-21 that was 32 of 39, some still held as they were on December 3, so
+    hiding them had changed nothing for Google yet. Google's John Mueller (2019, seroundtable.com/404-sitemaps-google-removal-26926.html):
+    hide the pages, then list them in a temporary sitemap with the day they changed, so Google knows to look again. Handed in
+    by hand in Search Console and named nowhere else (not in robots.txt), so no other search engine is asked. The date is the
+    later of the day it was hidden and the day its words last changed. owner/tools/index_watch.py counts Google's visits and
+    says when the list can go; delete google-recheck.csv and the file goes with it."""
+    f = ROOT / "google-recheck.csv"
+    if not f.exists():
+        return []
+    by = {p["slug"]: p for p in pages}
+    out = []
+    with f.open(newline="") as fh:
+        for r in csv.DictReader(fh):
+            p = by.get(r["slug"])
+            if p and (is_noindex(p) or is_google_noindex(p)):      # a page brought back to Google drops out by itself
+                out.append((f"{SITE}{p['slug']}/", max(r["hidden_on"], p["modified"], key=datetime.fromisoformat)))
+    return out
+
+
 def is_noindex(pg):
     """Front matter `noindex: true` (outside audit, 2026-12-05): a page that is mostly the same rows as other pages stays
     reachable and readable but is kept out of search indexes, the sitemap, urls.txt, llms.txt and the blocks under pages,
@@ -2871,6 +2892,10 @@ AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* sid
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body, box = switchbox_split(calc_html(planner_html(to_html(pg["body"]))))
+    if "<!--paste-->" in body:
+        head, tail = body.split("<!--paste-->", 1)
+        i = head.rfind('<div class="tw">')
+        body = head[:i] + '<div class="tw-d">' + head[i:].rstrip() + "</div>\n" + paste_box(pg["body"], url) + tail
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -2903,7 +2928,9 @@ def page_html(pg, published, modified=None):
     home = pg["slug"] == "index"
     if not nf and not home and kind in ASK_KINDS:     # V: the one-press box where the quick answers end
         if not pg.get("cta") and body.lstrip().startswith("<p>"):   # the one-line Yes/No under the opening, where missing
-            body = body.replace("</p>", "</p>\n" + box + yes_no_html(url), 1)
+            c = body.find("<script>window.CALC=")          # the calculator page: after the tool, not between the reader and its box (2026-12-21)
+            c = body.find("</script>", body.find("</script>", c) + 9) + 9 if c >= 0 else body.find("</p>") + 4
+            body = body[:c] + "\n" + box + yes_no_html(url) + body[c:]
         q = body.find('id="quick-answers"')
         n = body.find("<h2", q) if q >= 0 else -1
         n = n if n >= 0 else body.find('<h2 id="sources">')
@@ -2982,7 +3009,7 @@ def page_html(pg, published, modified=None):
 <p class="strap">{e(STRAP)}</p>
 </div></header>
 <nav class="sections" aria-label="Sections"><div class="wrap">
-<a href="{BASE}#providers">Providers</a><a href="{BASE}#questions">Questions</a><a href="{BASE}payroll-prices-today/">Prices today</a><a href="{BASE}offers/">Offers</a><a href="{BASE}how-we-check-facts/">How we check facts</a>
+<a href="{BASE}#providers">Providers</a><a href="{BASE}#questions">Questions</a><a href="{BASE}payroll-prices-today/">Prices today</a><a href="{BASE}offers/">Offers</a><a href="{BASE}payroll-cost-calculator/">Calculator</a><a href="{BASE}how-we-check-facts/">How we check</a>
 </div></nav>
 <main class="wrap" id="main">
 <div class="head">
@@ -3028,9 +3055,87 @@ def updated_html(pg, modified):
     return f' Page updated <time datetime="{stamp(modified)}">{long(day)}</time>.' if day else ""
 
 
+# ---------------------------------------------------------------- the copy button under a payday table (owner, 2026-12-21)
+# For the bookkeeper or editor who wants to pass the January dates on: <!--paste--> under a payday table becomes a button that
+# copies its last two paydays, ready for an email, a newsletter or a web page, with the provider's own page and the day it was
+# read under each date. Made from the page's own table, so the two cannot differ. Undo: take <!--paste--> out of the page.
+PASTE = re.compile(r"((?:^\|.*\n)+)\n*<!--paste-->\n*", re.M)
+# which of the sources in a row's "times" cell speak of the bank step and which of the payroll step (0 = the first one)
+PASTE_SRC = {"Gusto": ([1], [0]), "OnPay": ([1, 2], [0]), "Patriot Software": ([0], [0]), "QuickBooks Payroll": ([1], [0]),
+             "Square Payroll": ([2], [0, 1]), "SurePayroll": ([1], [0])}
+PASTE_COUNT = {"Gusto": 2, "OnPay": 3, "Patriot Software": 2, "QuickBooks Payroll": 2, "Square Payroll": 3, "SurePayroll": 2}
+
+
+def paste_rows(body):
+    """([payday, payday], [(provider, [(first step, its last day or days, last day to send payroll)], bank pages, payroll pages)], the day read)."""
+    m = PASTE.search(body)
+    lines = [[c.strip() for c in ln.strip().strip("|").split("|")] for ln in m.group(1).strip().splitlines()]
+    cols = [i for i, c in enumerate(lines[0]) if c.startswith("Payday")][-2:]
+    times = next(i for i, c in enumerate(lines[0]) if c.startswith("Times"))
+    read = re.search(r"All pages in the table were read (\w+ \d+, \d{4})", body).group(1)
+    rows = []
+    for c in lines[2:]:
+        name = re.match(r"\[([^\]]+)\]", c[0]).group(1)
+        src = re.findall(r"\(\[source\]\((https?://[^)\s]+)\)\)", c[times])
+        if len(src) != PASTE_COUNT[name]:
+            raise SystemExit(f"copy button: {name} has {len(src)} sources in the payday table, expected {PASTE_COUNT[name]}; set PASTE_SRC again")
+        steps = []
+        for i in cols:
+            ds = re.findall(r"(?:December|January) \d+", c[i])
+            if len(ds) not in (2, 3):
+                raise SystemExit(f"copy button: cannot read {name}'s dates in {c[i]!r}")
+            steps.append(("Apply for direct deposit by" if name.startswith("Patriot") else "Start the bank check by", ds[:-1], ds[-1]))
+        rows.append((name, steps, [src[k] for k in PASTE_SRC[name][0]], [src[k] for k in PASTE_SRC[name][1]]))
+    return [lines[0][i].replace("Payday ", "") + ", 2027" for i in cols], rows, read
+
+
+def paste_box(body, url):
+    days, rows, read = paste_rows(body)
+    here = url + "?utm_source=table"
+    iso = lambda s: f"{2026 if s.startswith('December') else 2027}-{1 if s.startswith('January') else 12:02d}-{int(s.split()[1]):02d}"
+    day = lambda s: f'<b data-d="{iso(s)}">{s}</b>'
+    # two dates: Patriot's review of a direct deposit application takes 5 to 7 business days, and the table gives both
+    span = lambda ds, f=day: f(ds[0]) if len(ds) == 1 else f"{f(ds[0])} if its review takes 7 business days, {f(ds[1])} if it takes 5"
+    link = lambda us, w: " and ".join(f'<a href="{html.escape(u)}" rel="noopener">{w if i == 0 else "more"}</a>' for i, u in enumerate(us))
+    cell = "border:1px solid #bbb;padding:8px 10px;text-align:left;vertical-align:top"
+    small = "font-size:12px;color:#555"
+    tr, tx = [], []
+    for name, steps, bank, pay in rows:
+        srcs = (f"{name}'s own page: {link(bank, 'both times')}" if bank == pay else
+                f"{name}'s own pages: {link(bank, 'bank check')}, {link(pay, 'payroll')}")
+        tr.append(f'<tr><th scope="row" style="{cell}">{name}</th>' + "".join(
+            f'<td style="{cell}">{w} {span(ds)}<br>Send payroll by {day(p)}<br><span style="{small}">{srcs}, read {read}</span></td>' for w, ds, p in steps) + "</tr>")
+        tx.append(f"{name}: " + "; ".join(f"payday {d.split(', ')[1]}: {w[0].lower() + w[1:]} {span(ds, str)}, send payroll by {p}" for d, (w, ds, p) in zip(days, steps))
+                  + f".\n{name}'s own page{'' if len(set(bank + pay)) == 1 else 's'}, read {read}:\n" + "\n".join(dict.fromkeys(bank + pay)))
+    title = "Last dates for the first January 2027 payday, by payroll provider"
+    note = ("Counted back from each payday at the longest time each provider's own page gives, with weekends, December 25 and January 1 left out. "
+            "Bank and payroll steps only; the whole setup can take longer. ADP, Paychex and Rippling are not listed: the pages read do not say how "
+            "many days before payday a new customer has to send payroll.")
+    out = (f'<p style="margin:0 0 8px"><b>{title}</b></p><table style="border-collapse:collapse;font-size:14px;line-height:1.45"><thead><tr><th scope="col" style="{cell}">Provider</th>'
+           + "".join(f'<th scope="col" style="{cell}">Payday {d}</th>' for d in days) + "</tr></thead><tbody>" + "".join(tr) + "</tbody></table>"
+           f'<p style="margin:8px 0 0;{small}">{note} Source: <a href="{here}">Payroll Switch Guide</a>.</p>')
+    text = title + "\n\n" + "\n\n".join(tx) + f"\n\n{note}\nSource: Payroll Switch Guide, {here}\n"
+    return ('<section class="cp" id="copy-table" aria-label="Copy this table">'
+            '<p><b>Passing this on to clients or readers?</b> Copy the January 8 and 15 dates into an email, a newsletter or a web page. Each date '
+            'comes with the provider\'s own page and the day we read it. Free to use; please keep the source line.</p>'
+            '<p class="cp-b"><button type="button" class="btn btn--sec" id="cp-b" hidden>Copy the table</button> <span id="cp-s" role="status" aria-live="polite"></span></p>'
+            f'<details id="cp-d"><summary>See what you paste</summary><div class="cp-t" id="cp-t" data-text="{html.escape(text)}">{out}</div></details></section>\n'
+            "<script>(function(){var d=document,b=d.getElementById('cp-b'),t=d.getElementById('cp-t'),s=d.getElementById('cp-s'),x=d.getElementById('cp-d');if(!b||!t)return;b.hidden=false;"
+            "var n=new Date(),z=function(v){return('0'+v).slice(-2)},k=n.getFullYear()+'-'+z(n.getMonth()+1)+'-'+z(n.getDate());"
+            "t.querySelectorAll('[data-d]').forEach(function(e){if(e.getAttribute('data-d')<k)e.insertAdjacentText('afterend',' (passed)')});"
+            "function done(ok){s.textContent=ok?'Copied. Paste it where you write.':'Your browser did not allow it: select the table below and copy it.';"
+            "if(!ok)x.open=true;else if(typeof window.gtag==='function')window.gtag('event','table_copied',{page_path:location.pathname,transport_type:'beacon'})}"
+            "function old(){x.open=true;var r=d.createRange(),g=window.getSelection(),ok=false;r.selectNodeContents(t);g.removeAllRanges();g.addRange(r);"
+            "try{ok=d.execCommand('copy')}catch(e){}g.removeAllRanges();done(ok)}"
+            "var e=t.closest('section').previousElementSibling;while(e&&e.tagName!=='H2')e=e.previousElementSibling;"
+            "if(e&&!location.hash&&/[?&]utm_source=(letter|table)\\b/.test(location.search))e.scrollIntoView();"
+            "b.addEventListener('click',function(){var c=navigator.clipboard;if(c&&c.write&&window.ClipboardItem){c.write([new ClipboardItem({"
+            "'text/html':new Blob([t.innerHTML],{type:'text/html'}),'text/plain':new Blob([t.getAttribute('data-text')],{type:'text/plain'})})]).then(function(){done(true)},old)}else old()})})();</script>\n")
+
+
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
@@ -3275,6 +3380,10 @@ def main():
     urls = [(SITE if p["slug"] == "index" else f"{SITE}{p['slug']}/", p["modified"]) for p in pages if not is_noindex(p)]     # G: lastmod follows the words
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
+    again = recheck_rows(pages)
+    if again:
+        (OUT / "sitemap-recheck.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                                 + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in again) + "</urlset>\n")
     (ROOT / "urls.txt").write_text("\n".join(u for u, _ in urls) + "\n")
     (ROOT / "changed-urls.txt").write_text("\n".join(changed) + ("\n" if changed else ""))
     # data copies

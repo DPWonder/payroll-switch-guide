@@ -213,6 +213,22 @@ footer a:hover{text-decoration:underline}
 .pl-cta .btn{padding:11px 16px 10px;font-size:12px}
 @media(max-width:600px){.pl-name{font-size:20px}.pl-said{font-size:15.5px}}
 
+/* the copy button under a payday table: what is pasted shows on white, as it will in an email */
+.tw-d th,.tw-d td{min-width:112px;padding-right:14px}
+.tw-d thead th{white-space:normal}
+.tw-d td:last-child{min-width:190px}
+.cp{margin:18px 0 24px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:14px 0 12px;font:15px/1.5 var(--sans)}
+.cp p{margin:0 0 10px}
+.cp .btn{padding:12px 16px 11px;font-size:12px;border:0;border-radius:0;cursor:pointer;min-height:44px}
+.cp .btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cp .btn[hidden]{display:none}
+.cp-b span{margin-left:10px;color:var(--soft)}
+.cp summary{cursor:pointer;font-weight:600;padding:6px 0}
+.cp-t{background:#fff;color:#141412;padding:12px;margin:8px 0 4px;border:1px solid var(--rule);overflow-x:auto}
+.cp-t table{min-width:520px;margin:0}
+.cp-t th{text-transform:none;letter-spacing:0;font-size:14px;color:#141412;background:#fff}
+@media(max-width:600px){.cp-b .btn{width:100%}.cp-b span{display:block;margin:8px 0 0}}
+
 /* the date-and-cost box near the top of cited pages (switchbox.js): two small questions side by side, one under the other on a phone */
 .sb{margin:22px 0 28px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:16px 0 18px}
 .sb-on{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}

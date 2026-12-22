@@ -8,10 +8,9 @@ The full text of 5 pages, one after another. Every page: https://payrollswitchgu
 
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 17, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
-
-Type how many people you pay in a month. For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
 
 ## Work out the listed monthly price for your number of people
 
@@ -36,6 +35,8 @@ Type how many people you pay in a month. For each plan that a provider lists on 
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 9, 2026](https://www.surepayroll.com/switch) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
 
 ## Providers that are not in this calculator
 

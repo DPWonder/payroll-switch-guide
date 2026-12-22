@@ -10,11 +10,11 @@ description: Type how many people you pay and see each payroll provider's listed
 ---
 On {{n:priceday}}, the newest price reading, {{range:listed}}; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked]({{site}}data/pricing-history.csv)).
 
-Type how many people you pay in a month. For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
-
 ## Work out the listed monthly price for your number of people
 
 {{calc}}
+
+For each plan that a provider lists on its own pricing page as a monthly base fee plus a fee for each person paid, the calculator shows that plan's listed monthly price for that many people: the base fee plus the per-person fee times the number of people. These are the prices the providers list on their own pages on the day each row was read, before taxes, add-ons and any quote. Rows are in alphabetical order by provider, not by price; this is a list, not a ranking. This page is information, not tax, legal or payroll advice; ask the provider for a written quote and your accountant about your own case.
 
 ## Providers that are not in this calculator
 

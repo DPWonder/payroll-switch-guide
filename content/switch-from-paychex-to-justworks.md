@@ -4,6 +4,7 @@ slug: switch-from-paychex-to-justworks
 type: question
 dated: reading
 checked: 2026-12-02
+google_noindex: true
 description: What Paychex's own pages say about leaving it, and what Justworks's own pages say about switching to it: notice, records, setup, timing and W-2s.
 ---
 On {{pday:paychex,leaving_notice_or_fees}}, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:paychex,leaving_notice_or_fees}}

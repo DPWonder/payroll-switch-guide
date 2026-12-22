@@ -624,6 +624,24 @@ if "--built" in sys.argv:
     nf = (docs / "404.html").read_text() if (docs / "404.html").exists() else ""
     if 'rel="canonical"' in nf or 'og:url' in nf or "index.md" in nf or 'content="noindex"' not in nf or "ld+json" in nf:
         problems.append("404.html: must be noindex, with no canonical, og:url, Markdown link or JSON-LD")
+    # the temporary sitemap for Google alone (google-recheck.csv): only pages hidden from Google, and named to no crawler
+    again = (docs / "sitemap-recheck.xml").read_text() if (docs / "sitemap-recheck.xml").exists() else ""
+    if (ROOT / "google-recheck.csv").exists() and not again:
+        problems.append("google-recheck.csv is there but docs/sitemap-recheck.xml was not built")
+    for u in re.findall(r"<loc>([^<]+)</loc>", again):
+        f = docs / u[len(build.SITE):] / "index.html"
+        if not f.exists() or 'content="noindex,follow"' not in f.read_text()[:12000]:
+            problems.append(f"sitemap-recheck.xml lists a page that is not hidden from Google: {u}")
+    if re.search(r"<lastmod>(?![^<]*T\d\d:\d\d:\d\d[+-]\d\d:\d\d<)", again) or "sitemap-recheck" in (docs / "robots.txt").read_text():
+        problems.append("sitemap-recheck.xml: a date has no time and zone, or robots.txt names it")
+    # the copy button (<!--paste-->) is there where a page asks for it, with every provider of the table in it
+    for p in pages:
+        if "<!--paste-->" in p["body"]:
+            h = (docs / p["slug"] / "index.html").read_text()
+            box = re.search(r'<section class="cp".*?</section>', h, re.S)
+            want = len(build.PASTE.search(p["body"]).group(1).strip().splitlines()) - 2
+            if not box or box.group(0).count('<th scope="row"') != want or "<!--paste-->" in h or "sponsored" in box.group(0):
+                problems.append(f"{p['slug']}: the copy button is missing or does not hold the {want} providers of its table")
     # sitemap dates carry a time zone and every page listed in llms.txt points at a Markdown copy that was built
     if re.search(r"<lastmod>(?![^<]*T\d\d:\d\d:\d\d[+-]\d\d:\d\d<)", sm):
         problems.append("sitemap.xml: a lastmod has no time and zone")
