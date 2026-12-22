@@ -4,12 +4,30 @@ seo_title: How much notice do payroll providers need to cancel?
 slug: payroll-provider-cancellation-notice
 type: question
 dated: reading
-checked: 2026-12-07
+checked: 2026-12-22
 description: The notice period and contract terms 19 payroll providers' own pages and terms state for cancelling: 90, 60 or 30 days, or none named. Dated and linked.
 ---
 On December 9, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 9, 2026).
 
 A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
+
+## If I give notice today, when can my payroll contract end?
+
+Type the day your written notice goes in, and the table counts the days each provider's own terms or annual report ask for. At Rippling, Toast or TriNet's HR Platform, type the last day of your contract term too: the line under the table gives the last day for notice there.
+
+| Provider | Notice, at least | Notice on December 23, 2026 runs until |
+|---|---|---|
+| ADP (RUN) | 30 days ([terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos)) | January 22, 2027 |
+| Paychex | 30 days, generally ([report](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf)) | January 22, 2027 |
+| Paycom | 30 days, many clients ([report](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf)) | January 22, 2027 |
+| Paycor | 60 days, unless agreed otherwise ([terms](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)) | February 21, 2027 |
+| Remote | 90 days, Payroll Services ([terms](https://remote.com/policy/terms-of-service)) | March 23, 2027 |
+
+<!--notice-box-->
+
+The five in the table and Rippling, Toast and TriNet were read on December 22, 2026. The days are calendar days; look in your own contract for when notice counts as received, and for a different number of days. The renewal terms of Rippling, Toast and TriNet are linked under "Notice periods named on the providers' own pages". The dates you type stay in your browser. Whether a new provider can be ready by then: [the switch planner](/switch-planner/).
+
+## How do I cancel at my provider?
 
 What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page:
 
@@ -19,10 +37,10 @@ For a January 1 start see [When do I have to switch payroll to start on January 
 
 ## Notice periods named on the providers' own pages
 
-- **90 days before the service ends:** Remote, for Payroll Services. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 7, 2026.
-- **60 days:** Paycor's General Terms (effective May 2025) ask for sixty days' advance written notice unless the customer's agreement says otherwise. Source: [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 5, 2026.
-- **30 days:** ADP RUN's terms (at least 30 days' prior written notice); Roll by ADP's FAQ (30 days' notice to cancel); and Paychex's 2026 annual report, which says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. Sources: [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026; [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026; [Paychex: 2026 annual report (PDF)](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 5, 2026.
-- **30 days before a term renews:** Rippling (notice of non-renewal before the subscription term ends), Toast (its order and Merchant Agreement renew for one-year periods after the first term; stated for the POS contract) and TriNet's HR Platform and HR Plus (not the PEO). Sources: [Rippling: legal terms](https://app.rippling.com/legal), [Toast support: terms of service](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) and [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 7, 2026.
+- **90 days before the service ends:** Remote, for Payroll Services. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 22, 2026.
+- **60 days:** Paycor's General Terms (effective May 2025) ask for sixty days' advance written notice unless the customer's agreement says otherwise, sent the way Paycor's account closure form guide says; fees are not prorated. Source: [Paycor: General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 22, 2026.
+- **30 days:** ADP RUN's terms (at least 30 days' prior written notice); Roll by ADP's FAQ (30 days' notice to cancel); and Paychex's 2026 annual report, which says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice; and Paycom's 2025 annual report, which says many of its clients can cancel for any or no reason with 30 days' prior written notice. Sources: [ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 22, 2026; [Roll by ADP: FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026; [Paychex: 2026 annual report (PDF)](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) and [Paycom: 2025 annual report (PDF)](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
+- **30 days before a term renews:** Rippling (written notice of non-renewal before the subscription term ends; deactivating the account does not end the agreement), Toast (its order and Merchant Agreement renew after the first term for one-year periods or the period set in the order; notice alone is not enough, Toast's own cancellation process has to be completed too; stated for the POS contract) and TriNet's HR Platform and HR Plus (not the PEO). Sources: [Rippling: legal terms](https://app.rippling.com/legal), [Toast support: terms of service](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal) and [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 22, 2026.
 - **Set in the customer's own papers:** Paychex HR PEO (the written notice set in the signature packet). TriNet's PEO contract, Paylocity's Subscription Services Agreement and Paycom's client agreement were not on a public page; Deel's payroll terms could not be read.
 - **No notice period named on the pages read:** Gusto, OnPay, Patriot Software, Wave Payroll, Square Payroll, SurePayroll, QuickBooks Payroll, Justworks Payroll and Buddy Punch.
 

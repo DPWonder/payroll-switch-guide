@@ -848,6 +848,25 @@ if "--built" in sys.argv:
                 if (js.group(2).count("gtag(") != 1 or 'window.gtag("event",k,{every:e.value})' not in js.group(2)
                         or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|sessionStorage|cookie|<form", js.group(2) + box.group(0))):
                     problems.append(f"{url_}: the calendar's script sends or keeps more than how often the reader pays")
+        if "<!--notice-box-->" in p["body"]:              # the reader's own notice dates: the example days are counted again here from the table's own days
+            url_ = f"/{p['slug']}/"
+            h = (docs / p["slug"] / "index.html").read_text()
+            box, js = re.search(r'<section class="jb pc" id="notice-box".*?</section>', h, re.S), re.search(r"<script>(\(function\(\)\{var d=document,g=function\(i\)\{return d\.getElementById\(i\)\},a=g\(\"nb-d\"\).*?)</script>", h, re.S)
+            if not box or not js or "sponsored" in box.group(0) or h.count('id="notice-box"') != 1:
+                problems.append(f"{url_}: the box for the reader's notice dates is missing, doubled or holds a partner link")
+            else:
+                from datetime import datetime as dt_, timedelta as td_
+                day_ = lambda x: dt_.strptime(x, "%B %d, %Y")
+                rows_ = [[re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)] for r in re.findall(r"<tr>.*?</tr>", box.group(0), re.S)]
+                start_ = day_(re.search(r"Notice on (\w+ \d+, \d{4}) runs until", rows_[0][2]).group(1))
+                for r_ in rows_[1:]:
+                    if day_(r_[2]) != start_ + td_(days=int(r_[1].split()[0])):
+                        problems.append(f"{url_}: {r_[0]}: {r_[1]} from {start_:%B %-d, %Y} is not {r_[2]}")
+                x_, y_ = (day_(re.search(rf'id="nb-{k}">([^<]+)<', box.group(0)).group(1)) for k in "xy")
+                if len(rows_) != 6 or x_ - y_ != td_(days=30) or "y=z-30*D" not in js.group(1):
+                    problems.append(f"{url_}: the notice table lost a row, or the day before a term ends is counted wrong")
+                if js.group(1).count("gtag(") != 1 or 'window.gtag("event","notice_used")' not in js.group(1) or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|cookie", js.group(1)):
+                    problems.append(f"{url_}: the script for notice dates sends or keeps the reader's dates")
         if "<!--w2-forms-->" in p["body"]:                # year-end form fees for the reader's own number: worked out again from the page's own table
             url_ = f"/{p['slug']}/"
             h = (docs / p["slug"] / "index.html").read_text()

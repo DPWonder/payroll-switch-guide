@@ -3126,6 +3126,10 @@ def page_html(pg, published, modified=None):
         body = body.replace("<!--first-year-->", first_year_box(), 1)
     if "<!--w2-forms-->" in body:
         body = body.replace("<!--w2-forms-->", w2_forms_box(), 1)
+    if "<!--notice-box-->" in body:
+        head, tail = body.split("<!--notice-box-->", 1)
+        i = head.rfind('<div class="tw">')
+        body = head[:i] + notice_box(head[i:].rstrip()) + tail
     if "<!--from-box-->" in body:
         body = body.replace("<!--from-box-->", from_box(pg["provider"]), 1)
     if "<!--paycheck-->" in body:
@@ -4105,6 +4109,35 @@ def w2_forms_box():
             f"<script>{W2_JS.replace('YEARLY', json.dumps(W2_YEARLY[1:])).replace('MAILED', json.dumps([f for _, f in W2_MAILED]))}</script>\n")
 
 
+# "When can my payroll contract end?" (AI desk, 2026-12-22). <!--notice-box--> stands under the table on /payroll-provider-cancellation-notice/ only. The days
+# of notice are read out of the table's second column, so a term stands once; the reader's two dates stay in the browser. No partner link.
+NOTICE_DAY, NOTICE_TERM_END, NOTICE_RENEW = date(2026, 12, 23), date(2027, 1, 31), 30
+
+
+def notice_box(table):
+    by = NOTICE_TERM_END - timedelta(days=NOTICE_RENEW)
+    return ('<section class="jb pc" id="notice-box" aria-label="Your own notice dates">'
+            f'<div class="jb-f" id="nb-f" hidden><p><label for="nb-d">Day your written notice goes in</label><input id="nb-d" type="date" value="{NOTICE_DAY.isoformat()}"></p>'
+            f'<p><label for="nb-e">Last day of your term (Rippling, Toast, TriNet)</label><input id="nb-e" type="date" value="{NOTICE_TERM_END.isoformat()}"></p></div>'
+            '<style>#nb-t th,#nb-t td{white-space:normal}#nb-t td:last-child{min-width:92px}</style>'
+            f'<div class="tw-n" id="nb-t">{table}</div>'
+            f'<p class="jb-a" id="nb-a" aria-live="polite">Rippling, Toast and TriNet\'s HR Platform count back from the end of a term instead: for a term whose last day is <b id="nb-x">{long(NOTICE_TERM_END.isoformat())}</b>, '
+            f'notice at least {NOTICE_RENEW} days ahead goes in by <b id="nb-y">{long(by.isoformat())}</b><span id="nb-z"></span>. Toast also asks you to complete its own cancellation process.</p></section>\n'
+            f"<script>{NOTICE_JS.replace('RENEW', str(NOTICE_RENEW))}</script>\n")
+
+
+NOTICE_JS = (
+    '(function(){var d=document,g=function(i){return d.getElementById(i)},a=g("nb-d"),e=g("nb-e"),T=g("nb-t").querySelector("table"),D=864e5,tm,sent=false;if(!a||!e||!T)return;'
+    'var M=["January","February","March","April","May","June","July","August","September","October","November","December"],n=new Date(),now=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate());'
+    'function day(x){return/^20\\d\\d-\\d\\d-\\d\\d$/.test(x.value)?Date.parse(x.value):NaN}'
+    'function say(t){var o=new Date(t);return isNaN(t)?"\\u2013":M[o.getUTCMonth()]+" "+o.getUTCDate()+", "+o.getUTCFullYear()}'
+    'function draw(){var s=day(a),z=day(e),y=z-RENEW*D;T.tHead.rows[0].cells[2].textContent=isNaN(s)?"Pick the day above":"Notice on "+say(s)+" runs until";'
+    '[].forEach.call(T.tBodies[0].rows,function(r){r.cells[2].textContent=say(s+parseInt(r.cells[1].textContent,10)*D)});'
+    'g("nb-x").textContent=say(z);g("nb-y").textContent=say(y);g("nb-z").textContent=y<now?" (that day has passed)":""}'
+    'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent){sent=true;if(typeof window.gtag==="function")window.gtag("event","notice_used")}},1500)}'
+    'a.value=new Date(now).toISOString().slice(0,10);a.addEventListener("input",used);e.addEventListener("input",used);g("nb-f").hidden=false;draw()})();')
+
+
 W2_JS = (
     '(function(){var d=document,n=d.getElementById("w2-n"),a=d.getElementById("w2-a"),c=d.getElementById("w2-c"),Y=YEARLY,M=MAILED,tm,sent=false;if(!n||!a)return;'
     'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
@@ -4216,7 +4249,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
