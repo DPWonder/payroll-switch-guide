@@ -63,21 +63,19 @@ Paycor is now a standalone business unit of Paychex, Inc.; Paycor customers stay
 
 Article advises checking old contract for notice requirements and early termination fees and keeping access to export historical data. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
 
-## What Paycor charges, as its pricing page showed on December 15, 2026
+## What Paycor charges, as its pricing page showed on December 21, 2026
 
-Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price). Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 15, 2026.
+Basic: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Paycor plan, offer and fee outside the plan price: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
 
 ## Any offer Paycor states for new or switching customers
 
-Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+50% off for the first 6 months for new customers, on the page for businesses with under 50 employees. The page calls it a limited-time offer and shows no price beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026.
 
-Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers still showing (confirmed Dec 11). No end date stated on page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 11, 2026.
-
-Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+Marked 'Some Restrictions Apply'. No end date and no full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -132,11 +130,12 @@ Paycor's own page, read December 9, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) (read December 9, 2026)
 - [Paycor: paycor.com/paychex-acquisition](https://www.paycor.com/paychex-acquisition/) (read December 9, 2026)
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 9, 2026)
-- [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 9, 2026)
+- [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 21, 2026)
 - [Paycor: paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/) (read December 9, 2026)
 - [Paycor: paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (read December 9, 2026)
 - [Paycor: support.paycor.com/s/article/Paycor-Account-Closure-Form-...](https://support.paycor.com/s/article/Paycor-Account-Closure-Form-A-Customer-s-Guide) (read December 7, 2026)
 - [Paycor: paycor.com/partners/cpas](https://www.paycor.com/partners/cpas/) (read December 9, 2026)
+- [Paycor: paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-K...](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

@@ -81,7 +81,7 @@ Related companies seen on Paychex's pages: SurePayroll is described as a Paychex
 
 Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Paychex plan, offer and fee outside the plan price: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/)
 
@@ -91,7 +91,7 @@ Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Par
 
 Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year. Source: [paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection), read December 9, 2026.
 
-Six-month free payroll promotion running through 12/31/2026 for new payroll clients. Conditions: 1-49 employees; select an eligible package (Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced, Complete); process first payroll during Promotion Period (6/1/2026-12/31/2026); continue payroll 12 consecutive months. Free months applied as credits in months 4-9. Cannot be combined with other offers. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
+Six months of free payroll, as credits in months 4 to 9, for new payroll clients with 1 to 49 employees that choose an eligible package in the promotion period, June 1 to December 31, 2026, and process payroll for 12 consecutive months. The terms put the first payroll 'on or before 6/25/2027' and also 'during the Promotion Period', and do not say which of the two dates counts. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
 
 CPA-referral offer: credit is the client's actual first-month fees or $2,500, whichever is less. Guarantee refund is capped at fees paid in the first six months or $5,000, whichever is less; written request by end of month six; client must be ending that service. No end date stated. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
 

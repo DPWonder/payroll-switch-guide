@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-switching-data/
 Checked: 2026-12-21
 
-On December 21, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 15 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
+On December 21, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
 Yes: the readings behind this site are free to download as plain CSV files that open in any spreadsheet. Every row carries the provider's own words in short, the date the page was read and the address of that page, so each figure can be checked at its source. The files are rewritten whenever the pages are read again. They are information, not tax, legal or payroll advice, and they are not a ranking: a provider's own statement is not a measurement, and plans differ in what they include.
 
@@ -12,7 +12,7 @@ Yes: the readings behind this site are free to download as plain CSV files that 
 - [Switch times, setup cost, offers and prices (CSV)](https://payrollswitchguide.com/data/switch-times-offers-prices.csv): one short file with the facts asked about most. Columns: provider, fact, value, date_read, source_url.
 - [Every provider reading (CSV)](https://payrollswitchguide.com/data/provider-facts.csv): every fact read from each provider's own pages, including switching steps, data needed, mid-year switches, W-2s and leaving. Columns: date_read, provider, topic, field, value, url.
 - [Price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv): each provider's published plan prices and offers, one reading a day, kept from the first reading on.
-- [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): what a provider's pricing or offer page showed differently from the reading before.
+- [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026: before, after, and both days.
 - [Official facts (CSV)](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state agency pages say about switching payroll, with links.
 
 The facts may be reused freely with credit to https://payrollswitchguide.com/ (Creative Commons Attribution 4.0). Where a provider's page is silent, the files say so rather than leave the row out. Dated snapshots of the files are archived on [Zenodo, DOI 10.5281/zenodo.24948452](https://doi.org/10.5281/zenodo.24948452), so a citation can point to a fixed copy. The dataset is also described in the EUDAT B2SHARE catalogue ([DOI 10.23728/b2share.9deq2-1n879](https://doi.org/10.23728/b2share.9deq2-1n879)). The same files are also on [Hugging Face](https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts), updated whenever the readings change.

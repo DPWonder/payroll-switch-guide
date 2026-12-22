@@ -3,11 +3,11 @@
 Source: https://payrollswitchguide.com/square-payroll-cost/
 Checked: 2026-12-21
 
-On December 17, 2026, Square Payroll's own [pricing page](https://squareup.com/us/en/payroll/pricing) showed these prices: Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown). Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09. (That line is from [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 11, 2026.) All 5 lines read from Square Payroll's pages about its plans and prices are in the table below, each with the day it was read.
+On December 21, 2026, Square Payroll's own [pricing page](https://squareup.com/us/en/payroll/pricing) showed these prices: Full-service payroll: $35/month base + $6/month per person paid. Contractor-only payroll: $6/month per person paid (no base fee shown).
 
 Each line below is dated and links the Square Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Square Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-Switching to Square Payroll: [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). Cancelling it, notice and end fees: [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Square Payroll: [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). Cancelling it, notice and end fees: [How do I cancel Square Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-square-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Square Payroll's plans and prices, in its own terms: Full-service payroll and Contractor-only payroll
 
@@ -15,30 +15,18 @@ Switching to Square Payroll: [How do I switch to Square Payroll, and what does i
 
 | Plan and price, as Square Payroll's page showed it | Read | Source |
 |---|---|---|
-| Full-service payroll: $35/month base + $6/month per person paid. | December 17, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
-| Contractor-only payroll: $6/month per person paid (no base fee shown). | December 17, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
-| Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09. | December 11, 2026 | [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) |
-| Full-service payroll: $35/mo + $6 monthly fee per person paid. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) |
-| Contractor-only payroll: $6/mo per person paid (no base fee). Confirmed unchanged from 2026-12-09. | December 15, 2026 | [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) |
+| Full-service payroll: $35/month base + $6/month per person paid. | December 21, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
+| Contractor-only payroll: $6/month per person paid (no base fee shown). | December 21, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
 
 ## How has Square Payroll's published price changed?
 
-This site has read Square Payroll's pages on 11 days, from December 2, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
-
-- December 15, 2026: now shown (plan): Full-service payroll: $35/month base + $6/month per person paid
-- December 15, 2026: now shown (plan): Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Full-service payroll: $35/mo + $6 monthly fee per person paid. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Contractor-only payroll: $6/month per person paid (no base fee shown)
-- December 15, 2026: now shown (plan): Contractor-only payroll: $6/mo per person paid (no base fee). Confirmed unchanged from 2026-12-09.
-- December 15, 2026: no longer shown (confirmed): Full-service payroll: $35/mo + $6/person. Contractors only: $6/mo per person. Unchanged.
+This site has read Square Payroll's pages on 12 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Square Payroll states
 
-**Limited-time price.** No limited-time or promotional price shown. Confirmed unchanged from 2026-12-09. Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 15, 2026.
-
-Not stated: no price on the page is marked as limited-time or introductory. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
+**Limited-time price.** Not stated: no price on the page is marked as limited-time or introductory. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
 
 **Offer for new or switching customers.** Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 9, 2026.
 
@@ -70,7 +58,7 @@ The customer does the setup in Square Dashboard and supplies the prior payroll h
 
 Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 9, 2026.
 
-2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
+On Square's own community event page, a featured guest's reply of November 14, 2024 says there are no fees for onboarding or switching. It is a community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
 
 Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -80,19 +68,13 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Square Payroll's own pages that name a fee per employee, per person or per worker, as read.
 
-Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 17, 2026.
+Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
 
-Contractor-only payroll: $6/month per person paid (no base fee shown). Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 17, 2026.
-
-Full-service payroll: $35/mo + $6 monthly fee per person paid. Contractor-only: $6/mo per person paid. Confirmed unchanged from 2026-12-09. Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 11, 2026.
-
-Full-service payroll: $35/mo + $6 monthly fee per person paid. Confirmed unchanged from 2026-12-09. Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 15, 2026.
-
-Contractor-only payroll: $6/mo per person paid (no base fee). Confirmed unchanged from 2026-12-09. Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 15, 2026.
+Contractor-only payroll: $6/month per person paid (no base fee shown). Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
 
 At the listed rate, Square Payroll's listed base fee plus its per-person fee comes to:
 
-- **Full-service payroll** ($35 base + $6 per person): 5 people $65, 10 people $95, 25 people $185 a month. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 17, 2026.
+- **Full-service payroll** ($35 base + $6 per person): 5 people $65, 10 people $95, 25 people $185 a month. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
 
 These lines add up Square Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -106,15 +88,13 @@ The customer does the setup in Square Dashboard and supplies the prior payroll h
 
 Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 9, 2026.
 
-2024 Square Community event page: a reply dated 11-14-2024 from Ryan_M (shown as the event's featured guest, labelled Alumni) says there are no fees for onboarding or switching. A community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
+On Square's own community event page, a featured guest's reply of November 14, 2024 says there are no fees for onboarding or switching. It is a community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
 
 ### Is there a free trial or discount on Square Payroll right now?
 
 What Square Payroll's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** No limited-time or promotional price shown. Confirmed unchanged from 2026-12-09. Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 15, 2026.
-
-Not stated: no price on the page is marked as limited-time or introductory. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
+**Limited-time price.** Not stated: no price on the page is marked as limited-time or introductory. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
 
 **Offer for new or switching customers.** Not stated: no free months, discount, waived fee or credit for new or switching customers is shown on the Square Payroll home page (also checked: pricing, features and small-business pages). Source: [squareup.com/us/en/payroll](https://squareup.com/us/en/payroll), read December 9, 2026.
 
@@ -131,7 +111,7 @@ Not stated (no general offer shown). Square's affiliate terms (last updated Janu
 Every line from Square Payroll above links the page of Square Payroll's it was read from. The pages read:
 
 - [Square Payroll: squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) (read December 9, 2026)
-- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 11, 2026)
+- [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 9, 2026)

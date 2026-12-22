@@ -3,11 +3,11 @@
 Source: https://payrollswitchguide.com/remote-payroll-cost/
 Checked: 2026-12-21
 
-On December 9, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 12 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
+On December 21, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 6 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Remote page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Remote, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-Switching to Remote: [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). Cancelling it, notice and end fees: [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Remote: [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). Cancelling it, notice and end fees: [How do I cancel Remote Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-remote-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Remote.com pricing, plan by plan, in Remote's own terms
 
@@ -15,43 +15,16 @@ Switching to Remote: [How do I switch to Remote, and what does it need from my o
 
 | Plan and price, as Remote's page showed it | Read | Source |
 |---|---|---|
-| Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor. | December 9, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09. | December 11, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Global Payroll: starting at $19/employee/month. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| PEO (US): starting at $99/employee/month. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Employer of Record: starting at $599/employee/month for annual contracts. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Contractor Management: starting at $29/contractor/month. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [remote.com/pricing](https://remote.com/pricing) |
-| Contractor of Record: starting at $325/contractor/month. Confirmed unchanged from 2026-12-09. | December 15, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. | December 21, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. | December 21, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. | December 21, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee. | December 21, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company. | December 21, 2026 | [remote.com/pricing](https://remote.com/pricing) |
+| Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor. | December 21, 2026 | [remote.com/pricing](https://remote.com/pricing) |
 
 ## How has Remote's published price changed?
 
-This site has read Remote's pages on 11 days, from December 2, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
-
-- December 17, 2026: now shown (plan): PEO (US): starting at $99 per employee/month
-- December 17, 2026: now shown (plan): Global Payroll: starting at $19 employee per month
-- December 17, 2026: now shown (plan): Employer of Record: starting at $599 employee per month, for annual contracts
-- December 17, 2026: now shown (plan): Contractor of Record: starting at $325 contractor per month
-- December 17, 2026: now shown (plan): Contractor Management: starting at $29 contractor per month
-- December 17, 2026: now shown (plan): Contractor Management Plus: starting at $99 contractor per month; $100,000 indemnity per contractor
-- December 17, 2026: now shown (offer): Remote will reimburse up to $500 per employee to help offset switching costs.
-- December 15, 2026: now shown (plan): Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included.
-- December 15, 2026: now shown (plan): PEO (US): starting at $99/employee/month. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Global Payroll: starting at $19/employee/month. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity.
-- December 15, 2026: now shown (plan): Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Employer of Record: starting at $599/employee/month for annual contracts. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity.
-- December 15, 2026: now shown (plan): Contractor of Record: starting at $325/contractor/month. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor.
-- December 15, 2026: now shown (plan): Contractor Management: starting at $29/contractor/month. Confirmed unchanged from 2026-12-09.
-- December 15, 2026: now shown (plan): Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee.
-- December 15, 2026: now shown (plan): Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company.
-- December 15, 2026: now shown (offer): Remote says it will reimburse up to $500 per employee to help offset switching costs.
+This site has read Remote's pages on 12 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. No offer changed either.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -59,13 +32,11 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** Not stated. No price on the page is marked as limited-time or promotional. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
 
-**Offer for new or switching customers.** Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
+**Offer for new or switching customers.** Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
 
-**Terms of the offer.** Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
-
-Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 9, 2026.
+**Terms of the offer.** Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -97,19 +68,11 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Remote's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
 
-Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
+Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
 
-Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
+Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
 
-Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
-
-Global Payroll: $19/employee/month. EOR: $599/employee/month. Contractor Management: $29/contractor/month. Confirmed unchanged from 2026-12-09. Source: [remote.com/pricing](https://remote.com/pricing), read December 11, 2026.
-
-Global Payroll: starting at $19/employee/month. Confirmed unchanged from 2026-12-09. Source: [remote.com/pricing](https://remote.com/pricing), read December 15, 2026.
-
-PEO (US): starting at $99/employee/month. Confirmed unchanged from 2026-12-09. Source: [remote.com/pricing](https://remote.com/pricing), read December 15, 2026.
-
-Employer of Record: starting at $599/employee/month for annual contracts. Confirmed unchanged from 2026-12-09. Source: [remote.com/pricing](https://remote.com/pricing), read December 15, 2026.
+Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
 
 ### Does Remote have hidden fees or a setup fee?
 
@@ -131,13 +94,11 @@ What Remote's own pages showed on the day they were read. An offer can end or ch
 
 **Limited-time price.** Not stated. No price on the page is marked as limited-time or promotional. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
 
-**Offer for new or switching customers.** Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
+**Offer for new or switching customers.** Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
 
-**Terms of the offer.** Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
-
-Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 9, 2026.
+**Terms of the offer.** Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 ## Sources
 
@@ -146,8 +107,7 @@ Every line from Remote above links the page of Remote's it was read from. The pa
 - [Remote: remote.com/pricing](https://remote.com/pricing) (read December 9, 2026)
 - [Remote: remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization) (read December 9, 2026)
 - [Remote: remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll) (read December 9, 2026)
-- [Remote: remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr) (read December 9, 2026)
-- [Remote: support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for) (read December 9, 2026)
+- [Remote: remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr) (read December 21, 2026)
 - [Remote: support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote) (read December 9, 2026)
 - [Remote: support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work) (read December 9, 2026)
 - [Remote: remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service) (read December 9, 2026)

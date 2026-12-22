@@ -7,7 +7,7 @@ On December 9, 2026, TriNet's own [pricing page](https://www.trinet.com/peo/pric
 
 Each line below is dated and links the TriNet page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with TriNet, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-Switching to TriNet: [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). Cancelling it, notice and end fees: [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to TriNet: [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). Cancelling it, notice and end fees: [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## TriNet's plans and prices, in its own terms
 
@@ -19,11 +19,7 @@ Switching to TriNet: [How do I switch to TriNet, and what does it need from my o
 
 ## How has TriNet's published price changed?
 
-This site has read TriNet's pages on 9 days, from December 3, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
-
-- December 17, 2026: now shown (plan): No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price.
-- December 17, 2026: now shown (plan): No list prices: page says TriNet does not publish standard list pricing; flat PEPM fee set in a quote (illustration: 20 employees at $150 PEPM = $3,000/month, marked as an example).
-- December 17, 2026: no longer shown (confirmed): No list prices: flat PEPM admin fee, never % of payroll; pricing depends on size, industry, location. Quote via 3-step process.
+This site has read TriNet's pages on 9 days, from December 3, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price was shown to a visitor on any of them.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -31,7 +27,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** TriNet's pages read on December 21, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-**Offer for new or switching customers.** Not stated for customers. The referrals page no longer shows the Nov 16-Dec 4 referrer promotion; it shows $100 per worksite employee (up to $15,000) plus a $100 Visa gift card for a referral completing a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 17, 2026.
+**Offer for new or switching customers.** Not stated for customers. TriNet's referrals page names a reward for the person who refers a business: $100 per worksite employee (up to $15,000), plus a $100 Visa gift card when the referred business completes a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 21, 2026.
 
 Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -71,7 +67,7 @@ What TriNet's own pages showed on the day they were read. An offer can end or ch
 
 **Limited-time price.** TriNet's pages read on December 21, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
-**Offer for new or switching customers.** Not stated for customers. The referrals page no longer shows the Nov 16-Dec 4 referrer promotion; it shows $100 per worksite employee (up to $15,000) plus a $100 Visa gift card for a referral completing a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 17, 2026.
+**Offer for new or switching customers.** Not stated for customers. TriNet's referrals page names a reward for the person who refers a business: $100 per worksite employee (up to $15,000), plus a $100 Visa gift card when the referred business completes a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 21, 2026.
 
 ## Sources
 
@@ -79,7 +75,7 @@ Every line from TriNet above links the page of TriNet's it was read from. The pa
 
 - [TriNet: trinet.com/peo/pricing](https://www.trinet.com/peo/pricing) (read December 9, 2026)
 - [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 9, 2026)
-- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 17, 2026)
+- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 21, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 

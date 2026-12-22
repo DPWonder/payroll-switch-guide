@@ -30,33 +30,32 @@ The full text of every page is also in 18 files of under 200 KB each, listed und
 ## Data files
 
 - [All provider readings (CSV)](https://payrollswitchguide.com/data/provider-facts.csv): one row per fact, with the provider's page and the date read.
-- [Price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv): each provider's published plan prices, one reading a day.
+- [Price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv): each provider's published plan prices and offers, each with the day it was read.
 - [Official facts (CSV)](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state pages say, with links.
 - [Switch times, offers and prices (CSV)](https://payrollswitchguide.com/data/switch-times-offers-prices.csv): each provider's stated switch or setup time, offer and price in one table, dated and linked.
-- [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): every change in a published price or offer since the reading before.
-- [Price and offer changes (RSS)](https://payrollswitchguide.com/feed.xml): one item each time a provider's own page shows a new price or offer, dated.
+- [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026, with both days.
+- [Price and offer changes (RSS)](https://payrollswitchguide.com/feed.xml): one item for each listed price or offer that changed, dated.
 - [Prices by provider (JSON)](https://payrollswitchguide.com/data/prices-by-provider.json): each provider's published plan prices as its own page showed them, with the date read and the link.
 - [Offers today (JSON)](https://payrollswitchguide.com/data/offers-today.json): each offer for new or switching customers a provider's own page stated, with terms, date read and link.
-- [Price and offer change log (JSON)](https://payrollswitchguide.com/data/price-changes.json): every change in a published price or offer, newest first, with date_observed, old_value, new_value and the provider's page.
+- [Price and offer change log (JSON)](https://payrollswitchguide.com/data/price-changes.json): each listed price or offer that changed, newest first, with date_observed, old_value, new_value and the provider's page.
 
 ## Prices at a glance (from each provider's own published page)
 
-- Gusto: Simple: $49/month base + $7/month per person (basic payroll in one state) (read 2026-12-17, https://gusto.com/product/pricing). [Full pricing](https://payrollswitchguide.com/gusto-payroll-cost/index.md)
+- Gusto: Simple: $49/month base + $7/month per person (basic payroll in one state) (read 2026-12-21, https://gusto.com/product/pricing). [Full pricing](https://payrollswitchguide.com/gusto-payroll-cost/index.md)
 - Paychex: Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The... (read 2026-12-21, https://www.paychex.com/payroll/compare-payroll-solutions). [Full pricing](https://payrollswitchguide.com/paychex-payroll-cost/index.md)
-- QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee (read 2026-12-16, https://quickbooks.intuit.com/payroll/pricing/). [Full pricing](https://payrollswitchguide.com/quickbooks-payroll-cost/index.md)
-- Rippling: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small... (read 2026-12-15, https://www.rippling.com/solutions/small-businesses). [Full pricing](https://payrollswitchguide.com/rippling-payroll-cost/index.md)
-- OnPay: Payroll Essentials (the one base plan): $49/month base + $6/month per worker (read 2026-12-15, https://onpay.com/payroll/software/costs-pricing/). [Full pricing](https://payrollswitchguide.com/onpay-payroll-cost/index.md)
-- Justworks: Payroll: $50/month base fee + $8/month per employee (read 2026-12-17, https://www.justworks.com/pricing). [Full pricing](https://payrollswitchguide.com/justworks-payroll-cost/index.md)
-- Square Payroll: Full-service payroll: $35/month base + $6/month per person paid (read 2026-12-17, https://squareup.com/us/en/payroll/pricing). [Full pricing](https://payrollswitchguide.com/square-payroll-cost/index.md)
-- Patriot Software: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its... (read 2026-12-15, https://www.patriotsoftware.com/pricing/). [Full pricing](https://payrollswitchguide.com/patriot-payroll-cost/index.md)
-- SurePayroll: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited (read 2026-12-17, https://www.surepayroll.com/pricing). [Full pricing](https://payrollswitchguide.com/surepayroll-payroll-cost/index.md)
-- Deel: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be... (read 2026-12-17, https://www.deel.com/pricing/). [Full pricing](https://payrollswitchguide.com/deel-payroll-cost/index.md)
-- Remote: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees... (read 2026-12-17, https://remote.com/pricing). [Full pricing](https://payrollswitchguide.com/remote-payroll-cost/index.md)
-- Paycor: Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price). (read 2026-12-15, https://www.paycor.com/plans-pricing/small-business/). [Full pricing](https://payrollswitchguide.com/paycor-payroll-cost/index.md)
+- QuickBooks Payroll: Workforce Payroll: $50/month base + $7/month per employee (read 2026-12-21, https://quickbooks.intuit.com/payroll/pricing/). [Full pricing](https://payrollswitchguide.com/quickbooks-payroll-cost/index.md)
+- Rippling: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small... (read 2026-12-21, https://www.rippling.com/solutions/small-businesses). [Full pricing](https://payrollswitchguide.com/rippling-payroll-cost/index.md)
+- OnPay: Payroll Essentials (the one base plan): $49/month base + $6/month per worker (read 2026-12-21, https://onpay.com/payroll/software/costs-pricing/). [Full pricing](https://payrollswitchguide.com/onpay-payroll-cost/index.md)
+- Justworks: Payroll: $50/month base fee + $8/month per employee (read 2026-12-21, https://www.justworks.com/pricing). [Full pricing](https://payrollswitchguide.com/justworks-payroll-cost/index.md)
+- Square Payroll: Full-service payroll: $35/month base + $6/month per person paid (read 2026-12-21, https://squareup.com/us/en/payroll/pricing). [Full pricing](https://payrollswitchguide.com/square-payroll-cost/index.md)
+- Patriot Software: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its... (read 2026-12-21, https://www.patriotsoftware.com/pricing/). [Full pricing](https://payrollswitchguide.com/patriot-payroll-cost/index.md)
+- SurePayroll: Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited (read 2026-12-21, https://www.surepayroll.com/pricing). [Full pricing](https://payrollswitchguide.com/surepayroll-payroll-cost/index.md)
+- Deel: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be... (read 2026-12-21, https://www.deel.com/pricing/). [Full pricing](https://payrollswitchguide.com/deel-payroll-cost/index.md)
+- Remote: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees... (read 2026-12-21, https://remote.com/pricing). [Full pricing](https://payrollswitchguide.com/remote-payroll-cost/index.md)
 - TriNet: No list prices: page says TriNet does not publish standard list pricing (read 2026-12-17, https://www.trinet.com/peo/pricing). [Full pricing](https://payrollswitchguide.com/trinet-payroll-cost/index.md)
-- Wave Payroll: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) (read 2026-12-17, https://www.waveapps.com/payroll). [Full pricing](https://payrollswitchguide.com/wave-payroll-cost/index.md)
-- Toast Payroll: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a... (read 2026-12-16, https://pos.toasttab.com/pricing). [Full pricing](https://payrollswitchguide.com/toast-payroll-cost/index.md)
-- Buddy Punch: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month (read 2026-12-15, https://buddypunch.com/pricing/). [Full pricing](https://payrollswitchguide.com/buddy-punch-payroll-cost/index.md)
+- Wave Payroll: US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) (read 2026-12-21, https://www.waveapps.com/payroll). [Full pricing](https://payrollswitchguide.com/wave-payroll-cost/index.md)
+- Toast Payroll: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a... (read 2026-12-21, https://pos.toasttab.com/pricing). [Full pricing](https://payrollswitchguide.com/toast-payroll-cost/index.md)
+- Buddy Punch: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month (read 2026-12-21, https://buddypunch.com/pricing/). [Full pricing](https://payrollswitchguide.com/buddy-punch-payroll-cost/index.md)
 - Roll by ADP: Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other... (read 2026-12-21, https://www.rollbyadp.com/pricing). [Full pricing](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
 
 ## Core pages
@@ -106,10 +105,10 @@ The full text of every page is also in 18 files of under 200 KB each, listed und
 
 ## In-order switching guides
 
-- [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Leaving ADP: At least 30 days prior written notice. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
-- [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/index.md): Leaving Paychex: Generally 30 days' notice, per its 2026 annual report. Joining Gusto: Headline says less than seven days, and 'ready to go by your…
+- [How do I switch from ADP to Gusto, and how long does it take?](https://payrollswitchguide.com/switch-from-adp-to-gusto/index.md): Gusto's own pages give under seven days or a 14-day plan; ADP's RUN terms ask for 30 days' notice. What to have ready, and the last days for January 2027.
+- [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/index.md): Leaving Paychex: Generally 30 days' notice, per its 2026 annual report. Joining Gusto: Less than seven days, says the headline, and 'ready to go by…
 - [How do I switch from Paycom to Justworks?](https://payrollswitchguide.com/switch-from-paycom-to-justworks/index.md): Leaving Paycom: 30 days' notice for many clients, per its 2025 annual report. Joining Justworks: Payroll-only: as little as 30 minutes to set up the account…
-- [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/index.md): Leaving QuickBooks Payroll: Workforce Payroll, Premium or Elite: Intuit charges $150.00… Joining Gusto: Headline says less than seven days, and 'ready to go…
+- [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/index.md): Leaving QuickBooks Payroll: Workforce Payroll, Premium or Elite: Intuit charges $150.00… Joining Gusto: Less than seven days, says the headline, and 'ready to…
 - [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/index.md): Leaving ADP: At least 30 days prior written notice. Joining Buddy Punch: Company onboarding inside the account (Payroll > Company…
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/index.md): Leaving ADP: At least 30 days prior written notice. Joining Patriot Software: Patriot's blog guide says a switch can take a few days or…
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/index.md): Leaving ADP: At least 30 days prior written notice. Joining Rippling: Small businesses can be live for their first scheduled pay…
@@ -118,7 +117,7 @@ The full text of every page is also in 18 files of under 200 KB each, listed und
 ## Full text in parts
 
 - [The home page and about this site](https://payrollswitchguide.com/llms/start.txt)
-- [Read every day](https://payrollswitchguide.com/llms/daily.txt)
+- [Prices and offers, each with the day it was read](https://payrollswitchguide.com/llms/daily.txt)
 - [Questions about switching payroll (part 1 of 7)](https://payrollswitchguide.com/llms/questions.txt)
 - [Questions about switching payroll (part 2 of 7)](https://payrollswitchguide.com/llms/questions-2.txt)
 - [Questions about switching payroll (part 3 of 7)](https://payrollswitchguide.com/llms/questions-3.txt)

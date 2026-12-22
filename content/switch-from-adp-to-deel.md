@@ -47,7 +47,7 @@ The reports each provider asks for are listed together on [What reports do I nee
 
 {{pfacts:deel,who_does_setup_and_cost}}
 
-Deel's published plan prices, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+Deel's published plan prices, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ### How long Deel says a switch takes
 

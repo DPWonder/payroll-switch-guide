@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/
 Checked: 2026-12-21
 
-On December 21, 2026, 15 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 21, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -136,7 +136,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Rippling vs Paylocity: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paylocity/)
 - [Rippling vs QuickBooks Payroll: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-quickbooks-payroll/)
 - [How do I switch from ADP to Buddy Punch?](https://payrollswitchguide.com/switch-from-adp-to-buddy-punch/)
-- [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
+- [How do I switch from ADP to Gusto, and how long does it take?](https://payrollswitchguide.com/switch-from-adp-to-gusto/)
 - [How do I switch from ADP to Patriot Software?](https://payrollswitchguide.com/switch-from-adp-to-patriot-software/)
 - [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/)
 - [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/)
@@ -169,11 +169,11 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 - [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
 - [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)
 
-## Prices and offers, read every day
+## Prices and offers, each with the day it was read {#prices-and-offers-read-every-day}
 
-- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every published plan price, with each day's reading kept.
+- [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every published plan price, with the day it was read.
 - [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/) Only offers a provider states on its own page, with its terms and end date.
-- [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/) Every price and offer change, newest first: before, after, the day read and the provider's page.
+- [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/) Each listed price or offer that changed since December 2, 2026: before, after, the day it was seen and the provider's page.
 - [What would payroll cost each month for my number of employees?](https://payrollswitchguide.com/payroll-cost-calculator/) Type how many people you pay; each plan's listed base fee plus per-person fee, A to Z.
 
 ## What one provider charges {#costs}

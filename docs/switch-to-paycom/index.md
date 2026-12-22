@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-paycom/
 Checked: 2026-12-21
 
-On December 9 and 14, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
+On December 9, 14 and 21, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
 **How long a switch takes, from Paycom's own pages:** Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data. Every reading on timing, with its link, is under "How long Paycom says a switch takes" below.
 
@@ -59,13 +59,13 @@ Every provider on this: [Who files the W-2s if I switch payroll in December or J
 
 ## Other things Paycom's pages say about switching
 
-Article: an EIN change (acquisition/restructuring), not a provider change, causes two W-2s; state accounts must be assigned in the filing decision. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
+Paycom's article says a change of payroll provider does not by itself mean two W-2s: one employer, one EIN and one W-2 for the year, provided the year-to-date history moves over completely and reconciles. It says two W-2s come from a change of EIN in an acquisition or restructuring. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 21, 2026.
 
 ## What Paycom charges, as its pricing page showed on December 9, 2026
 
 No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 9, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Paycom plan, offer and fee outside the plan price: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/)
 

@@ -11,7 +11,7 @@ Each line below is dated and links the Remote page it came from; where a page wa
 
 Remote's pages cover payroll customers, its PEO, and employees hired through Remote. Each reading below names the service it is about. Amounts tied to ending an Order Form are not on the terms page; the reading says they would be in the customer's own Order Form.
 
-Switching to Remote: [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). Remote's price, read daily: [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/).
+Switching to Remote: [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). Remote's price, with the day it was read: [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/).
 
 ## How Remote says to cancel
 

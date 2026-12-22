@@ -9,7 +9,7 @@ Each line below is dated and links the Paycor page it came from; where a page wa
 
 Paycor publishes its General Terms and Conditions as a document on its own site, and the readings below are from it. The guide to its account closure form, which the terms point to, could not be read. A customer's own Order can change these terms, so the Order is the document to read beside them.
 
-Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Paycor's price, read daily: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/).
+Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Paycor's price, with the day it was read: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/).
 
 ## How Paycor says to cancel
 

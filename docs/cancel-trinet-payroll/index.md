@@ -11,7 +11,7 @@ Each line below is dated and links the TriNet page it came from; where a page wa
 
 TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so. What IRS pages and four PEOs' own pages, TriNet's among them, say about moving from one PEO to another is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 
-Switching to TriNet: [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). TriNet's price, read daily: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
+Switching to TriNet: [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). TriNet's price, with the day it was read: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
 
 ## How TriNet says to cancel
 

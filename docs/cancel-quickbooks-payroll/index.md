@@ -29,7 +29,7 @@ These steps are for QuickBooks Workforce, the online payroll, from [Intuit's hel
 
 Each line below is dated and links the QuickBooks Payroll page it came from; where a page was silent or could not be read, this page says so. Your own QuickBooks Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). QuickBooks Payroll's price, read daily: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/). The move from QuickBooks Payroll to Gusto is on [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/).
+Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). QuickBooks Payroll's price, with the day it was read: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/). The move from QuickBooks Payroll to Gusto is on [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/).
 
 ## How QuickBooks Payroll says to cancel
 

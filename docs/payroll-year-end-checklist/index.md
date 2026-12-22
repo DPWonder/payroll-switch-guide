@@ -1,11 +1,11 @@
 # What is on a payroll year-end checklist for 2026?
 
 Source: https://payrollswitchguide.com/payroll-year-end-checklist/
-Checked: 2026-12-07
+Checked: 2026-12-21
 
-On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, and the Form 940 instructions gave the same date for the 2026 Form 940, or February 10, 2027 if all FUTA tax was deposited when due ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
+The last day to send a payroll with a 2026 payday falls between December 22 and December 31, 2026, depending on the provider and the kind of run ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 4, 2026), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due.
 
-A payroll year-end is a short list of federal dates and checks: the last forms for 2026 wages, and the figures that change for 2027. This page gives each one as the IRS or SSA page states it, with the date it was read. It covers federal items only; state forms and dates come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+A payroll year-end is a short list of federal dates and checks: the last forms for 2026 wages, and the figures that change for 2027. This page gives each one as the IRS or SSA page states it, with the date it was read, and each provider's last day as its own page gives it. State forms and dates come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## The 2026 payroll year-end checklist, by date
 
@@ -29,6 +29,29 @@ The readings behind the table:
 - Form 944 is designed for employers with an annual employment tax liability of $1,000 or less and replaces the four quarterly Forms 941 with one annual return. An employer may not file it unless the IRS has notified it to do so. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
 The Form 941 instructions read on December 7, 2026 print no specific 2027 date for the fourth-quarter return; they give the rule above.
+
+## What is the last day to run payroll for 2026, by provider? {#last-day-2026-payroll}
+
+The payday decides the year, not the days worked: pay with a check date up to December 31, 2026 goes on the 2026 Form W-2 ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Direct deposit has to be sent days before that, so the last day depends on the provider. An employer leaving a provider at the end of the year needs that provider's day, bonuses included.
+
+| Provider | Last day to run a payroll with a 2026 payday | Adding or correcting 2026 pay in January | Source |
+|---|---|---|---|
+| [ADP](https://payrollswitchguide.com/switch-to-adp/) (RUN) | December 30 for a bonus payroll, with a check date by December 31, 2026 | Before January 1, when ADP starts producing W-2s | [ADP's year-end article](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) |
+| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 24 at 4-day speed, December 29 at 2-day, December 30 for next-day with approval or an expedite request | By January 3, also for an off-cycle payroll backdated into 2026; later changes may need amended forms | [Gusto's year-end dates](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) |
+| [Justworks Payroll](https://payrollswitchguide.com/switch-to-justworks/) | Each company's own day, at the top of its year-end task list | After that day a correction needs a Form W-2c | [Justworks Payroll's task list](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) |
+| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 22 for year-end bonus and supplemental runs | Not stated on the page read | [OnPay's year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | For a December 31, 2026 payday, by 8 PM ET: December 24 at 4 banking days, December 29 at 2, December 30 when funded ahead (counted by this site from Patriot's lead times) | Through its support, with a possible fee for each amended quarter; S corporation health premiums until January 10 | [Lead times](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options), [changes](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings), [S corp premiums](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update) |
+| [Paychex Flex](https://payrollswitchguide.com/switch-to-paychex/) | December 31, 4 PM local time, for changes; earlier if your first 2027 payroll is run before then | Not stated on the page read | [Paychex's tax and year-end page](https://go.paychex.com/tax-filing) |
+| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | December 29 | Reopening 2026 costs at least $750; the notice to keep the books open was due December 4, 2026 | [Paycor's year-end kit (PDF)](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 29 to 31 in QuickBooks Online, December 29 to 30 in Desktop, within your own direct deposit lead time | W-2 errors by January 3 in its final payroll checklist, by January 6 on its help page; the earlier day meets both | [Online](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US), [Desktop](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US), [final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548) |
+| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | Not stated as a December day | By January 6 (the third business day of the year): every 2026 payment submitted and recorded | [Square's W-2 page](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s) |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | The last business day before year end is its practical cutoff; a run sent on the 31st may not process in time | Not stated on the page read | [SurePayroll's year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end) |
+| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Not stated as a December day; off-cycle payrolls go before the last payroll of the year | By January 6; later changes miss the fourth-quarter and annual filings | [Toast's year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | December 31, for every payroll with a 2026 payday | The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done after filing | [Wave's year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) |
+
+All pages in the table were read December 21, 2026. Providers A to Z; this is a list, not a ranking. The January column is for recording or correcting pay that already had a 2026 payday, not for paying 2026 wages late: pay handed over in January belongs to 2027. Gusto says a backdated payroll may bring penalties and interest for late taxes. No such day was found on the Paycom and Rippling pages read; Buddy Punch, Deel, Paylocity, Remote and TriNet were not read for this table.
+
+The last day to send the first payroll of 2027 at a new provider is on [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
 ## Before the last payday of 2026
 
@@ -58,8 +81,8 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 ## What changes for 2027
 
 - SSA's notice published October 26, 2026 sets the Social Security (OASDI) contribution and benefit base at $192,300 for pay received in 2027, up from the current base of $184,500. The base is the most annual earnings on which the tax is paid. Source: [SSA, federalregister.gov/documents/2026/10/26/2026-21796/cost-...](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027).
-- Not stated. On 2026-12-04 Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- The final Pub. 15 for 2027 was not posted on 2026-12-02 (irs.gov/publications/p15 is the 2026 edition). An early-release DRAFT marked 'For use in 2027' shows a social security wage base limit of $192,300; IRS says drafts may change. Source: [IRS, irs.gov/pub/irs-dft/p15--dft.pdf](https://www.irs.gov/pub/irs-dft/p15--dft.pdf).
+- Not stated. Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The final Pub. 15 for 2027 was not posted yet (irs.gov/publications/p15 was the 2026 edition). An early-release DRAFT marked 'For use in 2027' shows a social security wage base limit of $192,300; IRS says drafts may change. Source: [IRS, irs.gov/pub/irs-dft/p15--dft.pdf](https://www.irs.gov/pub/irs-dft/p15--dft.pdf).
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
 - For an employer that has filed only Form 941, the lookback period is the 12 months from July 1 of the second preceding year to June 30 of the prior year. Taxes of $50,000 or less reported in that period mean monthly deposits; more than $50,000, semiweekly. Source: [IRS, irs.gov/taxtopics/tc757](https://www.irs.gov/taxtopics/tc757).
 
@@ -91,9 +114,9 @@ This page is about year-end dates, not about changing providers. The IRS pages r
 
 ## Quick answers
 
-### Which payroll forms are due after the end of 2026?
+### What is the last day to run payroll for 2026?
 
-The IRS pages read on December 4, 2026 give February 1, 2027 for Forms W-2 to employees, for Forms W-2 with Form W-3 to the Social Security Administration, and for the 2026 Form 940, which may be filed by February 10, 2027 if all FUTA tax was deposited when due. The fourth-quarter Form 941 is due January 31, moved to the next business day when that date falls on a weekend or legal holiday.
+It depends on the provider and on how fast its direct deposit is. On pages read December 21, 2026, Gusto gives December 24, 29 or 30, Paycor December 29, QuickBooks Online December 29 to 31, ADP December 30 for bonus payrolls in RUN, and Wave December 31. OnPay asks for year-end bonus runs by December 22. The table on this page has what 12 providers say, with links.
 
 ### What payroll figures change for 2027?
 

@@ -59,7 +59,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 Not stated. The year-end hub promotes starting 2027 on OnPay but gives no sign-up cutoff or ready-by date for a January 1 start. Switch page and switching help article are silent too. Source: [onpay.com/year-end](https://onpay.com/year-end/), read December 9, 2026.
 
-Not stated for switchers. The article now says switchers may already be migrated and ready to pay from January 1, and must repeat in OnPay any changes made in the old system since migration. Existing clients: bonus runs by December 22, 2026; all 2026 entries by December 31, 2026. Source: [help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 9, 2026.
+Not stated for switchers. The article says switchers may already be migrated and ready to pay from January 1, and must repeat in OnPay any changes made in the old system since migration. Existing clients: bonus runs by December 22, 2026; all 2026 entries by December 31, 2026. Source: [help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 9, 2026.
 
 Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
@@ -89,19 +89,17 @@ Billing starts on the 1st or 15th of the first calendar month after enrollment, 
 
 Employees default to a Single/0 tax election unless they or an admin set otherwise. Employee direct deposits show the employer's company name. The help article on year-to-date payroll details (115002801183) could not be read. Source: [help.onpay.com/hc/en-us/articles/115002836483-What-to-kno...](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 9, 2026.
 
-## What OnPay charges, as its pricing page showed on December 9, 2026
+## What OnPay charges, as its pricing page showed on December 21, 2026
 
-Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 9, 2026.
+Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every OnPay plan, offer and fee outside the plan price: [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/)
 
 ## Any offer OnPay states for new or switching customers
 
-First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 9, 2026.
-
-First month free offer still showing in navigation: Get one month free. Pricing page still shows $49 + $6 with no end date on the offer. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 11, 2026.
+First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 21, 2026.
 
 The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 9, 2026.
 
@@ -158,9 +156,8 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 - [OnPay: onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) (read December 9, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360020578212-2026-year-e...](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) (read December 9, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account...](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) (read December 9, 2026)
-- [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 9, 2026)
+- [OnPay: onpay.com/get-started](https://onpay.com/get-started/) (read December 21, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing) (read December 9, 2026)
-- [OnPay: onpay.com/payroll/pricing](https://onpay.com/payroll/pricing/) (read December 15, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) (read December 9, 2026)
 - [OnPay: onpay.com/terms-of-service](https://onpay.com/terms-of-service/) (read December 9, 2026)
 - [OnPay: onpay.com/payroll/software](https://onpay.com/payroll/software/) (read December 9, 2026)

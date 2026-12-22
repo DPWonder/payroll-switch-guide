@@ -81,25 +81,23 @@ Fine print: automated tax payments and filings cover federal and state only; loc
 
 Help articles still use the old plan names (Payroll Core, Premium, Elite); the pricing page now sells Workforce Payroll, Workforce Premium, Workforce Elite. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US), read December 9, 2026.
 
-## What QuickBooks Payroll charges, as its pricing page showed on December 9, 2026
+## What QuickBooks Payroll charges, as its pricing page showed on December 21, 2026
 
-Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
+Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every QuickBooks Payroll plan, offer and fee outside the plan price: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/)
 
 ## Any offer QuickBooks Payroll states for new or switching customers
 
-Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
+Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
-Banner now reads "Limited time: Get QuickBooks Workforce for $1/mo for 3 months*" (the 70% off sale that said "Ends 12/07" is no longer shown). Each plan card shows "$1 /mo" with its per-employee fee ($7, $13, $17) "for 3 months*". The offer terms say it is "available on December 8, 2026 and expires on or before February 8, 2027", so it ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
+$1 a month for 3 months, with no per-employee fee in those months, on each QuickBooks Workforce payroll plan (regular: $50 + $7, $88 + $13 or $134 + $17 per employee). For new customers on the monthly plan. The offer ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
-Limited-time promotion: "$1/mo for 3 months" on all three Workforce Payroll plans; exact end date not visible in page text; promo applies to base fee only (per-employee fee unchanged). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 16, 2026.
+$1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
-$1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
-
-End date: the banner shows none. The terms say the $1/month offer is available on December 8, 2026 and expires on or before February 8, 2027, and that Intuit may modify or terminate it at any time. The free 30-day trial excludes per-employee, per-contractor and state tax filing fees and charges automatically when it ends. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
+End date: the banner shows none. The terms say the $1/month offer is available on December 8, 2026 and expires on or before February 8, 2027, and that Intuit may modify or terminate it at any time. The free 30-day trial excludes per-employee, per-contractor and state tax filing fees and charges automatically when it ends. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -163,6 +161,10 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/re...](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US) (read December 9, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/set-payroll-garnishment-item/L2WY8qWHl_US_en_US) (read December 9, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/accountants/propartner-program](https://quickbooks.intuit.com/accountants/propartner-program/) (read December 9, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US) (read December 21, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/ye...](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US) (read December 21, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pr...](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US) (read December 21, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

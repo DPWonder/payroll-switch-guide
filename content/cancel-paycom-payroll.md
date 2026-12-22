@@ -12,7 +12,7 @@ This page states what Paycom's own public pages say about cancelling its payroll
 
 Paycom does not publish its client service agreement on its website. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from the client agreement itself. The agreement a business signed may differ, so it is the document to read before giving notice.
 
-What Paycom's pages say about switching to it, with its prices, is on [How do I switch to Paycom, and what does it need from my old provider?](/switch-to-paycom/). What Paycom's own pages show about its price, read every day, is on [How much does Paycom cost per month?](/paycom-payroll-cost/).
+What Paycom's pages say about switching to it, with its prices, is on [How do I switch to Paycom, and what does it need from my old provider?](/switch-to-paycom/). What Paycom's own pages show about its price, with the day it was read, is on [How much does Paycom cost per month?](/paycom-payroll-cost/).
 
 ## How Paycom says to cancel
 

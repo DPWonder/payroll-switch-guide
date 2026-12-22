@@ -54,7 +54,27 @@ for slug, by_field in build.FACTS.items():
             if r["topic"] in ("switching", "offer", "pricing", "leaving") and not build.silent(r["value"]) and TOOLTALK.search(r["value"]):
                 problems.append(f"{slug}.csv [{r['field']}]: reader's tool note in a public value: {TOOLTALK.search(r['value']).group(0)!r} in {r['value'][:90]!r}")
 
-# an owner-only reading (topic partner, or meta outside the public meta fields) never reaches a page
+# ... nor our own working notes. On 2026-12-21 an assistant told an employer that this site "has inconsistent dates and
+# wording": 42 pages printed lines such as "Confirmed unchanged from 2026-12-09" beside a price. A page read again and
+# found the same gets a new date_read; a note goes in where_on_page or in a row of topic meta. build.WORKNOTE, read as shown.
+PUBLIC_WORDS = set()
+for slug, by_field in build.FACTS.items():
+    for rs in by_field.values():
+        for r in rs:
+            if r["topic"] in build.PUBLIC_TOPICS:
+                shown = build.sentence(r["value"])
+                PUBLIC_WORDS.add(build.md_cell(shown))
+                note = build.WORKNOTE.search(shown)
+                if note and slug in {p["slug"] for p in build.PROVIDERS}:
+                    problems.append(f"{slug}.csv [{r['field']}]: our own working note in a public value: {note.group(0)!r} in {shown[:110]!r}")
+
+for rs in build.OFFICIAL.values():
+    for r in rs:
+        if build.WORKNOTE.search(r["fact"]):
+            problems.append(f"official.csv [{r['question']}]: our own working note in a public fact: {build.WORKNOTE.search(r['fact']).group(0)!r} in {r['fact'][:110]!r}")
+
+# an owner-only reading (topic partner, or meta outside the public meta fields) never reaches a page; an old copy of a
+# reading that is public today says nothing owner-only
 PRIVATE = set()
 for by_field in build.FACTS.values():
     for rs in by_field.values():
@@ -62,6 +82,7 @@ for by_field in build.FACTS.values():
             if (r["topic"] == "partner" or (r["topic"] == "meta" and r["field"] not in build.META_FIELDS)) \
                     and len(r["value"]) > 30 and not build.silent(r["value"]):
                 PRIVATE.add(build.md_cell(build.sentence(r["value"])))
+PRIVATE -= PUBLIC_WORDS
 for p in pages:
     for v in PRIVATE:
         if v in p["body"]:

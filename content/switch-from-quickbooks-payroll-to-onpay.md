@@ -46,7 +46,7 @@ The reports each provider asks for are listed together on [What reports do I nee
 
 {{pfacts:onpay,who_does_setup_and_cost}}
 
-OnPay's published plan prices, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+OnPay's published plan prices, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ### How long OnPay says a switch takes
 

@@ -73,21 +73,17 @@ Quarter-end deadline: changes to data on quarterly filings must be posted within
 
 Toast's payroll product page says a dedicated setup specialist guides onboarding and data migration from the previous provider, with a supported first payroll run. If the first quarterly filing is not accepted, Toast covers resulting fines up to $4,000; terms and conditions apply. Source: [pos.toasttab.com/products/payroll](https://pos.toasttab.com/products/payroll), read December 9, 2026.
 
-## What Toast Payroll charges, as its pricing page showed on December 9, 2026
+## What Toast Payroll charges, as its pricing page showed on December 21, 2026
 
-POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
+POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Toast Payroll plan, offer and fee outside the plan price: [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/)
 
 ## Any offer Toast Payroll states for new or switching customers
 
-The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
-
-New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 11, 2026.
-
-New Restaurant Offer: POS + Payroll bundle at $69/mo + $9/emp/mo (discount from $90/mo). Applies to restaurants. No expiration date visible on pricing page. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 16, 2026.
+New restaurants: the POS + Payroll plan starts at $69 a month, down from $90, plus $9 per employee. The page gives no end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
 A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
 
@@ -136,7 +132,7 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Quarter-End...](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist) (read December 9, 2026)
 - [Toast Payroll: pos.toasttab.com/products/payroll](https://pos.toasttab.com/products/payroll) (read December 9, 2026)
-- [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 9, 2026)
+- [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 21, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal) (read December 15, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Remove-a-Product-from-You...](https://support.toasttab.com/en/article/Remove-a-Product-from-Your-Toast-Account) (read December 15, 2026)
 - [Toast Payroll: d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf) (read December 15, 2026)

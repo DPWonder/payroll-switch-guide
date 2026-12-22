@@ -79,23 +79,21 @@ Sales-led: every button on the US payroll and pricing pages is 'Book a demo', an
 
 Help centre: a US Payroll client can ask Deel Support for a year-to-date (YTD) report covering all payroll from the start of the fiscal year, including employees terminated in the year. (Useful when leaving Deel.) Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 9, 2026.
 
-## What Deel charges, as its pricing page showed on December 9, 2026
+## What Deel charges, as its pricing page showed on December 21, 2026
 
-Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
+Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Deel plan, offer and fee outside the plan price: [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
 
 ## Any offer Deel states for new or switching customers
 
-Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
+PEO only: three months of platform fees, credited at the end of the first term, on a new PEO order form of at least two years signed between July 15, 2026 and December 31, 2026. No offer is stated for Deel Payroll in the US. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
 
 Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
 
-PEO promotion through 12/31/2026: new PEO Order Forms with execution date between 7/15/2026 and 12/31/2026 and minimum 2-year term receive 3 months of complimentary Platform Fees, credited at end of initial term. Early termination requires paying full list price for entire term. Deel may revoke at any time. Source: [deel.com/pricing](https://www.deel.com/pricing), read December 16, 2026.
-
-PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
+PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -145,15 +143,15 @@ Deel's own page, read December 9, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: help.letsdeel.com/hc/en-gb/articles/34061267169553-Access...](https://help.letsdeel.com/hc/en-gb/articles/34061267169553-Access-and-Download-Quarterly-Tax-Forms) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding...](https://help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding-your-employees-to-Deel-Payroll-US) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report) (read December 9, 2026)
-- [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 9, 2026)
+- [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 21, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 9, 2026)
-- [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 15, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-...](https://help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-I-delete-my-account-on-Deel) (read December 15, 2026)
 - [Deel: deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/) (read December 15, 2026)
 - [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 9, 2026)
 - [Deel: deel.com/partner/accounting](https://www.deel.com/partner/accounting/) (read December 9, 2026)
+- [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

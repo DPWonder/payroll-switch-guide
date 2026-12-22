@@ -97,21 +97,19 @@ QuickBooks import: Patriot recalculates Social Security, Medicare, FUTA and SUTA
 
 Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist" guide (form; not opened). Does not handle Schedule H for household employers under Full Service; does not remit garnishments or child support. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 9, 2026.
 
-## What Patriot Software charges, as its pricing page showed on December 9, 2026
+## What Patriot Software charges, as its pricing page showed on December 21, 2026
 
-Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Patriot Software plan, offer and fee outside the plan price: [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/)
 
 ## Any offer Patriot Software states for new or switching customers
 
-30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
 
 A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 9, 2026.
-
-30 days free + 50% off for 3 months still showing. Basic Payroll $17/mo + $4/worker; Full Service $37/mo + $5/worker. 50% promo prices: $8.50 and $18.50 base. Partner landing page returns 200. No change from Dec 9. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 11, 2026.
 
 No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
 
@@ -178,6 +176,9 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383703-how-do-i-se...](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment) (read December 9, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383313-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383313-how-to-set-up-child-support-deductions-in-payroll) (read December 9, 2026)
 - [Patriot Software: patriotsoftware.com/accountants](https://www.patriotsoftware.com/accountants/) (read December 9, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15400739-direct-depo...](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options) (read December 21, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383639-how-do-i-ma...](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings) (read December 21, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383584-adding-a-s-...](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -192,7 +193,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-21
 
-On December 9, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
+On December 9 and 21, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
 **How long a switch takes, from SurePayroll's own pages:** Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Every reading on timing, with its link, is under "How long SurePayroll says a switch takes" below.
 
@@ -262,7 +263,7 @@ Each provider handles tax filings for the payroll it processed: the old one cove
 
 SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
-Year-end W-2 and 1099-NEC forms billed annually at $50 base fee plus $5 per form. Confirmed unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+Year-end W-2 and 1099-NEC forms are billed once a year: a $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 21, 2026.
 
 Every provider on this: [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 
@@ -274,33 +275,23 @@ Advises checking the old contract for cancellation terms, notice requirements an
 
 Product page FAQ: payroll data can be transferred and the customer can start online, with team help at no extra cost; mid-year switchers need the wages and taxes already paid this year. Source: [surepayroll.com/payroll](https://www.surepayroll.com/payroll), read December 9, 2026.
 
-## What SurePayroll charges, as its pricing page showed on December 9, 2026
+## What SurePayroll charges, as its pricing page showed on December 21, 2026
 
-Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every SurePayroll plan, offer and fee outside the plan price: [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/)
 
 ## Any offer SurePayroll states for new or switching customers
 
-'Nine Months Free Payroll Promotion for Small Businesses': 9 free months of payroll fees (base + per-employee) over 18 months, credited in months 1, 3, 5, 7, 9, 11, 13, 15, 17, plus free 2026 W2s for full-service payroll only. Runs December 1, 2026 until December 31, 2026. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
+Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
-Site banner now reads 'GET 9 MONTHS FREE + FREE W-2S. START BY 12/31.*'. Pricing page: 'Switch by Dec. 31 and get 9 months FREE + free W-2s'; every alternating month free during the first 18 months, no commitment, cancel anytime. The linked terms give the end date: December 31, 2026. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
-Household pricing page: banner 'Get your FREE months when you start today' and 'Then get 9 months FREE + free W-2s.*', with no date on the page. The linked terms run the household version December 1, 2026 to December 31, 2026. Source: [surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household), read December 9, 2026.
+Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
-Banner still shows "9 months free + free W-2s, start by 12/31". Plans confirmed: Full Service $29/mo + $7/employee; Full Service + SureHR $49/mo + $7/employee. Offer unchanged from December 9 reading. Source: [surepayroll.com](https://www.surepayroll.com), read December 11, 2026.
-
-Still showing: 9 months free payroll + free W-2s, start by 12/31. Text found in plain HTML: "9 months free, ends 12/31". Source: [surepayroll.com/small-business-payroll](https://www.surepayroll.com/small-business-payroll/), read December 14, 2026.
-
-Confirmed still showing: 'Get 9 months free + free W-2s. Start by 12/31.*' in page banner and plan section. Offer end date 12/31 unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
-
-Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
-
-Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
-
-A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026.
+A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -357,14 +348,13 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/pricing](https://www.surepayroll.com/pricing) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/payroll](https://www.surepayroll.com/payroll) (read December 9, 2026)
-- [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 9, 2026)
+- [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 21, 2026)
 - [SurePayroll: surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household) (read December 9, 2026)
-- [SurePayroll: surepayroll.com](https://www.surepayroll.com) (read December 11, 2026)
-- [SurePayroll: surepayroll.com/small-business-payroll](https://www.surepayroll.com/small-business-payroll/) (read December 14, 2026)
 - [SurePayroll: surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use) (read December 9, 2026)
 - [SurePayroll: secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf) (read December 9, 2026)
 - [SurePayroll: surepayroll.com](https://www.surepayroll.com/) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/industry/accountants](https://www.surepayroll.com/industry/accountants) (read December 9, 2026)
+- [SurePayroll: surepayroll.com/resources/article/s-corp-payroll-before-y...](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -455,27 +445,23 @@ Guide advises not ending the current contract until a replacement is chosen, and
 
 Express (Payroll + Employee Experience): price not shown, Get Started opens a pop-up, not a price. Shown on the small-business pages, not on the pricing page. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 9, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Paylocity plan, offer and fee outside the plan price: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
 
 ## Any offer Paylocity states for new or switching customers
 
-Small-business new-client offer, labelled Limited-Time Only: one month of payroll free (the second month, called Bill One, Get One) plus free W-2s for 12 months when payroll starts by December 31, 2026. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 9, 2026.
+A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
-Two phases. Phase 1: payroll starts October 1-December 31, 2026 get the second month free plus free W-2s. Phase 2: payroll starts January 1-June 30, 2027 get the second month free only, no free W-2s. Promotion ends June 30, 2027. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
-Offer page still shows "Get One-Month Free Payroll, Plus Complimentary W-2s. W-2s Only Offered Until December 31, 2026." Countdown timer active. Exclusive to new clients. Still active on Dec 11. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 11, 2026.
+New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
-Get One-Month Free Payroll, Plus Complimentary W-2s.* W-2s Only Offered Until December 31, 2026. Countdown shows 15 days on Dec 16. Exclusive to new clients. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), read December 16, 2026.
+Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
-New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
-Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
-
-Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
-
-Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -533,7 +519,6 @@ Paylocity's own page, read December 9, 2026, said: Says you can change at any po
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/) (read December 9, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) (read December 9, 2026)
 - [Paylocity: paylocity.com/resources/learn/guides/hcm-implementation-c...](https://www.paylocity.com/resources/learn/guides/hcm-implementation-checklist/) (read December 9, 2026)
-- [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/) (read December 9, 2026)
 - [Paylocity: paylocity.com/pricing](https://www.paylocity.com/pricing/) (read December 9, 2026)
 - [Paylocity: paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/) (read December 9, 2026)
 - [Paylocity: paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/) (read December 9, 2026)
@@ -632,23 +617,21 @@ Sales-led: every button on the US payroll and pricing pages is 'Book a demo', an
 
 Help centre: a US Payroll client can ask Deel Support for a year-to-date (YTD) report covering all payroll from the start of the fiscal year, including employees terminated in the year. (Useful when leaving Deel.) Source: [help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report), read December 9, 2026.
 
-## What Deel charges, as its pricing page showed on December 9, 2026
+## What Deel charges, as its pricing page showed on December 21, 2026
 
-Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
+Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Deel plan, offer and fee outside the plan price: [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/)
 
 ## Any offer Deel states for new or switching customers
 
-Deel PEO only, per the pricing page's conditions: three (3) months of Platform Fees credited at the end of the initial term, on a new PEO Order Form of at least two years signed between July 15, 2026 and December 31, 2026. No offer for new or switching Deel Payroll - US customers is stated. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
+PEO only: three months of platform fees, credited at the end of the first term, on a new PEO order form of at least two years signed between July 15, 2026 and December 31, 2026. No offer is stated for Deel Payroll in the US. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
 
 Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
 
-PEO promotion through 12/31/2026: new PEO Order Forms with execution date between 7/15/2026 and 12/31/2026 and minimum 2-year term receive 3 months of complimentary Platform Fees, credited at end of initial term. Early termination requires paying full list price for entire term. Deel may revoke at any time. Source: [deel.com/pricing](https://www.deel.com/pricing), read December 16, 2026.
-
-PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
+PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -698,15 +681,15 @@ Deel's own page, read December 9, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: help.letsdeel.com/hc/en-gb/articles/34061267169553-Access...](https://help.letsdeel.com/hc/en-gb/articles/34061267169553-Access-and-Download-Quarterly-Tax-Forms) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding...](https://help.letsdeel.com/hc/en-gb/articles/18882849886865-Adding-your-employees-to-Deel-Payroll-US) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21128583201297-How-to-request-a-YTD-Report) (read December 9, 2026)
-- [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 9, 2026)
+- [Deel: deel.com/pricing](https://www.deel.com/pricing/) (read December 21, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel) (read December 9, 2026)
-- [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 15, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-...](https://help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-I-delete-my-account-on-Deel) (read December 15, 2026)
 - [Deel: deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/) (read December 15, 2026)
 - [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 9, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 9, 2026)
 - [Deel: deel.com/partner/accounting](https://www.deel.com/partner/accounting/) (read December 9, 2026)
+- [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -819,23 +802,21 @@ Help article notes PEO services are available only in the 50 U.S. states and are
 
 No page about switching to the US PEO specifically was found; the PEO product page and PEO help section say nothing on migration steps, timing or year-to-date history. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 9, 2026.
 
-## What Remote charges, as its pricing page showed on December 9, 2026
+## What Remote charges, as its pricing page showed on December 21, 2026
 
-Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
+Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Remote plan, offer and fee outside the plan price: [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/)
 
 ## Any offer Remote states for new or switching customers
 
-Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
+Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
 
-Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
-
-Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 9, 2026.
+Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -882,7 +863,6 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 - [Remote: remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service) (read December 9, 2026)
 - [Remote: remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization) (read December 9, 2026)
 - [Remote: support.remote.com/peo/client-onboarding/what-is-a-peo-an...](https://support.remote.com/peo/client-onboarding/what-is-a-peo-and-how-does-it-work) (read December 9, 2026)
-- [Remote: support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for) (read December 9, 2026)
 - [Remote: remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll) (read December 9, 2026)
 - [Remote: support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract) (read December 9, 2026)
 - [Remote: support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account) (read December 9, 2026)
@@ -962,21 +942,19 @@ Paycor is now a standalone business unit of Paychex, Inc.; Paycor customers stay
 
 Article advises checking old contract for notice requirements and early termination fees and keeping access to export historical data. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
 
-## What Paycor charges, as its pricing page showed on December 15, 2026
+## What Paycor charges, as its pricing page showed on December 21, 2026
 
-Basic: $99/month + $5 per employee per month. CHANGED from 2026-12-09 (previously showed no price). Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 15, 2026.
+Basic: no price shown on the plan card; pricing is given through the request form. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Paycor plan, offer and fee outside the plan price: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
 
 ## Any offer Paycor states for new or switching customers
 
-Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers, repeated at the pricing request form as 50% off the first 6 months. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+50% off for the first 6 months for new customers, on the page for businesses with under 50 employees. The page calls it a limited-time offer and shows no price beside it. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026.
 
-Under-50 pricing page: "Limited Time Offer: Get 50% OFF for 6 months" for new customers still showing (confirmed Dec 11). No end date stated on page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 11, 2026.
-
-Marked "Some Restrictions Apply"; no end date or full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 9, 2026.
+Marked 'Some Restrictions Apply'. No end date and no full terms are shown on the page. Source: [paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -1031,11 +1009,12 @@ Paycor's own page, read December 9, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) (read December 9, 2026)
 - [Paycor: paycor.com/paychex-acquisition](https://www.paycor.com/paychex-acquisition/) (read December 9, 2026)
 - [Paycor: paycor.com/plans-pricing](https://www.paycor.com/plans-pricing/) (read December 9, 2026)
-- [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 9, 2026)
+- [Paycor: paycor.com/plans-pricing/small-business](https://www.paycor.com/plans-pricing/small-business/) (read December 21, 2026)
 - [Paycor: paycor.com/hcm-software/payroll-software](https://www.paycor.com/hcm-software/payroll-software/) (read December 9, 2026)
 - [Paycor: paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (read December 9, 2026)
 - [Paycor: support.paycor.com/s/article/Paycor-Account-Closure-Form-...](https://support.paycor.com/s/article/Paycor-Account-Closure-Form-A-Customer-s-Guide) (read December 7, 2026)
 - [Paycor: paycor.com/partners/cpas](https://www.paycor.com/partners/cpas/) (read December 9, 2026)
+- [Paycor: paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-K...](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1052,7 +1031,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-paycom/
 Checked: 2026-12-21
 
-On December 9 and 14, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
+On December 9, 14 and 21, 2026, Paycom's own [switching checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/) said that a switch has 11 steps, from contract review and data extraction through a parallel payroll run to the first live payroll, and that the old and new provider should agree in writing who files Form 941 for a quarter split between them. Its implementation page says most organizations are implemented within three months.
 
 **How long a switch takes, from Paycom's own pages:** Implementation page: most organizations are implemented within three months. Checklist article: most go live within two months, per G2 user data. Every reading on timing, with its link, is under "How long Paycom says a switch takes" below.
 
@@ -1108,13 +1087,13 @@ Every provider on this: [Who files the W-2s if I switch payroll in December or J
 
 ## Other things Paycom's pages say about switching
 
-Article: an EIN change (acquisition/restructuring), not a provider change, causes two W-2s; state accounts must be assigned in the filing decision. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.
+Paycom's article says a change of payroll provider does not by itself mean two W-2s: one employer, one EIN and one W-2 for the year, provided the year-to-date history moves over completely and reconciles. It says two W-2s come from a change of EIN in an acquisition or restructuring. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 21, 2026.
 
 ## What Paycom charges, as its pricing page showed on December 9, 2026
 
 No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 9, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Paycom plan, offer and fee outside the plan price: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/)
 
@@ -1265,13 +1244,13 @@ Switching PEOs: the new PEO should help coordinate with the old one and set tran
 
 No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every TriNet plan, offer and fee outside the plan price: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
 
 ## Any offer TriNet states for new or switching customers
 
-Not stated for customers. The referrals page no longer shows the Nov 16-Dec 4 referrer promotion; it shows $100 per worksite employee (up to $15,000) plus a $100 Visa gift card for a referral completing a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 17, 2026.
+Not stated for customers. TriNet's referrals page names a reward for the person who refers a business: $100 per worksite employee (up to $15,000), plus a $100 Visa gift card when the referred business completes a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -1325,12 +1304,12 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one) (read December 9, 2026)
 - [TriNet: trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters) (read December 9, 2026)
 - [TriNet: trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs) (read December 9, 2026)
-- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 9, 2026)
 - [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 9, 2026)
 - [TriNet: trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement) (read December 9, 2026)
 - [TriNet: trinet.com/legal/msa](https://www.trinet.com/legal/msa) (read December 9, 2026)
 - [TriNet: trinet.com/support](https://www.trinet.com/support) (read December 9, 2026)
 - [TriNet: trinet.com/partners/accountants](https://www.trinet.com/partners/accountants) (read December 9, 2026)
+- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1413,19 +1392,17 @@ Wave partners with Check to provide US payroll and tax services; using Wave payr
 
 All businesses start on Form 941 with a semi-weekly IRS deposit frequency; a business that files Form 944 or deposits on another schedule asks Support to change its profile once payroll is active. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
 
-## What Wave Payroll charges, as its pricing page showed on December 17, 2026
+## What Wave Payroll charges, as its pricing page showed on December 21, 2026
 
-US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 17, 2026.
+US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Wave Payroll plan, offer and fee outside the plan price: [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/)
 
 ## Any offer Wave Payroll states for new or switching customers
 
-Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 9, 2026.
-
-Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 11, 2026.
+Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
 
 The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 
@@ -1472,7 +1449,7 @@ Wave Payroll's own page, read December 9, 2026, said: Mid-year: enter the year's
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36227758687124-Fre...](https://support.waveapps.com/hc/en-us/articles/36227758687124-Frequently-asked-questions-about-our-Check-payroll-partnership) (read December 9, 2026)
 - [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 9, 2026)
-- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 9, 2026)
+- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 21, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription) (read December 9, 2026)
@@ -1563,21 +1540,17 @@ Quarter-end deadline: changes to data on quarterly filings must be posted within
 
 Toast's payroll product page says a dedicated setup specialist guides onboarding and data migration from the previous provider, with a supported first payroll run. If the first quarterly filing is not accepted, Toast covers resulting fines up to $4,000; terms and conditions apply. Source: [pos.toasttab.com/products/payroll](https://pos.toasttab.com/products/payroll), read December 9, 2026.
 
-## What Toast Payroll charges, as its pricing page showed on December 9, 2026
+## What Toast Payroll charges, as its pricing page showed on December 21, 2026
 
-POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
+POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Toast Payroll plan, offer and fee outside the plan price: [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/)
 
 ## Any offer Toast Payroll states for new or switching customers
 
-The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
-
-New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 11, 2026.
-
-New Restaurant Offer: POS + Payroll bundle at $69/mo + $9/emp/mo (discount from $90/mo). Applies to restaurants. No expiration date visible on pricing page. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 16, 2026.
+New restaurants: the POS + Payroll plan starts at $69 a month, down from $90, plus $9 per employee. The page gives no end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
 A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
 
@@ -1626,7 +1599,7 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Invoice-and...](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Quarter-End...](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist) (read December 9, 2026)
 - [Toast Payroll: pos.toasttab.com/products/payroll](https://pos.toasttab.com/products/payroll) (read December 9, 2026)
-- [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 9, 2026)
+- [Toast Payroll: pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) (read December 21, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal) (read December 15, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Remove-a-Product-from-You...](https://support.toasttab.com/en/article/Remove-a-Product-from-Your-Toast-Account) (read December 15, 2026)
 - [Toast Payroll: d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf) (read December 15, 2026)

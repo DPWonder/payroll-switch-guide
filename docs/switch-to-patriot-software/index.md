@@ -91,21 +91,19 @@ QuickBooks import: Patriot recalculates Social Security, Medicare, FUTA and SUTA
 
 Blog guide offers a gated "Switching Payroll Service Providers Q&A and Checklist" guide (form; not opened). Does not handle Schedule H for household employers under Full Service; does not remit garnishments or child support. Source: [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 9, 2026.
 
-## What Patriot Software charges, as its pricing page showed on December 9, 2026
+## What Patriot Software charges, as its pricing page showed on December 21, 2026
 
-Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Patriot Software plan, offer and fee outside the plan price: [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/)
 
 ## Any offer Patriot Software states for new or switching customers
 
-30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
 
 A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 9, 2026.
-
-30 days free + 50% off for 3 months still showing. Basic Payroll $17/mo + $4/worker; Full Service $37/mo + $5/worker. 50% promo prices: $8.50 and $18.50 base. Partner landing page returns 200. No change from Dec 9. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 11, 2026.
 
 No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
 
@@ -172,6 +170,9 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383703-how-do-i-se...](https://help.patriotsoftware.com/en/articles/15383703-how-do-i-set-up-a-wage-garnishment) (read December 9, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383313-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383313-how-to-set-up-child-support-deductions-in-payroll) (read December 9, 2026)
 - [Patriot Software: patriotsoftware.com/accountants](https://www.patriotsoftware.com/accountants/) (read December 9, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15400739-direct-depo...](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options) (read December 21, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383639-how-do-i-ma...](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings) (read December 21, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383584-adding-a-s-...](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

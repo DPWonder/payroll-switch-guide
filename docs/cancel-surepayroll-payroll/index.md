@@ -11,7 +11,7 @@ Each line below is dated and links the SurePayroll page it came from; where a pa
 
 SurePayroll's public pages said little about cancelling. Its pricing page said "cancel anytime" and gave no method. The Service Agreement that would set a notice period or a fee was not found on a public page, and no public page said how long records stay reachable or who files after a customer cancels. For a customer, its own Service Agreement is the document to read.
 
-Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). SurePayroll's price, read daily: [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/).
+Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). SurePayroll's price, with the day it was read: [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/).
 
 ## How SurePayroll says to cancel
 

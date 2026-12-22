@@ -4,21 +4,18 @@ seo_title: What payroll switch promotions run in {{n:month}}?
 slug: offers
 type: offers
 dated: reading
-checked: 2026-12-09
+checked: 2026-12-21
 description: Payroll switch promotions in {{n:month}}: the free months, trials and discounts ADP, Gusto, OnPay, Patriot, Paylocity and others state on their own pages.
 ---
-On {{n:day}}, {{n:offers}} of the {{n:n}} payroll providers this site reads stated an offer or promotion for new customers on their own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+On {{n:day}}, the day of its newest reading, this site had an offer or promotion for new customers on file from {{n:offers}} of the {{n:n}} payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
 
-## What changed in December (read December 9, 2026)
+## What changed in December 2026?
 
-Each line is the provider's own wording, from its own page, with the day it was read. Dates are the provider's; ask it to confirm in writing.
+{{changes:6}}
 
-- **QuickBooks Payroll:** the 70% off sale marked "Ends 12/07" is no longer shown. The pricing page now offers QuickBooks Workforce for $1/mo for 3 months (per-employee fees still apply), and its offer terms say the offer expires on or before February 8, 2027 ([QuickBooks pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026).
-- **Gusto:** migration support offer extended to January 31, 2027 (was December 11, 2026). Free Priority Migration Support (under 10 employees, valued at $149) or Free Dedicated Migration Support (10 or more, valued at $349) for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 11, 2026).
-
-The full wording and source of each provider this site reads every day is in the list just below.
+The log, with every reading behind it, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
 ## Which payroll switch offers end soonest?
 
@@ -30,15 +27,15 @@ The full wording and source of each provider this site reads every day is in the
 
 Free trials and free first months, set apart from the other offers, are on [Is there free payroll software?](/is-there-free-payroll-software/)
 
-## Offers from payroll products this site does not yet read every day
+## Offers from three payroll products this site reads less often
 
-These three are not in the daily reading or the table above. Each line was read once, on December 9, 2026, from the company's own page, in its own terms.
+These three are not in the table above. Each line was read on December 21, 2026, from the company's own page, in its own terms.
 
 | Company | Offer, in its own terms | Dates its terms give | Source, read |
 |---|---|---|---|
-| Fingercheck | 50% off the base monthly fee and per-employee fees for 3 months, for eligible new payroll accounts; all other fees still apply | Sign up on or before January 31, 2027 and run the first payroll on or before March 31, 2027 | [Fingercheck's promotion terms](https://fingercheck.com/2027-new-year-promo-terms-and-conditions/), December 9, 2026 |
-| FreshBooks | Its pricing page shows 80% off its Lite, Plus and Premium plans for 3 months. FreshBooks Payroll is listed there as an add-on at $40/mo plus $6/mo per user; the page read does not say whether the 80% applies to the payroll add-on | No end date in the text read | [FreshBooks pricing](https://www.freshbooks.com/pricing), December 9, 2026 |
-| Homebase | Payroll free for 6 months from the first payroll run, for up to 50 employees paid; new customers also get the Plus plan free for 6 months after the 14-day trial | Complete payroll setup by December 15, 2026 and run the first payroll between September 15, 2026 and January 20, 2027 | [Homebase's offer terms](https://joinhomebase.com/terms-eoy6-plus), December 9, 2026 |
+| Fingercheck | 50% off the base monthly fee and the per-employee fees for three months (billing months 4 to 6), for a new payroll client on its 360 or 360 Plus plan; all other fees still apply | Sign up by January 31, 2027 and run the first payroll by March 31, 2027 | [Fingercheck's promotion terms](https://fingercheck.com/2027-new-year-promo-terms-and-conditions/), read December 21, 2026 |
+| FreshBooks | 80% off its Lite, Plus and Premium plans for 3 months. FreshBooks Payroll is listed there as an add-on at $40/mo plus $6/mo per user; the page read does not say whether the 80% applies to the payroll add-on | No end date in the text read | [FreshBooks pricing](https://www.freshbooks.com/pricing), read December 21, 2026 |
+| Homebase | Payroll free for 6 months from the first payroll, for up to 50 employees ($6 a month for each employee above that), and the Plus plan free for 6 months from checkout, after the 14-day trial; new customers only | Run the first payroll from September 15, 2026 to January 20, 2027 | [Homebase's offer terms](https://www.joinhomebase.com/terms-eoy6-plus), read December 21, 2026 |
 
 ## Links on this page
 

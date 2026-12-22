@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/cancel-adp-payroll/
 Checked: 2026-12-21
 
-On December 12, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+On December 21, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -19,7 +19,7 @@ Each line below is dated and links the ADP page it came from; where a page was s
 
 ADP's public pages gave terms, not steps. No step-by-step cancellation page was found, and the RUN terms did not say who files the quarter's returns or the year's W-2s after a client leaves. The sections below say so where it applies.
 
-Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). ADP's price, read daily: [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, How do I switch from ADP to QuickBooks Payroll?, How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
+Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). ADP's price, with the day it was read: [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto, and how long does it take?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, How do I switch from ADP to QuickBooks Payroll?, How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
 
@@ -40,7 +40,7 @@ The RUN terms in force on December 7, 2026 were effective February 12, 2026. The
 
 ## How ADP says to cancel
 
-RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
 Pricing page FAQ: no long-term contract with RUN; you can cancel at any time if your needs change. No method given. ADP's RUN terms (effective February 12, 2026) ask for at least 30 days' prior written notice; the FAQ does not mention notice, so the two differ and the signed agreement decides. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
@@ -48,9 +48,9 @@ ADP's client support page gives no cancel steps. For former clients: 'For any ot
 
 ## Notice and fees ADP states
 
-At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
-RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
 Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
@@ -58,7 +58,7 @@ Every provider's stated notice: [How much notice do I have to give to cancel my 
 
 ADP's W-2 page for employees: 'ADP cannot provide you with your W-2'; only the employer or former employer can. A former employee who used the portal can try to sign in, but 'your former employer may have removed your online account.' An employer that is no longer in business is 'still obligated to provide you with a W-2'; after Feb. 15 the IRS is at 800-829-1040. Source: [adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees), read December 15, 2026.
 
-Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
 ADP may keep payroll reports and tax forms for a period it chooses after services end and make them available to view, print or download, as a convenience and without obligation. No length of time is stated. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
@@ -116,9 +116,9 @@ Each line repeats a reading above.
 
 What ADP's own pages said about notice and fees:
 
-At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
-RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
 ### Can I still get W-2s after cancelling ADP?
 
@@ -126,7 +126,7 @@ What ADP's own pages said about records and forms after a customer cancels:
 
 ADP's W-2 page for employees: 'ADP cannot provide you with your W-2'; only the employer or former employer can. A former employee who used the portal can try to sign in, but 'your former employer may have removed your online account.' An employer that is no longer in business is 'still obligated to provide you with a W-2'; after Feb. 15 the IRS is at 800-829-1040. Source: [adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees), read December 15, 2026.
 
-Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+Access to RUN ends when the agreement ends. Documents stored in Document Vault can be retrieved and downloaded for "a limited amount of time" (no number given). I-9 system access ends on the termination date; client must download first. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
 ADP may keep payroll reports and tax forms for a period it chooses after services end and make them available to view, print or download, as a convenience and without obligation. No length of time is stated. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
 
@@ -144,9 +144,9 @@ Not stated: the terms do not say who files the quarter's returns or the year's W
 
 ADP's pages put notice and fees together, so the readings are the same ones:
 
-At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+At least 30 days prior written notice. No early termination or cancellation fee is named in the terms. Invoiced fees stay payable; rented timeclock equipment must be returned at the client's expense within 30 days or bought at retail price. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
-RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12, 2026.
+RUN terms (effective February 12, 2026), Section 4 Fees: the client is also obligated to pay any maintenance fees or charges assessed for any 30-day period in which it has not processed payroll; this does not apply to digital purchasers of online payroll subscriptions. No amount is given. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
 The notice that binds a business is the one in its own ADP agreement, which this site has not read.
 

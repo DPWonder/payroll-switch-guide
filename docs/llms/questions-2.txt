@@ -15,7 +15,7 @@ Each line below is dated and links the Paycom page it came from; where a page wa
 
 Paycom does not publish its client service agreement on its website. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from the client agreement itself. The agreement a business signed may differ, so it is the document to read before giving notice.
 
-Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Paycom's price, read daily: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/).
+Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Paycom's price, with the day it was read: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/).
 
 ## How Paycom says to cancel
 
@@ -141,7 +141,7 @@ Each line below is dated and links the Paycor page it came from; where a page wa
 
 Paycor publishes its General Terms and Conditions as a document on its own site, and the readings below are from it. The guide to its account closure form, which the terms point to, could not be read. A customer's own Order can change these terms, so the Order is the document to read beside them.
 
-Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Paycor's price, read daily: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/).
+Switching to Paycor: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/). Paycor's price, with the day it was read: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/).
 
 ## How Paycor says to cancel
 
@@ -274,7 +274,7 @@ Each line below is dated and links the Paylocity page it came from; where a page
 
 Paylocity's public pages did not state most of what this page looks for: no steps for ending the service, no notice period, and nothing on who files after a client leaves. Its Service Specific Terms point to a Subscription Services Agreement that was not found on a public page. For a customer, its own signed agreement is the document to read.
 
-Switching to Paylocity: [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). Paylocity's price, read daily: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/).
+Switching to Paylocity: [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). Paylocity's price, with the day it was read: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/).
 
 ## How Paylocity says to cancel
 
@@ -431,7 +431,7 @@ These steps are for QuickBooks Workforce, the online payroll, from [Intuit's hel
 
 Each line below is dated and links the QuickBooks Payroll page it came from; where a page was silent or could not be read, this page says so. Your own QuickBooks Payroll agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). QuickBooks Payroll's price, read daily: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/). The move from QuickBooks Payroll to Gusto is on [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/).
+Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/). QuickBooks Payroll's price, with the day it was read: [How much does QuickBooks Payroll cost per month?](https://payrollswitchguide.com/quickbooks-payroll-cost/). The move from QuickBooks Payroll to Gusto is on [How do I switch from QuickBooks Payroll to Gusto?](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/).
 
 ## How QuickBooks Payroll says to cancel
 
@@ -557,7 +557,7 @@ Each line below is dated and links the Remote page it came from; where a page wa
 
 Remote's pages cover payroll customers, its PEO, and employees hired through Remote. Each reading below names the service it is about. Amounts tied to ending an Order Form are not on the terms page; the reading says they would be in the customer's own Order Form.
 
-Switching to Remote: [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). Remote's price, read daily: [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/).
+Switching to Remote: [How do I switch to Remote, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-remote/). Remote's price, with the day it was read: [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/).
 
 ## How Remote says to cancel
 
@@ -686,7 +686,7 @@ Each line below is dated and links the Rippling page it came from; where a page 
 
 Rippling's terms treat two things separately: deactivating the account in the product, and ending the agreement. The readings below say which is which. The length of a customer's term and the amounts it owes are on its own Order Form, which is not public.
 
-Switching to Rippling: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). Rippling's price, read daily: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). 
+Switching to Rippling: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). Rippling's price, with the day it was read: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). 
 
 ## How Rippling says to cancel
 
@@ -801,7 +801,7 @@ Each line below is dated and links the Square Payroll page it came from; where a
 
 Square's help article gave the steps. It named no notice period and no cancellation fee, and Square's pages did not say who files after an account is closed. The sections below say so.
 
-Switching to Square Payroll: [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). Square Payroll's price, read daily: [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/).
+Switching to Square Payroll: [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). Square Payroll's price, with the day it was read: [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/).
 
 ## How Square Payroll says to cancel
 
@@ -930,7 +930,7 @@ Each line below is dated and links the SurePayroll page it came from; where a pa
 
 SurePayroll's public pages said little about cancelling. Its pricing page said "cancel anytime" and gave no method. The Service Agreement that would set a notice period or a fee was not found on a public page, and no public page said how long records stay reachable or who files after a customer cancels. For a customer, its own Service Agreement is the document to read.
 
-Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). SurePayroll's price, read daily: [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/).
+Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-surepayroll/). SurePayroll's price, with the day it was read: [How much does SurePayroll cost per month?](https://payrollswitchguide.com/surepayroll-payroll-cost/).
 
 ## How SurePayroll says to cancel
 
@@ -1048,7 +1048,7 @@ Each line below is dated and links the Toast Payroll page it came from; where a 
 
 On December 15, 2026, Toast's help article on removing an FEIN from Toast Payroll said Toast Payroll is ended with a signed FEIN deactivation form sent through the chat in Toast Payroll, separately from the Toast POS contract, and that the form has to reach Toast before the last day of the quarter of the final payroll. Toast's Merchant Agreement could not be read; a customer's own order and Merchant Agreement are the documents to read for the POS contract.
 
-Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Toast Payroll's price, read daily: [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/).
+Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Toast Payroll's price, with the day it was read: [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/).
 
 ## How Toast Payroll says to cancel
 
@@ -1080,7 +1080,7 @@ Reports to save while the account still opens: [What reports do I need from my o
 
 ## Who files the quarter's returns and the year's W-2s after you leave Toast Payroll
 
-Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 21, 2026.
 
 Business not closing, with a new provider in the same year: Toast will not file or provide W-2s or annual returns. Business closing: Toast files all quarterly and annual returns through year end, provides W-2s, and marks the fourth-quarter filing as final. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
 
@@ -1107,7 +1107,7 @@ Each line repeats a reading above.
 
 - Toast's article said telling Toast of an intention to leave is not enough: its own cancellation process has to be completed, ahead of the renewal date.
 - The article said the order and Merchant Agreement renew automatically for a further period unless notice is given. The period and the notice are under "Notice and fees Toast Payroll states" above.
-- Toast's year-end article said that when a company ended its Toast Payroll contract during the year, the new provider produces that year's W-2s.
+- Who produces the year's W-2s depends on the last check date. Toast's FEIN removal article said that with a last check date in December and the new provider's first in January, Toast also does the annual filings and the W-2s; its year-end article said that when a company ended its contract during the year, the new provider produces them.
 - Toast's FEIN removal article said the deactivation form has to reach Toast before the last day of the quarter of the final payroll; if it does not, Toast Payroll's monthly fees continue and Toast keeps filing.
 - The same article said that when a business closes or ends all its FEINs, access to Toast Payroll lasts 60 days into the following year, and more access can be bought monthly. That is the date to plan a download around.
 - Ending Toast Payroll does not end the Toast POS contract: Toast's form says the two are separate.
@@ -1143,7 +1143,7 @@ Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toa
 
 What Toast Payroll's own pages said about who files after a customer leaves:
 
-Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 21, 2026.
 
 Business not closing, with a new provider in the same year: Toast will not file or provide W-2s or annual returns. Business closing: Toast files all quarterly and annual returns through year end, provides W-2s, and marks the fourth-quarter filing as final. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
 
@@ -1191,7 +1191,7 @@ Each line below is dated and links the TriNet page it came from; where a page wa
 
 TriNet sells a PEO and, separately, a software service it calls HR Platform and HR Plus. Its PEO contract is not on a public page, so most of what this page looks for is not stated for the PEO. The readings from its Master Subscription Agreement are about HR Platform and HR Plus only, and each one says so. What IRS pages and four PEOs' own pages, TriNet's among them, say about moving from one PEO to another is on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 
-Switching to TriNet: [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). TriNet's price, read daily: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
+Switching to TriNet: [How do I switch to TriNet, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-trinet/). TriNet's price, with the day it was read: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/).
 
 ## How TriNet says to cancel
 
@@ -1324,7 +1324,7 @@ Each line below is dated and links the Wave Payroll page it came from; where a p
 
 Wave's help articles gave the steps, and one of them says the month a customer cancels in decides which tax payments and filings Wave still makes. That matters most for an employer leaving at a quarter's end or at the end of the year. The sections below give each reading with its date.
 
-Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/). Wave Payroll's price, read daily: [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/).
+Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-wave-payroll/). Wave Payroll's price, with the day it was read: [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/).
 
 ## How Wave Payroll says to cancel
 

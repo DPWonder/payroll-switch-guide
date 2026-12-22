@@ -71,13 +71,13 @@ Switching PEOs: the new PEO should help coordinate with the old one and set tran
 
 No list prices: the pricing page says TriNet does not publish standard list pricing. It charges a flat fee per employee per month, set in a quote; its worked example is marked as an illustration, not a price. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every TriNet plan, offer and fee outside the plan price: [How much does TriNet cost per month?](https://payrollswitchguide.com/trinet-payroll-cost/)
 
 ## Any offer TriNet states for new or switching customers
 
-Not stated for customers. The referrals page no longer shows the Nov 16-Dec 4 referrer promotion; it shows $100 per worksite employee (up to $15,000) plus a $100 Visa gift card for a referral completing a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 17, 2026.
+Not stated for customers. TriNet's referrals page names a reward for the person who refers a business: $100 per worksite employee (up to $15,000), plus a $100 Visa gift card when the referred business completes a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -131,12 +131,12 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-f...](https://www.trinet.com/insights/what-is-a-w-3-form-and-do-i-have-to-file-one) (read December 9, 2026)
 - [TriNet: trinet.com/insights/aso-vs-peo-why-it-matters](https://www.trinet.com/insights/aso-vs-peo-why-it-matters) (read December 9, 2026)
 - [TriNet: trinet.com/insights/peo-costs](https://www.trinet.com/insights/peo-costs) (read December 9, 2026)
-- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 9, 2026)
 - [TriNet: trinet.com/hr-plus](https://www.trinet.com/hr-plus) (read December 9, 2026)
 - [TriNet: trinet.com/insights/peo-service-agreement](https://www.trinet.com/insights/peo-service-agreement) (read December 9, 2026)
 - [TriNet: trinet.com/legal/msa](https://www.trinet.com/legal/msa) (read December 9, 2026)
 - [TriNet: trinet.com/support](https://www.trinet.com/support) (read December 9, 2026)
 - [TriNet: trinet.com/partners/accountants](https://www.trinet.com/partners/accountants) (read December 9, 2026)
+- [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

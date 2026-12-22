@@ -42,7 +42,7 @@ Table 3 carries a footnote to its 2023 rate about certain sick and family leave 
 
 ## What the official pages do not give
 
-- Not stated. On 2026-12-04 Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 - A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
 

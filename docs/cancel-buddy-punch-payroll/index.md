@@ -11,7 +11,7 @@ Each line below is dated and links the Buddy Punch page it came from; where a pa
 
 Buddy Punch's help pages give the steps for cancelling the account as a whole; they give no steps for ending payroll alone. Its fee schedule is the only page that says anything about filings after a company leaves, and the sections below say so.
 
-Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). Buddy Punch's price, read daily: [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/).
+Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). Buddy Punch's price, with the day it was read: [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/).
 
 ## How Buddy Punch says to cancel
 

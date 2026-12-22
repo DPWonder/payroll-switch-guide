@@ -4,7 +4,7 @@ seo_title: What is small business payroll pricing per month in {{n:year}}?
 slug: payroll-prices-today
 type: tracker
 dated: reading
-checked: 2026-12-04
+checked: 2026-12-21
 description: Small business payroll software pricing per month on {{n:day}}: what Gusto, ADP, Paychex, QuickBooks Payroll, OnPay and others show on their own pages.
 ---
 On {{n:priceday}}, the newest price reading, {{range:listed}} ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked]({{site}}data/pricing-history.csv)). {{n:priced}} of the {{n:n}} payroll providers this site reads showed a dollar price on their own public pages and {{n:unpriced}} ({{n:unpriced_names}}) showed none; ADP's separate payroll app, [Roll by ADP](/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page]({{purl:adp,price_of_other_product}}) (read {{pday:adp,price_of_other_product}}).
@@ -27,11 +27,11 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 {{table:prices}}
 
-## What changed since the last reading
+## What changed since December 2, 2026?
 
-The newest changes the readings found, newest first. Every change since the first reading is in the [price changes file (CSV)]({{site}}data/price-changes.csv), and every change, before and after, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
+{{changes:summary}} ([the log, before and after](/payroll-price-changes/)). The newest:
 
-{{changes:8}}
+{{changes:3}}
 
 ## Limited-time prices the providers state
 

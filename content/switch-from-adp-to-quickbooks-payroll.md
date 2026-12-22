@@ -47,7 +47,7 @@ The reports each provider asks for are listed together on [What reports do I nee
 
 {{pfacts:quickbooks-payroll,who_does_setup_and_cost}}
 
-QuickBooks Payroll's published plan prices, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+QuickBooks Payroll's published plan prices, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ### How long QuickBooks Payroll says a switch takes
 

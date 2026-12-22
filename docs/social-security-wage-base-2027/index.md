@@ -27,7 +27,7 @@ The readings behind the table:
 ## The tax rate on wages up to the base
 
 - Topic no. 751 gives the same rates: social security 6.2% for the employer and 6.2% for the employee, Medicare 1.45% and 1.45%, a 0.9% Additional Medicare Tax above $200,000 with no employer match, and a social security wage base limit of $184,500 for earnings in 2026. Source: [IRS, irs.gov/taxtopics/tc751](https://www.irs.gov/taxtopics/tc751).
-- Not stated. On 2026-12-04 Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Not stated. Pub. 15 and Topic no. 751 on irs.gov were still the 2026 texts and gave no social security, Medicare or FUTA rate for 2027. SSA's notice in the Federal Register gives the 2027 wage base but no tax rate. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 Medicare tax has no wage base, and a further tax starts at a fixed amount of pay:
 

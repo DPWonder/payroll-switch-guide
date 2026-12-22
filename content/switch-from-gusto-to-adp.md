@@ -10,7 +10,7 @@ On {{pday:gusto,leaving_how_to_cancel}}, Gusto's own pages said this about how a
 
 This page puts two sets of statements side by side and stops there: what Gusto's own public pages say about leaving Gusto, and what ADP's own public pages say about switching to ADP. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It does not say which provider suits a business. The terms that apply to your business are in your own Gusto agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Everything this site has read from each provider is on [How do I switch to ADP, and what does it need from my old provider?](/switch-to-adp/) and [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/). The move in the other direction is on [How do I switch from ADP to Gusto?](/switch-from-adp-to-gusto/).
+Everything this site has read from each provider is on [How do I switch to ADP, and what does it need from my old provider?](/switch-to-adp/) and [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/). The move in the other direction is on [How do I switch from ADP to Gusto, and how long does it take?](/switch-from-adp-to-gusto/).
 
 ## Gusto to ADP, in order, from both providers' own pages
 
@@ -58,7 +58,7 @@ The reports each provider asks for are listed together on [What reports do I nee
 
 {{pfacts:adp,who_does_setup_and_cost}}
 
-ADP's published plan prices, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+ADP's published plan prices, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ### How long ADP says a switch takes
 

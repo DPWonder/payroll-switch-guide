@@ -55,9 +55,9 @@ Every provider on this: [How do I enter prior payroll history when I switch payr
 
 No implementation fee: the pricing page says no additional fees are charged to get set up. Onboarding support team walks the customer through the switch. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 7, 2026.
 
-PEO: customer completes application and invites employees; an onboarding associate makes contact within a couple of days of the start date request and guides to first payroll. Setup fee: not stated. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 12, 2026.
+PEO: customer completes application and invites employees; an onboarding associate makes contact within a couple of days of the start date request and guides to first payroll. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 12, 2026.
 
-Payroll-only: customer enters data itself; a team member walks through onboarding by email or Zoom (onboarding@payroll.justworks.com). Setup fee: not stated. Source: [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), read December 12, 2026.
+Payroll-only: customer enters data itself; a team member walks through onboarding by email or Zoom (onboarding@payroll.justworks.com). Source: [help.justworks.com/hc/en-us/articles/41418246057755-Justw...](https://help.justworks.com/hc/en-us/articles/41418246057755-Justworks-Payroll-Setting-Up-a-Company-Account), read December 12, 2026.
 
 Payroll-only: for an extra fee Justworks will do the company's state tax account registration; the amount is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
 
@@ -89,7 +89,7 @@ PEO: same two-W-2 statement; the page adds that the two forms together show the 
 
 PEO: for a company that joined part-way through the year, Justworks files W-2s, 1099s, 940, 941 and state returns only for its own period; the earlier part of the year is left to the previous provider. Source: [help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026), read December 12, 2026.
 
-PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 deadline; W-3 and 1096 also sent by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 12, 2026.
+PEO files Form 940 in the aggregate under Justworks' own EIN, and sends Forms W-3 and 1096, by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 12, 2026.
 
 Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
 
@@ -111,11 +111,11 @@ PEO needs at least two people (one may be an unpaid owner) and its own workers' 
 
 Leaving a PEO for payroll-only: register state withholding and unemployment accounts under the company's own EIN and buy its own workers' comp. Data cannot be ported from Justworks PEO to Justworks Payroll; it must be re-entered. Source: [help.justworks.com/hc/en-us/articles/25284070225819-Justw...](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider), read December 12, 2026.
 
-## What Justworks charges, as its pricing page showed on December 17, 2026
+## What Justworks charges, as its pricing page showed on December 21, 2026
 
-Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 17, 2026.
+Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Justworks plan, offer and fee outside the plan price: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/)
 
@@ -201,6 +201,7 @@ Justworks's own page, read December 12, 2026, said: PEO: YTD data lets Justworks
 - [Justworks: help.justworks.com/hc/en-us/articles/48322248360603-How-t...](https://help.justworks.com/hc/en-us/articles/48322248360603-How-to-Access-Employee-Records-or-Documents-after-Termination-with-Justworks) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders) (read December 12, 2026)
+- [Justworks: help.justworks.com/hc/en-us/articles/30319977757979-Justw...](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

@@ -18,7 +18,7 @@ On {{pday:rippling,plan}}, this site read Rippling's own [pricing page]({{purl:r
 | Gusto Premium (named advisor, HR guidance, same-day and instant pay) | $179 | $22 | [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026 |
 | Rippling (no named plans; "starting at") | $40 | $8 per user | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 7, 2026 |
 
-Rippling's page said its final cost depends on the other products added. Both sides' readings, every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+Rippling's page said its final cost depends on the other products added. Both sides' prices, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 {{cost:gusto,listed}} Rippling's figure is a "starting at" price, so this page gives it no total.
 
@@ -92,7 +92,7 @@ Each cell restates one reading from that provider's own page, linked, with the d
 
 {{pfacts:gusto,leaving_notice_or_fees}}
 
-Published plan prices for every provider this site reads, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+Published plan prices for every provider this site reads, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## What the IRS says stays with the employer
 

@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
 Checked: 2026-12-21
 
-On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history; their own words are below.
+On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history. Paycom's article says a change of provider does not cause two forms, a change of employer number does ([Paycom's checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 21, 2026). The pages differ; the IRS line above allows either. Their own words are below.
 
 So two Forms W-2 from one employer can be correct in a year the employer changed payroll providers. What the two forms must not do is report the same wages twice. This page is for the employee holding the two forms. It lists what the IRS pages say and what payroll providers' own pages say they issue after a switch, each with a link. It cannot say whether the two forms in your hand are right. The employer that issued them can. This page is information, not tax, legal or payroll advice; ask a tax preparer about your own return.
 
@@ -46,7 +46,7 @@ Providers' own pages describe two outcomes after an employer switches during the
 
 After a switch Gusto issues all year-end forms: W-2s, 1099-NECs and annual filings, covering wages paid by both providers, provided complete year-to-date data is entered. Only Gusto should file them; tell the prior provider not to file W-2s. One W-2 per employee per year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026.
 
-Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 7, 2026.
+Forms Gusto says it files: federal, state and local payroll tax forms including Form W-2, Form 1099, Form 940, Form 941 and Form 8974. The switching page says filing W-2s is included at no extra fee. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 21, 2026.
 
 ### Justworks
 
@@ -56,7 +56,7 @@ PEO: same two-W-2 statement; the page adds that the two forms together show the 
 
 PEO: for a company that joined part-way through the year, Justworks files W-2s, 1099s, 940, 941 and state returns only for its own period; the earlier part of the year is left to the previous provider. Source: [help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026), read December 12, 2026.
 
-PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 deadline; W-3 and 1096 also sent by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 12, 2026.
+PEO files Form 940 in the aggregate under Justworks' own EIN, and sends Forms W-3 and 1096, by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 12, 2026.
 
 Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
 
@@ -108,7 +108,7 @@ Each provider handles tax filings for the payroll it processed: the old one cove
 
 SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
-Year-end W-2 and 1099-NEC forms billed annually at $50 base fee plus $5 per form. Confirmed unchanged. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 15, 2026.
+Year-end W-2 and 1099-NEC forms are billed once a year: a $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 21, 2026.
 
 What every provider's pages say about year-end forms is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
 

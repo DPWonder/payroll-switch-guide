@@ -12,7 +12,7 @@ Some payroll providers pay a fee to a website when a business signs up through t
 - the link is used only on pages where that program's terms allow it;
 - the words right beside the link or button say that it is a referral link and that the provider may pay this site a fee. Where a program's terms keep its fee amounts confidential, this site does not state the amount;
 - this page lists every such link, the program it belongs to, and the date it was added;
-- referral links appear on provider and switching pages, including the time clock sections that say how a time clock's hours reach a payroll provider. None is placed on the daily [prices](https://payrollswitchguide.com/payroll-prices-today/) or [offers](https://payrollswitchguide.com/offers/) pages;
+- referral links appear on provider and switching pages, including the time clock sections that say how a time clock's hours reach a payroll provider. None is placed on the [prices](https://payrollswitchguide.com/payroll-prices-today/) or [offers](https://payrollswitchguide.com/offers/) pages;
 - the facts on the page stay the same. A provider's steps, dates and prices are read from its own pages whether or not it pays this site.
 
 A provider cannot pay to be listed, to be listed first, or to have anything it said left out. The order of providers on this site is fixed and is not a ranking.

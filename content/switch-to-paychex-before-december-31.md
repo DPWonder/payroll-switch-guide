@@ -5,18 +5,14 @@ slug: switch-to-paychex-before-december-31
 type: question
 dated: reading
 checked: 2026-12-16
-description: {{when:..2026-12-31|What Paychex's own pages say about its six-month free payroll offer for new clients starting by December 31, 2026, and what a business needs.}}{{when:2027-01-01..|Paychex's six-month free payroll promotion ran to December 31, 2026: what its own pages said about it, and what a business needs to switch.}}
+description: {{when:..2026-12-31|What Paychex's own pages say about its six-month free payroll offer for new clients, which ends December 31, 2026, and what a business needs.}}{{when:2027-01-01..|Paychex's six-month free payroll promotion ran to December 31, 2026: what its own pages said about it, and what a business needs to switch.}}
 ---
 
-On {{pday:paychex,offer_december_2026}}, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits for businesses that start by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 2026). {{when:2027-01-01..|**The promotion period in its terms ended on December 31, 2026.** }}Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On {{pday:paychex,offer_december_2026}}, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits, in months 4 to 9, for businesses that choose an eligible package by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read {{pday:paychex,offer_december_2026}}). {{when:2027-01-01..|**The promotion period in its terms ended on December 31, 2026.** }}Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Paychex's December 31, 2026 offer?
 
 {{pfacts:paychex,offer_december_2026}}
-
-## What did Paychex's pricing page say about offers before December 2026?
-
-{{pfacts:paychex,current_offer}}
 
 ## How long does Paychex say switching takes?
 

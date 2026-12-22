@@ -69,19 +69,17 @@ Wave partners with Check to provide US payroll and tax services; using Wave payr
 
 All businesses start on Form 941 with a semi-weekly IRS deposit frequency; a business that files Form 944 or deposits on another schedule asks Support to change its profile once payroll is active. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.
 
-## What Wave Payroll charges, as its pricing page showed on December 17, 2026
+## What Wave Payroll charges, as its pricing page showed on December 21, 2026
 
-US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 17, 2026.
+US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee) Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Wave Payroll plan, offer and fee outside the plan price: [How much does Wave Payroll cost per month?](https://payrollswitchguide.com/wave-payroll-cost/)
 
 ## Any offer Wave Payroll states for new or switching customers
 
-Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 9, 2026.
-
-Payroll page still shows 'Try payroll software free for 30 days.' (confirmed Dec 11). US pricing unchanged: $40/mo base + $6 per employee + $6 per contractor. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 11, 2026.
+Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
 
 The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
 
@@ -128,7 +126,7 @@ Wave Payroll's own page, read December 9, 2026, said: Mid-year: enter the year's
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36242874931348--US...](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36227758687124-Fre...](https://support.waveapps.com/hc/en-us/articles/36227758687124-Frequently-asked-questions-about-our-Check-payroll-partnership) (read December 9, 2026)
 - [Wave Payroll: cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf) (read December 9, 2026)
-- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 9, 2026)
+- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360043628111-Under...](https://support.waveapps.com/hc/en-us/articles/360043628111-Understand-Wave-s-limited-access-payroll-subscription) (read December 21, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36228345826068-Wav...](https://support.waveapps.com/hc/en-us/articles/36228345826068-Wave-s-full-access-payroll-subscription-pricing) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription) (read December 9, 2026)

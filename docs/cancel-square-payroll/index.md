@@ -11,7 +11,7 @@ Each line below is dated and links the Square Payroll page it came from; where a
 
 Square's help article gave the steps. It named no notice period and no cancellation fee, and Square's pages did not say who files after an account is closed. The sections below say so.
 
-Switching to Square Payroll: [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). Square Payroll's price, read daily: [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/).
+Switching to Square Payroll: [How do I switch to Square Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-square-payroll/). Square Payroll's price, with the day it was read: [How much does Square Payroll cost per month?](https://payrollswitchguide.com/square-payroll-cost/).
 
 ## How Square Payroll says to cancel
 

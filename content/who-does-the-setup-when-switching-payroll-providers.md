@@ -4,13 +4,14 @@ seo_title: Who does the setup when switching payroll providers?
 slug: who-does-the-setup-when-switching-payroll-providers
 type: question
 dated: reading
-checked: 2026-12-11
-description: What each payroll provider's own pages say about whether the customer or the provider's staff handle data entry, migration and configuration when switching.
+checked: 2026-12-21
+opening: answer
+description: It depends on the provider: Deel's, OnPay's and Remote's pages say their staff load the pay history, four others that the customer does. Each one's words.
 ---
 
-On {{n:day}}, the {{n:n}} payroll providers this site reads described on their own public pages how much of the setup their staff handle and how much the customer supplies ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
+It depends on the provider. For this year's pay history, the pages of Deel, OnPay and Remote say their own staff load or import it; those of Justworks Payroll, QuickBooks Payroll, Square Payroll and Wave say the customer enters or uploads it ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv), read December 9 and 12, 2026). SurePayroll's pages describe both, and Gusto's and Patriot Software's staff do it in some cases. [Each page's words are in the table below](#who-enters-the-history).
 
-The range is wide. Some providers assign a migration specialist who enters employee data and payroll history for the customer. Others guide the customer through self-service onboarding. The provider's own page is the place to confirm before choosing: some providers only describe the setup clearly on their enterprise or premium pages, and what applies at the small-business tier can differ. This page contains only what each provider's public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Setup help differs just as much: some providers assign a specialist, others guide the customer through self-service. What applies to a small business can differ from what a provider's enterprise or premium page describes, so ask before choosing. This page contains only what each provider's public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What each provider's own pages say about setup
 
@@ -27,7 +28,7 @@ Each provider's switching page describes setup differently, but across the {{n:n
 
 Whether the customer or the provider's staff enters this data is the main question the readings above answer.
 
-## Worked example: who enters the year-to-date pay history
+## Worked example: who enters the year-to-date pay history {#who-enters-the-history}
 
 If a business paid people earlier this year with another provider, the new provider needs those totals for W-2s and filings. Eight providers' own pages, read on the days shown, put that job in different hands. This is each page's wording, not a quote for your business; Gusto and Patriot are in the table on [Do payroll providers charge a setup fee when I switch?](/do-payroll-providers-charge-a-setup-fee-to-switch/).
 
@@ -42,7 +43,7 @@ If a business paid people earlier this year with another provider, the new provi
 | Wave | The customer enters history during setup; answering Yes to having paid people this year means setup cannot finish without it | [Wave: enter your payroll history](https://support.waveapps.com/hc/en-us/articles/36231224334228--US-Enter-your-payroll-history), December 9, 2026 |
 | Justworks (payroll-only) | The customer uploads past payroll reports in an onboarding task | [Justworks: payroll history reports](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), December 12, 2026 |
 
-Three of the eight pages say provider staff load the history, four say the customer enters or uploads it, and SurePayroll's pages describe both. A start date after January 1 changes this: several providers say no prior-year wages need entering for a January 1 start.
+Three of the eight pages say provider staff load the history, four say the customer enters or uploads it, and SurePayroll's pages describe both. A start on January 1 changes this: several providers say no prior-year wages need entering then.
 
 ## Who should not switch now
 

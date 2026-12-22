@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-21
 
-On December 9, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
+On December 9 and 21, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -99,29 +99,25 @@ A step-by-step guide, sample timelines by company size and a go-live checklist a
 
 A 2021 Rippling guide for leaving Intuit Online Payroll gives two ways to bring this year's payroll history: give Rippling access (enter the old login during setup, or add setup@rippling.com as an admin), after which Rippling's team starts the import within four business days; or download the payroll detail reports for employees and for contractors and email them to the Rippling contact. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
 
-## What Rippling charges, as its pricing page showed on December 9, 2026
+## What Rippling charges, as its pricing page showed on December 21, 2026
 
-Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Rippling plan, offer and fee outside the plan price: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
 
 ## Any offer Rippling states for new or switching customers
 
-Startup Stack: up to 6 months free on various Rippling products for US-based venture-backed startups that are new to Rippling. No general offer for switching or small-business customers appears on the pricing, payroll or small-business pages. Source: [rippling.com/lp/switch-to-rippling](https://www.rippling.com/lp/switch-to-rippling), read December 9, 2026.
+Startup Stack: up to 6 months free on various Rippling products, for venture-backed startups that are new to Rippling. No offer for other small businesses was shown on its pricing or small-business page. Source: [rippling.com/lp/startupstack](https://www.rippling.com/lp/startupstack), read December 21, 2026.
 
-No new-customer offer on pricing page today (Dec 11). Plans start at $8 per employee per month plus a monthly base fee; custom quote. Small-businesses landing page returns 200. No change from Dec 9. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 11, 2026.
+Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 21, 2026.
 
-Startup offer (6 months free for VC-backed startups) still referenced in pricing page FAQ text. No other general offer visible. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 15, 2026.
+Must be venture-backed, incorporated in the US, UK, Ireland, Germany, France or another country where Rippling makes the offer available, and not an existing or previous Rippling customer. Submit the form, complete a demo, and sign an Order Form within 30 calendar days of the demo. No end date is stated in the terms. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 21, 2026.
 
-Covers the first 6 months of recurring subscription charges and the consultative implementation package on the initial Order Form (EOR: 3 months). 1 to 50 full-time staff: 18-month minimum contract. Larger companies: 24 months. One offer per company. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026.
+Terms also mention one Theragun or one $100 gift card for US residents who complete a qualifying demo and meet eligibility, and a $50 gift card via a form at rippling.com/overwhelmed. Joining lets Rippling run a case study on the company. Excludes taxes and transaction fees. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 21, 2026.
 
-Must be VC-backed, incorporated in the US, UK, Ireland, Germany or France, and not an existing or previous customer. Submit the form at /lp/startupstack, complete a demo, sign an Order Form within 30 calendar days of the demo. No end date stated; landing FAQ says 'for a limited time'. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026.
-
-Terms also mention one Theragun or one $100 gift card for US residents who complete a qualifying demo and meet eligibility, and a $50 gift card via a form at rippling.com/overwhelmed. Joining lets Rippling run a case study on the company. Excludes taxes and transaction fees. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026.
-
-Startup Stack for 1-50 staff, US only: the Rippling Corporate Card earns 1.75% cash back on eligible purchases for its first 12 months, if at least 75% of eligible card spend goes through it for 6 straight months; otherwise Rippling may revoke it or bill back. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 9, 2026.
+Startup Stack for 1-50 staff, US only: the Rippling Corporate Card earns 1.75% cash back on eligible purchases for its first 12 months, if at least 75% of eligible card spend goes through it for 6 straight months; otherwise Rippling may revoke it or bill back. Source: [rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -195,7 +191,8 @@ Rippling's own page, read December 9, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/blog/switching-hr-software](https://www.rippling.com/blog/switching-hr-software) (read December 9, 2026)
 - [Rippling: help.rippling.com](https://help.rippling.com/) (read December 9, 2026)
 - [Rippling: rippling.com/resources/payroll-switch-guide-and-checklist](https://www.rippling.com/resources/payroll-switch-guide-and-checklist) (read December 9, 2026)
-- [Rippling: rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack) (read December 9, 2026)
+- [Rippling: rippling.com/lp/startupstack](https://www.rippling.com/lp/startupstack) (read December 21, 2026)
+- [Rippling: rippling.com/terms/startupstack](https://www.rippling.com/terms/startupstack) (read December 21, 2026)
 - [Rippling: rippling.com/products/payroll](https://www.rippling.com/products/payroll) (read December 9, 2026)
 - [Rippling: app.rippling.com/legal](https://app.rippling.com/legal) (read December 9, 2026)
 - [Rippling: app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll) (read December 9, 2026)

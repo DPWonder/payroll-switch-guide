@@ -98,7 +98,7 @@ PEO: same two-W-2 statement; the page adds that the two forms together show the 
 
 PEO: for a company that joined part-way through the year, Justworks files W-2s, 1099s, 940, 941 and state returns only for its own period; the earlier part of the year is left to the previous provider. Source: [help.justworks.com/hc/en-us/articles/58142214527259-Justw...](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026), read December 12, 2026.
 
-PEO files Form 940 in the aggregate under Justworks' own EIN by the January 31 deadline; W-3 and 1096 also sent by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 12, 2026.
+PEO files Form 940 in the aggregate under Justworks' own EIN, and sends Forms W-3 and 1096, by January 31. Source: [help.justworks.com/hc/en-us/articles/360004480112-End-of-...](https://help.justworks.com/hc/en-us/articles/360004480112-End-of-Year-Filings), read December 12, 2026.
 
 Payroll-only: filings are under the company's own EIN; history reports are requested so year-end forms such as W-2s or 1099s are correct. Whether it issues one W-2 for the whole year is not stated. Source: [help.justworks.com/hc/en-us/articles/25284327736347-Justw...](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist), read December 12, 2026.
 

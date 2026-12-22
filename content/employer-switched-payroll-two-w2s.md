@@ -4,10 +4,10 @@ seo_title: Two W-2s after my employer switched payroll: is that right?
 slug: employer-switched-payroll-two-w2s
 type: question
 dated: reading
-checked: 2026-12-20
+checked: 2026-12-21
 description: What the IRS instructions and payroll providers' own pages say about an employee getting two Forms W-2 after an employer changes payroll providers.
 ---
-On {{oday:w2_multiple_forms,0}}, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history; their own words are below.
+On {{oday:w2_multiple_forms,0}}, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history. Paycom's article says a change of provider does not cause two forms, a change of employer number does ([Paycom's checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read {{pday:paycom,other_switching_note}}). The pages differ; the IRS line above allows either. Their own words are below.
 
 So two Forms W-2 from one employer can be correct in a year the employer changed payroll providers. What the two forms must not do is report the same wages twice. This page is for the employee holding the two forms. It lists what the IRS pages say and what payroll providers' own pages say they issue after a switch, each with a link. It cannot say whether the two forms in your hand are right. The employer that issued them can. This page is information, not tax, legal or payroll advice; ask a tax preparer about your own return.
 

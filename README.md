@@ -8,12 +8,12 @@ Every fact about a provider is read from that provider's own public pages, dated
 - `check.py` enforces the page rules before every publish: a dated, sourced first sentence; sources; three quick answers; no rankings or advice wording; no figure that is not in a reading; no undisclosed referral link.
 - Public data, rebuilt with every reading:
   - [provider-facts.csv](https://payrollswitchguide.com/data/provider-facts.csv): one row per fact, with the provider's page and the date read.
-  - [pricing-history.csv](https://payrollswitchguide.com/data/pricing-history.csv): published plan prices and offers, one reading per day.
+  - [pricing-history.csv](https://payrollswitchguide.com/data/pricing-history.csv): published plan prices and offers, each with the day it was read.
   - [official.csv](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state pages say, with links.
   - [switch-times-offers-prices.csv](https://payrollswitchguide.com/data/switch-times-offers-prices.csv): each provider's stated switch time, offer and price in one table.
-  - [price-changes.csv](https://payrollswitchguide.com/data/price-changes.csv): every change in a published price or offer since the last reading.
+  - [price-changes.csv](https://payrollswitchguide.com/data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026.
   - Licence: Creative Commons Attribution 4.0 (CC BY 4.0). Credit "Payroll Switch Guide (https://payrollswitchguide.com/)". Described on [the data page](https://payrollswitchguide.com/payroll-switching-data/); dated snapshots are archived on [Zenodo](https://doi.org/10.5281/zenodo.24948452) (DOI 10.5281/zenodo.24948452), the dataset is described on [EUDAT B2SHARE](https://doi.org/10.23728/b2share.9deq2-1n879) (DOI 10.23728/b2share.9deq2-1n879), and copies are on [Kaggle](https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices) and [Hugging Face](https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts).
-- Pages read most for prices and offers, rebuilt from each day's reading:
+- Pages read most for prices and offers, each line with the day it was read:
   - [Small business payroll software pricing per month, by provider](https://payrollswitchguide.com/payroll-prices-today/): base fee and per-employee price for Gusto, ADP, Paychex, QuickBooks Payroll, OnPay and others, as each shows it.
   - [Payroll switching offers this month](https://payrollswitchguide.com/offers/): each provider's current offer for new or switching customers, with its end date.
   - Per provider: [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/), [ADP](https://payrollswitchguide.com/adp-payroll-cost/), [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/), [Rippling](https://payrollswitchguide.com/rippling-payroll-cost/), [Paychex](https://payrollswitchguide.com/paychex-payroll-cost/).

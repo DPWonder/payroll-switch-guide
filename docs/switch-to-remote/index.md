@@ -99,23 +99,21 @@ Help article notes PEO services are available only in the 50 U.S. states and are
 
 No page about switching to the US PEO specifically was found; the PEO product page and PEO help section say nothing on migration steps, timing or year-to-date history. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 9, 2026.
 
-## What Remote charges, as its pricing page showed on December 9, 2026
+## What Remote charges, as its pricing page showed on December 21, 2026
 
-Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
+Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
 
-Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 Every Remote plan, offer and fee outside the plan price: [How much does Remote cost per month?](https://payrollswitchguide.com/remote-payroll-cost/)
 
 ## Any offer Remote states for new or switching customers
 
-Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
+Remote says it will reimburse up to $500 per employee to help offset switching costs. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 Not stated on the pricing page: no free months, credit or discount for new or switching customers is shown there. Source: [remote.com/pricing](https://remote.com/pricing), read December 9, 2026.
 
-Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.
-
-Startup discount runs 12 months from signing up and agreeing to the Terms of Service; after that full price is charged automatically. No programme end date stated. Article updated almost 4 years ago. Source: [support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for), read December 9, 2026.
+Available to clients who sign a committed contract for at least 1 year. No end date, claim steps or product limits are stated; the headline covers EOR, Payroll, Contractor Management and HRIS switches. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 21, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -162,7 +160,6 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 - [Remote: remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service) (read December 9, 2026)
 - [Remote: remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization) (read December 9, 2026)
 - [Remote: support.remote.com/peo/client-onboarding/what-is-a-peo-an...](https://support.remote.com/peo/client-onboarding/what-is-a-peo-and-how-does-it-work) (read December 9, 2026)
-- [Remote: support.remote.com/pricing/client-pricing-and-billing/how...](https://support.remote.com/pricing/client-pricing-and-billing/how-long-is-the-startup-discount-valid-for) (read December 9, 2026)
 - [Remote: remote.com/global-hr/global-payroll](https://remote.com/global-hr/global-payroll) (read December 9, 2026)
 - [Remote: support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract) (read December 9, 2026)
 - [Remote: support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account) (read December 9, 2026)

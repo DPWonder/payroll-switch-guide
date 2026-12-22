@@ -9,7 +9,7 @@ Full-Service Payroll adds a step: pick an end date for tax filing (actual cancel
 
 Each line below is dated and links the Patriot Software page it came from; where a page was silent or could not be read, this page says so. Your own Patriot Software agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Patriot Software's price, read daily: [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/).
+Switching to Patriot Software: [How do I switch to Patriot Software, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-patriot-software/). Patriot Software's price, with the day it was read: [How much does Patriot Software cost per month?](https://payrollswitchguide.com/patriot-payroll-cost/).
 
 ## How Patriot Software says to cancel
 

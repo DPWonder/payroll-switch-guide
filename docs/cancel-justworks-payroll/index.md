@@ -11,7 +11,7 @@ Each line below is dated and links the Justworks page it came from; where a page
 
 Justworks sells two services, Justworks Payroll and Justworks PEO. The readings below say which service they are about, and most are about Justworks Payroll. For Justworks PEO, a help article says the customer service agreement is kept in the account's Documents Center, not on a public page, so a PEO customer's notice and fees are in that document.
 
-Switching to Justworks: [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). Justworks's price, read daily: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/).
+Switching to Justworks: [How do I switch to Justworks, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-justworks/). Justworks's price, with the day it was read: [How much does Justworks cost per month?](https://payrollswitchguide.com/justworks-payroll-cost/).
 
 ## How Justworks says to cancel
 

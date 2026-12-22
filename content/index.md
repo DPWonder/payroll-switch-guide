@@ -51,11 +51,11 @@ What IRS, SSA and other government pages say about paying employees, payroll tax
 
 {{list:basics}}
 
-## Prices and offers, read every day
+## Prices and offers, each with the day it was read {#prices-and-offers-read-every-day}
 
-- [What do payroll providers charge per month today?](/payroll-prices-today/) Every published plan price, with each day's reading kept.
+- [What do payroll providers charge per month today?](/payroll-prices-today/) Every published plan price, with the day it was read.
 - [Which payroll providers have an offer for new or switching customers?](/offers/) Only offers a provider states on its own page, with its terms and end date.
-- [What changed in payroll prices and offers?](/payroll-price-changes/) Every price and offer change, newest first: before, after, the day read and the provider's page.
+- [What changed in payroll prices and offers?](/payroll-price-changes/) Each listed price or offer that changed since December 2, 2026: before, after, the day it was seen and the provider's page.
 - [What would payroll cost each month for my number of employees?](/payroll-cost-calculator/) Type how many people you pay; each plan's listed base fee plus per-person fee, A to Z.
 
 ## What one provider charges {#costs}

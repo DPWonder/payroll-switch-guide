@@ -217,6 +217,11 @@ footer a:hover{text-decoration:underline}
 .tw-d th,.tw-d td{min-width:112px;padding-right:14px}
 .tw-d thead th{white-space:normal}
 .tw-d td:last-child{min-width:190px}
+/* the year-end table: its second column, the last day itself, is read on a phone without swiping */
+.tw-l thead th{white-space:normal;vertical-align:bottom}
+.tw-l td:nth-child(2){min-width:214px}
+.tw-l td:nth-child(3){min-width:180px}
+.tw-l td:last-child{min-width:130px}
 .cp{margin:18px 0 24px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:14px 0 12px;font:15px/1.5 var(--sans)}
 .cp p{margin:0 0 10px}
 .cp .btn{padding:12px 16px 11px;font-size:12px;border:0;border-radius:0;cursor:pointer;min-height:44px}

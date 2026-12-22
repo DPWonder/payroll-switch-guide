@@ -9,7 +9,7 @@ Terms of Service (updated December 3, 2026): the customer may cancel the account
 
 Each line below is dated and links the OnPay page it came from; where a page was silent or could not be read, this page says so. Your own OnPay agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Switching to OnPay: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). OnPay's price, read daily: [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/).
+Switching to OnPay: [How do I switch to OnPay, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-onpay/). OnPay's price, with the day it was read: [How much does OnPay cost per month?](https://payrollswitchguide.com/onpay-payroll-cost/).
 
 ## How OnPay says to cancel
 

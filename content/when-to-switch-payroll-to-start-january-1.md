@@ -81,7 +81,7 @@ What each provider's pages say about how long a switch takes, in full, is on [Ho
 
 ## The dates that do not move
 
-These come from the IRS, not from any provider, and they apply whoever runs your payroll. Each one, by date, with the other federal year-end checks for 2026 wages, is on [What is on a payroll year-end checklist for 2026?](/payroll-year-end-checklist/)
+The last 2026 payroll, bonuses included, still runs at the old provider: [the last day for it, by provider](/payroll-year-end-checklist/#last-day-2026-payroll). The dates below come from the IRS, not from any provider, and they apply whoever runs your payroll. Each one, by date, with the other federal year-end checks for 2026 wages, is on [What is on a payroll year-end checklist for 2026?](/payroll-year-end-checklist/)
 
 - {{official:w2_due_date_2026,0}}
 - {{official:w2_due_date_2026,1}}

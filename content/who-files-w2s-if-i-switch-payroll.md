@@ -39,7 +39,7 @@ What each provider's own pages say it does with the year's W-2s and returns afte
 | [Paycor](/switch-to-paycor/) | Not responsible for filings after termination; on request, if paid for and not in default, it may file outstanding forms and prepare W-2s | [Paycor General Terms (PDF)](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read {{pday:paycor,leaving_who_files_after}} |
 | [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | Full service: year-end filings and W-2s are prepared by Intuit only on request, for $150.00 | [Intuit: cancel QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read {{pday:quickbooks-payroll,leaving_who_files_after}} |
 | [Rippling](/switch-to-rippling/) | No obligation to make further payroll tax filings or payments from the end of the Payroll Services; who prepares the year's W-2s is not said | [Rippling payroll terms](https://app.rippling.com/legal/payroll), read {{pday:rippling,leaving_who_files_after}} |
-| [Toast Payroll](/switch-to-toast-payroll/) | If a company ended its Toast Payroll contract during the year and moved elsewhere, the new provider produces that year's W-2 | [Toast Payroll year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read {{pday:toast-payroll,leaving_who_files_after}} |
+| [Toast Payroll](/switch-to-toast-payroll/) | Last check date in December: Toast also does the annual filings and the W-2s. Contract ended earlier in the year, with a new provider: the new provider produces that year's W-2s | [Toast: FEIN removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read {{pday:toast-payroll,leaving_who_files_after}}; [year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 7, 2026 |
 | [Wave Payroll](/switch-to-wave-payroll/) | Cancel in December: Wave pays taxes due by the end of that month but does not file quarter-end or year-end forms. Cancel in January: it pays and files what is due by January 31, including the year just ended | [Wave: ending tax payments and filings](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read {{pday:wave-payroll,leaving_who_files_after}} |
 
 Pages read that did not say who files the year's W-2s after a client leaves: Deel, Paychex payroll, Paycom, Paylocity, Remote, Square Payroll, SurePayroll and Justworks PEO. TriNet's PEO and Paychex's PEO are on their own pages ([switching to TriNet](/switch-to-trinet/), [switching to Paychex](/switch-to-paychex/)).
@@ -55,6 +55,8 @@ Pages read that did not say who files the year's W-2s after a client leaves: Dee
 - {{official:form_940_due,0}}
 
 ## What each provider says about W-2s and tax forms after a switch
+
+Where a provider's page says January 31, that is the date in an ordinary year. January 31, 2027 is a Sunday, so the 2026 forms are due February 1, 2027, as the IRS lines above say.
 
 {{facts:w2_and_tax_forms}}
 

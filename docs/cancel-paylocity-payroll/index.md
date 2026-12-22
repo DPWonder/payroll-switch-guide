@@ -9,7 +9,7 @@ Each line below is dated and links the Paylocity page it came from; where a page
 
 Paylocity's public pages did not state most of what this page looks for: no steps for ending the service, no notice period, and nothing on who files after a client leaves. Its Service Specific Terms point to a Subscription Services Agreement that was not found on a public page. For a customer, its own signed agreement is the document to read.
 
-Switching to Paylocity: [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). Paylocity's price, read daily: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/).
+Switching to Paylocity: [How do I switch to Paylocity, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paylocity/). Paylocity's price, with the day it was read: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/).
 
 ## How Paylocity says to cancel
 

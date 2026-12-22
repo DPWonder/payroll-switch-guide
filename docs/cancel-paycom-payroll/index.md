@@ -9,7 +9,7 @@ Each line below is dated and links the Paycom page it came from; where a page wa
 
 Paycom does not publish its client service agreement on its website. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from the client agreement itself. The agreement a business signed may differ, so it is the document to read before giving notice.
 
-Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Paycom's price, read daily: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/).
+Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Paycom's price, with the day it was read: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/).
 
 ## How Paycom says to cancel
 

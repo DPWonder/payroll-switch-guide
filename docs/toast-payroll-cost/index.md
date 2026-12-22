@@ -3,11 +3,11 @@
 Source: https://payrollswitchguide.com/toast-payroll-cost/
 Checked: 2026-12-21
 
-On December 9, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com/pricing) showed this price: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract.
+On December 21, 2026, Toast Payroll's own [pricing page](https://pos.toasttab.com/pricing) showed this price: POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract.
 
 Each line below is dated and links the Toast Payroll page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Toast Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Cancelling it, notice and end fees: [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Cancelling it, notice and end fees: [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Toast Payroll's plans and prices, in its own terms: POS + Payroll
 
@@ -15,29 +15,19 @@ Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it 
 
 | Plan and price, as Toast Payroll's page showed it | Read | Source |
 |---|---|---|
-| POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. | December 9, 2026 | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) |
+| POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. | December 21, 2026 | [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing) |
 
 ## How has Toast Payroll's published price changed?
 
-This site has read Toast Payroll's pages on 6 days, from December 6, 2026 to December 16, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
-
-- December 16, 2026: now shown (plan): POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract
-- December 16, 2026: now shown (offer): The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'
-- December 16, 2026: now shown (offer): New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated.
-- December 16, 2026: now shown (offer): New Restaurant Offer: POS + Payroll bundle at $69/mo + $9/emp/mo (discount from $90/mo). Applies to restaurants. No expiration date visible on pricing page.
-- December 16, 2026: no longer shown (confirmed): New restaurant offer: POS + Payroll Plan starting at $90 $69/mo + $9 per employee (unchanged).
+This site has read Toast Payroll's pages on 7 days, from December 6, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. No offer changed either.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Any limited-time price or offer Toast Payroll states
 
-**Limited-time price.** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
+**Limited-time price.** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
-**Offer for new or switching customers.** The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
-
-New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 11, 2026.
-
-New Restaurant Offer: POS + Payroll bundle at $69/mo + $9/emp/mo (discount from $90/mo). Applies to restaurants. No expiration date visible on pricing page. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 16, 2026.
+**Offer for new or switching customers.** New restaurants: the POS + Payroll plan starts at $69 a month, down from $90, plus $9 per employee. The page gives no end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
 **Terms of the offer.** A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
 
@@ -63,7 +53,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Toast Payroll's own pages that name a fee per employee, per person or per worker, as read. This site works out no total from them.
 
-POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
+POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
 ### Does Toast Payroll have hidden fees or a setup fee?
 
@@ -77,13 +67,9 @@ The owner or payroll administrator does most of the setup, with an Onboarding Co
 
 What Toast Payroll's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
+**Limited-time price.** The POS + Payroll plan line reads 'Plan starting at $90 $69/mo + $9 per employee' under the label 'New restaurant offer'. The page text read does not give an end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
-**Offer for new or switching customers.** The pricing page shows a 'New restaurant offer' on its POS + Payroll plan: 'Plan starting at $90 $69/mo + $9 per employee'. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
-
-New restaurant offer still showing: POS + Payroll 'Plan starting at $90 $69/mo + $9 per employee' (confirmed Dec 11). No end date stated. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 11, 2026.
-
-New Restaurant Offer: POS + Payroll bundle at $69/mo + $9/emp/mo (discount from $90/mo). Applies to restaurants. No expiration date visible on pricing page. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 16, 2026.
+**Offer for new or switching customers.** New restaurants: the POS + Payroll plan starts at $69 a month, down from $90, plus $9 per employee. The page gives no end date. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
 
 **Terms of the offer.** A footnote on the pricing page says eligibility and offer terms and conditions apply, with a link to them; the page text read does not say how long the offer price lasts. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 9, 2026.
 

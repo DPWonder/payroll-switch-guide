@@ -17,7 +17,7 @@ Each line below is dated and links the Deel page it came from; where a page was 
 
 To delete a Deel account: on December 15, 2026, Deel's help centre said only an organization admin can ask to delete (close) an organization account, that clients and employees ask Deel support to delete a personal account, and Deel's Terms of Service said any account can be ended by emailing team@deel.com. The same terms said a billing cycle already started cannot be cancelled or partly refunded, and that after an account ends there is no further access to what was in it. No article was found on ending Deel Payroll for a US entity alone, or on who files the year's W-2s afterwards, so a customer's own agreement with Deel is the document to read for those.
 
-Switching to Deel: [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). Deel's price, read daily: [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/).
+Switching to Deel: [How do I switch to Deel, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-deel/). Deel's price, with the day it was read: [How much does Deel cost per month?](https://payrollswitchguide.com/deel-payroll-cost/).
 
 ## How Deel says to cancel
 

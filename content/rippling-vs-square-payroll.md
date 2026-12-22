@@ -65,7 +65,7 @@ Everything this site has read from each provider is on [How do I switch to Rippl
 
 {{pfacts:square-payroll,leaving_notice_or_fees}}
 
-Published plan prices for every provider this site reads, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+Published plan prices for every provider this site reads, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## What the IRS says stays with the employer
 

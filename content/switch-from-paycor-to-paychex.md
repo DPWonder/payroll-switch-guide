@@ -47,7 +47,7 @@ The reports each provider asks for are listed together on [What reports do I nee
 
 {{pfacts:paychex,who_does_setup_and_cost}}
 
-Paychex's published plan prices, read every day, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
+Paychex's published plan prices, each with the day it was read, are on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ### How long Paychex says a switch takes
 

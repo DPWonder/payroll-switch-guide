@@ -5,60 +5,34 @@ slug: payroll-price-changes
 type: tracker
 feed: changes
 dated: reading
-checked: 2026-12-10
-description: Every change in the plan prices and offers {{n:n}} US payroll providers publish, newest first: the day read, the words before and after, and the source.
+checked: 2026-12-21
+opening: answer
+description: {{changes:short}}
 ---
-On {{n:day}}, this site read the pricing and offer pages of {{n:n}} US payroll providers. Each time a page said something different from the reading before, the change is logged below, newest first, with the day it was read, the words before and after, and a link to the provider's page ([every daily reading, with its page]({{site}}data/pricing-history.csv)). The newest change in the log:
+{{changes:summary}} ([every reading, with the provider's page]({{site}}data/pricing-history.csv), newest read {{n:priceday}}). Each change is below, newest first, with the words before and after, both days, and a link to the provider's page. A listed price is not a quote: what you are charged is in your own agreement. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-{{changes:1}}
+## Every change in a listed price or an offer, newest first
 
-A change here means the provider's public page said something different from the reading before; it does not mean the price you are quoted will match. It is information, not tax, legal or payroll advice; ask your accountant about your own case. The same log is a [JSON file]({{site}}data/price-changes.json) and a [CSV file]({{site}}data/price-changes.csv), and every daily reading is in the [price history (CSV)]({{site}}data/pricing-history.csv).
+{{changelog}}
 
-## Every price and offer change, newest first
+The provider's name opens this site's page on switching to that provider; "price page" opens its plans and prices. The same log is a [CSV file]({{site}}data/price-changes.csv), a [JSON file]({{site}}data/price-changes.json) and an [RSS feed]({{site}}feed.xml).
 
-Each line is what the provider's own page showed on the reading before ("Before") and on the date read ("After"), in the provider's own terms; the pages are read each morning. "Not shown" means the page did not show it on that reading. The provider's name opens this site's page on switching to that provider; "price page" opens its plans and prices.
+## What counts as a change here?
 
-{{changelog:100}}
+A change is a different amount for the same plan, or a different amount, length or end date for the same offer, on the provider's own page, seen the way a visitor sees it. A page that says the same in other words is not a change. Neither is a page that shows two sets of prices on the same day, as Gusto's pricing page has done: $49 plus $7, $99 plus $12 and $179 plus $22 per person on some loads, $49 plus $6, $80 plus $12 and $180 plus $22 on others. Both are on [the Gusto price page](/gusto-payroll-cost/). The price history starts on December 2, 2026, so nothing before that day is in the log.
 
-## Offers with an end date coming up
+**Corrected on December 21, 2026.** Until that day this page also listed lines in which only this site's own wording had changed, and prices for Paycor that stand in the code of its pricing page but are not shown to a visitor. Both have been taken out, here and in the files.
 
-In alphabetical order; this is a list, not a ranking. Each offer has conditions, and the terms are the provider's.
+## Which offers have an end date coming up?
 
-### ADP
+{{list:offer_ends}}
 
-{{pfacts:adp,current_offer}}
-
-{{pfacts:adp,offer_terms}}
-
-### Gusto
-
-{{pfacts:gusto,current_offer}}
-
-{{pfacts:gusto,offer_terms}}
-
-### Paylocity
-
-{{pfacts:paylocity,current_offer}}
-
-{{pfacts:paylocity,offer_terms}}
-
-### QuickBooks Payroll
-
-{{pfacts:quickbooks-payroll,current_offer}}
-
-{{pfacts:quickbooks-payroll,offer_terms}}
-
-### SurePayroll
-
-{{pfacts:surepayroll,current_offer}}
-
-{{pfacts:surepayroll,offer_terms}}
+The terms of each are on [the offers page](/offers/).
 
 ## Before you act on a change
 
 - To see how long each provider's own pages say a switch takes from a start date you pick, use the [switch planner](/switch-planner/).
-- Every plan price on one page, read the same day: [What do payroll providers charge per month today?](/payroll-prices-today/)
-- Every offer stated today, with its terms: [the offers page](/offers/).
+- Every plan price on one page, each with the day it was read: [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## Who should not switch now
 
@@ -76,17 +50,17 @@ Any figure here may be quoted or reused free, under Creative Commons Attribution
 
 ## Quick answers
 
+### Did payroll providers raise their prices?
+
+{{changes:summary}}. The price history starts on December 2, 2026, so an increase before that day is not in it.
+
 ### Do these changes mean my price changed?
 
-No. These lines are what each provider's public page said on the reading date. A provider's quote or your own contract can differ.
-
-### Does an offer's end date mean I must sign by then?
-
-Each offer states its own terms: some need an account created by the date, some a first payroll run by the date, some a talk with sales. The terms are above, in the provider's words.
+No. These lines are what each provider's public page showed on the day it was read. A provider's quote or your own contract can differ.
 
 ### Can I download this log?
 
-Yes. The same changes are in [price-changes.json]({{site}}data/price-changes.json), with date_observed, old_value, new_value and source_url for each, and in [price-changes.csv]({{site}}data/price-changes.csv). Both are free to reuse with credit (CC BY 4.0).
+Yes. The same changes are in [price-changes.json]({{site}}data/price-changes.json) and [price-changes.csv]({{site}}data/price-changes.csv), with date_observed, old_value, old_value_read, new_value and source_url for each. Both are free to reuse with credit (CC BY 4.0).
 
 ## Sources
 

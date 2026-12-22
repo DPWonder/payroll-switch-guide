@@ -15,7 +15,7 @@ Each line below is dated and links the Toast Payroll page it came from; where a 
 
 On December 15, 2026, Toast's help article on removing an FEIN from Toast Payroll said Toast Payroll is ended with a signed FEIN deactivation form sent through the chat in Toast Payroll, separately from the Toast POS contract, and that the form has to reach Toast before the last day of the quarter of the final payroll. Toast's Merchant Agreement could not be read; a customer's own order and Merchant Agreement are the documents to read for the POS contract.
 
-Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Toast Payroll's price, read daily: [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/).
+Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-toast-payroll/). Toast Payroll's price, with the day it was read: [How much does Toast Payroll cost per month?](https://payrollswitchguide.com/toast-payroll-cost/).
 
 ## How Toast Payroll says to cancel
 
@@ -47,7 +47,7 @@ Reports to save while the account still opens: [What reports do I need from my o
 
 ## Who files the quarter's returns and the year's W-2s after you leave Toast Payroll
 
-Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 21, 2026.
 
 Business not closing, with a new provider in the same year: Toast will not file or provide W-2s or annual returns. Business closing: Toast files all quarterly and annual returns through year end, provides W-2s, and marks the fourth-quarter filing as final. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
 
@@ -74,7 +74,7 @@ Each line repeats a reading above.
 
 - Toast's article said telling Toast of an intention to leave is not enough: its own cancellation process has to be completed, ahead of the renewal date.
 - The article said the order and Merchant Agreement renew automatically for a further period unless notice is given. The period and the notice are under "Notice and fees Toast Payroll states" above.
-- Toast's year-end article said that when a company ended its Toast Payroll contract during the year, the new provider produces that year's W-2s.
+- Who produces the year's W-2s depends on the last check date. Toast's FEIN removal article said that with a last check date in December and the new provider's first in January, Toast also does the annual filings and the W-2s; its year-end article said that when a company ended its contract during the year, the new provider produces them.
 - Toast's FEIN removal article said the deactivation form has to reach Toast before the last day of the quarter of the final payroll; if it does not, Toast Payroll's monthly fees continue and Toast keeps filing.
 - The same article said that when a business closes or ends all its FEINs, access to Toast Payroll lasts 60 days into the following year, and more access can be bought monthly. That is the date to plan a download around.
 - Ending Toast Payroll does not end the Toast POS contract: Toast's form says the two are separate.
@@ -110,7 +110,7 @@ Former employees cannot see W-2s in the MyToast app. They sign in at payroll.toa
 
 What Toast Payroll's own pages said about who files after a customer leaves:
 
-Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 21, 2026.
 
 Business not closing, with a new provider in the same year: Toast will not file or provide W-2s or annual returns. Business closing: Toast files all quarterly and annual returns through year end, provides W-2s, and marks the fourth-quarter filing as final. Source: [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), read December 15, 2026.
 

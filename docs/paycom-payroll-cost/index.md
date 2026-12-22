@@ -7,13 +7,11 @@ On December 9, 2026, Paycom's own [pricing page](https://www.paycom.com/pricing/
 
 Each line below is dated and links the Paycom page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paycom, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
-Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Cancelling it, notice and end fees: [How do I cancel Paycom payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycom-payroll/). Every provider's prices, read daily: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Cancelling it, notice and end fees: [How do I cancel Paycom payroll, and is there a fee?](https://payrollswitchguide.com/cancel-paycom-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Paycom's plans and prices, in its own terms
 
 **The page read.** Pricing page: 'One price for your entire workforce'; request a meeting for a customized quote. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 9, 2026.
-
-**The page read.** Confirmed unchanged: 'One price for your entire workforce'; request a customized quote. No dollar prices published. Source: [paycom.com/pricing](https://www.paycom.com/pricing/), read December 15, 2026.
 
 | Plan and price, as Paycom's page showed it | Read | Source |
 |---|---|---|
@@ -21,11 +19,7 @@ Switching to Paycom: [How do I switch to Paycom, and what does it need from my o
 
 ## How has Paycom's published price changed?
 
-This site has read Paycom's pages on 9 days, from December 3, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). Between two readings, these lines changed (newest first); each is what the page showed or stopped showing, with no view on the change:
-
-- December 17, 2026: now shown (plan): No published plans or prices. 'Core' is described as the minimum used by all Paycom clients; a Core vs Complete payroll comparison is shown without prices.
-- December 17, 2026: now shown (plan): No plans or prices published; 'Core' is the minimum used by all clients, more tools add on. Quote depends on functionality and number of employees.
-- December 17, 2026: no longer shown (confirmed): No plans or prices published; 'Core' is the minimum used by all clients, more tools add cost. Quote only.
+This site has read Paycom's pages on 9 days, from December 3, 2026 to December 17, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price was shown to a visitor on any of them.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

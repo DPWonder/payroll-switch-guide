@@ -9,7 +9,7 @@ You cannot cancel while a payroll is in progress (submitted, with a check date o
 
 Each line below is dated and links the Gusto or ADP page it came from; where a page was silent, this page says so. It ranks neither, and your own Gusto agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Each provider in full: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). The other direction: [How do I switch from ADP to Gusto?](https://payrollswitchguide.com/switch-from-adp-to-gusto/).
+Each provider in full: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). The other direction: [How do I switch from ADP to Gusto, and how long does it take?](https://payrollswitchguide.com/switch-from-adp-to-gusto/).
 
 ## Gusto to ADP, in order, from both providers' own pages
 

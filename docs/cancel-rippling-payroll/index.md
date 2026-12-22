@@ -11,7 +11,7 @@ Each line below is dated and links the Rippling page it came from; where a page 
 
 Rippling's terms treat two things separately: deactivating the account in the product, and ending the agreement. The readings below say which is which. The length of a customer's term and the amounts it owes are on its own Order Form, which is not public.
 
-Switching to Rippling: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). Rippling's price, read daily: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). 
+Switching to Rippling: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). Rippling's price, with the day it was read: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/). 
 
 ## How Rippling says to cancel
 

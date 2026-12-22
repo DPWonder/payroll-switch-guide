@@ -4,36 +4,64 @@ seo_title: What payroll switch offers expire before January 1, 2027?
 slug: switch-payroll-before-january-1
 type: question
 dated: reading
-checked: 2026-12-16
-description: {{when:..2026-12-24|Payroll switch offers expiring before Jan 1, 2027: ADP (by Dec 24), SurePayroll, Paylocity, Paychex (by Dec 31). Gusto offer extended to Jan 31, 2027.}}{{when:2026-12-25..2026-12-31|Payroll switch offers that end December 31, 2026: SurePayroll, Paylocity, Paychex. ADP's ended December 24. Gusto's runs to January 31, 2027.}}{{when:2027-01-01..|Payroll switch offers that ended in December 2026 (ADP, SurePayroll, Paylocity, Paychex), and the one that runs on: Gusto's, to January 31, 2027.}}
+checked: 2026-12-21
+opening: answer
+description: {{when:..2026-12-24|ADP's payroll offer ends December 24, 2026; Deel's, Paychex's, Paylocity's W-2s and SurePayroll's end December 31. What each needs from you by then.}}{{when:2026-12-25..2026-12-31|Four payroll offers end December 31, 2026: Deel's, Paychex's, Paylocity's free W-2s and SurePayroll's. What each needs from you by then.}}{{when:2027-01-01..|The December 2026 payroll offers have ended. Gusto's run to January 31, 2027, QuickBooks Payroll's to February 8 at the latest, Paylocity's to June 30.}}
 ---
-On December 12, 2026, payroll providers' own pages showed offers that require action before January 1, 2027. {{when:..2026-12-31|A business whose first payroll with the new provider is in January cannot meet two of them, ADP's and Paylocity's December one, because both need a payroll started in December. }}{{when:..2026-12-24|ADP's up-to-six-months-free offer requires a sales order and first payroll by December 24, 2026}}{{when:2026-12-25..|ADP's up-to-six-months-free offer ended on December 24, 2026; it required a sales order and first payroll by that day}} ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)); {{when:..2026-12-31|SurePayroll and Paylocity each have offers that end December 31, 2026. Paychex's pricing page, confirmed December 16, 2026, showed a six-month free payroll promotion for new clients that also ends December 31, 2026 (see the Paychex section below).}}{{when:2027-01-01..|SurePayroll's offer, Paylocity's December one and the promotion period in Paychex's terms ended on December 31, 2026.}} Gusto's migration support offer, confirmed December 11, 2026, has been extended to January 31, 2027 ([Gusto's offer page](https://gusto.com/go/limited-time-migration)). Each figure is from the provider's own page. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+{{when:..2026-12-24|Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31.}}{{when:2026-12-25..2026-12-31|Four offers for new payroll customers end on December 31, 2026: those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll. ADP's ended on December 24.}}{{when:2027-01-01..|The offers that ended in December 2026 were ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31.}} [What each one needs from you](#offers-by-date) is in the table below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read {{pday:adp,offer_terms}}). {{when:..2026-12-31|If your first payroll with the new provider is in January, }}{{when:2027-01-01..|For a first payroll in 2027, }}Gusto's two offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-For each provider's setup time and whether a January 1 start is still possible, see [When do I have to switch payroll to start on January 1?](/when-to-switch-payroll-to-start-january-1/).
+## Which payroll offers end in December 2026, and what does each one need? {#offers-by-date}
 
-## Gusto: migration offer extended to January 31, 2027
+In order of end date, then A to Z; this is not a ranking.
 
-{{pfacts:gusto,jan1_cutoff}}
+| Provider and end date | The offer | What has to be done by that day | Does a first payroll in January still count? |
+|---|---|---|---|
+| [ADP](/switch-to-adp-before-december-24/): December 24, 2026{{when:2026-12-25..| (ended)}} | Up to six free months of RUN Powered by ADP | Sales order signed and payroll started. New clients with 5 to 49 employees ([terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read {{pday:adp,offer_terms}}) | No. Payroll has to start by December 24 |
+| [Deel](/switch-to-deel/), PEO only: December 31, 2026{{when:2027-01-01..| (ended)}} | Three months of platform fees, credited at the end of the first term | A new PEO order form of at least two years signed ([terms on its pricing page](https://www.deel.com/pricing/), read {{pday:deel,offer_terms}}) | Its terms name no date for the first payroll |
+| [Paychex](/switch-to-paychex-before-december-31/): December 31, 2026{{when:2027-01-01..| (ended)}} | Six free months, as credits in months 4 to 9 | An eligible package chosen. New clients with 1 to 49 employees, for 12 months in a row ([terms on its pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), read {{pday:paychex,offer_december_2026}}) | Not clear. The terms put the first payroll "on or before 6/25/2027" and also inside the promotion period, which ends on December 31 |
+| [Paylocity](/switch-to-paylocity/): December 31, 2026{{when:2027-01-01..| (ended)}} | The second month free, plus free W-2s for 12 months | First payroll run. New clients with fewer than 100 employees ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read {{pday:paylocity,offer_terms}}) | Yes for the free month (first payroll by June 30, 2027), but without the free W-2s |
+| [SurePayroll](/switch-to-surepayroll/): December 31, 2026{{when:2027-01-01..| (ended)}} | Nine free months over 18, plus free 2026 W-2s with full-service payroll | Enrollment started and the service agreement signed; the account then stays active for 18 months ([terms](https://www.surepayroll.com/legal/disclaimer), read {{pday:surepayroll,offer_terms}}) | Its terms name no date for the first payroll |
 
-{{pfacts:gusto,current_offer}}
+## Which offers can a first payroll in January still get?
 
-## ADP: offer requires signing and starting by December 24, 2026
+| Provider | The offer | What it needs, and by when |
+|---|---|---|
+| [Gusto](/switch-to-gusto/) | Three free months on each plan | An account created by January 31, 2027 and payroll run by February 28, 2027 ([pricing page](https://gusto.com/product/pricing), read {{pday:gusto,limited_time_price}}) |
+| [Gusto](/switch-to-gusto/) | Free migration support | A talk with Sales and an account created by January 31, 2027 ([offer page](https://gusto.com/go/limited-time-migration), read {{pday:gusto,current_offer}}) |
+| [Paylocity](/switch-to-paylocity/) | The second month free | First payroll from January 1 to June 30, 2027 ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read {{pday:paylocity,offer_terms}}) |
+| [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | $1 a month for 3 months | A new subscription while the offer runs; it ends by February 8, 2027 at the latest ([pricing page and its offer terms](https://quickbooks.intuit.com/payroll/pricing/), read {{pday:quickbooks-payroll,offer_terms}}) |
 
-{{pfacts:adp,current_offer}}
+Offers with no end date, such as free first months and trials, and offers from Fingercheck and Homebase that run into January, are on the [offers page](/offers/).
 
-## SurePayroll: offer runs until December 31, 2026
+{{when:..2026-12-24|## ADP: sign and start payroll by December 24, 2026}}{{when:2026-12-25..|## ADP: the offer ended on December 24, 2026}}
 
-{{pfacts:surepayroll,current_offer}}
+{{when:..2026-12-24|{{pfacts:adp,offer_terms}}}}{{when:2026-12-25..|It asked for a signed sales order and payroll started by December 24, 2026 ([ADP's terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026).}}
 
-## Paylocity: offer for first payroll by December 31, 2026
+## Deel: PEO only, order form signed by December 31, 2026
 
-{{pfacts:paylocity,current_offer}}
+{{pfacts:deel,offer_terms}}
 
-## Paychex: six-month free payroll for 1–49 employees, starts by December 31, 2026
+## Paychex: six free months, package chosen by December 31, 2026
 
 {{pfacts:paychex,offer_december_2026}}
 
-For full details on Paychex's setup time and what a business needs to claim this offer, see [What is Paychex's December 31, 2026 switching offer, and what does it cover?](/switch-to-paychex-before-december-31/)
+Paychex's setup time and what it asks for are on [What is Paychex's December 31, 2026 switching offer, and what does it cover?](/switch-to-paychex-before-december-31/)
+
+## Paylocity: free W-2s for a first payroll by December 31, 2026
+
+{{pfacts:paylocity,offer_terms}}
+
+## SurePayroll: enrollment started and agreement signed by December 31, 2026
+
+{{pfacts:surepayroll,offer_terms}}
+
+## Gusto: both offers run to January 31, 2027
+
+{{pfacts:gusto,current_offer}}
+
+## Is an offer's end date a deadline for switching payroll?
+
+No. It is the last day to get that offer. What decides whether payroll runs on time is the provider's bank check and the day payroll has to be sent before a payday. For six providers those days are on [Is it too late to switch payroll providers before January 1, 2027?](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
 ## What switching before January 1 means for year-end forms
 
@@ -41,13 +69,9 @@ For full details on Paychex's setup time and what a business needs to claim this
 
 The IRS says each employer stays responsible for the information on its employees' W-2s for the wages it paid ([IRS Publication 15](https://www.irs.gov/pub/irs-pdf/p15.pdf)). Which provider prepares and files the W-2s depends on which one was running payroll when December 31, 2026 wages were paid and on what each provider's own terms say. For the full picture by provider, see [Who files W-2s if I switch payroll providers?](/who-files-w2s-if-i-switch-payroll/).
 
-## Offers from other providers read on this site
-
-The [offers page](/offers/) lists every currently dated offer on the pages this site reads, updated from the providers' own pages with the date read.
-
 ## Who should not switch now
 
-- A business that has not checked what an offer needs by its date. ADP's terms need a signed order and payroll started; SurePayroll's need enrollment started and an agreement signed; Gusto's needs a talk with Sales and an account created.
+- A business that has not checked what an offer needs by its date. ADP's terms need a signed order and payroll started; SurePayroll's need enrollment started and an agreement signed; Gusto's free migration support needs a talk with Sales and an account created.
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
@@ -55,21 +79,24 @@ The [offers page](/offers/) lists every currently dated offer on the pages this 
 
 ### Does Gusto have an offer for switching?
 
-Gusto's migration support offer was extended from December 11, 2026 to January 31, 2027. As of December 11, 2026, Gusto's offer page title reads "Switch to Gusto by January 31 — migration support is on us." Free Priority Migration Support (valued at $149, for under 10 employees) or Free Dedicated Migration Support (valued at $349, for 10 or more) for businesses that speak to Sales and create an account by January 31, 2027. From [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 11, 2026.
+Yes, two, both to January 31, 2027. One is free migration support for a business that speaks to Sales and creates an account by that day: Priority Migration Support under 10 employees (valued at $149), Dedicated Migration Support from 10 employees (valued at $349). It first ran to December 11, 2026 and was extended ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read {{pday:gusto,offer_terms}}). The other is three free months on each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027 ([Gusto's pricing page](https://gusto.com/product/pricing), read {{pday:gusto,limited_time_price}}).
 
 ### Does ADP have a December offer?
 
-{{when:2026-12-25..|It ended on December 24, 2026. }}ADP's banner said switch by December 24th and get up to six months free, for new RUN clients in the Continental U.S. with 5–49 employees who sign a sales order and start payroll by December 24, 2026. Full terms on [ADP's offer terms page](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 9, 2026.
+{{when:..2026-12-24|Yes: up to six free months, for new RUN clients in the Continental U.S. with 5 to 49 employees who sign a sales order and start payroll by December 24, 2026}}{{when:2026-12-25..|It ended on December 24, 2026. It gave up to six free months to new RUN clients in the Continental U.S. with 5 to 49 employees who signed a sales order and started payroll by that day}} ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026).
 
 ### Do SurePayroll and Paylocity have December offers?
 
-{{when:2027-01-01..|Both ended on December 31, 2026. }}SurePayroll's pricing page showed a "9 months free + free W-2s" offer for new customers who start by December 31, 2026. The free months (alternating: months 1, 3, 5, 7, 9, 11, 13, 15, 17 of the first 18) cover the base and per-employee payroll fees; free 2026 W-2s apply to full-service payroll only. Terms at [SurePayroll's terms page](https://www.surepayroll.com/legal/disclaimer), read December 9, 2026. Paylocity's small-business offer showed one month of payroll free plus free W-2s for 12 months for new clients whose first payroll runs by December 31, 2026. Terms at [Paylocity's terms page](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+{{when:..2026-12-31|Yes, both to December 31, 2026. }}{{when:2027-01-01..|Both ended on December 31, 2026. }}SurePayroll's gives nine free months over 18 (months 1, 3, 5, 7, 9, 11, 13, 15 and 17; base and per-employee fees) and free 2026 W-2s with full-service payroll, to a new customer that starts enrollment and signs the agreement by that day ([SurePayroll's terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026). Paylocity's gives the second month of payroll free plus free W-2s for 12 months when the first payroll runs by that day; a first payroll from January 1 to June 30, 2027 gets the free month without the W-2s ([Paylocity's terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026).
 
 ## Sources
 
-- [Gusto migration offer page](https://gusto.com/go/limited-time-migration), December 11, 2026
-- [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 9, 2026
-- [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer), December 9, 2026
-- [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 9, 2026
-- [Paychex pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), December 16, 2026
+- [ADP offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
+- [Deel pricing page, with its PEO offer terms](https://www.deel.com/pricing/)
+- [Gusto migration offer page](https://gusto.com/go/limited-time-migration)
+- [Gusto pricing page](https://gusto.com/product/pricing)
+- [Paychex pricing page, with its offer terms](https://www.paychex.com/payroll/compare-payroll-solutions)
+- [Paylocity offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/)
+- [QuickBooks Payroll pricing page, with its offer terms](https://quickbooks.intuit.com/payroll/pricing/)
+- [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer)
 - [Every provider reading on this site]({{site}}data/provider-facts.csv)
