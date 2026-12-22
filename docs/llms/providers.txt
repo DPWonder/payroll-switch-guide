@@ -369,9 +369,13 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Paychex, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-paychex/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Paychex's own [page about switching payroll companies](https://www.paychex.com/payroll/switch-payroll-companies) said that the customer signs a service agreement and supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls. A second Paychex article says to collect copies of filed returns, deposit confirmations and payroll registers from the old provider.
+
+**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
+**Before the last day with the old provider:** [which reports to download](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) and [each provider's own list of steps](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
 
 **How long a switch takes, from Paychex's own pages:** The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Every reading on timing, with its link, is under "How long Paychex says a switch takes" below.
 
@@ -1504,6 +1508,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/6063-square-payroll-post-...](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5446-square-payroll-payme...](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule) (read December 22, 2026)
+- [Square Payroll: squareup.com/help/us/en/article/6917-square-payroll-pay-y...](https://squareup.com/help/us/en/article/6917-square-payroll-pay-your-team-faster-using-your-square-balance) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

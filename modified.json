@@ -24,8 +24,8 @@
   "modified": "2026-12-18T22:05:55-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "c711bb7042a427191f1f8db57eceec7b",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "538aa9d014415b54d7ab6db03be5f9f0",
+  "modified": "2026-12-22T06:33:40-08:00"
  },
  "cancel-buddy-punch-payroll": {
   "hash": "040ac15c3c2afb35fa7e414ea2bf1c0e",
@@ -52,8 +52,8 @@
   "modified": "2026-12-21T23:34:13-08:00"
  },
  "cancel-paychex-payroll": {
-  "hash": "686cfe15de3959eeb53717926321d858",
-  "modified": "2026-12-22T05:34:13-08:00"
+  "hash": "f99b6eed7dabb0b7a60614b59d783604",
+  "modified": "2026-12-22T06:33:40-08:00"
  },
  "cancel-paycom-payroll": {
   "hash": "19290fb7f28bc876bef3c20f567eb156",
@@ -68,8 +68,8 @@
   "modified": "2026-12-16T12:27:14-08:00"
  },
  "cancel-quickbooks-payroll": {
-  "hash": "e70917ce32ff1ea1bd1543b3517fb973",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "c93fbe0e0f6cb87859c6558bb0cc0989",
+  "modified": "2026-12-22T06:33:40-08:00"
  },
  "cancel-remote-payroll": {
   "hash": "29f0a6330a6a362fe8355b838f1e9db0",
@@ -88,8 +88,8 @@
   "modified": "2026-12-22T04:55:27-08:00"
  },
  "cancel-toast-payroll": {
-  "hash": "ca471033325f38b4f630e0748aefb54d",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "05b8b35ce0bb0ba8b4d2ea185b721d07",
+  "modified": "2026-12-22T06:33:40-08:00"
  },
  "cancel-trinet-payroll": {
   "hash": "2544e7b153f7326dbc27f3735c51fc9f",
@@ -300,8 +300,8 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "69abdd247b07e3173637aa06cb58bf7c",
-  "modified": "2026-12-22T05:34:13-08:00"
+  "hash": "777d4482de12f50fccd5313e416952c2",
+  "modified": "2026-12-22T06:39:04-08:00"
  },
  "privacy": {
   "hash": "28fa600afbcf290b1f564be02cded8cb",
@@ -712,8 +712,8 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "switch-to-gusto-before-january-31": {
-  "hash": "9006a5ff69640cc6c4f7b1977e85d6ff",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "88e92e94608f66a9e29c7918e6232e92",
+  "modified": "2026-12-22T06:28:40-08:00"
  },
  "switch-to-justworks": {
   "hash": "a4a9e8a978899f0fb3132a3e88070964",
@@ -728,8 +728,8 @@
   "modified": "2026-12-10T22:19:05-08:00"
  },
  "switch-to-paychex": {
-  "hash": "686b968e2d219d872b42b2ea818e088c",
-  "modified": "2026-12-21T22:17:35-08:00"
+  "hash": "d099df567fde6bdb5dcc598e1bbbd649",
+  "modified": "2026-12-22T06:28:40-08:00"
  },
  "switch-to-paychex-before-december-31": {
   "hash": "348dd6fae396ba90c69b9b48e0b2dc6b",
@@ -740,7 +740,7 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-paycor": {
-  "hash": "e97d6b55d6a05d4e1e28df7418ac01b8",
+  "hash": "6ba434f37049bdd7571ce096955933f4",
   "modified": "2026-12-18T22:05:55-08:00"
  },
  "switch-to-paylocity": {
@@ -768,7 +768,7 @@
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "switch-to-square-payroll": {
-  "hash": "7ad106b0fc82bcbc93838c4c70ad5509",
+  "hash": "1eb799087e4729dc4e0045dd9c5822bc",
   "modified": "2026-12-17T22:02:32-08:00"
  },
  "switch-to-surepayroll": {
@@ -780,7 +780,7 @@
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "switch-to-toast-payroll": {
-  "hash": "90ffc4233f432db71813b8222b5adb12",
+  "hash": "462bc7bd9030e684406537ad65f9146b",
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "switch-to-trinet": {

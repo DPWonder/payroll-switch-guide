@@ -755,6 +755,8 @@ if "--built" in sys.argv:
                 want[short] = (rows[name][i], fees[slug, plan])
             if not box or f"<!--{mark}-->" in h or "sponsored" in box.group(0) or 'id="jb-n"' not in box.group(0):
                 problems.append(f"{p['slug']}: the January box is missing, or holds a partner link")
+            elif mark == "january-box" and p["slug"] != build.JAN_PAGE and f"/{build.JAN_PAGE}/#first-january-payday" not in box.group(0):
+                problems.append(f"{p['slug']}: the January box does not link the table that holds the source of each day")
             elif mark == "january-box":
                 seen = {a: (b, c) for a, b, c in re.findall(r'<tr><th scope="row"><a href="/switch-to-[^"]+">([^<]+)</a></th><td>([^<]+)</td><td><a href="/[^"]+">([^<]+)</a></td></tr>', box.group(0))}
                 bad_ = [s for s, (days, fee) in want.items() if s not in seen or seen[s] != (build.jan_when(days, today), build.money(fee))]

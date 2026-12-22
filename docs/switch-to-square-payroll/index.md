@@ -173,6 +173,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/6063-square-payroll-post-...](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5446-square-payroll-payme...](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule) (read December 22, 2026)
+- [Square Payroll: squareup.com/help/us/en/article/6917-square-payroll-pay-y...](https://squareup.com/help/us/en/article/6917-square-payroll-pay-your-team-faster-using-your-square-balance) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

@@ -1934,7 +1934,8 @@ def planner_html(body):
 # The five pages were the most linked by assistants 12-15..12-21 with no running test on them. Undo: empty SWITCHBOX.
 SWITCHBOX = ("switch-to-rippling", "offers", "do-payroll-providers-charge-a-setup-fee-to-switch",
              "who-does-the-setup-when-switching-payroll-providers", "cancel-adp-payroll",
-             "payroll-provider-switching-checklist", "switch-payroll-providers-in-first-quarter")   # two more, 12-21 evening: Google still held both
+             "payroll-provider-switching-checklist", "switch-payroll-providers-in-first-quarter",   # two more, 12-21 evening: Google still held both
+             "switch-to-paychex")                    # 12-22: with the price changes, the page ChatGPT opened most for a person in 7 days (3 times)
 SWITCHBOX_MD = ("**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit "
                 "before the first payday you pick, and what the listed plans come to a month for the number of people you pay. "
                 "Both tools also have pages of their own: the [switch planner](/switch-planner/) and the "
@@ -3091,7 +3092,7 @@ def page_html(pg, published, modified=None):
             body = head[:i] + table + LAST_DAYS_JS + tail
     for mark in ("<!--january-box-->", "<!--january-line-->"):
         if mark in body:
-            body = body.replace(mark, january_box(mark == "<!--january-box-->"), 1)
+            body = body.replace(mark, january_box(mark == "<!--january-box-->", pg["slug"]), 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -3500,7 +3501,7 @@ def jan_when(days, first):
     return "passed" if not ok else f(ok[0]) if ok[0] == ok[-1] else f"{f(ok[0])} to {ok[-1].day if ok[0].month == ok[-1].month else f(ok[-1])}"
 
 
-def january_box(full):
+def january_box(full, slug=""):
     first, rows, n = str(first_open_day()), jan_rows(), JAN_BOX_PEOPLE
     left = [sorted(d for r in rows for d in r[3][i] if d >= first) for i in (0, 1)]
     if not left[0] and not left[1]:
@@ -3521,7 +3522,9 @@ def january_box(full):
                + "".join(f'<tr><th scope="row"><a href="{r[1]}">{r[0]}</a></th><td>{jan_when(r[3][i], first)}</td><td><a href="{r[2]}">{money(price(r))}</a></td></tr>' for r in rows)
                + f'</tbody></table></div><p class="jb-s">A to Z, for a first payday on <span id="jb-p">{days[i]}</span>. Last day to start the bank setup, by the provider\'s own times; the whole switch can '
                f'take longer. Price: the lowest listed plan that files payroll taxes for you ({tax}), read {read}, before add-ons and offers. '
-               f'<a href="{BASE}payroll-cost-calculator/">Every plan with its source</a>.</p></section>\n')
+               f'<a href="{BASE}payroll-cost-calculator/">Every plan with its source</a>.'
+               + ("" if slug == JAN_PAGE else f' <a href="{there}#first-january-payday">Each day with its source</a>.')     # there the table stands right below
+               + '</p></section>\n')
     else:
         lo, hi = min(map(price, rows)), max(map(price, rows))
         box = ('<section class="jb jb--l" id="your-january" aria-label="Changing provider for January">'

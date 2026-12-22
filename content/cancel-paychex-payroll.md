@@ -19,7 +19,7 @@ What Paychex's pages say about switching to it, with its prices, is on [How do I
 
 {{when:..2027-01-10|## What is the last day to run payroll in Paychex Flex for 2026?
 
-December 31, 2026 at 4 PM local time, or before your first payroll with a 2027 check date if that comes first: this is Paychex's deadline for fourth-quarter and year-end payroll information and changes ([Paychex's tax and year-end page](https://go.paychex.com/tax-filing), read {{pday:paychex,last_2026_payroll}}). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+December 31, 2026 at 4 PM local time, or before your first payroll with a 2027 check date if that comes first: this is Paychex's deadline for fourth-quarter and year-end payroll information and changes. It is a day for reporting, not for sending direct deposit: the page gives no direct deposit day, so ask Paychex for yours. An adjustment after the deadline goes through the service representative, with an additional charge and a processing delay ([Paychex's tax and year-end page](https://go.paychex.com/tax-filing), read {{pday:paychex,last_2026_payroll}}). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 }}## How Paychex says to cancel
 
