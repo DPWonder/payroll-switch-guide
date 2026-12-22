@@ -1,7 +1,7 @@
 # What reports does Gusto need from Paychex when I switch?
 
 Source: https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 12, 2026, Gusto's own support pages said this about the data it needs from an outgoing provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): For all active and dismissed employees: quarter-to-date summaries for each past quarter this year, and individual paystubs for the current quarter. Also year-to-date payroll reports from the prior provider and documentation of payroll tax payments made this year. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 

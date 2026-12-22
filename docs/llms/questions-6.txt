@@ -7,7 +7,7 @@ The full text of 12 pages, one after another. Every page: https://payrollswitchg
 # I missed January 1. Can I still switch payroll providers in the first quarter of 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
 
@@ -83,7 +83,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ### Can I switch payroll providers after January 1?
 
-None of the provider pages read on December 21, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
+None of the provider pages read on December 22, 2026 said a switch has to start on January 1. A start later in January, February or March falls inside the first quarter, and the IRS instructions for Form 941 say the return is filed once for each quarter, so agree with both providers which one files it.
 
 ### When is the first-quarter Form 941 due if I switch in 2027?
 
@@ -105,7 +105,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch payroll providers to start on April 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-to-start-april-1/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 7, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
 
@@ -201,9 +201,9 @@ This page is information, not tax, legal or payroll advice.
 # When is my next payday, and which payroll providers say they can be set up by then?
 
 Source: https://payrollswitchguide.com/switch-planner/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 22, 2026, this site's newest readings held what each of the 19 payroll providers it reads says on its own public pages about how long a switch or setup takes, and this planner sets each one's words, with the day it was read and a link to the page, beside the date you pick for your first payroll with a new provider ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Providers are listed in alphabetical order, not by how well their stated time fits. This page is information, not tax, legal or payroll advice.
 
@@ -273,7 +273,7 @@ This page is information, not tax, legal or payroll advice.
 # What is ADP's December 24, 2026 offer deadline, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-adp-before-december-24/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days, some within 2 days and others over a few weeks. The offer needs payroll started, not only an order signed, by Thursday, December 24. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -370,12 +370,16 @@ This page is information, not tax, legal or payroll advice.
 
 ---
 
-# What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?
+# What is the last day to sign up for Gusto for a first payroll in January 2027?
 
 Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto's switching page says less than seven days; its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: bank check by December 28, payroll by January 4. For Friday, January 15: bank check by January 5, payroll by January 11 ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
+
+The account has to exist before the bank check starts, and the rest of the setup has to fit in too: Gusto's switching page says less than seven days, and its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. Its free migration support has a last day of its own, January 31, 2027, to speak to Sales and create an account ([Gusto's migration offer page](https://gusto.com/go/limited-time-migration), read December 21, 2026). The same days for five other providers are in [the January payday table](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+
+This page contains only what Gusto's own public pages say, and days counted from it. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Gusto's January 31, 2027 offer?
 
@@ -471,7 +475,7 @@ This page is information, not tax, legal or payroll advice.
 # What is Paychex's December 31, 2026 switching offer, and what does it cover?
 
 Source: https://payrollswitchguide.com/switch-to-paychex-before-december-31/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits, in months 4 to 9, for businesses that choose an eligible package by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -554,7 +558,7 @@ This page is information, not tax, legal or payroll advice.
 # What is Paylocity's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-paylocity-before-december-31/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 Paylocity's offer for a first payroll by December 31, 2026 is the second month of payroll free plus free W-2s for 12 months, for new clients with fewer than 100 employees ([Paylocity's offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026). A first payroll from January 1 to June 30, 2027 gets the free month without the free W-2s. This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -656,9 +660,9 @@ This page is information, not tax, legal or payroll advice.
 # Can I switch to Rippling in time to start on January 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 21, 2026, the day this page was last built, January 1, 2027 is 11 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 22, 2026, the day this page was last built, January 1, 2027 is 10 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## How long does Rippling say setup takes?
 
@@ -716,7 +720,7 @@ For more on year-end timing, see [What payroll switch offers expire before Janua
 
 ### Can I still switch to Rippling in time for a January 1, 2027 start?
 
-Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from December 21, 2026, January 1, 2027 is 11 calendar days away; against one to three weeks: Short end yes; long end no. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
+Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from December 22, 2026, January 1, 2027 is 10 calendar days away; against one to three weeks: Short end yes; long end no. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
 
 ### Does Rippling charge to get set up?
 
@@ -753,7 +757,7 @@ This page is information, not tax, legal or payroll advice.
 # What is SurePayroll's December 31 offer, and can I still switch in time?
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -977,7 +981,7 @@ This page is information, not tax, legal or payroll advice.
 # What happens to my payroll records when I leave QuickBooks Payroll?
 
 Source: https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, QuickBooks Payroll's own pages said this about record access after cancellation ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 

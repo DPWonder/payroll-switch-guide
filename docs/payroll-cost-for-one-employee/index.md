@@ -1,31 +1,34 @@
-# What do payroll providers charge for one employee?
+# Which payroll service costs least for one employee going into 2027?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-one-employee/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, 14 of the 19 payroll providers this site reads published a dollar price, and most priced payroll as a monthly base fee plus a fee for each person paid ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+The lowest listed price for one employee is Patriot Software's Basic Payroll at $21 a month ($17 base plus $4), where you file the payroll taxes yourself. With the payroll taxes filed for you, the four lowest are Deel's HR and US payroll bundle (sold through a demo) at $22, SurePayroll's Full Service at $36, Square Payroll at $41 and Patriot Software's Full Service Payroll at $42 ([Patriot Software](https://www.patriotsoftware.com/pricing/), [Deel](https://www.deel.com/solutions/payroll/us/), [SurePayroll](https://www.surepayroll.com/pricing), [Square Payroll](https://squareup.com/us/en/payroll/pricing), read December 21, 2026). [The full table, 12 providers, lowest price first](#one-employee), is just below. These are listed monthly prices, without offers; they say what costs least, not which service suits a business.
 
-For one employee, that means the base fee and one per-employee fee, plus anything the page lists as extra (state tax filing, year-end forms, contractors). This page shows each provider's published lines in its own words; it does not add them into a total, because what is extra differs by provider and by state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+One employee costs the base fee plus one per-employee fee, and on some pages an extra for state tax filing or year-end forms. The prices move, so each row has the day it was read and a link. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-## What do payroll providers charge for one employee?
+## Payroll for one employee: every listed price, lowest first {#one-employee}
 
-Each priced provider's first published plan line, in alphabetical order (a list, not a ranking), with its source and the day it was read:
+| Provider: plan | One employee, a month | Listed price | Files the payroll taxes for you | W-2s at year-end | Read on its own page |
+|---|---|---|---|---|---|
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $21 | $17 base + $4 per person | No, you file them | You file them | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Deel](https://payrollswitchguide.com/deel-payroll-cost/): HR and US payroll bundle (sold through a demo) | $22 | $22 per employee, no base fee | Yes | Filed; no charge named | [December 21, 2026](https://www.deel.com/solutions/payroll/us/) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $24 | $20 base + $4 per person | No, you file them | Not stated for this plan | [December 21, 2026](https://www.surepayroll.com/switch) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $36 | $29 base + $7 per person | Yes, the first state included | $50 a year plus $5 a form | [December 21, 2026](https://www.surepayroll.com/pricing) |
+| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/): Full-service payroll | $41 | $35 base + $6 per person | Yes | Included | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $42 | $37 base + $5 per person | Yes | Included | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Paychex](https://payrollswitchguide.com/paychex-payroll-cost/): Flex Essentials, limited-time price | $44 | $39 base + $5 per person | Yes; a tax administration fee may apply | Filed; charge not stated | [December 21, 2026](https://www.paychex.com/payroll/paychex-flex-essentials) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/): US payroll | $46 | $40 base + $6 per person | Yes | Filed; no charge named | [December 21, 2026](https://www.waveapps.com/payroll) |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $55 | $49 base + $6 per person | Yes | Included | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $56 | $49 base + $7 per person | Yes | Included | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on; its time-tracking plan comes on top | $57 | $49 base + $8 per person | Yes | Electronic copies included | [December 21, 2026](https://buddypunch.com/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Payroll | $57 | $50 base + $7 per person | Federal and state, not local; a state filing fee is extra | Not stated on the pages read | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $58 | $50 base + $8 per person | Yes | Filed; no charge named | [December 21, 2026](https://www.justworks.com/pricing) |
+| [ADP](https://payrollswitchguide.com/adp-payroll-cost/): Roll by ADP | $66 | $59 base + $7 per person | Yes | Filed; no charge named | [December 21, 2026](https://www.rollbyadp.com/pricing) |
 
-- **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 21, 2026.
-- **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
-- **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 21, 2026.
-- **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 21, 2026.
-- **[OnPay](https://payrollswitchguide.com/onpay-payroll-cost/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/):** Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
-- **[Paychex](https://payrollswitchguide.com/paychex-payroll-cost/):** The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/):** Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
-- **[Remote](https://payrollswitchguide.com/remote-payroll-cost/):** Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
-- **[Rippling](https://payrollswitchguide.com/rippling-payroll-cost/):** Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 21, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/square-payroll-cost/):** Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/):** Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 21, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/toast-payroll-cost/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
-- **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
+Lowest price first. The order is the price only, not a judgement of the service, and who pays this site plays no part in it. These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+**Offers can lower the first months.** What each provider offers new customers now, with its end date, is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 An owner paying only themselves through an S corporation is a narrower case; the owner-only plans Gusto and ADP publish are on [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 
@@ -57,19 +60,39 @@ An owner paying only themselves through an S corporation is a narrower case; the
 - An employer under a contract with a notice period at its current provider.
 - An employer partway through a quarter that has not asked its accountant who files that quarter's returns.
 
+## Each priced provider's first plan line, in its own words
+
+In alphabetical order, with its source and the day it was read:
+
+- **[Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/):** Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 21, 2026.
+- **[Deel](https://payrollswitchguide.com/deel-payroll-cost/):** Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
+- **[Gusto](https://payrollswitchguide.com/gusto-payroll-cost/):** Simple: $49/month base + $7/month per person (basic payroll in one state). Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 21, 2026.
+- **[Justworks](https://payrollswitchguide.com/justworks-payroll-cost/):** Payroll: $50/month base fee + $8/month per employee. Source: [justworks.com/pricing](https://www.justworks.com/pricing), read December 21, 2026.
+- **[OnPay](https://payrollswitchguide.com/onpay-payroll-cost/):** Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+- **[Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/):** Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 21, 2026.
+- **[Paychex](https://payrollswitchguide.com/paychex-payroll-cost/):** The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
+- **[QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/):** Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+- **[Remote](https://payrollswitchguide.com/remote-payroll-cost/):** Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
+- **[Rippling](https://payrollswitchguide.com/rippling-payroll-cost/):** Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 21, 2026.
+- **[Square Payroll](https://payrollswitchguide.com/square-payroll-cost/):** Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
+- **[SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/):** Full Service: $29/month base + $7/month per employee. Payroll taxes filed and deposited; first state included. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 21, 2026.
+- **[Toast Payroll](https://payrollswitchguide.com/toast-payroll-cost/):** POS + Payroll: 'Plan starting at $90 $69/mo + $9 per employee', shown under 'New restaurant offer'. It is a point-of-sale plan that adds payroll and scheduling. The page's 'Bundle and save' block gives the New Restaurant Offer as '$69/month + $9 per employee'. No price is shown for Toast Payroll by itself; Toast's billing help article says pricing, monthly minimums and per-employee rates are set in each customer's contract. Source: [pos.toasttab.com/pricing](https://pos.toasttab.com/pricing), read December 21, 2026.
+- **[Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/):** US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee). Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
+- **No dollar price on the pages this site could read:** ADP, Paycom, Paycor, Paylocity, TriNet.
+
 ## Quick answers
 
-### Is the base fee the whole cost for one employee?
+### Is the monthly price the whole cost for one employee?
 
-Not on most pages read: most add a per-employee fee, and some list other fees separately. Each line above is the provider's own wording.
+Not always. SurePayroll bills W-2 and 1099 forms once a year: a $50 base fee plus $5 per form. QuickBooks names a separate state tax filing fee without an amount, and Paychex says tax administration fees may apply. What every provider's page says about year-end forms is on [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
-### Why are some providers missing?
+### What does Gusto cost for one employee?
 
-Some providers publish no dollar price and give a quote instead. They are listed on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) For a business paying more than one person, [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) adds each provider's listed base fee and per-person fee for the number of people you type, A to Z, dated and linked.
+Gusto's Simple plan lists $49 a month plus $7 per person, which is $56 a month for one employee. Its pricing page gives new customers three months at $0 when they create an account by January 31, 2027 and run payroll by February 28, 2027 ([Gusto's pricing page](https://gusto.com/product/pricing), read December 21, 2026).
 
-### When was each price read?
+### Which providers are not in the table?
 
-The date beside each line is the day that provider's page was read.
+Those that show only a "starting at" price: Remote from $19 per employee with no base fee, Rippling from $8 per user plus a $40 base fee, Paychex's other plans from $65 plus $8 per employee, and ADP for One from $500 per year, billed annually. Toast shows one price for its point-of-sale plan with payroll. The rest publish no price and give a quote; they are on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) For more than one person, [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) works out the listed prices for the number you type.
 
 ## Sources
 

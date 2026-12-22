@@ -191,7 +191,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to ADP, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-adp/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 12, 2026, ADP's own [article on switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run) said that a switch starts with signing up and adding employee and payroll information, with ADP guiding the setup. The customer supplies business and employee details, bank account information and recent payroll data: year-to-date wages, taxes and deductions. The article names no report from the old provider.
 
@@ -353,6 +353,7 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms) (read December 12, 2026)
 - [ADP: rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs) (read December 12, 2026)
 - [ADP: sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-...](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) (read December 21, 2026)
+- [ADP: sbshrs.adpinfo.com/getting-started-with-adp](https://sbshrs.adpinfo.com/getting-started-with-adp) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -710,6 +711,7 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/ye...](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US) (read December 21, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pr...](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US) (read December 21, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548) (read December 21, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1099,6 +1101,7 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 - [OnPay: help.onpay.com/hc/en-us/articles/360045051072-How-to-add-...](https://help.onpay.com/hc/en-us/articles/360045051072-How-to-add-garnishments-and-levies) (read December 9, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/200109137-California-Pow...](https://help.onpay.com/hc/en-us/articles/200109137-California-Power-of-Attorney-required) (read December 9, 2026)
 - [OnPay: onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/) (read December 9, 2026)
+- [OnPay: help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-...](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -1328,7 +1331,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Square Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-square-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
 
@@ -1499,6 +1502,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/6063-square-payroll-post-...](https://squareup.com/help/us/en/article/6063-square-payroll-post-tax-deductions-and-garnishments) (read December 9, 2026)
+- [Square Payroll: squareup.com/help/us/en/article/5446-square-payroll-payme...](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

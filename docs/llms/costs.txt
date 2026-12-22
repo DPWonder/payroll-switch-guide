@@ -7,7 +7,7 @@ The full text of 13 pages, one after another. Every page: https://payrollswitchg
 # How much does ADP cost per month?
 
 Source: https://payrollswitchguide.com/adp-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, ADP's own pages showed a monthly price for two of its payroll products and none for RUN Powered by ADP, its payroll for 1-49 employees: [Roll by ADP](https://www.rollbyadp.com/pricing) was $59 per month plus $7 per employee, and [ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), for a single employee, started at $500 per year, which its page calls approximately $42 per month (read December 12, 2026). RUN's four packages showed no dollar price on [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 21, 2026); each has a "Get Pricing" button, so a RUN price comes from an ADP quote.
 
@@ -26,6 +26,20 @@ What ADP's own pages say changes the amount:
 - How often payroll runs, how many people are paid and which tools are added; off-cycle payroll fees rise with how often they are run; W-2 and 1099 forms carry an additional fee ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
 - Paying contractors: a separate bundle with a monthly base price plus a per-contractor fee, and fees for year-end tax filings; no amounts shown ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026).
 - On Roll by ADP, same-day direct deposit or instant transfer carries a per-transaction fee; the FAQ gives no amount ([Roll's FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026).
+
+## Why did my ADP payroll bill go up?
+
+ADP's own RUN terms let it raise the price at any time with at least 30 days' notice; for a new ADP client on RUN, that is after the first six months of service ([RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), section 4, effective February 12, 2026, read December 22, 2026). The same terms let either side end the agreement with at least 30 days' written notice (section 12). ADP's pages name these other reasons a RUN bill can be higher than the month before:
+
+- More people paid, or services added later, are charged at ADP's prices at that time (RUN terms, section 4).
+- Extra payroll runs, and a pay schedule that runs more often ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
+- Forms W-2 and 1099 at year-end, which carry a fee of their own (same FAQ).
+- A maintenance fee for a 30-day period without a payroll, except for a client who bought online; tax filing amendments; and bank fees, for example for insufficient funds (RUN terms, section 4).
+- The end of a free-months offer. ADP's current one is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and what other providers list for your number of people is in [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
+## What this page covers
 
 Each line below is dated and links the ADP page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with ADP, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -90,7 +104,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does ADP cost per employee?
 
-No line read from ADP's pages on December 21, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from ADP's pages on December 22, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 
@@ -148,7 +162,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Buddy Punch cost per month?
 
 Source: https://payrollswitchguide.com/buddy-punch-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pricing/) showed these prices: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. (That line is from [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 21, 2026.) Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
 
@@ -273,7 +287,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Deel cost per month?
 
 Source: https://payrollswitchguide.com/deel-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Deel's own [pricing page](https://www.deel.com/pricing/) showed these prices: Deel Payroll: US: $29 per employee per month (self-service). No base fee shown. The card says payroll can be self-serve or managed (dedicated Deel Payroll Manager with managed); no separate managed price is shown. Deel HR + Deel Payroll - US (Core) bundle: $22 per employee per month. Includes Deel Payroll (US self-serve) plus HR basics (profiles, time off, time & attendance, HR helpdesk). (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 21, 2026.) Deel HR + Deel Payroll - US (Advanced) bundle: $39 per employee per month. Core plus performance reviews, goals, learning, engagement surveys. (That line is from [deel.com/solutions/payroll/us](https://www.deel.com/solutions/payroll/us/), read December 21, 2026.) All 7 lines read from Deel's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -391,7 +405,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Gusto cost per month?
 
 Source: https://payrollswitchguide.com/gusto-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Gusto's own [pricing page](https://gusto.com/product/pricing) showed these prices: Simple: $49/month base + $7/month per person (basic payroll in one state). Plus: $99/month base + $12/month per person (multi-state payroll, time tracking, next-day pay; marked 'BEST VALUE'). Premium: $179/month base + $22/month per person (named advisor, HR guidance, compliance tools, same-day and instant pay). A second Gusto page showed other figures for the same plans: Simple: $49 plus $6 per person. Plus: $80 plus $12 per person. Premium: $180 plus $22 per person (the plan table in Gusto's guide to switching from ADP, published Jul 21, 2026). (That line is from [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 12, 2026.) All 4 lines read from Gusto's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -544,7 +558,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Justworks cost per month?
 
 Source: https://payrollswitchguide.com/justworks-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Justworks's own [pricing page](https://www.justworks.com/pricing) showed these prices: Payroll: $50/month base fee + $8/month per employee. PEO Basic: $79/month per employee, no base fee. PEO Plus: $124/month per employee, no base fee (adds medical, dental and vision administration, HSA/FSA). All 4 lines read from Justworks's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -689,7 +703,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does OnPay cost per month?
 
 Source: https://payrollswitchguide.com/onpay-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, OnPay's own [pricing page](https://onpay.com/payroll/software/costs-pricing/) showed these prices: Payroll Essentials (the one base plan): $49/month base + $6/month per worker. HR add-on: + $15/month base and $2/month per worker. Time Tracking add-on: + $15/month base and $4/month per worker. All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -816,7 +830,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Patriot Software cost per month?
 
 Source: https://payrollswitchguide.com/patriot-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Patriot Software's own [pricing page](https://www.patriotsoftware.com/pricing/) showed these prices: Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes. Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.
 
@@ -932,7 +946,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paychex cost per month?
 
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed these prices: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. (That line is from [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026.) All 5 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -1070,7 +1084,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paycom cost per month?
 
 Source: https://payrollswitchguide.com/paycom-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Paycom's own [pricing page](https://www.paycom.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Pricing page: 'One price for your entire workforce'; request a meeting for a customized quote.
 
@@ -1155,7 +1169,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paycor cost per month?
 
 Source: https://payrollswitchguide.com/paycor-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Paycor's own [pricing page](https://www.paycor.com/plans-pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: Main plans page asks company size: 'Below 50 Employees' leads to the small-business plans page and '50 – 1,000+ Employees' to mid-market product plans; small businesses answer a few questions for a custom price quote. /pricing/ forwards to the 1-49 employees page.
 
@@ -1257,7 +1271,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Paylocity cost per month?
 
 Source: https://payrollswitchguide.com/paylocity-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Paylocity's own [pricing page](https://www.paylocity.com/pricing/) showed no dollar price for any plan; it asks for a quote. What the pricing page showed, as read: No prices shown. Page lists product areas and has Get Pricing and Request Pricing buttons that open a demo/quote form. No dollar figure appears anywhere on the page.
 
@@ -1379,7 +1393,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does QuickBooks Payroll cost per month?
 
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, QuickBooks Payroll's own [pricing page](https://quickbooks.intuit.com/payroll/pricing/) showed these prices: Workforce Payroll: $50/month base + $7/month per employee. Workforce Premium: $88/month base + $13/month per employee. Workforce Elite: $134/month base + $17/month per employee.
 
@@ -1518,7 +1532,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does Remote cost per month?
 
 Source: https://payrollswitchguide.com/remote-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Remote's own [pricing page](https://remote.com/pricing) showed these prices: Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included. Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity. All 6 lines read from Remote's pages about its plans and prices are in the table below, each with the day it was read.
 

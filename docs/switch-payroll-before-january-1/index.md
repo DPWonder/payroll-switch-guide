@@ -1,7 +1,7 @@
 # What payroll switch offers expire before January 1, 2027?
 
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) is in the table below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026). If your first payroll with the new provider is in January, Gusto's two offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

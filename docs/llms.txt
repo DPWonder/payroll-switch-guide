@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-Newest reading: December 21, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
+Newest reading: December 22, 2026. Providers read: Gusto, ADP, Paychex, QuickBooks Payroll, Rippling, OnPay, Justworks, Square Payroll, Patriot Software, SurePayroll, Paylocity, Deel, Remote, Paycor, Paycom, TriNet, Wave Payroll, Toast Payroll, Buddy Punch.
 The full text of every page is also in 18 files of under 200 KB each, listed under "Full text in parts" below.
 
 ## Switching payroll for January 2027: the short answer
@@ -93,7 +93,7 @@ The full text of every page is also in 18 files of under 200 KB each, listed und
 - [How do I give a new payroll provider access to my state tax accounts?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/index.md)
 - [How do I move from in-house payroll to a payroll provider?](https://payrollswitchguide.com/how-to-move-from-in-house-payroll-to-a-payroll-provider/index.md)
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/index.md)
-- [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/index.md)
+- [Which payroll service costs least for one employee going into 2027?](https://payrollswitchguide.com/payroll-cost-for-one-employee/index.md)
 - [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/index.md)
 - [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/index.md)
 - [Does my new payroll provider need my federal tax deposit schedule when I switch?](https://payrollswitchguide.com/payroll-tax-deposit-schedule-when-switching/index.md)

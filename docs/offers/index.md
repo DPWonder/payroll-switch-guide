@@ -1,9 +1,9 @@
 # Which payroll providers have an offer for new or switching customers?
 
 Source: https://payrollswitchguide.com/offers/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, the day of its newest reading, this site had an offer or promotion for new customers on file from 15 of the 19 payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 22, 2026, the day of its newest reading, this site had an offer or promotion for new customers on file from 15 of the 19 payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -83,7 +83,7 @@ The provider links in the table on this page are plain links to each provider's 
 
 ### Do payroll providers give free months for switching?
 
-On December 21, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
+On December 22, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
 
 ### When do these offers end?
 

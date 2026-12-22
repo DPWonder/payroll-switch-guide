@@ -1,7 +1,7 @@
 # What changed in payroll prices and offers?
 
 Source: https://payrollswitchguide.com/payroll-price-changes/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 No listed plan price changed at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 21, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll ([every reading, with the provider's page](https://payrollswitchguide.com/data/pricing-history.csv), newest read December 21, 2026). Each change is below, newest first, with the words before and after, both days, and a link to the provider's page. A listed price is not a quote: what you are charged is in your own agreement. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

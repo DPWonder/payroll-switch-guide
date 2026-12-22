@@ -1,9 +1,13 @@
-# What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?
+# What is the last day to sign up for Gusto for a first payroll in January 2027?
 
 Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, Gusto's own offer page showed free migration support for businesses that speak to Sales and create an account by January 31, 2027 ([Gusto migration offer page](https://gusto.com/go/limited-time-migration), read December 2026). Gusto's switching page says less than seven days; its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. This page contains only what Gusto's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: bank check by December 28, payroll by January 4. For Friday, January 15: bank check by January 5, payroll by January 11 ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
+
+The account has to exist before the bank check starts, and the rest of the setup has to fit in too: Gusto's switching page says less than seven days, and its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. Its free migration support has a last day of its own, January 31, 2027, to speak to Sales and create an account ([Gusto's migration offer page](https://gusto.com/go/limited-time-migration), read December 21, 2026). The same days for five other providers are in [the January payday table](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+
+This page contains only what Gusto's own public pages say, and days counted from it. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Gusto's January 31, 2027 offer?
 

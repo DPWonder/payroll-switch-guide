@@ -1,11 +1,11 @@
 # What does payroll cost for an S corp owner paying only themselves?
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 8, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
-The pages read for the other providers named no owner-only plan (a provider may have one on a page this site has not read); what each publishes for a business paying one person is on [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/). This page gives each line as the provider wrote it, with the day it was read and its source, and the IRS's own words on why an S corporation owner who works in the business is paid wages. It works out no total and says nothing about what salary to pay. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+The pages read for the other providers named no owner-only plan (a provider may have one on a page this site has not read); what each lists for a business paying one person, lowest price first, is on [Which payroll service costs least for one employee going into 2027?](https://payrollswitchguide.com/payroll-cost-for-one-employee/). This page gives each line as the provider wrote it, with the day it was read and its source, and the IRS's own words on why an S corporation owner who works in the business is paid wages. It works out no total and says nothing about what salary to pay. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What does Gusto publish for an owner paying only themselves?
 

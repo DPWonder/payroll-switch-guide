@@ -16,7 +16,7 @@ What Wave Payroll's pages say about switching to it, with its prices, is on [How
 
 {{when:..2027-01-10|## What is the last day to run payroll in Wave Payroll for 2026?
 
-December 31, 2026: every payroll with a 2026 payday has to be submitted by then to be in the original 2026 filings ([Wave's year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read {{pday:wave-payroll,last_2026_payroll}}). The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done as corrections after filing. [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For direct deposit on December 31, 2026: December 28, before 3 PM ET. Wave asks for approval three business days before payday ([Wave on direct deposit](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit), read December 22, 2026; this site counted the day). However you pay, every payroll with a 2026 payday has to be submitted by December 31, 2026 to be in the original 2026 filings ([Wave's year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read December 21, 2026). The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done as corrections after filing. [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 }}## How Wave Payroll says to cancel
 

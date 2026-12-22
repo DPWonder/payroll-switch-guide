@@ -1,7 +1,7 @@
 # How do I switch to Toast Payroll, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-toast-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Toast Payroll's own [onboarding guide](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding) said that onboarding is done once with an Onboarding Consultant, through a login from a welcome email, an Implementation Dashboard and a Payroll Setup Checklist, and that for a switch the Toast Payroll team asks for the prior provider's credentials to export employee data and quarterly wage and tax information.
 
@@ -142,6 +142,7 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (read December 7, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Wage-Garnis...](https://support.toasttab.com/en/article/Toast-Payroll-Wage-Garnishments) (read December 9, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/How-Does-Toast-Payroll-Re...](https://support.toasttab.com/en/article/How-Does-Toast-Payroll-Remit-Child-Support-Payments-TP) (read December 9, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Payroll-Pos...](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

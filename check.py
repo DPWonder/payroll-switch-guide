@@ -255,6 +255,18 @@ for p in pages:
             if abs(float(tot.replace(",", "")) - (b + e * k)) > 0.001:
                 bad(f"listed-rate row sum is wrong: {k} people ${tot} (base ${m.group(1)} + ${m.group(2)} each)")
             sums.add("$" + tot.replace(",", ""))
+    # one employee, the lowest listed price first ({{one:table}}, owner 2026-12-22): | Provider: plan | $T | $B base + $P per person | ...
+    last = 0.0
+    for m in re.finditer(r"\| \$([\d,]+(?:\.\d\d)?) \| \$([\d,]+(?:\.\d\d)?) (?:base \+ \$([\d,]+(?:\.\d\d)?) per person|per employee, no base fee) \|", main):
+        tot, b, e = (float((x or "0").replace(",", "")) for x in m.groups())
+        if f"${m.group(2)}" not in readings_norm or (m.group(3) and f"${m.group(3)}" not in readings_norm):
+            bad(f"one-employee row uses a fee that is not a reading: {m.group(0)[:60]}")
+        if abs(tot - (b + e)) > 0.001:
+            bad(f"one-employee sum is wrong: {m.group(0)[:60]}")
+        if tot < last:
+            bad(f"one-employee rows are not in the order of their price: {m.group(0)[:60]}")
+        last = tot
+        sums.add("$" + m.group(1).replace(",", ""))
     if "listed base and per-person fee only; taxes, add-ons, state fees and offers are not included" not in main and sums:
         bad("listed-rate lines without their label")
     if p["type"] != "provider":            # provider pages are generated from the readings, so their figures are readings

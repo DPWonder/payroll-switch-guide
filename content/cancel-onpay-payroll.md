@@ -14,7 +14,7 @@ What OnPay's pages say about switching to it, with its prices, is on [How do I s
 
 {{when:..2027-01-10|## What is the last day to run payroll in OnPay for 2026?
 
-December 22, 2026 for year-end bonus and supplemental pay runs; OnPay's list says "before" that day ([OnPay's year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read {{pday:onpay,last_2026_payroll}}). For a regular run with a December 31, 2026 payday, OnPay's lead times give December 24 at 4 business days and December 29 at 2, by 11:30 PM ET; OnPay sets which one applies. This site counted those two days ([OnPay on processing time](https://help.onpay.com/hc/en-us/articles/46752598130075-Payroll-processing-turnaround)). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For a payday on December 31, 2026, OnPay's own table gives December 25 at a 4-day turnaround and December 29 at 2-day, by 11:30 PM ET ([OnPay's New Year's Day article](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), read December 21, 2026). OnPay sets which turnaround applies ([OnPay on processing time](https://help.onpay.com/hc/en-us/articles/46752598130075-Payroll-processing-turnaround)). Year-end bonus and supplemental pay runs have an earlier day: "before" December 22, 2026 ([OnPay's year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 21, 2026). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 }}## How OnPay says to cancel
 

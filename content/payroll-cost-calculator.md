@@ -27,7 +27,7 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 - **The arithmetic.** For each plan, listed monthly price = base fee + (per-person fee × people). Nothing else is added, subtracted or rounded, and no discount or offer is applied.
 - **Where each figure comes from.** The base fee and the per-person fee are copied from the plan line read on the provider's own pricing page, and each row links that page with the day it was read. When a reading changes, this page changes with the next build.
 - **"Person", "employee" or "worker".** Each provider's own plan line names what its per-person fee counts. Some count contractors and some do not, so the number to type is the number that provider would count. What providers charge to pay contractors only is on [What do payroll providers charge to pay only 1099 contractors?](/payroll-cost-for-contractors-only/)
-- **One employee.** The plan lines for a business paying a single person, in each provider's own words, are on [What do payroll providers charge for one employee?](/payroll-cost-for-one-employee/)
+- **One employee.** The listed prices for a business paying a single person, lowest first, are on [Which payroll service costs least for one employee going into 2027?](/payroll-cost-for-one-employee/)
 - **Plans and features differ.** Two plans at the same listed price do not include the same service: some file and deposit payroll taxes and some leave that to the business. Each provider's plan line, in its own words, is on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## What these totals leave out

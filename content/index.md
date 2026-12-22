@@ -27,7 +27,7 @@ January 1, 2027 is a bank holiday, so the first payday of the year is a later on
 
 <!--lastdays-->
 
-These dates cover the bank and payroll steps only; the whole setup can take longer. ADP, Paychex and Rippling are left out because the pages read do not say how many days before payday a new customer has to send payroll. [The January 5 and January 15 paydays, with each provider's page linked and how the dates are counted](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). Another payday: [the switch planner](/switch-planner/).
+These dates cover the bank and payroll steps only; the whole setup can take longer. ADP, Paychex and Rippling are left out because the pages read do not give both dates for a new customer. [The January 5 and January 15 paydays, with each provider's page linked and how the dates are counted](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). Another payday: [the switch planner](/switch-planner/).
 
 }}## Leaving a provider you pay now? {#leaving}
 

@@ -1,7 +1,7 @@
 # How much does ADP cost per month?
 
 Source: https://payrollswitchguide.com/adp-payroll-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, ADP's own pages showed a monthly price for two of its payroll products and none for RUN Powered by ADP, its payroll for 1-49 employees: [Roll by ADP](https://www.rollbyadp.com/pricing) was $59 per month plus $7 per employee, and [ADP for One](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee), for a single employee, started at $500 per year, which its page calls approximately $42 per month (read December 12, 2026). RUN's four packages showed no dollar price on [ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 21, 2026); each has a "Get Pricing" button, so a RUN price comes from an ADP quote.
 
@@ -20,6 +20,20 @@ What ADP's own pages say changes the amount:
 - How often payroll runs, how many people are paid and which tools are added; off-cycle payroll fees rise with how often they are run; W-2 and 1099 forms carry an additional fee ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
 - Paying contractors: a separate bundle with a monthly base price plus a per-contractor fee, and fees for year-end tax filings; no amounts shown ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026).
 - On Roll by ADP, same-day direct deposit or instant transfer carries a per-transaction fee; the FAQ gives no amount ([Roll's FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026).
+
+## Why did my ADP payroll bill go up?
+
+ADP's own RUN terms let it raise the price at any time with at least 30 days' notice; for a new ADP client on RUN, that is after the first six months of service ([RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), section 4, effective February 12, 2026, read December 22, 2026). The same terms let either side end the agreement with at least 30 days' written notice (section 12). ADP's pages name these other reasons a RUN bill can be higher than the month before:
+
+- More people paid, or services added later, are charged at ADP's prices at that time (RUN terms, section 4).
+- Extra payroll runs, and a pay schedule that runs more often ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
+- Forms W-2 and 1099 at year-end, which carry a fee of their own (same FAQ).
+- A maintenance fee for a 30-day period without a payroll, except for a client who bought online; tax filing amendments; and bank fees, for example for insufficient funds (RUN terms, section 4).
+- The end of a free-months offer. ADP's current one is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](https://payrollswitchguide.com/cancel-adp-payroll/), and what other providers list for your number of people is in [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
+## What this page covers
 
 Each line below is dated and links the ADP page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with ADP, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -84,7 +98,7 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 ### How much does ADP cost per employee?
 
-No line read from ADP's pages on December 21, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
+No line read from ADP's pages on December 22, 2026 named a fee per employee, per person or per worker. What its pages showed for its plans:
 
 Essential Payroll: no price shown, get a quote. For small businesses that need payroll, taxes and compliance help. Includes direct deposit, tax filing, new-hire reporting, 24/7 support, background checks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 12, 2026.
 

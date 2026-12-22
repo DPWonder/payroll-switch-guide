@@ -7,7 +7,7 @@ The full text of 5 pages, one after another. Every page: https://payrollswitchgu
 # What would payroll cost each month for my number of employees?
 
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
@@ -48,7 +48,7 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 - **The arithmetic.** For each plan, listed monthly price = base fee + (per-person fee × people). Nothing else is added, subtracted or rounded, and no discount or offer is applied.
 - **Where each figure comes from.** The base fee and the per-person fee are copied from the plan line read on the provider's own pricing page, and each row links that page with the day it was read. When a reading changes, this page changes with the next build.
 - **"Person", "employee" or "worker".** Each provider's own plan line names what its per-person fee counts. Some count contractors and some do not, so the number to type is the number that provider would count. What providers charge to pay contractors only is on [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/)
-- **One employee.** The plan lines for a business paying a single person, in each provider's own words, are on [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
+- **One employee.** The listed prices for a business paying a single person, lowest first, are on [Which payroll service costs least for one employee going into 2027?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
 - **Plans and features differ.** Two plans at the same listed price do not include the same service: some file and deposit payroll taxes and some leave that to the business. Each provider's plan line, in its own words, is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## What these totals leave out
@@ -79,7 +79,7 @@ Every plan in this calculator lists one: a monthly fee for the account, charged 
 
 ### Which payroll providers do not publish a price?
 
-On December 21, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
+On December 22, 2026, 5 of the 19 payroll providers this site reads showed no dollar price on the pages read: ADP, Paycom, Paycor, Paylocity and TriNet. This site does not estimate a price for them; the provider can give a quote.
 
 ## Sources
 
@@ -95,7 +95,7 @@ This page is information, not tax, legal or payroll advice.
 # What changed in payroll prices and offers?
 
 Source: https://payrollswitchguide.com/payroll-price-changes/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 No listed plan price changed at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 21, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll ([every reading, with the provider's page](https://payrollswitchguide.com/data/pricing-history.csv), newest read December 21, 2026). Each change is below, newest first, with the words before and after, both days, and a link to the provider's page. A listed price is not a quote: what you are charged is in your own agreement. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -181,7 +181,7 @@ This page is information, not tax, legal or payroll advice.
 # What do payroll providers charge per month today?
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 21, 2026).
 
@@ -390,9 +390,9 @@ This page is information, not tax, legal or payroll advice.
 # Is there a free data file of payroll provider prices, offers and switch times?
 
 Source: https://payrollswitchguide.com/payroll-switching-data/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
+On December 22, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
 Yes: the readings behind this site are free to download as plain CSV files that open in any spreadsheet. Every row carries the provider's own words in short, the date the page was read and the address of that page, so each figure can be checked at its source. The files are rewritten whenever the pages are read again. They are information, not tax, legal or payroll advice, and they are not a ranking: a provider's own statement is not a measurement, and plans differ in what they include.
 
@@ -456,9 +456,9 @@ This page is information, not tax, legal or payroll advice.
 # Which payroll providers have an offer for new or switching customers?
 
 Source: https://payrollswitchguide.com/offers/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, the day of its newest reading, this site had an offer or promotion for new customers on file from 15 of the 19 payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 22, 2026, the day of its newest reading, this site had an offer or promotion for new customers on file from 15 of the 19 payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -538,7 +538,7 @@ The provider links in the table on this page are plain links to each provider's 
 
 ### Do payroll providers give free months for switching?
 
-On December 21, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
+On December 22, 2026, 15 of the 19 providers read stated an offer or promotion for new customers on their own pages, and several are free months. Each offer, who it is for and the terms the provider stated are in the table on this page.
 
 ### When do these offers end?
 

@@ -16,7 +16,7 @@ What Toast Payroll's pages say about switching to it, with its prices, is on [Ho
 
 {{when:..2027-01-10|## What is the last day to run payroll in Toast Payroll for 2026?
 
-Toast's checklist names no December day; off-cycle payrolls go in before the last payroll of the year. January 6, 2027 is the last day for 2026 changes: what reaches Toast later is not on the fourth-quarter or annual filings ([Toast's year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read {{pday:toast-payroll,last_2026_payroll}}). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For a check date of December 31, 2026: December 28, by 4:20 PM CT. Toast sets the due date three business days before the check date. The latest it names is 4:20 PM CT on the business day before, December 30, with no buffer for delays, and before you go live on Toast POS it asks for four days ([Toast on payroll due dates](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020), read December 22, 2026; this site counted the days). Off-cycle payrolls go in before the last payroll of the year. January 6, 2027 is the last day for 2026 changes: what reaches Toast later is not on the fourth-quarter or annual filings ([Toast's year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 21, 2026). [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 }}## How Toast Payroll says to cancel
 

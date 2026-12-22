@@ -1093,6 +1093,69 @@ def listed_range():
             f"{money(es[-1])} per person")
 
 
+# ---------------------------------------------------------------- one employee, the lowest listed price first (owner, 2026-12-22)
+# Asked for the lowest-priced payroll service for one employee, an assistant gave Patriot's price as Gusto's: nobody lists them side
+# by side. /payroll-cost-for-one-employee/ does, out of the day's own readings: {{one:short}} is its first answer (no full stop),
+# {{one:table}} the table. The order is the price, then A to Z; who pays this site plays no part in it. One plan per provider, its
+# lowest listed one, and where that plan leaves the tax filing to the employer also its lowest plan that files. A plan line that no
+# longer reads as written here stops the build, so an old figure is never printed. check.py redoes every sum.
+ONE = (    # provider, field, the reading's own words, plan, payroll taxes filed for you, W-2s at year-end
+    ("patriot", "plan", r"^Basic Payroll: \$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+) per worker", "Basic Payroll", "No, you file them", "You file them"),
+    ("deel", "plan", r"\(Core\) bundle: \$(?P<p>[\d.]+) per employee per month", "HR and US payroll bundle (sold through a demo)", "Yes", "Filed; no charge named"),
+    ("surepayroll", "plan", r"^No Tax Filing: \$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+)/month per employee", "No Tax Filing", "No, you file them", "Not stated for this plan"),
+    ("surepayroll", "plan", r"^Full Service: \$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+)/month per employee", "Full Service", "Yes, the first state included", "$50 a year plus $5 a form"),
+    ("square-payroll", "plan", r"^Full-service payroll: \$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+)/month per person", "Full-service payroll", "Yes", "Included"),
+    ("patriot", "plan", r"^Full Service Payroll: \$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+) per worker", "Full Service Payroll", "Yes", "Included"),
+    ("paychex", "plan", r"^Paychex Flex Essentials .*?\$(?P<b>[\d.]+) per month plus \$(?P<p>[\d.]+) per employee", "Flex Essentials, limited-time price", "Yes; a tax administration fee may apply", "Filed; charge not stated"),
+    ("wave-payroll", "plan", r"^US: \$(?P<b>[\d.]+) USD base fee \+ \$(?P<p>[\d.]+) per active employee", "US payroll", "Yes", "Filed; no charge named"),
+    ("onpay", "plan", r"^Payroll Essentials .*?\$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+)/month per worker", "Payroll Essentials", "Yes", "Included"),
+    ("gusto", "plan", r"^Simple: \$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+)/month per person", "Simple", "Yes", "Included"),
+    ("quickbooks-payroll", "plan", r"^Workforce Payroll: \$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+)/month per employee", "Workforce Payroll", "Federal and state, not local; a state filing fee is extra", "Not stated on the pages read"),
+    ("buddy-punch", "plan", r"^Payroll add-on .*?\$(?P<b>[\d.]+)/month base \+ \$(?P<p>[\d.]+) per user", "Payroll add-on; its time-tracking plan comes on top", "Yes", "Electronic copies included"),
+    ("justworks", "plan", r"^Payroll: \$(?P<b>[\d.]+)/month base fee \+ \$(?P<p>[\d.]+)/month per employee", "Payroll", "Yes", "Filed; no charge named"),
+    ("adp", "roll_price", r"\$(?P<b>[\d.]+) per month plus \$(?P<p>[\d.]+) per employee", "Roll by ADP", "Yes", "Filed; no charge named"),
+)
+
+
+def one_rows():
+    """[(price for one employee, provider name, slug, plan, base, per, taxes, w2, reading)], the lowest price first."""
+    out = []
+    for slug, field, pat, plan, tax, w2 in ONE:
+        hits = [(r, m) for r in public_rows(slug, field) for m in [re.search(pat, r["value"])] if m]
+        if not hits:
+            raise SystemExit(f"{{{{one:}}}}: no reading of {slug} says {pat!r} any more; read its price page and correct ONE")
+        r, m = max(hits, key=lambda h: h[0]["date_read"])
+        b, e = float(m.groupdict().get("b") or 0), float(m["p"])
+        name = next(p["name"] for p in PROVIDERS if p["slug"] == slug)
+        out.append((b + e, name, slug, plan, b, e, tax, w2, r))
+    return sorted(out, key=lambda x: (x[0], x[1].lower(), x[3]))
+
+
+def one_token(arg):
+    rows_ = one_rows()
+    say = {"Roll by ADP": "Roll by ADP", "Full-service payroll": "Square Payroll"}
+    who = lambda x: say.get(x[3]) or f"{x[1]}'s {x[3].split(';')[0].split(',')[0]}"
+    if arg == "short":
+        low, filed = rows_[0], [x for x in rows_ if x[6].startswith("Yes")][:4]
+        pages = list(dict.fromkeys((x[1], x[8]["url"], x[8]["date_read"]) for x in [low] + filed))
+        return (f"The lowest listed price for one employee is {who(low)} at {money(low[0])} a month ({money(low[4])} base plus {money(low[5])})"
+                + ("" if low[6].startswith("Yes") else ", where you file the payroll taxes yourself")
+                + ". With the payroll taxes filed for you, the four lowest are " + and_list(f"{who(x)} at {money(x[0])}" for x in filed)
+                + " (" + ", ".join(f"[{n}]({u})" for n, u, _ in {(n, u): (n, u, d) for n, u, d in pages}.values())
+                + f", read {long(min(d for _, _, d in pages))})")
+    if arg == "table":
+        lines = ["| Provider: plan | One employee, a month | Listed price | Files the payroll taxes for you | W-2s at year-end | Read on its own page |", "|---|---|---|---|---|---|"]
+        for t, name, slug, plan, b, e, tax, w2, r in rows_:
+            shown = name if name not in plan else ""
+            label = f"[{name}](/{cost_slug(slug)}/): {plan}" if cost_slug(slug) in HAND else f"{name}: {plan}"
+            price = f"{money(b)} base + {money(e)} per person" if b else f"{money(e)} per employee, no base fee"
+            lines.append(f"| {label} | {money(t)} | {price} | {tax} | {w2} | [{long(r['date_read'])}]({r['url']}) |")
+        return ("\n".join(lines) + "\n\nLowest price first. The order is the price only, not a judgement of the service, and who pays this site plays "
+                "no part in it. These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers "
+                "are not included, and the price a business pays is the one in its own quote or agreement.")
+    raise SystemExit(f"{{{{one:{arg}}}}}: unknown part")
+
+
 # /payroll-cost-calculator/ (calculator helper 2026-12-07). The same plan lines as {{table:listed}} (listed_rates), no
 # others: the visitor types a number of people and the page's script works out base + per-person fee x people for each
 # plan, A to Z, as listed_table() does for 5, 10 and 25. With JavaScript off, the static {{table:listed}} is what shows.
@@ -1710,6 +1773,8 @@ def expand(body, pages_by_type):
             return listed_table()
         if kind == "range" and arg == "listed":
             return listed_range()
+        if kind == "one":                                         # one employee, the lowest listed price first
+            return one_token(arg)
         if kind == "table" and arg == "offers":
             return offer_table()
         if kind == "table":

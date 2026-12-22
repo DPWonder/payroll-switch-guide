@@ -1,9 +1,9 @@
 # What does each payroll provider say about switching to it?
 
 Source: https://payrollswitchguide.com/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 22, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -20,7 +20,7 @@ January 1, 2027 is a bank holiday, so the first payday of the year is a later on
 | [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | December 29 | January 4 |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | December 31 | January 6 |
 
-These dates cover the bank and payroll steps only; the whole setup can take longer. ADP, Paychex and Rippling are left out because the pages read do not say how many days before payday a new customer has to send payroll. [The January 5 and January 15 paydays, with each provider's page linked and how the dates are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). Another payday: [the switch planner](https://payrollswitchguide.com/switch-planner/).
+These dates cover the bank and payroll steps only; the whole setup can take longer. ADP, Paychex and Rippling are left out because the pages read do not give both dates for a new customer. [The January 5 and January 15 paydays, with each provider's page linked and how the dates are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). Another payday: [the switch planner](https://payrollswitchguide.com/switch-planner/).
 
 ## Leaving a provider you pay now? {#leaving}
 
@@ -95,7 +95,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/)
 - [Is there free payroll software?](https://payrollswitchguide.com/is-there-free-payroll-software/)
 - [What do payroll providers charge to pay only 1099 contractors?](https://payrollswitchguide.com/payroll-cost-for-contractors-only/)
-- [What do payroll providers charge for one employee?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
+- [Which payroll service costs least for one employee going into 2027?](https://payrollswitchguide.com/payroll-cost-for-one-employee/)
 - [What does payroll cost for an S corp owner paying only themselves?](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/)
 - [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 - [What do payroll providers offer accountants and bookkeepers who move clients' payroll?](https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/)
@@ -109,7 +109,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [How do I switch payroll providers to start on April 1, 2027?](https://payrollswitchguide.com/switch-payroll-to-start-april-1/)
 - [When is my next payday, and which payroll providers say they can be set up by then?](https://payrollswitchguide.com/switch-planner/)
 - [What is ADP's December 24, 2026 offer deadline, and can I still switch in time?](https://payrollswitchguide.com/switch-to-adp-before-december-24/)
-- [What is Gusto's January 31, 2027 free migration offer, and can I still switch in time?](https://payrollswitchguide.com/switch-to-gusto-before-january-31/)
+- [What is the last day to sign up for Gusto for a first payroll in January 2027?](https://payrollswitchguide.com/switch-to-gusto-before-january-31/)
 - [What is Paychex's December 31, 2026 switching offer, and what does it cover?](https://payrollswitchguide.com/switch-to-paychex-before-december-31/)
 - [What is Paylocity's December 31 offer, and can I still switch in time?](https://payrollswitchguide.com/switch-to-paylocity-before-december-31/)
 - [Can I switch to Rippling in time to start on January 1, 2027?](https://payrollswitchguide.com/switch-to-rippling-before-january-1/)
@@ -213,11 +213,11 @@ A switch is not always the right move this month. Each provider page lists the c
 
 ### Can I switch payroll providers at any time of year?
 
-Of the 19 providers read on December 21, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
+Of the 19 providers read on December 22, 2026, 18 said something on their own pages about switching mid-year or mid-quarter. What each one said, with links, is on [Can I switch payroll providers mid-year?](https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/)
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 21, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
+It depends on the provider. On December 22, 2026, 13 of the 19 providers read stated a time on their own pages. The times, side by side, are on [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ### Does this site earn money from the providers it lists?
 

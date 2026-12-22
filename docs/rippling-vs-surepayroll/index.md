@@ -1,7 +1,7 @@
 # Rippling vs SurePayroll: how do their own pages compare?
 
 Source: https://payrollswitchguide.com/rippling-vs-surepayroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) said this about its price: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. SurePayroll's own [pricing page](https://www.surepayroll.com/pricing), read December 21, 2026, said this: Full Service: $29/month base + $7/month per employee. On timing, Rippling's [own page](https://www.rippling.com/implementation) said, on December 9, 2026: Small businesses can be live for their first scheduled pay run in as fast as two weeks. On timing, SurePayroll's [own page](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) said, on December 9, 2026: Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live.
 

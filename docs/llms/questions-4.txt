@@ -7,9 +7,9 @@ The full text of 9 pages, one after another. Every page: https://payrollswitchgu
 # How long does it take to switch payroll providers?
 
 Source: https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
-On December 21, 2026, payroll providers' own pages put the time it takes to switch payroll providers at anywhere from 2 days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 12, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 9, 2026). For small businesses, Gusto's switching page said less than seven days (read December 21, 2026) and Rippling's pages said as fast as two weeks, and 1-3 weeks for most (read December 9, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
+On December 22, 2026, payroll providers' own pages put the time it takes to switch payroll providers at anywhere from 2 days to about three months ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): ADP's small-business switching page said some customers are up and running within 2 days (read December 12, 2026), and Paycom's implementation page said most organizations are implemented within three months (read December 9, 2026). For small businesses, Gusto's switching page said less than seven days (read December 21, 2026) and Rippling's pages said as fast as two weeks, and 1-3 weeks for most (read December 9, 2026). Each of the 19 providers this site reads is listed below in its own words; several gave no overall time.
 
 The times below are each provider's own words, not measurements, and several are worded as "as little as". This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm a date in writing before you give notice to your current one.
 
@@ -103,7 +103,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 
 ### How long does it take to switch payroll providers?
 
-It depends on the provider. On December 21, 2026, the times in this site's readings of the 19 providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
+It depends on the provider. On December 22, 2026, the times in this site's readings of the 19 providers' own pages ran from days to about three months: ADP said some customers are running within 2 days, Gusto less than seven days, Rippling 1-3 weeks for most small businesses, and Paycom within three months for most organizations. Each one's wording is listed on this page with a link to its source.
 
 ### What slows a payroll switch down?
 
@@ -129,7 +129,7 @@ This page is information, not tax, legal or payroll advice.
 # How much does a PEO cost per employee per month?
 
 Source: https://payrollswitchguide.com/how-much-does-a-peo-cost/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 7, 2026, Justworks' pricing page listed its PEO at $79 per employee per month (PEO Basic) and $124 (PEO Plus), with no base fee, and Remote's pricing page listed its US PEO starting at $99 per employee per month ([Justworks: pricing](https://www.justworks.com/pricing), [Remote: pricing](https://remote.com/pricing), read December 7, 2026).
 
@@ -693,7 +693,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch PEO providers?
 
 Source: https://payrollswitchguide.com/how-to-switch-peo-providers/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, TriNet's own article on PEO implementation, which covers moving from one PEO to another, gave an example plan of around 8 weeks and said the new PEO should help coordinate with the old one and set transition timelines ([TriNet: PEO implementation](https://www.trinet.com/insights/peo-implementation)).
 
@@ -827,7 +827,7 @@ This page is information, not tax, legal or payroll advice.
 # Is it too late to switch payroll providers before January 1, 2027?
 
 Source: https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 No, not if your first January payday is January 8 or later: by the times six payroll providers publish, the last day to start the bank setup falls between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15, depending on the provider. [The table by provider is just below](#first-january-payday). That is the latest day, for the bank setup and the payroll itself. The whole switch can take longer: the pages of these six give from under seven days ([Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read December 21, 2026) to at least one month of planning ([QuickBooks's blog](https://quickbooks.intuit.com/r/payroll/switching-providers/), read December 9, 2026). If that gives an earlier day, the earlier day counts. January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own date. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -858,7 +858,7 @@ A payday on January 1 is different. January 1, 2027 is a Friday and a Federal Re
 
 **Which date counts?** The earlier one. The table gives the latest day for the bank setup and the payroll itself. Company, tax account and employee details have to be in by then too, and most of the six give a time for all of it: Gusto under seven days on its switching page and two weeks on its offer page, OnPay a first payday at least one week away, Patriot a few days or weeks, QuickBooks at least one month of planning, SurePayroll two to four weeks (the last three as general advice, not as a promise about their own service). Square gives none. If a provider's time is longer than the days left, only that provider can confirm that your payday still works; ask for it in writing. [The January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) sets every provider's figure, with its source, against the next January payday.
 
-ADP, Paychex and Rippling are not in the table: the pages read do not say how many days before payday a new customer has to send payroll. Ask for that date in writing, for your own first payday.
+ADP, Paychex and Rippling are not in the table, because the pages read give no bank check time for a new customer. ADP's RUN guide does give the payroll itself a deadline: 5 PM ET (4:45 PM PT for clients on Pacific time) on the business day before the check date ([ADP's RUN support guide](https://sbshrs.adpinfo.com/getting-started-with-adp), read December 22, 2026). The Paychex and Rippling pages read give none. Ask for both dates in writing, for your own first payday.
 
 **If the date has passed,** two other routes appear on the providers' pages. One is paper checks: QuickBooks names them for a missed direct deposit cutoff ([QuickBooks on holidays](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US), read December 21, 2026). The other is to run the first January payroll with the old provider and [switch later in the first quarter](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/); the new provider then needs the pay history since January 1, and the IRS says Form 941 is filed only once for each quarter, so the two providers have to agree who files it.
 
@@ -952,7 +952,7 @@ Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
 Updated: 2026-12-16
 
-On December 21, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 22, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -1063,7 +1063,7 @@ An employer can run payroll itself and file with the IRS directly. What the IRS 
 
 ### Is there payroll software that is free forever?
 
-Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 21, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 22, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
 
 ### Which payroll providers have a free trial?
 

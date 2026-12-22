@@ -1,7 +1,7 @@
 # Who does the setup when you switch payroll providers?
 
 Source: https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 It depends on the provider. For this year's pay history, the pages of Deel, OnPay and Remote say their own staff load or import it; those of Justworks Payroll, QuickBooks Payroll, Square Payroll and Wave say the customer enters or uploads it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv), read December 9 and 12, 2026). SurePayroll's pages describe both, and Gusto's and Patriot Software's staff do it in some cases. [Each page's words are in the table below](#who-enters-the-history).
 

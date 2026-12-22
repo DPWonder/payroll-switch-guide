@@ -7,7 +7,7 @@ The full text of 12 pages, one after another. Every page: https://payrollswitchg
 # What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 15, 2026, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
@@ -172,7 +172,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Paycom payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paycom-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -298,7 +298,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Paycor payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paycor-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
@@ -435,7 +435,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Paylocity payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
 
@@ -572,7 +572,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel QuickBooks Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-quickbooks-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
@@ -580,7 +580,7 @@ Only the Master Administrator or Company Administrator sees the cancel option; i
 
 ## What is the last day to run payroll in QuickBooks Payroll for 2026?
 
-In QuickBooks Online Payroll, December 29 to 31, 2026; in QuickBooks Desktop Payroll, December 29 to 30, both within the account's own direct deposit lead time ([Online checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US), [Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US), read December 21, 2026). An error in the W-2 preview has to be fixed by January 3, 2027 on one Intuit page and by January 6 on another; the earlier day meets both ([final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US)). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For direct deposit on December 31, 2026: December 23 when it takes 5 banking days, or December 29 when it takes 2, by 5 PM PT ([QuickBooks on direct deposit lead time](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), read December 21, 2026; this site counted the days). Your account shows which lead time you have. QuickBooks' own checklists put the final 2026 payroll on December 29 to 31 in QuickBooks Online Payroll and December 29 to 30 in Desktop, within that lead time ([Online checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US), [Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US), read December 21, 2026). An error in the W-2 preview has to be fixed by January 3, 2027 on one Intuit page and by January 6 on another; the earlier day meets both ([final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US)). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
 
@@ -720,7 +720,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Remote Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-remote-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Remote's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
@@ -849,7 +849,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Rippling payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-rippling-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
@@ -964,7 +964,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Square Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-square-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Square Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In Square Dashboard, at any time: Settings > Account & Settings > Pricing and subscriptions, find the subscription, click Manage or Unsubscribe, then Unsubscribe. Closing a Square Payroll account is irreversible: that account cannot pay employees or contractors again. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), read December 9, 2026.
 
@@ -978,7 +978,7 @@ Switching to Square Payroll: [How do I switch to Square Payroll, and what does i
 
 ## What is the last day to run payroll in Square Payroll for 2026?
 
-Square's pages read name no December day. For a December 31, 2026 payday its lead times give December 24 at 4 business days, and December 29 once two-day payroll is approved, by 8 PM PT; this site counted the days ([Square on two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [on running payroll](https://squareup.com/help/us/en/article/5855-run-payroll)). Every 2026 payment has to be submitted and recorded by the third business day of the new year, January 6, 2027 by the same count ([Square's W-2 page](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For a payday on December 31, 2026: December 24 at 4 business days, or December 29 once two-day payroll is approved, by 8 PM PT. Square prints the lead times and this site counted the days ([Square on two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [on running payroll](https://squareup.com/help/us/en/article/5855-run-payroll)). Square says a bank holiday does not move its four-day due dates, so your account may show December 25 ([Square on payment schedules](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule), read December 22, 2026). Every 2026 payment has to be submitted and recorded by the third business day of the new year, January 6, 2027 by the same count ([Square's W-2 page](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How Square Payroll says to cancel
 
@@ -1097,7 +1097,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel SurePayroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-surepayroll-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Pricing page plan cards say: billed monthly, cancel anytime. No method for cancelling is given on the page, and no cancellation help page was found on SurePayroll's public site. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
@@ -1111,7 +1111,7 @@ Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need
 
 ## What is the last day to run payroll in SurePayroll for 2026?
 
-SurePayroll prints no date. Its article calls the last business day before year end the practical cutoff, because standard processing takes 1-2 business days, and says a run submitted on December 31 may not process in time for 2026 ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For direct deposit on December 31, 2026: December 29, at the 2 business days SurePayroll asks for ([SurePayroll on direct deposit](https://www.surepayroll.com/resources/terminology/direct-deposit), read December 21, 2026; this site counted the day). Its year-end article prints no date: it calls the last business day before year end the practical cutoff, because standard processing takes 1-2 business days, and says a run submitted on December 31 may not process in time for 2026 ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How SurePayroll says to cancel
 
@@ -1215,7 +1215,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Toast Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-toast-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 15, 2026, Toast Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Toast Payroll is ended per FEIN with Toast's 'FEIN deactivation form', sent with the POS access code through the blue chat button on any Toast Payroll page. The article adds that Toast Payroll can also be deactivated from the Subscriptions page in Toast Web. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
 
@@ -1233,7 +1233,7 @@ Switching to Toast Payroll: [How do I switch to Toast Payroll, and what does it 
 
 ## What is the last day to run payroll in Toast Payroll for 2026?
 
-Toast's checklist names no December day; off-cycle payrolls go in before the last payroll of the year. January 6, 2027 is the last day for 2026 changes: what reaches Toast later is not on the fourth-quarter or annual filings ([Toast's year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For a check date of December 31, 2026: December 28, by 4:20 PM CT. Toast sets the due date three business days before the check date. The latest it names is 4:20 PM CT on the business day before, December 30, with no buffer for delays, and before you go live on Toast POS it asks for four days ([Toast on payroll due dates](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020), read December 22, 2026; this site counted the days). Off-cycle payrolls go in before the last payroll of the year. January 6, 2027 is the last day for 2026 changes: what reaches Toast later is not on the fourth-quarter or annual filings ([Toast's year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How Toast Payroll says to cancel
 
@@ -1366,7 +1366,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel TriNet, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-trinet-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 9, 2026.
 
@@ -1499,7 +1499,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I cancel Wave Payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-wave-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Wave Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Cancel at any time: Business settings > Payroll > Billing > Cancel Payroll Subscription, then 'No thanks, I'd prefer to cancel'. Payroll stays usable to the end of that month, but only payrolls with a paydate in that month can be approved; if a payroll with a later payday is approved, cancel after that payday. Source: [support.waveapps.com/hc/en-us/articles/115002178823-Cance...](https://support.waveapps.com/hc/en-us/articles/115002178823-Cancel-your-payroll-subscription), read December 9, 2026.
 
@@ -1513,7 +1513,7 @@ Switching to Wave Payroll: [How do I switch to Wave Payroll, and what does it ne
 
 ## What is the last day to run payroll in Wave Payroll for 2026?
 
-December 31, 2026: every payroll with a 2026 payday has to be submitted by then to be in the original 2026 filings ([Wave's year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read December 21, 2026). The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done as corrections after filing. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For direct deposit on December 31, 2026: December 28, before 3 PM ET. Wave asks for approval three business days before payday ([Wave on direct deposit](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit), read December 22, 2026; this site counted the day). However you pay, every payroll with a 2026 payday has to be submitted by December 31, 2026 to be in the original 2026 filings ([Wave's year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates), read December 21, 2026). The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done as corrections after filing. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How Wave Payroll says to cancel
 

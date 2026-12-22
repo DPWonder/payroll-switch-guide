@@ -1,7 +1,7 @@
 # How do I cancel ADP RUN payroll, and is there a fee?
 
 Source: https://payrollswitchguide.com/cancel-adp-payroll/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 21, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
@@ -25,7 +25,7 @@ ADP also sells Roll by ADP, a separate payroll app with its own published price;
 
 ## What is the last day to run payroll in ADP RUN for 2026?
 
-December 30, 2026 for a bonus payroll, with a check date by December 31, 2026 so that it counts on the 2026 Form W-2 ([ADP's year-end article](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026), read December 21, 2026). ADP starts producing Forms W-2 on January 1, 2027 and asks for the information before that. The article gives no day for a regular payroll. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For a check date of December 31, 2026: December 30, by 5 PM ET, or 4:45 PM PT for clients on Pacific time. ADP's RUN guide sets that deadline on the business day before the check date and says direct deposit cannot be guaranteed after it. With Full Service Direct Deposit, ADP processes the payroll two days before the check date, which is December 29. This site counted both days ([ADP's RUN support guide](https://sbshrs.adpinfo.com/getting-started-with-adp), read December 22, 2026). For bonuses, ADP's year-end article names December 30 itself, with a check date by December 31, 2026 so that they count on the 2026 Form W-2. It also says ADP starts producing Forms W-2 on January 1, 2027 and asks for the information before that ([ADP's year-end article](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## Is there a fee to cancel ADP RUN? What ADP's own pages name
 

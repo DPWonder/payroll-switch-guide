@@ -25,6 +25,20 @@ What ADP's own pages say changes the amount:
 - Paying contractors: a separate bundle with a monthly base price plus a per-contractor fee, and fees for year-end tax filings; no amounts shown ([ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 7, 2026).
 - On Roll by ADP, same-day direct deposit or instant transfer carries a per-transaction fee; the FAQ gives no amount ([Roll's FAQ](https://www.rollbyadp.com/en/faqs), read December 6, 2026).
 
+## Why did my ADP payroll bill go up?
+
+ADP's own RUN terms let it raise the price at any time with at least 30 days' notice; for a new ADP client on RUN, that is after the first six months of service ([RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), section 4, effective February 12, 2026, read December 22, 2026). The same terms let either side end the agreement with at least 30 days' written notice (section 12). ADP's pages name these other reasons a RUN bill can be higher than the month before:
+
+- More people paid, or services added later, are charged at ADP's prices at that time (RUN terms, section 4).
+- Extra payroll runs, and a pay schedule that runs more often ([FAQ on ADP's packages page](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 2, 2026).
+- Forms W-2 and 1099 at year-end, which carry a fee of their own (same FAQ).
+- A maintenance fee for a 30-day period without a payroll, except for a client who bought online; tax filing amendments; and bank fees, for example for insufficient funds (RUN terms, section 4).
+- The end of a free-months offer. ADP's current one is on [Which payroll providers have an offer for new or switching customers?](/offers/)
+
+The terms print no amounts. They point to your own sales order for the rates and say ADP tells you about fees by invoice or another method. How notice to leave works is on [How do I cancel ADP RUN payroll, and is there a fee?](/cancel-adp-payroll/), and what other providers list for your number of people is in [the payroll cost calculator](/payroll-cost-calculator/).
+
+## What this page covers
+
 This page states what ADP's own public pages show about its price, in ADP's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only totals are the labelled "At the listed rate" lines, which add up the provider's listed base and per-person fee where it lists both, and it does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with ADP, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 {{cost:adp,links}}
