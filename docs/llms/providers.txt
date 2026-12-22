@@ -452,6 +452,8 @@ Every provider on this: [What reports do I need from my old payroll provider to 
 
 The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 
+Its payroll demonstration says setup usually takes about one to two weeks, with a Paychex coordinator who enters the data and trains the client. Source: [webinars.paychex.com/flex/smarter-payroll-with-paychex-flex](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), read December 22, 2026.
+
 Every provider on this: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 
 ## Whether Paychex brings over your payroll history
@@ -567,7 +569,7 @@ Every payroll provider Buddy Punch's pages name, in one table: [Which payroll pr
 
 ### How long does it take to switch to Paychex?
 
-Paychex's own page, read December 9, 2026, said: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information.
+Paychex's own page, read December 9 and 22, 2026, said: The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Its payroll demonstration says setup usually takes about one to two weeks, with a Paychex coordinator who enters the data and trains the client.
 
 ### What does Paychex need from my old payroll provider?
 
@@ -581,6 +583,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 
 - [Paychex: paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies) (read December 9, 2026)
 - [Paychex: paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655) (read December 9, 2026)
+- [Paychex: webinars.paychex.com/flex/smarter-payroll-with-paychex-flex](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex) (read December 22, 2026)
 - [Paychex: paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll) (read December 9, 2026)
 - [Paychex: go.paychex.com/tax-filing](https://go.paychex.com/tax-filing) (read December 9, 2026)
 - [Paychex: paychex.com](https://www.paychex.com/) (read December 9, 2026)
@@ -596,6 +599,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 9, 2026)
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
 - [Paychex: paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks) (read December 22, 2026)
+- [Paychex: go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGui...](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

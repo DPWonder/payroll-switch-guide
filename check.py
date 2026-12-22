@@ -1044,10 +1044,18 @@ if "--built" in sys.argv:
             rows = re.search(r"((?:^\|.*\n)+)\n*<!--lastdays-->", p["body"], re.M).group(1).strip().splitlines()[2:]
             names = [re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", r.strip().strip("|").split("|")[0].strip()) for r in rows]
             leave = json.loads(re.search(r"C=(\[.*?\]),B=", box.group(0)).group(1)) if box else []
-            if (not box or "<!--my-last-day-->" in h or [build.html.unescape(x) for x in re.findall(r'<option value="\d+">([^<]*)</option>', box.group(0))] != names
+            if (not box or "my-last-day-->" in h or [build.html.unescape(x) for x in re.findall(r'<option value="\d+">([^<]*)</option>', box.group(0))] != names
                     or len(leave) != len(rows) or any(not c or not (docs / c / "index.html").exists() for c in leave)
                     or "sponsored" in box.group(0) or any(u in box.group(0) for u in build.REF_URLS)):
                 problems.append(f"{p['slug']}: the company picker does not hold the {len(rows)} companies of its table, each with its cancel page")
+            # the days shown before a reader picks: each one stands in that company's own row, and the row's earliest day is never left out (12-22)
+            short = re.search(r"<!--my-last-day-->(.*?)<!--/my-last-day-->", p["body"], re.S)
+            days = lambda s: {build._last_day(m) for m in build._LASTDAY.finditer(s)}
+            for name, said in re.findall(r"^- \*\*(.+?):\*\* (.*)", re.sub(r"\{\{when:[^|]*\||\}\}", "", short.group(1)) if short else "", re.M):
+                row = next((r for r, n in zip(rows, names) if n.replace("(", "").replace(")", "") == name), None)
+                cell = row.strip().strip("|").split("|")[1] if row else ""
+                if not row or not days(said) <= days(cell) or (days(said) and min(days(said)) != min(days(cell))) or (not days(said) and "No direct deposit day" not in cell):
+                    problems.append(f"{p['slug']}: the days shown for {name} above the table are not those of its row, or leave its earliest day out")
         if "<!--paste-days-->" in p["body"]:        # the same button under a table of last days: every row, every source page
             h = (docs / p["slug"] / "index.html").read_text()
             box = re.search(r'<section class="cp".*?</section>', h, re.S)

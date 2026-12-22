@@ -3139,7 +3139,7 @@ def page_html(pg, published, modified=None):
     if "<!--pay-calendar-->" in body and not pg.get("cta"):
         body = body.replace("<!--pay-calendar-->", pay_calendar_box(), 1)
     if "<!--my-last-day-->" in body and not pg.get("cta"):
-        body = body.replace("<!--my-last-day-->", my_last_day_box(pg["body"]), 1)
+        body = _MY_LAST_DAY.sub(lambda m: my_last_day_box(pg["body"], m[1]), body, 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -3149,7 +3149,8 @@ def page_html(pg, published, modified=None):
         if "<!--pay-calendar-->" in body:     # the calendar comes before the button too
             body, bill = body.replace("<!--pay-calendar-->", "", 1), pay_calendar_box()
         if "<!--my-last-day-->" in body:      # and so does "Who runs your payroll now?"
-            body, bill = body.replace("<!--my-last-day-->", "", 1), my_last_day_box(pg["body"])
+            m = _MY_LAST_DAY.search(body)
+            body, bill = body[:m.start()] + body[m.end():], my_last_day_box(pg["body"], m[1])
         body = body.replace("</p>", "</p>\n" + bill + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + rest + box + yes_no_html(url), 1)
     # press2 helper 2026-12-07: on a page with a referral button, the next button after the top one sat below the
     # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
@@ -4126,7 +4127,11 @@ FROM_JS = (
 # "Who runs your payroll now?" on the year-end page (owner, 2026-12-22): on a phone the table of last days began five screens down, with its third column cut off,
 # and that page is the one most link cards lead to. <!--my-last-day--> stands under its opening only. The box holds no day of its own: it shows the row the reader
 # picks out of the table further down, "(passed)" included, and a link to that company's cancel page. No partner link: the letters say this page has none.
-def my_last_day_box(md):
+_MY_LAST_DAY = re.compile(r"<!--my-last-day-->(.*?)<!--/my-last-day-->\n*", re.S)
+
+
+def my_last_day_box(md, names=""):
+    # names: what stands between the two markers, the days of the most-asked companies, shown until the reader picks one (check.py holds them to the table)
     table = re.search(r"((?:^\|.*\n)+)\n*<!--lastdays-->", md, re.M)
     if not table:       # the table goes in January; the box goes with it
         return ""
@@ -4136,9 +4141,13 @@ def my_last_day_box(md):
         page = re.search(r"\(/(switch-to-[a-z0-9-]+)/\)", name).group(1)
         leave.append(cancel_page(next(p["slug"] for p in PROVIDERS if p["page"] == page)) or "")
         opts += f'<option value="{len(leave)}">{html.escape(re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", name))}</option>'
+    first = first_open_day()
+    day = lambda m: m.group(0) + " (passed)" if _last_day(m) < first else f'<span data-d="{_last_day(m)}">{m.group(0)}</span>'
+    names = re.sub(r"<li>.*?</li>", lambda li: _LASTDAY.sub(day, li.group(0)), names.strip(), flags=re.S)
+    names = f'<div id="ld-d">{names}</div>' if "<li>" in names else ""
     return ('<section class="jb jb--l ld fb" id="my-last-day" aria-label="Your own provider\'s last day for 2026">'
             f'<p class="jb-f" id="ld-f" hidden><b>Who runs your payroll? See its last day for 2026.</b><label for="ld-s">Company</label><select id="ld-s"><option value="">Choose one of {len(leave)}</option>{opts}</select></p>'
-            '<div id="ld-a" aria-live="polite" hidden></div></section>\n'
+            f'{names}<div id="ld-a" aria-live="polite" hidden></div></section>\n'
             f"<script>{LAST_DAY_JS.replace('LEAVE', json.dumps(leave)).replace('ROOT', json.dumps(BASE)).replace('NOTE', json.dumps(LAST_DAY_NOTE))}</script>\n")
 
 
@@ -4149,7 +4158,7 @@ LAST_DAY_JS = (
     '(function(){var d=document,g=function(i){return d.getElementById(i)},s=g("ld-s"),a=g("ld-a"),C=LEAVE,B=ROOT,N=NOTE,tm,last="";'
     'function start(){var T=g("last-day-2026-payroll");while(T&&!/\\btw-l\\b/.test(T.className))T=T.nextElementSibling;T=T&&T.querySelector("table");if(!T||!s||T.tBodies[0].rows.length!==C.length)return;'
     'var R=T.tBodies[0].rows,H=T.tHead.rows[0].cells;'
-    'function draw(){var r=R[s.value-1];a.hidden=!r;if(!r)return;var w=s.options[s.selectedIndex].textContent,c=C[s.value-1],n=0;'
+    'function draw(){var r=R[s.value-1],D=g("ld-d");a.hidden=!r;if(D)D.hidden=!!r;if(!r)return;var w=s.options[s.selectedIndex].textContent,c=C[s.value-1],n=0;'
     'a.innerHTML="<p><b></b></p><ul>"+"<li><b></b> <span></span></li>".repeat(c?4:3)+"</ul>"+N;a.querySelector("p b").textContent=w;var L=a.querySelectorAll("li");'
     'function put(h,t){var q=L[n++];q.firstChild.textContent=h+":";q.lastChild.innerHTML=t+(/[.!?]\\s*$/.test(t)?"":".")}'
     'put(H[1].textContent,r.cells[1].innerHTML);put(H[2].textContent,r.cells[2].innerHTML);'

@@ -15,6 +15,8 @@ What that leaves to pay in the first 12 months on your own quote, next to other 
 
 The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
 
+Its payroll demonstration says setup usually takes about one to two weeks, with a Paychex coordinator who enters the data and trains the client. Source: [webinars.paychex.com/flex/smarter-payroll-with-paychex-flex](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), read December 22, 2026.
+
 ## Is there a stated January 1 deadline to sign up?
 
 Not stated. No cutoff or recommended sign-up date for a January 1 start appears on the switching page, the pricing page, the small-business page, the year-end resources page or the 2026 year-end checklist article. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
@@ -66,6 +68,8 @@ Six Months Free Payroll promotion, June 1 to December 31, 2026. For clients not 
 ### How long does Paychex say it takes to switch?
 
 The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+Its payroll demonstration says setup usually takes about one to two weeks, with a Paychex coordinator who enters the data and trains the client. Source: [webinars.paychex.com/flex/smarter-payroll-with-paychex-flex](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), read December 22, 2026.
 
 ### Does Paychex charge a setup fee when switching?
 

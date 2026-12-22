@@ -52,8 +52,8 @@
   "modified": "2026-12-21T23:34:13-08:00"
  },
  "cancel-paychex-payroll": {
-  "hash": "f99b6eed7dabb0b7a60614b59d783604",
-  "modified": "2026-12-22T06:33:40-08:00"
+  "hash": "1d25f5e3981f77ef3c51781dcfc99714",
+  "modified": "2026-12-22T13:11:14-08:00"
  },
  "cancel-paycom-payroll": {
   "hash": "19290fb7f28bc876bef3c20f567eb156",
@@ -156,8 +156,8 @@
   "modified": "2026-12-22T07:34:52-08:00"
  },
  "how-long-does-it-take-to-switch-payroll-providers": {
-  "hash": "f8251132c3598ad67b4977738db0b8a4",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "e8368e046b0f2104d27eb5c540881c25",
+  "modified": "2026-12-22T13:11:14-08:00"
  },
  "how-long-to-keep-payroll-records": {
   "hash": "6a72657cc383a2395d027ab2012ea38d",
@@ -300,8 +300,8 @@
   "modified": "2026-12-22T08:05:19-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "c9cbf40e1f59e32484cb5f1221bd2e82",
-  "modified": "2026-12-22T12:47:34-08:00"
+  "hash": "3c47c6fc6532c2768ec8d90cb589633e",
+  "modified": "2026-12-22T13:11:14-08:00"
  },
  "privacy": {
   "hash": "28fa600afbcf290b1f564be02cded8cb",
@@ -348,7 +348,7 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "rippling-vs-paychex": {
-  "hash": "20bafd5f0dadf3e2c96da81a278a4b3e",
+  "hash": "23841e24d66b843ee6300ade4e9e2242",
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "rippling-vs-paycom": {
@@ -432,7 +432,7 @@
   "modified": "2026-12-09T13:52:12-08:00"
  },
  "switch-from-adp-to-paychex": {
-  "hash": "eafb878a278152e16ad890eedeab2ad5",
+  "hash": "fd7724c147a48ab6341a5daa2ea4b792",
   "modified": "2026-12-09T10:33:18-08:00"
  },
  "switch-from-adp-to-paycor": {
@@ -484,7 +484,7 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "switch-from-gusto-to-paychex": {
-  "hash": "e4dc42f30656b593383fa719ec8fbcd9",
+  "hash": "0e2b4ad21a1d362eb7d4d2eb71ef74e7",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-gusto-to-paycor": {
@@ -516,7 +516,7 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-from-justworks-to-paychex": {
-  "hash": "fb9bb43763a46bef83203345018182cd",
+  "hash": "cb2adcd64d25f61ff3b749ff4e6ff4f1",
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-from-justworks-to-rippling": {
@@ -584,7 +584,7 @@
   "modified": "2026-12-12T22:14:54-08:00"
  },
  "switch-from-paycor-to-paychex": {
-  "hash": "76d99c939ca5bbfdaecbaa43cbac77f7",
+  "hash": "b9631b83fe70d7bd7ad049c26b2d9491",
   "modified": "2026-12-13T22:06:37-08:00"
  },
  "switch-from-paycor-to-rippling": {
@@ -608,7 +608,7 @@
   "modified": "2026-12-08T05:07:56-08:00"
  },
  "switch-from-quickbooks-payroll-to-paychex": {
-  "hash": "1a12535bbb54bb79c516630d56979cf9",
+  "hash": "aa3e4cbde4367d55c531c8ef5df831e8",
   "modified": "2026-12-09T10:14:23-08:00"
  },
  "switch-from-quickbooks-payroll-to-paycor": {
@@ -664,7 +664,7 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-from-trinet-to-paychex": {
-  "hash": "0d4336e895fdd65bfa20e411edf7ef75",
+  "hash": "ccdc27ccd2a2a59689997bee1dfb9bcc",
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-from-trinet-to-rippling": {
@@ -684,11 +684,11 @@
   "modified": "2026-12-21T22:06:10-08:00"
  },
  "switch-payroll-to-start-april-1": {
-  "hash": "36b0c1c35fdf7af60139ff9614aaa82e",
+  "hash": "1a4a8831c6733021601309f125f76ef2",
   "modified": "2026-12-12T22:04:38-08:00"
  },
  "switch-planner": {
-  "hash": "dc425c368ac1e34dc8c8d6cb22173ace",
+  "hash": "5ee5091c4c2a1f64dda89ba333f80940",
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "switch-to-adp": {
@@ -728,11 +728,11 @@
   "modified": "2026-12-22T10:00:28-08:00"
  },
  "switch-to-paychex": {
-  "hash": "e448de4f41dca505b55aaf97ece345b1",
-  "modified": "2026-12-22T06:28:40-08:00"
+  "hash": "a6c47bd46a4e17dfb4702865bf9a5011",
+  "modified": "2026-12-22T13:11:14-08:00"
  },
  "switch-to-paychex-before-december-31": {
-  "hash": "d2127d17c9260a6726d41239318466f3",
+  "hash": "80bd0fcce8f155dc06e1b86465838ebb",
   "modified": "2026-12-22T09:49:06-08:00"
  },
  "switch-to-paycom": {

@@ -262,7 +262,7 @@ footer a:hover{text-decoration:underline}
 .mb thead th+th{text-align:right}
 .pc select,.fb select{font:16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:0;padding:8px 10px;min-height:44px;max-width:100%;box-sizing:border-box}
 .pc select:focus-visible,.fb select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.fb ul{list-style:none;margin:0;padding:0}.fb li{margin:0;padding:9px 0 8px;border-top:1px solid var(--rule)}.fb #fb-a>p,.fb #ld-a>p{font-size:17px;margin:12px 0 8px}
+.fb ul{list-style:none;margin:0;padding:0}.fb li{margin:0;padding:9px 0 8px;border-top:1px solid var(--rule)}.fb #fb-a>p,.fb #ld-a>p{font-size:17px;margin:12px 0 8px}.fb #ld-d>p{font-size:16px;margin:10px 0 6px}.fb #ld-d>p:last-child{font:13px/1.5 var(--sans);color:var(--soft);margin:6px 0 0}.fb #ld-d li{padding:7px 0 6px}
 .jb.pc input{width:158px}
 .pc .jb-a{margin:0 0 10px}
 /* one paycheck in 2026 and 2027 (owner, 2026-12-22) */
