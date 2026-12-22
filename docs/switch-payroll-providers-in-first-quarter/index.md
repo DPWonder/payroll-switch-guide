@@ -2,8 +2,13 @@
 
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
 Checked: 2026-12-20
+Updated: 2026-12-21
 
 On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
+
+**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
+**Before the last day with the old provider:** [which reports to download](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) and [each provider's own list of steps](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
 
 None of the provider pages this site reads said a switch has to start on January 1. What they say about a start inside a quarter, and about January 1 itself, is below, one provider at a time, each with its own page linked. This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask both providers to confirm in writing who files the first quarter.
 

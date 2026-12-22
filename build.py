@@ -1771,7 +1771,8 @@ def planner_html(body):
 # (also in the Markdown copy) says so, because an assistant repeats words, not a tool. Neutral: A to Z, no partner link.
 # The five pages were the most linked by assistants 12-15..12-21 with no running test on them. Undo: empty SWITCHBOX.
 SWITCHBOX = ("switch-to-rippling", "offers", "do-payroll-providers-charge-a-setup-fee-to-switch",
-             "who-does-the-setup-when-switching-payroll-providers", "cancel-adp-payroll")
+             "who-does-the-setup-when-switching-payroll-providers", "cancel-adp-payroll",
+             "payroll-provider-switching-checklist", "switch-payroll-providers-in-first-quarter")   # two more, 12-21 evening: Google still held both
 SWITCHBOX_MD = ("**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit "
                 "before the first payday you pick, and what the listed plans come to a month for the number of people you pay. "
                 "Both tools also have pages of their own: the [switch planner](/switch-planner/) and the "
@@ -1780,10 +1781,13 @@ SWITCHBOX_LEAVE = ("**Before the last day with the old provider:** [which report
                    "and [each provider's own list of steps](/payroll-provider-switching-checklist/).")
 
 
-def with_switchbox(body):
+def with_switchbox(body, slug=""):
     """The sentence, between two markers that switchbox_split() turns into the box, right after the opening paragraph."""
     head, gap, rest = body.partition("\n\n")
-    return f"{head}\n\n<!--switchbox-->\n\n{SWITCHBOX_MD}\n\n{SWITCHBOX_LEAVE}\n\n<!--/switchbox-->\n\n{rest}" if gap else body
+    leave = SWITCHBOX_LEAVE
+    if slug == "payroll-provider-switching-checklist":          # no link from the checklist to itself
+        leave = leave.replace("[each provider's own list of steps](/payroll-provider-switching-checklist/)", "each provider's own list of steps, below")
+    return f"{head}\n\n<!--switchbox-->\n\n{SWITCHBOX_MD}\n\n{leave}\n\n<!--/switchbox-->\n\n{rest}" if gap else body
 
 
 def switchbox_data():
@@ -2057,7 +2061,7 @@ def all_pages():
                     pg[k] = dict(PLANNER_CTA)
     for pg in hand + prov:          # the date-and-cost box, last, so no step above reads its sentence as the page's own
         if pg["slug"] in SWITCHBOX and not is_noindex(pg):
-            pg["body"] = with_switchbox(pg["body"])
+            pg["body"] = with_switchbox(pg["body"], pg["slug"])
         pg["body"] = mark_last_days(pg["body"])
     SITE_PAGES[:] = hand + prov
     HOME_IDS.clear()               # the home page's section anchors, for the breadcrumb's middle step
