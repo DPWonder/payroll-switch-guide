@@ -3097,6 +3097,10 @@ def page_html(pg, published, modified=None):
             body = head[:i] + table + note + paste_days_box(pg["body"], url) + LAST_DAYS_JS + tail
         else:
             body = head[:i] + table + LAST_DAYS_JS + tail
+    while "<!--slim-->" in body:     # a table of short cells: every column shows on a phone without swiping
+        head, tail = body.split("<!--slim-->", 1)
+        i = head.rfind('<div class="tw">')
+        body = head[:i] + '<div class="tw-n">' + head[i:].rstrip() + "</div>\n" + tail
     for mark in ("<!--january-box-->", "<!--january-line-->"):
         if mark in body:
             body = body.replace(mark, january_box(mark == "<!--january-box-->", pg["slug"]), 1)

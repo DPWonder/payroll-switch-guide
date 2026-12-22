@@ -86,7 +86,7 @@ The full text of every page is also in 19 files of under 200 KB each, listed und
 - [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/index.md)
 - [How do I cancel TriNet, and is there a fee?](https://payrollswitchguide.com/cancel-trinet-payroll/index.md)
 - [How do I cancel Wave Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-wave-payroll/index.md)
-- [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/index.md)
+- [Do employees need a new W-4 for 2027, or when you switch payroll?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/index.md)
 - [Do I have to tell employees I'm changing payroll providers?](https://payrollswitchguide.com/do-i-have-to-tell-employees-when-i-change-payroll-providers/index.md)
 - [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/index.md)
 - [Do I need a parallel payroll run when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-parallel-payroll-run-when-i-switch-payroll-providers/index.md)

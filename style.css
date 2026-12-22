@@ -222,6 +222,10 @@ footer a:hover{text-decoration:underline}
 .tw-l td:nth-child(2){min-width:214px}
 .tw-l td:nth-child(3){min-width:180px}
 .tw-l td:last-child{min-width:130px}
+/* a table of short cells: every column shows on a phone without swiping (marker slim) */
+.tw-n th,.tw-n td{min-width:0;padding-right:12px}
+.tw-n thead th{white-space:normal}
+@media(max-width:600px){.tw-n td{font-size:14.5px}.tw-n td:last-child{padding-right:0}}
 /* the January box: last day to start and listed price (owner, 2026-12-22) */
 .jb{margin:2px 0 20px;font:15px/1.5 var(--sans)}
 .jb-f{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-end;margin:0 0 10px}

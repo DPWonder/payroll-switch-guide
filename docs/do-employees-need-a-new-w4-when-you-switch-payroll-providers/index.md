@@ -1,12 +1,55 @@
-# Do employees need a new W-4 when you switch payroll providers?
+# Do employees need a new W-4 for 2027, or when you switch payroll?
 
 Source: https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/
-Checked: 2026-12-07
-Updated: 2026-12-22
+Checked: 2026-12-22
 
-On December 22, 2026, IRS Publication 15 (2027) said a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
+On December 22, 2026, IRS Publication 15 (2027) said a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The final 2027 form is out ([IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf)), and new employees are asked to complete that one.
 
-A Form W-4 is the employee's withholding certificate, and it is given to the employer, not to the payroll provider. When a business moves its payroll from one provider to another, the employer and its employer identification number (EIN) stay the same; what changes is the company that runs the payroll for it. This page lists what IRS pages say about when an existing Form W-4 stays in effect and when a new one is needed, and what payroll providers' own pages ask for at a switch, each with the day it was read. It covers the federal Form W-4 only; state withholding forms come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+A Form W-4 is the employee's withholding certificate, and it is given to the employer, not to the payroll provider. When a business moves its payroll from one provider to another, the employer and its employer identification number (EIN) stay the same; what changes is the company that runs the payroll for it. This page lists what changed on the 2027 form, what IRS pages say about when an existing Form W-4 stays in effect and when a new one is needed, and what payroll providers' own pages ask for at a switch, each with the day it was read. It covers the federal Form W-4 only; state withholding forms come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What changed on the 2027 Form W-4?
+
+| On the form | 2026 | 2027 |
+|---|---|---|
+| Step 3(a), for each qualifying child under age 17 | $2,200 | $2,300 |
+| Step 3, other tax credits | Added as one amount | A Credits Worksheet, pages 5 and 6 |
+| Standard deduction in the Deductions Worksheet: single or married filing separately | $16,100 | $16,600 |
+| The same, head of household | $24,150 | $24,925 |
+| The same, married filing jointly or qualifying surviving spouse | $32,200 | $33,200 |
+| An employee who claims exemption gives the next form by | February 16, 2027 | February 15, 2028 |
+| Length | 5 pages | 8 pages |
+
+<!--slim-->
+
+Sources: [IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf) and [IRS, Form W-4 (2026), PDF](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf), both read December 22, 2026. The readings behind the table:
+
+- The final 2027 Form W-4 is posted, 8 pages, marked 'Created 12/17/26'. Step 3(a) multiplies the number of qualifying children under age 17 by $2,300. Step 3 has a Credits Worksheet for an employee who expects to claim other tax credits. Source: [IRS, irs.gov/pub/irs-pdf/fw4.pdf](https://www.irs.gov/pub/irs-pdf/fw4.pdf).
+- The 2027 form's Deductions Worksheet uses these standard deductions: $33,200 for married filing jointly or a qualifying surviving spouse, $24,925 for head of household, $16,600 for single or married filing separately. Source: [IRS, irs.gov/pub/irs-pdf/fw4.pdf](https://www.irs.gov/pub/irs-pdf/fw4.pdf).
+- An employee who claims exemption from withholding on the 2027 Form W-4 will need to submit a new one by February 15, 2028. Source: [IRS, irs.gov/pub/irs-pdf/fw4.pdf](https://www.irs.gov/pub/irs-pdf/fw4.pdf).
+- The 2026 Form W-4 has 5 pages. Step 3(a) multiplies the number of qualifying children under age 17 by $2,200. Its Deductions Worksheet uses standard deductions of $32,200 (married filing jointly or a qualifying surviving spouse), $24,150 (head of household) and $16,100 (single or married filing separately). Source: [IRS, irs.gov/pub/irs-prior/fw4--2026.pdf](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf).
+- An employee who claimed exemption from withholding on the 2026 Form W-4 will need to submit a new one by February 16, 2027. Source: [IRS, irs.gov/pub/irs-prior/fw4--2026.pdf](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf).
+
+## Who has to give you a new Form W-4 for 2027?
+
+| Situation | What the IRS pages say | Source |
+|---|---|---|
+| An employee with a Form W-4 on file who changes nothing | No new form: one for 2026 or earlier years remains in effect for 2027 | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
+| A new employee | The 2027 form, signed, when they start work; effective with the first wage payment | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
+| An employee who claimed exemption from withholding for 2026 | A new form by February 16, 2027 to stay exempt; February 15 is a holiday that year | [IRS, Form W-4 (2026)](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf), [Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
+| An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+| Your payroll provider changes | None of the IRS pages read names it as a reason for a new form | The next section |
+| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
+| An IRS lock-in letter for an employee | Forms W-4 that lower withholding below the letter are disregarded until the IRS says otherwise | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+
+<!--slim-->
+
+The readings behind the table:
+
+- Pub. 15 (2027): ask each new employee to complete the 2027 Form W-4, signed, when they start work, and make it effective with the first wage payment. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Topic no. 753: a Form W-4 claiming exemption from withholding is valid only for the calendar year in which it is given to the employer. To stay exempt the next year, the employee gives a new Form W-4 claiming exempt status by February 15 of that year, or the next business day if February 15 falls on a Saturday, Sunday or legal holiday. Without one, the employer withholds as if the employee were single or married filing separately with no other entries in Steps 2, 3 or 4. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
+- Topic no. 753: an employer that gets an invalid Form W-4 does not use it, tells the employee it is invalid and asks for another one. If the employee doesn't give a valid one, the employer withholds as it did before under an earlier valid Form W-4, or, if it has none, as if the employee were single or married filing separately with no other entries in Steps 2, 3 or 4. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
+- Topic no. 753: after an IRS lock-in letter takes effect, the employer disregards any Form W-4 that results in less tax withheld until the IRS notifies it otherwise, but must honor a Form W-4 that results in more withholding. Employers that use electronic Form W-4 systems must make sure the employee can't override the lock-in letter, and the letter's provisions also apply to employees rehired within 12 months from the date of the notice. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
 
 ## Does a W-4 carry over to a new payroll provider?
 
@@ -26,27 +69,11 @@ The IRS treats a new payroll provider and a new employer differently. A payroll 
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
 - Pub. 15 (2027), section 9: a successor employer secures new Forms W-4 from the transferred employees unless the 'Alternative Procedure' in section 5 of Revenue Procedure 2004-53 applies. Section 1 says an employer should have only one EIN, and one that took over another employer's business does not use that employer's EIN. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-## When the IRS says a new W-4 is needed
-
-| Situation | What the IRS pages say | Source |
-|---|---|---|
-| A new employee | Ask for a signed Form W-4 when they start work, effective with the first wage payment | [IRS, Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees) |
-| An employee who claims exemption from withholding | The exemption lasts one calendar year; a new Form W-4 is due by February 15 to keep it | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
-| An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-| A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
-| An IRS lock-in letter for an employee | Forms W-4 that lower withholding below the letter are disregarded until the IRS says otherwise | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
-
-The readings behind the table:
-
-- Topic no. 753: a Form W-4 claiming exemption from withholding is valid only for the calendar year in which it is given to the employer. To stay exempt the next year, the employee gives a new Form W-4 claiming exempt status by February 15 of that year, or the next business day if February 15 falls on a Saturday, Sunday or legal holiday. Without one, the employer withholds as if the employee were single or married filing separately with no other entries in Steps 2, 3 or 4. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
-- Topic no. 753: an employer that gets an invalid Form W-4 does not use it, tells the employee it is invalid and asks for another one. If the employee doesn't give a valid one, the employer withholds as it did before under an earlier valid Form W-4, or, if it has none, as if the employee were single or married filing separately with no other entries in Steps 2, 3 or 4. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
-- Topic no. 753: after an IRS lock-in letter takes effect, the employer disregards any Form W-4 that results in less tax withheld until the IRS notifies it otherwise, but must honor a Form W-4 that results in more withholding. Employers that use electronic Form W-4 systems must make sure the employee can't override the lock-in letter, and the letter's provisions also apply to employees rehired within 12 months from the date of the notice. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
-
 ## Electronic W-4s in a new provider's system
 
 Many payroll services have employees enter their withholding details in the service's own app during setup. The IRS allows electronic Forms W-4 and substitute forms, with conditions:
 
+- Pub. 15-T (2027): an electronic Form W-4 system can't restrict Step 3 to dollar increments based on the number of children or dependents. An employee should be allowed to include an estimate of other tax credits in that step. Source: [IRS, irs.gov/publications/p15t](https://www.irs.gov/publications/p15t).
 - Topic no. 753: after the employee completes and signs Form W-4, the employer keeps it in its records for at least 4 years, and it must be able to supply a hardcopy of an electronic Form W-4. An employer may set up an electronic system to receive Forms W-4 from its employees. Source: [IRS, irs.gov/taxtopics/tc753](https://www.irs.gov/taxtopics/tc753).
 - Pub. 15 (2027), section 9: an employer may use a substitute version of Form W-4, but it must contain language identical to the official Form W-4 and meet current IRS rules for substitute forms, and when it is given to the employee all tables, instructions and worksheets from the current Form W-4 go with it. An employer can't accept a substitute Form W-4 developed by an employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
@@ -78,7 +105,7 @@ Square Payroll and Toast Payroll, above, both name state withholding information
 This page is about Form W-4, not about whether to change providers. The pages read point to these cases for a closer look first:
 
 - An employer with an IRS lock-in letter for an employee: Topic no. 753 says the letter's withholding continues and an electronic Form W-4 system must not let the employee override it, so the letter has to be set up with the new provider before its first payroll.
-- An employee whose exemption from withholding runs out on February 15: a switch near the start of the year means the renewed Form W-4, or its absence, has to reach the provider running payroll at that date.
+- An employee whose exemption from withholding runs out on February 16, 2027: a switch near the start of the year means the renewed Form W-4, or its absence, has to reach the provider running payroll at that date.
 - A business that is being bought, merged or reorganized at the same time: the successor employer rules above are separate from a change of payroll provider.
 - A business moving into or out of a professional employer organization: that is a different case, covered on [How do I switch PEO providers?](https://payrollswitchguide.com/how-to-switch-peo-providers/)
 - Anyone unsure what a change does to their own filings: ask your accountant first.
@@ -91,15 +118,18 @@ IRS Publication 15 (2027), read on December 22, 2026, says a Form W-4 remains in
 
 ### Do employees need to fill out a new W-4 every year?
 
-No, by IRS Publication 15 (2027), read on December 22, 2026: a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives a 2027 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form by February 15 each year.
+No, by IRS Publication 15 (2027), read on December 22, 2026: a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives a 2027 form, and one given before 2020 does not have to be replaced because of the redesign. The publication tells employers to encourage employees to file an updated form, especially after owing tax or getting a large refund. The exception is an employee claiming exemption from withholding, who gives a new form each year: by February 16, 2027 for a claim made on the 2026 form.
 
 ### Does a W-4 expire?
 
-Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: a Form W-4 claiming exemption is valid only for the calendar year in which it is given, and a new one is due by February 15 of the next year. Without it, the employer withholds as if the employee were single or married filing separately with no other entries. Any other valid Form W-4 stays in effect until the employee gives a new one.
+Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: a Form W-4 claiming exemption is valid only for the calendar year in which it is given, and a new one is due by February 15 of the next year, or the next business day (February 16 in 2027). Without it, the employer withholds as if the employee were single or married filing separately with no other entries. Any other valid Form W-4 stays in effect until the employee gives a new one.
 
 ## Sources
 
 - [IRS: Publication 15 (2027), Employer's Tax Guide, sections 1 and 9](https://www.irs.gov/publications/p15)
+- [IRS: Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf)
+- [IRS: Form W-4 (2026), PDF](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf)
+- [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
