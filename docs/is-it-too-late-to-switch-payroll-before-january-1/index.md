@@ -7,9 +7,9 @@ No, not if your first January payday is January 8 or later: by the times six pay
 
 ## Is there still time before the first January 2027 payday? {#first-january-payday}
 
-Yes, by the times six providers publish: the last day to start is between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for January 15, depending on the provider. For January 5 it is between December 22 and 28; at two of the six it has passed.
+Yes, by the times six providers publish: the last day to start is between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for January 15, depending on the provider.
 
-First date in a cell: the last day to start the bank setup. Second: the last day to send payroll. "Passed": that day is over.
+For January 5 it is between December 22 and 28; at two of the six it has passed. In the table below, the first date in a cell is the last day to start the bank setup, the second the last day to send payroll. "Passed": that day is over.
 
 | Provider | Payday Tuesday, January 5 | Payday Friday, January 8 | Payday Friday, January 15 | Times its own pages give |
 | --- | --- | --- | --- | --- |

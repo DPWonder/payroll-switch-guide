@@ -16,7 +16,9 @@ description: {{jan:late_short}}
 
 {{jan:table}}
 
-First date in a cell: the last day to start the bank setup. Second: the last day to send payroll. "Passed": that day is over.
+<!--january-box-->
+
+{{jan:five}} In the table below, the first date in a cell is the last day to start the bank setup, the second the last day to send payroll. "Passed": that day is over.
 
 | Provider | Payday Tuesday, January 5 | Payday Friday, January 8 | Payday Friday, January 15 | Times its own pages give |
 | --- | --- | --- | --- | --- |

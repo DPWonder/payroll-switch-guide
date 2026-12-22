@@ -701,6 +701,39 @@ if "--built" in sys.argv:
             want = len(build.PASTE.search(p["body"]).group(1).strip().splitlines()) - 2
             if not box or box.group(0).count('<th scope="row"') != want or "<!--paste-->" in h or "sponsored" in box.group(0):
                 problems.append(f"{p['slug']}: the copy button is missing or does not hold the {want} providers of its table")
+        for mark in ("january-box", "january-line"):      # last day to start and listed price: worked out here again, from the two tables' own readings
+            if f"<!--{mark}-->" not in p["body"]:
+                continue
+            h = (docs / p["slug"] / "index.html").read_text()
+            box = re.search(r'<section class="jb.*?</section>', h, re.S)
+            jan = (ROOT / "content" / f"{build.JAN_PAGE}.md").read_text()
+            today, n = str(build.first_open_day()), build.JAN_BOX_PEOPLE
+            iso = lambda m: f"{2026 if m[0] == 'December' else 2027}-{12 if m[0] == 'December' else 1:02d}-{int(m[1]):02d}"
+            lines, rows = [ln.split("|") for ln in build.PASTE.search(jan).group(1).strip().splitlines()], {}
+            cols = [i for i, c in enumerate(lines[0]) if c.strip().startswith("Payday")][-2:]
+            for c in lines[2:]:
+                rows[re.match(r"\s*\[([^\]]+)\]", c[1]).group(1)] = [[iso(m) for m in re.findall(r"(December|January) (\d+)", c[i])][:-1] for i in cols]
+            still = [sorted(d for r in rows.values() for d in r[i] if d >= today) for i in (0, 1)]
+            if not any(still):
+                if box:
+                    problems.append(f"{p['slug']}: the January box is still there after its last day")
+                continue
+            i = 0 if still[0] else 1
+            fees = {(x[2], x[3]): x[4] + x[5] * n for x in build.one_rows()}
+            want = {}
+            for name, (short, slug, plan) in build.JAN_PLAN.items():
+                want[short] = (rows[name][i], fees[slug, plan])
+            if not box or f"<!--{mark}-->" in h or "sponsored" in box.group(0) or 'id="jb-n"' not in box.group(0):
+                problems.append(f"{p['slug']}: the January box is missing, or holds a partner link")
+            elif mark == "january-box":
+                seen = {a: (b, c) for a, b, c in re.findall(r'<tr><th scope="row"><a href="/switch-to-[^"]+">([^<]+)</a></th><td>([^<]+)</td><td><a href="/[^"]+">([^<]+)</a></td></tr>', box.group(0))}
+                bad_ = [s for s, (days, fee) in want.items() if s not in seen or seen[s] != (build.jan_when(days, today), build.money(fee))]
+                if bad_ or list(seen) != sorted(seen, key=str.lower) or len(seen) != len(rows):
+                    problems.append(f"{p['slug']}: the January box differs from the payday table or the listed prices: {', '.join(bad_) or 'order or number of rows'}")
+            else:
+                lo, hi = min(f for _, f in want.values()), max(f for _, f in want.values())
+                if f">{build.money(lo)} to {build.money(hi)}</b>" not in box.group(0) or f">{build.jan_when([still[i][0], still[i][-1]], today)}</b>" not in box.group(0):
+                    problems.append(f"{p['slug']}: the January line differs from the payday table or the listed prices")
         if "<!--paste-days-->" in p["body"]:        # the same button under a table of last days: every row, every source page
             h = (docs / p["slug"] / "index.html").read_text()
             box = re.search(r'<section class="cp".*?</section>', h, re.S)

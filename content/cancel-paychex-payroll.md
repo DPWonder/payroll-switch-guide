@@ -1,14 +1,15 @@
 ---
-title: What is Paychex's cancellation policy, and how do I cancel Paychex payroll?
-seo_title: What is Paychex's cancellation policy, and is there a fee?
+title: Paychex cancellation policy: how do I cancel payroll with 30 days' notice?
+seo_title: Paychex cancellation policy: is 30 days' notice enough?
 slug: cancel-paychex-payroll
 type: question
 demo: rippling
 dated: reading
+opening: answer
 checked: 2026-12-15
-description: What Paychex's own pages say about cancelling: how to cancel, notice and fees, records and W-2s afterwards, and who files after you leave.
+description: Paychex's 2026 annual report: its agreements generally have no set period and either side can end them with 30 days' notice. Fees, records and W-2s.
 ---
-On {{pday:paychex,leaving_notice_or_fees}}, Paychex's own pages said this about the notice for ending its services ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:paychex,leaving_notice_or_fees}}
+Paychex payroll can generally be ended with 30 days' notice: Paychex's 2026 annual report says its customer service agreements generally have no set contract period and either side can end them that way ([annual report](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026). Notice given on December 23, 2026 would run to January 22, 2027. Your own agreement decides: it may name another notice, or a charge for ending early.
 
 This page states what Paychex's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Paychex agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

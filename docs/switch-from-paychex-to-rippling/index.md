@@ -47,7 +47,7 @@ Rows 1 to 4 are from Paychex's own pages, the rest from Rippling's: the first re
 | This year's pay history at Rippling | Rippling | Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. ([rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 | W-2s and tax forms after a switch to Rippling | Rippling | Rippling files W-2s and 1099s with tax authorities at year end and gives staff digital copies; print and mail costs a small fee (amount not stated). Who files W-2s for wages paid under the old provider after a mid-year switch: not stated. ([rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026) 2 more readings on [this site's Rippling page](https://payrollswitchguide.com/switch-to-rippling/). |
 
-- Leaving Paychex in full: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Leaving Paychex in full: [Paychex cancellation policy: how do I cancel payroll with 30 days' notice?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - Joining Rippling in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/)
 - Rippling's prices: [How much does Rippling cost per month?](https://payrollswitchguide.com/rippling-payroll-cost/)
 - Paychex and Rippling side by side: [Rippling vs Paychex: how do their own pages compare?](https://payrollswitchguide.com/rippling-vs-paychex/)

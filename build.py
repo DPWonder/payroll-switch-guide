@@ -3068,6 +3068,9 @@ def page_html(pg, published, modified=None):
             body = head[:i] + table + note + paste_days_box(pg["body"], url) + LAST_DAYS_JS + tail
         else:
             body = head[:i] + table + LAST_DAYS_JS + tail
+    for mark in ("<!--january-box-->", "<!--january-line-->"):
+        if mark in body:
+            body = body.replace(mark, january_box(mark == "<!--january-box-->"), 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -3278,7 +3281,7 @@ LAST_DAYS_JS = ("<script>(function(){var d=document,k=new Date(Date.now()-162e5)
 #   {{jan:5}} {{jan:8}} {{jan:15}}      the days still open for that payday, over the six providers: "between December 23 and 31"
 #   {{jan:over5}}                       at how many of the six the last day for that payday is over, in words
 #   {{jan:late}} {{jan:when}}           the first sentence of the "too late" page and of the January 1 page (no full stop)
-#   {{jan:table}}                       the answer above the table itself, with January 5
+#   {{jan:table}} {{jan:five}}          the answer above the table itself; the sentence on January 5
 #   {{jan:late_short}} {{jan:when_short}}  the same, for the description lines
 #   {{jan:8,Gusto}}                     one provider's own cell for that payday: "bank check by December 28, payroll by January 4"
 JAN_PAGE = "is-it-too-late-to-switch-payroll-before-january-1"
@@ -3325,12 +3328,14 @@ def jan_token(arg):
     over = jan_open(8)[1]
     if s8 and over >= 3:        # near the end the span is no longer that of "six providers"
         s8 += f" at the {JAN_WORDS[6 - over]} still open"
-    if arg == "table":          # the answer above the table itself
+    if arg == "five":           # January 5, between the box and the table; the answer itself says it once January 8 is over too
+        gone = jan_open(5)[1]
+        return "" if not s8 else (f"For January 5 it is {s5}" + (f"; at {JAN_WORDS[gone]} of the six it has passed" if gone else "") if s5 else
+                                  "For January 5 it has passed at all six") + "."
+    if arg == "table":          # the answer above the box and the table
         if s8:
-            gone = jan_open(5)[1]
-            five = (f"For January 5 it is {s5}" + (f"; at {JAN_WORDS[gone]} of the six it has passed" if gone else "") if s5 else "For January 5 it has passed at all six")
             return (f"Yes, by the times six providers publish: the last day to start is {s8} for a payday on January 8 and {s15} for January 15, "
-                    f"depending on the provider. {five}.")
+                    f"depending on the provider.")
         if s15:
             return (f"For January 15, yes, by the times six providers publish, if each step is done by its last day: depending on the provider, "
                     f"the last day to start is {s15}. For January 5 and 8 it has passed.")
@@ -3442,6 +3447,89 @@ def paste_box(body, url):
                     "and the day we read it.", text, out)
 
 
+# ---------------------------------------------------------------- the January box: last day to start and listed price together (owner, 2026-12-22)
+# A reader who comes from a letter lands on a table of days; the price for their own number of people was three pages away. The box shows both
+# on a phone's first screen, from what the site already holds: the days from the payday table on JAN_PAGE (paste_rows), the prices from ONE.
+# <!--january-box--> is the whole box, above that table; <!--january-line--> is one sentence with the ranges, on another page. Providers A to Z,
+# never by price; no partner link in it. It goes by itself when the last day for both paydays is over. Undo: take the marker out of the page.
+JAN_PLAN = {"Gusto": ("Gusto", "gusto", "Simple"), "OnPay": ("OnPay", "onpay", "Payroll Essentials"),
+            "Patriot Software": ("Patriot", "patriot", "Full Service Payroll"), "QuickBooks Payroll": ("QuickBooks", "quickbooks-payroll", "Workforce Payroll"),
+            "Square Payroll": ("Square", "square-payroll", "Full-service payroll"), "SurePayroll": ("SurePayroll", "surepayroll", "Full Service")}
+JAN_BOX_PEOPLE = 5
+
+
+def jan_rows():
+    """[(short name, switch page, price page, [the days to start for January 8, for January 15], base, per person, taxes, day the price was read)]."""
+    md = (ROOT / "content" / f"{JAN_PAGE}.md").read_text(encoding="utf-8")
+    page = dict(re.findall(r"^\| \[([^\]]+)\]\((/[^)]+)\)", PASTE.search(md).group(1), re.M))
+    one = {(x[2], x[3]): x for x in one_rows()}
+    out = []
+    for name, steps, _, _ in paste_rows(md)[1]:
+        short, slug, plan = JAN_PLAN[name]
+        x = one[slug, plan]
+        out.append((short, page[name], f"/{cost_slug(slug)}/", [[str(_last_day(_LASTDAY.match(d))) for d in s[1]] for s in steps], x[4], x[5], x[6], x[8]["date_read"]))
+    return sorted(out, key=lambda r: r[0].lower())
+
+
+def jan_when(days, first):
+    """The last day or days to start that are still open: "December 28", "December 21 to 23" or "passed"."""
+    ok = [date.fromisoformat(d) for d in days if d >= first]
+    f = lambda d: d.strftime("%B %-d")
+    return "passed" if not ok else f(ok[0]) if ok[0] == ok[-1] else f"{f(ok[0])} to {ok[-1].day if ok[0].month == ok[-1].month else f(ok[-1])}"
+
+
+def january_box(full):
+    first, rows, n = str(first_open_day()), jan_rows(), JAN_BOX_PEOPLE
+    left = [sorted(d for r in rows for d in r[3][i] if d >= first) for i in (0, 1)]
+    if not left[0] and not left[1]:
+        return ""
+    i, days = (0 if left[0] else 1), ("January 8", "January 15")
+    price = lambda r: r[4] + r[5] * n
+    data = json.dumps([[r[3], r[4], r[5]] for r in rows])
+    field = f'<label for="jb-n">People you pay</label><input id="jb-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="{n}">'
+    there = f"{BASE}{JAN_PAGE}/"
+    if full:
+        tax = "; ".join(f"{r[0]}: {re.sub('^Yes, ', '', r[6])[:1].lower() + re.sub('^Yes, ', '', r[6])[1:]}" for r in rows if r[6] != "Yes")
+        read = and_list(long(d) for d in sorted({r[7] for r in rows}))
+        box = ('<section class="jb" id="your-january" aria-label="Last day to start and listed price, by provider">'
+               '<div class="jb-f" id="jb-f" hidden><fieldset><legend>First payday</legend>'
+               + "".join(f'<button type="button" value="{k}" aria-pressed="{"true" if k == i else "false"}">{d}</button>' for k, d in enumerate(days))
+               + f'</fieldset><p>{field}</p></div>'
+               f'<div class="tw"><table><thead><tr><th scope="col">Provider</th><th scope="col">Last day to start</th><th scope="col"><span id="jb-h">{n} people</span>, a month</th></tr></thead><tbody id="jb-t">'
+               + "".join(f'<tr><th scope="row"><a href="{r[1]}">{r[0]}</a></th><td>{jan_when(r[3][i], first)}</td><td><a href="{r[2]}">{money(price(r))}</a></td></tr>' for r in rows)
+               + f'</tbody></table></div><p class="jb-s">A to Z, for a first payday on <span id="jb-p">{days[i]}</span>. Last day to start the bank setup, by the provider\'s own times; the whole switch can '
+               f'take longer. Price: the lowest listed plan that files payroll taxes for you ({tax}), read {read}, before add-ons and offers. '
+               f'<a href="{BASE}payroll-cost-calculator/">Every plan with its source</a>.</p></section>\n')
+    else:
+        lo, hi = min(map(price, rows)), max(map(price, rows))
+        box = ('<section class="jb jb--l" id="your-january" aria-label="Changing provider for January">'
+               f'<p class="jb-f" id="jb-f" hidden><b>Changing provider for January?</b> {field}</p>'
+               f'<p class="jb-a" aria-live="polite">For a first payday on <span id="jb-p">{days[i]}</span>, the last day to start is <b id="jb-w">{jan_when([left[i][0], left[i][-1]], first)}</b>, by provider. '
+               f'Listed price with the payroll taxes filed, for <span id="jb-h">{n} people</span>: <b id="jb-m">{money(lo)} to {money(hi)}</b> a month. '
+               f'<a id="jb-go" href="{there}#first-january-payday">Six providers, side by side</a>.</p></section>\n')
+    return box + f"<script>window.JB={data};</script>\n<script>{JAN_BOX_JS}</script>\n"
+
+
+JAN_BOX_JS = (
+    '(function(){var d=document,R=window.JB,g=function(i){return d.getElementById(i)},n=g("jb-n"),f=g("jb-f"),T=g("jb-t"),go=g("jb-go"),tm,sent=false;if(!R||!n)return;'
+    'var k=new Date(Date.now()-162e5).toISOString().slice(0,10),D=["January 8","January 15"],q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),to=go&&go.getAttribute("href");'     # 11:30 PM EST, as LAST_DAYS_JS
+    'if(q&&+q[1]>0&&+q[1]<1001)n.value=+q[1];'
+    'function day(s){return(s.slice(5,7)==="12"?"December ":"January ")+(+s.slice(8))}'
+    'function open(a){return a.filter(function(x){return x>=k}).sort()}'
+    'function when(a){var o=open(a),y=o[0],z=o[o.length-1];return!o.length?"passed":y===z?day(z):day(y)+" to "+(y.slice(5,7)===z.slice(5,7)?+z.slice(8):day(z))}'
+    'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
+    'function all(i){var a=[];R.forEach(function(r){a=a.concat(r[0][i])});return a}'
+    'var p=open(all(0)).length?0:1;f.hidden=false;'
+    'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,x=R.map(function(r){return r[1]+r[2]*c}),lo=Math.min.apply(null,x),hi=Math.max.apply(null,x);'
+    'g("jb-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";g("jb-p").textContent=D[p];'
+    'if(T){[].forEach.call(f.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",+b.value===p?"true":"false")});'
+    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);tr.cells[2].firstChild.textContent=ok?m(x[i]):"\\u2013"})}'
+    'else{g("jb-w").textContent=when(all(p));g("jb-m").textContent=ok?m(lo)+" to "+m(hi):"\\u2013";go.setAttribute("href",ok?to.replace("#","?people="+c+"#"):to)}}'
+    'function used(){clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","january_used",{people:+n.value,first_payday:D[p]})}},1500)}'
+    'n.addEventListener("input",function(){draw();used()});'
+    'if(T)f.addEventListener("click",function(e){if(e.target.tagName==="BUTTON"){p=+e.target.value;draw();used()}});draw()})();')
+
+
 def copy_box(words, text, out):
     """The box with the button: what it says, the plain text it copies and the HTML it copies."""
     return ('<section class="cp" id="copy-table" aria-label="Copy this table">'
@@ -3494,7 +3582,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

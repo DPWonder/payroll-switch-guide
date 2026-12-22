@@ -5,7 +5,9 @@ Checked: 2026-12-22
 
 On December 21, 2026, the newest price reading, the plans that 8 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
-## Work out the listed monthly price for your number of people
+## Work out the listed monthly price for your number of people {#work-it-out}
+
+Starting with a new provider in January? For a first payday on January 8, the last day to start falls between December 23 and 31: [the day for each provider](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|

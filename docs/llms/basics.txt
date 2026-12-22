@@ -584,7 +584,7 @@ The Form 941 instructions read on December 7, 2026 print no specific 2027 date f
 
 ## What is the last day to run payroll for 2026, by provider? {#last-day-2026-payroll}
 
-The payday decides the year, not the days worked: pay with a check date up to December 31, 2026 goes on the 2026 Form W-2 ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Direct deposit has to be sent days before that, so the last day depends on the provider. Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. An employer leaving a provider at the end of the year needs that provider's day, bonuses included.
+Between December 22 and December 31, 2026, depending on the provider. Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise.
 
 | Provider | Last day to run a payroll with a 2026 payday | Adding or correcting 2026 pay in January | Source |
 |---|---|---|---|
@@ -602,6 +602,8 @@ The payday decides the year, not the days worked: pay with a check date up to De
 | [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | December 28† for direct deposit, before 3 PM ET. Every payroll with a 2026 payday has to be in by December 31 | The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done after filing | [Direct deposit](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit), [year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) |
 
 † Counted by this site from the provider's own lead time, back from December 31, with weekends and December 25 left out. The other days are printed on the provider's page. If your own account shows an earlier day, that day counts. All pages in the table were read December 21 or 22, 2026. Providers A to Z; this is a list, not a ranking. The January column is for recording or correcting pay that already had a 2026 payday, not for paying 2026 wages late: pay handed over in January belongs to 2027. Gusto says a backdated payroll may bring penalties and interest for late taxes. No such day was found on the Paycom and Rippling pages read; Buddy Punch, Deel, Paylocity, Remote and TriNet were not read for this table.
+
+The payday decides the year, not the days worked: pay with a check date up to December 31, 2026 goes on the 2026 Form W-2 ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Direct deposit has to be sent days before that, so the last day depends on the provider. An employer leaving a provider at the end of the year needs that provider's day, bonuses included.
 
 The last day to send the first payroll of 2027 at a new provider is on [Is it too late to switch payroll providers before January 1, 2027?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 

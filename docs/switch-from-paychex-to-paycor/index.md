@@ -37,7 +37,7 @@ Rows 1 to 4 are from Paychex's own pages, the rest from Paycor's: the first read
 | This year's pay history at Paycor | Paycor | Paycor says it takes payroll and employee data from the previous provider and builds the database; 'Collect & load year-to-date wage and tax data' is a Deliver-phase step. ([paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 9, 2026) |
 | W-2s and tax forms after a switch to Paycor | Paycor | Article: a start-of-year switch means a fresh start for W-2 and tax reporting. Who files W-2s/quarterly forms after a mid-year switch to Paycor: not stated. ([paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026) |
 
-- Leaving Paychex in full: [What is Paychex's cancellation policy, and how do I cancel Paychex payroll?](https://payrollswitchguide.com/cancel-paychex-payroll/)
+- Leaving Paychex in full: [Paychex cancellation policy: how do I cancel payroll with 30 days' notice?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 - Joining Paycor in full: [How do I switch to Paycor, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycor/)
 - Paycor's prices: [How much does Paycor cost per month?](https://payrollswitchguide.com/paycor-payroll-cost/)
 - Reports, every provider: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
