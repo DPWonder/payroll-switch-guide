@@ -3,11 +3,13 @@
 Source: https://payrollswitchguide.com/buddy-punch-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pricing/) showed these prices: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. (That line is from [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 21, 2026.) Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
+Buddy Punch sells payroll as an add-on for $49 a month plus $8 per person, on top of a time-tracking plan that starts at $19 plus $5.99 per person, billed monthly ([Buddy Punch's pricing page](https://buddypunch.com/pricing/), read December 21, 2026). This page adds the two up for the number of people you pay, next to nine other providers.
+
+Buddy Punch's [payroll page](https://buddypunch.com/payroll/) showed $39 plus $6 for the payroll part when read December 21, 2026; its pricing page and its help articles show the higher price used here. All 3 lines read from Buddy Punch's pages about its plans and prices are in the table below, each with the day it was read.
 
 Two costs sit outside those prices and matter most to an employer that might leave later. Buddy Punch's [payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) lists $300 for "tax returns filed for employers no longer using the service", and its [cancel help article](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account) says that after the paid period ends you cannot view or export your data yourself, with data kept up to 12 months (both read December 7, 2026). Details are under "costs of arriving and leaving" below.
 
-Each line below is dated and links the Buddy Punch page it came from; where a page showed no price, this page says so. It works out no total for Buddy Punch, because two of Buddy Punch's own pages showed different payroll prices on the same day, and payroll is sold as an add-on to a time-tracking plan; both prices are shown below as each page stated them. It does not say whether the price suits a business. Your own quote or agreement with Buddy Punch, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the Buddy Punch page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top: the payroll add-on at the pricing page's figures, plus the Starter time-tracking plan it is added to. Two of Buddy Punch's own pages showed different payroll prices on the same day; both are shown below as each page stated them. It does not say whether the price suits a business. Your own quote or agreement with Buddy Punch, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). Cancelling it, notice and end fees: [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -114,8 +116,6 @@ Every line from Buddy Punch above links the page of Buddy Punch's it was read fr
 - [Buddy Punch: docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 The full HTML page at [https://payrollswitchguide.com/buddy-punch-payroll-cost/](https://payrollswitchguide.com/buddy-punch-payroll-cost/) has a disclosed Buddy Punch referral link.
 

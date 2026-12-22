@@ -8,8 +8,8 @@
   "modified": "2026-12-22T06:01:16-08:00"
  },
  "buddy-punch-payroll-cost": {
-  "hash": "1354fbe11d8cf88a9a80bb06bb813a5c",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "634cf8c2a91dc258dd9215bb0d4b7083",
+  "modified": "2026-12-22T06:10:01-08:00"
  },
  "buddy-punch-payroll-integrations": {
   "hash": "10c4197897762167dfaac920154ee94c",
@@ -264,8 +264,8 @@
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "payroll-price-changes": {
-  "hash": "8c3106b4bbc58a14be1e38e0d7901aab",
-  "modified": "2026-12-22T05:31:43-08:00"
+  "hash": "7ad0552350eb7d35bf5d6941a2686037",
+  "modified": "2026-12-22T06:09:31-08:00"
  },
  "payroll-price-changes-this-week": {
   "hash": "2986909551199cc3e6d4c60395380a0c",
@@ -320,8 +320,8 @@
   "modified": "2026-12-17T22:02:32-08:00"
  },
  "rippling-payroll-cost": {
-  "hash": "cf75dd41992ee58a39c5a1fe555fd111",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "4c210fd0647936095c935819165ae1e0",
+  "modified": "2026-12-22T06:10:01-08:00"
  },
  "rippling-vs-adp": {
   "hash": "99d3ecce247f63e69d5bc33bd57e7141",
@@ -400,7 +400,7 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "square-payroll-cost": {
-  "hash": "cb6ed91ace6168fb2defae982908995d",
+  "hash": "2f66bbde61d58f3355cd2e87e6cad832",
   "modified": "2026-12-22T06:01:16-08:00"
  },
  "surepayroll-payroll-cost": {
@@ -804,7 +804,7 @@
   "modified": "2026-12-17T22:02:32-08:00"
  },
  "wave-payroll-cost": {
-  "hash": "bd410c5cf0043ffd0abfe9d7f2eb00ff",
+  "hash": "b66b9ae5316191e9711fe750f2dbb5f4",
   "modified": "2026-12-22T06:01:16-08:00"
  },
  "what-happens-to-401k-deductions-when-i-switch-payroll-providers": {

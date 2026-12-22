@@ -582,7 +582,7 @@ The provider's name opens this site's page on switching to that provider; "price
 
 ## My payroll company is raising its price: how much notice does it have to give? {#notice}
 
-Five of the eleven providers below promise at least 30 days' notice before a price goes up: ADP (RUN), Buddy Punch, Gusto, Paycor and Remote. OnPay, Patriot Software and Square promise "reasonable advance notice", Paycom and QuickBooks "notice", and Wave says it will try to give 30 days. Each line is from the provider's own terms, read December 22, 2026. Your own agreement decides.
+Five of the twelve providers below promise at least 30 days' notice before a price goes up: ADP (RUN), Buddy Punch, Gusto, Paycor and Remote. OnPay, Patriot Software and Square promise "reasonable advance notice", Paycom and QuickBooks "notice", and Wave says it will try to give 30 days. Rippling's terms name no notice but a limit on the rise at renewal. Each line is from the provider's own terms, read December 22, 2026. Your own agreement decides.
 
 | Provider | Notice before a price goes up | Also in its terms |
 |---|---|---|
@@ -595,10 +595,11 @@ Five of the eleven providers below promise at least 30 days' notice before a pri
 | Paycor | At least 30 days ([terms](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)) | "Miscellaneous fees" can change without notice |
 | QuickBooks Payroll | "Notice", no number of days ([terms](https://www.intuit.com/legal/terms/en-us/quickbooks/online/)) | The new price starts with the next subscription period; you can unsubscribe before it does |
 | Remote | At least 30 days, in writing ([terms](https://remote.com/policy/terms-of-service)) | The increase does not apply if you end the service within those 30 days |
+| Rippling | No notice stated, but a limit: after a term of a year or more on the same services and payment terms, with no fewer users, the fee per user rises at renewal by no more than 5% or CPI-U, whichever is greater ([terms](https://app.rippling.com/legal)) | It renews by itself unless either side says no in writing at least 30 days before the term ends |
 | Square Payroll | "Reasonable advance notice", no number of days ([terms](https://squareup.com/us/en/legal/general/ua)) | You can cancel the subscription at any time |
 | Wave Payroll | It will try to tell you at least 30 days before ([terms](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf)) | You may cancel before the increase takes effect |
 
-Not in the table: Deel, Justworks, Paychex, Paylocity, Rippling, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
+Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
 
 If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -650,7 +651,7 @@ No listed plan price changed at the 19 US payroll providers this site reads, in 
 
 ### Can my payroll provider raise its price during my agreement?
 
-Yes, by the terms of all eleven providers in [the table above](#notice), with notice first. Five of them promise at least 30 days. The terms were read December 22, 2026; your own agreement decides.
+Yes. Eleven of the twelve providers in [the table above](#notice) say so in their terms, with notice first; five of them promise at least 30 days. Rippling's terms limit the rise at renewal instead. The terms were read December 22, 2026; your own agreement decides.
 
 ### Can I download this log?
 
@@ -10828,11 +10829,13 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/buddy-punch-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Buddy Punch's own [pricing page](https://buddypunch.com/pricing/) showed these prices: Payroll add-on (added to any Buddy Punch time-tracking plan): $49/month base + $8 per user per month. Payroll (as shown on the payroll product page): $39/month base + $6/month per user. (That line is from [buddypunch.com/payroll](https://buddypunch.com/payroll/), read December 21, 2026.) Time-tracking plans (payroll is added to one of these): Starter $5.99, Pro $7.99 (marked Most Popular, includes scheduling) and Advanced $13.99 per user per month billed monthly, or $4.99, $6.99 and $12.99 billed annually, each plus a $19 base fee per month.
+Buddy Punch sells payroll as an add-on for $49 a month plus $8 per person, on top of a time-tracking plan that starts at $19 plus $5.99 per person, billed monthly ([Buddy Punch's pricing page](https://buddypunch.com/pricing/), read December 21, 2026). This page adds the two up for the number of people you pay, next to nine other providers.
+
+Buddy Punch's [payroll page](https://buddypunch.com/payroll/) showed $39 plus $6 for the payroll part when read December 21, 2026; its pricing page and its help articles show the higher price used here. All 3 lines read from Buddy Punch's pages about its plans and prices are in the table below, each with the day it was read.
 
 Two costs sit outside those prices and matter most to an employer that might leave later. Buddy Punch's [payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) lists $300 for "tax returns filed for employers no longer using the service", and its [cancel help article](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account) says that after the paid period ends you cannot view or export your data yourself, with data kept up to 12 months (both read December 7, 2026). Details are under "costs of arriving and leaving" below.
 
-Each line below is dated and links the Buddy Punch page it came from; where a page showed no price, this page says so. It works out no total for Buddy Punch, because two of Buddy Punch's own pages showed different payroll prices on the same day, and payroll is sold as an add-on to a time-tracking plan; both prices are shown below as each page stated them. It does not say whether the price suits a business. Your own quote or agreement with Buddy Punch, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the Buddy Punch page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top: the payroll add-on at the pricing page's figures, plus the Starter time-tracking plan it is added to. Two of Buddy Punch's own pages showed different payroll prices on the same day; both are shown below as each page stated them. It does not say whether the price suits a business. Your own quote or agreement with Buddy Punch, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Buddy Punch: [How do I switch to Buddy Punch, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-buddy-punch/). Cancelling it, notice and end fees: [How do I cancel Buddy Punch payroll, and is there a fee?](https://payrollswitchguide.com/cancel-buddy-punch-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -10939,8 +10942,6 @@ Every line from Buddy Punch above links the page of Buddy Punch's it was read fr
 - [Buddy Punch: docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
 
 The full HTML page at [https://payrollswitchguide.com/buddy-punch-payroll-cost/](https://payrollswitchguide.com/buddy-punch-payroll-cost/) has a disclosed Buddy Punch referral link.
 
@@ -12322,7 +12323,9 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/rippling-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) showed these prices: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. (That line is from [rippling.com/pricing](https://www.rippling.com/pricing), read December 21, 2026.)
+Rippling lists payroll from $40 a month plus $8 per person; the price you pay is in its quote ([Rippling's small-business page](https://www.rippling.com/solutions/small-businesses), read December 21, 2026). This page works out that starting price for the number of people you pay, next to nine other providers.
+
+Both lines read from Rippling's pages about its plans and prices are in the table below, each with the day it was read.
 
 ## How much does Rippling cost per month, line by line on its own pages?
 
@@ -12338,7 +12341,7 @@ On December 21, 2026, Rippling's own [page](https://www.rippling.com/solutions/s
 | Setup for a small business | An Implementation Manager guides the data import, benefits and first payroll run, free of charge; a consultative implementation service for complex needs has no stated price | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026 |
 | Contract term | The term on the customer's Order Form; it renews automatically for the same length or twelve months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty days before it ends | [Rippling's customer terms](https://app.rippling.com/legal), read December 9, 2026 |
 
-Each line below is dated and links the Rippling page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Rippling, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the Rippling page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Rippling, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Rippling: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). Cancelling it, notice and end fees: [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -12350,6 +12353,10 @@ Switching to Rippling: [How do I switch to Rippling, and what does it need from 
 |---|---|---|
 | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. | December 21, 2026 | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses) |
 | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. | December 21, 2026 | [rippling.com/pricing](https://www.rippling.com/pricing) |
+
+## How much can Rippling raise its price at renewal?
+
+Rippling's customer terms set a limit instead of a notice period. After a term of at least one year, with the same services, the same payment terms and no fewer users, the fee per user goes up at renewal by no more than 5% or the change in consumer prices (CPI-U), whichever is greater. The limit counts from the fee without any time-limited offer. The agreement renews by itself unless either side says no in writing at least 30 days before the term ends ([Rippling's customer terms](https://app.rippling.com/legal), last updated November 4, 2026, read December 22, 2026). Your own order form decides. What eleven other providers' terms say is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## How has Rippling's published price changed?
 
@@ -12442,8 +12449,6 @@ Every line from Rippling above links the page of Rippling's it was read from. Th
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
-
 The full HTML page at [https://payrollswitchguide.com/rippling-payroll-cost/](https://payrollswitchguide.com/rippling-payroll-cost/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.
@@ -12457,7 +12462,7 @@ Checked: 2026-12-22
 
 At its listed price, Square Payroll costs $35 a month plus $6 per person paid for full-service payroll, with the payroll taxes filed for you ([Square Payroll's pricing page](https://squareup.com/us/en/payroll/pricing), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-All 2 lines read from Square Payroll's pages about its plans and prices are in the table below, each with the day it was read.
+Both lines read from Square Payroll's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Square Payroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Square Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -12899,7 +12904,7 @@ Checked: 2026-12-22
 
 At its listed price, Wave Payroll costs $40 a month plus $6 per active employee in the US, with the payroll taxes filed for you ([Wave Payroll's pricing page](https://www.waveapps.com/payroll), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-All 2 lines read from Wave Payroll's pages about its plans and prices are in the table below, each with the day it was read.
+Both lines read from Wave Payroll's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Wave Payroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Wave Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -13716,7 +13721,7 @@ This page is information, not tax, legal or payroll advice.
 # How do I switch to Rippling, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-rippling/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9 and 21, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 

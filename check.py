@@ -693,6 +693,11 @@ if "--built" in sys.argv:
             problems.append(f"sitemap-recheck.xml lists a page that is not hidden from Google: {u}")
     if re.search(r"<lastmod>(?![^<]*T\d\d:\d\d:\d\d[+-]\d\d:\d\d<)", again) or "sitemap-recheck" in (docs / "robots.txt").read_text():
         problems.append("sitemap-recheck.xml: a date has no time and zone, or robots.txt names it")
+    # a number travels in a link only when somebody changed it: robots run the scripts too, and "?people=5" on every link gives each page a second address
+    for f in docs.glob("*/index.html"):
+        h = f.read_text()
+        if re.search(r'href="[^"]*[?&]people=', h) or any("!==5?" not in h[max(0, m.start() - 24):m.start()] for m in re.finditer(r'"\?people="\+', h)):
+            problems.append(f"{f.parent.name}: a link carries ?people= for the number every page starts with")
     # the copy button (<!--paste-->) is there where a page asks for it, with every provider of the table in it
     for p in pages:
         if "<!--paste-->" in p["body"]:
@@ -707,6 +712,12 @@ if "--built" in sys.argv:
             said_ = lambda slug, b, e: any(f"${b:g}" in r["value"] and re.search(rf"\${e:g}(?:/month)? per ", r["value"])
                                            for f in ("plan", "roll_price") for r in build.public_rows(slug, f))
             first_ = h.find('<aside class="cta', h.find("<article"))
+            if who in build.BILL_OWN:                     # Rippling: a starting price; Buddy Punch: the add-on, the time plan it needs, and the two together
+                words_, base_said = " ".join(r["value"] for r in build.public_rows(who, "plan")), said_
+                said_ = lambda slug, b, e: (base_said(slug, b, e) if slug != who else
+                                            f"Starting at ${e:g} per user per month, plus a ${b:g} per month base fee" in words_ if who == "rippling" else
+                                            [b, e] in (got["o"][0], [round(got["o"][0][0] + got["o"][1][0], 2), round(got["o"][0][1] + got["o"][1][1], 2)])
+                                            and base_said(who, *got["o"][0]) or f"Starter ${e:g}," in words_ and f"each plus a ${b:g} base fee per month" in words_)
             if (not box or not rest or h.count('id="your-bill"') != 1 or "sponsored" in box.group(0) + rest.group(0)
                     or not h.find("<article") < box.start() < first_ < rest.start() < h.find("<h2", first_)):
                 problems.append(f"{p['slug']}: the bill box is missing, holds a partner link, or the order opening, own plans, button, other providers is broken")
@@ -717,7 +728,7 @@ if "--built" in sys.argv:
                 slugs = {build.cost_slug(k): k for k in build.BILL_NAMES}
                 if len(own) != len(got["o"]) or [m for _, m in own] != [build.money(b + e * n) for b, e in got["o"]] or not all(said_(who, b, e) for b, e in got["o"]):
                     problems.append(f"{p['slug']}: a sum in the bill box is not the provider's own listed base plus {n} times its fee per person")
-                if ([m for *_, m in them] != [build.money(b + e * n) for b, e in got["e"]] or who in [slugs.get(u) for u, _, _ in them] or len(them) != len(build.BILL_NAMES) - 1
+                if ([m for *_, m in them] != [build.money(b + e * n) for b, e in got["e"]] or who in [slugs.get(u) for u, _, _ in them] or len(them) != len(build.BILL_NAMES) - (who in build.BILL_NAMES)
                         or [x[1].lower() for x in them] != sorted(x[1].lower() for x in them) or not all(said_(slugs[u], b, e) for (u, _, _), (b, e) in zip(them, got["e"]))):
                     problems.append(f"{p['slug']}: the other providers in the bill box are not A to Z, not complete, or differ from their own readings")
         for mark in ("january-box", "january-line"):      # last day to start and listed price: worked out here again, from the two tables' own readings

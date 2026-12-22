@@ -5,7 +5,7 @@ Checked: 2026-12-22
 
 At its listed price, Wave Payroll costs $40 a month plus $6 per active employee in the US, with the payroll taxes filed for you ([Wave Payroll's pricing page](https://www.waveapps.com/payroll), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-All 2 lines read from Wave Payroll's pages about its plans and prices are in the table below, each with the day it was read.
+Both lines read from Wave Payroll's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Wave Payroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Wave Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 

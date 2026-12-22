@@ -1253,7 +1253,7 @@ def calc_html(body):
         'var w=el("div"),t=el("table"),h=el("thead"),r=el("tr"),b=el("tbody");w.className="tw";'
         '["Provider: plan","Listed rate",who,"Read on the provider\'s page"].forEach(function(x){var c=el("th",x);c.scope="col";r.appendChild(c)});'
         'h.appendChild(r);t.appendChild(h);R.forEach(function(x){var tr=el("tr"),c=el("th"),td=el("td"),a=el("a",x.d);'
-        'if(x.c){var cl=el("a",x.p);cl.href=x.c+"?people="+k;c.appendChild(cl);c.appendChild(d.createTextNode(": "+x.l))}else c.textContent=x.p+": "+x.l;'
+        'if(x.c){var cl=el("a",x.p);cl.href=x.c+(k!==5?"?people="+k:"");c.appendChild(cl);c.appendChild(d.createTextNode(": "+x.l))}else c.textContent=x.p+": "+x.l;'
         'c.scope="row";tr.appendChild(c);tr.appendChild(el("td",m(x.b)+" base + "+m(x.e)+" per person"));'
         'tr.appendChild(el("td",m(x.b+x.e*k)));a.href=x.u;a.rel="noopener";td.appendChild(a);tr.appendChild(td);b.appendChild(tr)});'
         't.appendChild(b);w.appendChild(t);o.appendChild(w);o.appendChild(el("p",' + json.dumps(label) + '))}'
@@ -2774,6 +2774,11 @@ def own_description(pg):
     day = lambda s: long(read_day(s))
     if pg.get("cost") in BILL:         # the price, then what the page works out for the reader (owner, 2026-12-22)
         s, n = pg["cost"], len(bill_others(pg["cost"]))
+        if s in BILL_OWN:
+            plan, b, e, r = bill_own(s)[0]
+            if s == "rippling":
+                return clip(f"Rippling pricing, read {long(r['date_read'])}: payroll from {money(b)} a month plus {money(e)} per person. See it for your number of people, next to {n} other providers.", 160)
+            return clip(f"Buddy Punch pricing, read {long(r['date_read'])}: payroll {money(b)} a month plus {money(e)} per person, on top of a time plan. See both added up for your team.", 160)
         x = next(x for x in one_rows() if x[2] == s and x[6].startswith(("Yes", "Federal and state")))
         rate = f"{money(x[4])} a month plus {money(x[5])} per person"
         if s == "adp":
@@ -3532,7 +3537,8 @@ def january_box(full):
 # you pay, and see each of the provider's listed plans for that number. Then the page's button, then what the same number lists at the others.
 # The same order on every page, whoever pays this site.
 # "Others": every provider whose own page lists a regular monthly base fee plus a fee per person for a plan that files federal and state
-# payroll taxes, A to Z, never by price. No partner link in the box. The January box and the calculator hand their number over (?people=).
+# payroll taxes, A to Z, never by price. No partner link in the box. The January box and the calculator hand their number over (?people=), but only one
+# that is not the 5 every page starts with: robots run the script too, and would find a second address for each page.
 # The two sentences that open the page come from the same readings. Undo: empty BILL, and take "opening: answer" out of the pages.
 BILL_NAMES = {"adp": "Roll by ADP", "gusto": "Gusto", "justworks": "Justworks", "onpay": "OnPay", "patriot": "Patriot", "quickbooks-payroll": "QuickBooks",
               "square-payroll": "Square", "surepayroll": "SurePayroll", "wave-payroll": "Wave"}
@@ -3547,6 +3553,10 @@ BILL = {    # provider: its opening, where f(plan, "person") is "$49 a month plu
     "wave-payroll": lambda f: f"At its listed price, Wave Payroll costs {f('US payroll', 'active employee')} in the US, with the payroll taxes filed for you",
     "surepayroll": lambda f: f"At its listed prices, SurePayroll costs {f('Full Service', 'employee')} on Full Service, where it files the payroll taxes, or {f('No Tax Filing')} on No Tax Filing, where you file them yourself",
 }
+BILL["rippling"] = lambda f: f"Rippling lists payroll from {f('Payroll, starting at', 'person')}; the price you pay is in its quote"
+BILL["buddy-punch"] = lambda f: (f"Buddy Punch sells payroll as an add-on for {f('Payroll add-on', 'person')}, on top of a time-tracking plan that starts at "
+                                 f"{f('Starter time-tracking plan')} per person, billed monthly")
+BILL_OWN = {"rippling": "Rippling", "buddy-punch": "Buddy Punch"}       # a box on their own page, but in no other page's list: a starting price, and an add-on to another plan
 BILL_SELF = ("Basic Payroll", "No Tax Filing")      # plans where the employer files the payroll taxes
 BILL_PEOPLE = 5
 
@@ -3558,7 +3568,28 @@ def bill_others(slug):
     return sorted(out, key=lambda x: x[0].lower())
 
 
+def bill_own(slug):
+    """[(plan, base, per person, reading)], as the provider lists them. Rippling's is a starting price; Buddy Punch's payroll needs a time plan, so the two are added up."""
+    if slug not in BILL_OWN:
+        return [(plan, b, e, r) for r, plan, b, e, _ in listed_rates(slug)]
+    words = {"rippling": r"Starting at \$(?P<e>\d+(?:\.\d\d)?) per user per month, plus a \$(?P<b>\d+(?:\.\d\d)?) per month base fee",
+             "buddy-punch": r"Starter \$(?P<e>\d+\.\d\d), .* per user per month billed monthly, .* each plus a \$(?P<b>\d+(?:\.\d\d)?) base fee per month"}[slug]
+    hit = [(r, m) for r in public_rows(slug, "plan") for m in [re.search(words, r["value"])] if m]
+    if not hit:
+        raise SystemExit(f"the box on /{cost_slug(slug)}/ cannot read its price: the newest 'plan' readings of {slug} no longer say it in the words bill_own() looks for")
+    r, m = hit[0]
+    b, e = float(m["b"]), float(m["e"])
+    if slug == "rippling":
+        return [("Payroll, starting at", b, e, r)]
+    ar, _, ab, ae, _ = next(x for x in listed_rates(slug) if x[1].startswith("Payroll add-on"))
+    return [("Payroll add-on", ab, ae, ar), ("Starter time-tracking plan", b, e, r), ("Both together", ab + b, ae + e, r)]
+
+
 def bill_sentence(slug):
+    if slug == "rippling":
+        return f"This page works out that starting price for the number of people you pay, next to {_words(len(bill_others(slug)))} other providers."
+    if slug == "buddy-punch":
+        return f"This page adds the two up for the number of people you pay, next to {_words(len(bill_others(slug)))} other providers."
     if slug == "adp":
         return (f"To hold next to a RUN quote, this page works out what Roll by ADP and {_words(len(bill_others(slug)))} other providers list a month "
                 f"for your number of people.")
@@ -3567,7 +3598,7 @@ def bill_sentence(slug):
 
 def bill_lead(p):
     """The opening of a cost page with the box: the listed prices, their source and day, and what the page works out."""
-    lr = {plan: (b, e, r) for r, plan, b, e, _ in listed_rates(p["slug"])}
+    lr = {plan: (b, e, r) for plan, b, e, r in bill_own(p["slug"])}
     used = []
 
     def f(plan, unit=""):
@@ -3577,30 +3608,36 @@ def bill_lead(p):
     say, pages = BILL[p["slug"]](f), {}
     for r in used:
         pages.setdefault(r["url"], r)
-    src_ = "; ".join(f"[{p['name']}'s {'pricing' if i == 0 else 'switch'} page]({u}), read {long(r['date_read'])}" for i, (u, r) in enumerate(pages.items()))
+    src_ = "; ".join(f"[{p['name']}'s {'small-business' if 'small-business' in u else 'pricing' if i == 0 else 'switch'} page]({u}), read {long(r['date_read'])}" for i, (u, r) in enumerate(pages.items()))
     more = "".join(f" A second {p['name']} page showed other figures for the same plans: {said(o)} (That line is from {src(o)}, read "
                    f"{long(o['date_read'])}.)" for o in public_rows(p["slug"], "plan_on_other_page"))
+    if p["slug"] == "buddy-punch":                       # its payroll page shows a lower price than its pricing page and help articles
+        more += "".join(f" Buddy Punch's [payroll page]({r['url']}) showed {money(b)} plus {money(e)} for the payroll part when read {long(r['date_read'])}; its pricing "
+                        f"page and its help articles show the higher price used here." for r, plan, b, e, _ in listed_rates(p["slug"]) if plan == "Payroll")
     n = len(public_rows(p["slug"], "plan"))
-    more += f" All {n} lines read from {p['name']}'s pages about its plans and prices are in the table below, each with the day it was read." if n > len(used) else ""
+    more += f" {'Both' if n == 2 else f'All {n}'} lines read from {p['name']}'s pages about its plans and prices are in the table below, each with the day it was read." if n > len(used) else ""
     return f"{say} ({src_}). {bill_sentence(p['slug'])}" + (f"\n\n{more.strip()}" if more else "")
 
 
 def bill_box(slug):
     """(the reader's month at this provider, the same number of people at the others); the page's button stands between the two."""
     p, n = next(p for p in PROVIDERS if p["slug"] == slug), BILL_PEOPLE
-    own = [(plan, b, e, r) for r, plan, b, e, _ in listed_rates(slug)]
+    own = bill_own(slug)
     others = bill_others(slug)
-    name = "ADP" if slug == "adp" else BILL_NAMES[slug]
+    name = "ADP" if slug == "adp" else BILL_NAMES.get(slug) or BILL_OWN[slug]
     row = lambda plan, price: f'<tr><th scope="row">{html.escape(plan)}{" (you file the taxes)" if plan in BILL_SELF else ""}</th><td>{price}</td></tr>'
     body = "".join(row(plan, money(b + e * n)) for plan, b, e, _ in own) + (row("RUN, 1 to 49 employees", "ADP gives a quote") if slug == "adp" else "")
     read = and_list(long(d) for d in sorted({r["date_read"] for *_, r in own + others}))
+    note = {"rippling": f"The listed starting price: base fee plus the fee per person, before other products. Read {read}.",
+            "buddy-punch": f"Listed base fees plus the fees per person, the plan billed monthly, before offers. Read {read}."}.get(
+                slug, f"Listed base fee plus the fee per person, before add-ons and offers, read {read}.")
     data = json.dumps({"o": [[b, e] for _, b, e, _ in own], "e": [[b, e] for _, _, b, e, _ in others]})
     return (f'<section class="jb yb" id="your-bill" aria-label="Your monthly bill at {name}">'
             f'<p class="jb-f" id="yb-f" hidden><label for="yb-n">How many people do you pay?</label>'
             f'<input id="yb-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="{n}"></p>'
             f'<div class="tw"><table><thead><tr><th scope="col">{name} plan</th><th scope="col"><span class="yb-h">{n} people</span>, a month</th></tr></thead>'
             f'<tbody id="yb-t">{body}</tbody></table></div>'
-            f'<p class="jb-s">Listed base fee plus the fee per person, before add-ons and offers, read {read}.</p></section>\n',
+            f'<p class="jb-s">{note}</p></section>\n',
             f'<section class="jb yb" id="others-bill" aria-label="The same number of people at other providers">'
             f'<p class="yb-l">The same <span class="yb-h">{n} people</span> at other providers, a month:</p><ul class="yb-o" id="yb-o">'
             + "".join(f'<li><a href="{u}">{o}</a> <span>{money(b + e * n)}</span></li>' for o, u, b, e, _ in others)
@@ -3617,7 +3654,7 @@ BILL_JS = (
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,s=function(r){return ok?m(r[0]+r[1]*c):"\\u2013"};'
     '[].forEach.call(d.querySelectorAll(".yb-h"),function(e){e.textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people"});'
     'R.o.forEach(function(r,i){T.rows[i].cells[1].textContent=s(r)});R.e.forEach(function(r,i){O.children[i].lastChild.textContent=s(r)});'
-    'A.forEach(function(a,i){a.setAttribute("href",H[i]+(ok?"?people="+c:""))})}'
+    'A.forEach(function(a,i){a.setAttribute("href",H[i]+(ok&&c!==5?"?people="+c:""))})}'
     'n.addEventListener("input",function(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","bill_used",{people:+n.value})}},1500)});draw()})();')
 
 
@@ -3634,8 +3671,8 @@ JAN_BOX_JS = (
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,x=R.map(function(r){return r[1]+r[2]*c}),lo=Math.min.apply(null,x),hi=Math.max.apply(null,x);'
     'g("jb-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";g("jb-p").textContent=D[p];'
     'if(T){[].forEach.call(f.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",+b.value===p?"true":"false")});'
-    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);var a=tr.cells[2].firstChild;a.textContent=ok?m(x[i]):"\\u2013";a.setAttribute("href",P[i]+(ok?"?people="+c:""))})}'
-    'else{g("jb-w").textContent=when(all(p));g("jb-m").textContent=ok?m(lo)+" to "+m(hi):"\\u2013";go.setAttribute("href",ok?to.replace("#","?people="+c+"#"):to)}}'
+    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);var a=tr.cells[2].firstChild;a.textContent=ok?m(x[i]):"\\u2013";a.setAttribute("href",P[i]+(ok&&c!==5?"?people="+c:""))})}'
+    'else{g("jb-w").textContent=when(all(p));g("jb-m").textContent=ok?m(lo)+" to "+m(hi):"\\u2013";go.setAttribute("href",ok&&c!==5?to.replace("#","?people="+c+"#"):to)}}'
     'function used(){clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","january_used",{people:+n.value,first_payday:D[p]})}},1500)}'
     'n.addEventListener("input",function(){draw();used()});'
     'if(T)f.addEventListener("click",function(e){if(e.target.tagName==="BUTTON"){p=+e.target.value;draw();used()}});draw()})();')

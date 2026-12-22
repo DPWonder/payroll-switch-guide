@@ -19,7 +19,7 @@ The provider's name opens this site's page on switching to that provider; "price
 
 ## My payroll company is raising its price: how much notice does it have to give? {#notice}
 
-Five of the eleven providers below promise at least 30 days' notice before a price goes up: ADP (RUN), Buddy Punch, Gusto, Paycor and Remote. OnPay, Patriot Software and Square promise "reasonable advance notice", Paycom and QuickBooks "notice", and Wave says it will try to give 30 days. Each line is from the provider's own terms, read December 22, 2026. Your own agreement decides.
+Five of the twelve providers below promise at least 30 days' notice before a price goes up: ADP (RUN), Buddy Punch, Gusto, Paycor and Remote. OnPay, Patriot Software and Square promise "reasonable advance notice", Paycom and QuickBooks "notice", and Wave says it will try to give 30 days. Rippling's terms name no notice but a limit on the rise at renewal. Each line is from the provider's own terms, read December 22, 2026. Your own agreement decides.
 
 | Provider | Notice before a price goes up | Also in its terms |
 |---|---|---|
@@ -32,10 +32,11 @@ Five of the eleven providers below promise at least 30 days' notice before a pri
 | Paycor | At least 30 days ([terms](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf)) | "Miscellaneous fees" can change without notice |
 | QuickBooks Payroll | "Notice", no number of days ([terms](https://www.intuit.com/legal/terms/en-us/quickbooks/online/)) | The new price starts with the next subscription period; you can unsubscribe before it does |
 | Remote | At least 30 days, in writing ([terms](https://remote.com/policy/terms-of-service)) | The increase does not apply if you end the service within those 30 days |
+| Rippling | No notice stated, but a limit: after a term of a year or more on the same services and payment terms, with no fewer users, the fee per user rises at renewal by no more than 5% or CPI-U, whichever is greater ([terms](https://app.rippling.com/legal)) | It renews by itself unless either side says no in writing at least 30 days before the term ends |
 | Square Payroll | "Reasonable advance notice", no number of days ([terms](https://squareup.com/us/en/legal/general/ua)) | You can cancel the subscription at any time |
 | Wave Payroll | It will try to tell you at least 30 days before ([terms](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf)) | You may cancel before the increase takes effect |
 
-Not in the table: Deel, Justworks, Paychex, Paylocity, Rippling, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
+Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
 
 If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What other providers list for the same number of people is in [the calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -87,7 +88,7 @@ No listed plan price changed at the 19 US payroll providers this site reads, in 
 
 ### Can my payroll provider raise its price during my agreement?
 
-Yes, by the terms of all eleven providers in [the table above](#notice), with notice first. Five of them promise at least 30 days. The terms were read December 22, 2026; your own agreement decides.
+Yes. Eleven of the twelve providers in [the table above](#notice) say so in their terms, with notice first; five of them promise at least 30 days. Rippling's terms limit the rise at renewal instead. The terms were read December 22, 2026; your own agreement decides.
 
 ### Can I download this log?
 

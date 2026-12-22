@@ -9,7 +9,9 @@ The full text of 6 pages, one after another. Every page: https://payrollswitchgu
 Source: https://payrollswitchguide.com/rippling-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Rippling's own [page](https://www.rippling.com/solutions/small-businesses) showed these prices: Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. (That line is from [rippling.com/pricing](https://www.rippling.com/pricing), read December 21, 2026.)
+Rippling lists payroll from $40 a month plus $8 per person; the price you pay is in its quote ([Rippling's small-business page](https://www.rippling.com/solutions/small-businesses), read December 21, 2026). This page works out that starting price for the number of people you pay, next to nine other providers.
+
+Both lines read from Rippling's pages about its plans and prices are in the table below, each with the day it was read.
 
 ## How much does Rippling cost per month, line by line on its own pages?
 
@@ -25,7 +27,7 @@ On December 21, 2026, Rippling's own [page](https://www.rippling.com/solutions/s
 | Setup for a small business | An Implementation Manager guides the data import, benefits and first payroll run, free of charge; a consultative implementation service for complex needs has no stated price | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026 |
 | Contract term | The term on the customer's Order Form; it renews automatically for the same length or twelve months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty days before it ends | [Rippling's customer terms](https://app.rippling.com/legal), read December 9, 2026 |
 
-Each line below is dated and links the Rippling page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Rippling, not read here, sets your price. This page is information, not tax, legal or payroll advice.
+Each line below is dated and links the Rippling page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Rippling, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
 Switching to Rippling: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/). Cancelling it, notice and end fees: [How do I cancel Rippling payroll, and is there a fee?](https://payrollswitchguide.com/cancel-rippling-payroll/). Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -37,6 +39,10 @@ Switching to Rippling: [How do I switch to Rippling, and what does it need from 
 |---|---|---|
 | Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. | December 21, 2026 | [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses) |
 | No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote. | December 21, 2026 | [rippling.com/pricing](https://www.rippling.com/pricing) |
+
+## How much can Rippling raise its price at renewal?
+
+Rippling's customer terms set a limit instead of a notice period. After a term of at least one year, with the same services, the same payment terms and no fewer users, the fee per user goes up at renewal by no more than 5% or the change in consumer prices (CPI-U), whichever is greater. The limit counts from the fee without any time-limited offer. The agreement renews by itself unless either side says no in writing at least 30 days before the term ends ([Rippling's customer terms](https://app.rippling.com/legal), last updated November 4, 2026, read December 22, 2026). Your own order form decides. What eleven other providers' terms say is [in one table](https://payrollswitchguide.com/payroll-price-changes/#notice).
 
 ## How has Rippling's published price changed?
 
@@ -129,8 +135,6 @@ Every line from Rippling above links the page of Rippling's it was read from. Th
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Work out your own monthly cost (free calculator)](https://payrollswitchguide.com/payroll-cost-calculator/). A page on this site, not a referral link: put in your headcount and see each provider's published price for it.
-
 The full HTML page at [https://payrollswitchguide.com/rippling-payroll-cost/](https://payrollswitchguide.com/rippling-payroll-cost/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.
@@ -144,7 +148,7 @@ Checked: 2026-12-22
 
 At its listed price, Square Payroll costs $35 a month plus $6 per person paid for full-service payroll, with the payroll taxes filed for you ([Square Payroll's pricing page](https://squareup.com/us/en/payroll/pricing), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-All 2 lines read from Square Payroll's pages about its plans and prices are in the table below, each with the day it was read.
+Both lines read from Square Payroll's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Square Payroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Square Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -586,7 +590,7 @@ Checked: 2026-12-22
 
 At its listed price, Wave Payroll costs $40 a month plus $6 per active employee in the US, with the payroll taxes filed for you ([Wave Payroll's pricing page](https://www.waveapps.com/payroll), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
-All 2 lines read from Wave Payroll's pages about its plans and prices are in the table below, each with the day it was read.
+Both lines read from Wave Payroll's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Wave Payroll page it came from; where a page showed no price, this page says so. Its only sums are in the box at the top and in the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Wave Payroll, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 

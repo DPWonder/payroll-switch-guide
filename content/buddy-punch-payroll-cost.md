@@ -4,14 +4,15 @@ seo_title: Buddy Punch pricing {{n:year}}: how much does it cost per month?
 slug: buddy-punch-payroll-cost
 type: question
 dated: reading
-checked: 2026-12-07
+checked: 2026-12-22
+opening: answer
 description: Buddy Punch pricing per month in {{n:year}}: what Buddy Punch's own pages showed on {{pday:buddy-punch,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:buddy-punch,lead}}
 
 Two costs sit outside those prices and matter most to an employer that might leave later. Buddy Punch's [payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) lists $300 for "tax returns filed for employers no longer using the service", and its [cancel help article](https://docs.buddypunch.com/en/articles/4857855-how-to-cancel-your-account) says that after the paid period ends you cannot view or export your data yourself, with data kept up to 12 months (both read December 7, 2026). Details are under "costs of arriving and leaving" below.
 
-This page states what Buddy Punch's own public pages show about its price, in Buddy Punch's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. It works out no total for Buddy Punch, because two of Buddy Punch's own pages showed different payroll prices on the same day, and payroll is sold as an add-on to a time-tracking plan; both prices are shown below as each page stated them. It does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Buddy Punch, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page states what Buddy Punch's own public pages show about its price, in Buddy Punch's own terms, and stops there. Each line has the day it was read and a link to the page it came from. Where a page showed no price, or could not be read, this page says so. Its only sums are in the box at the top: the payroll add-on at the pricing page's figures, plus the Starter time-tracking plan it is added to. Two of Buddy Punch's own pages showed different payroll prices on the same day; both are shown below as each page stated them. It does not say whether the price suits a business. The price a business pays is the one in its own quote or agreement with Buddy Punch, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 {{cost:buddy-punch,links}}
 

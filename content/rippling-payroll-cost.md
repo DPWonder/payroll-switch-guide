@@ -4,7 +4,8 @@ seo_title: Rippling pricing {{n:year}}: how much does it cost per month?
 slug: rippling-payroll-cost
 type: question
 dated: reading
-checked: 2026-12-04
+checked: 2026-12-22
+opening: answer
 description: Rippling pricing per month in {{n:year}}: what Rippling's own pages showed on {{pday:rippling,plan}} for each plan, any offer and the fees outside the plan price.
 ---
 {{cost:rippling,lead}}
@@ -30,6 +31,10 @@ This page states what Rippling's own public pages show about its price, in Rippl
 ## {{cost:rippling,planheading}}
 
 {{cost:rippling,plans}}
+
+## How much can Rippling raise its price at renewal?
+
+Rippling's customer terms set a limit instead of a notice period. After a term of at least one year, with the same services, the same payment terms and no fewer users, the fee per user goes up at renewal by no more than 5% or the change in consumer prices (CPI-U), whichever is greater. The limit counts from the fee without any time-limited offer. The agreement renews by itself unless either side says no in writing at least 30 days before the term ends ([Rippling's customer terms](https://app.rippling.com/legal), last updated November 4, 2026, read December 22, 2026). Your own order form decides. What eleven other providers' terms say is [in one table](/payroll-price-changes/#notice).
 
 ## How has Rippling's published price changed?
 
