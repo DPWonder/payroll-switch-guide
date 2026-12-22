@@ -390,12 +390,28 @@ def referee_html(slug):
             f'{html.escape(r["also"][1])}</a><!--/rg-->') if slug == "gusto" else ""
 
 
+# Where the Gusto link stands without that line (the held pages, the January table, the planner) the condition stands alone, and the gift is not
+# named (owner, 2026-12-22): a business that comes through the link could lose the free months, and reads so beside it. check.py holds every page to it.
+REFEREE_LIMIT = {"gusto": "Gusto's general promotion terms say offers cannot be combined unless otherwise indicated; its referral terms do not say "
+                          "whether a business that signs up through a referral link also gets Gusto's three free months."}
+
+
+def referee_limit(slug, links=True):
+    r = REFEREE_GETS.get(slug)
+    if not r or TODAY.isoformat() > r["until"]:
+        return ""
+    if not links:
+        return REFEREE_LIMIT[slug]
+    return (f'<!--rg--> {html.escape(REFEREE_LIMIT[slug])} <a href="{html.escape(r["also"][0])}" target="_blank">General promotion terms</a>, '
+            f'<a href="{html.escape(r["url"])}" target="_blank">referral terms</a>.<!--/rg-->')
+
+
 def drop_referee(slug, h):
     """The referee line shows once per page, beside the first Gusto link (later links keep their own disclosure only).
-    On a page whose button is inside a dated test it is left out until the read day."""
+    On a page whose button is inside a dated test only the condition stands there until the read day."""
     held = REFEREE_HOLD.get(slug)
     if held and TODAY.isoformat() <= held:
-        return re.sub(r"<!--rg-->.*?<!--/rg-->", "", h)
+        h = re.sub(r"<!--rg-->.*?<!--/rg-->", lambda m: referee_limit("gusto"), h, count=1)
     first = re.search(r"<!--rg-->.*?<!--/rg-->", h)
     return h if not first else h[:first.end()] + re.sub(r"<!--rg-->.*?<!--/rg-->", "", h[first.end():])
 
@@ -1943,6 +1959,8 @@ def planner_html(body):
         return body
     rows_ = [{k: v for k, v in r.items() if k != "max_days_basis"} for r in make_planner.planner()]
     cta = {p["slug"]: {k: c[k] for k in ("url", "label", "note", "sponsored")} for p in PROVIDERS for c in [cta_for(p)] if c}
+    for k in cta:       # the condition beside the paid link (12-22); the planner writes its note as plain text
+        cta[k]["note"] = f"{cta[k]['note']} {referee_limit(k, links=False)}".strip()
     js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
     note = '<p class="pl-note">Turn on JavaScript to compare against your date; the stated times are below.</p>'
     return (body.replace("<!--planner-->", f'<div id="planner" class="pl">{note}', 1)
@@ -3605,6 +3623,7 @@ def january_box(full, slug=""):
                f'take longer. Price: the lowest listed plan that files payroll taxes for you ({tax}), read {read}, before add-ons and offers. '
                f'<a href="{BASE}payroll-cost-calculator/">Every plan with its source</a>.'
                + ("" if slug == JAN_PAGE else f' <a href="{there}#first-january-payday">Each day with its source</a>.')     # there the table stands right below
+               + (referee_limit("gusto") if go else "")
                + '</p></section>\n')
     else:
         lo, hi = min(map(price, rows)), max(map(price, rows))

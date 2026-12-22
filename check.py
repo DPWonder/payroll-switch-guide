@@ -650,6 +650,10 @@ if "--built" in sys.argv:
             if not re.search(r"may (?:pay this site a fee|earn a fee)", near):
                 problems.append(f"{p['slug']}: a sponsored link has no disclosure within 300 characters after it")
                 break
+        # 12-22: a business that signs up through Gusto's referral link could lose its free months; the condition stands on every page with that link
+        for k in build.REFEREE_LIMIT:
+            if build.referee_limit(k) and build.LINKS[k]["url"] in h and "cannot be combined unless otherwise indicated" not in h:
+                problems.append(f"{p['slug']}: carries the {k} referral link without the condition on combining offers (REFEREE_LIMIT in build.py)")
         if p["slug"] in ("offers", "payroll-prices-today", "payroll-price-changes") and 'rel="sponsored' in h:
             problems.append(f"{p['slug']}: carries a referral link (none allowed on this page)")
         if (d / "index.md").exists() and any(v.get("url") and v["url"] in (d / "index.md").read_text() for v in build.LINKS.values()):
