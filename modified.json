@@ -752,7 +752,7 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "switch-to-quickbooks-payroll": {
-  "hash": "64c17faaf172e0bcd1d4abc37569ab89",
+  "hash": "c09ed22762e88fb5e35a031787559737",
   "modified": "2026-12-22T09:59:48-08:00"
  },
  "switch-to-remote": {
@@ -812,8 +812,8 @@
   "modified": "2026-12-08T07:32:12-08:00"
  },
  "what-happens-to-payroll-records-when-i-leave-quickbooks-payroll": {
-  "hash": "6941729e2fdc39d989ac0712abfa5fcb",
-  "modified": "2026-12-22T10:22:35-08:00"
+  "hash": "f01d58172f6aeaa6668ba7aecfddd505",
+  "modified": "2026-12-22T10:26:00-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
   "hash": "af80b50b8644f203acec6b135e8bf278",
