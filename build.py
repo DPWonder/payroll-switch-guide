@@ -3102,12 +3102,16 @@ def page_html(pg, published, modified=None):
             body = body.replace(mark, january_box(mark == "<!--january-box-->", pg["slug"]), 1)
     if "<!--my-bill-->" in body:
         body = body.replace("<!--my-bill-->", my_bill_box(), 1)
+    if "<!--pay-calendar-->" in body and not pg.get("cta"):
+        body = body.replace("<!--pay-calendar-->", pay_calendar_box(), 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
         lead = f'<p class="lead-note">{to_html(pg["lead"])[3:-4]}</p>\n' if pg.get("lead") else ""
         l1, l2 = (lead, "") if pg.get("lead_on") == "cta" else ("", lead)
         bill, rest = bill_box(pg["cost"]) if pg.get("cost") in BILL else ("", "")     # opening, the reader's own month, the button, the others
+        if "<!--pay-calendar-->" in body:     # the calendar comes before the button too
+            body, bill = body.replace("<!--pay-calendar-->", "", 1), pay_calendar_box()
         body = body.replace("</p>", "</p>\n" + bill + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + rest + box + yes_no_html(url), 1)
     # press2 helper 2026-12-07: on a page with a referral button, the next button after the top one sat below the
     # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
@@ -3135,7 +3139,7 @@ def page_html(pg, published, modified=None):
     home = pg["slug"] == "index"
     if not nf and not home and kind in ASK_KINDS:     # V: the one-press box where the quick answers end
         if not pg.get("cta") and body.lstrip().startswith("<p>"):   # the one-line Yes/No under the opening, where missing
-            c = body.find("<script>window.CALC=")          # the calculator page: after the tool, not between the reader and its box (2026-12-21)
+            c = max(body.find("<script>window.CALC="), body.find("<script>window.PC="))     # the calculator page and the 2027 calendar: after the tool, not between the reader and its box (2026-12-21)
             c = body.find("</script>", body.find("</script>", c) + 9) + 9 if c >= 0 else body.find("</p>") + 4
             body = body[:c] + "\n" + box + yes_no_html(url) + body[c:]
         q = body.find('id="quick-answers"')
@@ -3698,6 +3702,119 @@ MY_BILL_JS = (
     'n.addEventListener("input",used);b.addEventListener("input",used);draw()})();')
 
 
+# ---------------------------------------------------------------- the 2027 payday calendar (owner, 2026-12-22)
+# Bing's own US counts, week of December 18: "2027 payroll calendar" 343 searches, "payroll calendar 2027" 164, "how many pay periods in 2027" 116,
+# all rising since November. An assistant can repeat a list of holidays; it does not hold a reader's own paydays. <!--pay-calendar--> stands on one page:
+# how often you pay, one of your paydays, how many banking days ahead payroll is sent -> every payday of 2027 on a banking day, the day to send it, and a
+# file for the reader's own calendar with both and the IRS dates of that page's table. Banking days are Monday to Friday less BANK_HOLIDAYS.
+# No partner link in it; the event says how often, nothing else. Undo: take the marker and its section out.
+PC_EVERY = (("7", "every week"), ("14", "every 2 weeks"), ("15l", "on the 15th and the last day"), ("1-15", "on the 1st and the 15th"), ("m", "once a month, on the last day"))
+PC_START = ("14", date(2027, 1, 8), 4)      # what the page shows before anyone touches it: every 2 weeks from January 8, sent 4 banking days ahead
+PC_IRS = (("2027-02-01", "IRS: Form 941 for the last quarter of 2026, Form 940 and Forms W-2 for 2026 due"), ("2027-04-30", "IRS: Form 941 for the first quarter due"),
+          ("2027-08-02", "IRS: Form 941 for the second quarter due"), ("2027-11-01", "IRS: Form 941 for the third quarter due"))      # official.csv, calendar_2027
+
+
+def bank_off(d):
+    return d.weekday() > 4 or d.isoformat() in BANK_HOLIDAYS
+
+
+def pay_calendar(every, day, ahead):
+    """[(the payday by the schedule, the day it is paid, the last day to send payroll)] for 2027."""
+    out = []
+    if every in ("7", "14"):
+        p, a = int(every), date(2027, 1, 1)
+        d = a + timedelta(days=(day - a).days % p)
+        while d < date(2028, 1, 5):
+            out.append(d); d += timedelta(days=p)
+    else:
+        for m in range(13):
+            y, k = 2027 + m // 12, m % 12 + 1
+            last = (date(y, k, 28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+            out += [date(y, k, 1), date(y, k, 15)] if every == "1-15" else [date(y, k, 15), last] if every == "15l" else [last]
+    rows = []
+    for d in out:
+        paid = d
+        while bank_off(paid):
+            paid -= timedelta(days=1)
+        if paid.year > 2027:
+            continue
+        send, left = paid, ahead
+        while left:
+            send -= timedelta(days=1)
+            left -= not bank_off(send)
+        rows.append((d, paid, send))
+    return rows
+
+
+def pay_calendar_words(every, rows):
+    """The line above the table: how many paydays, which months have one more, and a payday that lands in 2026."""
+    paid = [r[1] for r in rows if r[1].year == 2027]
+    usual = {"7": 4, "14": 2}.get(every)
+    more = [date(2027, m, 1).strftime("%B") for m in range(1, 13) if usual and sum(d.month == m for d in paid) > usual]
+    s = f"{len(paid)} paydays in 2027" + (f"; {and_list(more)} {'has' if len(more) == 1 else 'have'} {_words(usual + 1)}" if more else "") + "."
+    for d, p, _ in rows:
+        if p.year == 2026:
+            s += f" The payday of {d.strftime('%B %-d')} is not a banking day. Paid on the one before, December 31, 2026, it goes on the 2026 Form W-2."
+    return s
+
+
+def pay_calendar_box():
+    every, day, ahead = PC_START
+    rows = pay_calendar(every, day, ahead)
+    star = lambda r: r[1].strftime("%a %-d") + ("*" if r[0] != r[1] else "")
+    tr = "".join(f'<tr><th scope="row">{date(2027, m, 1).strftime("%B")}</th><td>' + "<br>".join(star(r) for r in rows if r[1].month == m) + "</td><td>"
+                 + "<br>".join(r[2].strftime("%a %b %-d") for r in rows if r[1].month == m) + "</td></tr>" for m in range(1, 13))
+    opts = lambda o, on: "".join(f'<option value="{v}"{" selected" if v == on else ""}>{w}</option>' for v, w in o)
+    data = json.dumps({"h": [h for h in BANK_HOLIDAYS if "2026-12-01" <= h < "2028-02-01"], "i": PC_IRS})
+    read = long(OFFICIAL["bank_holidays_2027"][0]["date_read"])
+    return ('<section class="jb pc" id="pay-calendar-box" aria-label="Your 2027 payroll calendar">'
+            f'<div class="jb-f" id="pc-f" hidden><p><label for="pc-e">You pay</label><select id="pc-e">{opts(PC_EVERY, every)}</select></p>'
+            f'<p id="pc-w"><label for="pc-d">One of your paydays</label><input id="pc-d" type="date" value="{day.isoformat()}"></p>'
+            f'<p><label for="pc-n">Payroll is sent</label><select id="pc-n">{opts([(str(i), f"{i} banking day{chr(115) if i > 1 else str()} before") for i in range(1, 6)], str(ahead))}</select></p></div>'
+            '<p class="pc-h">2027 payroll calendar, made on payrollswitchguide.com</p>'
+            f'<p class="jb-a" id="pc-s" aria-live="polite">{pay_calendar_words(every, rows)}</p>'
+            f'<div class="tw"><table><thead><tr><th scope="col">2027</th><th scope="col">Paydays</th><th scope="col">Send payroll by</th></tr></thead><tbody id="pc-t">{tr}</tbody></table></div>'
+            '<p class="pc-b" id="pc-b" hidden><button type="button" id="pc-i">Save to my calendar</button><button type="button" id="pc-p">Print</button></p>'
+            '<p class="jb-s"><span id="pc-m"' + ("" if any(r[0] != r[1] for r in rows) else " hidden") + '>* Moved to the banking day before a weekend or a bank holiday. </span>'
+            f'Banking days are Monday to Friday, less the <a href="https://www.federalreserve.gov/aboutthefed/k8.htm" rel="noopener">holidays the Federal Reserve Banks keep</a>, read {read}. '
+            'Your provider\'s own deadline counts; <a href="' + BASE + JAN_PAGE + '/#first-january-payday">six providers\' times, each from its own page</a>. '
+            'The saved file also holds the four Form 941 dates below.</p></section>\n'
+            f"<script>window.PC={data};</script>\n<script>{PAY_CALENDAR_JS}</script>\n")
+
+
+PAY_CALENDAR_JS = (
+    '(function(){var d=document,P=window.PC,g=function(i){return d.getElementById(i)},e=g("pc-e"),a=g("pc-d"),n=g("pc-n"),T=g("pc-t"),D=864e5,tm,sent=false,R=[];if(!P||!e)return;'
+    'var W=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],M=["January","February","March","April","May","June","July","August","September","October","November","December"];'
+    'function u(y,m,x){return Date.UTC(y,m,x)}function o(t){return new Date(t)}function iso(t){return o(t).toISOString().slice(0,10)}'
+    'function off(t){var w=o(t).getUTCDay();return w===0||w===6||P.h.indexOf(iso(t))>=0}'
+    'function days(){var v=e.value,k=+n.value,s,p,m,l=[],b=u(2027,0,1);if(v==="7"||v==="14"){p=+v*D;s=/^\\d{4}-\\d\\d-\\d\\d$/.test(a.value)?Date.parse(a.value):NaN;if(isNaN(s))return null;'
+    'for(s=b+((s-b)%p+p)%p;s<u(2028,0,5);s+=p)l.push(s)}'
+    'else for(m=0;m<13;m++){if(v==="1-15")l.push(u(2027,m,1),u(2027,m,15));else{if(v==="15l")l.push(u(2027,m,15));l.push(u(2027,m+1,0))}}'
+    'return l.map(function(t){var y=t,z,c=k;while(off(y))y-=D;z=y;while(c){z-=D;if(!off(z))c--}return[t,y,z]}).filter(function(r){return r[1]<u(2028,0,1)})}'
+    'function list(x){return x.length<2?x.join(""):x.slice(0,-1).join(", ")+" and "+x[x.length-1]}'
+    'function mon(t){return o(t).getUTCFullYear()<2027?0:o(t).getUTCMonth()}'
+    'function say(){var v=e.value,q={7:4,14:2}[v],c=M.map(function(){return 0}),N=0,s,x;R.forEach(function(r){if(r[1]>=u(2027,0,1)){N++;c[mon(r[1])]++}});'
+    'x=M.filter(function(_,i){return q&&c[i]>q});s=N+" paydays in 2027"+(x.length?"; "+list(x)+(x.length===1?" has ":" have ")+(q===4?"five":"three"):"")+".";'
+    'R.forEach(function(r){if(r[1]<u(2027,0,1))s+=" The payday of "+M[o(r[0]).getUTCMonth()]+" "+o(r[0]).getUTCDate()+" is not a banking day. Paid on the one before, December 31, 2026, it goes on the 2026 Form W-2."});return s}'
+    'function draw(){var w=e.value==="7"||e.value==="14";g("pc-w").hidden=!w;R=days()||[];g("pc-b").hidden=!R.length;g("pc-s").textContent=R.length?say():"Pick one of your paydays.";'
+    'g("pc-m").hidden=!R.some(function(r){return r[0]!==r[1]});'
+    '[].forEach.call(T.rows,function(tr,i){var p=tr.cells[1],q=tr.cells[2];p.textContent=q.textContent="";R.filter(function(r){return mon(r[1])===i}).forEach(function(r,j){'
+    'var y=o(r[1]),z=o(r[2]);if(j){p.appendChild(d.createElement("br"));q.appendChild(d.createElement("br"))}'
+    'p.appendChild(d.createTextNode(W[y.getUTCDay()]+" "+(y.getUTCFullYear()<2027?"Dec ":"")+y.getUTCDate()+(y.getUTCFullYear()<2027?", 2026":"")+(r[0]!==r[1]?"*":"")));'
+    'q.appendChild(d.createTextNode(W[z.getUTCDay()]+" "+M[z.getUTCMonth()].slice(0,3)+" "+z.getUTCDate()))})})}'
+    'function ev(t,k,s,x){var y=iso(t).replace(/-/g,"");return["BEGIN:VEVENT","UID:"+k+y+"@payrollswitchguide.com","DTSTAMP:20270101T000000Z","DTSTART;VALUE=DATE:"+y,"DTEND;VALUE=DATE:"+iso(t+D).replace(/-/g,""),'
+    '"SUMMARY:"+s,"TRANSP:TRANSPARENT"].concat(x?["DESCRIPTION:"+x]:[],"END:VEVENT")}'
+    'function file(){var L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Payroll Switch Guide//Payroll calendar 2027//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:Payroll 2027"],h=location.origin+location.pathname+"?utm_source=calendar";'
+    'R.forEach(function(r){var y=o(r[1]),f=W[y.getUTCDay()]+" "+M[y.getUTCMonth()]+" "+y.getUTCDate();L=L.concat(ev(r[2],"send","Send payroll for "+f,"Counted "+n.value+" banking day"+(n.value==="1"?"":"s")+" before payday. Your payroll provider\'s own deadline counts."),ev(r[1],"pay","Payday"))});'
+    'P.i.forEach(function(r){L=L.concat(ev(Date.parse(r[0]),"irs",r[1].replace(/,/g,"\\\\,"),"From IRS Publication 509 (2027). Every date with its source: "+h))});L.push("END:VCALENDAR");'
+    'return L.map(function(x){var y="";while(x.length>73){y+=x.slice(0,73)+"\\r\\n ";x=x.slice(73)}return y+x}).join("\\r\\n")+"\\r\\n"}'
+    'function tell(k){if(typeof window.gtag==="function")window.gtag("event",k,{every:e.value})}'
+    'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent){sent=true;tell("paycal_used")}},1500)}'
+    'g("pc-i").addEventListener("click",function(){var l=d.createElement("a"),h=URL.createObjectURL(new Blob([file()],{type:"text/calendar"}));l.href=h;l.download="payroll-calendar-2027.ics";d.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(h)},6e4);tell("paycal_saved")});'
+    'g("pc-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("pcp");window.addEventListener("afterprint",function f(){c.remove("pcp");window.removeEventListener("afterprint",f)});tell("paycal_printed");window.print()});'
+    '[e,a,n].forEach(function(x){x.addEventListener("input",used)});g("pc-f").hidden=false;draw()})();')
+
+
 BILL_JS = (
     '(function(){var d=document,R=window.YB,g=function(i){return d.getElementById(i)},n=g("yb-n"),T=g("yb-t"),O=g("yb-o"),C=g("yb-c"),tm,sent=false;if(!R||!n)return;'
     'var q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),A=[].slice.call(O.querySelectorAll("a")).concat(C),H=A.map(function(a){return a.getAttribute("href")});'
@@ -3782,7 +3899,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

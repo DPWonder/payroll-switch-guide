@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-do-i-pay-employees/
 Checked: 2026-12-04
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 On December 4, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2026)](https://www.irs.gov/publications/p15)).
 
@@ -56,7 +56,7 @@ The federal tax pages read for this page deal with the tax on wages, not with th
 - All federal tax deposits must be made by electronic funds transfer (EFT): through EFTPS, IRS Direct Pay or the IRS business tax account, each free of charge. An employer can instead arrange for its tax professional, financial institution, payroll service or other trusted third party to make them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
 
-The deposit schedules and every due date are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+Your 2027 paydays, the deposit schedules and every due date are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
 
 ## The forms that report the pay
 

@@ -254,7 +254,15 @@ footer a:hover{text-decoration:underline}
 .mb .jb-f{align-items:flex-end}
 .mb label{margin:0 0 6px}
 .mb thead th+th{text-align:right}
+.pc select{font:16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:0;padding:8px 10px;min-height:44px;max-width:100%;box-sizing:border-box}
+.pc select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.jb.pc input{width:158px}
+.pc .jb-a{margin:0 0 10px}
+.pc td{white-space:nowrap;font-variant-numeric:tabular-nums}
+.pc-b{margin:0 0 12px}
+.pc-h{display:none}
 @media print{.jb-f{display:none}}
+@media print{.pc-b{display:none}.pcp .pc-h{display:block;font:600 20px/1.3 var(--serif,Georgia,serif);margin:0 0 10px}.pcp body *:not(:has(#pay-calendar-box)):not(#pay-calendar-box):not(#pay-calendar-box *){display:none!important}}
 .cp{margin:18px 0 24px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:14px 0 12px;font:15px/1.5 var(--sans)}
 .cp p{margin:0 0 10px}
 .cp .btn{padding:12px 16px 11px;font-size:12px;border:0;border-radius:0;cursor:pointer;min-height:44px}

@@ -47,7 +47,7 @@ Federal income tax withholding is figured per payroll period, so a new schedule 
 - {{official:deposit_not_pay_frequency,0}}
 - {{official:each_payday,5}}
 
-Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The deposit dates are on [When are payroll tax deposits, Form 941 and W-2s due?](/when-are-payroll-tax-deposits-and-forms-due/)
+Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The paydays of 2027 for each schedule, and the deposit dates, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/).
 
 ## Changing in the middle of a pay period
 

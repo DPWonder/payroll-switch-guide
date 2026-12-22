@@ -737,6 +737,38 @@ if "--built" in sys.argv:
                 if ([m for *_, m in them] != [build.money(b + e * n) for b, e in got["e"]] or who in [slugs.get(u) for u, _, _ in them] or len(them) != len(build.BILL_NAMES) - (who in build.BILL_NAMES)
                         or [x[1].lower() for x in them] != sorted(x[1].lower() for x in them) or not all(said_(slugs[u], b, e) for (u, _, _), (b, e) in zip(them, got["e"]))):
                     problems.append(f"{p['slug']}: the other providers in the bill box are not A to Z, not complete, or differ from their own readings")
+        if "<!--pay-calendar-->" in p["body"]:            # the 2027 payday calendar: every day in it worked out again here, by another road than build.py's
+            import calendar as _cal
+            url_ = f"/{p['slug']}/"
+            h = (docs / p["slug"] / "index.html").read_text()
+            box, js = re.search(r'<section class="jb pc" id="pay-calendar-box".*?</section>', h, re.S), re.search(r"<script>window\.PC=(\{.*?\});</script>\n<script>(.*?)</script>", h, re.S)
+            fed = {date(2027, *x) for x in ((1, 1), (1, 18), (2, 15), (5, 31), (7, 5), (9, 6), (10, 11), (11, 11), (11, 25))}      # K.8, column 2027, read 2026-12-22: Saturday holidays close nothing
+            off_ = fed | {date(2026, 12, 25), date(2028, 1, 17)}
+            if not box or not js or "<!--pay-calendar-->" in h or "sponsored" in box.group(0) or h.count('id="pay-calendar-box"') != 1:
+                problems.append(f"{url_}: the 2027 payday calendar is missing, doubled or holds a partner link")
+            else:
+                got_ = json.loads(js.group(1))
+                want_h = sorted(d.isoformat() for d in off_)
+                if sorted(got_["h"]) != want_h:
+                    problems.append(f"{url_}: the calendar's bank holidays are not the Federal Reserve's for 2027: {sorted(set(got_['h']) ^ set(want_h))}")
+                irs = [x["fact"] for x in csv.DictReader((ROOT / "research" / "official.csv").open(encoding="utf-8")) if x["question"] == "calendar_2027"]
+                for iso_, words_ in got_["i"]:
+                    d_ = date.fromisoformat(iso_); said_ = f"{_cal.month_name[d_.month]} {d_.day}"
+                    if not any(said_ in f and "Form 941" in f for f in irs):
+                        problems.append(f"{url_}: the calendar file has an IRS date that no reading gives: {said_}")
+                work = [d for d in (date(2026, 12, 1) + timedelta(days=i) for i in range(400)) if d.weekday() < 5 and d not in off_]
+                pays = [d for d in work if d.year == 2027 and (d - date(2027, 1, 8)).days % 14 == 0]
+                lost = [d for d in (date(2027, 1, 8) + timedelta(days=14 * i) for i in range(26)) if d not in work]
+                cells = [re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", tr_, re.S) for tr_ in re.findall(r"<tr>(.*?)</tr>", re.search(r'<tbody id="pc-t">(.*?)</tbody>', box.group(0), re.S).group(1), re.S)]
+                want = [[_cal.month_name[m], "<br>".join(f"{d.strftime('%a')} {d.day}" for d in pays if d.month == m),
+                         "<br>".join((lambda z: f"{z.strftime('%a %b')} {z.day}")(work[work.index(d) - 4]) for d in pays if d.month == m)] for m in range(1, 13)]
+                if lost or len(pays) != 26 or cells != want:
+                    problems.append(f"{url_}: the calendar's table is not the 26 paydays from January 8, sent 4 banking days ahead")
+                if "26 paydays in 2027; April and October have three." not in box.group(0):
+                    problems.append(f"{url_}: the line above the calendar does not match its paydays")
+                if (js.group(2).count("gtag(") != 1 or 'window.gtag("event",k,{every:e.value})' not in js.group(2)
+                        or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|sessionStorage|cookie|<form", js.group(2) + box.group(0))):
+                    problems.append(f"{url_}: the calendar's script sends or keeps more than how often the reader pays")
         if "<!--my-bill-->" in p["body"]:                 # the reader's own bill next to the listed prices: sums worked out again, and the amount goes nowhere
             h, n = (docs / p["slug"] / "index.html").read_text(), build.BILL_PEOPLE
             box, js = re.search(r'<section class="jb yb mb" id="my-bill-box".*?</section>', h, re.S), re.search(r"<script>window\.MB=(\[.*?\]);</script>\n<script>(.*?)</script>", h, re.S)

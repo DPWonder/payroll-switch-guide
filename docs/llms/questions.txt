@@ -71,7 +71,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/
 Checked: 2026-12-07
-Updated: 2026-12-08
+Updated: 2026-12-22
 
 On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2026) did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
 
@@ -114,7 +114,7 @@ Federal income tax withholding is figured per payroll period, so a new schedule 
 - Pub. 15 (2026), section 11: the terms 'monthly schedule depositor' and 'semiweekly schedule depositor' don't refer to how often a business pays its employees or even how often it is required to make deposits. The deposit rules are based on the dates when wages are paid. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
-Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The deposit dates are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The paydays of 2027 for each schedule, and the deposit dates, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
 
 ## Changing in the middle of a pay period
 
