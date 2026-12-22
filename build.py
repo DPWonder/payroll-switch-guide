@@ -452,6 +452,13 @@ def cost_slug(slug):
     return f"{slug}-cost" if slug.endswith("-payroll") else f"{slug}-payroll-cost"
 
 
+def price_spot(slug):
+    """The price page, opened at the box where the reader's own number of people is worked out. Measured 2026-12-22 at 375 x 667 and 1280 x 800: from the
+    top of a price page the box and the button under it are below the first screen; opened at the box, both are on it. Every price a reader presses in a tool
+    or a price table goes here; a link in a sentence goes to the top. Undo: return the first half."""
+    return f"/{cost_slug(slug)}/" + ("#your-bill" if slug in BILL else "")
+
+
 def cost_of(slug):
     """'adp' for the page 'adp-payroll-cost' (written by owner/tools/make_cost.py); None for any other."""
     return next((p["slug"] for p in PROVIDERS if slug == cost_slug(p["slug"])), None)
@@ -1076,7 +1083,7 @@ def listed_table():
     every sum from the base and per-person fee in the same row."""
     rows = []
     for p in sorted(PROVIDERS, key=lambda x: x["name"].lower()):
-        name = f"[{p['name']}](/{cost_slug(p['slug'])}/)" if cost_slug(p["slug"]) in HAND else p["name"]
+        name = f"[{p['name']}]({price_spot(p['slug'])})" if cost_slug(p["slug"]) in HAND else p["name"]
         for r, plan, b, e, tot in listed_rates(p["slug"]):
             rows.append(f"| {name}: {plan} | {money(b)} base + {money(e)} per person | "
                         + " | ".join(money(x) for _, x in tot) + f" | [{long(r['date_read'])}]({r['url']}) |")
@@ -1158,7 +1165,7 @@ def one_token(arg):
         lines = ["| Provider: plan | A month | Files the payroll taxes for you | W-2s at year-end | Listed price | Read on its own page |", "|---|---|---|---|---|---|"]
         for t, name, slug, plan, b, e, tax, w2, r in rows_:
             shown = name if name not in plan else ""
-            label = f"[{name}](/{cost_slug(slug)}/): {plan}" if cost_slug(slug) in HAND else f"{name}: {plan}"
+            label = f"[{name}]({price_spot(slug)}): {plan}" if cost_slug(slug) in HAND else f"{name}: {plan}"
             price = f"{money(b)} base + {money(e)} per person" if b else f"{money(e)} per employee, no base fee"
             lines.append(f"| {label} | {money(t)} | {tax} | {w2} | {price} | [{long(r['date_read'])}]({r['url']}) |")
         return ("\n".join(lines) + "\n\nLowest price first. The order is the price only, not a judgement of the service, and who pays this site plays "
@@ -1234,7 +1241,7 @@ def calc_html(body):
         return body
     have = {pg["slug"] for pg in SITE_PAGES}
     data = [{"p": p["name"], "l": plan, "b": b, "e": e, "d": long(r["date_read"]), "u": r["url"],
-             "c": f"/{cost_slug(p['slug'])}/" if cost_slug(p["slug"]) in have else ""}
+             "c": price_spot(p["slug"]) if cost_slug(p["slug"]) in have else ""}
             for p in sorted(PROVIDERS, key=lambda x: x["name"].lower()) for r, plan, b, e, _ in listed_rates(p["slug"])]
     label = ("These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and "
              "offers are not included, and the price a business pays is the one in its own quote or agreement.")
@@ -1258,7 +1265,7 @@ def calc_html(body):
         'var w=el("div"),t=el("table"),h=el("thead"),r=el("tr"),b=el("tbody");w.className="tw";'
         '["Provider: plan","Listed rate",who,"Read on the provider\'s page"].forEach(function(x){var c=el("th",x);c.scope="col";r.appendChild(c)});'
         'h.appendChild(r);t.appendChild(h);R.forEach(function(x){var tr=el("tr"),c=el("th"),td=el("td"),a=el("a",x.d);'
-        'if(x.c){var cl=el("a",x.p);cl.href=x.c+(k!==5?"?people="+k:"");c.appendChild(cl);c.appendChild(d.createTextNode(": "+x.l))}else c.textContent=x.p+": "+x.l;'
+        'if(x.c){var cl=el("a",x.p);cl.href=x.c.replace(/(#.*)?$/,k!==5?"?people="+k+"$1":"$1");c.appendChild(cl);c.appendChild(d.createTextNode(": "+x.l))}else c.textContent=x.p+": "+x.l;'
         'c.scope="row";tr.appendChild(c);tr.appendChild(el("td",m(x.b)+" base + "+m(x.e)+" per person"));'
         'tr.appendChild(el("td",m(x.b+x.e*k)));a.href=x.u;a.rel="noopener";td.appendChild(a);tr.appendChild(td);b.appendChild(tr)});'
         't.appendChild(b);w.appendChild(t);o.appendChild(w);o.appendChild(el("p",' + json.dumps(label) + '))}'
@@ -3527,7 +3534,7 @@ def jan_rows():
     for name, steps, _, _ in paste_rows(md)[1]:
         short, slug, plan = JAN_PLAN[name]
         x = one[slug, plan]
-        out.append((short, page[name], f"/{cost_slug(slug)}/", [[str(_last_day(_LASTDAY.match(d))) for d in s[1]] for s in steps], x[4], x[5], x[6], x[8]["date_read"]))
+        out.append((short, page[name], price_spot(slug), [[str(_last_day(_LASTDAY.match(d))) for d in s[1]] for s in steps], x[4], x[5], x[6], x[8]["date_read"]))
     return sorted(out, key=lambda r: r[0].lower())
 
 
@@ -3603,7 +3610,7 @@ BILL_PEOPLE = 5
 
 def bill_others(slug):
     """[(name, price page, base, per person, reading)], A to Z, without this provider."""
-    out = [(BILL_NAMES[x[2]], f"/{cost_slug(x[2])}/", x[4], x[5], x[8]) for x in one_rows()
+    out = [(BILL_NAMES[x[2]], price_spot(x[2]), x[4], x[5], x[8]) for x in one_rows()
            if x[2] != slug and x[2] in BILL_NAMES and x[6].startswith(("Yes", "Federal and state"))]
     return sorted(out, key=lambda x: x[0].lower())
 
@@ -3721,7 +3728,7 @@ MY_BILL_JS = (
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,t=b.value.replace(/[$,\\s]/g,""),p=+t,has=ok&&/^\\d+(\\.\\d{1,2})?$/.test(t)&&p>0&&p<=1e6;'
     'g("mb-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";'
     'R.forEach(function(r,i){var x=r[0]+r[1]*c,y=Math.round((x-p)*100)/100,w=T.rows[i].cells;w[1].textContent=ok?m(x):"\\u2013";w[2].textContent=!has?"\\u2013":y===0?"the same":m(Math.abs(y))+(y<0?" less":" more")});'
-    'A.forEach(function(a,i){a.setAttribute("href",H[i]+(ok&&c!==5?"?people="+c:""))})}'
+    'A.forEach(function(a,i){a.setAttribute("href",H[i].replace(/(#.*)?$/,ok&&c!==5?"?people="+c+"$1":"$1"))})}'
     'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","mybill_used",{people:+n.value})}},1500)}'
     'n.addEventListener("input",used);b.addEventListener("input",used);draw()})();')
 
@@ -3827,7 +3834,7 @@ FIRST_YEAR_JS = (
     'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,t=q.value.replace(/[$,\\s]/g,""),u=+t,has=/^\\d+(\\.\\d{1,2})?$/.test(t)&&u>0&&u<=1e6,L=[];'
     'g("fy-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";'
-    'R.forEach(function(x){var y=x[1][0]+x[1][1]*c,z=y*x[1][2]+x[1][3];x[0].cells[1].textContent=ok?m(z):"\\u2013";x[0].cells[2].textContent=ok?m(y*12):"\\u2013";x[2].setAttribute("href",x[3]+(ok&&c!==5?"?people="+c:""));L.push([ok?z:0,x[0]])});'
+    'R.forEach(function(x){var y=x[1][0]+x[1][1]*c,z=y*x[1][2]+x[1][3];x[0].cells[1].textContent=ok?m(z):"\\u2013";x[0].cells[2].textContent=ok?m(y*12):"\\u2013";x[2].setAttribute("href",x[3].replace(/(#.*)?$/,ok&&c!==5?"?people="+c+"$1":"$1"));L.push([ok?z:0,x[0]])});'
     'if(has){var o=F.q[+s.value],e=o[3]&&k>o[3]&&o[1]<12;Y.querySelector("b").textContent=o[0];Y.querySelector("small").textContent=e?"its offer has ended":o[2];Y.cells[1].textContent=m(u*(e?12:o[1]));Y.cells[2].textContent=m(u*12);L.push([u*(e?12:o[1]),Y])}'
     'else if(Y.parentNode)Y.parentNode.removeChild(Y);L.sort(function(a,b){return a[0]-b[0]}).forEach(function(x){T.appendChild(x[1])});return has}'
     'function used(){var h=draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","firstyear_used",{people:+n.value,next_to:h?F.q[+s.value][0]:"nothing"})}},2500)}'
@@ -4060,7 +4067,7 @@ def from_box(slug):
     r, plan, base, per = next(x[:4] for x in sorted(listed_rates(slug), key=lambda x: x[2] + 5 * x[3]))
     end, small, large = FROM_HELP[slug]
     tail = f", free if you speak to its Sales team and create an account by {long(end)}."
-    data = {"n": n, "p": plan, "b": base, "e": per, "d": long(r["date_read"]), "c": f"{BASE}{cost_slug(slug)}/",
+    data = {"n": n, "p": plan, "b": base, "e": per, "d": long(r["date_read"]), "c": price_spot(slug),
             "h": [small + tail, large + tail] if TODAY.isoformat() <= end else None}
     return (f'<section class="jb jb--l fb" id="from-box" aria-label="Your own switch to {html.escape(n)}">'
             '<p class="jb-f" id="fb-f" hidden><b>Which payroll company do you have now?</b><label for="fb-s">Company</label><select id="fb-s"><option value="">Choose one</option></select>'
@@ -4080,7 +4087,7 @@ FROM_JS = (
     'put(H[1].textContent,r.cells[1].innerHTML+".");'
     'if(D.h)put("Help with it",ok?D.h[k<10?0:1]:"type how many people you pay.");'
     'var c=null;if(l){c=l.cloneNode(false);c.textContent="Steps, records and last bill"}put("Leaving "+x,r.cells[2].innerHTML+".",c);'
-    'var e=d.createElement("a");e.href=D.c;e.textContent="Every plan";put(D.n+"\u2019s price"+(z?" for "+z:""),(ok?"<b>"+m(D.b+D.e*k)+"</b> a month on "+D.p+" (":"on "+D.p+", ")+m(D.b)+" and "+m(D.e)+" for each"+(ok?")":"")+", as its page showed on "+D.d+", before any offer.",e)}'
+    'var e=d.createElement("a");e.href=D.c.replace(/(#.*)?$/,ok&&k!==5?"?people="+k+"$1":"$1");e.textContent="Every plan";put(D.n+"\u2019s price"+(z?" for "+z:""),(ok?"<b>"+m(D.b+D.e*k)+"</b> a month on "+D.p+" (":"on "+D.p+", ")+m(D.b)+" and "+m(D.e)+" for each"+(ok?")":"")+", as its page showed on "+D.d+", before any offer.",e)}'
     'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){var w=s.options[s.selectedIndex].textContent;if(s.value&&w!==last){last=w;if(typeof window.gtag==="function")window.gtag("event","from_used",{from:w})}},1200)}'
     's.addEventListener("change",used);n.addEventListener("input",used);g("fb-f").hidden=false;draw()}'
     'if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",start);else start()})();')
@@ -4131,7 +4138,7 @@ BILL_JS = (
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,s=function(r){return ok?m(r[0]+r[1]*c):"\\u2013"};'
     '[].forEach.call(d.querySelectorAll(".yb-h"),function(e){e.textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people"});'
     'R.o.forEach(function(r,i){T.rows[i].cells[1].textContent=s(r)});R.e.forEach(function(r,i){O.children[i].lastChild.textContent=s(r)});'
-    'A.forEach(function(a,i){a.setAttribute("href",H[i]+(ok&&c!==5?"?people="+c:""))})}'
+    'A.forEach(function(a,i){a.setAttribute("href",H[i].replace(/(#.*)?$/,ok&&c!==5?"?people="+c+"$1":"$1"))})}'
     'n.addEventListener("input",function(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","bill_used",{people:+n.value})}},1500)});draw()})();')
 
 
@@ -4148,7 +4155,7 @@ JAN_BOX_JS = (
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,x=R.map(function(r){return r[1]+r[2]*c}),lo=Math.min.apply(null,x),hi=Math.max.apply(null,x);'
     'g("jb-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";g("jb-p").textContent=D[p];'
     'if(T){[].forEach.call(f.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",+b.value===p?"true":"false")});'
-    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);var a=tr.cells[2].firstChild;a.textContent=ok?m(x[i]):"\\u2013";a.setAttribute("href",P[i]+(ok&&c!==5?"?people="+c:""))})}'
+    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);var a=tr.cells[2].firstChild;a.textContent=ok?m(x[i]):"\\u2013";a.setAttribute("href",P[i].replace(/(#.*)?$/,ok&&c!==5?"?people="+c+"$1":"$1"))})}'
     'else{g("jb-w").textContent=when(all(p));g("jb-m").textContent=ok?m(lo)+" to "+m(hi):"\\u2013";go.setAttribute("href",ok&&c!==5?to.replace("#","?people="+c+"#"):to)}}'
     'function used(){clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","january_used",{people:+n.value,first_payday:D[p]})}},1500)}'
     'n.addEventListener("input",function(){draw();used()});'

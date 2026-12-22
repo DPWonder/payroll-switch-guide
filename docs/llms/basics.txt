@@ -328,7 +328,9 @@ Of the 19 payroll companies this site reads, two sell an online plan that works 
 
 <!--slim-->
 
-A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers. More on each: [what Patriot costs](https://payrollswitchguide.com/patriot-payroll-cost/), [what SurePayroll costs](https://payrollswitchguide.com/surepayroll-payroll-cost/).
+**Your own month:** type how many people you pay, at [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill) or [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill).
+
+A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers.
 
 - **What stays with you on such a plan:** the deposits in Step 4 and the returns in Step 5 below, on [these dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
 - **When QuickBooks takes the tax money:** on each pay date; it holds the money until the tax is due. Local taxes are automated on Premium and Elite only, so on Workforce Payroll they stay with the employer ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US)).

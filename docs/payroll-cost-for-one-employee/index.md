@@ -11,20 +11,20 @@ One employee costs the base fee plus one per-employee fee, and on some pages an 
 
 | Provider: plan | A month | Files the payroll taxes for you | W-2s at year-end | Listed price | Read on its own page |
 |---|---|---|---|---|---|
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $21 | No, you file them | You file them | $17 base + $4 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Basic Payroll | $21 | No, you file them | You file them | $17 base + $4 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
 | [Deel](https://payrollswitchguide.com/deel-payroll-cost/): HR and US payroll bundle (sold through a demo) | $22 | Yes | Filed; no charge named | $22 per employee, no base fee | [December 21, 2026](https://www.deel.com/solutions/payroll/us/) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $24 | No, you file them | Not stated for this plan | $20 base + $4 per person | [December 21, 2026](https://www.surepayroll.com/switch) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $36 | Yes, the first state included | $50 a year plus $5 a form | $29 base + $7 per person | [December 21, 2026](https://www.surepayroll.com/pricing) |
-| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/): Full-service payroll | $41 | Yes | Included | $35 base + $6 per person | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $42 | Yes | Included | $37 base + $5 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): No Tax Filing | $24 | No, you file them | Not stated for this plan | $20 base + $4 per person | [December 21, 2026](https://www.surepayroll.com/switch) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service | $36 | Yes, the first state included | $50 a year plus $5 a form | $29 base + $7 per person | [December 21, 2026](https://www.surepayroll.com/pricing) |
+| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/#your-bill): Full-service payroll | $41 | Yes | Included | $35 base + $6 per person | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Full Service Payroll | $42 | Yes | Included | $37 base + $5 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
 | [Paychex](https://payrollswitchguide.com/paychex-payroll-cost/): Flex Essentials, limited-time price | $44 | Yes; a tax administration fee may apply | Filed; charge not stated | $39 base + $5 per person | [December 21, 2026](https://www.paychex.com/payroll/paychex-flex-essentials) |
-| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/): US payroll | $46 | Yes | Filed; no charge named | $40 base + $6 per person | [December 21, 2026](https://www.waveapps.com/payroll) |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $55 | Yes | Included | $49 base + $6 per person | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $56 | Yes | Included | $49 base + $7 per person | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on; its time-tracking plan comes on top | $57 | Yes | Electronic copies included | $49 base + $8 per person | [December 21, 2026](https://buddypunch.com/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Payroll | $57 | Federal and state, not local; a state filing fee is extra | Not stated on the pages read | $50 base + $7 per person | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $58 | Yes | Filed; no charge named | $50 base + $8 per person | [December 21, 2026](https://www.justworks.com/pricing) |
-| [ADP](https://payrollswitchguide.com/adp-payroll-cost/): Roll by ADP | $66 | Yes | Filed; no charge named | $59 base + $7 per person | [December 21, 2026](https://www.rollbyadp.com/pricing) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/#your-bill): US payroll | $46 | Yes | Filed; no charge named | $40 base + $6 per person | [December 21, 2026](https://www.waveapps.com/payroll) |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill): Payroll Essentials | $55 | Yes | Included | $49 base + $6 per person | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Simple | $56 | Yes | Included | $49 base + $7 per person | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll add-on; its time-tracking plan comes on top | $57 | Yes | Electronic copies included | $49 base + $8 per person | [December 21, 2026](https://buddypunch.com/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Payroll | $57 | Federal and state, not local; a state filing fee is extra | Not stated on the pages read | $50 base + $7 per person | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill): Payroll | $58 | Yes | Filed; no charge named | $50 base + $8 per person | [December 21, 2026](https://www.justworks.com/pricing) |
+| [ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): Roll by ADP | $66 | Yes | Filed; no charge named | $59 base + $7 per person | [December 21, 2026](https://www.rollbyadp.com/pricing) |
 
 Lowest price first. The order is the price only, not a judgement of the service, and who pays this site plays no part in it. These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 

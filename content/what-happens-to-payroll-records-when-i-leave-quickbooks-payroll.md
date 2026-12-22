@@ -42,6 +42,8 @@ Yes. Gusto, OnPay, Patriot and Paychex name QuickBooks Desktop on their own page
 
 <!--slim-->
 
+**Your own month:** type how many people you pay, at [Gusto](/gusto-payroll-cost/#your-bill), [OnPay](/onpay-payroll-cost/#your-bill) or [Patriot](/patriot-payroll-cost/#your-bill). Paychex's plans are on [its price page](/paychex-payroll-cost/).
+
 A to Z, not a ranking. The pages were read December 22, 2026. Square's payroll page names [QuickBooks Online only](https://squareup.com/us/en/payroll); ADP's page on [RUN's integrations](https://www.adp.com/knowledge/products/run/integrations/common-integrations) names QuickBooks without saying which one. Price: the lowest listed plan that files the payroll taxes, before add-ons and offers ([every plan, with the day it was read](/payroll-prices-today/)).
 
 - **What you pay now:** divide the yearly amount on your own Desktop Payroll renewal notice by 12, add the monthly fee for each employee, and [set it next to nine listed prices](/payroll-price-changes/#my-bill).

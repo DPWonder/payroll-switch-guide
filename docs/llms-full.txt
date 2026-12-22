@@ -483,24 +483,24 @@ Starting with a new provider in January? For a first payday on January 8, the la
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
-| [ADP](https://payrollswitchguide.com/adp-payroll-cost/): Roll by ADP | $59 base + $7 per person | $94 | $129 | $234 | [December 21, 2026](https://www.rollbyadp.com/pricing) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 21, 2026](https://buddypunch.com/pricing/) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 21, 2026](https://buddypunch.com/payroll/) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 21, 2026](https://www.justworks.com/pricing) |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Payroll | $50 base + $7 per person | $85 | $120 | $225 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Premium | $88 base + $13 per person | $153 | $218 | $413 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Elite | $134 base + $17 per person | $219 | $304 | $559 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/): Full-service payroll | $35 base + $6 per person | $65 | $95 | $185 | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 21, 2026](https://www.surepayroll.com/pricing) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://www.surepayroll.com/pricing) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
-| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 21, 2026](https://www.waveapps.com/payroll) |
+| [ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): Roll by ADP | $59 base + $7 per person | $94 | $129 | $234 | [December 21, 2026](https://www.rollbyadp.com/pricing) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 21, 2026](https://buddypunch.com/pricing/) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 21, 2026](https://buddypunch.com/payroll/) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 21, 2026](https://www.justworks.com/pricing) |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Payroll | $50 base + $7 per person | $85 | $120 | $225 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Premium | $88 base + $13 per person | $153 | $218 | $413 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Elite | $134 base + $17 per person | $219 | $304 | $559 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/#your-bill): Full-service payroll | $35 base + $6 per person | $65 | $95 | $185 | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 21, 2026](https://www.surepayroll.com/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://www.surepayroll.com/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/#your-bill): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 21, 2026](https://www.waveapps.com/payroll) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -711,24 +711,24 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
-| [ADP](https://payrollswitchguide.com/adp-payroll-cost/): Roll by ADP | $59 base + $7 per person | $94 | $129 | $234 | [December 21, 2026](https://www.rollbyadp.com/pricing) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 21, 2026](https://buddypunch.com/pricing/) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 21, 2026](https://buddypunch.com/payroll/) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 21, 2026](https://www.justworks.com/pricing) |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Payroll | $50 base + $7 per person | $85 | $120 | $225 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Premium | $88 base + $13 per person | $153 | $218 | $413 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Elite | $134 base + $17 per person | $219 | $304 | $559 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/): Full-service payroll | $35 base + $6 per person | $65 | $95 | $185 | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 21, 2026](https://www.surepayroll.com/pricing) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://www.surepayroll.com/pricing) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
-| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 21, 2026](https://www.waveapps.com/payroll) |
+| [ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): Roll by ADP | $59 base + $7 per person | $94 | $129 | $234 | [December 21, 2026](https://www.rollbyadp.com/pricing) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 21, 2026](https://buddypunch.com/pricing/) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 21, 2026](https://buddypunch.com/payroll/) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 21, 2026](https://www.justworks.com/pricing) |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Payroll | $50 base + $7 per person | $85 | $120 | $225 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Premium | $88 base + $13 per person | $153 | $218 | $413 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Elite | $134 base + $17 per person | $219 | $304 | $559 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/#your-bill): Full-service payroll | $35 base + $6 per person | $65 | $95 | $185 | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 21, 2026](https://www.surepayroll.com/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://www.surepayroll.com/pricing) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/#your-bill): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 21, 2026](https://www.waveapps.com/payroll) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -5740,7 +5740,9 @@ Of the 19 payroll companies this site reads, two sell an online plan that works 
 
 <!--slim-->
 
-A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers. More on each: [what Patriot costs](https://payrollswitchguide.com/patriot-payroll-cost/), [what SurePayroll costs](https://payrollswitchguide.com/surepayroll-payroll-cost/).
+**Your own month:** type how many people you pay, at [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill) or [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill).
+
+A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers.
 
 - **What stays with you on such a plan:** the deposits in Step 4 and the returns in Step 5 below, on [these dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
 - **When QuickBooks takes the tax money:** on each pay date; it holds the money until the tax is due. Local taxes are automated on Premium and Elite only, so on Workforce Payroll they stay with the employer ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US)).
@@ -6869,20 +6871,20 @@ One employee costs the base fee plus one per-employee fee, and on some pages an 
 
 | Provider: plan | A month | Files the payroll taxes for you | W-2s at year-end | Listed price | Read on its own page |
 |---|---|---|---|---|---|
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Basic Payroll | $21 | No, you file them | You file them | $17 base + $4 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Basic Payroll | $21 | No, you file them | You file them | $17 base + $4 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
 | [Deel](https://payrollswitchguide.com/deel-payroll-cost/): HR and US payroll bundle (sold through a demo) | $22 | Yes | Filed; no charge named | $22 per employee, no base fee | [December 21, 2026](https://www.deel.com/solutions/payroll/us/) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): No Tax Filing | $24 | No, you file them | Not stated for this plan | $20 base + $4 per person | [December 21, 2026](https://www.surepayroll.com/switch) |
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/): Full Service | $36 | Yes, the first state included | $50 a year plus $5 a form | $29 base + $7 per person | [December 21, 2026](https://www.surepayroll.com/pricing) |
-| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/): Full-service payroll | $41 | Yes | Included | $35 base + $6 per person | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/): Full Service Payroll | $42 | Yes | Included | $37 base + $5 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): No Tax Filing | $24 | No, you file them | Not stated for this plan | $20 base + $4 per person | [December 21, 2026](https://www.surepayroll.com/switch) |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service | $36 | Yes, the first state included | $50 a year plus $5 a form | $29 base + $7 per person | [December 21, 2026](https://www.surepayroll.com/pricing) |
+| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/#your-bill): Full-service payroll | $41 | Yes | Included | $35 base + $6 per person | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Full Service Payroll | $42 | Yes | Included | $37 base + $5 per person | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
 | [Paychex](https://payrollswitchguide.com/paychex-payroll-cost/): Flex Essentials, limited-time price | $44 | Yes; a tax administration fee may apply | Filed; charge not stated | $39 base + $5 per person | [December 21, 2026](https://www.paychex.com/payroll/paychex-flex-essentials) |
-| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/): US payroll | $46 | Yes | Filed; no charge named | $40 base + $6 per person | [December 21, 2026](https://www.waveapps.com/payroll) |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/): Payroll Essentials | $55 | Yes | Included | $49 base + $6 per person | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/): Simple | $56 | Yes | Included | $49 base + $7 per person | [December 21, 2026](https://gusto.com/product/pricing) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/): Payroll add-on; its time-tracking plan comes on top | $57 | Yes | Electronic copies included | $49 base + $8 per person | [December 21, 2026](https://buddypunch.com/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/): Workforce Payroll | $57 | Federal and state, not local; a state filing fee is extra | Not stated on the pages read | $50 base + $7 per person | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/): Payroll | $58 | Yes | Filed; no charge named | $50 base + $8 per person | [December 21, 2026](https://www.justworks.com/pricing) |
-| [ADP](https://payrollswitchguide.com/adp-payroll-cost/): Roll by ADP | $66 | Yes | Filed; no charge named | $59 base + $7 per person | [December 21, 2026](https://www.rollbyadp.com/pricing) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/#your-bill): US payroll | $46 | Yes | Filed; no charge named | $40 base + $6 per person | [December 21, 2026](https://www.waveapps.com/payroll) |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill): Payroll Essentials | $55 | Yes | Included | $49 base + $6 per person | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Simple | $56 | Yes | Included | $49 base + $7 per person | [December 21, 2026](https://gusto.com/product/pricing) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll add-on; its time-tracking plan comes on top | $57 | Yes | Electronic copies included | $49 base + $8 per person | [December 21, 2026](https://buddypunch.com/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Payroll | $57 | Federal and state, not local; a state filing fee is extra | Not stated on the pages read | $50 base + $7 per person | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill): Payroll | $58 | Yes | Filed; no charge named | $50 base + $8 per person | [December 21, 2026](https://www.justworks.com/pricing) |
+| [ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): Roll by ADP | $66 | Yes | Filed; no charge named | $59 base + $7 per person | [December 21, 2026](https://www.rollbyadp.com/pricing) |
 
 Lowest price first. The order is the price only, not a judgement of the service, and who pays this site plays no part in it. These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -8095,15 +8097,15 @@ For five people, the first 12 months come to $384 (SurePayroll) to $1,080 (Justw
 
 | Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
 |---|---|---|
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
-| [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
-| [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/) Workforce Payroll: $1 a month for 3 months; on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
-| [Wave](https://payrollswitchguide.com/wave-payroll-cost/) US payroll: up to 30 days free; from the first payroll; no end date given | $770 | $840 |
-| [Square](https://payrollswitchguide.com/square-payroll-cost/) full-service payroll: no offer shown | $780 | $780 |
-| [Roll by ADP](https://payrollswitchguide.com/adp-payroll-cost/): 3 months free; for new Roll customers; no end date given | $846 | $1,128 |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/) Payroll Essentials: first month free; no end date given | $869 | $948 |
-| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/) Payroll: no offer shown | $1,080 | $1,080 |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
+| [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
+| [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill) Workforce Payroll: $1 a month for 3 months; on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
+| [Wave](https://payrollswitchguide.com/wave-payroll-cost/#your-bill) US payroll: up to 30 days free; from the first payroll; no end date given | $770 | $840 |
+| [Square](https://payrollswitchguide.com/square-payroll-cost/#your-bill) full-service payroll: no offer shown | $780 | $780 |
+| [Roll by ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): 3 months free; for new Roll customers; no end date given | $846 | $1,128 |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill) Payroll Essentials: first month free; no end date given | $869 | $948 |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill) Payroll: no offer shown | $1,080 | $1,080 |
 
 Lowest first 12 months first; a sum, not a ranking of the services. Listed fees and offers read December 12, 21 and 22, 2026; [each offer with its source](https://payrollswitchguide.com/offers/).
 
@@ -9237,6 +9239,8 @@ Yes. Gusto, OnPay, Patriot and Paychex name QuickBooks Desktop on their own page
 | Paychex | A file Paychex Flex General Ledger makes after each payroll; you import it ([Paychex](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks)) | $64 a month ($39 base plus 5 × $5) on Essentials, a limited-time price for 1 to 9 employees; the page names no plan for the file |
 
 <!--slim-->
+
+**Your own month:** type how many people you pay, at [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill), [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill) or [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill). Paychex's plans are on [its price page](https://payrollswitchguide.com/paychex-payroll-cost/).
 
 A to Z, not a ranking. The pages were read December 22, 2026. Square's payroll page names [QuickBooks Online only](https://squareup.com/us/en/payroll); ADP's page on [RUN's integrations](https://www.adp.com/knowledge/products/run/integrations/common-integrations) names QuickBooks without saying which one. Price: the lowest listed plan that files the payroll taxes, before add-ons and offers ([every plan, with the day it was read](https://payrollswitchguide.com/payroll-prices-today/)).
 

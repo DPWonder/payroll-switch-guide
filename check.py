@@ -698,7 +698,7 @@ if "--built" in sys.argv:
         # and from at least 3 other pages (counted once, below the loop); on a provider page each section's question
         # page and its pair pages.
         INBOUND.setdefault(p["slug"], set())
-        for u in set(re.findall(rf'href="{re.escape(build.BASE)}([a-z0-9-]+)/"', h)):
+        for u in set(re.findall(rf'href="{re.escape(build.BASE)}([a-z0-9-]+)/(?:#[a-z0-9-]+)?"', h)):
             if u != p["slug"]:
                 INBOUND.setdefault(u, set()).add(p["slug"])
         under = sum(len(re.findall("<a ", m)) for m in re.findall(r'<nav class="more".*?</nav>', h, re.S))
@@ -743,6 +743,17 @@ if "--built" in sys.argv:
         h = f.read_text()
         if re.search(r'href="[^"]*[?&]people=', h) or any("!==5?" not in h[max(0, m.start() - 24):m.start()] for m in re.finditer(r'"\?people="\+', h)):
             problems.append(f"{f.parent.name}: a link carries ?people= for the number every page starts with")
+    # a link to a spot on one of our pages finds that spot, and a price pressed in a tool or a price table opens at the reader's own month (build.price_spot)
+    html_ = {f.parent.name: f.read_text() for f in docs.glob("*/index.html")} | {"": (docs / "index.html").read_text()}
+    ids_ = {s: set(re.findall(r'\bid="([^"]+)"', h)) for s, h in html_.items()}
+    for s, h in html_.items():
+        for u, spot in sorted(set(re.findall(rf'href="(?:{re.escape(build.SITE)}|{re.escape(build.BASE)})(?:([a-z0-9-]+)/)?(?:\?[^"#]*)?#([^"]+)"', h)) | {(s, x) for x in re.findall(r'href="#([^"]+)"', h)}):
+            if u in ids_ and spot not in ids_[u]:
+                problems.append(f"{s or 'home'}: links /{u}/#{spot}, and that page has no such spot")
+        for box in re.findall(r'<(tbody id="(?:jb|mb|fy)-t"|ul class="yb-o")[^>]*>(.*?)</(?:tbody|ul)>', h, re.S):
+            for u in re.findall(r'href="/([a-z-]+-cost)/"', box[1]):
+                if "your-bill" in ids_.get(u, ()):
+                    problems.append(f"{s}: a price in its box opens /{u}/ at the top, not at the reader's own month")
     # the hidden data holds words, never our own marks (2026-12-22: a step list's name had run on into a table)
     def marks(o, key=""):
         if isinstance(o, dict):
@@ -781,7 +792,7 @@ if "--built" in sys.argv:
             else:
                 got = json.loads(re.search(r"window\.YB=(\{.*?\});</script>", h).group(1))
                 own = re.findall(r'<tr><th scope="row">([^<]+)</th><td>(\$[\d,.]+)</td></tr>', box.group(0))
-                them = re.findall(r'<li><a href="/([a-z-]+)/">([^<]+)</a> <span>(\$[\d,.]+)</span></li>', rest.group(0))
+                them = re.findall(r'<li><a href="/([a-z-]+)/#your-bill">([^<]+)</a> <span>(\$[\d,.]+)</span></li>', rest.group(0))
                 slugs = {build.cost_slug(k): k for k in build.BILL_NAMES}
                 if len(own) != len(got["o"]) or [m for _, m in own] != [build.money(b + e * n) for b, e in got["o"]] or not all(said_(who, b, e) for b, e in got["o"]):
                     problems.append(f"{p['slug']}: a sum in the bill box is not the provider's own listed base plus {n} times its fee per person")
@@ -917,7 +928,7 @@ if "--built" in sys.argv:
         if "<!--my-bill-->" in p["body"]:                 # the reader's own bill next to the listed prices: sums worked out again, and the amount goes nowhere
             h, n = (docs / p["slug"] / "index.html").read_text(), build.BILL_PEOPLE
             box, js = re.search(r'<section class="jb yb mb" id="my-bill-box".*?</section>', h, re.S), re.search(r"<script>window\.MB=(\[.*?\]);</script>\n<script>(.*?)</script>", h, re.S)
-            slugs = {f"/{build.cost_slug(k)}/": k for k in build.BILL_NAMES}
+            slugs = {build.price_spot(k): k for k in build.BILL_NAMES}
             rows = re.findall(r'<tr><th scope="row"><a href="([^"]+)">([^<]+)</a></th><td>(\$[\d,.]+)</td></tr>', box.group(0)) if box else []
             fees = json.loads(js.group(1)) if js else []
             listed_ = lambda slug, b, e: any(f"${b:g}" in r["value"] and re.search(rf"\${e:g}(?:/month)? per ", r["value"]) for f in ("plan", "roll_price") for r in build.public_rows(slug, f))

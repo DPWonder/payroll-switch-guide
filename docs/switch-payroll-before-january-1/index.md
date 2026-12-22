@@ -23,15 +23,15 @@ For five people, the first 12 months come to $384 (SurePayroll) to $1,080 (Justw
 
 | Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
 |---|---|---|
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
-| [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
-| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
-| [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/) Workforce Payroll: $1 a month for 3 months; on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
-| [Wave](https://payrollswitchguide.com/wave-payroll-cost/) US payroll: up to 30 days free; from the first payroll; no end date given | $770 | $840 |
-| [Square](https://payrollswitchguide.com/square-payroll-cost/) full-service payroll: no offer shown | $780 | $780 |
-| [Roll by ADP](https://payrollswitchguide.com/adp-payroll-cost/): 3 months free; for new Roll customers; no end date given | $846 | $1,128 |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/) Payroll Essentials: first month free; no end date given | $869 | $948 |
-| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/) Payroll: no offer shown | $1,080 | $1,080 |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
+| [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
+| [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
+| [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill) Workforce Payroll: $1 a month for 3 months; on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
+| [Wave](https://payrollswitchguide.com/wave-payroll-cost/#your-bill) US payroll: up to 30 days free; from the first payroll; no end date given | $770 | $840 |
+| [Square](https://payrollswitchguide.com/square-payroll-cost/#your-bill) full-service payroll: no offer shown | $780 | $780 |
+| [Roll by ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): 3 months free; for new Roll customers; no end date given | $846 | $1,128 |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill) Payroll Essentials: first month free; no end date given | $869 | $948 |
+| [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill) Payroll: no offer shown | $1,080 | $1,080 |
 
 Lowest first 12 months first; a sum, not a ranking of the services. Listed fees and offers read December 12, 21 and 22, 2026; [each offer with its source](https://payrollswitchguide.com/offers/).
 
