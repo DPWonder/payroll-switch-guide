@@ -1,0 +1,558 @@
+[
+ {
+  "slug": "when-are-w2s-due",
+  "head": "When will I get my W-2 for 2026?",
+  "big": "By February 1, 2027",
+  "line": "Left the job? You can ask for it, and a 30-day rule applies.",
+  "must": [
+   "Each employee February 1, 2027",
+   "30 days after the request"
+  ]
+ },
+ {
+  "slug": "when-to-switch-payroll-to-start-january-1",
+  "until": "2026-12-28",
+  "head": "New payroll for January: the last day to start",
+  "rows": [
+   [
+    "First payday January 8",
+    "Dec 23 to 31"
+   ],
+   [
+    "First payday January 15",
+    "Dec 29 to Jan 8"
+   ]
+  ],
+  "foot": "It depends on the provider. See yours.",
+  "must": [
+   "between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15"
+  ]
+ },
+ {
+  "slug": "payroll-year-end-checklist",
+  "until": "2026-12-23",
+  "head": "Last day to run a 2026 payroll",
+  "rows": [
+   [
+    "ADP (RUN)",
+    "Dec 30"
+   ],
+   [
+    "Gusto",
+    "Dec 24, 29 or 30"
+   ],
+   [
+    "QuickBooks",
+    "Dec 23, 29 or 30"
+   ]
+  ],
+  "foot": "By direct deposit speed. 9 more companies inside.",
+  "must": [
+   "ADP (RUN) December 30",
+   "Gusto December 24 at 4-day speed, December 29 at 2-day, December 30 for next-day",
+   "QuickBooks Payroll December 23 when your direct deposit takes 5 banking days, December 29 at 2 and December 30 at 1",
+   "what 12 providers' own pages say"
+  ]
+ },
+ {
+  "slug": "payroll-year-end-checklist",
+  "from": "2026-12-24",
+  "until": "2026-12-30",
+  "head": "Last day to run a 2026 payroll",
+  "rows": [
+   [
+    "ADP (RUN)",
+    "Dec 30"
+   ],
+   [
+    "Gusto",
+    "Dec 29 or 30"
+   ],
+   [
+    "QuickBooks",
+    "Dec 29 or 30"
+   ]
+  ],
+  "foot": "By direct deposit speed. 9 more companies inside.",
+  "must": [
+   "ADP (RUN) December 30",
+   "December 29 at 2-day, December 30 for next-day",
+   "December 29 at 2 and December 30 at 1",
+   "what 12 providers' own pages say"
+  ]
+ },
+ {
+  "slug": "who-files-w2s-if-i-switch-payroll",
+  "head": "Switched payroll? Who files the 2026 W-2s",
+  "rows": [
+   [
+    "First run in January",
+    "the old provider"
+   ],
+   [
+    "In December, pay moved over",
+    "the new one"
+   ],
+   [
+    "In December, not moved",
+    "both: two W-2s"
+   ]
+  ],
+  "foot": "What 11 providers do once you leave",
+  "must": [
+   "The old provider files the 2026 W-2s",
+   "The new provider issues one W-2 per employee covering the whole year",
+   "so an employee gets two W-2s that together show the year"
+  ]
+ },
+ {
+  "slug": "offers",
+  "until": "2026-12-24",
+  "head": "Free months for new payroll customers",
+  "rows": [
+   [
+    "ADP",
+    "up to 6, by Dec 24"
+   ],
+   [
+    "Paychex",
+    "6 as credits, by Dec 31"
+   ],
+   [
+    "SurePayroll",
+    "9 over 18 months, by Dec 31"
+   ]
+  ],
+  "foot": "15 companies, each with its terms",
+  "must": [
+   "from 15 of the 19 payroll providers",
+   "Switch payroll and HR by December 24, 2026 and get up to six months",
+   "Paychex , ends December 31, 2026: Six months of free payroll, as credits in months 4 to 9",
+   "Nine months of payroll fees free over 18 months"
+  ]
+ },
+ {
+  "slug": "switch-to-adp-before-december-24",
+  "until": "2026-12-24",
+  "head": "ADP's offer for new payroll customers: up to 6 months free",
+  "big": "Ends December 24",
+  "line": "Order signed and first payroll run by then.",
+  "must": [
+   "requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free"
+  ]
+ },
+ {
+  "slug": "is-it-too-late-to-switch-payroll-before-january-1",
+  "until": "2026-12-28",
+  "head": "Paying people on January 8? The last day to start",
+  "rows": [
+   [
+    "Gusto",
+    "Dec 28"
+   ],
+   [
+    "QuickBooks",
+    "Dec 28"
+   ],
+   [
+    "Square",
+    "Dec 29"
+   ]
+  ],
+  "foot": "The bank check, started by then. 3 more companies inside.",
+  "must": [
+   "Gusto Start the bank check by December 28 Send payroll by January 4",
+   "QuickBooks Payroll Start the bank check by December 28",
+   "Square Payroll Start the bank check by December 29"
+  ]
+ },
+ {
+  "slug": "is-it-too-late-to-switch-payroll-before-january-1",
+  "from": "2026-12-29",
+  "until": "2027-01-05",
+  "head": "Paying people on January 15? The last day to start",
+  "rows": [
+   [
+    "Gusto",
+    "Jan 5"
+   ],
+   [
+    "QuickBooks",
+    "Jan 5"
+   ],
+   [
+    "Square",
+    "Jan 6"
+   ]
+  ],
+  "foot": "The bank check, started by then. 3 more companies inside.",
+  "must": [
+   "Start the bank check by January 5 Send payroll by January 11 Gusto",
+   "Start the bank check by January 5 Send payroll by January 8 QuickBooks",
+   "Start the bank check by January 6 Send payroll by January 11 Square"
+  ]
+ },
+ {
+  "slug": "switch-to-square-payroll",
+  "head": "Switching to Square Payroll: what you bring",
+  "rows": [
+   [
+    "Start in January",
+    "no pay history needed"
+   ],
+   [
+    "Start midyear",
+    "every paystub this year"
+   ]
+  ],
+  "foot": "The steps, from Square's own pages",
+  "must": [
+   "If the first pay period with Square is set after January 1, no previous payroll history needs to be reported",
+   "every paystub this year"
+  ]
+ },
+ {
+  "slug": "payroll-price-changes",
+  "head": "Is your payroll bill higher than the list price?",
+  "big": "$62 to $94 a month",
+  "line": "is what 9 providers list for five people. Type in your own.",
+  "must": [
+   "For five people, nine providers list $62 to $94 a month"
+  ]
+ },
+ {
+  "slug": "gusto-payroll-cost",
+  "head": "What Gusto costs a month",
+  "rows": [
+   [
+    "Simple",
+    "$49 + $7 a person"
+   ],
+   [
+    "Plus",
+    "$99 + $12 a person"
+   ],
+   [
+    "Premium",
+    "$179 + $22 a person"
+   ]
+  ],
+  "foot": "Put in your number of people, next to 8 others",
+  "must": [
+   "Gusto costs $49 a month plus $7 per person on Simple, $99 plus $12 on Plus and $179 plus $22 on Premium",
+   "next to eight other providers"
+  ]
+ },
+ {
+  "slug": "do-employees-need-a-new-w4-when-you-switch-payroll-providers",
+  "head": "2027 Form W-4: who fills in a new one?",
+  "rows": [
+   [
+    "On file already",
+    "it stays in effect"
+   ],
+   [
+    "Hired in 2027",
+    "the 2027 form"
+   ],
+   [
+    "Claimed exempt for 2026",
+    "by Feb 16"
+   ]
+  ],
+  "foot": "What changed, line by line",
+  "must": [
+   "remains in effect for 2027",
+   "new employees are asked to complete that one",
+   "will need to submit a new one by February 16, 2027"
+  ]
+ },
+ {
+  "slug": "switch-to-paychex",
+  "head": "Switching to Paychex: who does what",
+  "rows": [
+   [
+    "You give",
+    "company, tax, bank details"
+   ],
+   [
+    "Paychex runs",
+    "the first few payrolls"
+   ]
+  ],
+  "foot": "From Paychex's own pages",
+  "must": [
+   "supplies company, employee, tax and bank information, and Paychex specialists then set up the account and run the first few payrolls"
+  ]
+ },
+ {
+  "slug": "nanny-payroll",
+  "head": "Paying a nanny in 2026? When the taxes start",
+  "rows": [
+   [
+    "Social Security, Medicare",
+    "$3,000 a year"
+   ],
+   [
+    "Federal unemployment",
+    "$1,000 a quarter"
+   ],
+   [
+    "W-2 to the nanny",
+    "by Feb 1"
+   ]
+  ],
+  "foot": "From IRS Publication 926",
+  "must": [
+   "cash wages of $3,000 or more in 2026",
+   "$1,000 or more in cash wages in any calendar quarter of 2025 or 2026",
+   "or federal income tax withheld February 1, 2027"
+  ]
+ },
+ {
+  "slug": "switch-payroll-before-january-1",
+  "until": "2026-12-24",
+  "head": "Payroll offers that end before January 1",
+  "rows": [
+   [
+    "ADP",
+    "Dec 24"
+   ],
+   [
+    "Paychex",
+    "Dec 31"
+   ],
+   [
+    "SurePayroll",
+    "Dec 31"
+   ]
+  ],
+  "foot": "5 offers, and what each one needs by then",
+  "must": [
+   "ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31"
+  ]
+ },
+ {
+  "slug": "switch-to-gusto-before-january-31",
+  "until": "2026-12-28",
+  "head": "Starting with Gusto in January: the last day",
+  "rows": [
+   [
+    "Payday January 8",
+    "bank check by Dec 28"
+   ],
+   [
+    "Payday January 15",
+    "bank check by Jan 5"
+   ]
+  ],
+  "foot": "Counted from Gusto's own processing times",
+  "must": [
+   "For Friday, January 8, 2027: bank check by December 28, payroll by January 4. For Friday, January 15: bank check by January 5"
+  ]
+ },
+ {
+  "slug": "cancel-adp-payroll",
+  "head": "Leaving ADP RUN? The notice its terms ask for",
+  "big": "30 days, in writing",
+  "line": "Then: who files your taxes and W-2s.",
+  "must": [
+   "at least thirty (30) days prior written notice"
+  ]
+ },
+ {
+  "slug": "cancel-gusto-payroll",
+  "head": "Leaving Gusto? The notice its pages ask for",
+  "big": "None stated",
+  "line": "It takes effect at once. The steps, and the tax choice you make.",
+  "must": [
+   "No notice period or cancellation fee is stated",
+   "Takes effect immediately",
+   "choose how taxes are handled"
+  ]
+ },
+ {
+  "slug": "switch-to-rippling-before-january-1",
+  "until": "2026-12-31",
+  "head": "How long does it take to set up Rippling?",
+  "big": "1 to 3 weeks",
+  "line": "for most small businesses, by its own page.",
+  "must": [
+   "most small businesses take one to three weeks"
+  ]
+ },
+ {
+  "slug": "payroll-prices-today",
+  "head": "What payroll costs a month, before add-ons",
+  "rows": [
+   [
+    "Gusto",
+    "$49 + $7 a person"
+   ],
+   [
+    "Paychex Essentials",
+    "$39 + $5 a person"
+   ],
+   [
+    "QuickBooks",
+    "$50 + $7 a person"
+   ]
+  ],
+  "foot": "Every plan that lists a price, side by side",
+  "must": [
+   "Simple: $49/month base + $7/month per person",
+   "Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5",
+   "Workforce Payroll: $50/month base + $7/month per employee"
+  ]
+ },
+ {
+  "slug": "payroll-cost-for-s-corp-owner",
+  "until": "2026-12-24",
+  "head": "S corp, no payroll yet in 2026? Who can still pay you",
+  "rows": [
+   [
+    "Gusto, Patriot",
+    "paper check, same day"
+   ],
+   [
+    "Square",
+    "sent by Dec 24"
+   ],
+   [
+    "SurePayroll",
+    "run by Dec 28"
+   ]
+  ],
+  "foot": "And what one person costs at each",
+  "must": [
+   "Gusto The day payroll is run, if everyone on it is paid by check",
+   "Patriot Software The day payroll is run",
+   "Off-cycle payment sent by December 24",
+   "Payroll by December 28"
+  ]
+ },
+ {
+  "slug": "rippling-payroll-cost",
+  "head": "What Rippling payroll starts at",
+  "big": "$40 + $8 a person",
+  "line": "a month, as listed. See it for your number of people.",
+  "must": [
+   "Rippling lists payroll from $40 a month plus $8 per person"
+  ]
+ },
+ {
+  "slug": "quickbooks-payroll-cost",
+  "head": "What QuickBooks Payroll costs a month",
+  "rows": [
+   [
+    "Workforce Payroll",
+    "$50 + $7 a person"
+   ],
+   [
+    "Premium",
+    "$88 + $13 a person"
+   ],
+   [
+    "Elite",
+    "$134 + $17 a person"
+   ]
+  ],
+  "foot": "Put in your number of people, next to 8 others",
+  "must": [
+   "$50 a month plus $7 per employee on Workforce Payroll, $88 plus $13 on Workforce Premium and $134 plus $17 on Workforce Elite",
+   "next to eight other providers"
+  ]
+ },
+ {
+  "slug": "adp-payroll-cost",
+  "head": "What ADP payroll costs",
+  "rows": [
+   [
+    "RUN",
+    "no price shown"
+   ],
+   [
+    "Roll by ADP",
+    "$59 + $7 a person"
+   ],
+   [
+    "ADP for One",
+    "from $500 a year"
+   ]
+  ],
+  "foot": "What 8 others list for your number of people",
+  "must": [
+   "ADP shows no price for RUN Powered by ADP",
+   "lists $59 a month plus $7 per employee",
+   "starts at $500 a year"
+  ]
+ },
+ {
+  "slug": "patriot-payroll-cost",
+  "head": "What Patriot payroll costs a month",
+  "rows": [
+   [
+    "Taxes filed for you",
+    "$37 + $5 a person"
+   ],
+   [
+    "You file them",
+    "$17 + $4 a person"
+   ]
+  ],
+  "foot": "Put in your number of people, next to 8 others",
+  "must": [
+   "$37 a month plus $5 per worker on Full Service Payroll, where Patriot files the payroll taxes, or $17 plus $4 on Basic Payroll, where you file them yourself"
+  ]
+ },
+ {
+  "slug": "social-security-wage-base-2027",
+  "head": "Social Security wage base for 2027",
+  "big": "$192,300",
+  "line": "up from $184,500 in 2026. What it costs you and your staff.",
+  "must": [
+   "at $192,300 for pay received in 2027, up from $184,500 for 2026"
+  ]
+ },
+ {
+  "slug": "how-long-to-keep-payroll-records",
+  "head": "How long to keep payroll records",
+  "big": "At least 4 years",
+  "line": "for employment taxes, by the IRS. Other records differ.",
+  "must": [
+   "to keep all records of employment taxes for at least 4 years"
+  ]
+ },
+ {
+  "slug": "payroll-cost-for-one-employee",
+  "head": "Payroll for one employee, taxes filed for you",
+  "rows": [
+   [
+    "Deel's bundle, by demo",
+    "$22 a month"
+   ],
+   [
+    "SurePayroll",
+    "$36 a month"
+   ],
+   [
+    "Square",
+    "$41 a month"
+   ]
+  ],
+  "foot": "12 providers, lowest list price first",
+  "must": [
+   "With the payroll taxes filed for you, the four lowest are Deel's HR and US payroll bundle (sold through a demo) at $22, SurePayroll's Full Service at $36, Square Payroll at $41",
+   "The full table, 12 providers, lowest price first"
+  ]
+ },
+ {
+  "slug": "what-happens-to-payroll-records-when-i-leave-quickbooks-payroll",
+  "head": "Leaving QuickBooks Payroll: how long you keep access",
+  "big": "1 year",
+  "line": "after you cancel the online version. Desktop is different.",
+  "must": [
+   "you have access to your payroll data until one year after the date the subscription was canceled"
+  ]
+ }
+]

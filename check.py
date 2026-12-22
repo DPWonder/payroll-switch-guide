@@ -673,8 +673,13 @@ if "--built" in sys.argv:
         m = re.search(r"<title>(.*?)</title>", h, re.S)
         if not m or len(build.html.unescape(m.group(1))) > build.TITLE_MAX:
             problems.append(f"{p['slug']}: <title> missing or over {build.TITLE_MAX} characters")
-        for tag in ('property="og:image" content="' + build.SITE + build.OG_IMAGE + '"', 'name="twitter:card" content="summary_large_image"',
-                    'name="twitter:title"', 'name="twitter:description"', 'name="twitter:image" content="' + build.SITE + build.OG_IMAGE + '"'):
+        m = re.search(r'property="og:image" content="' + re.escape(build.SITE) + r'(og\.png|og/[a-z0-9-]+-[0-9a-f]{8}\.png)"', h)
+        img = m.group(1) if m else build.OG_IMAGE       # the general picture, or this page's own card (cards.json)
+        raw = (docs / img).read_bytes()[:24] if (docs / img).exists() else b""
+        if raw[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", raw[16:24]) != (1200, 630) or (img != build.OG_IMAGE and not img.startswith(f"og/{p['slug']}-")):
+            problems.append(f"{p['slug']}: its link-preview picture {img} is missing, not 1200x630 or another page's")
+        for tag in ('property="og:image" content="' + build.SITE + img + '"', 'name="twitter:card" content="summary_large_image"',
+                    'name="twitter:title"', 'name="twitter:description"', 'name="twitter:image" content="' + build.SITE + img + '"'):
             if tag not in h:
                 problems.append(f"{p['slug']}: head tag missing: {tag.split(' content')[0]}")
         # structured data: WebSite and Organization on the home page; Article and BreadcrumbList on every other page
@@ -718,6 +723,15 @@ if "--built" in sys.argv:
     for name in ("robots.txt", "llms.txt", "sitemap.xml", f"{build.KEY}.txt", "404.html", "data/provider-facts.csv"):
         if not (docs / name).exists():
             problems.append(f"docs/{name} missing")
+    # the words on the cards: no claim the pages may not make, and every figure stands in the words the card is tied to
+    for c in build.preview_cards.cards():
+        words = " ".join([c["head"], c.get("big", ""), c.get("line", ""), c.get("foot", "")] + [x for r in c.get("rows", []) for x in r])
+        tied = " ".join(c["must"])
+        for w in re.findall(r"\b(?:best|cheapest|guaranteed?|should|recommend\w*|top-rated)\b", words, re.I):
+            problems.append(f"cards.json: {c['slug']}: the word '{w}' on a card")
+        for n in re.findall(r"\d+(?:,\d{3})*", " ".join([c.get("big", "")] + [r[1] for r in c.get("rows", [])])):
+            if not re.search(r"(?<![\d,])" + re.escape(n) + r"(?![\d]|,\d)", tied) and n not in build.preview_cards.WORDS_FOR.get(c["slug"], ()):
+                problems.append(f"cards.json: {c['slug']}: the figure {n} on the card is not in its must words")
     # the link-preview image and the logo: real PNG files of the sizes the head tags and Organization.logo promise
     for name, ok, what in ((build.OG_IMAGE, lambda w, h: (w, h) == (1200, 630), "1200x630"),
                            (build.LOGO, lambda w, h: w == h and w >= 112, "square, 112 or more")):

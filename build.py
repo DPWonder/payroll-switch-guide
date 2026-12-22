@@ -115,6 +115,7 @@ def silent(v):
 
 
 OFFER_FIELDS = ("current_offer", "offer_terms", "limited_time_price")
+import cards as preview_cards      # 12-22: the link-preview picture of each page in cards.json
 TODAY = date.fromisoformat(os.environ.get("BUILD_TODAY") or date.today().isoformat())
 _MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                          "september", "october", "november", "december"], 1)}
@@ -2403,7 +2404,7 @@ def json_ld(pg, url, published, modified):
         who = {"@type": "Organization", "name": NAME, "url": f"{SITE}about/"}
         trail = [(n, u) for n, u in crumb_trail(pg) if u]
         ld = [{"@context": ctx, "@type": "Article", "headline": pg["title"], "description": pg["description"],
-               "image": [f"{SITE}{OG_IMAGE}"], "datePublished": stamp(published), "dateModified": stamp(modified),
+               "image": [f"{SITE}{(pg.get('card') or [OG_IMAGE])[0]}"], "datePublished": stamp(published), "dateModified": stamp(modified),
                "mainEntityOfPage": url, "author": who, "publisher": dict(who, logo=f"{SITE}{LOGO}")},
               {"@context": ctx, "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}]
@@ -3159,6 +3160,7 @@ def page_html(pg, published, modified=None):
     if end and '<h2 id="sources">' in body:
         body, end = body.replace('<h2 id="sources">', end + '\n<h2 id="sources">', 1), ""
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
+    pg["card"] = None if (nf or pg["slug"] == "index") else preview_cards.card_for(pg["slug"], body, TODAY)    # (file, its words) or None: the general picture
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     full_title = head_title(pg)          # A: a shorter <title> for search; the <h1> below keeps the full question
@@ -3201,7 +3203,7 @@ def page_html(pg, published, modified=None):
               '<meta name="googlebot" content="noindex,follow">\n' if is_google_noindex(pg) else "")
     og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
     md_link = "" if nf else f'<li><a href="{md_url}">This page as Markdown</a></li>'
-    og_alt = f"{NAME}. {STRAP}"
+    og_img, og_alt = pg.get("card") or (OG_IMAGE, f"{NAME}. {STRAP}")
     art_dates = "" if (home or nf) else (f'<meta property="article:published_time" content="{stamp(published)}">\n'
                                          f'<meta property="article:modified_time" content="{stamp(modified or published)}">\n')
     layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
@@ -3227,14 +3229,14 @@ def page_html(pg, published, modified=None):
 <meta property="og:title" content="{e(pg['title'])}">
 <meta property="og:description" content="{e(pg['description'])}">
 {og_url}{art_dates}<meta property="og:site_name" content="{e(NAME)}">
-<meta property="og:image" content="{SITE}{OG_IMAGE}">
+<meta property="og:image" content="{SITE}{og_img}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{e(og_alt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(pg['title'])}">
 <meta name="twitter:description" content="{e(pg['description'])}">
-<meta name="twitter:image" content="{SITE}{OG_IMAGE}">
+<meta name="twitter:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#fbf9f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="{BASE}favicon.ico" sizes="48x48">
@@ -4442,6 +4444,8 @@ def main():
                                                   # (16/32/48 px from logo.png; crawlers ask for it, 12-07 it was a 404)
         shutil.copy(ROOT / name, OUT / name)
     shutil.copytree(ROOT / "fonts", OUT / "fonts")
+    if (ROOT / "og").exists():
+        shutil.copytree(ROOT / "og", OUT / "og")
     (OUT / "favicon.svg").write_text(FAVICON)
     (OUT / f"{KEY}.txt").write_text(KEY)
     (OUT / ".nojekyll").write_text("")

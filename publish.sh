@@ -16,6 +16,7 @@ trap 'rmdir "$LOCK" 2>/dev/null' EXIT INT TERM
 git pull -q --rebase --autostash origin main 2>/dev/null || echo "Could not pull first; continuing."
 $PY snapshot.py
 $PY check.py
+$PY cards.py || echo "cards.py: a card was not drawn; that page keeps the general picture."
 $PY build.py
 $PY check.py --built
 # Boardroom 12-09: lastmod churn guard. If more than 15% of the sitemap's pages got a new lastmod in one publish, stop
