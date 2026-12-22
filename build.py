@@ -2058,6 +2058,7 @@ def all_pages():
     for pg in hand + prov:          # the date-and-cost box, last, so no step above reads its sentence as the page's own
         if pg["slug"] in SWITCHBOX and not is_noindex(pg):
             pg["body"] = with_switchbox(pg["body"])
+        pg["body"] = mark_last_days(pg["body"])
     SITE_PAGES[:] = hand + prov
     HOME_IDS.clear()               # the home page's section anchors, for the breadcrumb's middle step
     HOME_IDS.update(i for pg in hand if pg["slug"] == "index" for i in re.findall(r'id="([^"]+)"', to_html(pg["body"])))
@@ -2895,7 +2896,11 @@ def page_html(pg, published, modified=None):
     if "<!--paste-->" in body:
         head, tail = body.split("<!--paste-->", 1)
         i = head.rfind('<div class="tw">')
-        body = head[:i] + '<div class="tw-d">' + head[i:].rstrip() + "</div>\n" + paste_box(pg["body"], url) + tail
+        body = head[:i] + '<div class="tw-d">' + live_days(head[i:]).rstrip() + "</div>\n" + paste_box(pg["body"], url) + LAST_DAYS_JS + tail
+    if "<!--lastdays-->" in body:
+        head, tail = body.split("<!--lastdays-->", 1)
+        i = head.rfind('<div class="tw">')
+        body = head[:i] + live_days(head[i:]) + LAST_DAYS_JS + tail
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -3055,6 +3060,50 @@ def updated_html(pg, modified):
     return f' Page updated <time datetime="{stamp(modified)}">{long(day)}</time>.' if day else ""
 
 
+# ---------------------------------------------------------------- "passed" on a last day that is over (owner, 2026-12-21)
+# <!--paste--> or <!--lastdays--> under a table of last days: a day that is over reads "December 21 (passed)". The build writes it
+# for the days already over; LAST_DAYS_JS does the same in the reader's browser for the days that end before the next build. A day
+# is over at 11:30 PM Eastern, the latest hour any of the six pages gives (OnPay). Undo: take the marker out of the page.
+_LASTDAY = re.compile(r"\b(December|January) (\d{1,2})(?: to (\d{1,2}))?(?!\d| to \d|,? 20\d\d| \(passed)")
+_LASTDAY_TABLE = re.compile(r"((?:^\|.*\n)+)(?=\n*<!--(?:paste|lastdays)-->)", re.M)
+
+
+def _last_day(m):      # "December 21 to 23" is over when the 23rd is
+    return date(2026 if m.group(1) == "December" else 2027, 12 if m.group(1) == "December" else 1, int(m.group(3) or m.group(2)))
+
+
+def first_open_day():
+    if os.environ.get("BUILD_TODAY"):
+        return TODAY
+    return (datetime.now(ZoneInfo("America/New_York")) + timedelta(minutes=30)).date()
+
+
+def mark_last_days(body):
+    """The page's own words with every day that is over marked, in the cells between the provider and the "Times" column."""
+    first = first_open_day()
+    def cell(c):
+        c = _LASTDAY.sub(lambda m: m.group(0) + (" (passed)" if _last_day(m) < first else ""), c)
+        return c.replace(" (passed) (", " (passed; ")
+    def table(t):
+        lines = t.group(1).splitlines()
+        heads = [c.strip() for c in lines[0].strip().strip("|").split("|")]
+        rows = [[c if i == 0 or heads[i].startswith("Times") else cell(c) for i, c in enumerate(ln.strip().strip("|").split("|"))] for ln in lines[2:]]
+        return "\n".join(lines[:2] + ["|" + "|".join(r) + "|" for r in rows]) + "\n"
+    return _LASTDAY_TABLE.sub(table, body)
+
+
+def live_days(table):
+    """The same table in HTML, its days that are still open named for the script below."""
+    return re.sub(r"<td.*?</td>", lambda c: _LASTDAY.sub(lambda m: f'<span data-d="{_last_day(m)}">{m.group(0)}</span>', c.group(0)), table, flags=re.S)
+
+
+LAST_DAYS_JS = ("<script>(function(){var d=document,k=new Date(Date.now()-162e5).toISOString().slice(0,10);"     # 11:30 PM EST is 04:30 UTC
+                "d.querySelectorAll('[data-d]').forEach(function(e){if(e.getAttribute('data-d')>=k)return;var n=e.nextSibling,v=n&&n.nodeType===3?n.nodeValue:'';"
+                "if(v.slice(0,2)===' (')n.nodeValue=' (passed; '+v.slice(2);else e.insertAdjacentText('afterend',' (passed)')});"
+                "d.querySelectorAll('[data-text]').forEach(function(e){e.setAttribute('data-text',e.getAttribute('data-text').replace(/\\[\\[(.+?)\\]\\]/g,"
+                "function(m,x){return x<k?' (passed)':''}))})})();</script>\n")
+
+
 # ---------------------------------------------------------------- the copy button under a payday table (owner, 2026-12-21)
 # For the bookkeeper or editor who wants to pass the January dates on: <!--paste--> under a payday table becomes a button that
 # copies its last two paydays, ready for an email, a newsletter or a web page, with the provider's own page and the day it was
@@ -3092,8 +3141,10 @@ def paste_rows(body):
 def paste_box(body, url):
     days, rows, read = paste_rows(body)
     here = url + "?utm_source=table"
-    iso = lambda s: f"{2026 if s.startswith('December') else 2027}-{1 if s.startswith('January') else 12:02d}-{int(s.split()[1]):02d}"
-    day = lambda s: f'<b data-d="{iso(s)}">{s}</b>'
+    iso = lambda s: str(_last_day(_LASTDAY.match(s)))
+    over = lambda s: iso(s) < str(first_open_day())
+    day = lambda s: f"<b>{s}</b> (passed)" if over(s) else f'<b data-d="{iso(s)}">{s}</b>'
+    txt = lambda s: s + (" (passed)" if over(s) else f"[[{iso(s)}]]")      # LAST_DAYS_JS turns [[day]] into the mark or into nothing
     # two dates: Patriot's review of a direct deposit application takes 5 to 7 business days, and the table gives both
     span = lambda ds, f=day: f(ds[0]) if len(ds) == 1 else f"{f(ds[0])} if its review takes 7 business days, {f(ds[1])} if it takes 5"
     link = lambda us, w: " and ".join(f'<a href="{html.escape(u)}" rel="noopener">{w if i == 0 else "more"}</a>' for i, u in enumerate(us))
@@ -3105,7 +3156,7 @@ def paste_box(body, url):
                 f"{name}'s own pages: {link(bank, 'bank check')}, {link(pay, 'payroll')}")
         tr.append(f'<tr><th scope="row" style="{cell}">{name}</th>' + "".join(
             f'<td style="{cell}">{w} {span(ds)}<br>Send payroll by {day(p)}<br><span style="{small}">{srcs}, read {read}</span></td>' for w, ds, p in steps) + "</tr>")
-        tx.append(f"{name}: " + "; ".join(f"payday {d.split(', ')[1]}: {w[0].lower() + w[1:]} {span(ds, str)}, send payroll by {p}" for d, (w, ds, p) in zip(days, steps))
+        tx.append(f"{name}: " + "; ".join(f"payday {d.split(', ')[1]}: {w[0].lower() + w[1:]} {span(ds, txt)}, send payroll by {txt(p)}" for d, (w, ds, p) in zip(days, steps))
                   + f".\n{name}'s own page{'' if len(set(bank + pay)) == 1 else 's'}, read {read}:\n" + "\n".join(dict.fromkeys(bank + pay)))
     title = "Last dates for the first January 2027 payday, by payroll provider"
     note = ("Counted back from each payday at the longest time each provider's own page gives, with weekends, December 25 and January 1 left out. "
@@ -3121,8 +3172,6 @@ def paste_box(body, url):
             '<p class="cp-b"><button type="button" class="btn btn--sec" id="cp-b" hidden>Copy the table</button> <span id="cp-s" role="status" aria-live="polite"></span></p>'
             f'<details id="cp-d"><summary>See what you paste</summary><div class="cp-t" id="cp-t" data-text="{html.escape(text)}">{out}</div></details></section>\n'
             "<script>(function(){var d=document,b=d.getElementById('cp-b'),t=d.getElementById('cp-t'),s=d.getElementById('cp-s'),x=d.getElementById('cp-d');if(!b||!t)return;b.hidden=false;"
-            "var n=new Date(),z=function(v){return('0'+v).slice(-2)},k=n.getFullYear()+'-'+z(n.getMonth()+1)+'-'+z(n.getDate());"
-            "t.querySelectorAll('[data-d]').forEach(function(e){if(e.getAttribute('data-d')<k)e.insertAdjacentText('afterend',' (passed)')});"
             "function done(ok){s.textContent=ok?'Copied. Paste it where you write.':'Your browser did not allow it: select the table below and copy it.';"
             "if(!ok)x.open=true;else if(typeof window.gtag==='function')window.gtag('event','table_copied',{page_path:location.pathname,transport_type:'beacon'})}"
             "function old(){x.open=true;var r=d.createRange(),g=window.getSelection(),ok=false;r.selectNodeContents(t);g.removeAllRanges();g.addRange(r);"
@@ -3135,7 +3184,7 @@ def paste_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|lastdays)-->\n*", "", pg["body"])     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
