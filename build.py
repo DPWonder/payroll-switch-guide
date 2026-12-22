@@ -1805,7 +1805,7 @@ def jan1_fit(spec, to=None):
 
 # {{when:2026-12-25..2026-12-31|words}}: the words show only on builds inside those days (either end may be left out), so a
 # sentence about an offer or a deadline is written once, ahead of time, and changes by itself (2026-12-21).
-_WHEN = re.compile(r"\{\{when:(\d{4}-\d\d-\d\d)?\.\.(\d{4}-\d\d-\d\d)?\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}")
+_WHEN = re.compile(r"\{\{when:(\d{4}-\d\d-\d\d)?\.\.(\d{4}-\d\d-\d\d)?\|((?:[^{}]|\{\{[^{}]*\}\}|\{#[a-z0-9-]+\})*)\}\}")
 
 
 def _when(m):
@@ -1815,7 +1815,8 @@ def _when(m):
 
 def expand(body, pages_by_type):
     c = counts()
-    body = _WHEN.sub(_when, body)
+    for _ in range(2):                                            # twice: a dated piece may stand inside a dated section
+        body = _WHEN.sub(_when, body)
     def tok(m):
         kind, _, arg = m.group(1).partition(":")
         if kind == "table" and arg == "prices":
@@ -4153,7 +4154,7 @@ def my_last_day_box(md, names=""):
 
 # the conditions of the table's own note that a reader of one row would miss
 LAST_DAY_NOTE = ('<p class="jb-s">For employees paid by direct deposit on Thursday, December 31, 2026, unless a line says otherwise; not for a paper check. If your own account shows an earlier day, '
-                 'that day counts. The January line is for pay that already had a 2026 payday; pay handed over in January belongs to 2027. <a href="#last-day-2026-payroll">All 12, with the notes</a>.</p>')
+                 'that day counts. The January line is for pay that already had a 2026 payday; pay handed over in January belongs to 2027. <a href="#last-day-2026-payroll">All 12, with the notes</a>. Payday on Friday, January 1? It is a bank holiday: <a href="#payday-january-1">which year it counts for, by company</a>.</p>')
 LAST_DAY_JS = (
     '(function(){var d=document,g=function(i){return d.getElementById(i)},s=g("ld-s"),a=g("ld-a"),C=LEAVE,B=ROOT,N=NOTE,tm,last="";'
     'function start(){var T=g("last-day-2026-payroll");while(T&&!/\\btw-l\\b/.test(T.className))T=T.nextElementSibling;T=T&&T.querySelector("table");if(!T||!s||T.tBodies[0].rows.length!==C.length)return;'

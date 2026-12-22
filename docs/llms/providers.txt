@@ -231,6 +231,8 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/102994477100000/integrate-with-...](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/999877761000000/pay-your-team-b...](https://support.gusto.com/article/999877761000000/pay-your-team-by-check-and-print-checks-for-admins) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/106622100100000/Set-up-your-Gus...](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/100758806100000/add-change-or-r...](https://support.gusto.com/article/100758806100000/add-change-or-remove-a-pay-schedule-for-admins) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/999752211000000/direct-deposit-...](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -408,6 +410,7 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs) (read December 12, 2026)
 - [ADP: sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-...](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) (read December 21, 2026)
 - [ADP: sbshrs.adpinfo.com/getting-started-with-adp](https://sbshrs.adpinfo.com/getting-started-with-adp) (read December 22, 2026)
+- [ADP: sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-...](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -600,6 +603,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
 - [Paychex: paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks) (read December 22, 2026)
 - [Paychex: go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGui...](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf) (read December 22, 2026)
+- [Paychex: paychex.com/articles/payroll-taxes/payroll-calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
@@ -791,6 +795,7 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/ne...](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US) (read December 22, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/quickbooks-desktop-discontinuation-faq-payroll/L9ibWi1s1_US_en_US) (read December 22, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/in...](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-fees/understand-payroll-price-changes-quickbooks/L5t4gKsnX_US_en_US) (read December 22, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

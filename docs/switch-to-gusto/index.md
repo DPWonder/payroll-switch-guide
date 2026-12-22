@@ -225,6 +225,8 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/102994477100000/integrate-with-...](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/999877761000000/pay-your-team-b...](https://support.gusto.com/article/999877761000000/pay-your-team-by-check-and-print-checks-for-admins) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/106622100100000/Set-up-your-Gus...](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/100758806100000/add-change-or-r...](https://support.gusto.com/article/100758806100000/add-change-or-remove-a-pay-schedule-for-admins) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/999752211000000/direct-deposit-...](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

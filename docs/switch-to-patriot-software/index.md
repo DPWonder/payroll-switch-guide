@@ -184,6 +184,8 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383730-using-direc...](https://help.patriotsoftware.com/en/articles/15383730-using-direct-deposit-in-a-payroll) (read December 22, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383302-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383302-how-to-set-up-direct-deposit-in-payroll) (read December 22, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383324-how-to-manu...](https://help.patriotsoftware.com/en/articles/15383324-how-to-manually-verify-a-business-bank-account-with-test-pennies) (read December 21, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383363-patriot-dir...](https://help.patriotsoftware.com/en/articles/15383363-patriot-direct-deposit-bank-holidays) (read December 22, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383477-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383477-how-to-set-up-and-manage-auto-payroll) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 

@@ -166,6 +166,7 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs) (read December 12, 2026)
 - [ADP: sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-...](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) (read December 21, 2026)
 - [ADP: sbshrs.adpinfo.com/getting-started-with-adp](https://sbshrs.adpinfo.com/getting-started-with-adp) (read December 22, 2026)
+- [ADP: sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-...](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
 
