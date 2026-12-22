@@ -772,6 +772,20 @@ if "--built" in sys.argv:
                 if (js.group(2).count("gtag(") != 1 or 'window.gtag("event",k,{every:e.value})' not in js.group(2)
                         or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|sessionStorage|cookie|<form", js.group(2) + box.group(0))):
                     problems.append(f"{url_}: the calendar's script sends or keeps more than how often the reader pays")
+        if "<!--w2-forms-->" in p["body"]:                # year-end form fees for the reader's own number: worked out again from the page's own table
+            url_ = f"/{p['slug']}/"
+            h = (docs / p["slug"] / "index.html").read_text()
+            box, js = re.search(r'<section class="jb jb--l" id="w2-box".*?</section>', h, re.S), re.search(r"</section>\s*<script>(\(function\(\)\{var d=document,n=d\.getElementById\(\"w2-n\"\).*?)</script>", h, re.S)
+            rows_ = {re.sub(r"\s*\(.*", "", c_[0].strip()): c_ for c_ in (l.strip("| ").split("|") for l in p["body"].split("\n") if l.startswith("| ")) if len(c_) == 4}
+            if not box or not js or "sponsored" in box.group(0):
+                problems.append(f"{url_}: the box for year-end form fees is missing or holds a partner link")
+            else:
+                base_, each_ = re.search(r"\$(\d+) a year plus \$(\d+) per form", rows_["SurePayroll"][1]).groups()
+                want_ = [build.money(int(base_) + 5 * int(each_))] + [build.money(5 * float(re.search(r"\$(\d+(?:\.\d\d)?)", rows_[n_][2]).group(1))) for n_ in ("Buddy Punch", "OnPay", "Square Payroll", "Toast Payroll")]
+                if re.findall(r"<b>(\$[^<]+)</b>", box.group(0)) != want_:
+                    problems.append(f"{url_}: the box for year-end form fees does not match the table: {want_}")
+                if f"Y=[{base_}, {each_}]" not in js.group(1) or js.group(1).count("gtag(") != 1 or 'window.gtag("event","w2forms_used")' not in js.group(1) or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|cookie", js.group(1)):
+                    problems.append(f"{url_}: the script for year-end form fees has other prices, or sends the reader's number")
         if "<!--paycheck-->" in p["body"]:                # one paycheck in 2026 and 2027: tested here on the IRS's own printed wage tables, not on build.py's sums
             url_ = f"/{p['slug']}/"
             h = (docs / p["slug"] / "index.html").read_text()

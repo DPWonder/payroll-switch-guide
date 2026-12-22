@@ -25,7 +25,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer TriNet states
 
-**Limited-time price.** TriNet's pages read on December 21, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+**Limited-time price.** TriNet's pages read on December 22, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** Not stated for customers. TriNet's referrals page names a reward for the person who refers a business: $100 per worksite employee (up to $15,000), plus a $100 Visa gift card when the referred business completes a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 21, 2026.
 
@@ -65,7 +65,7 @@ Not stated for TriNet; pricing FAQ says many PEOs charge a one-time onboarding o
 
 What TriNet's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** TriNet's pages read on December 21, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
+**Limited-time price.** TriNet's pages read on December 22, 2026 did not state this. Ask TriNet directly before you rely on a date or a figure.
 
 **Offer for new or switching customers.** Not stated for customers. TriNet's referrals page names a reward for the person who refers a business: $100 per worksite employee (up to $15,000), plus a $100 Visa gift card when the referred business completes a first meeting. Source: [trinet.com/referrals](https://www.trinet.com/referrals), read December 21, 2026.
 

@@ -3106,6 +3106,8 @@ def page_html(pg, published, modified=None):
             body = body.replace(mark, january_box(mark == "<!--january-box-->", pg["slug"]), 1)
     if "<!--my-bill-->" in body:
         body = body.replace("<!--my-bill-->", my_bill_box(), 1)
+    if "<!--w2-forms-->" in body:
+        body = body.replace("<!--w2-forms-->", w2_forms_box(), 1)
     if "<!--paycheck-->" in body:
         body = body.replace("<!--paycheck-->", paycheck_box(), 1).replace("<!--paycheck-table-->", paycheck_table(), 1)
     if "<!--pay-calendar-->" in body and not pg.get("cta"):
@@ -3915,6 +3917,30 @@ def paycheck_table():
     head = "".join(f'<th scope="col">{w} {y}</th>' for w in ("Single", "Married jointly", "Head of household") for y in (2026, 2027))
     tr = "".join(f'<tr><th scope="row">${p:,}</th>' + "".join(f"<td>{cents(withheld(y, p, 26, s))}</td>" for s in "smh" for y in (2026, 2027)) + "</tr>" for p in (1000, 1500, 2000, 3000, 4000, 5000))
     return f'<div class="tw"><table class="pk-m"><thead><tr><th scope="col">Pay every two weeks</th>{head}</tr></thead><tbody>{tr}</tbody></table></div>\n'
+
+
+# What the year-end forms cost for the reader's own number of forms (owner, 2026-12-22). <!--w2-forms--> stands on /payroll-w2-1099-fees/ only. The amounts are
+# the ones in that page's table, each from the provider's own page; check.py compares them with the table. A to Z, never by price.
+W2_YEARLY = ("SurePayroll", 50, 5)
+W2_MAILED = (("Buddy Punch", 4.99), ("OnPay", 10), ("Square Payroll", 3), ("Toast Payroll", 5))
+
+
+def w2_forms_box():
+    n = 5
+    sums = ", ".join(f"{p} <b>{money(f * n)}</b>" for p, f in W2_MAILED)
+    return ('<section class="jb jb--l" id="w2-box" aria-label="Year-end form fees for your number of forms">'
+            f'<p class="jb-f" id="w2-f" hidden><b>What would your forms cost?</b><label for="w2-n">W-2s and 1099s for 2026</label><input id="w2-n" inputmode="numeric" autocomplete="off" value="{n}"></p>'
+            f'<p class="jb-a" id="w2-a" aria-live="polite">For <span id="w2-c">{n} forms</span>, SurePayroll\'s yearly charge is <b>{money(W2_YEARLY[1] + W2_YEARLY[2] * n)}</b>. '
+            f'A paper copy of each by mail: {sums}. Listed prices from the table above, before any offer.</p></section>\n'
+            f"<script>{W2_JS.replace('YEARLY', json.dumps(W2_YEARLY[1:])).replace('MAILED', json.dumps([f for _, f in W2_MAILED]))}</script>\n")
+
+
+W2_JS = (
+    '(function(){var d=document,n=d.getElementById("w2-n"),a=d.getElementById("w2-a"),c=d.getElementById("w2-c"),Y=YEARLY,M=MAILED,tm,sent=false;if(!n||!a)return;'
+    'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
+    'function draw(){var v=n.value.trim(),k=+v,ok=/^\\d+$/.test(v)&&k>0&&k<1001,B=a.querySelectorAll("b");c.textContent=ok?(k===1?"1 form":k.toLocaleString("en-US")+" forms"):"1 to 1,000 forms";'
+    'B[0].textContent=ok?m(Y[0]+Y[1]*k):"\\u2013";M.forEach(function(f,i){B[i+1].textContent=ok?m(f*k):"\\u2013"})}'
+    'n.addEventListener("input",function(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent){sent=true;if(typeof window.gtag==="function")window.gtag("event","w2forms_used")}},1500)});d.getElementById("w2-f").hidden=false;draw()})();')
 
 
 PAYCHECK_JS = (
