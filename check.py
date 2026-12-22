@@ -636,6 +636,8 @@ if "--built" in sys.argv:
                 problems.append(f"{p['slug']}: its head says noindex but the page is not marked noindex")
             if build.is_google_noindex(p) != ('<meta name="googlebot" content="noindex,follow">' in h):
                 problems.append(f"{p['slug']}: google_noindex in front matter and the Googlebot-only meta in its head do not match")
+            if not build.is_google_noindex(p) and h.count('<meta name="robots" content="max-image-preview:large">') != 1:
+                problems.append(f"{p['slug']}: its head does not let a search engine show its picture large")
         if 'name="viewport"' not in h or f'rel="canonical" href="{url}"' not in h:
             problems.append(f"{p['slug']}: viewport or canonical missing")
         if h.count("<h1>") != 1:
@@ -725,11 +727,16 @@ if "--built" in sys.argv:
             problems.append(f"docs/{name} missing")
     # the words on the cards: no claim the pages may not make, and every figure stands in the words the card is tied to
     for c in build.preview_cards.cards():
-        words = " ".join([c["head"], c.get("big", ""), c.get("line", ""), c.get("foot", "")] + [x for r in c.get("rows", []) for x in r])
+        words = " ".join([c.get("title", ""), c["head"], c.get("big", ""), c.get("line", ""), c.get("foot", "")] + [x for r in c.get("rows", []) for x in r])
         tied = " ".join(c["must"])
         for w in re.findall(r"\b(?:best|cheapest|guaranteed?|should|recommend\w*|top-rated)\b", words, re.I):
             problems.append(f"cards.json: {c['slug']}: the word '{w}' on a card")
-        for n in re.findall(r"\d+(?:,\d{3})*", " ".join([c.get("big", "")] + [r[1] for r in c.get("rows", [])])):
+        if len(c.get("title", "")) > 90:
+            problems.append(f"cards.json: {c['slug']}: the headline is {len(c['title'])} characters long, over 90")
+        for k, v in {"two": "2", "six": "6", "eight": "8", "nine": "9"}.items():      # a number written as a word in the headline
+            if re.search(rf"(?i)\b{k}\b", c.get("title", "")) and not re.search(rf"(?i)\b(?:{k}|{v})\b", tied):
+                problems.append(f"cards.json: {c['slug']}: the headline's '{k}' is not in its must words")
+        for n in re.findall(r"\d+(?:,\d{3})*", " ".join([re.sub(r"\b202[67]\b|\bW-[24]s?\b", "", c.get("title", "")), c.get("big", "")] + [r[1] for r in c.get("rows", [])])):
             if not re.search(r"(?<![\d,])" + re.escape(n) + r"(?![\d]|,\d)", tied) and n not in build.preview_cards.WORDS_FOR.get(c["slug"], ()):
                 problems.append(f"cards.json: {c['slug']}: the figure {n} on the card is not in its must words")
     # the link-preview image and the logo: real PNG files of the sizes the head tags and Organization.logo promise
@@ -1004,12 +1011,21 @@ if "--built" in sys.argv:
                 if box:
                     problems.append(f"{p['slug']}: the January box is still there after its last day")
                 continue
-            i = 0 if still[0] else 1
+            i = 0 if sum(any(d >= today for d in r[0]) for r in rows.values()) >= 3 else 1      # the payday three or more can still be started for
             fees = {(x[2], x[3]): x[4] + x[5] * n for x in build.one_rows()}
             want = {}
             for name, (short, slug, plan) in build.JAN_PLAN.items():
                 want[short] = (rows[name][i], fees[slug, plan])
-            if not box or f"<!--{mark}-->" in h or "sponsored" in box.group(0) or 'id="jb-n"' not in box.group(0):
+            go = re.findall(r'<tr class="jb-o"><td colspan="3"><a href="([^"]+)" rel="([^"]+)" target="_blank" data-out="([^"]+)" data-pos="january">([^<]+)</a> <span class="ref-note">([^<]+)</span>', box.group(0)) if box else []
+            if p["slug"] == build.JAN_GO:      # each provider's way out, all of them or none, and each says which kind it is
+                paid = lambda k: bool((build.LINKS.get(k) or {}).get("approved"))
+                if ([k for _, _, k, _, _ in go] != [build.JAN_PLAN[n][1] for n in sorted(build.JAN_PLAN, key=lambda n: build.JAN_PLAN[n][0].lower())]
+                        or any(("sponsored" in rel) != paid(k) or ("(referral link)" in words) != paid(k) or ("may pay this site a fee" in note) != paid(k)
+                               or (note == "Not a paid link.") == paid(k) or (paid(k) and build.html.unescape(url) != build.LINKS[k]["url"]) for url, rel, k, words, note in go)):
+                    problems.append(f"{p['slug']}: a provider's link in the January box is missing, out of order or says the wrong kind")
+            elif go:
+                problems.append(f"{p['slug']}: the January box has provider links; only {build.JAN_GO} may")
+            if not box or f"<!--{mark}-->" in h or ("sponsored" in box.group(0) and p["slug"] != build.JAN_GO) or 'id="jb-n"' not in box.group(0):
                 problems.append(f"{p['slug']}: the January box is missing, or holds a partner link")
             elif mark == "january-box" and p["slug"] != build.JAN_PAGE and f"/{build.JAN_PAGE}/#first-january-payday" not in box.group(0):
                 problems.append(f"{p['slug']}: the January box does not link the table that holds the source of each day")

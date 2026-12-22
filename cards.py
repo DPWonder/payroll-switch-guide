@@ -6,7 +6,8 @@
 
 Every page used to show the same picture, with only the name of the site on it. A card is used by build.py only while
 every string in its "must" list stands on the built page and today is inside its from/until days; otherwise that page
-falls back to og.png. The file name carries the card's own words, so a changed card always has a new address."""
+falls back to og.png and its own title. "title" is the headline of the link card (og:title); the page keeps its <title>
+and h1. The file name carries the picture's own words, so a changed picture always has a new address."""
 import base64, datetime, hashlib, html, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -61,7 +62,7 @@ def alt_of(card):
 
 
 def card_for(slug, body, day):
-    """(file, words) of the card this page shows on this day, or None: no card, not its days, words gone from the page, or not drawn."""
+    """(file, words, headline) of the card this page shows on this day, or None: no card, not its days, words gone from the page, or not drawn."""
     text = None
     for c in cards():
         if c["slug"] != slug or not c.get("from", "") <= day.isoformat() <= c.get("until", "9999"):
@@ -74,7 +75,7 @@ def card_for(slug, body, day):
         if not (ROOT / file_of(c, day)).exists():
             print(f"cards: {slug}: general picture, {file_of(c, day)} is not drawn (run cards.py)")
             continue
-        return file_of(c, day), alt_of(c)
+        return file_of(c, day), alt_of(c), c.get("title")
     return None
 
 

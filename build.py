@@ -2225,7 +2225,7 @@ def all_pages():
     # referral link where one is approved. A page here, not a referral link; counted as "jan1-bridge".
     for pg in hand:
         if pg["slug"] in JAN1_BRIDGE_FROM and not pg.get("cta"):
-            pg["cta"] = dict(JAN1_CTA)
+            pg["cta"] = dict(JAN1_CTA, **(JAN1_BOX_CTA if january_box(True, JAN_GO) else {}))
     # Outside audit round 4 (2026-12-06): an indexable page sends no link to a noindex page, so crawlers spend their
     # visits on the pages in search. Hand-written sentences and generated lists are both cleaned here, after every
     # page's noindex is known; check.py --built fails a page that still does it.
@@ -2265,6 +2265,8 @@ JAN1_CTA = {"url": f"{SITE}when-to-switch-payroll-to-start-january-1/",
             "label": "Starting payroll on January 1? Each provider's own cutoff, side by side",
             "note": "A page on this site, not a referral link. Some provider links on it are referral links and say so.",
             "sponsored": False, "key": "jan1-bridge"}
+JAN1_BOX_CTA = {"url": f"{SITE}when-to-switch-payroll-to-start-january-1/#your-january",     # while the January box stands there (until January 8)
+                "label": "Changing payroll for January? Last day to start and price, six providers side by side"}
 PLANNER_CTA = {"url": f"{SITE}switch-planner/", "label": "Plan your switch date (free switch planner)",
                "note": "A page on this site: pick a start date and see how long each provider's own pages say a switch takes.",
                "sponsored": False, "key": "planner"}
@@ -3164,7 +3166,7 @@ def page_html(pg, published, modified=None):
     if end and '<h2 id="sources">' in body:
         body, end = body.replace('<h2 id="sources">', end + '\n<h2 id="sources">', 1), ""
     nf = pg.get("notfound")     # F: the 404 page has no address of its own, so no canonical, og:url, Markdown copy or JSON-LD
-    pg["card"] = None if (nf or pg["slug"] == "index") else preview_cards.card_for(pg["slug"], body, TODAY)    # (file, its words) or None: the general picture
+    pg["card"] = None if (nf or pg["slug"] == "index") else preview_cards.card_for(pg["slug"], body, TODAY)    # (file, its words, its headline) or None: the general picture and the page's own title
     ld = [] if nf else json_ld(pg, url, published, modified or published)
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     full_title = head_title(pg)          # A: a shorter <title> for search; the <h1> below keeps the full question
@@ -3204,10 +3206,12 @@ def page_html(pg, published, modified=None):
                                 f'<link rel="alternate" type="application/rss+xml" title="{e(NAME)}: price and offer changes" href="{SITE}feed.xml">\n')
     robots = ('<meta name="robots" content="noindex">\n' if nf else
               '<meta name="robots" content="noindex,follow">\n' if is_noindex(pg) else
-              '<meta name="googlebot" content="noindex,follow">\n' if is_google_noindex(pg) else "")
+              '<meta name="googlebot" content="noindex,follow">\n' if is_google_noindex(pg) else
+              '<meta name="robots" content="max-image-preview:large">\n')     # Google shows a page's picture at full width only where this stands (12-22)
     og_url = "" if nf else f'<meta property="og:url" content="{url}">\n'
     md_link = "" if nf else f'<li><a href="{md_url}">This page as Markdown</a></li>'
-    og_img, og_alt = pg.get("card") or (OG_IMAGE, f"{NAME}. {STRAP}")
+    og_img, og_alt, og_title = pg.get("card") or (OG_IMAGE, f"{NAME}. {STRAP}", None)
+    og_title = og_title or pg["title"]      # the link card's own headline (cards.json); <title>, h1 and llms.txt keep theirs
     art_dates = "" if (home or nf) else (f'<meta property="article:published_time" content="{stamp(published)}">\n'
                                          f'<meta property="article:modified_time" content="{stamp(modified or published)}">\n')
     layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
@@ -3230,7 +3234,7 @@ def page_html(pg, published, modified=None):
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(pg['description'])}">
 {robots}{self_links}<meta property="og:type" content="{'website' if home else 'article'}">
-<meta property="og:title" content="{e(pg['title'])}">
+<meta property="og:title" content="{e(og_title)}">
 <meta property="og:description" content="{e(pg['description'])}">
 {og_url}{art_dates}<meta property="og:site_name" content="{e(NAME)}">
 <meta property="og:image" content="{SITE}{og_img}">
@@ -3238,7 +3242,7 @@ def page_html(pg, published, modified=None):
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{e(og_alt)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(pg['title'])}">
+<meta name="twitter:title" content="{e(og_title)}">
 <meta name="twitter:description" content="{e(pg['description'])}">
 <meta name="twitter:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#fbf9f2" media="(prefers-color-scheme: light)">
@@ -3529,6 +3533,7 @@ JAN_PLAN = {"Gusto": ("Gusto", "gusto", "Simple"), "OnPay": ("OnPay", "onpay", "
             "Patriot Software": ("Patriot", "patriot", "Full Service Payroll"), "QuickBooks Payroll": ("QuickBooks", "quickbooks-payroll", "Workforce Payroll"),
             "Square Payroll": ("Square", "square-payroll", "Full-service payroll"), "SurePayroll": ("SurePayroll", "surepayroll", "Full Service")}
 JAN_BOX_PEOPLE = 5
+JAN_BOX_OPEN = 3     # the box opens at the first payday while this many providers can still be started for it, then at the next one
 
 
 def jan_rows():
@@ -3551,12 +3556,26 @@ def jan_when(days, first):
     return "passed" if not ok else f(ok[0]) if ok[0] == ok[-1] else f"{f(ok[0])} to {ok[-1].day if ok[0].month == ok[-1].month else f(ok[-1])}"
 
 
+JAN_GO = "when-to-switch-payroll-to-start-january-1"     # the one page whose box also has a way out per provider: the January button leads here
+
+
+def jan_go(name):
+    """The line under a provider's row on JAN_GO (owner, 2026-12-22): its approved, disclosed referral link, or a plain link to its own pricing page.
+    Every row has one, in the same style and A to Z, whoever pays this site; each says beside it which kind it is."""
+    p = next(p for p in PROVIDERS if p["slug"] == JAN_PLAN[name][1])
+    c = cost_cta(p)
+    rel, note = (("sponsored nofollow noopener", f"Paid link: {html.escape(p['name'])} may pay this site a fee.") if c["sponsored"]
+                 else ("noopener", "Not a paid link."))
+    return (f'<tr class="jb-o"><td colspan="3"><a href="{html.escape(c["url"])}" rel="{rel}" target="_blank" data-out="{c["key"]}" data-pos="january">'
+            f'Go to {JAN_PLAN[name][0]}{" (referral link)" if c["sponsored"] else ""}</a> <span class="ref-note">{note}</span></td></tr>')
+
+
 def january_box(full, slug=""):
     first, rows, n = str(first_open_day()), jan_rows(), JAN_BOX_PEOPLE
     left = [sorted(d for r in rows for d in r[3][i] if d >= first) for i in (0, 1)]
     if not left[0] and not left[1]:
         return ""
-    i, days = (0 if left[0] else 1), ("January 8", "January 15")
+    i, days = (0 if sum(any(d >= first for d in r[3][0]) for r in rows) >= JAN_BOX_OPEN else 1), ("January 8", "January 15")
     price = lambda r: r[4] + r[5] * n
     data = json.dumps([[r[3], r[4], r[5]] for r in rows])
     field = f'<label for="jb-n">People you pay</label><input id="jb-n" type="number" inputmode="numeric" min="1" max="1000" step="1" value="{n}">'
@@ -3564,12 +3583,13 @@ def january_box(full, slug=""):
     if full:
         tax = "; ".join(f"{r[0]}: {re.sub('^Yes, ', '', r[6])[:1].lower() + re.sub('^Yes, ', '', r[6])[1:]}" for r in rows if r[6] != "Yes")
         read = and_list(long(d) for d in sorted({r[7] for r in rows}))
-        box = ('<section class="jb" id="your-january" aria-label="Last day to start and listed price, by provider">'
+        go = {JAN_PLAN[k][0]: jan_go(k) for k in JAN_PLAN} if slug == JAN_GO else {}
+        box = (f'<section class="jb{" jb--o" if go else ""}" id="your-january" aria-label="Last day to start and listed price, by provider">'
                '<div class="jb-f" id="jb-f" hidden><fieldset><legend>First payday</legend>'
                + "".join(f'<button type="button" value="{k}" aria-pressed="{"true" if k == i else "false"}">{d}</button>' for k, d in enumerate(days))
                + f'</fieldset><p>{field}</p></div>'
                f'<div class="tw"><table><thead><tr><th scope="col">Provider</th><th scope="col">Last day to start</th><th scope="col"><span id="jb-h">{n} people</span>, a month</th></tr></thead><tbody id="jb-t">'
-               + "".join(f'<tr><th scope="row"><a href="{r[1]}">{r[0]}</a></th><td>{jan_when(r[3][i], first)}</td><td><a href="{r[2]}">{money(price(r))}</a></td></tr>' for r in rows)
+               + "".join(f'<tr><th scope="row"><a href="{r[1]}">{r[0]}</a></th><td>{jan_when(r[3][i], first)}</td><td><a href="{r[2]}">{money(price(r))}</a></td></tr>' + go.get(r[0], "") for r in rows)
                + f'</tbody></table></div><p class="jb-s">A to Z, for a first payday on <span id="jb-p">{days[i]}</span>. Last day to start the bank setup, by the provider\'s own times; the whole switch can '
                f'take longer. Price: the lowest listed plan that files payroll taxes for you ({tax}), read {read}, before add-ons and offers. '
                f'<a href="{BASE}payroll-cost-calculator/">Every plan with its source</a>.'
@@ -3581,7 +3601,7 @@ def january_box(full, slug=""):
                f'<p class="jb-f" id="jb-f" hidden><b>Changing provider for January?</b> {field}</p>'
                f'<p class="jb-a" aria-live="polite">For a first payday on <span id="jb-p">{days[i]}</span>, the last day to start is <b id="jb-w">{jan_when([left[i][0], left[i][-1]], first)}</b>, by provider. '
                f'Listed price with the payroll taxes filed, for <span id="jb-h">{n} people</span>: <b id="jb-m">{money(lo)} to {money(hi)}</b> a month. '
-               f'<a id="jb-go" href="{there}#first-january-payday">Six providers, side by side</a>.</p></section>\n')
+               f'<a id="jb-go" href="{BASE}{JAN_GO}/#your-january">Six providers, side by side</a>.</p></section>\n')
     return box + f"<script>window.JB={data};</script>\n<script>{JAN_BOX_JS}</script>\n"
 
 
@@ -4179,18 +4199,18 @@ BILL_JS = (
 
 JAN_BOX_JS = (
     '(function(){var d=document,R=window.JB,g=function(i){return d.getElementById(i)},n=g("jb-n"),f=g("jb-f"),T=g("jb-t"),go=g("jb-go"),tm,sent=false;if(!R||!n)return;'
-    'var k=new Date(Date.now()-162e5).toISOString().slice(0,10),D=["January 8","January 15"],q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),to=go&&go.getAttribute("href"),P=T?[].map.call(T.rows,function(r){return r.cells[2].firstChild.getAttribute("href")}):[];'     # 11:30 PM EST, as LAST_DAYS_JS
+    'var k=new Date(Date.now()-162e5).toISOString().slice(0,10),D=["January 8","January 15"],q=/[?&]people=(\\d{1,4})(?:&|$)/.exec(location.search),to=go&&go.getAttribute("href"),Q=T?[].filter.call(T.rows,function(r){return r.cells.length>2}):[],P=Q.map(function(r){return r.cells[2].firstChild.getAttribute("href")});'     # 11:30 PM EST, as LAST_DAYS_JS
     'if(q&&+q[1]>0&&+q[1]<1001)n.value=+q[1];'
     'function day(s){return(s.slice(5,7)==="12"?"December ":"January ")+(+s.slice(8))}'
     'function open(a){return a.filter(function(x){return x>=k}).sort()}'
     'function when(a){var o=open(a),y=o[0],z=o[o.length-1];return!o.length?"passed":y===z?day(z):day(y)+" to "+(y.slice(5,7)===z.slice(5,7)?+z.slice(8):day(z))}'
     'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}).replace(".00","")}'
     'function all(i){var a=[];R.forEach(function(r){a=a.concat(r[0][i])});return a}'
-    'var p=open(all(0)).length?0:1;f.hidden=false;'
+    'var p=R.filter(function(r){return open(r[0][0]).length}).length>=3?0:1;f.hidden=false;'     # 3: JAN_BOX_OPEN
     'function draw(){var v=n.value.trim(),c=+v,ok=/^\\d+$/.test(v)&&c>0&&c<1001,x=R.map(function(r){return r[1]+r[2]*c}),lo=Math.min.apply(null,x),hi=Math.max.apply(null,x);'
     'g("jb-h").textContent=ok?(c===1?"1 person":c.toLocaleString("en-US")+" people"):"1 to 1,000 people";g("jb-p").textContent=D[p];'
     'if(T){[].forEach.call(f.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",+b.value===p?"true":"false")});'
-    '[].forEach.call(T.rows,function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);var a=tr.cells[2].firstChild;a.textContent=ok?m(x[i]):"\\u2013";a.setAttribute("href",P[i].replace(/(#.*)?$/,ok&&c!==5?"?people="+c+"$1":"$1"))})}'
+    'Q.forEach(function(tr,i){tr.cells[1].textContent=when(R[i][0][p]);var a=tr.cells[2].firstChild;a.textContent=ok?m(x[i]):"\\u2013";a.setAttribute("href",P[i].replace(/(#.*)?$/,ok&&c!==5?"?people="+c+"$1":"$1"))})}'
     'else{g("jb-w").textContent=when(all(p));g("jb-m").textContent=ok?m(lo)+" to "+m(hi):"\\u2013";go.setAttribute("href",ok&&c!==5?to.replace("#","?people="+c+"#"):to)}}'
     'function used(){clearTimeout(tm);tm=setTimeout(function(){if(!sent&&typeof window.gtag==="function"){sent=true;window.gtag("event","january_used",{people:+n.value,first_payday:D[p]})}},1500)}'
     'n.addEventListener("input",function(){draw();used()});'

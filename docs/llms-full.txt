@@ -7814,7 +7814,7 @@ It can. The IRS page on depositing employment taxes, read on December 4, 2026, s
 - [SSA: Cost-of-Living Increase and Other Determinations for 2027 (Federal Register, October 26, 2026)](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
-[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -8257,7 +8257,7 @@ Yes, both to December 31, 2026. SurePayroll's gives nine free months over 18 (mo
 - [SurePayroll offer terms](https://www.surepayroll.com/legal/disclaimer)
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -8625,7 +8625,7 @@ Split stated: ADP helps organise data, guides setup and supports tax-related con
 - [ADP: 6-month offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), December 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -9750,7 +9750,7 @@ February 1, 2027. The IRS Instructions for Form 940 (2026), read on December 22,
 - [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
-[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -10302,7 +10302,7 @@ IRS Publication 509 (2027), read on December 22, 2026, lists Form 941 due on Feb
 - [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
-[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -10427,7 +10427,7 @@ By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 4, 2
 - [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
-[Starting payroll on January 1? Each provider's own cutoff, side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -10438,9 +10438,11 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/
 Checked: 2026-12-22
 
-There is no single deadline, but your first January payday sets one: by the times six payroll providers publish, the last day to start the bank setup falls between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15, depending on the provider ([the table, provider by provider](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Payroll Switch Guide's free [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the 19 payroll providers this site reads, 1 names a cutoff of its own for a January 1 start (Paycor); most of the others give a setup time to count back from ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
+There is no single deadline, but your first January payday sets one: by the times six payroll providers publish, the last day to start the bank setup falls between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15, depending on the provider ([the table, provider by provider](#your-january)). Payroll Switch Guide's free [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the 19 payroll providers this site reads, 1 names a cutoff of its own for a January 1 start (Paycor); most of the others give a setup time to count back from ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
-So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
+**Your own payday and number of people:** pick January 8 or 15 and type how many people you pay.
+
+Most providers publish no sign-up deadline, only a setup time: count back from your first payday in January. This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
 ## Should I switch payroll now or wait until after January? {#now-or-wait}
 
@@ -10466,7 +10468,7 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027? {#setup-times}
 
-January 1, 2027 is a bank holiday, so this counts to the next Friday payday, January 8: it is 17 calendar days from December 22, 2026, the day this page was last built, with 10 business days before it (Monday to Friday, bank holidays left out). Payroll itself has to be sent two to five business days before the payday at the six providers that say so; [those dates are here](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+January 1, 2027 is a bank holiday, so this counts to the next Friday payday, January 8: it is 17 calendar days from December 22, 2026, the day this page was last built, with 10 business days before it (Monday to Friday, bank holidays left out). Payroll itself has to be sent two to five business days before the payday at the six providers that say so; [those dates are here](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; only the provider can confirm a date for your business.
 
 | Provider | Shortest time its page states | Longest time its page states | Inside the 17 calendar days (10 business days) left before January 8? |
 |---|---|---|---|

@@ -8,9 +8,13 @@ checked: 2026-12-14
 opening: answer
 description: {{jan:when_short}}
 ---
-{{jan:when}} ([the table, provider by provider](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Payroll Switch Guide's free [switch planner](/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the {{n:n}} payroll providers this site reads, {{n:cutoff}} names a cutoff of its own for a January 1 start ({{n:cutoff_names}}); most of the others give a setup time to count back from ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Each provider's own wording is listed below with its source and the day it was read.
+{{jan:when}} ({{when:..2027-01-07|[the table, provider by provider](#your-january)}}{{when:2027-01-08..|[the table, provider by provider](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)}}). Payroll Switch Guide's free [switch planner](/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the {{n:n}} payroll providers this site reads, {{n:cutoff}} names a cutoff of its own for a January 1 start ({{n:cutoff_names}}); most of the others give a setup time to count back from ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Each provider's own wording is listed below with its source and the day it was read.
 
-So for most providers there is no published sign-up deadline. What their pages give instead is a setup time, and the calendar does the rest: count back from your first payday in January. This page lists what each provider said. It is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
+{{when:..2027-01-07|**Your own payday and number of people:** pick January 8 or 15 and type how many people you pay.}}
+
+<!--january-box-->
+
+Most providers publish no sign-up deadline, only a setup time: count back from your first payday in January. This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
 ## Should I switch payroll now or wait until after January? {#now-or-wait}
 
@@ -36,7 +40,7 @@ There is no single date. The pages read give the pieces to count back from, in t
 
 ## Can you still switch by January 1, 2027? {#setup-times}
 
-January 1, 2027 is a bank holiday, so this counts to the next Friday payday, {{p1:day}}: it is {{p1:cal}} calendar days from {{p1:from}}, the day this page was last built, with {{p1:bd}} business days before it (Monday to Friday, bank holidays left out). Payroll itself has to be sent two to five business days before the payday at the six providers that say so; [those dates are here](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The count and the last column are worked out again each time the page is built. The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; a provider's figure is a general one, and only the provider can confirm a date for your business.
+January 1, 2027 is a bank holiday, so this counts to the next Friday payday, {{p1:day}}: it is {{p1:cal}} calendar days from {{p1:from}}, the day this page was last built, with {{p1:bd}} business days before it (Monday to Friday, bank holidays left out). Payroll itself has to be sent two to five business days before the payday at the six providers that say so; [those dates are here](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; only the provider can confirm a date for your business.
 
 | Provider | Shortest time its page states | Longest time its page states | Inside the {{p1:cal}} calendar days ({{p1:bd}} business days) left before {{p1:day}}? |
 |---|---|---|---|
