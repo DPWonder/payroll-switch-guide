@@ -10,6 +10,8 @@ description: The last day to run a 2026 payroll, from 12 providers' own pages, a
 ---
 The last day to send a payroll with a 2026 payday falls between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_due_date_2026,0}}), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due.
 
+<!--my-last-day-->
+
 A payroll year-end is a short list of federal dates and checks: the last forms for 2026 wages, and the figures that change for 2027. This page gives each one as the IRS or SSA page states it, with the date it was read, and each provider's last day as its own page gives it. State forms and dates come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## The 2026 payroll year-end checklist, by date

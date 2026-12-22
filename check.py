@@ -998,7 +998,7 @@ if "--built" in sys.argv:
             if f"<!--{mark}-->" not in p["body"]:
                 continue
             h = (docs / p["slug"] / "index.html").read_text()
-            box = re.search(r'<section class="jb.*?</section>', h, re.S)
+            box = re.search(r'<section class="jb[^"]*" id="your-january".*?</section>', h, re.S)      # by its name: another box may stand above it
             jan = (ROOT / "content" / f"{build.JAN_PAGE}.md").read_text()
             today, n = str(build.first_open_day()), build.JAN_BOX_PEOPLE
             iso = lambda m: f"{2026 if m[0] == 'December' else 2027}-{12 if m[0] == 'December' else 1:02d}-{int(m[1]):02d}"
@@ -1038,6 +1038,16 @@ if "--built" in sys.argv:
                 lo, hi = min(f for _, f in want.values()), max(f for _, f in want.values())
                 if f">{build.money(lo)} to {build.money(hi)}</b>" not in box.group(0) or f">{build.jan_when([still[i][0], still[i][-1]], today)}</b>" not in box.group(0):
                     problems.append(f"{p['slug']}: the January line differs from the payday table or the listed prices")
+        if "<!--my-last-day-->" in p["body"] and "<!--lastdays-->" in p["body"]:      # "Who runs your payroll now?": one choice for each row, each with a cancel page that exists
+            h = (docs / p["slug"] / "index.html").read_text()
+            box = re.search(r'<section class="jb jb--l ld fb".*?</section>\n<script>.*?</script>', h, re.S)
+            rows = re.search(r"((?:^\|.*\n)+)\n*<!--lastdays-->", p["body"], re.M).group(1).strip().splitlines()[2:]
+            names = [re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", r.strip().strip("|").split("|")[0].strip()) for r in rows]
+            leave = json.loads(re.search(r"C=(\[.*?\]),B=", box.group(0)).group(1)) if box else []
+            if (not box or "<!--my-last-day-->" in h or [build.html.unescape(x) for x in re.findall(r'<option value="\d+">([^<]*)</option>', box.group(0))] != names
+                    or len(leave) != len(rows) or any(not c or not (docs / c / "index.html").exists() for c in leave)
+                    or "sponsored" in box.group(0) or any(u in box.group(0) for u in build.REF_URLS)):
+                problems.append(f"{p['slug']}: the company picker does not hold the {len(rows)} companies of its table, each with its cancel page")
         if "<!--paste-days-->" in p["body"]:        # the same button under a table of last days: every row, every source page
             h = (docs / p["slug"] / "index.html").read_text()
             box = re.search(r'<section class="cp".*?</section>', h, re.S)

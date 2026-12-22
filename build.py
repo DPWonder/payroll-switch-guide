@@ -3138,6 +3138,8 @@ def page_html(pg, published, modified=None):
         body = body.replace("<!--paycheck-->", paycheck_box(), 1).replace("<!--paycheck-table-->", paycheck_table(), 1)
     if "<!--pay-calendar-->" in body and not pg.get("cta"):
         body = body.replace("<!--pay-calendar-->", pay_calendar_box(), 1)
+    if "<!--my-last-day-->" in body and not pg.get("cta"):
+        body = body.replace("<!--my-last-day-->", my_last_day_box(pg["body"]), 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -3146,6 +3148,8 @@ def page_html(pg, published, modified=None):
         bill, rest = bill_box(pg["cost"]) if pg.get("cost") in BILL else ("", "")     # opening, the reader's own month, the button, the others
         if "<!--pay-calendar-->" in body:     # the calendar comes before the button too
             body, bill = body.replace("<!--pay-calendar-->", "", 1), pay_calendar_box()
+        if "<!--my-last-day-->" in body:      # and so does "Who runs your payroll now?"
+            body, bill = body.replace("<!--my-last-day-->", "", 1), my_last_day_box(pg["body"])
         body = body.replace("</p>", "</p>\n" + bill + l1 + cta_html(pg["cta"], "top") + l2 + cta_html(pg.get("cta2"), "top") + rest + box + yes_no_html(url), 1)
     # press2 helper 2026-12-07: on a page with a referral button, the next button after the top one sat below the
     # Sources list (word 3,219 of 3,535 on /switch-to-rippling/, 2,168 of 2,413 on the QuickBooks-to-Rippling page).
@@ -4119,6 +4123,43 @@ FROM_JS = (
     'if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",start);else start()})();')
 
 
+# "Who runs your payroll now?" on the year-end page (owner, 2026-12-22): on a phone the table of last days began five screens down, with its third column cut off,
+# and that page is the one most link cards lead to. <!--my-last-day--> stands under its opening only. The box holds no day of its own: it shows the row the reader
+# picks out of the table further down, "(passed)" included, and a link to that company's cancel page. No partner link: the letters say this page has none.
+def my_last_day_box(md):
+    table = re.search(r"((?:^\|.*\n)+)\n*<!--lastdays-->", md, re.M)
+    if not table:       # the table goes in January; the box goes with it
+        return ""
+    opts, leave = "", []
+    for ln in table.group(1).strip().splitlines()[2:]:
+        name = ln.strip().strip("|").split("|")[0].strip()
+        page = re.search(r"\(/(switch-to-[a-z0-9-]+)/\)", name).group(1)
+        leave.append(cancel_page(next(p["slug"] for p in PROVIDERS if p["page"] == page)) or "")
+        opts += f'<option value="{len(leave)}">{html.escape(re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", name))}</option>'
+    return ('<section class="jb jb--l ld fb" id="my-last-day" aria-label="Your own provider\'s last day for 2026">'
+            f'<p class="jb-f" id="ld-f" hidden><b>Who runs your payroll? See its last day for 2026.</b><label for="ld-s">Company</label><select id="ld-s"><option value="">Choose one of {len(leave)}</option>{opts}</select></p>'
+            '<div id="ld-a" aria-live="polite" hidden></div></section>\n'
+            f"<script>{LAST_DAY_JS.replace('LEAVE', json.dumps(leave)).replace('ROOT', json.dumps(BASE)).replace('NOTE', json.dumps(LAST_DAY_NOTE))}</script>\n")
+
+
+# the conditions of the table's own note that a reader of one row would miss
+LAST_DAY_NOTE = ('<p class="jb-s">For employees paid by direct deposit on Thursday, December 31, 2026, unless a line says otherwise; not for a paper check. If your own account shows an earlier day, '
+                 'that day counts. The January line is for pay that already had a 2026 payday; pay handed over in January belongs to 2027. <a href="#last-day-2026-payroll">All 12, with the notes</a>.</p>')
+LAST_DAY_JS = (
+    '(function(){var d=document,g=function(i){return d.getElementById(i)},s=g("ld-s"),a=g("ld-a"),C=LEAVE,B=ROOT,N=NOTE,tm,last="";'
+    'function start(){var T=g("last-day-2026-payroll");while(T&&!/\\btw-l\\b/.test(T.className))T=T.nextElementSibling;T=T&&T.querySelector("table");if(!T||!s||T.tBodies[0].rows.length!==C.length)return;'
+    'var R=T.tBodies[0].rows,H=T.tHead.rows[0].cells;'
+    'function draw(){var r=R[s.value-1];a.hidden=!r;if(!r)return;var w=s.options[s.selectedIndex].textContent,c=C[s.value-1],n=0;'
+    'a.innerHTML="<p><b></b></p><ul>"+"<li><b></b> <span></span></li>".repeat(c?4:3)+"</ul>"+N;a.querySelector("p b").textContent=w;var L=a.querySelectorAll("li");'
+    'function put(h,t){var q=L[n++];q.firstChild.textContent=h+":";q.lastChild.innerHTML=t+(/[.!?]\\s*$/.test(t)?"":".")}'
+    'put(H[1].textContent,r.cells[1].innerHTML);put(H[2].textContent,r.cells[2].innerHTML);'
+    'put("Read on its own pages",r.cells[3].innerHTML+(r.cells[1].textContent.indexOf("\u2020")<0?"":". A day with \u2020 is counted by this site from its lead time"));'
+    'if(c)put("Leaving "+w,\'<a href="\'+B+c+\'/" data-out="\'+c+\'" data-pos="my-last-day">Its notice, last bill and records</a>\')}'
+    'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){var w=s.options[s.selectedIndex].textContent;if(s.value&&w!==last){last=w;if(typeof window.gtag==="function")window.gtag("event","lastday_used",{from:w})}},1200)}'
+    's.addEventListener("change",used);g("ld-f").hidden=false;draw()}'
+    'if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",start);else start()})();')
+
+
 def w2_forms_box():
     n = 5
     sums = ", ".join(f"{p} <b>{money(f * n)}</b>" for p, f in W2_MAILED)
@@ -4269,7 +4310,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
