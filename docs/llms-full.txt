@@ -9924,7 +9924,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/
 Checked: 2026-12-22
 
-An every-two-weeks payroll has 26 paydays in 2027 and a weekly one has 52, unless one lands on January 1, a bank holiday ([Federal Reserve Board](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 22, 2026). Set your own here and save it to your calendar.
+A biweekly payroll has 26 paydays in 2027 and a weekly one has 52, unless one lands on January 1, a bank holiday ([Federal Reserve Board](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 22, 2026). Set your own 2027 pay period calendar here, then save, print or copy it.
 
 Form 941 is due February 1, April 30, August 2 and November 1, 2027, and the 2026 Forms W-2 by February 1 ([IRS, Publication 509 (2027)](https://www.irs.gov/pub/irs-pdf/p509.pdf), read December 22, 2026). Deposits and returns run on separate calendars: the deposit moves the money, the return reports it. This page gives both as the IRS pages state them. They are federal dates; for state rules Publication 15 says to contact the state or local tax department. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -9951,7 +9951,7 @@ Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/p
 
 ## Bank holidays in 2027: which days can direct deposit not arrive?
 
-Nine weekdays in 2027 are holidays on which the Federal Reserve Banks are closed. Four more, each a Friday, are legal holidays for IRS due dates while the Reserve Banks are open.
+Nine weekdays in 2027 are Federal Reserve holidays: the Reserve Banks are closed. Four more, each a Friday, are legal holidays for IRS due dates while the Reserve Banks are open.
 
 | Day in 2027 | Holiday | Federal Reserve Banks | IRS due dates |
 |---|---|---|---|

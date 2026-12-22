@@ -7,7 +7,7 @@ opening: answer
 checked: 2026-12-22
 description: Set how often you pay and get every 2027 payday moved off bank holidays, the day to send payroll and the IRS due dates, to save in your own calendar.
 ---
-An every-two-weeks payroll has 26 paydays in 2027 and a weekly one has 52, unless one lands on January 1, a bank holiday ([Federal Reserve Board](https://www.federalreserve.gov/aboutthefed/k8.htm), read {{oday:bank_holidays_2027,0}}). Set your own here and save it to your calendar.
+A biweekly payroll has 26 paydays in 2027 and a weekly one has 52, unless one lands on January 1, a bank holiday ([Federal Reserve Board](https://www.federalreserve.gov/aboutthefed/k8.htm), read {{oday:bank_holidays_2027,0}}). Set your own 2027 pay period calendar here, then save, print or copy it.
 
 <!--pay-calendar-->
 
@@ -36,7 +36,7 @@ Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/p
 
 ## Bank holidays in 2027: which days can direct deposit not arrive?
 
-Nine weekdays in 2027 are holidays on which the Federal Reserve Banks are closed. Four more, each a Friday, are legal holidays for IRS due dates while the Reserve Banks are open.
+Nine weekdays in 2027 are Federal Reserve holidays: the Reserve Banks are closed. Four more, each a Friday, are legal holidays for IRS due dates while the Reserve Banks are open.
 
 | Day in 2027 | Holiday | Federal Reserve Banks | IRS due dates |
 |---|---|---|---|
