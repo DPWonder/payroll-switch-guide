@@ -772,7 +772,7 @@ The fee for year-end forms is easy to miss because it is rarely on the plan card
 
 ## Which payroll services include W-2s and 1099s in their price? {#included}
 
-A to Z, from each provider's own page, read December 22, 2026:
+A to Z, from each provider's own page, read December 22, 2026 (OnPay's year-end dates: December 12):
 
 | Provider | Year-end W-2s and 1099s | Paper copy by mail, each | Source |
 |---|---|---|---|
@@ -791,6 +791,8 @@ A to Z, from each provider's own page, read December 22, 2026:
 <!--w2-forms-->
 
 QuickBooks Payroll is not in the table: its plan cards listed 1099 E-File when read on December 9, 2026, and the one year-end fee found on its pages is for filing after you cancel (below). Before you move, ask the new provider whether the plan price covers filing and copies for every person paid this year, contractors included, and what a mailed copy or a corrected form costs.
+
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## A yearly charge for year-end forms
 
@@ -813,7 +815,7 @@ QuickBooks Payroll is not in the table: its plan cards listed 1099 E-File when r
 - **Square Payroll:** $3 per mailed W-2 or 1099, charged once a year. Source: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 - **Buddy Punch:** $4.99 per user for printed and mailed W-2s and 1099s. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 22, 2026.
 - **Toast Payroll:** $5 per printed W-2, among fees its billing page says a contract may override. Source: [Toast support: invoice and billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 22, 2026.
-- **OnPay:** $10 per mailed form; printing them yourself is free. Source: [OnPay help: 2026 year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 22, 2026.
+- **OnPay:** $10 per mailed form; printing them yourself is free. Source: [OnPay help: 2026 year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 12, 2026.
 - **Rippling:** printing and mailing W-2s or 1099s costs "a small fee"; the amount is not stated. Source: [Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 22, 2026.
 
 ## If you leave before December 31 and the old provider still files
