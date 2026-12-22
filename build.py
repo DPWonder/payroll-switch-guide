@@ -3721,7 +3721,7 @@ def paste_days_box(body, url):
                   + "\nSource: " + ", ".join(u for _, u in src))
     title = "Last day to run a payroll with a 2026 payday, by payroll provider"
     note = (f"For employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. † Counted from the provider's own lead "
-            f"time, with weekends and December 25 left out; the other days are printed on the provider's page. If an account shows an earlier day, that day "
+            f"time, with weekends and December 25 left out and December 24, a banking day, counted; the other days are printed on the provider's page. If an account shows an earlier day, that day "
             f"counts. Providers' pages read {read}.")
     small = "font-size:12px;color:#555"
     out = (f'<p style="margin:0 0 8px"><b>{title}</b></p><table style="border-collapse:collapse;font-size:14px;line-height:1.45"><thead><tr>'
