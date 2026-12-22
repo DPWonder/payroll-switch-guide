@@ -373,13 +373,13 @@ def cta_for(p):
 # in the programme's own referee terms, dated and linked, shown beside that link until the offer ends. Never this site's fee.
 REFEREE_GETS = {
     "gusto": {"until": "2027-01-31", "url": "https://gusto.com/legal/promotions/referral-rewards-terms",
-              "text": "What your business gets: a $100 Visa gift card from Gusto, if it signs up for Gusto payroll through a "
-                      "current customer's referral link, as this one is, between October 22, 2026 and January 31, 2027, runs one "
-                      "or more paid payrolls and still has its account open when the card is sent, within 30 days of its first "
-                      "paid payroll invoice (Gusto's referral terms, last updated October 13, 2026, read December 22, 2026). The "
-                      "general promotion terms behind Gusto's three free months (last updated February 27, 2023) say offers "
-                      "cannot be combined unless otherwise indicated, and the referral terms do not say whether a business can "
-                      "have both. Ask Gusto before you sign up.",
+              "text": "What your business gets: a $100 Visa gift card from Gusto within 30 days of its first paid payroll invoice, "
+                      "if it signs up for Gusto payroll through a current customer's referral link, as this one is, between "
+                      "October 22, 2026 and January 31, 2027 and runs at least one paid payroll. Both Gusto accounts, yours and "
+                      "the referring customer's, must be open when payouts are issued (Gusto's referral terms, last updated October 13, 2026, read December 22, 2026). "
+                      "Gusto's page for its three free months links general promotion terms (last updated February 27, 2023) that "
+                      "say offers cannot be combined unless otherwise indicated; the referral terms say nothing about combining. "
+                      "Ask Gusto before you sign up.",
               "also": ("https://gusto.com/legal/promotions/promotional-terms", "general promotion terms")},
 }
 # Pages whose Gusto button is inside a dated test keep the button as it was until the read: how-long (12-25), S corp (12-26).
@@ -398,8 +398,8 @@ def referee_html(slug):
 
 # Where the Gusto link stands without that line (the held pages, the January table, the planner) the condition stands alone, and the gift is not
 # named (owner, 2026-12-22): a business that comes through the link could lose the free months, and reads so beside it. check.py holds every page to it.
-REFEREE_LIMIT = {"gusto": "Gusto's general promotion terms say offers cannot be combined unless otherwise indicated; its referral terms do not say "
-                          "whether a business that signs up through a referral link also gets Gusto's three free months."}
+REFEREE_LIMIT = {"gusto": "Gusto's general promotion terms say offers cannot be combined unless otherwise indicated, and its referral terms say nothing "
+                          "about combining a sign-up through a referral link with Gusto's three free months."}
 
 
 def referee_limit(slug, links=True):
