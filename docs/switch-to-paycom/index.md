@@ -132,8 +132,9 @@ Paycom's own page, read December 9, 2026, said: Midyear switches called routine;
 - [Paycom: cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf) (read December 14, 2026)
 - [Paycom: paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/) (read December 9, 2026)
 - [Paycom: paycom.com/partners/preferred-partners](https://www.paycom.com/partners/preferred-partners/) (read December 9, 2026)
+- [Paycom: paycom.com/contact-us/tips/w-2](https://www.paycom.com/contact-us/tips/w-2/) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paycom's own page about switching](https://www.paycom.com/implementation/). This is not a referral link. This site earns nothing if you use it.
 

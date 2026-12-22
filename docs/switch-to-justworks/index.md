@@ -203,7 +203,7 @@ Justworks's own page, read December 12, 2026, said: PEO: YTD data lets Justworks
 - [Justworks: help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/30319977757979-Justw...](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 

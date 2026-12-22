@@ -164,7 +164,7 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 - [Remote: support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract) (read December 9, 2026)
 - [Remote: support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Remote's own page about switching](https://remote.com/global-hr/switching-to-remote-hr). This is not a referral link. This site earns nothing if you use it.
 

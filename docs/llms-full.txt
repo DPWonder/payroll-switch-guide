@@ -4915,7 +4915,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/employer-switched-payroll-two-w2s/
 Checked: 2026-12-22
 
-On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history. Paycom's article says a change of provider does not cause two forms, a change of employer number does ([Paycom's checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 21, 2026). The pages differ; the IRS line above allows either. Their own words are below.
+On December 22, 2026, the IRS instructions for Forms W-2 and W-3 said an employer may issue more than one Form W-2 to an employee if necessary, as long as the same federal tax data is not reported to the Social Security Administration on more than one Copy A ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)). Of the payroll providers whose pages this site reads, some describe a form from each provider after a mid-year switch and some describe one form for the whole year once the new provider has the year's pay history. Paycom's article says a change of provider does not cause two forms, a change of employer number does ([Paycom's checklist](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 21, 2026). The pages differ; the IRS line above allows either. Their own words are below.
 
 So two Forms W-2 from one employer can be correct in a year the employer changed payroll providers. What the two forms must not do is report the same wages twice. This page is for the employee holding the two forms. It lists what the IRS pages say and what payroll providers' own pages say they issue after a switch, each with a link. It cannot say whether the two forms in your hand are right. The employer that issued them can. This page is information, not tax, legal or payroll advice; ask a tax preparer about your own return.
 
@@ -4931,7 +4931,7 @@ Each row points to a reading further down. It cannot say whether the two forms i
 
 ## A worked example: checking two forms against the IRS's own rules
 
-Take an employee who holds two 2026 Forms W-2 from one employer, because the employer changed payroll providers during the year. The table sets out what the IRS instructions, read on December 4, 2026, say about each thing a reader can check on the two forms. It is information about what the IRS pages say, not a finding about any one employee's forms.
+Take an employee who holds two 2026 Forms W-2 from one employer, because the employer changed payroll providers during the year. The table sets out what the IRS instructions, read on December 22, 2026, say about each thing a reader can check on the two forms. It is information about what the IRS pages say, not a finding about any one employee's forms.
 
 | Step | What to look at | What the IRS instructions say |
 |---|---|---|
@@ -7672,7 +7672,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/payroll-year-end-checklist/
 Checked: 2026-12-22
 
-The last day to send a payroll with a 2026 payday falls between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 4, 2026), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).
+The last day to send a payroll with a 2026 payday falls between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 22, 2026), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).
 
 Four of the 12, for direct deposit on Thursday, December 31, 2026:
 
@@ -8859,6 +8859,8 @@ Small-business page says onboarding can be done on your own or with an implement
 - [Paychex: compare payroll solutions](https://www.paychex.com/payroll/compare-payroll-solutions), December 2026
 - [Paychex: how to switch payroll companies](https://www.paychex.com/payroll/switch-payroll-companies), December 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -10359,16 +10361,62 @@ This page is information, not tax, legal or payroll advice.
 # When are W-2s due for 2026 wages?
 
 Source: https://payrollswitchguide.com/when-are-w2s-due/
-Checked: 2026-12-04
-Updated: 2026-12-19
+Checked: 2026-12-22
 
-On December 4, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)).
+On December 22, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)). Some payroll companies put the form online sooner: [what each page says](#by-provider).
 
 ## When do we get our W-2 for 2026?
 
-By February 1, 2027, at the latest: that is the date the IRS gives employers to furnish 2026 W-2s to employees, and a copy mailed on or before that day counts, so the 2026 W-2 comes out by then and a mailed one can arrive a few days later. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, say employers must generally furnish employees' copies of the 2026 Form W-2 by that date, and that a properly addressed form mailed on or before it meets the requirement. An employee who left during 2026 gets the form by the same date, or within 30 days of asking for it, as set out below. The form comes from the employer, or from the payroll provider the employer uses; when the employer changed providers during the year, see "When the payroll provider changed during the year" below.
+By February 1, 2027, at the latest: that is the date the IRS gives employers to furnish 2026 W-2s to employees, and a copy mailed on or before that day counts, so the 2026 W-2 comes out by then and a mailed one can arrive a few days later. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 22, 2026, say employers must generally furnish employees' copies of the 2026 Form W-2 by that date, and that a properly addressed form mailed on or before it meets the requirement. An employee who left during 2026 gets the form by the same date, or within 30 days of asking for it, as set out below. The form comes from the employer, or from the payroll provider the employer uses; when the employer changed providers during the year, see "When the payroll provider changed during the year" below.
 
-There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on December 4, 2026. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+## When will my 2026 W-2 be online, by payroll company? {#by-provider}
+
+At some companies before February 1; nine of the 17 companies below name no online day. For the 2026 form, Paychex Flex names January 3, 2027, Wave January 11 to 15, Gusto a start around January 12 and Toast the week of January 18 to 22. At Patriot and Workday your employer decides. Each line links the company's own page.
+
+| Payroll company | The day its page names | Where an employee finds the form |
+|---|---|---|
+| ADP | [No day; only if your employer gives you access](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees.aspx). ADP's RUN [starts making the forms January 1](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026); you may see yours later | signin.adp.com, if your employer gave you access |
+| Buddy Punch | [By January 31](https://docs.buddypunch.com/en/articles/6687831-how-to-access-w-2s-or-1099s-employee-contractor-web) | My Profile > Tax Documents |
+| Gusto | [From around January 12](https://support.gusto.com/article/179147571483347), over a few days | Documents; Gusto emails you |
+| OnPay | [No online day; your employer's deadline is February 1](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) | OnPay portal or app |
+| Patriot Software | [If and when your employer posts it](https://help.patriotsoftware.com/en/articles/15424603-how-to-post-w-2s-to-the-employee-portal) | [Employee Portal > W-2 Forms](https://help.patriotsoftware.com/en/articles/15383783-view-your-electronic-w-2-in-the-employee-portal); an email comes |
+| Paychex Flex | [January 3](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) | Dashboard > Tax Documents |
+| Paychex Oasis | [Around January 20](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) (Puerto Rico: by January 31) | Compensation > Tax Statements |
+| Paycom | [No online day; mailed by January 31](https://www.paycom.com/contact-us/tips/w-2/) | Payroll > Year-End Tax Forms |
+| Paycor | [Within four days of its mailing](https://www.paycor.com/services-support/); all are mailed before the end of January | www.paycor.com, signed in |
+| Paylocity | [No day; packages go to employers from mid-January](https://www.paylocity.com/content/dam/paylocity/media/resources/year-end-resources/27-1002-yearendfaqs-26.pdf) | Pay > Tax Forms |
+| QuickBooks Online Payroll | [By February 1 for paperless forms](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US); a video on [its page for employees](https://quickbooks.intuit.com/learn-support/en-us/help-article/form-w-2/view-print-w-2s-quickbooks-workforce/L0fCqetxm_US_en_US) says from around mid-January | QuickBooks Workforce: Documents > W-2s, if your employer invited you |
+| Rippling | [No day, only "at the end of the year"](https://www.rippling.com/solutions/small-businesses) | Your Rippling account |
+| Square Payroll | [No day; Square makes them in January](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s) | Square Team App or employee dashboard > Tax Forms |
+| SurePayroll | [No online day; your employer's deadline is February 1](https://www.surepayroll.com/resources/article/small-business-owners-form-w-2) | Employee portal |
+| Toast Payroll | [The week of January 18 to 22](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) | MyToast app: Pay > Tax forms (W-2s) |
+| TriNet PEO | [January 31](https://www.trinet.com/support) | login.TriNet.com: Money > Taxes |
+| Wave Payroll | [January 11 to 15](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) | Wave, if you accepted its invitation |
+| Workday | [Your employer picks the day](https://doc.workday.com/admin-guide/en-us/payroll/year-end-tax-reporting/year-end-tax-reporting-usa-/year-end-tax-forms-usa-/dan1370796891476.html) | Payroll > Tax Documents |
+
+<!--slim-->
+
+Read on December 22, 2026; OnPay's page and Wave's in the table on December 12. Buddy Punch, Paycom, Paycor and TriNet name no year, and neither do QuickBooks' pages for employees and for Desktop. Some companies give another date elsewhere: [Gusto's page for employees](https://support.gusto.com/article/106622141100000/view-print-or-download-your-w-2-for-employees) says mid-to-late January; [another Wave page](https://support.waveapps.com/hc/en-us/articles/360051607531--US-Review-and-update-your-employee-s-Form-W-2-previews), read December 3, says January 1 to 15; QuickBooks' page for employees says by January 31, and [its page for Desktop Assisted](https://quickbooks.intuit.com/learn-support/en-us/help-article/deliver-paycheck/invite-employees-quickbooks-workforce-see-pay-w-2s/L1Rh6k0Mz_US_en_US) after January 11.
+
+Also checked: Deel and Remote name no day on the pages read. The pages of Justworks, UKG, Insperity and 7shifts could not be read, and Dayforce's was about 2024 forms. Other companies were not checked.
+
+## Can I still get my W-2 online after I left the job? {#former-employee}
+
+At some companies, yes. It depends on the payroll company that employer used. What each one's own page says:
+
+- **Yes, online:** Gusto (at the same time as active employees), Rippling (with your personal email address), Toast (at payroll.toasttab.com with the login tied to that employer; from 2027, most of its pages say, also in the MyToast app) and OnPay ("lifetime access").
+- **Yes, on the website only:** Square Payroll (the employee dashboard, not the app) and TriNet PEO (the mobile app is closed to former employees).
+- **Yes, in the mobile app:** Workday, by searching for "My Tax Documents".
+- **Only if that employer posted it:** Patriot, [if you still have portal access](https://help.patriotsoftware.com/en/articles/15424603-how-to-post-w-2s-to-the-employee-portal).
+- **Maybe, by signing in:** Paychex, if that employer used it in 2026 and still has an active account: Flex from January 3, 2027, Oasis in January.
+- **On paper, by mail:** Buddy Punch [sends it to the address on file](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s) once an account is deactivated.
+- **Ask that employer:** ADP, Paycom and Paylocity; it decides about access.
+
+The QuickBooks, Paycor, SurePayroll and Wave pages read here do not say. Read on December 22, 2026 (OnPay: December 12; Wave: December 3 and 12), on the pages linked in the table and on [Gusto's page for employers](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins).
+
+## Why are there two deadlines on February 1, 2027?
+
+There are two deadlines on one day: one for the copy that goes to the Social Security Administration (SSA) and one for the copies that go to each employee. This page gives both, the rules for an employee who left during the year, what the instructions say about extensions and who has to file electronically, each as the IRS page states it, read on December 22, 2026. These are federal dates; a state may set its own date for its copy. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## The two W-2 deadlines for 2026 wages
 
@@ -10389,7 +10437,7 @@ The other federal year-end dates for 2026 wages, for Forms 941, 940 and 944, are
 
 ## What if my 2026 W-2 has not come by February 1, 2027?
 
-The IRS page for employees whose W-2 is missing or wrong, read on December 8, 2026, gives these steps, in this order:
+The IRS page for employees whose W-2 is missing or wrong, read on December 22, 2026, gives these steps, in this order:
 
 - If a Form W-2 is not available to the employee by Feb. 1, 2027, or its information is incorrect, the employee checks their IRS online account for individuals; if the form is not there, the employee contacts the employer. If the employee has contacted the employer and still has not received the form by the end of February, they may call the IRS at 800-829-1040. Source: [IRS, irs.gov/taxtopics/tc154](https://www.irs.gov/taxtopics/tc154).
 - On that call the IRS contacts the employer and asks it to send or make available the missing or corrected form, and sends the employee Form 4852, Substitute for Form W-2, with a letter of instructions. If the form does not come in time to file, Form 4852 may be used to complete the return; if the W-2 arrives later and differs from the estimates, the employee files Form 1040-X. Source: [IRS, irs.gov/taxtopics/tc154](https://www.irs.gov/taxtopics/tc154).
@@ -10434,7 +10482,7 @@ An employer leaving its payroll provider at year end: what each provider's own p
 
 ## Worked example: three employees, three dates
 
-The rule is the IRS's, as read on December 4, 2026: an employee whose job ends before December 31, 2026 may be given the form any time after that, no later than February 1, 2027, and an employee who asks for it gets it within 30 days of the request or of the final wage payment, whichever is later. The employees and dates below are made up to show the arithmetic; the day counts are plain calendar math on the IRS's 30 days.
+The rule is the IRS's, as read on December 22, 2026: an employee whose job ends before December 31, 2026 may be given the form any time after that, no later than February 1, 2027, and an employee who asks for it gets it within 30 days of the request or of the final wage payment, whichever is later. The employees and dates below are made up to show the arithmetic; the day counts are plain calendar math on the IRS's 30 days.
 
 | Employee | Last wages paid | Asks for the W-2 | 30 days after last wages | 30 days after the request | Later of the two | Still no later than |
 |---|---|---|---|---|---|---|
@@ -10442,7 +10490,7 @@ The rule is the IRS's, as read on December 4, 2026: an employee whose job ends b
 | B, left in October | October 15, 2026 | December 1, 2026 | November 14, 2026 | December 31, 2026 | December 31, 2026 | February 1, 2027 |
 | C, left in October | October 15, 2026 | November 3, 2026 | November 14, 2026 | December 3, 2026 | December 3, 2026 | February 1, 2027 |
 
-Why February 1 and not January 31: January 31, 2027 falls on a Sunday, and the IRS due-dates page read on December 4, 2026 moves a date that falls on a weekend to the next business day, which is Monday, February 1, 2027. A properly addressed form mailed on or before that day meets the date, so employee A's copy can arrive a few days after it. These are federal dates; a state may set its own.
+Why February 1 and not January 31: January 31, 2027 falls on a Sunday, and the IRS due-dates page read on December 22, 2026 moves a date that falls on a weekend to the next business day, which is Monday, February 1, 2027. A properly addressed form mailed on or before that day meets the date, so employee A's copy can arrive a few days after it. These are federal dates; a state may set its own.
 
 ## Who should not switch now
 
@@ -10456,15 +10504,15 @@ The IRS pages read give no later W-2 date for an employer that is changing payro
 
 ### What is the W-2 deadline in 2027?
 
-February 1, 2027, for wages paid in 2026. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 4, 2026, give that date for filing with the Social Security Administration, on paper or electronically, and for furnishing Copies B, C and 2 to employees.
+February 1, 2027, for wages paid in 2026. The IRS General Instructions for Forms W-2 and W-3 (2026), read on December 22, 2026, give that date for filing with the Social Security Administration, on paper or electronically, and for furnishing Copies B, C and 2 to employees.
 
 ### Can an employer get an extension to file W-2s?
 
-Not automatically. The 2026 instructions, read on December 4, 2026, allow one 30-day extension to file with the Social Security Administration, requested on Form 8809 and only for extraordinary circumstances. More time to give employees their copies is requested on Form 15397 and is generally no more than 15 days.
+Not automatically. The 2026 instructions, read on December 22, 2026, allow one 30-day extension to file with the Social Security Administration, requested on Form 8809 and only for extraordinary circumstances. More time to give employees their copies is requested on Form 15397 and is generally no more than 15 days.
 
 ### When does a former employee get a W-2?
 
-By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 4, 2026, say an employer may give the form any time after employment ends, and that when the employee asks for it the employer gives it within 30 days of the request or of the final wage payment, whichever is later.
+By February 1, 2027 for 2026 wages. The 2026 instructions, read on December 22, 2026, say an employer may give the form any time after employment ends, and that when the employee asks for it the employer gives it within 30 days of the request or of the final wage payment, whichever is later.
 
 ## Sources
 
@@ -10863,7 +10911,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/
 Checked: 2026-12-22
 
-On December 4, 2026, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
+On December 22, 2026, the IRS instructions for Forms W-2 and W-3 said that 2026 forms must reach employees and the Social Security Administration by February 1, 2027, and that using a payroll provider does not relieve the employer of making sure that happens ([IRS, General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)).
 
 So the legal answer is: you, the employer, whoever prepares the forms. The practical answer depends on what your old provider's contract says it still does after you leave, and on what the new provider says it takes on. This page lists what each provider's own pages said, with links; for setup times before a January start, see the [switch planner](https://payrollswitchguide.com/switch-planner/). It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -13544,8 +13592,11 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/106622100100000/Set-up-your-Gus...](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/100758806100000/add-change-or-r...](https://support.gusto.com/article/100758806100000/add-change-or-remove-a-pay-schedule-for-admins) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/999752211000000/direct-deposit-...](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/179147571483347](https://support.gusto.com/article/179147571483347) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/106622170100000/distribute-w-2s...](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/106622141100000/view-print-or-d...](https://support.gusto.com/article/106622141100000/view-print-or-download-your-w-2-for-employees) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-gusto/](https://payrollswitchguide.com/switch-to-gusto/) has a disclosed Gusto referral link.
 
@@ -13722,8 +13773,9 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-...](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) (read December 21, 2026)
 - [ADP: sbshrs.adpinfo.com/getting-started-with-adp](https://sbshrs.adpinfo.com/getting-started-with-adp) (read December 22, 2026)
 - [ADP: sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-...](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day) (read December 22, 2026)
+- [ADP: adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees.aspx) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
 
@@ -13917,7 +13969,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/articles/payroll-taxes/payroll-calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar) (read December 22, 2026)
 - [Paychex: paychex.com/articles/payroll-taxes/year-end-payroll-benef...](https://www.paychex.com/articles/payroll-taxes/year-end-payroll-benefits-planning) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paychex's own page about switching](https://www.paychex.com/payroll/switch-payroll-companies). This is not a referral link. This site earns nothing if you use it.
 
@@ -14109,8 +14161,10 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/in...](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-fees/understand-payroll-price-changes-quickbooks/L5t4gKsnX_US_en_US) (read December 22, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US) (read December 21, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/why-don-t-my-w-2-and-941-match-top-year-end-payroll-questions-for-quickbooks-workforce-377605) (read December 21, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/fo...](https://quickbooks.intuit.com/learn-support/en-us/help-article/form-w-2/view-print-w-2s-quickbooks-workforce/L0fCqetxm_US_en_US) (read December 22, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/de...](https://quickbooks.intuit.com/learn-support/en-us/help-article/deliver-paycheck/invite-employees-quickbooks-workforce-see-pay-w-2s/L1Rh6k0Mz_US_en_US) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
@@ -14125,7 +14179,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-22
 
-On December 9 and 21, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
+On December 9, 21 and 22, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -14322,7 +14376,7 @@ Rippling's own page, read December 9, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/platform/integrations](https://www.rippling.com/platform/integrations) (read December 9, 2026)
 - [Rippling: rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-rippling/](https://payrollswitchguide.com/switch-to-rippling/) has a disclosed Rippling referral link.
 
@@ -14504,7 +14558,7 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 - [OnPay: onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/) (read December 9, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-...](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open OnPay's own page about switching](https://onpay.com/payroll/software/switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
@@ -14719,7 +14773,7 @@ Justworks's own page, read December 12, 2026, said: PEO: YTD data lets Justworks
 - [Justworks: help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/30319977757979-Justw...](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
@@ -14908,7 +14962,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/5808-off-cycle-payroll-pa...](https://squareup.com/help/us/en/article/5808-off-cycle-payroll-payments) (read December 21, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5832-register-with-your-s...](https://squareup.com/help/us/en/article/5832-register-with-your-state-tax-agency) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Square Payroll's own page about switching](https://squareup.com/us/en/payroll/how-to-switch). This is not a referral link. This site earns nothing if you use it.
 
@@ -15106,8 +15160,10 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383324-how-to-manu...](https://help.patriotsoftware.com/en/articles/15383324-how-to-manually-verify-a-business-bank-account-with-test-pennies) (read December 21, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383363-patriot-dir...](https://help.patriotsoftware.com/en/articles/15383363-patriot-direct-deposit-bank-holidays) (read December 22, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383477-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383477-how-to-set-up-and-manage-auto-payroll) (read December 22, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15383783-view-your-e...](https://help.patriotsoftware.com/en/articles/15383783-view-your-electronic-w-2-in-the-employee-portal) (read December 22, 2026)
+- [Patriot Software: help.patriotsoftware.com/en/articles/15424603-how-to-post...](https://help.patriotsoftware.com/en/articles/15424603-how-to-post-w-2s-to-the-employee-portal) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-patriot-software/](https://payrollswitchguide.com/switch-to-patriot-software/) has a disclosed Patriot Software referral link.
 
@@ -15289,8 +15345,9 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/resources/terminology/direct-deposit](https://www.surepayroll.com/resources/terminology/direct-deposit) (read December 21, 2026)
 - [SurePayroll: surepayroll.com/resources/article/set-up-payroll-account](https://www.surepayroll.com/resources/article/set-up-payroll-account) (read December 21, 2026)
 - [SurePayroll: surepayroll.com/resources/article/what-is-a-bank-holiday](https://www.surepayroll.com/resources/article/what-is-a-bank-holiday) (read December 21, 2026)
+- [SurePayroll: surepayroll.com/resources/article/small-business-owners-f...](https://www.surepayroll.com/resources/article/small-business-owners-form-w-2) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open SurePayroll's own page about switching](https://www.surepayroll.com/switch). This is not a referral link. This site earns nothing if you use it.
 
@@ -15461,8 +15518,9 @@ Paylocity's own page, read December 9, 2026, said: Says you can change at any po
 - [Paylocity: investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b...](https://investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b7fc-4c8051728881) (read December 7, 2026)
 - [Paylocity: paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/) (read December 9, 2026)
 - [Paylocity: paylocity.com/who-we-serve/partners/accountants](https://www.paylocity.com/who-we-serve/partners/accountants/) (read December 9, 2026)
+- [Paylocity: paylocity.com/content/dam/paylocity/media/resources/year-...](https://www.paylocity.com/content/dam/paylocity/media/resources/year-end-resources/27-1002-yearendfaqs-26.pdf) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paylocity's own page about switching](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
@@ -15627,7 +15685,7 @@ Deel's own page, read December 9, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: deel.com/partner/accounting](https://www.deel.com/partner/accounting/) (read December 9, 2026)
 - [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
@@ -15803,7 +15861,7 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 - [Remote: support.remote.com/platform/client-offboarding/how-can-my...](https://support.remote.com/platform/client-offboarding/how-can-my-company-cancel-our-remote-contract) (read December 9, 2026)
 - [Remote: support.remote.com/platform/platform-basics-and-account-m...](https://support.remote.com/platform/platform-basics-and-account-management/how-do-i-delete-my-remote-account) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Remote's own page about switching](https://remote.com/global-hr/switching-to-remote-hr). This is not a referral link. This site earns nothing if you use it.
 
@@ -15955,8 +16013,9 @@ Paycor's own page, read December 9, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-K...](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) (read December 21, 2026)
 - [Paycor: paycor.com/holiday-paycheck-processing-dates](https://www.paycor.com/holiday-paycheck-processing-dates/) (read December 22, 2026)
 - [Paycor: paycor.com/resource-center/guides-white-papers/payroll-ca...](https://www.paycor.com/resource-center/guides-white-papers/payroll-calendar-templates/) (read December 22, 2026)
+- [Paycor: paycor.com/services-support](https://www.paycor.com/services-support/) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paycor's own page about switching](https://www.paycor.com/implementation-onboarding/). This is not a referral link. This site earns nothing if you use it.
 
@@ -16100,8 +16159,9 @@ Paycom's own page, read December 9, 2026, said: Midyear switches called routine;
 - [Paycom: cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf) (read December 14, 2026)
 - [Paycom: paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/) (read December 9, 2026)
 - [Paycom: paycom.com/partners/preferred-partners](https://www.paycom.com/partners/preferred-partners/) (read December 9, 2026)
+- [Paycom: paycom.com/contact-us/tips/w-2](https://www.paycom.com/contact-us/tips/w-2/) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paycom's own page about switching](https://www.paycom.com/implementation/). This is not a referral link. This site earns nothing if you use it.
 
@@ -16251,7 +16311,7 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/partners/accountants](https://www.trinet.com/partners/accountants) (read December 9, 2026)
 - [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open TriNet's own page about switching](https://www.trinet.com/payroll). This is not a referral link. This site earns nothing if you use it.
 
@@ -16397,8 +16457,9 @@ Wave Payroll's own page, read December 9, 2026, said: Mid-year: enter the year's
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36781194642708--US...](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit) (read December 22, 2026)
+- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360051607531--US-R...](https://support.waveapps.com/hc/en-us/articles/360051607531--US-Review-and-update-your-employee-s-Form-W-2-previews) (read December 3, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Wave Payroll's own page about switching](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
 
@@ -16555,8 +16616,9 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Payroll-Pos...](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020) (read December 22, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-When-Will-M...](https://support.toasttab.com/en/article/Toast-Payroll-When-Will-My-Employees-Be-Paid) (read December 22, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-How-to-mana...](https://support.toasttab.com/en/article/Toast-Payroll-How-to-manage-Bank-Holidays) (read December 22, 2026)
+- [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Toast Payroll's own page about switching](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding). This is not a referral link. This site earns nothing if you use it.
 
@@ -16723,8 +16785,9 @@ On December 21, 2026, Buddy Punch's pricing page showed: Payroll add-on (added t
 - [Buddy Punch: docs.buddypunch.com/en/articles/6879951-how-to-integrate-...](https://docs.buddypunch.com/en/articles/6879951-how-to-integrate-with-trinet-payroll) (read December 9, 2026)
 - [Buddy Punch: buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/) (read December 9, 2026)
 - [Buddy Punch: docs.buddypunch.com/en/articles/3658393-payroll-integrations](https://docs.buddypunch.com/en/articles/3658393-payroll-integrations) (read December 9, 2026)
+- [Buddy Punch: docs.buddypunch.com/en/articles/6687831-how-to-access-w-2...](https://docs.buddypunch.com/en/articles/6687831-how-to-access-w-2s-or-1099s-employee-contractor-web) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-buddy-punch/](https://payrollswitchguide.com/switch-to-buddy-punch/) has a disclosed Buddy Punch referral link.
 

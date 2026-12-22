@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-year-end-checklist/
 Checked: 2026-12-22
 
-The last day to send a payroll with a 2026 payday falls between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 4, 2026), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).
+The last day to send a payroll with a 2026 payday falls between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 22, 2026), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).
 
 Four of the 12, for direct deposit on Thursday, December 31, 2026:
 

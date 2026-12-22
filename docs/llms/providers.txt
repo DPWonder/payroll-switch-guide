@@ -235,8 +235,11 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/106622100100000/Set-up-your-Gus...](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/100758806100000/add-change-or-r...](https://support.gusto.com/article/100758806100000/add-change-or-remove-a-pay-schedule-for-admins) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/999752211000000/direct-deposit-...](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/179147571483347](https://support.gusto.com/article/179147571483347) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/106622170100000/distribute-w-2s...](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins) (read December 22, 2026)
+- [Gusto: support.gusto.com/article/106622141100000/view-print-or-d...](https://support.gusto.com/article/106622141100000/view-print-or-download-your-w-2-for-employees) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-gusto/](https://payrollswitchguide.com/switch-to-gusto/) has a disclosed Gusto referral link.
 
@@ -413,8 +416,9 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-...](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) (read December 21, 2026)
 - [ADP: sbshrs.adpinfo.com/getting-started-with-adp](https://sbshrs.adpinfo.com/getting-started-with-adp) (read December 22, 2026)
 - [ADP: sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-...](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day) (read December 22, 2026)
+- [ADP: adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees.aspx) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
 
@@ -608,7 +612,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/articles/payroll-taxes/payroll-calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar) (read December 22, 2026)
 - [Paychex: paychex.com/articles/payroll-taxes/year-end-payroll-benef...](https://www.paychex.com/articles/payroll-taxes/year-end-payroll-benefits-planning) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paychex's own page about switching](https://www.paychex.com/payroll/switch-payroll-companies). This is not a referral link. This site earns nothing if you use it.
 
@@ -800,8 +804,10 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/in...](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-fees/understand-payroll-price-changes-quickbooks/L5t4gKsnX_US_en_US) (read December 22, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US) (read December 21, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/why-don-t-my-w-2-and-941-match-top-year-end-payroll-questions-for-quickbooks-workforce-377605) (read December 21, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/fo...](https://quickbooks.intuit.com/learn-support/en-us/help-article/form-w-2/view-print-w-2s-quickbooks-workforce/L0fCqetxm_US_en_US) (read December 22, 2026)
+- [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/de...](https://quickbooks.intuit.com/learn-support/en-us/help-article/deliver-paycheck/invite-employees-quickbooks-workforce-see-pay-w-2s/L1Rh6k0Mz_US_en_US) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
@@ -816,7 +822,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-22
 
-On December 9 and 21, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
+On December 9, 21 and 22, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -1013,7 +1019,7 @@ Rippling's own page, read December 9, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/platform/integrations](https://www.rippling.com/platform/integrations) (read December 9, 2026)
 - [Rippling: rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-rippling/](https://payrollswitchguide.com/switch-to-rippling/) has a disclosed Rippling referral link.
 
@@ -1195,7 +1201,7 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 - [OnPay: onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/) (read December 9, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-...](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open OnPay's own page about switching](https://onpay.com/payroll/software/switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
@@ -1410,7 +1416,7 @@ Justworks's own page, read December 12, 2026, said: PEO: YTD data lets Justworks
 - [Justworks: help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/30319977757979-Justw...](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) (read December 21, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 

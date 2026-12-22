@@ -134,8 +134,9 @@ Wave Payroll's own page, read December 9, 2026, said: Mid-year: enter the year's
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/46450800020884-Swi...](https://support.waveapps.com/hc/en-us/articles/46450800020884-Switch-to-a-limited-access-payroll-subscription) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave) (read December 9, 2026)
 - [Wave Payroll: support.waveapps.com/hc/en-us/articles/36781194642708--US...](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit) (read December 22, 2026)
+- [Wave Payroll: support.waveapps.com/hc/en-us/articles/360051607531--US-R...](https://support.waveapps.com/hc/en-us/articles/360051607531--US-Review-and-update-your-employee-s-Form-W-2-previews) (read December 3, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Wave Payroll's own page about switching](https://www.waveapps.com/payroll). This is not a referral link. This site earns nothing if you use it.
 

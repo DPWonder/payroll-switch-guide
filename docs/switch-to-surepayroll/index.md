@@ -172,8 +172,9 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/resources/terminology/direct-deposit](https://www.surepayroll.com/resources/terminology/direct-deposit) (read December 21, 2026)
 - [SurePayroll: surepayroll.com/resources/article/set-up-payroll-account](https://www.surepayroll.com/resources/article/set-up-payroll-account) (read December 21, 2026)
 - [SurePayroll: surepayroll.com/resources/article/what-is-a-bank-holiday](https://www.surepayroll.com/resources/article/what-is-a-bank-holiday) (read December 21, 2026)
+- [SurePayroll: surepayroll.com/resources/article/small-business-owners-f...](https://www.surepayroll.com/resources/article/small-business-owners-form-w-2) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open SurePayroll's own page about switching](https://www.surepayroll.com/switch). This is not a referral link. This site earns nothing if you use it.
 

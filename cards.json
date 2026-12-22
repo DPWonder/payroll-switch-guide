@@ -2,6 +2,34 @@
  {
   "slug": "when-are-w2s-due",
   "until": "2027-02-01",
+  "title": "When is your 2026 W-2 online? January 3 at Paychex Flex, from around January 12 at Gusto",
+  "head": "The day your 2026 W-2 is online",
+  "rows": [
+   [
+    "Paychex Flex",
+    "January 3"
+   ],
+   [
+    "Gusto",
+    "from around January 12"
+   ],
+   [
+    "Toast Payroll",
+    "January 18 to 22"
+   ]
+  ],
+  "foot": "14 more inside; nine name no online day, ADP among them",
+  "must": [
+   "Gusto From around January 12",
+   "Paychex Flex January 3",
+   "Toast Payroll The week of January 18 to 22",
+   "ADP No day; only if your employer gives you access",
+   "nine of the 17 companies below name no online day"
+  ]
+ },
+ {
+  "slug": "when-are-w2s-due",
+  "until": "2027-02-01",
   "title": "Your 2026 W-2 is due by February 1. When yours comes, and what to do if it does not",
   "head": "When will I get my W-2 for 2026?",
   "big": "February 1, 2027",

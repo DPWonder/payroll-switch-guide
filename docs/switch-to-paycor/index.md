@@ -140,8 +140,9 @@ Paycor's own page, read December 9, 2026, said: Mid-year: migrate YTD earnings, 
 - [Paycor: paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-K...](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) (read December 21, 2026)
 - [Paycor: paycor.com/holiday-paycheck-processing-dates](https://www.paycor.com/holiday-paycheck-processing-dates/) (read December 22, 2026)
 - [Paycor: paycor.com/resource-center/guides-white-papers/payroll-ca...](https://www.paycor.com/resource-center/guides-white-papers/payroll-calendar-templates/) (read December 22, 2026)
+- [Paycor: paycor.com/services-support](https://www.paycor.com/services-support/) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paycor's own page about switching](https://www.paycor.com/implementation-onboarding/). This is not a referral link. This site earns nothing if you use it.
 

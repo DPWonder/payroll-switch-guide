@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-22
 
-On December 9 and 21, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
+On December 9, 21 and 22, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -200,7 +200,7 @@ Rippling's own page, read December 9, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/platform/integrations](https://www.rippling.com/platform/integrations) (read December 9, 2026)
 - [Rippling: rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program) (read December 9, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-rippling/](https://payrollswitchguide.com/switch-to-rippling/) has a disclosed Rippling referral link.
 

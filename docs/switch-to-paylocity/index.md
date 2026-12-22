@@ -159,8 +159,9 @@ Paylocity's own page, read December 9, 2026, said: Says you can change at any po
 - [Paylocity: investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b...](https://investors.paylocity.com/static-files/8a7e29c0-85d9-47f6-b7fc-4c8051728881) (read December 7, 2026)
 - [Paylocity: paylocity.com/contact/client-support/employee-support](https://www.paylocity.com/contact/client-support/employee-support/) (read December 9, 2026)
 - [Paylocity: paylocity.com/who-we-serve/partners/accountants](https://www.paylocity.com/who-we-serve/partners/accountants/) (read December 9, 2026)
+- [Paylocity: paylocity.com/content/dam/paylocity/media/resources/year-...](https://www.paylocity.com/content/dam/paylocity/media/resources/year-end-resources/27-1002-yearendfaqs-26.pdf) (read December 22, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paylocity's own page about switching](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 

@@ -153,7 +153,7 @@ Deel's own page, read December 9, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: deel.com/partner/accounting](https://www.deel.com/partner/accounting/) (read December 9, 2026)
 - [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
 - [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
-- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 4, 2026)
+- [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 

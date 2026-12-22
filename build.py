@@ -2292,7 +2292,7 @@ def all_pages():
 NO_REF_PAGES = ("offers", "payroll-prices-today", "payroll-price-changes")
 JAN1_BRIDGE_FROM = ("switch-payroll-before-january-1", "payroll-year-end-checklist", "when-are-w2s-due",
                     "when-are-payroll-tax-deposits-and-forms-due", "switch-to-adp-before-december-24", "what-is-futa-tax",
-                    "switch-to-surepayroll-before-december-31", "switch-to-paylocity-before-december-31")
+                    "switch-to-surepayroll-before-december-31", "switch-to-paylocity-before-december-31", "switch-to-paychex-before-december-31")
 JAN1_CTA = {"url": f"{SITE}when-to-switch-payroll-to-start-january-1/",
             "label": "Starting payroll on January 1? Each provider's own cutoff, side by side",
             "note": "A page on this site, not a referral link. Some provider links on it are referral links and say so.",
