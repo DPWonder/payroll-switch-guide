@@ -367,10 +367,14 @@ def cta_for(p):
 # in the programme's own referee terms, dated and linked, shown beside that link until the offer ends. Never this site's fee.
 REFEREE_GETS = {
     "gusto": {"until": "2027-01-31", "url": "https://gusto.com/legal/promotions/referral-rewards-terms",
-              "text": "What your business gets: Gusto's referral terms (last updated October 13, 2026, read December 20, 2026) "
-                      "say a business that signs up for Gusto payroll through a current customer's referral link, as this one is, "
-                      "between October 22, 2026 and January 31, 2027 and runs one or more paid payrolls gets a $100 Visa gift "
-                      "card from Gusto within 30 days of its first paid payroll invoice."},
+              "text": "What your business gets: a $100 Visa gift card from Gusto, if it signs up for Gusto payroll through a "
+                      "current customer's referral link, as this one is, between October 22, 2026 and January 31, 2027, runs one "
+                      "or more paid payrolls and still has its account open when the card is sent, within 30 days of its first "
+                      "paid payroll invoice (Gusto's referral terms, last updated October 13, 2026, read December 22, 2026). The "
+                      "general promotion terms behind Gusto's three free months (last updated February 27, 2023) say offers "
+                      "cannot be combined unless otherwise indicated, and the referral terms do not say whether a business can "
+                      "have both. Ask Gusto before you sign up.",
+              "also": ("https://gusto.com/legal/promotions/promotional-terms", "general promotion terms")},
 }
 # Pages whose Gusto button is inside a dated test keep the button as it was until the read: how-long (12-25), S corp (12-26).
 REFEREE_HOLD = {"how-long-does-it-take-to-switch-payroll-providers": "2026-12-25", "payroll-cost-for-s-corp-owner": "2026-12-26"}
@@ -382,7 +386,8 @@ def referee_html(slug):
     if not r or TODAY.isoformat() > r["until"]:
         return ""
     return (f'<!--rg--> {html.escape(r["text"])} <a href="{html.escape(r["url"])}" target="_blank">'
-            f'Gusto\'s referral terms</a><!--/rg-->') if slug == "gusto" else ""
+            f'Gusto\'s referral terms</a>, <a href="{html.escape(r["also"][0])}" target="_blank">'
+            f'{html.escape(r["also"][1])}</a><!--/rg-->') if slug == "gusto" else ""
 
 
 def drop_referee(slug, h):

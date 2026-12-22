@@ -148,8 +148,8 @@
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "gusto-payroll-cost": {
-  "hash": "0b66cc4188347173bc5810047cc81c9f",
-  "modified": "2026-12-22T06:01:16-08:00"
+  "hash": "9fe7ba160dcdb204e3aad68e7b53fe1f",
+  "modified": "2026-12-22T14:23:24-08:00"
  },
  "how-do-i-pay-employees": {
   "hash": "4d0079f7fa68b4bab22bc25c5dd0f5c5",
@@ -220,8 +220,8 @@
   "modified": "2026-12-22T07:13:48-08:00"
  },
  "offers": {
-  "hash": "cace1ff8aa48c0a629c296a8e4186db1",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "b15820dc8a4327b4ceb60e371740f3e0",
+  "modified": "2026-12-22T14:23:24-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "292744592b6f5715c9198e620f75468f",
@@ -708,12 +708,12 @@
   "modified": "2026-12-16T22:25:34-08:00"
  },
  "switch-to-gusto": {
-  "hash": "c403644af7fc7bd3effdb77e653f0378",
-  "modified": "2026-12-22T09:49:06-08:00"
+  "hash": "401fa12b9b012c89bab25125736d573f",
+  "modified": "2026-12-22T14:23:24-08:00"
  },
  "switch-to-gusto-before-january-31": {
-  "hash": "88e92e94608f66a9e29c7918e6232e92",
-  "modified": "2026-12-22T06:28:40-08:00"
+  "hash": "1b0f5039dc9a845c9177fb74c97541b4",
+  "modified": "2026-12-22T14:23:24-08:00"
  },
  "switch-to-justworks": {
   "hash": "a4a9e8a978899f0fb3132a3e88070964",
@@ -780,7 +780,7 @@
   "modified": "2026-12-22T09:49:06-08:00"
  },
  "switch-to-toast-payroll": {
-  "hash": "70fa824b389b41ce0ffd9d2f9886056d",
+  "hash": "d7663a2f23bb5b50ffcdfedaea8c2316",
   "modified": "2026-12-22T08:29:29-08:00"
  },
  "switch-to-trinet": {

@@ -59,6 +59,8 @@ Free migration support for a business that switches from another payroll provide
 
 What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 21, 2026.
 
+The three free months and the $100 gift card through a customer's referral link both ask for a sign-up by January 31, 2027. Its page for the free months links the same general terms, under which offers cannot be combined unless otherwise indicated. Gusto's referral terms (last updated October 13, 2026) do not say whether a business can have both. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 22, 2026.
+
 Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
 ## What else Gusto's pages say about its price: add-ons, extra fees and terms
@@ -134,6 +136,8 @@ Free migration support for a business that switches from another payroll provide
 **Terms of the offer.** The 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 12, 2026.
 
 What the support would cost without the offer is not stated: the same page also says every switch comes with free hands-on support and 'No setup fee ... pay nothing to migrate', and the pricing page says 'Free account setup'. '$149' and '$349' appear only as 'Valued at'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 21, 2026.
+
+The three free months and the $100 gift card through a customer's referral link both ask for a sign-up by January 31, 2027. Its page for the free months links the same general terms, under which offers cannot be combined unless otherwise indicated. Gusto's referral terms (last updated October 13, 2026) do not say whether a business can have both. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 22, 2026.
 
 ## Sources
 
