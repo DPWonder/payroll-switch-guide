@@ -220,8 +220,8 @@
   "modified": "2026-12-22T07:13:48-08:00"
  },
  "offers": {
-  "hash": "26c6a638e8e24537f5f8694b728ead66",
-  "modified": "2026-12-23T00:37:45-08:00"
+  "hash": "1995c7adf5373fc86dc2578a77841281",
+  "modified": "2026-12-23T08:46:42-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "e5c5cec05e4cf43b200c38348667c4e4",
@@ -264,8 +264,8 @@
   "modified": "2026-12-22T11:11:05-08:00"
  },
  "payroll-price-changes": {
-  "hash": "99270fbb9bd55245e8990bac01bec239",
-  "modified": "2026-12-22T22:25:33-08:00"
+  "hash": "cbdd0617c115ae4a982bf7a4febf0a82",
+  "modified": "2026-12-23T08:46:42-08:00"
  },
  "payroll-price-changes-this-week": {
   "hash": "2986909551199cc3e6d4c60395380a0c",
@@ -748,8 +748,8 @@
   "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-paylocity-before-december-31": {
-  "hash": "ca074822f01c8d8f3110e7c7db8ecfd5",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "a1f547a895e6f9f9dee0a76b68b133df",
+  "modified": "2026-12-23T08:46:42-08:00"
  },
  "switch-to-quickbooks-payroll": {
   "hash": "601307c69c32797588a031191c181656",

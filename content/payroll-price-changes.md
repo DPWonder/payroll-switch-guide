@@ -55,9 +55,9 @@ A change is a different amount for the same plan, or a different amount, length 
 
 ## Which offers have an end date coming up?
 
-{{list:offer_ends}}
+{{list:offer_ends_go}}
 
-The terms of each are on [the offers page](/offers/).
+The terms of each are on [the offers page](/offers/). What a year costs once the offer is taken off, for your own number of people: [the first 12 months at nine listed prices](/switch-payroll-before-january-1/#first-12-months). {{when:..2027-01-07|For the paydays of January 8 and 15, the last day to start and the price: [six companies side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}
 
 ## Before you act on a change
 

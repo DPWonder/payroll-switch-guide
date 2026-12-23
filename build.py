@@ -1572,25 +1572,28 @@ def offer_table():
     return out
 
 
-def offer_ends():
+def offer_ends(go=False):
     """{{list:offer_ends}} (cite-gap6 12-08: the pages cited for "payroll switch promotions this month" name each offer
     and its end date up top). Each offer still running whose own row states an end date, by that date, in the
     provider's words, linked and dated; ended() drops it the day after, so nothing typed goes stale."""
     out = []
     for p in PROVIDERS:
         for f in ("current_offer", "limited_time_price"):
+            days = {e for e, n, _ in out if n == p["name"]}       # a price card repeats an offer already listed with the same end
             for r in rows(p["slug"], f, True):
                 e = offer_end(r["value"], r.get("date_read"))
-                if e:
-                    out.append((e, p["name"], r))
+                if e and e not in (days if f == "limited_time_price" else ()):
+                    out.append((e, p["name"], {**r, "_slug": p["slug"]}))
     if not out:
         return "No offer read today states an end date."
+    # Until 12-23 a second offer of the same company with the same last day was left out: Gusto's three free months stood behind its gift card.
     seen, lines = set(), []
-    for e, name, r in sorted(out, key=lambda x: (x[0], x[1].lower())):
-        if (name, e) in seen:
+    for e, name, r in sorted(out, key=lambda x: (x[0], x[1].lower(), "gift card" in x[2]["value"], "free" not in x[2]["value"][:30])):
+        if (name, e, r["value"][:60]) in seen:
             continue
-        seen.add((name, e))
-        lines.append(f"- **{name}**, ends {long(e.isoformat())}: {md_cell(said(r))} Source: {src(r)}, read {long(r['date_read'])}.")
+        seen.add((name, e, r["value"][:60]))
+        own = next((f"/{f.stem}/" for f in sorted((ROOT / "content").glob(f"switch-to-{r['_slug']}-before-*.md"))), "") if go else ""      # 12-23: a reader sent by ChatGPT went from here to the offer's terms three times; the question is whether it can still be met
+        lines.append(f"- **{name}**, ends {long(e.isoformat())}: {md_cell(said(r))}" + (f" [Can you still make it?]({own})" if own else "") + f" Source: {src(r)}, read {long(r['date_read'])}.")
     return "Offers whose own page states an end date, by that date (not a ranking):\n\n" + "\n".join(lines)
 
 
@@ -1938,6 +1941,8 @@ def expand(body, pages_by_type):
             return "\n".join(f"- [{q['title']}](/{q['slug']}/)" for q in pages_by_type.get("question", []) if q["slug"] in COSTS)
         if kind == "list" and arg == "offer_ends":                # cite-gap6 12-08: running offers by stated end date
             return offer_ends()
+        if kind == "list" and arg == "offer_ends_go":             # the same with the way to this site's page on that offer
+            return offer_ends(True)
         if kind == "list" and arg == "starts":                    # K: each priced provider's first dollar line, A to Z
             return starts_list()
         if kind == "cost":
