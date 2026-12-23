@@ -107,7 +107,7 @@ The full text of every page is also in 20 files of under 200 KB each, listed und
 - [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/index.md)
 - [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/index.md)
 - [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/index.md)
-- [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/index.md)
+- [How do I add S corp owner health insurance to payroll and the W-2?](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/index.md)
 
 ## In-order switching guides
 

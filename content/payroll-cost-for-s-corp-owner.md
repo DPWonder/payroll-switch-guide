@@ -58,6 +58,8 @@ ADP's other products and what its pages showed about price are on [How much does
 - {{official:s_corp_officer_wages,2}}
 - {{official:s_corp_officer_wages,3}}
 
+**Health insurance the company pays for an owner** of more than 2 percent counts as wages on the W-2, says the IRS: [where it goes in 11 payroll products, and by when](/s-corp-owner-health-insurance-payroll-w2/).
+
 ## Who should not switch now
 
 - An owner who has not asked an accountant what a reasonable wage is for the work they do: the IRS pages above give factors, not an amount.

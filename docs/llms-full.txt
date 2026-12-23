@@ -134,6 +134,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 - [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
 - [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
+- [How do I add S corp owner health insurance to payroll and the W-2?](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/)
 - [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
 - [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
 - [How do I switch payroll providers to start on April 1, 2027?](https://payrollswitchguide.com/switch-payroll-to-start-april-1/)
@@ -897,6 +898,8 @@ Each answer in short; the page behind it has the companies side by side, the sou
 - [Is my payroll company down, and how do I still pay people?](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down) Nine companies have a public status page. A check the employer writes does not need the software.
 - [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/) Read on December 23, 2026: closed to employers in Connecticut, Kansas (on December 22), Maine, Maryland, Mississippi (offline, by news reports) and Texas (maintenance page).
 - [Where do I enter my new 2027 unemployment (SUTA) rate?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027) In the software's tax settings, or by sending in the state's notice. At ten of 11 products the employer does it.
+- [How do I add S corp owner health insurance to payroll and the W-2?](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/) The IRS counts it as wages in box 1. Most of 11 payroll products want it in the last payroll of 2026; the page also says which still take it in January.
+- [Does my payroll company mail the W-2s and file them with the SSA by itself?](https://payrollswitchguide.com/when-are-w2s-due/#by-itself) Filing: 11 of 13 companies say yes, on at least one plan. Paper copies: at many only on order, or left to you.
 - [A payroll tax deposit falls on Christmas Day or New Year's Day: when is it due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits) By the next business day: Monday, December 28, 2026 and Monday, January 4, 2027.
 - [Are there 26 or 27 pay periods in 2027?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027) A two-week schedule has 26, whatever the weekday, except the Friday schedule that includes January 1: that one has 27 if the New Year's payday is paid on January 4. [Months with three paydays](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#three-paydays-2027).
 - [When do I cancel the old payroll company if the new one starts in January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel) At most companies, let the service end only after the last 2026 payroll has been paid. At some of them the day decides who files the 2026 W-2s.
@@ -7318,6 +7321,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 8, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
@@ -7370,6 +7374,8 @@ ADP's other products and what its pages showed about price are on [How much does
 - The IRS says an officer who performs no services, or only minor services, and is not entitled to compensation would not be considered an employee. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers).
 - The IRS says an S corporation must pay reasonable compensation to a shareholder-employee for the services provided before non-wage distributions may be made to that person, and that it has authority to reclassify distributions as wages subject to employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
 - Factors the IRS lists for reasonable compensation include training and experience, duties and responsibilities, time and effort devoted to the business, and what comparable businesses pay for similar services. The page gives no dollar amount for a reasonable salary. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
+
+**Health insurance the company pays for an owner** of more than 2 percent counts as wages on the W-2, says the IRS: [where it goes in 11 payroll products, and by when](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/).
 
 ## Who should not switch now
 
@@ -8151,7 +8157,7 @@ Between December 22 and December 31, 2026, depending on the provider and the [sp
 | [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 24 at 4-day speed, December 29 at 2-day, December 30 for next-day with approval or an expedite request (Gusto does not guarantee a 2026 check date then), 4 PM PT. A late regular payroll or a bonus run may qualify for Same-day Pay: December 31†, before 11 AM PT | By January 3, also for an off-cycle payroll backdated into 2026; later changes may need amended forms | [Year-end dates](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections), [hour](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) |
 | [Justworks Payroll](https://payrollswitchguide.com/switch-to-justworks/) | Each company's own day, at the top of its year-end task list | After that day a correction needs a Form W-2c | [Justworks Payroll's task list](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) |
 | [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 25 (a bank holiday, but OnPay's own date) at a 4-day turnaround, December 29 at 2-day, 11:30 PM ET. Its year-end list asked for bonus and supplemental runs "before" December 22 (passed) | Not stated on the page read; it asked for adjustments that affect W-2s in early December | [December 31 payday](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), [year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
-| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | December 24† at 4 banking days, December 29† at 2, December 30† from a balance it collected earlier, 8 PM ET. Too late? December 30†, 3 PM ET, if you wire the money or send it as an instant payment, for a fee | Through its support, with a possible fee for each amended quarter; S corporation health premiums until January 10 | [Lead times](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options), [changes](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings), [S corp premiums](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update), [wire or instant payment](https://help.patriotsoftware.com/en/articles/15383301-instructions-to-send-bank-wires-or-instant-payments-for-direct-deposit) |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | December 24† at 4 banking days, December 29† at 2, December 30† from a balance it collected earlier, 8 PM ET. Too late? December 30†, 3 PM ET, if you wire the money or send it as an instant payment, for a fee | Through its support, with a possible fee for each amended quarter; [S corporation health premiums](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/) until January 10 | [Lead times](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options), [changes](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings), [S corp premiums](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update), [wire or instant payment](https://help.patriotsoftware.com/en/articles/15383301-instructions-to-send-bank-wires-or-instant-payments-for-direct-deposit) |
 | [Paychex Flex](https://payrollswitchguide.com/switch-to-paychex/) | December 29†, by the two banking days its 2021 year-end guide asks for around the holidays and its payroll demonstration of October 2025 recommends. Its page for 2026 names no direct deposit day: ask Paychex for yours. December 31, 4 PM local time, is its deadline to report 2026 payroll information or changes, or before your first payroll with a 2027 check date if that comes first | Through your service representative, with an additional charge and a processing delay | [Paychex's tax and year-end page](https://go.paychex.com/tax-filing), [2021 guide (PDF)](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf), [payroll demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex) |
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | December 29, 3 PM ET | Reopening 2026 costs at least $750; the notice to keep the books open was due December 4, 2026 | [Paycor's year-end kit (PDF)](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), [hour](https://www.paycor.com/holiday-paycheck-processing-dates/) |
 | [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 23† when your direct deposit takes 5 banking days, December 22 (passed)† if QuickBooks skips [the 24th](#december-24), December 29† at 2 and December 30† at 1, 5 PM PT. December 31†, before 7 AM PT, with same-day deposit. Same-day and 1-day come with Premium and Elite, 1-day also with Desktop Assisted and, by Intuit's price and holiday pages, with Workforce Payroll. See yours under Settings, Payroll settings. It processes nothing on a state holiday | Online: W-2 errors by January 3 in its final payroll checklist, by January 6 on its help page; the earlier day meets both. Desktop Assisted: by December 15 (passed) | [Lead times](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US), [final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [prices](https://quickbooks.intuit.com/payroll/pricing/) |
@@ -8505,6 +8511,79 @@ Roll's FAQ says there is no annual contract and that 30 days' notice is required
 - [Roll by ADP terms for the three free months](https://www.rollbyadp.com/en/terms)
 - [Roll by ADP FAQ](https://www.rollbyadp.com/en/faqs)
 - [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# How do I add S corp owner health insurance to payroll and the W-2?
+
+Source: https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/
+Checked: 2026-12-23
+
+Health insurance premiums that an S corporation pays or reimburses for an employee who owns more than 2 percent of it are wages: they go in box 1 of that person's W-2, with income tax withholding ([IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026). Most of the 11 payroll products below want the amount in the last payroll of 2026. For the time after that: [what if December 31 has passed?](#after-december-31)
+
+This page puts the payroll companies' own instructions side by side. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Where does it go in each payroll product, and by when? {#by-product}
+
+| Payroll company | Where it goes | By when for 2026 | After December 31 |
+|---|---|---|---|
+| ADP (RUN) | Not stated on its open pages | [Run by December 30](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026), said of bonuses | Not stated |
+| Gusto | [People > Work > Employment info > 2% Shareholder](https://support.gusto.com/article/106622010100000/Update-2-shareholder-status-for-S-Corp-employees-in-Gusto); then, after one payroll with the benefit, [Pay > See more options > Request a benefit correction](https://support.gusto.com/article/210830074851110/How-to-fix-past-benefit-amounts) | [Before the last 2026 payroll](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) | [Changes until January 3](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections), penalties possible; W-2c [at no extra charge](https://support.gusto.com/article/211203145908510/correct-a-w-2-in-gusto-for-admins) |
+| OnPay | Not stated | [In the final pay runs](https://onpay.com/wp-content/uploads/2026/11/Download_-2026-year-end-payroll-and-HR-checklist-for-accountants-and-firms.pdf), [before December 31](https://onpay.com/insights/year-end-checklist/) | New entries: [penalties possible](https://onpay.com/insights/year-end-checklist/) |
+| Patriot Software | [Settings > Payroll Settings > Update S Corp Owner Health Insurance](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update), after contribution set-up | [By January 10, 2027](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update) | After January 10: counts for 2027 |
+| Paychex | [Reported](https://www.paychex.com/sites/default/files/2026-09/ye-qrter-checklist-general%28YE26%29.pdf) to the service representative | [Final 2026 payroll](https://go.paychex.com/tax-filing), latest December 31, 4 PM local, before 2027-dated payrolls | [Extra charge and delay](https://go.paychex.com/tax-filing) |
+| Paycor | Not stated | [Last scheduled payroll](https://www.paycor.com/wp-content/uploads/2026/10/2026_Hold-Books-Open-1.pdf); December 31 with books held open (form due December 4) | [At least $750](https://www.paycor.com/wp-content/uploads/2026/10/2026_Hold-Books-Open-1.pdf) once books close |
+| QuickBooks Desktop Payroll | Company contribution, type [SCorp Pd Med Premium](https://quickbooks.intuit.com/learn-support/en-us/help-article/worker-benefits/set-corporation-medical-payroll-items/L8j35ldaF_US_en_US); type Fringe Benefits if employees have another plan or none | [On a 2026 paycheck](https://quickbooks.intuit.com/learn-support/en-us/help-article/worker-benefits/add-fringe-benefits-pay-checks/L0hV3mydJ_US_en_US) | If filed, [W-2c](https://quickbooks.intuit.com/learn-support/en-us/help-article/taxation/fix-incorrect-w-2/L9fQEYwEm_US_en_US) (Assisted: by Intuit) |
+| QuickBooks Online Payroll | [Employees > Job & pay > Additional pay types > S-Corp Owners Health Insurance](https://quickbooks.intuit.com/learn-support/en-us/help-article/worker-benefits/set-corporation-medical-payroll-items/L8j35ldaF_US_en_US); then regular payroll or Run payroll > Fringe benefits only. Same plan as employees | [On a 2026 paycheck](https://quickbooks.intuit.com/learn-support/en-us/help-article/worker-benefits/add-fringe-benefits-pay-checks/L0hV3mydJ_US_en_US) | [W-2 errors until January 3](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), then [W-2c](https://quickbooks.intuit.com/learn-support/en-us/help-article/taxation/fix-incorrect-w-2/L9fQEYwEm_US_en_US) |
+| Square Payroll | Owner profile, then [year-end checklist](https://squareup.com/help/us/en/article/6561-payroll-health-insurance-benefits); not regular payroll | [Through December](https://squareup.com/help/us/en/article/6561-payroll-health-insurance-benefits) | [W-2 drafts until January 6](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), then [paid amendment](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) |
+| SurePayroll | Shareholder health insurance [pay item](https://www.surepayroll.com/resources/article/s-corp-payroll-one-employee-yourself) | [Before year-end](https://www.surepayroll.com/resources/article/year-end-checklist-for-accountants) | If filed, employer's [W-2c](https://www.surepayroll.com/resources/article/year-end-payroll-checklist-for-small-business) |
+| Toast Payroll | [Employee Earnings step](https://support.toasttab.com/en/article/Toast-Payroll-Record-S-Corp-Health-Insurance-Premiums-Year-End), S-Corp non-cash earning | [Before the last 2026 payroll](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) | [Changes until January 6](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience), then $250 amendment |
+
+Read December 23, 2026; A to Z, not a ranking. Two are missing: on Rippling's pages nothing on this question was found, and Wave's help center is closed to our programs.
+
+## Which taxes does it count for? {#taxes}
+
+Under a plan or system for all employees or a class of them, the premiums carry no Social Security, Medicare or federal unemployment tax and stay out of boxes 3 and 5 ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues)). Owners can deduct them only if the same year's W-2 shows them ([IRS Notice 2008-1](https://www.irs.gov/pub/irs-drop/n-08-01.pdf)). Box 14a, "box 14" on some companies' pages, may show the amount for information ([2026 W-2 instructions](https://www.irs.gov/instructions/iw2w3)).
+
+## What if December 31 has already passed? {#after-december-31}
+
+Some companies take the amount after that: Gusto [corrects benefits already on a payroll](https://support.gusto.com/article/210830074851110/How-to-fix-past-benefit-amounts), [after January 3 perhaps with amended forms](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections); Patriot takes the 2026 total [until January 10](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update); Paycor keeps open or reopens 2026 books [for at least $750](https://www.paycor.com/wp-content/uploads/2026/10/2026_Hold-Books-Open-1.pdf). Toast takes [changes to 2026 W-2s until January 6](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience); for the others, see the table. The IRS wants 2026 W-2s by February 1, 2027; a mistake found before they are filed means a new W-2, one found later a Form W-2c ([W-2 instructions](https://www.irs.gov/instructions/iw2w3)).
+
+## What if you change payroll companies at year-end? {#changing}
+
+The amount goes to the company that makes [your 2026 W-2](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). If that is the old one, most of them want it by the last 2026 payroll: [the last day at each company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
+
+**No payroll at all yet in 2026?** Paid by check, a first payroll can still have a December 31 payday: [where, and what has to be ready first](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/#by-december-31).
+
+What payroll costs when the owner is the only person on it: [the plans for one owner](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/).
+
+## Who should not switch now
+
+- An S corporation whose 2026 premiums have not yet reached the company that makes its 2026 W-2.
+- An S corporation that has not settled with its accountant how its health plan is set up: the IRS ties the Social Security, Medicare and unemployment tax treatment to it.
+
+## Quick answers
+
+### Is S corp owner health insurance subject to Social Security and Medicare tax?
+
+Not if the premiums are paid under a plan or system for all employees or a class of them, says the IRS. They are still wages in box 1, with income tax withholding ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026).
+
+### Which box of the W-2 is it in?
+
+Box 1. Under such a plan the amount stays out of boxes 3 and 5. Box 14a of the 2026 form may name it for information.
+
+### Can I still add it in January?
+
+At some companies. Patriot takes the 2026 total until January 10, 2027. Gusto corrects a benefit that was already on a payroll. Once the W-2 is filed with the Social Security Administration, the IRS's form for a correction is Form W-2c ([W-2 instructions](https://www.irs.gov/instructions/iw2w3)).
+
+## Sources
+
+- [IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026
+- [IRS, Notice 2008-1](https://www.irs.gov/pub/irs-drop/n-08-01.pdf), read December 23, 2026
+- [IRS, 2026 General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3), read December 23, 2026
+- The payroll companies' own pages stand in the table, each at the statement it supports.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -10393,6 +10472,8 @@ Employers should make sure the provider uses EFTPS, register for their own EFTPS
 
 **The yearly state unemployment (SUTA) rate** is the employer's part at ten of 11 products: it is entered in the tax settings, or the state's notice is sent in ([where it goes in each](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027)).
 
+**Year-end W-2s:** 11 of 13 companies say they file them, on at least one plan; the employees' paper copies are often yours to order or hand out ([company by company](https://payrollswitchguide.com/when-are-w2s-due/#by-itself)).
+
 **Paying people while the software is down:** nine companies have a public status page, and a check the employer writes does not need the software ([what else is left](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down)).
 
 ## Who should not switch now
@@ -11031,6 +11112,35 @@ At some companies, yes. It depends on the payroll company that employer used. Wh
 - **Ask that employer:** ADP, Paycom and Paylocity; it decides about access.
 
 The QuickBooks, Paycor, SurePayroll and Wave pages read here do not say. Read on December 22, 2026 (OnPay: December 12; Wave: December 3 and 12), on the pages linked in the table and on [Gusto's page for employers](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins).
+
+## Does my payroll company mail the W-2s to employees and file them with the SSA by itself? {#by-itself}
+
+**Filing: mostly yes.** Of 13 companies, 11 say they file the W-2s and federal returns such as the fourth quarter's Form 941, on at least one plan, many only after your authorization or setup.
+
+**Mailing: often not.** Paychex, Paycor and QuickBooks (Online, Desktop Assisted) mail paper copies, Buddy Punch if the employee asks; Gusto, OnPay, Rippling and Square on order; ADP, Patriot, Toast and Wave leave them to you; SurePayroll: not stated.
+
+| Payroll company | Files W-2s, 941 and 940? | Employees' copies | Also left for you (February 1 unless stated) |
+|---|---|---|---|
+| ADP (RUN) | [Yes, all packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), [with authorization](https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx) | [Online if you give access](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees.aspx); [paper ships to you](https://sbshrs.adpinfo.com/blog/form-w-2-what-you-need-to-know-for-2024) (2024 article) | [Shipping address by December 31](https://www.adp.com/contact-us/support-for-client-administrators); hand out paper |
+| Buddy Punch | [Yes](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch) | [Online; mailed if the employee chose mail or left](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s) | Correct addresses by December 31 |
+| Gusto | Yes: [W-2s](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins), [returns](https://gusto.com/product/pricing) | [Online; mailed if ordered](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins) | [Order by January 26](https://support.gusto.com/article/179147571483347), or print |
+| OnPay | Yes, once authorized: [W-2s](https://onpay.com/year-end/), [returns](https://onpay.com/payroll/software/) | [Online; mailed if ordered](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) | Order before January 12, or print |
+| Patriot | Full Service: [yes, after tax setup](https://help.patriotsoftware.com/en/articles/16222137-will-patriot-file-my-company-s-taxes-and-w-2s-this-year); W-2s [once you create them](https://help.patriotsoftware.com/en/articles/15383571-basic-payroll-customers-steps-to-file-your-ssa-file). Basic: [you file](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service); [SSA filing on request](https://help.patriotsoftware.com/en/articles/15383571-basic-payroll-customers-steps-to-file-your-ssa-file) | [Not mailed](https://help.patriotsoftware.com/en/articles/16222137-will-patriot-file-my-company-s-taxes-and-w-2s-this-year) | Post or print them |
+| Paychex | [941 and 940 with Taxpay, once authorized](https://www.paychex.com/articles/payroll-taxes/form-8655), otherwise [you](https://go.paychex.com/tax-filing); W-2s not said outright | [Online; mailed without online-only consent](https://go.paychex.com/tax-filing) | Correct addresses before January |
+| Paycor | [Tax filing and W-2 processing](https://www.paycor.com/hcm-software/payroll-software/); SSA filing not stated | [Mailed in January, then online](https://www.paycor.com/services-support/) | [Electronic waivers by December 31](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) |
+| QuickBooks Online | Yes, once agencies confirm your setup: [W-2s](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-processes/file-w-2-forms/L8dtYAwC9_US_en_US), [returns](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US) | [Online, or mailed by Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US) | [Tell Intuit by December 31](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US) if you print |
+| QuickBooks Desktop | Assisted: [yes](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-desktop-payroll/L72tiQmbn_US_en_US). Enhanced, Basic: you file | Assisted: [Intuit mails, or you print](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US). Others: you print | Assisted: tell Intuit by December 31 if you print. Others: file and send |
+| Rippling | Yes: [W-2s](https://www.rippling.com/solutions/small-businesses), [returns](https://www.rippling.com/products/payroll) | [Online; mailed if ordered](https://www.rippling.com/solutions/small-businesses) | Order; no date |
+| Square Payroll | [Yes, full-service](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings) | [Online; mailed if ordered](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s) | Order by January 6, or print |
+| SurePayroll | Full Service: [yes](https://www.surepayroll.com/pricing). No Tax Filing: [returns are yours](https://www.surepayroll.com/pricing), W-2s not stated | [Online](https://www.surepayroll.com/resources/article/small-business-owners-form-w-2); mailing not stated | Paper where consent is missing |
+| Toast | [Yes](https://support.toasttab.com/en/article/Toast-Payroll-Tax-FAQ), [if used all year with complete tax details](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) | [Online; paper through you](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) | [Delivery settings before your last payroll, Tax Center by January 6](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist); hand out paper |
+| Wave | [Yes, full subscription](https://support.waveapps.com/hc/en-us/articles/36242874931348--US-Payroll-tax-payments-and-filings-with-Wave), [once authorized](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) | [Online, if they accepted your invitation](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) | [Hand out W-2s](https://support.waveapps.com/hc/en-us/articles/360053410491--US-Understand-download-and-distribute-Forms-W-2-and-W-3) |
+
+Read December 23, 2026; OnPay's and Wave's help pages December 3 to 12. Online copies need the employee's consent ([IRS](https://www.irs.gov/publications/p15a)).
+
+The IRS holds you responsible even when a payroll company files ([instructions](https://www.irs.gov/instructions/iw2w3)). Your [EFTPS account shows the tax payments](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/).
+
+Changing companies: [who files the 2026 forms](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/), [what they cost](https://payrollswitchguide.com/payroll-w2-1099-fees/).
 
 ## Why are there two deadlines on February 1, 2027?
 

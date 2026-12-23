@@ -32,6 +32,8 @@ In alphabetical order; this is a list, not a ranking. Six providers' product pag
 
 **The yearly state unemployment (SUTA) rate** is the employer's part at ten of 11 products: it is entered in the tax settings, or the state's notice is sent in ([where it goes in each](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027)).
 
+**Year-end W-2s:** 11 of 13 companies say they file them, on at least one plan; the employees' paper copies are often yours to order or hand out ([company by company](/when-are-w2s-due/#by-itself)).
+
 **Paying people while the software is down:** nine companies have a public status page, and a check the employer writes does not need the software ([what else is left](/how-do-i-pay-employees/#payroll-is-down)).
 
 ## Who should not switch now

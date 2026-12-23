@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 8, 2026, the pages this site read showed a plan for an owner paying only themselves at two of 19 payroll providers: Gusto's [pricing page](https://gusto.com/product/pricing#tab-pay-myself) showed Solo at $49 a month plus $7 a month per person, and ADP's [ADP for One page](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) said packages start at $500 per year, billed annually.
 
@@ -54,6 +55,8 @@ ADP's other products and what its pages showed about price are on [How much does
 - The IRS says an officer who performs no services, or only minor services, and is not entitled to compensation would not be considered an employee. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers).
 - The IRS says an S corporation must pay reasonable compensation to a shareholder-employee for the services provided before non-wage distributions may be made to that person, and that it has authority to reclassify distributions as wages subject to employment taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
 - Factors the IRS lists for reasonable compensation include training and experience, duties and responsibilities, time and effort devoted to the business, and what comparable businesses pay for similar services. The page gives no dollar amount for a reasonable salary. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/s-corpo...](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues).
+
+**Health insurance the company pays for an owner** of more than 2 percent counts as wages on the W-2, says the IRS: [where it goes in 11 payroll products, and by when](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/).
 
 ## Who should not switch now
 
