@@ -6,6 +6,7 @@ type: question
 group: basics
 opening: answer
 checked: 2026-12-22
+top_line: {{when:..2026-12-31|**Payday on Friday, January 1?** The bank is closed. [December 31 or January 4: what nine payroll companies do](#payday-january-1).}}
 description: Last day to run a 2026 payroll for direct deposit at ADP, Gusto, Paychex, QuickBooks, Square and 6 more, from their own pages; W-2, 941 and 940 due dates.
 ---
 The last day to send a payroll with a 2026 payday falls between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_due_date_2026,0}}), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).

@@ -47,6 +47,7 @@ main.wrap{padding-top:52px;padding-bottom:80px}
 h1{font-size:44px;line-height:1.08;font-weight:400;letter-spacing:-.022em;margin:0 0 18px;text-wrap:balance}
 .meta{font:13px/1.45 var(--sans);color:var(--soft);margin:0}
 .dot{display:inline-block;width:8px;height:8px;background:var(--accent);margin:0 9px 0 0}
+.topline{font:16px/1.45 var(--sans);margin:16px 0 0}
 
 /* the counts on the home page */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);margin:0 0 44px}

@@ -139,115 +139,18 @@
  },
  {
   "slug": "payroll-year-end-checklist",
-  "until": "2026-12-23",
-  "title": "Last day to send payroll this year: December 22 to 31, depending on your payroll company",
-  "head": "Last day to run a 2026 payroll",
-  "rows": [
-   [
-    "ADP (RUN)",
-    "Dec 30"
-   ],
-   [
-    "Gusto",
-    "Dec 24, 29 or 30"
-   ],
-   [
-    "QuickBooks",
-    "Dec 23, 29 or 30"
-   ]
-  ],
-  "foot": "By direct deposit speed. 9 more companies inside.",
-  "must": [
-   "ADP (RUN) December 30",
-   "Gusto December 24 at 4-day speed, December 29 at 2-day, December 30 for next-day",
-   "QuickBooks Payroll December 23 when your direct deposit takes 5 banking days",
-   "what 12 providers' own pages say",
-   "falls between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit"
-  ]
- },
- {
-  "slug": "payroll-year-end-checklist",
-  "from": "2026-12-24",
-  "until": "2026-12-24",
-  "title": "Last day to send payroll this year: December 24 at Gusto's 4-day speed, December 30 at ADP",
-  "head": "Last day to run a 2026 payroll",
-  "rows": [
-   [
-    "ADP (RUN)",
-    "Dec 30"
-   ],
-   [
-    "Gusto",
-    "Dec 24, 29 or 30"
-   ],
-   [
-    "QuickBooks",
-    "Dec 29 or 30"
-   ]
-  ],
-  "foot": "By direct deposit speed. 9 more companies inside.",
-  "must": [
-   "ADP (RUN) December 30",
-   "December 29 at 2 and December 30 at 1",
-   "what 12 providers' own pages say",
-   "Gusto December 24 at 4-day speed, December 29 at 2-day, December 30 for next-day"
-  ]
- },
- {
-  "slug": "payroll-year-end-checklist",
-  "from": "2026-12-25",
-  "until": "2026-12-29",
-  "title": "Last day to send payroll this year: December 30 at ADP, 29 at Gusto's 2-day speed",
-  "head": "Last day to run a 2026 payroll",
-  "rows": [
-   [
-    "ADP (RUN)",
-    "Dec 30"
-   ],
-   [
-    "Gusto",
-    "Dec 29 or 30"
-   ],
-   [
-    "QuickBooks",
-    "Dec 29 or 30"
-   ]
-  ],
-  "foot": "Gusto, QuickBooks: 2-day speed or faster. 9 more inside.",
-  "must": [
-   "ADP (RUN) December 30",
-   "December 29 at 2-day, December 30 for next-day",
-   "December 29 at 2 and December 30 at 1",
-   "what 12 providers' own pages say"
-  ]
- },
- {
-  "slug": "payroll-year-end-checklist",
-  "from": "2026-12-30",
   "until": "2026-12-30",
-  "title": "Last day to send payroll this year: December 30 at ADP, and at Gusto with next-day deposit",
-  "head": "Last day to run a 2026 payroll",
-  "rows": [
-   [
-    "ADP (RUN)",
-    "Dec 30"
-   ],
-   [
-    "Gusto",
-    "Dec 30"
-   ],
-   [
-    "QuickBooks",
-    "Dec 30 or 31"
-   ]
-  ],
-  "foot": "Gusto, QuickBooks: next-day speed or faster. 9 more inside.",
+  "title": "January 1 is a bank holiday. Does your payroll company pay December 31 or January 4?",
+  "head": "Payday on January 1?",
+  "big": "Dec 31 or Jan 4",
+  "line": "The bank is closed that Friday. The day decides the W-2: 2026 or 2027.",
   "must": [
-   "ADP (RUN) December 30",
-   "December 30 for next-day with approval or an expedite request",
-   "at 2 and December 30 at 1, 5 PM PT. December 31 , before 7 AM PT, with same-day deposit",
-   "what 12 providers' own pages say"
-  ]
+   "Payday on Friday, January 1? It is a bank holiday",
+   "what nine companies do with it",
+   "January 1 is a bank holiday, so direct deposit cannot arrive that day",
+   "It comes on Thursday, December 31, or on Monday, January 4, and that decides the tax year: paid on December 31 it goes on the 2026 Form W-2, paid in January on the 2027 form"
+  ],
+  "foot": "ADP, Gusto, OnPay, Patriot, Paychex, QuickBooks, 3 more"
  },
  {
   "slug": "payroll-year-end-checklist",

@@ -2272,6 +2272,8 @@ def all_pages():
             pg["description"] = (None if pg.get("opening") == "answer" and pg.get("cost") not in BILL else own_description(pg)) or pg["description"]
         if pg.get("seo_title"):     # the search title may carry {{n:year}}, so it never names a year that has passed
             pg["seo_title"] = expand(pg["seo_title"], by_type)
+        if pg.get("top_line"):
+            pg["top_line"] = expand(pg["top_line"], by_type)
     # T, press helper 2026-12-07: a switch-to-<x> page whose provider has no approved link had one button, to <x>'s own
     # page. A reader there may still be choosing, so a second button opens this site's <approved>-vs-<x> page (else the
     # switch-to-<approved> page): a page here, not a referral link. Counted as "<approved>-vs" / "<approved>-to".
@@ -3384,7 +3386,7 @@ def page_html(pg, published, modified=None):
 <div class="head">
 {eyebrow}
 <h1>{e(pg['title'])}</h1>
-<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page{checked_but(pg)}.{updated_html(pg, modified)} <a href="{BASE}how-we-check-facts/">How we check facts</a></p>
+<p class="meta"><span class="dot" aria-hidden="true"></span>Checked <time datetime="{pg['checked']}">{long(pg['checked'])}</time> against the sources linked on this page{checked_but(pg)}.{updated_html(pg, modified)} <a href="{BASE}how-we-check-facts/">How we check facts</a></p>{top_line(pg)}
 </div>
 {home_strip() if home else ''}
 <div class="{layout}">
@@ -3417,6 +3419,14 @@ def updated_day(pg, modified):
     and the machine dates agree. The Checked date itself never moves without a re-check."""
     day = (modified or "")[:10]
     return day if re.fullmatch(r"\d{4}-\d\d-\d\d", day) and day > pg.get("checked", "") else ""
+
+
+def top_line(pg):
+    """`top_line: words` in the front matter: one line with a link, between the title and the text, for a reader whose link preview
+    asked a question of its own (owner, 2026-12-23: the year-end page's picture asks about a payday on January 1, while the page
+    opens with the last day to send payroll). It may hold {{when:..DATE|words}} and leaves the page when its days are over."""
+    s = pg.get("top_line", "").strip()
+    return '\n<p class="topline">' + re.sub(r"^<p>|</p>$", "", to_html(s).strip()) + "</p>" if s else ""
 
 
 def checked_but(pg):
