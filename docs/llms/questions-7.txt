@@ -969,7 +969,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/
 Checked: 2026-12-23
 
-On December 23, 2026, at 8:17 AM Pacific time, employers could not get into their online unemployment accounts in [Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/) and [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml), by those states' own pages. Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)). Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page. [Two of these six states](#deadlines) give employers more time for deadlines.
+On December 23, 2026, at 11:37 AM Pacific time, employers could not get into their online unemployment accounts in [Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/) and [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml), by those states' own pages. Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)). Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page. [Two of these six states](#deadlines) give employers more time for deadlines.
 
 ## Which states give employers more time for deadlines? {#deadlines}
 
@@ -1051,11 +1051,11 @@ Each row rests on a page of the state's own agency, linked in the row; for Kansa
 
 ### Is Maryland's BEACON open to employers?
 
-No, by its own page, read on December 23, 2026, at 8:17 AM Pacific time. BEACON is offline, with no day for its return. The agency cannot help with employers' or agents' accounts at this time; it answers general questions at 410-949-0033, Monday to Friday, 8:00 AM to 4:30 PM, but not on December 24 and 25. Its general tax page, which does not mention the outage, also takes a paper check, mailed to P.O. Box 17291, Baltimore, MD 21297-0365. The page it rests on is linked in [its row](#state-sites).
+No, by its own page, read on December 23, 2026, at 11:37 AM Pacific time. BEACON is offline, with no day for its return. The agency cannot help with employers' or agents' accounts at this time; it answers general questions at 410-949-0033, Monday to Friday, 8:00 AM to 4:30 PM, but not on December 24 and 25. Its general tax page, which does not mention the outage, also takes a paper check, mailed to P.O. Box 17291, Baltimore, MD 21297-0365. The page it rests on is linked in [its row](#state-sites).
 
 ### Is Connecticut's ReEmployCT back for employers?
 
-No, by its own page, read on December 23, 2026, at 8:17 AM Pacific time. Employers cannot get into ReEmployCT, shut since December 13. The return planned for December 22 was put off, with no new day. Separation notices (form 21A) should still be answered, also for lack of work, through SIDES or on paper. The page it rests on is linked in [its row](#state-sites).
+No, by its own page, read on December 23, 2026, at 11:37 AM Pacific time. Employers cannot get into ReEmployCT, shut since December 13. The return planned for December 22 was put off, with no new day. Separation notices (form 21A) should still be answered, also for lack of work, through SIDES or on paper. The page it rests on is linked in [its row](#state-sites).
 
 ### Do employers get more time because of the outage?
 
