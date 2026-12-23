@@ -284,7 +284,7 @@
   "modified": "2026-12-09T13:55:18-08:00"
  },
  "payroll-provider-switching-checklist": {
-  "hash": "43aab479cdc5609a497fc2ddf3802b7d",
+  "hash": "6f34abe77c7971906752e3bd0a945db1",
   "modified": "2026-12-21T22:06:10-08:00"
  },
  "payroll-switching-data": {
@@ -808,15 +808,15 @@
   "modified": "2026-12-22T22:22:28-08:00"
  },
  "what-happens-to-401k-deductions-when-i-switch-payroll-providers": {
-  "hash": "7450773f2e8355cbb84531b5101acc5d",
-  "modified": "2026-12-23T10:11:44-08:00"
+  "hash": "314e08c8fb0d7609f36eae48d51f8b7b",
+  "modified": "2026-12-23T11:00:31-08:00"
  },
  "what-happens-to-payroll-records-when-i-leave-quickbooks-payroll": {
   "hash": "e76ca1064819cb44d19a33e5b6012aca",
   "modified": "2026-12-23T03:15:31-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
-  "hash": "11eb3835d7d3243da28910789e569cd0",
+  "hash": "1d5b2974d62ac280ac4d5a8d0c3e642e",
   "modified": "2026-12-07T14:48:17-08:00"
  },
  "what-happens-to-wage-garnishments-when-i-switch-payroll-providers": {
@@ -872,7 +872,7 @@
   "modified": "2026-12-23T08:52:03-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {
-  "hash": "bce86609a906e1956ef442a68d82894b",
+  "hash": "daeb390c4e18ce7c5112041255f4589b",
   "modified": "2026-12-23T10:47:09-08:00"
  }
 }

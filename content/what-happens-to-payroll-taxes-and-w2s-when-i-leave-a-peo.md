@@ -31,7 +31,7 @@ Whether your PEO is certified (a CPEO) changes who is liable; the difference is 
 
 {{pfacts:trinet,other_switching_note}}
 
-When the move is to another PEO rather than to a payroll provider, what the IRS and four PEOs' pages say is on [How do I switch PEO providers?](/how-to-switch-peo-providers/)
+[What happens to workers' compensation](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#workers-comp) when the PEO ends, and what a gap in cover can cost, is on the page about deductions. When the move is to another PEO rather than to a payroll provider, what the IRS and four PEOs' pages say is on [How do I switch PEO providers?](/how-to-switch-peo-providers/)
 
 ## State unemployment accounts
 
