@@ -17,6 +17,8 @@ Why the answers matter: employers get their federal unemployment tax credit in f
 
 ## Is your state's unemployment site open to employers today? {#state-sites}
 
+Each row gives the agency's own page or, where it says so, a news report of the agency's statement.
+
 {{sites:table}}
 
 **No notice for employers** on the page read, which is no proof that every part works, because this site signs in nowhere: {{sites:quiet}}.

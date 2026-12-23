@@ -4666,7 +4666,7 @@ def sites_token(arg):
         h, m = int(newest[11:13]), newest[14:16]
         return f"{(h - 1) % 12 + 1}{':' + m if m != '00' else ''} {'AM' if h < 12 else 'PM'} Pacific time"
     if arg == "table":
-        out = ["| State | What the agency's own page, or a named news report, says |", "|---|---|"]
+        out = ["| State | What the notice says |", "|---|---|"]
         for s in ("closed", "changed", "unread", "part", "again", "planned"):     # of the unread ones only those of which somebody else printed the agency's statement
             out += [f"| {r['state']}: {site_word(r)[0].lower() + site_word(r)[1:]} | {site_says(r)} |" for r in of(s) if r["says"]]
         return "\n".join(out)
@@ -4679,7 +4679,7 @@ def sites_token(arg):
         more = [r["state"] for r in shut if r["deadlines"].startswith("**More time")]
         num = "none one two three four five six seven eight nine ten eleven twelve".split()
         head = f"Only {num[len(more)]} of the {num[len(shut)]}, in the notices we could read: {and_list(more)}." if more else f"None of the {num[len(shut)]}, in the notices we could read."
-        return head + "\n\n| Closed state | What it says about employers' deadlines |\n|---|---|\n" + "\n".join(f"| {r['state']} | {r['deadlines']} |" for r in shut)
+        return head + "\n\n| Closed state | Employers' deadlines |\n|---|---|\n" + "\n".join(f"| {r['state']} | {r['deadlines']} |" for r in shut)
     if arg in ("quiet", "refused"):
         return and_list(site_link(r, r["state"]) for r in of("none" if arg == "quiet" else "unread") if not r["says"])
     if arg == "box":
