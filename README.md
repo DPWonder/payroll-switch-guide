@@ -11,6 +11,7 @@ Every fact about a provider is read from that provider's own public pages, dated
   - [pricing-history.csv](https://payrollswitchguide.com/data/pricing-history.csv): published plan prices and offers, each with the day it was read.
   - [official.csv](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state pages say, with links.
   - [switch-times-offers-prices.csv](https://payrollswitchguide.com/data/switch-times-offers-prices.csv): each provider's stated switch time, offer and price in one table.
+  - [state-unemployment-sites.csv](https://payrollswitchguide.com/data/state-unemployment-sites.csv): for all 50 states and Washington, DC, whether the unemployment site is open to employers after the outages of December 2026, by the agency's own page or, where the row says so, a news report, with the time it was read.
   - [price-changes.csv](https://payrollswitchguide.com/data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026.
   - Licence: Creative Commons Attribution 4.0 (CC BY 4.0). Credit "Payroll Switch Guide (https://payrollswitchguide.com/)". Described on [the data page](https://payrollswitchguide.com/payroll-switching-data/); dated snapshots are archived on [Zenodo](https://doi.org/10.5281/zenodo.24948452) (DOI 10.5281/zenodo.24948452), the dataset is described on [EUDAT B2SHARE](https://doi.org/10.23728/b2share.9deq2-1n879) (DOI 10.23728/b2share.9deq2-1n879), and copies are on [Kaggle](https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices) and [Hugging Face](https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts).
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/) · [How this site earns](https://payrollswitchguide.com/disclosure/)
@@ -19,6 +20,7 @@ Every fact about a provider is read from that provider's own public pages, dated
 
 Each page carries its dates with the provider's or the agency's own page and the day it was read.
 
+- [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/) All 51, read on the agencies' own pages several times a day; which closed states give employers more time.
 - [What is the last day to run payroll for 2026, by provider?](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) ADP RUN, Gusto, OnPay, Patriot, Paychex Flex, Paycor, QuickBooks Payroll, Square, SurePayroll, Toast, Wave and Justworks.
 - [What if payday falls on Friday, January 1, 2027?](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1) Which payroll companies move it, to which side, and which year's Form W-2 the pay goes on.
 - [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) Last day to start at six providers for a January payday.

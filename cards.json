@@ -923,5 +923,30 @@
    "you have access to your payroll data until one year after the date the subscription was canceled",
    "to export and save copies of your reports while the account is still open"
   ]
+ },
+ {
+  "slug": "which-state-unemployment-sites-are-down-for-employers",
+  "until": "2026-12-24",
+  "title": "State unemployment sites closed to employers today, state by state",
+  "head": "State unemployment sites closed to employers",
+  "rows": [
+   [
+    "Closed",
+    "Connecticut, Maine, Maryland"
+   ],
+   [
+    "Offline, by news reports",
+    "Kansas, Mississippi"
+   ],
+   [
+    "Maintenance page",
+    "Texas"
+   ]
+  ],
+  "foot": "All 50 states and DC, read December 23, 2026",
+  "must": [
+   "employers could not get into their online unemployment accounts in Connecticut, Maine and Maryland",
+   "In Texas the sign-in address led to a maintenance page"
+  ]
  }
 ]

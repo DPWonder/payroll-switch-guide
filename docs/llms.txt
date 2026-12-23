@@ -38,6 +38,7 @@ The full text of every page is also in 20 files of under 200 KB each, listed und
 - [All provider readings (CSV)](https://payrollswitchguide.com/data/provider-facts.csv): one row per fact, with the provider's page and the date read.
 - [Price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv): each provider's published plan prices and offers, each with the day it was read.
 - [Official facts (CSV)](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state pages say, with links.
+- [State unemployment sites closed to employers (CSV)](https://payrollswitchguide.com/data/state-unemployment-sites.csv): all 51, December 2026; as a page: https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/index.md
 - [Switch times, offers and prices (CSV)](https://payrollswitchguide.com/data/switch-times-offers-prices.csv): each provider's stated switch or setup time, offer and price in one table, dated and linked.
 - [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026, with both days.
 - [Price and offer changes (RSS)](https://payrollswitchguide.com/feed.xml): one item for each listed price or offer that changed, dated.

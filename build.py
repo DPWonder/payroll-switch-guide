@@ -2539,7 +2539,7 @@ def json_ld(pg, url, published, modified):
                    "distribution": [{"@type": "DataDownload", "name": n, "encodingFormat": t, "contentUrl": f"{SITE}data/{n}"}
                                     for n, t in (("switch-times-offers-prices.csv", "text/csv"), ("provider-facts.csv", "text/csv"),
                                                  ("pricing-history.csv", "text/csv"), ("price-changes.csv", "text/csv"),
-                                                 ("official.csv", "text/csv"), ("prices-by-provider.json", "application/json"),
+                                                 ("official.csv", "text/csv"), ("state-unemployment-sites.csv", "text/csv"), ("prices-by-provider.json", "application/json"),
                                                  ("offers-today.json", "application/json"), ("price-changes.json", "application/json"))]})
     if pg.get("feed") == "changes":     # Live Feed #2 (12-10): the change log is its own dataset
         log = change_log()
@@ -4631,7 +4631,7 @@ def state_sites():
 
 SITE_WORDS = {"closed": "Closed", "part": "Open in part", "again": "Open again", "planned": "Planned closing", "changed": "Notice changed", "none": "No notice found", "unread": "Not read by us"}
 SITE_SAYS = {"none": "The page we read has no notice of an outage for employers. That is no proof that every part works: we sign in nowhere",
-             "unread": "This site lets no program read it, so we do not know. Its own page says it"}
+             "unread": "This site lets no program read it, so we do not know. The agency's own page tells you"}
 
 
 def site_link(r, words=None):
@@ -5172,6 +5172,14 @@ def main():
             for r in rs:
                 if not silent(r["fact"]):
                     w.writerow([r["date_read"], r["agency"], r["question"], r["fact"], r["url"]])
+    # 12-23: the table of state unemployment sites as a file, in the words of the page, without its links' markup
+    plain = lambda s: re.sub(r"\[([^\]]*)\]\(([^)]*)\)", r"\1", s or "").replace("**", "").strip()
+    with (data / "state-unemployment-sites.csv").open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["state", "status", "what_the_notice_says", "employers_deadlines", "agency", "source_url", "more_sources", "read_at_pacific_time"])
+        for r in state_sites():
+            w.writerow([r["state"], site_word(r), plain(r["says"]) or SITE_SAYS.get(r["status"], ""), plain(r.get("deadlines")) if r["status"] == "closed" else "", r["agency"], r["url"],
+                        " ".join(dict.fromkeys(u for u in re.findall(r"https://[^\s|)]+", r["more"] + " " + r.get("deadlines", "")) if u != r["url"])), r["read_at"] if r["status"] != "unread" else ""])
     write_feeds(pages, data)
     # llms.txt
     c = counts()
@@ -5193,6 +5201,7 @@ def main():
     L += [f"- [All provider readings (CSV)]({SITE}data/provider-facts.csv): one row per fact, with the provider's page and the date read.",
           f"- [Price history (CSV)]({SITE}data/pricing-history.csv): each provider's published plan prices and offers, each with the day it was read.",
           f"- [Official facts (CSV)]({SITE}data/official.csv): what IRS, SSA and state pages say, with links.",
+          f"- [State unemployment sites closed to employers (CSV)]({SITE}data/state-unemployment-sites.csv): all 51, December 2026; as a page: {SITE}{SITES_PAGE}/index.md",
           f"- [Switch times, offers and prices (CSV)]({SITE}data/switch-times-offers-prices.csv): each provider's stated switch or setup time, offer and price in one table, dated and linked.",
           f"- [Price changes (CSV)]({SITE}data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026, with both days.",
           f"- [Price and offer changes (RSS)]({SITE}feed.xml): one item for each listed price or offer that changed, dated.",

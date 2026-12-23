@@ -927,6 +927,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/payroll-switching-data/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
@@ -939,6 +940,7 @@ Yes: the readings behind this site are free to download as plain CSV files that 
 - [Price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv): each provider's published plan prices and offers, one reading a day, kept from the first reading on.
 - [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026: before, after, and both days.
 - [Official facts (CSV)](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state agency pages say about switching payroll, with links.
+- [State unemployment sites (CSV)](https://payrollswitchguide.com/data/state-unemployment-sites.csv): for all 50 states and Washington, DC, whether the site is open to employers after the outages of December 2026, by the agency's own page or, where the row says so, a news report, with the time it was read.
 
 The facts may be reused freely with credit to https://payrollswitchguide.com/ (Creative Commons Attribution 4.0). Where a provider's page is silent, the files say so rather than leave the row out. Dated snapshots of the files are archived on [Zenodo, DOI 10.5281/zenodo.24948452](https://doi.org/10.5281/zenodo.24948452), so a citation can point to a fixed copy. The dataset is also described in the EUDAT B2SHARE catalogue ([DOI 10.23728/b2share.9deq2-1n879](https://doi.org/10.23728/b2share.9deq2-1n879)). The same files are also on [Hugging Face](https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts), updated whenever the readings change.
 
@@ -948,6 +950,7 @@ The files above are the whole record. The same readings, laid out to be read, ar
 
 - Switch or setup time, in each provider's words: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 - Offers for new or switching customers, with their terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+- State unemployment sites that are closed to employers: [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)
 - Every plan price in the file, as a table: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Who should not switch now
@@ -10251,7 +10254,7 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 - Payroll reports by pay date for the quarter that is still open. Several lists take closed quarters as one total per quarter and want the open quarter payday by payday.
 - Copies of the returns already filed this year: Form 941 and the state returns.
 - A record of the tax deposits already made this year, with dates and amounts.
-- Your tax account numbers, your state unemployment rate, and in some lists your federal deposit schedule.
+- Your tax account numbers, your state unemployment rate, and in some lists your federal deposit schedule. Some states' unemployment sites are [closed to employers at the moment](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 - For each employee: the withholding form, pay rate, deductions, bank details for direct deposit, and time-off balances.
 
 Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
@@ -11122,10 +11125,13 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 7, 2026, payroll providers' own pages described four ways to settle the quarter of a switch: the employer settles which provider files it (Paychex, Paylocity), in writing for Paycom and Patriot Software; each provider files for the payrolls it ran (SurePayroll); the new provider takes the quarter's unemployment taxes (OnPay, Justworks Payroll, Toast Payroll); or the old provider refunds the quarter's tax money and the new one collects it again (Rippling's 2021 switch guide, Square's blog) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 On December 7, 2026, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So the IRS does not pick between the old provider and the new one. One return covers the quarter under the employer's own number, and which provider prepares it is settled between the employer and the two providers. Some providers state their own rule on their public pages. This page lists what the IRS and each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+**The state's own quarterly report** is separate from Form 941, and some states' unemployment sites are closed to employers at the moment: [which ones today, and which give more time](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 
 **For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 

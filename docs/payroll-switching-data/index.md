@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/payroll-switching-data/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, 13 of the 19 payroll providers this site reads stated a switch or setup time on their own public pages, 15 showed an offer for new or switching customers and 14 showed a dollar price ([the file, one row per fact with its source page](https://payrollswitchguide.com/data/switch-times-offers-prices.csv)).
 
@@ -14,6 +15,7 @@ Yes: the readings behind this site are free to download as plain CSV files that 
 - [Price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv): each provider's published plan prices and offers, one reading a day, kept from the first reading on.
 - [Price changes (CSV)](https://payrollswitchguide.com/data/price-changes.csv): each listed price or offer that changed at a provider since December 2, 2026: before, after, and both days.
 - [Official facts (CSV)](https://payrollswitchguide.com/data/official.csv): what IRS, SSA and state agency pages say about switching payroll, with links.
+- [State unemployment sites (CSV)](https://payrollswitchguide.com/data/state-unemployment-sites.csv): for all 50 states and Washington, DC, whether the site is open to employers after the outages of December 2026, by the agency's own page or, where the row says so, a news report, with the time it was read.
 
 The facts may be reused freely with credit to https://payrollswitchguide.com/ (Creative Commons Attribution 4.0). Where a provider's page is silent, the files say so rather than leave the row out. Dated snapshots of the files are archived on [Zenodo, DOI 10.5281/zenodo.24948452](https://doi.org/10.5281/zenodo.24948452), so a citation can point to a fixed copy. The dataset is also described in the EUDAT B2SHARE catalogue ([DOI 10.23728/b2share.9deq2-1n879](https://doi.org/10.23728/b2share.9deq2-1n879)). The same files are also on [Hugging Face](https://huggingface.co/datasets/payrollswitchguide/us-payroll-provider-switching-facts), updated whenever the readings change.
 
@@ -23,6 +25,7 @@ The files above are the whole record. The same readings, laid out to be read, ar
 
 - Switch or setup time, in each provider's words: [How long does it take to switch payroll providers?](https://payrollswitchguide.com/how-long-does-it-take-to-switch-payroll-providers/)
 - Offers for new or switching customers, with their terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+- State unemployment sites that are closed to employers: [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)
 - Every plan price in the file, as a table: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
 ## Who should not switch now
