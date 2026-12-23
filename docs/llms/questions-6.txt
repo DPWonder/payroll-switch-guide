@@ -2,7 +2,165 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# What do payroll providers charge for year-end W-2s and 1099s?
+
+Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
+Checked: 2026-12-22
+Updated: 2026-12-23
+
+On December 22, 2026, SurePayroll's pricing page put its year-end W-2 and 1099-NEC forms at $50 a year plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 22, 2026). Gusto, OnPay, Patriot Software (Full Service Payroll), Square Payroll and Buddy Punch say on their own pages that year-end W-2s are included, and where a page prices a paper copy sent by mail it is $3 to $10.
+
+The fee for year-end forms is easy to miss because it is rarely on the plan card. It shows up in four places: a yearly year-end charge, a charge for printing and mailing each form, a charge when you leave a provider before December 31 and still need it to file, and an offer that waives the fee for one year. This page lists what each provider's own pages said in each of those places, with the date read and a link. It does not compare the totals for a business, which depend on headcount, plan and contract. It is information, not tax, legal or payroll advice; ask your accountant about your own case. Who files the forms after a switch, rather than what they cost, is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
+
+## Which payroll services include W-2s and 1099s in their price? {#included}
+
+A to Z, from each provider's own page, read December 22, 2026 (OnPay's year-end dates: December 12; Wave's checklist: December 4):
+
+| Provider | Year-end W-2s and 1099s | Paper copy by mail, each | Source |
+|---|---|---|---|
+| ADP (RUN) | Extra fee, no amount shown | Not shown | [Plans](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) |
+| Buddy Punch | Included, as electronic copies | $4.99; required for workers who left | [Fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) |
+| Gusto | Filing W-2s is included | Not stated on the pages read | [Switching page](https://gusto.com/product/solutions/switch-providers) |
+| OnPay | Included in every plan | $10; printing them yourself is free | [Pricing](https://onpay.com/payroll/software/costs-pricing/), [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
+| Patriot Software (Full Service) | W-2s and year-end filings included; 1099 e-filing is optional | You print them, or give them electronically | [Pricing](https://www.patriotsoftware.com/pricing/) |
+| Paylocity | A yearly fee, no amount shown | Shipping is billed separately | [Promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/) |
+| Rippling | Filed, with digital copies | "A small fee", no amount shown | [Small businesses](https://www.rippling.com/solutions/small-businesses) |
+| Square Payroll | Included, as digital copies | $3 | [Pricing](https://squareup.com/us/en/payroll/pricing) |
+| SurePayroll | $50 a year plus $5 per form | Not stated | [Pricing](https://www.surepayroll.com/pricing) |
+| Toast Payroll | W-2s filed, with digital copies, if you used it the full year; whether the plan price covers them is not stated | $5 plus shipping, sent to you, not to your employees | [Billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [W-2 article](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) |
+| Wave Payroll | W-2s and 1099-NECs are made; its pages disagree on whether it files 1099s | Not stated | [Payroll](https://www.waveapps.com/payroll), [checklist](https://support.waveapps.com/hc/en-us/articles/360035504092) |
+
+<!--w2-forms-->
+
+QuickBooks Payroll is not in the table: its plan cards listed 1099 E-File when read on December 9, 2026, and the one year-end fee found on its pages is for filing after you cancel (below). Before you move, ask the new provider whether the plan price covers filing and copies for every person paid this year, contractors included, and what a mailed copy or a corrected form costs.
+
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
+## A yearly charge for year-end forms
+
+- **SurePayroll:** year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fee plus $5 per form. Source: [SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 22, 2026.
+- **ADP (RUN):** the pricing page says ADP creates and delivers W-2 and 1099 forms for an additional fee, and the packages page says fees also apply for year-end tax filings in the contractor bundle. No amount is shown. Sources: [ADP: RUN](https://www.adp.com/what-we-offer/products/run-powered-by-adp) and [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
+- **Paylocity:** its promotion terms show W-2 and 1099 year-end form fees are normally charged under an "Annual Fees" section of the order. No amount is shown. Source: [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+- **Justworks (Payroll only, billed through an accountant):** the wholesale bill does not cover year-end and quarter-end filing fees; their amount is not stated. Source: [Justworks help: Advisor Dashboard wholesale billing](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 22, 2026.
+- **Remote:** its terms list year-end close activities among payroll fees and put making and handing out Forms W-2 under an additional charge. No amount is shown. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 22, 2026.
+
+## Included in the plan price
+
+- **Gusto:** its switching page says it never charges extra fees for filing W-2s; its pricing page adds that it files Forms W-2 and 1099. Sources: [Gusto: switching](https://gusto.com/product/solutions/switch-providers) and [Gusto: pricing](https://gusto.com/product/pricing), read December 22, 2026.
+- **OnPay:** every plan includes W-2s, 1099s and year-end filings; only mailing costs extra (below). Source: [OnPay: pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
+- **Patriot Software (Full Service Payroll):** files W-2 and W-3 data at year-end at no additional fee. Basic Payroll leaves filing to the customer, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 22, 2026.
+- **Square Payroll:** generates a W-2 or 1099-NEC for each person paid and files federal and state forms at no additional charge; digital delivery is included. Source: [Square help: federal tax filings](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 22, 2026.
+- **Buddy Punch:** electronic W-2s and 1099s are free. Source: [Buddy Punch help: W-2s and 1099s](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 22, 2026.
+
+## Printing and mailing each form
+
+- **Square Payroll:** $3 per mailed W-2 or 1099, charged once a year. Source: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
+- **Buddy Punch:** $4.99 per user for printed and mailed W-2s and 1099s. Under that fee its schedule says workers who left ("terminated users") are required to receive a mailed copy. Sources: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) and [W-2s and 1099s](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 22, 2026.
+- **Toast Payroll:** $5 per printed W-2 plus standard shipping, in one package to your business; Toast cannot ship them to employees. Correcting a W-2 for a wrong Social Security number, wage or tax amount is $250 per request (as of February 2026). Its billing page says a contract may override its fees. Sources: [Toast support: the W-2 article](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) and [invoice and billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 22, 2026.
+- **OnPay:** $10 per mailed form; printing them yourself is free. Source: [OnPay help: 2026 year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 12, 2026.
+- **Rippling:** printing and mailing W-2s or 1099s costs "a small fee"; the amount is not stated. Source: [Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 22, 2026.
+
+## If you leave before December 31 and the old provider still files
+
+This is the case that matters when switching in the last weeks of the year.
+
+- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If you are switching to a new payroll provider, Gusto charges no filing fee and files nothing more: the new provider handles all filing. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 22, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. Intuit's cancel steps, in order, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+- **Buddy Punch:** $300 for "tax returns filed for employers no longer using the service", charged if payroll ends before year-end and Buddy Punch must still file year-end taxes. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 22, 2026.
+- **Patriot Software:** if Patriot keeps handling taxes after you cancel Full Service Payroll, it charges the existing base price for each further month upfront, and through year-end the rest of the year is billed upfront. Source: [Patriot help: cancel an account](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 22, 2026.
+- **Paychex (HR PEO only):** if the client is not active through December 31, Paychex may charge a W-2 fee for each W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 22, 2026.
+- **TriNet (HR Platform and HR Plus payroll, not the PEO):** W-2s and year-end filings are handed over only after all fees owed to TriNet are paid. Source: [TriNet: Master Subscription Agreement](https://www.trinet.com/legal/msa), read December 22, 2026.
+
+## Offers that waive the fee for one year
+
+- **Paylocity:** free W-2s for 12 months when payroll starts by December 31, 2026; "free W-2s" means standard W-2 processing fees are waived for the first tax year, and shipping of paper forms and W-2c corrections are billed separately. Source: [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+- **SurePayroll:** its December 1 to 31, 2026 promotion includes free 2026 W-2s for full-service payroll only; the same terms say the free months exclude year-end fees. Source: [SurePayroll: promotion terms](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
+- **ADP:** its 6 months free offer cannot be combined with other promotions "except free 2026 W2s when available". Source: [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
+
+Every offer with its full terms is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
+
+## Providers whose pages named no year-end form fee
+
+Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
+
+## Does my payroll company charge extra for a bonus payroll, and how do I run one by December 31? {#bonus-payroll}
+
+Nine of the 13 payroll companies below say on their own pages that an extra run for a bonus costs nothing more: Buddy Punch, Gusto, OnPay, Patriot, QuickBooks, Rippling, Square, SurePayroll and, for now, Toast. Paylocity says it does not bill by the run. ADP's RUN charges a fee, amount not shown; Paychex and Paycor name no price.
+
+| Payroll company | An extra (off-cycle) run, by its own page | The bonus run in its software |
+|---|---|---|
+| ADP (RUN) | [Fees apply](https://sbshrs.adpinfo.com/getting-started-with-adp) and [rise with frequency](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages); no amount shown | [Pay a Bonus](https://sbshrs.adpinfo.com/getting-started-with-adp) |
+| Buddy Punch | [No additional fees](https://docs.buddypunch.com/en/articles/10318124-what-s-included-in-buddy-punch-payroll), however often you run | [Off-cycle payroll](https://docs.buddypunch.com/en/articles/6628324-how-to-run-an-off-cycle-payroll) |
+| Gusto | [No extra fee for a bonus run](https://support.gusto.com/article/999946501000000/extra-pay-payroll-for-admins-aka-bonus-payroll) | [Extra pay payroll](https://support.gusto.com/article/999946501000000/extra-pay-payroll-for-admins-aka-bonus-payroll) |
+| OnPay | [No additional charge per pay run](https://onpay.com/payroll/software/costs-pricing/) | Bonus pay run, linked from its [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
+| Patriot Software | [No charge for extra payrolls](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) | [Off-schedule payroll](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) |
+| Paychex | [Names no price](https://www.paychex.com/payroll/compare-payroll-solutions); "unlimited" processing, but the bill depends on payroll frequency | [Separate payroll](https://go.paychex.com/tax-filing), added as a new pay period |
+| Paycor | [Names no price](https://www.paycor.com/plans-pricing/small-business/); no limit on runs. Reopening closed 2026 books costs [at least $750](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) | Off-cycle payrun; no how-to found |
+| Paylocity | [By employee and month, not by run](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) | Not read |
+| QuickBooks Payroll | [Bonus runs included](https://quickbooks.intuit.com/compare/quickbooks-vs-adp/) in Workforce, its online payroll | [Bonus only](https://quickbooks.intuit.com/learn-support/en-us/help-article/special-payroll/pay-employee-bonus/L1wtTcHJN_US_en_US), under Run payroll |
+| Rippling | [No extra cost](https://www.rippling.com/blog/rippling-payroll-review) in the United States | [Off-cycle pay run](https://www.rippling.com/ai-use-cases/run-off-cycle-pay-runs-on-demand) |
+| Square Payroll | [No extra cost](https://squareup.com/us/en/payroll) with full-service payroll | [Off-cycle payment](https://squareup.com/help/us/en/article/5808-off-cycle-payroll-payments), type Bonus Pay |
+| SurePayroll | [No extra charge](https://www.surepayroll.com/resources/terminology/off-cycle-payroll) | [Off-cycle payroll](https://www.surepayroll.com/resources/terminology/off-cycle-payroll) |
+| Toast Payroll | [No fee at this time; typically $50](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) | [Off-cycle](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls), under One time payment |
+
+<!--slim-->
+
+Read December 23, 2026 (Paylocity and OnPay's year-end dates December 12). A to Z, not a ranking. Justworks and Wave are missing: their help centers are closed to our programs.
+
+**Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2026](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
+
+**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)). The last day to send it, by company, is in [our table](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Toast's off-cycle runs need longer than its regular ones: [four business days](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) if paid through Toast, so by our count the last moment for 2026 is December 24, 4:20 PM CST, if Toast works that day.
+
+Listed monthly prices for your number of people: [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
+## Do I need a TCC to file Form 1099-NEC for 2026? {#tcc}
+
+Only if you send the forms to the IRS electronically yourself. The Transmitter Control Code (TCC) is the sender's code. Nobody can send 1099s electronically at the moment: since December 7, 2026 the IRS takes none in IRIS, its filing system, while it prepares the new season. It will announce the opening day later ([IRS status page](https://www.irs.gov/filing/iris-operational-status), read December 23, 2026). Forms W-2 are not affected: they go to the Social Security Administration. For 2026 a 1099-NEC is generally needed for a contractor paid $2,000 or more ([IRS instructions](https://www.irs.gov/instructions/i1099mec)).
+
+| How your 1099s reach the IRS | A code of your own? |
+|---|---|
+| A payroll or filing company, or its online software, sends them for you | No. It is the "transmitter" and needs the code itself ([IRS Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)) |
+| You send them, in the free IRIS portal or with software that sends under your own code | Yes, an IRIS code for that way of sending: the portal's and the software's are separate ([Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)). With software you also need an API Client ID from the IRS and have to pass its test yourself first ([IRS answers](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)). A code from FIRE, the old system, does not work ([IRS: FIRE](https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire)) |
+| On paper | No. Paper is open to those who file fewer than 10 forms a year; W-2s, 1099s and almost all other information returns count together ([IRS Topic 801](https://www.irs.gov/taxtopics/tc801)) |
+
+- **How long the code takes:** within 48 hours or up to 45 days ([IRS answers, January 14, 2026](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)); its guide says that a typical application is processed within 45 business days (Publication 5903). Form 1099-NEC is due on Monday, February 1, 2027 ([IRS Publication 509](https://www.irs.gov/publications/p509)). 45 days before that was December 18, so a code asked for now may come too late.
+- **Three other ways** the IRS named in [January 2024](https://content.govdelivery.com/accounts/USIRS/bulletins/3872dcf) for those whose code might come late: let a company send the forms; ask for more time with a signed paper Form 8809, from January 1 until the due date (for Form 1099-NEC it is not automatic: one of the conditions on the form has to apply to you); or ask with Form 8508 to file on paper, which should go in at least 45 days before the due date ([IRS Topic 803](https://www.irs.gov/taxtopics/tc803)). By our count that was December 18 too: ask the IRS before you rely on it.
+- **What to ask a new payroll company:** does it send 1099s for contractors you paid outside its payroll in 2026, do you have to start the filing yourself, does it file with your state too, and by which day does it need the amounts? What each one says about year-end forms is in [the table above](#included); some rows name only W-2s. They wait for the IRS too: Patriot writes that its 1099 e-filing opens once IRIS does ([help page](https://help.patriotsoftware.com/en/articles/15385161-how-to-create-file-and-post-1099-forms), read December 23, 2026).
+
+## Who should not switch now
+
+- An employer leaving a provider before December 31 that has not asked it, in writing, whether it will file the year's W-2s and what that costs.
+- An employer counting on a "free W-2s" offer whose payroll will not start by the offer's date.
+- Anyone unsure which provider files the forms for the year of the switch: ask your accountant first.
+
+## Quick answers
+
+### Do payroll companies charge for W-2s?
+
+Some do. On December 22, 2026, SurePayroll billed $50 plus $5 per form once a year, ADP and Paylocity named a separate fee without an amount, and Gusto, OnPay, Patriot Software (Full Service), Square Payroll and Buddy Punch said year-end W-2s are included, with a fee only for mailed copies at some of them. Each source is linked above.
+
+### What are typical fees for W-2 and 1099 forms at a payroll provider?
+
+On the pages read December 22, 2026, SurePayroll's was the one priced yearly charge: $50 plus $5 per form. A paper copy by mail was $3 at Square Payroll, $4.99 at Buddy Punch and $10 at OnPay; Toast Payroll prints them for $5 each plus shipping and sends them to you. ADP and Paylocity charge a fee without showing it.
+
+### Will my old payroll provider charge me to file W-2s if I switch in December?
+
+It can. QuickBooks Payroll named $150 and Buddy Punch $300. When you leave Gusto for a new provider, Gusto charges no filing fee and stops filing; the new provider files the W-2s. Asked to keep filing after the account closes, it named $100 for federal forms, $100 per state and $5 per W-2. Ask your current provider in writing before you set the date.
+
+## Sources
+
+- [SurePayroll: pricing](https://www.surepayroll.com/pricing)
+- [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
+- [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US)
+- [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule)
+- [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
 
 # What questions do I ask when switching payroll providers?
 
@@ -925,209 +1083,5 @@ Small-business page says onboarding can be done on your own or with an implement
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What is Paylocity's December 31 offer, and can I still switch in time?
-
-Source: https://payrollswitchguide.com/switch-to-paylocity-before-december-31/
-Checked: 2026-12-22
-Updated: 2026-12-23
-
-Paylocity's offer for a first payroll by December 31, 2026 is the second month of payroll free plus free W-2s for 12 months, for new clients with fewer than 100 employees ([Paylocity's offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026). A first payroll from January 1 to June 30, 2027 gets the free month without the free W-2s. This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-**Can it still be met?** Only Paylocity can say. The terms count the first payroll it runs, not the signature ([offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026), and its pages name no setup time for payroll alone; the timeline it prints is for a whole HR and payroll system and runs over months ([Paylocity's timeline](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 9, 2026). Before you sign, get the date of the first payroll in writing, and the offer itself written into the order form, quote or agreement; the terms ask for that. If the date falls in January, the current terms still give the free month, but not the free W-2s; Paylocity may change or end the offer. Other companies: [offers with an end date](https://payrollswitchguide.com/payroll-price-changes/#which-offers-have-an-end-date-coming-up).
-
-## What is Paylocity's December 31, 2026 offer?
-
-A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
-
-Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
-
-## How long does Paylocity say switching takes?
-
-Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Source: [paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 9, 2026.
-
-Not stated in the switching guide. It says only that switching is not hard and is often seamless when planned ahead. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-
-## Is there a stated January 1 deadline to sign up?
-
-Not stated. No sign-up cutoff for a January 1 start is given. The guide says end of year or end of quarter is the best time and that year-end gives a fresh start. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-
-Not stated. Related date only: the current small-business offer's Phase 1 needs the first payroll to be implemented between October 1 and December 31, 2026. This is an offer window, not a stated Jan 1 readiness deadline. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
-
-## What data does Paylocity say it needs to switch?
-
-From the old provider: legal name, business type and address; payroll records (employee data, payroll register reports, payroll tax returns, pay stubs); employee information; Federal EIN; state unemployment and insurance number; W-2 forms; voided check. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-
-For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who does the setup?
-
-Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), read December 9, 2026.
-
-Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. Source: [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 9, 2026.
-
-The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
-
-## What about switching mid-December?
-
-Says you can change at any point. End of quarter means the new provider processes and files the new quarter's taxes but history must still be transferred. Mid-year is described as workable but needs data migration. Mid-quarter is not addressed. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-
-Small business payroll FAQ words it differently: better to switch mid-year, end of year, or end of quarter. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 9, 2026.
-
-## Who files W-2s and quarterly forms after the switch?
-
-Paylocity's tax service prepares and delivers W-2s and 1099-MISC forms and files federal and state unemployment returns. Promo terms show W-2/1099 year-end form fees are normally charged under an Annual Fees section of the order. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 9, 2026.
-
-Not stated. Does not say who files W-2s or quarterly forms for the switch year. It tells the customer to decide which company handles tax filings based on timing and to tell both providers. W-2 forms are on the list of items to request from the old provider. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-
-For more on quarterly and year-end filing responsibilities, see [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
-
-## Who should not switch now
-
-- A business that has not confirmed with Paylocity that its first payroll can be implemented by December 31, 2026 (the terms ask for that for the free W-2s; the free month also runs for a first payroll up to June 30, 2027).
-- A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
-
-For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
-
-## Quick answers
-
-### What is Paylocity's December 31, 2026 offer?
-
-A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-### How long does Paylocity say it takes to switch?
-
-Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Source: [paylocity.com/resources/learn/articles/hris-implementation](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 9, 2026.
-
-Not stated in the switching guide. It says only that switching is not hard and is often seamless when planned ahead. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-
-### Does Paylocity charge a setup fee when switching?
-
-Blog says Paylocity specialists handle the data extraction and changeover. HRIS article says implementation consultants are 100% internal and US-based. No setup price is published. Source: [paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/), read December 9, 2026.
-
-Elevate Implementation is a managed setup service: project management, pay data audit, pay and tax data export, dual maintenance of the old system, data validation, test payroll runs. Price not stated; whether it is an extra-cost add-on is not stated. Source: [paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/), read December 9, 2026.
-
-The new-client promotion terms list implementation fees and setup fees among charges the free month does not cover. No amounts are given, and the page does not say every client pays them. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
-
-## Sources
-
-- [Paylocity: small-business offer (Phase 1)](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/), December 2026
-- [Paylocity: offer terms and conditions](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), December 2026
-- [Paylocity: how to switch payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), December 2026
-- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
-
-[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# Can I switch to Rippling in time to start on January 1, 2027?
-
-Source: https://payrollswitchguide.com/switch-to-rippling-before-january-1/
-Checked: 2026-12-22
-
-On December 9, 2026, Rippling's own pages said setup takes as fast as two weeks and that most small businesses take one to three weeks, with no stated sign-up deadline for a January 1 start ([every reading, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)). Counted from December 23, 2026, the day this page was last built, January 1, 2027 is 9 calendar days away; against Rippling's own one to three weeks: Short end yes; long end no. The [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days to your own first payroll date. This page contains only what Rippling's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## How long does Rippling say setup takes?
-
-Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
-
-Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
-
-Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
-
-## Is there a Rippling deadline to sign up for a January 1 start?
-
-No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
-
-## Why starting on January 1 is simpler than switching mid-year
-
-Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
-
-Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
-
-Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 9, 2026.
-
-You can switch to Rippling at any time, including mid-year. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
-
-Best times: start of a new year (simplest) or start of a new quarter. Mid-year changes can cause complications, and using more than one vendor inside a single quarter makes pulling data and filing taxes messier. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
-
-A 2021 Rippling switch guide says that when you switch in the middle of a quarter, you tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; you then enter the unpaid tax liabilities in Rippling, which collects them and files the next quarterly documents. It also says to cancel the old service on time so it does not file duplicate or incomplete tax documents. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
-
-## What data does Rippling say it needs?
-
-New vendor may ask for: company name, structure and EIN; pay stubs or payroll journal for current, contractor and terminated staff; payroll tax returns, deposit dates and amounts; tax account numbers; a voided check; employee SSNs, W-2s, withholding, deductions, direct deposit details. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
-
-If moving mid-year you may also need to hand over payroll tax returns, copies of quarterly reports and copies of quarterly tax returns for the current year. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
-
-For a Jan. 1 start: a detailed payroll register from the old system through the final December payroll; YTD wages and taxes, deductions, garnishments, PTO balances and benefit elections, including former staff paid this year; state and local tax registrations moved or verified. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
-
-A 2021 Rippling switch guide lists what to have ready: access to the old payroll account, the EIN, the federal deposit schedule (monthly or semi-weekly), the federal filing form (941 or 944), the company bank account type, account and routing numbers with an image of a voided check or bank statement, state and local tax information, and an employee census. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
-
-For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
-
-## Who does the setup?
-
-A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
-
-Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
-
-## Who should not switch now
-
-- A business that has not asked Rippling whether setup can be done before its first January payday, and by what day that payroll has to be approved. January 1, 2027 is a bank holiday ([the dates by payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)).
-- A business mid-quarter with an open payroll tax notice or correction in progress.
-- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
-
-For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
-
-## Quick answers
-
-### Can I still switch to Rippling in time for a January 1, 2027 start?
-
-Rippling's implementation page said setup takes as fast as two weeks; most small businesses take one to three weeks. Counted from December 23, 2026, January 1, 2027 is 9 calendar days away; against one to three weeks: Short end yes; long end no. Rippling does not state a sign-up deadline for a January 1 start. Whether the timeline works depends on the business's size, the complexity of its setup and when it contacts Rippling.
-
-### Does Rippling charge to get set up?
-
-A Rippling Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run, free of charge. A consultative implementation service exists for complex or custom needs; its price is not stated. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
-
-Small businesses can self-serve with guided tools or get hands-on help from the team. For enterprise, Rippling manages payroll and HR data uploads under a project plan with predictable, fixed pricing (amount not stated). Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
-
-### Does switching to Rippling on January 1 mean I have to enter all my year-to-date payroll history?
-
-Rippling says it can import and analyze year-to-date payroll data from the previous provider to help move payroll, tax filings and employee information. No fee for this is stated. Source: [rippling.com/pricing](https://www.rippling.com/pricing), read December 9, 2026.
-
-Start on Jan. 1 and no prior-year wages (historical payroll data) need entering. Start at a new quarter and historical payroll data has to be transferred. Step 3 says many platforms upload the data for you, without saying what Rippling does. Source: [rippling.com/blog/essential-guide-switching-payroll-provi...](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), read December 9, 2026.
-
-Rippling's undated guide 'Modern Payroll Systems: Making the Smart Switch' says Rippling extracts the data from the previous provider and imports it, so a switch can start on any day of the year, and that its pay run comparison report sets the last paycheck from the old system beside the first one Rippling calculates, line by line. Source: [go.rippling.com/rs/345-FHM-674/images/rippling-making-the...](https://go.rippling.com/rs/345-FHM-674/images/rippling-making-the-smart-payroll-switch.pdf), read December 9, 2026.
-
-## Did Rippling complete your setup in time?
-
-If your business switched to Rippling for a January 1 start, we want to know how long it actually took. Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com) with the page address and what you found. We update this page from your answers.
-
-## Sources
-
-- [Rippling implementation](https://www.rippling.com/implementation), December 9, 2026
-- [Rippling for small businesses](https://www.rippling.com/solutions/small-businesses), December 9, 2026
-- [Rippling pricing](https://www.rippling.com/pricing), December 9, 2026
-- [Rippling essential guide to switching payroll](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), December 9, 2026
-- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
-
-The full HTML page at [https://payrollswitchguide.com/switch-to-rippling-before-january-1/](https://payrollswitchguide.com/switch-to-rippling-before-january-1/) has a disclosed Rippling referral link.
 
 This page is information, not tax, legal or payroll advice.

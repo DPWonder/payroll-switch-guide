@@ -29,6 +29,7 @@ Each page carries its dates with the provider's or the agency's own page and the
 - [Does my payroll company charge extra for a bonus payroll?](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll) 13 companies.
 - [How long does direct deposit take at each payroll company, and who offers next-day or same-day?](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed) 12 companies.
 - [Is my payroll company down today, and how do I still pay people?](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down) Nine public status pages, and the other ways to pay.
+- [Where do I enter my new 2027 unemployment (SUTA) rate in my payroll software?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027) Eleven products.
 - [Which payroll company is the fastest to set up?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) 11 companies.
 - [When do I cancel the old payroll company if the new one starts in January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel) By company.
 - [When is a payroll tax deposit due if the day is Christmas Day or New Year's Day?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits) The IRS's own days.

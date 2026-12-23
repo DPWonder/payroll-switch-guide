@@ -4,6 +4,194 @@
 
 The full text of 9 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
+# Is it too late to switch payroll providers before January 1, 2027?
+
+Source: https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/
+Checked: 2026-12-22
+Updated: 2026-12-23
+
+At some companies there is still time, if your first January payday is January 8 or later: by the times four of six payroll providers give, the whole setup has to start by December 23 or 24 for a payday on January 8 and by December 30 to January 4 for one on January 15. For the whole setup, their times run from under seven days ([Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read December 22, 2026) to four weeks ([SurePayroll's blog](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026); QuickBooks and Square give none.
+
+One step, your bank account, has a last day of its own: December 23 to 31 for January 8, December 29 to January 8 for January 15. [The table just below](#first-january-payday) has both days, company by company. January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own date, and [one table](#fastest-setup) puts the setup times of eleven companies side by side. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Can you still sign up with a new payroll company in time for the first January 2027 payday? {#first-january-payday}
+
+At some companies, yes. Counted on December 23, for the whole setup, from what the six companies' own pages say:
+
+- **Payday January 8:** OnPay (start by December 24) fits by the times its pages give; Gusto (December 24) fits if it takes no more than 2 weeks; Patriot (December 23) if it takes no more than 6 business days; SurePayroll (December 23) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
+- **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; Gusto (December 31) fits if it takes no more than 2 weeks; Patriot (December 31) if it takes no more than 6 business days; SurePayroll (December 30) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
+- **Payday Friday, January 1:** by the same count it is too late at all six, so that pay stays with the company you have now. The money comes on December 31 or January 4: [what nine companies do](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1).
+
+In the table below, **bank check** means that the company checks your business bank account (it is not a cashier's check): the date is the last day to start it. The second date is the last day to send payroll. "Passed": that day is over.
+
+| Provider | Payday Tuesday, January 5 | Payday Friday, January 8 | Payday Friday, January 15 | Times its own pages give |
+| --- | --- | --- | --- | --- |
+| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | Bank check by December 22 (passed), payroll by December 29 | Bank check by December 28, payroll by January 4 | Bank check by January 5, payroll by January 11 | Payroll sent 4 business days before payday, by 4 PM PT, for most new employers ([source](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto)). Bank test: 2-3 business days ([source](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers)) |
+| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | Bank check by December 21 (passed), payroll by December 29 | Bank check by December 24, payroll by January 4 | Bank check by January 4, payroll by January 11 | 2 or 4 business days, by 11:30 PM ET; OnPay sets which, so 4 is used here ([source](https://help.onpay.com/hc/en-us/articles/46752598130075-Payroll-processing-turnaround)). Bank test 1-2 business days ([source](https://help.onpay.com/hc/en-us/articles/115002838243-Verify-your-bank-account-using-Plaid)), then 1-2 to set up direct deposit ([source](https://help.onpay.com/hc/en-us/articles/204616589-Setting-up-direct-deposit)) |
+| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | Apply by December 16 (passed; 7-day review) or December 18 (passed; 5-day); payroll by December 29 | Apply by December 21 (passed; 7-day review) or December 23 (5-day); payroll by January 4 | Apply by December 29 (7-day review) or December 31 (5-day); payroll by January 11 | 4 banking days for every new direct deposit customer, by 8 PM ET. Its review of the direct deposit application takes 5-7 business days, often less ([source](https://help.patriotsoftware.com/en/articles/15383302-how-to-set-up-direct-deposit-in-payroll)). A bank that cannot be linked instantly adds up to 3 banking days, not counted here ([source](https://help.patriotsoftware.com/en/articles/15383324-how-to-manually-verify-a-business-bank-account-with-test-pennies)) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | Bank check by December 22 (passed), payroll by December 28 | Bank check by December 28, payroll by December 31 | Bank check by January 5, payroll by January 8 | 2 or 5 banking days by 5 PM PT, faster on higher plans; the page does not say which a new customer gets, so 5 is used here ([source](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US)). Bank test: up to 2 business days ([source](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US)) |
+| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | Bank check by December 23, payroll by December 29 | Bank check by December 29, payroll by January 4 | Bank check by January 6, payroll by January 11 | 4 business days until two-day payroll is approved ([source](https://squareup.com/help/us/en/article/6456-two-day-payroll)), by 8 PM PT ([source](https://squareup.com/help/us/en/article/5855-run-payroll)). Bank test: 1-2 business days ([source](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll)) |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Bank check by December 28, payroll by December 31 | Bank check by December 31, payroll by January 6 | Bank check by January 8, payroll by January 13 | At least 2 business days; no hour given ([source](https://www.surepayroll.com/resources/terminology/direct-deposit)). Bank test at some banks: 1-2 business days ([source](https://www.surepayroll.com/resources/article/set-up-payroll-account)). On its No Tax Filing plan, with 4-day processing, both go two business days earlier ([source](https://www.surepayroll.com/compare-switch)) |
+
+At Patriot the first step is the application for direct deposit. **If that day has passed:** Gusto, OnPay, QuickBooks and Square also describe an instant bank link, which skips the bank test. The dates shown for Patriot already assume one.
+
+**The old provider's last 2026 payroll** has its own last day, December 22 to 31 where a day is given: [the last day by provider, from 12 providers' own pages](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
+
+**No payroll at all yet in 2026,** for example for the owner of an S corporation: [who can still be paid by December 31, and how](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/#by-december-31).
+
+**What each of the six charges:** the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) works out their listed prices for the number of people paid.
+
+All pages in the table were read December 21, 2026. Providers A to Z; this is a list, not a ranking. How the dates are counted: back from the payday, with weekends, December 25 and January 1 left out, at the longest time each page gives (Patriot's shorter review is shown too), and with the bank check or review finished the business day before payroll is due. Gusto, January 8: four business days back is January 4; the bank check has to be done by December 31; three business days before that is December 28. If a provider shows an earlier date in its own account, that date counts.
+
+A payday on January 1 is different. January 1, 2027 is a Friday and a Federal Reserve holiday ([Federal Reserve holiday schedule](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 21, 2026), so direct deposit does not arrive that day. OnPay's help page tells the employer to change a January 1 check date to Thursday, December 31 ([OnPay's New Year's Day article](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), read December 21, 2026), and Paychex says a payroll moved to December 31 counts toward 2026 Forms W-2 ([Paychex's 2027 payroll calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar), read December 21, 2026). The first payday of 2027 is then the one after it. Gusto moves such a payday to December 31 by itself, and Paycor's table moves it to January 4: [what nine companies do with it](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1).
+
+**Which date counts?** The earlier one. The table gives the latest day for the bank setup and the payroll itself. Company, tax account and employee details have to be in by then too (some states' unemployment sites are closed to employers for now: [which ones](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)), and four of the six give a time for all of it: Gusto under seven days on its switching page, two weeks on its offer page and two to six weeks for most companies in its [glossary](https://gusto.com/resources/glossary/payroll-provider) (read December 23), OnPay a first payday at least one week away, Patriot a few days or weeks, SurePayroll two to four weeks (the last two as general advice, not as a promise about their own service). QuickBooks and Square give none; QuickBooks' blog says to plan at least one month ahead. If a provider's time is longer than the days left, only that provider can confirm that your payday still works; ask for it in writing. [The January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) sets every provider's figure, with its source, against the next January payday.
+
+ADP, Paychex and Rippling are not in the table, because the pages read give no bank check time for a new customer. ADP's RUN guide does give the payroll itself a deadline: 5 PM ET (4:45 PM PT for clients on Pacific time) on the business day before the check date ([ADP's RUN support guide](https://sbshrs.adpinfo.com/getting-started-with-adp), read December 22, 2026). Paychex's 2021 year-end guide asks clients with direct deposit to report payroll at least two banking days before the check date during the holidays ([Paychex's 2021 year-end guide](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf), read December 22, 2026); its payroll demonstration of October 2025 recommends two days as well ([demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), read December 22, 2026). The Rippling pages read give none. Ask for both dates in writing, for your own first payday.
+
+**If the date has passed,** two other routes appear on the providers' pages. One is paper checks: QuickBooks names them for a missed direct deposit cutoff ([QuickBooks on holidays](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US), read December 21, 2026). The other is to run the first January payroll with the old provider and [switch later in the first quarter](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/); the new provider then needs the pay history since January 1, and the IRS says Form 941 is filed only once for each quarter, so the two providers have to agree who files it.
+
+**What a January first payroll changes.** The old provider still runs your last 2026 payroll, bonuses included ([the last day for it, by provider](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll)), and [the day you cancel it](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel) can decide who files the year's forms. Wages paid in 2026 go on 2026 Forms W-2, and wages paid in 2027 on 2027 forms, whatever weeks they were earned in ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 21, 2026). October to December wages go on the fourth-quarter Form 941, and the first 2027 payroll starts a new one, due April 30 ([IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941), read December 21, 2026). Rippling, Square and SurePayroll each say a start with the first January payroll means last year's pay history does not have to be moved ([Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Square](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 21, 2026). A first payroll in December does need it.
+
+## Which payroll company is the fastest to set up, and can I still switch between Christmas and New Year? {#fastest-setup}
+
+Seven of the eleven companies below name a time for their own service. Counted in days, the shortest is 2, at ADP, for "some customers"; most switch in a few days, others in a few weeks ([ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 23, 2026). Justworks named as few as 2 business days for payroll alone when [its page](https://www.justworks.com/platform/payroll) was read on December 7, 2026; a company that has already paid people first sends [pay history reports](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports), 6-15 business days before its first payroll there. These are their figures, not dates for your business.
+
+You can still start between Christmas and New Year, but December 24 to January 3 has only five [banking days](https://www.federalreserve.gov/aboutthefed/k8.htm) (December 24, 28, 29, 30 and 31). If the rest is ready, a bank check begun by Monday, December 28 (at Patriot, the direct deposit application with an instant bank link) is in time for a payday on January 15 at all six companies in the table by payday, on January 8 at Gusto, QuickBooks, Square and SurePayroll, and on January 5 at SurePayroll (Full-Service plan). The last days for Gusto, OnPay, Patriot, QuickBooks, Square and SurePayroll: [the table by payday](#first-january-payday).
+
+| Company | Setup time its page gives | Bank account check, business days | Payroll sent before payday, business days |
+|---|---|---|---|
+| ADP | [2 days for some, a few days for most, a few weeks for others](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp) | Gives none | [1](https://sbshrs.adpinfo.com/getting-started-with-adp) (RUN) |
+| Gusto | [Less than 7 days](https://gusto.com/product/solutions/switch-providers) (2023 customer survey); [2 weeks](https://gusto.com/go/limited-time-migration) on its offer page; in general [2-6 weeks](https://gusto.com/resources/glossary/payroll-provider) | [Instant, or 2-3](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers) | [4](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) for most new employers |
+| Justworks | [As few as 2 business days](https://www.justworks.com/platform/payroll) (payroll only); for a company that has paid people, [reports](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports) 6-15 business days before the first payroll | [Instant, or 24-48 business hours](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist) | [4; 2 with the instant check](https://help.justworks.com/hc/en-us/articles/25284327736347-Justworks-Payroll-Onboarding-Checklist) |
+| OnPay | Setup ["takes a few minutes"](https://onpay.com/payroll/software/payroll-software-and-free-setup/); recommends a first payday [at least a week away](https://help.onpay.com/hc/en-us/articles/210047546-Company-Basics) | [Instant, or 1-2](https://help.onpay.com/hc/en-us/articles/115002838243-Verify-your-bank-account-using-Plaid); then [1-2](https://help.onpay.com/hc/en-us/articles/204616589-Setting-up-direct-deposit) for direct deposit | [2 or 4](https://help.onpay.com/hc/en-us/articles/46752598130075-Payroll-processing-turnaround); OnPay sets which |
+| Patriot | In general [a few days or weeks](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/) | [Instant](https://help.patriotsoftware.com/en/articles/15383302-how-to-set-up-direct-deposit-in-payroll), or [up to 3](https://help.patriotsoftware.com/en/articles/15383324-how-to-manually-verify-a-business-bank-account-with-test-pennies); direct deposit review [5-7, typically sooner](https://help.patriotsoftware.com/en/articles/15383302-how-to-set-up-direct-deposit-in-payroll) | [4](https://help.patriotsoftware.com/en/articles/15383302-how-to-set-up-direct-deposit-in-payroll) |
+| Paychex | [About 1-2 weeks](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex); in general [2 business days to a few weeks](https://www.paychex.com/payroll/switch-payroll-companies) | Gives none | [At least 2](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf) during the holidays (2021 guide) |
+| QuickBooks Payroll | Gives none; in general [at least a month ahead](https://quickbooks.intuit.com/r/payroll/switching-providers/) | [Instant, or up to 2](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US) | [2 or 5](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US); its page does not say which for new customers |
+| Rippling | [1-3 weeks](https://www.rippling.com/solutions/small-businesses) for most small businesses | Gives none | Gives none |
+| Square Payroll | Gives none | [Instant, or 1-2](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) | [4](https://squareup.com/help/us/en/article/6456-two-day-payroll) at first |
+| SurePayroll | ["Days, not weeks"](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end) for most mid-year switches; in general [2-4 weeks](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) | [1-2](https://www.surepayroll.com/resources/article/set-up-payroll-account) at some banks | [At least 2](https://www.surepayroll.com/resources/terminology/direct-deposit); [4](https://www.surepayroll.com/compare-switch) on its No Tax Filing plan |
+| Wave | Gives none; [application review](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave) about 1-2 business days | Gives none | [About 3](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit), approved before 3 PM ET |
+
+A to Z, not a ranking. "Gives none": the pages read name no time for its own service. "In general": said of any switch, not of its own service. Banking days are shown as business days. Read December 23, 2026; Justworks December 7 and 12, OnPay's help pages and Wave December 18 to 22, Paychex's 1-2 weeks December 22.
+
+- **Faster:** an instant bank link, no test deposit. [Patriot](https://help.patriotsoftware.com/en/articles/15383324-how-to-manually-verify-a-business-bank-account-with-test-pennies) cannot link Chase, US Bank and PNC that way.
+- **Can be faster:** a first payroll paid in January, with less pay history to carry over ([ADP](https://www.adp.com/knowledge/products/run/implementation/switching-to-run)).
+- **Slower:** a missing state tax number. Some states take one to two weeks, and [SurePayroll](https://www.surepayroll.com/resources/article/set-up-payroll-account) says to confirm it before connecting the bank account; some states' unemployment sites are closed to employers for now ([which ones](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)).
+- **After the start:** how fast the direct deposit is, [12 companies side by side](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed).
+
+## FreshBooks Payroll was offline from December 17 to 20: is it too late to move before January? {#freshbooks-payroll}
+
+The last days to start the whole setup are in [the list above the table](#first-january-payday), counted from the new company's own times. FreshBooks' status page names FreshBooks Payroll among the parts hit by an outage that began on Thursday, December 17, 2026. Customers could log in again on Sunday, December 20, at 9:32 AM Eastern time, and at 5:53 PM FreshBooks called its core services fully operational. It names a security threat aimed at its system and says that it isolated its systems as a precaution. On December 20 it had no indication that information in customers' accounts was impacted, and its investigation was still going on ([FreshBooks status page](https://status.freshbooks.com/incidents/dt5v35rvyq3f), read December 23, 2026).
+
+Two questions for FreshBooks before leaving: who files the returns for October to December and the 2026 W-2s, and until when the payroll reports can be downloaded. The list to ask for: [what reports do I need from my old payroll provider](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/). Who files after a switch: [company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). FreshBooks Payroll was launched on Gusto's payroll technology ([CPA Practice Advisor, January 9, 2024](https://www.cpapracticeadvisor.com/2024/01/09/freshbooks-adds-gusto-payroll-into-bookkeeping-solution/99896/), read December 23, 2026), so an employer that looks at Gusto itself can ask both whether the payroll records move over.
+
+## Is my payroll company open on Christmas Eve? ADP, Gusto, Paychex, QuickBooks and five others {#holiday-hours}
+
+Of these nine, only Patriot names December 24 as a day it is closed, and none names December 31. On December 25 and January 1 Patriot, Paycor, Paychex's offices and Gusto's phone line are closed. ADP says the phone line for RUN answers day and night, holidays included. OnPay, QuickBooks, Square and SurePayroll say nothing about the holidays on the pages read ("No word" in the table). All were read December 23, 2026. If its software is down: [status pages and other ways to pay people](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down).
+
+| Company | Dec 24 | Dec 25, Jan 1 | Usual hours |
+|---|---|---|---|
+| ADP (RUN) | Phone open | Phone open; [its calendar](https://www.adp.com/-/media/adp/resourcehub/pdf/2025-and-2026-payroll-calendar.pdf) says ADP is closed on Dec 25 | Phone 24/7; chat Mon to Fri, 7:30 AM to 10 PM ET ([support](https://www.adp.com/knowledge/products/run/about/customer-support)) |
+| Gusto | Not on its holiday list | Phone closed, [chat and email open](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) | Chat and calls Mon to Fri, 5 AM to 5 PM PT; chat Sat and Sun to 3 PM ([contact](https://support.gusto.com/article/115266364100000/contact-gusto-support)) |
+| OnPay | No word | No word | Mon to Fri, 9 AM to 8 PM ET ([contact](https://onpay.com/about-us/contact/)) |
+| Patriot | Closed | Closed | Mon to Fri, 9 AM to 7 PM ET ([hours](https://help.patriotsoftware.com/en/articles/15383649-patriot-software-hours-and-holidays)) |
+| Paychex | Not on [its list of closing days](https://go.paychex.com/tax-filing) | Offices closed; [service center for an emergency](https://www.paychex.com/sites/default/files/2025-09/2026_payroll_calendar.pdf) | None named for payroll ([support](https://www.paychex.com/support/client-support)) |
+| Paycor | Not on [its list of closing days](https://www.paycor.com/year-end/) | Closed | Payroll phone Mon to Fri, 8 AM to 8 PM ET ([contact](https://www.paycor.com/customer-hub/)) |
+| QuickBooks Payroll | No word | No word | Mon to Fri, 6 AM to 6 PM PT; Premium and Elite 5 AM to 7 PM, Sat and Sun 6 AM to 3 PM ([help](https://quickbooks.intuit.com/learn-support/en-us/help-article/customer-relationship/help-quickbooks-products-services/L2f6qs6An_US_en_US)) |
+| Square Payroll | No word | No word | Mon to Fri, 6 AM to 6 PM PT ([pricing page](https://squareup.com/us/en/payroll/pricing)) |
+| SurePayroll | No word | No word | Mon to Fri, 8 AM to 7 PM CT ([contact](https://www.surepayroll.com/contact-us)) |
+
+<!--slim-->
+
+A phone line that answers moves no money. December 25 and January 1 are bank holidays, December 24 and 31 are not ([Federal Reserve](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 21, 2026): [the last day to send a 2026 payroll, company by company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
+
+**Starting with a new company this week:** ADP's line for new customers is open day and night, every day. For theirs QuickBooks names Monday to Friday, 5 AM to 6 PM PT, OnPay 9 AM to 8 PM ET and SurePayroll 7 AM to 6 PM CT, all three without a word on the holidays.
+
+## What Rippling says about setup time
+
+Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
+
+Most small businesses take 1-3 weeks to set up Rippling, with about 3 calls of 30 minutes to an hour with an Implementation Manager. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
+
+Blog lays out an eight-week plan from kickoff to a Jan. 1 go-live. A quoted customer says it took just under 10 weeks, maybe eight, after sign-off. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+Rippling's full year-end answer, with its own setup data: [Can I switch to Rippling in time for January 1, 2027?](https://payrollswitchguide.com/switch-to-rippling-before-january-1/)
+
+## What Gusto says about setup time
+
+Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 22, 2026.
+
+Offer page: 'Switch within 2 weeks', with a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup, review and test payrolls; Day 14 ready, 'Your team gets paid'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
+
+Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 21, 2026.
+
+Its general guide says that switching payroll usually takes two to six weeks, whichever company it is ([Gusto's guide](https://gusto.com/resources/articles/payroll/how-switch-payroll-providers), March 20, 2026, read December 23).
+
+Gusto's pages read state no sign-up cutoff for a January 1 start. January 31, 2027 is the last day of its free migration support offer, not a start deadline: [Can I switch to Gusto before January 31, 2027?](https://payrollswitchguide.com/switch-to-gusto-before-january-31/)
+
+## What ADP says about setup time
+
+Most businesses can switch in just a few days. FAQ: some customers are up and running within 2 days, others choose to transition over a few weeks. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
+
+Many businesses can get up and running in just a few days; more complex setups, such as switching mid-year or mid-quarter, may take a few weeks. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
+
+Accountant-facing page: some customers up and running the same day, others move over a period of weeks; services beyond payroll may take longer. Depends on how quickly the required data can be accessed. Source: [adp.com/who-we-serve/by-partner/accountants/switching-to-adp](https://www.adp.com/who-we-serve/by-partner/accountants/switching-to-adp), read December 12, 2026.
+
+ADP's pages read state no cutoff for a January 1 start. December 24, 2026 is the end of an offer (up to 6 months free for a business that signs and starts by then, per its terms page), not a start deadline: [What is ADP's December 24, 2026 offer deadline, and can I still switch in time?](https://payrollswitchguide.com/switch-to-adp-before-december-24/)
+
+## What SurePayroll says about setup time
+
+Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+Not stated. No fixed cutoff date stated. Says to work backward from the first January payday and its payroll submission deadline (likely several business days before payday). Starting in October gives more room, but October 'is not a hard deadline'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+SurePayroll's December 31, 2026 offer and what a business needs to meet it: [SurePayroll's December 31 deadline](https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/)
+
+## Who should not switch now
+
+- An employer planning to close its old account before the last 2026 payroll has been paid. The new account can be set up while the old provider finishes the year: SurePayroll's year-end article describes exactly that handoff ([SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 21, 2026).
+- An employer who has not asked the new provider for its own stated year-end deadline or any setup appointment the provider requires.
+- An employer whose first payroll with the new provider would be paid in December: the 2026 pay history then has to move too, and both providers' payrolls fall in one fourth-quarter Form 941. Ask your accountant first.
+
+## Quick answers
+
+### Does Rippling state a cutoff date for a January 1 start?
+
+No Rippling sign-up deadline for a Jan. 1 start is stated. The blog (written for a 2026 start) says the latest you can begin its eight-week plan is late October, the best window is spring to early fall, and late Q4 cutovers are risky. Source: [rippling.com/blog/hr-system-switch-survival-guide](https://www.rippling.com/blog/hr-system-switch-survival-guide), read December 9, 2026.
+
+### Does ADP state a cutoff date for a January 1 start?
+
+Not stated: no January 1 cutoff or year-end deadline. The article says there is no single best time to switch; businesses can switch at the start of a year, a quarter, or mid-year with the right payroll information. Source: [adp.com/knowledge/products/run/implementation/switching-t...](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 12, 2026.
+
+Not stated: FAQ says ADP can support a move at any time; some businesses prefer the start of a quarter or year. No date given. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 12, 2026.
+
+### Can you switch payroll mid-year?
+
+Allowed at any time. Prior provider files completed quarters; Gusto files from the quarter containing the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Example given: join May 7, old provider files Q1, Gusto files Q2. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026.
+
+If you switch mid-quarter, the old provider should refund state/local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter; Gusto then collects and pays them. For prior quarters Gusto did not handle it can only debit FUTA, and it cannot amend filings it did not make. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 12, 2026.
+
+## Sources
+
+- [Rippling: setup time and switching guide](https://www.rippling.com) (read December 9, 2026)
+- [Gusto: switching page](https://gusto.com/product/solutions/switch-providers) (read December 22, 2026)
+- [ADP: setup and switching FAQ](https://www.adp.com) (read December 12, 2026)
+- [SurePayroll: switching guide](https://www.surepayroll.com) (read December 9, 2026)
+- [All readings, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # Is there free payroll software?
 
 Source: https://payrollswitchguide.com/is-there-free-payroll-software/
@@ -941,163 +1129,5 @@ Publication 15 explains how the schedule follows from the taxes reported in the 
 - [Every provider reading on this site, with each provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# What do payroll providers charge for year-end W-2s and 1099s?
-
-Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
-Checked: 2026-12-22
-Updated: 2026-12-23
-
-On December 22, 2026, SurePayroll's pricing page put its year-end W-2 and 1099-NEC forms at $50 a year plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 22, 2026). Gusto, OnPay, Patriot Software (Full Service Payroll), Square Payroll and Buddy Punch say on their own pages that year-end W-2s are included, and where a page prices a paper copy sent by mail it is $3 to $10.
-
-The fee for year-end forms is easy to miss because it is rarely on the plan card. It shows up in four places: a yearly year-end charge, a charge for printing and mailing each form, a charge when you leave a provider before December 31 and still need it to file, and an offer that waives the fee for one year. This page lists what each provider's own pages said in each of those places, with the date read and a link. It does not compare the totals for a business, which depend on headcount, plan and contract. It is information, not tax, legal or payroll advice; ask your accountant about your own case. Who files the forms after a switch, rather than what they cost, is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-
-## Which payroll services include W-2s and 1099s in their price? {#included}
-
-A to Z, from each provider's own page, read December 22, 2026 (OnPay's year-end dates: December 12; Wave's checklist: December 4):
-
-| Provider | Year-end W-2s and 1099s | Paper copy by mail, each | Source |
-|---|---|---|---|
-| ADP (RUN) | Extra fee, no amount shown | Not shown | [Plans](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) |
-| Buddy Punch | Included, as electronic copies | $4.99; required for workers who left | [Fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) |
-| Gusto | Filing W-2s is included | Not stated on the pages read | [Switching page](https://gusto.com/product/solutions/switch-providers) |
-| OnPay | Included in every plan | $10; printing them yourself is free | [Pricing](https://onpay.com/payroll/software/costs-pricing/), [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
-| Patriot Software (Full Service) | W-2s and year-end filings included; 1099 e-filing is optional | You print them, or give them electronically | [Pricing](https://www.patriotsoftware.com/pricing/) |
-| Paylocity | A yearly fee, no amount shown | Shipping is billed separately | [Promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/) |
-| Rippling | Filed, with digital copies | "A small fee", no amount shown | [Small businesses](https://www.rippling.com/solutions/small-businesses) |
-| Square Payroll | Included, as digital copies | $3 | [Pricing](https://squareup.com/us/en/payroll/pricing) |
-| SurePayroll | $50 a year plus $5 per form | Not stated | [Pricing](https://www.surepayroll.com/pricing) |
-| Toast Payroll | W-2s filed, with digital copies, if you used it the full year; whether the plan price covers them is not stated | $5 plus shipping, sent to you, not to your employees | [Billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [W-2 article](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) |
-| Wave Payroll | W-2s and 1099-NECs are made; its pages disagree on whether it files 1099s | Not stated | [Payroll](https://www.waveapps.com/payroll), [checklist](https://support.waveapps.com/hc/en-us/articles/360035504092) |
-
-<!--w2-forms-->
-
-QuickBooks Payroll is not in the table: its plan cards listed 1099 E-File when read on December 9, 2026, and the one year-end fee found on its pages is for filing after you cancel (below). Before you move, ask the new provider whether the plan price covers filing and copies for every person paid this year, contractors included, and what a mailed copy or a corrected form costs.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
-
-## A yearly charge for year-end forms
-
-- **SurePayroll:** year-end W-2 and 1099-NEC forms are billed once a year, not monthly: $50 base fee plus $5 per form. Source: [SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 22, 2026.
-- **ADP (RUN):** the pricing page says ADP creates and delivers W-2 and 1099 forms for an additional fee, and the packages page says fees also apply for year-end tax filings in the contractor bundle. No amount is shown. Sources: [ADP: RUN](https://www.adp.com/what-we-offer/products/run-powered-by-adp) and [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
-- **Paylocity:** its promotion terms show W-2 and 1099 year-end form fees are normally charged under an "Annual Fees" section of the order. No amount is shown. Source: [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-- **Justworks (Payroll only, billed through an accountant):** the wholesale bill does not cover year-end and quarter-end filing fees; their amount is not stated. Source: [Justworks help: Advisor Dashboard wholesale billing](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 22, 2026.
-- **Remote:** its terms list year-end close activities among payroll fees and put making and handing out Forms W-2 under an additional charge. No amount is shown. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 22, 2026.
-
-## Included in the plan price
-
-- **Gusto:** its switching page says it never charges extra fees for filing W-2s; its pricing page adds that it files Forms W-2 and 1099. Sources: [Gusto: switching](https://gusto.com/product/solutions/switch-providers) and [Gusto: pricing](https://gusto.com/product/pricing), read December 22, 2026.
-- **OnPay:** every plan includes W-2s, 1099s and year-end filings; only mailing costs extra (below). Source: [OnPay: pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
-- **Patriot Software (Full Service Payroll):** files W-2 and W-3 data at year-end at no additional fee. Basic Payroll leaves filing to the customer, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 22, 2026.
-- **Square Payroll:** generates a W-2 or 1099-NEC for each person paid and files federal and state forms at no additional charge; digital delivery is included. Source: [Square help: federal tax filings](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings), read December 22, 2026.
-- **Buddy Punch:** electronic W-2s and 1099s are free. Source: [Buddy Punch help: W-2s and 1099s](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 22, 2026.
-
-## Printing and mailing each form
-
-- **Square Payroll:** $3 per mailed W-2 or 1099, charged once a year. Source: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
-- **Buddy Punch:** $4.99 per user for printed and mailed W-2s and 1099s. Under that fee its schedule says workers who left ("terminated users") are required to receive a mailed copy. Sources: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) and [W-2s and 1099s](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 22, 2026.
-- **Toast Payroll:** $5 per printed W-2 plus standard shipping, in one package to your business; Toast cannot ship them to employees. Correcting a W-2 for a wrong Social Security number, wage or tax amount is $250 per request (as of February 2026). Its billing page says a contract may override its fees. Sources: [Toast support: the W-2 article](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) and [invoice and billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 22, 2026.
-- **OnPay:** $10 per mailed form; printing them yourself is free. Source: [OnPay help: 2026 year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 12, 2026.
-- **Rippling:** printing and mailing W-2s or 1099s costs "a small fee"; the amount is not stated. Source: [Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 22, 2026.
-
-## If you leave before December 31 and the old provider still files
-
-This is the case that matters when switching in the last weeks of the year.
-
-- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If you are switching to a new payroll provider, Gusto charges no filing fee and files nothing more: the new provider handles all filing. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 22, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
-- **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. Intuit's cancel steps, in order, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
-- **Buddy Punch:** $300 for "tax returns filed for employers no longer using the service", charged if payroll ends before year-end and Buddy Punch must still file year-end taxes. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 22, 2026.
-- **Patriot Software:** if Patriot keeps handling taxes after you cancel Full Service Payroll, it charges the existing base price for each further month upfront, and through year-end the rest of the year is billed upfront. Source: [Patriot help: cancel an account](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 22, 2026.
-- **Paychex (HR PEO only):** if the client is not active through December 31, Paychex may charge a W-2 fee for each W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 22, 2026.
-- **TriNet (HR Platform and HR Plus payroll, not the PEO):** W-2s and year-end filings are handed over only after all fees owed to TriNet are paid. Source: [TriNet: Master Subscription Agreement](https://www.trinet.com/legal/msa), read December 22, 2026.
-
-## Offers that waive the fee for one year
-
-- **Paylocity:** free W-2s for 12 months when payroll starts by December 31, 2026; "free W-2s" means standard W-2 processing fees are waived for the first tax year, and shipping of paper forms and W-2c corrections are billed separately. Source: [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-- **SurePayroll:** its December 1 to 31, 2026 promotion includes free 2026 W-2s for full-service payroll only; the same terms say the free months exclude year-end fees. Source: [SurePayroll: promotion terms](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
-- **ADP:** its 6 months free offer cannot be combined with other promotions "except free 2026 W2s when available". Source: [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 7, 2026.
-
-Every offer with its full terms is on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
-
-## Providers whose pages named no year-end form fee
-
-Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
-
-## Does my payroll company charge extra for a bonus payroll, and how do I run one by December 31? {#bonus-payroll}
-
-Nine of the 13 payroll companies below say on their own pages that an extra run for a bonus costs nothing more: Buddy Punch, Gusto, OnPay, Patriot, QuickBooks, Rippling, Square, SurePayroll and, for now, Toast. Paylocity says it does not bill by the run. ADP's RUN charges a fee, amount not shown; Paychex and Paycor name no price.
-
-| Payroll company | An extra (off-cycle) run, by its own page | The bonus run in its software |
-|---|---|---|
-| ADP (RUN) | [Fees apply](https://sbshrs.adpinfo.com/getting-started-with-adp) and [rise with frequency](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages); no amount shown | [Pay a Bonus](https://sbshrs.adpinfo.com/getting-started-with-adp) |
-| Buddy Punch | [No additional fees](https://docs.buddypunch.com/en/articles/10318124-what-s-included-in-buddy-punch-payroll), however often you run | [Off-cycle payroll](https://docs.buddypunch.com/en/articles/6628324-how-to-run-an-off-cycle-payroll) |
-| Gusto | [No extra fee for a bonus run](https://support.gusto.com/article/999946501000000/extra-pay-payroll-for-admins-aka-bonus-payroll) | [Extra pay payroll](https://support.gusto.com/article/999946501000000/extra-pay-payroll-for-admins-aka-bonus-payroll) |
-| OnPay | [No additional charge per pay run](https://onpay.com/payroll/software/costs-pricing/) | Bonus pay run, linked from its [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
-| Patriot Software | [No charge for extra payrolls](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) | [Off-schedule payroll](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) |
-| Paychex | [Names no price](https://www.paychex.com/payroll/compare-payroll-solutions); "unlimited" processing, but the bill depends on payroll frequency | [Separate payroll](https://go.paychex.com/tax-filing), added as a new pay period |
-| Paycor | [Names no price](https://www.paycor.com/plans-pricing/small-business/); no limit on runs. Reopening closed 2026 books costs [at least $750](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) | Off-cycle payrun; no how-to found |
-| Paylocity | [By employee and month, not by run](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) | Not read |
-| QuickBooks Payroll | [Bonus runs included](https://quickbooks.intuit.com/compare/quickbooks-vs-adp/) in Workforce, its online payroll | [Bonus only](https://quickbooks.intuit.com/learn-support/en-us/help-article/special-payroll/pay-employee-bonus/L1wtTcHJN_US_en_US), under Run payroll |
-| Rippling | [No extra cost](https://www.rippling.com/blog/rippling-payroll-review) in the United States | [Off-cycle pay run](https://www.rippling.com/ai-use-cases/run-off-cycle-pay-runs-on-demand) |
-| Square Payroll | [No extra cost](https://squareup.com/us/en/payroll) with full-service payroll | [Off-cycle payment](https://squareup.com/help/us/en/article/5808-off-cycle-payroll-payments), type Bonus Pay |
-| SurePayroll | [No extra charge](https://www.surepayroll.com/resources/terminology/off-cycle-payroll) | [Off-cycle payroll](https://www.surepayroll.com/resources/terminology/off-cycle-payroll) |
-| Toast Payroll | [No fee at this time; typically $50](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) | [Off-cycle](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls), under One time payment |
-
-<!--slim-->
-
-Read December 23, 2026 (Paylocity and OnPay's year-end dates December 12). A to Z, not a ranking. Justworks and Wave are missing: their help centers are closed to our programs.
-
-**Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2026](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
-
-**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)). The last day to send it, by company, is in [our table](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Toast's off-cycle runs need longer than its regular ones: [four business days](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) if paid through Toast, so by our count the last moment for 2026 is December 24, 4:20 PM CST, if Toast works that day.
-
-Listed monthly prices for your number of people: [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
-
-## Do I need a TCC to file Form 1099-NEC for 2026? {#tcc}
-
-Only if you send the forms to the IRS electronically yourself. The Transmitter Control Code (TCC) is the sender's code. Nobody can send 1099s electronically at the moment: since December 7, 2026 the IRS takes none in IRIS, its filing system, while it prepares the new season. It will announce the opening day later ([IRS status page](https://www.irs.gov/filing/iris-operational-status), read December 23, 2026). Forms W-2 are not affected: they go to the Social Security Administration. For 2026 a 1099-NEC is generally needed for a contractor paid $2,000 or more ([IRS instructions](https://www.irs.gov/instructions/i1099mec)).
-
-| How your 1099s reach the IRS | A code of your own? |
-|---|---|
-| A payroll or filing company, or its online software, sends them for you | No. It is the "transmitter" and needs the code itself ([IRS Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)) |
-| You send them, in the free IRIS portal or with software that sends under your own code | Yes, an IRIS code for that way of sending: the portal's and the software's are separate ([Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)). With software you also need an API Client ID from the IRS and have to pass its test yourself first ([IRS answers](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)). A code from FIRE, the old system, does not work ([IRS: FIRE](https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire)) |
-| On paper | No. Paper is open to those who file fewer than 10 forms a year; W-2s, 1099s and almost all other information returns count together ([IRS Topic 801](https://www.irs.gov/taxtopics/tc801)) |
-
-- **How long the code takes:** within 48 hours or up to 45 days ([IRS answers, January 14, 2026](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)); its guide says that a typical application is processed within 45 business days (Publication 5903). Form 1099-NEC is due on Monday, February 1, 2027 ([IRS Publication 509](https://www.irs.gov/publications/p509)). 45 days before that was December 18, so a code asked for now may come too late.
-- **Three other ways** the IRS named in [January 2024](https://content.govdelivery.com/accounts/USIRS/bulletins/3872dcf) for those whose code might come late: let a company send the forms; ask for more time with a signed paper Form 8809, from January 1 until the due date (for Form 1099-NEC it is not automatic: one of the conditions on the form has to apply to you); or ask with Form 8508 to file on paper, which should go in at least 45 days before the due date ([IRS Topic 803](https://www.irs.gov/taxtopics/tc803)). By our count that was December 18 too: ask the IRS before you rely on it.
-- **What to ask a new payroll company:** does it send 1099s for contractors you paid outside its payroll in 2026, do you have to start the filing yourself, does it file with your state too, and by which day does it need the amounts? What each one says about year-end forms is in [the table above](#included); some rows name only W-2s. They wait for the IRS too: Patriot writes that its 1099 e-filing opens once IRIS does ([help page](https://help.patriotsoftware.com/en/articles/15385161-how-to-create-file-and-post-1099-forms), read December 23, 2026).
-
-## Who should not switch now
-
-- An employer leaving a provider before December 31 that has not asked it, in writing, whether it will file the year's W-2s and what that costs.
-- An employer counting on a "free W-2s" offer whose payroll will not start by the offer's date.
-- Anyone unsure which provider files the forms for the year of the switch: ask your accountant first.
-
-## Quick answers
-
-### Do payroll companies charge for W-2s?
-
-Some do. On December 22, 2026, SurePayroll billed $50 plus $5 per form once a year, ADP and Paylocity named a separate fee without an amount, and Gusto, OnPay, Patriot Software (Full Service), Square Payroll and Buddy Punch said year-end W-2s are included, with a fee only for mailed copies at some of them. Each source is linked above.
-
-### What are typical fees for W-2 and 1099 forms at a payroll provider?
-
-On the pages read December 22, 2026, SurePayroll's was the one priced yearly charge: $50 plus $5 per form. A paper copy by mail was $3 at Square Payroll, $4.99 at Buddy Punch and $10 at OnPay; Toast Payroll prints them for $5 each plus shipping and sends them to you. ADP and Paylocity charge a fee without showing it.
-
-### Will my old payroll provider charge me to file W-2s if I switch in December?
-
-It can. QuickBooks Payroll named $150 and Buddy Punch $300. When you leave Gusto for a new provider, Gusto charges no filing fee and stops filing; the new provider files the W-2s. Asked to keep filing after the account closes, it named $100 for federal forms, $100 per state and $5 per W-2. Ask your current provider in writing before you set the date.
-
-## Sources
-
-- [SurePayroll: pricing](https://www.surepayroll.com/pricing)
-- [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins)
-- [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US)
-- [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule)
-- [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

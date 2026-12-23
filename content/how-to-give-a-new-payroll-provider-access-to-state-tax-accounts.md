@@ -4,13 +4,15 @@ seo_title: How do I give a payroll provider state tax account access?
 slug: how-to-give-a-new-payroll-provider-access-to-state-tax-accounts
 type: question
 checked: 2026-12-02
-description: What 15 state agencies say about letting a payroll provider act on a state tax account, and how the old provider's access ends.
+description: What 15 state agencies say about letting a payroll provider act on a state tax account, and where your new 2027 unemployment (SUTA) rate goes.
 ---
 On December 2, 2026, the agency pages read for 15 states showed no single way to give a payroll provider access to a state tax account. In some, the employer grants access in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer ([every state reading, with the agency's page linked]({{site}}data/official.csv)).
 
 Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 {{when:..2027-01-15|**A state's unemployment site can be closed right now.** {{sites:accessline}} [Every state, with its notice and what still works](/which-state-unemployment-sites-are-down-for-employers/).
+
+}}{{when:..2027-03-31|**A new unemployment (SUTA) rate for 2027?** [Where it goes in your payroll software](#suta-rate-2027), eleven products side by side.
 
 }}## California
 
@@ -142,6 +144,30 @@ On December 2, 2026:
 - [Justworks](/switch-to-justworks/), for its PEO: its [onboarding guide](https://help.justworks.com/hc/en-us/articles/39218430210331-Welcome-to-Justworks-PEO-Your-Onboarding-Guide) said to close state withholding tax accounts once Justworks has taken over filings, and that California employers must keep their California tax accounts open and give the details to onboarding. Its [article on moving from a PEO to a payroll provider](https://help.justworks.com/hc/en-us/articles/25284070225819-Justworks-Payroll-Moving-From-a-PEO-to-a-Payroll-Provider) said a company leaving a PEO for payroll-only registers state withholding and unemployment accounts under its own EIN.
 
 For any other provider, and any other state, ask the provider which state forms or online steps it needs. What each provider asks for at setup is on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Where do I enter my new 2027 unemployment (SUTA) rate in my payroll software? {#suta-rate-2027}
+
+In the software's tax settings, or by sending in the state's notice: at ten of the eleven products below, read December 23, 2026, the employer does it. ADP (in 2019), Gusto, Rippling, Square and Toast describe some updates without the employer, and still want the rate checked. Patriot and QuickBooks leave it to you. After January payrolls with the old rate, seven of the eleven work out the difference (last column).
+
+| Payroll company | Where the new rate goes | From or by when | Payrolls run with the old rate |
+|---|---|---|---|
+| ADP (RUN) | [Taxes > SUI Rate Changes](https://sbshrs.adpinfo.com/diy-year-end-payroll-guide-2021): upload the notice (2021 guide) | Not stated | [Debit or credit](https://support.adp.com/adp_payroll/content/hybrid/GL/RUN_GL_Guide_QBO.pdf) (2019 guide) |
+| Buddy Punch | [Email its team](https://docs.buddypunch.com/en/articles/6688417-what-is-sui-or-state-unemployment-income) | Before its April filing | Not stated |
+| Gusto | [Taxes & compliance > Tax setup > (state) Manage taxes > Unemployment Tax Rate: Edit > Add a new rate](https://support.gusto.com/article/106622236100000/state-unemployment-insurance-sui-tax-for-admins) | Paydays from the effective date | [Debit or refund](https://support.gusto.com/article/106622236100000/state-unemployment-insurance-sui-tax-for-admins), same quarter |
+| Patriot | [Settings > Payroll Settings > State Unemployment Rates](https://help.patriotsoftware.com/en/articles/15383445-how-to-update-your-state-unemployment-suta-rate) | Effective date on the notice | [Debit or credit](https://help.patriotsoftware.com/en/articles/15383445-how-to-update-your-state-unemployment-suta-rate), with Full Service |
+| Paychex | [Email or fax the notice](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf) (2021 guide) | Not stated | [Credit or debit](https://go.paychex.com/tax-filing) after the quarter |
+| QuickBooks Desktop Payroll | [Lists > Payroll Item List > (state) - Unemployment Company](https://quickbooks.intuit.com/learn-support/en-us/help-article/insurance-medical-benefits/update-state-unemployment-insurance-sui-rate/L0VwoJdv1_US_en_US) | One rate per quarter | Recalculated, same quarter |
+| QuickBooks Online Payroll (QuickBooks Workforce) | [Settings > Payroll settings > (state) Edit > Unemployment Insurance](https://quickbooks.intuit.com/learn-support/en-us/help-article/insurance-medical-benefits/update-state-unemployment-insurance-sui-rate/L0VwoJdv1_US_en_US) | Effective date, mostly January 1 | Recalculated, same quarter |
+| Rippling | [Called automated](https://rippling.com/suta), listed for its PEO; menu not stated | [Compare with the notice](https://www.rippling.com/blog/payroll-tax-in-california) (California guide) | Not stated |
+| Square Payroll | [Staff > Payroll > Tax info > SUI rate](https://squareup.com/help/us/en/article/6755-state-unemployment-insurance-sui-rates); helps update CA, NY, PA, VA, WA, WI; [Texas: ask support](https://squareup.com/help/us/en/article/5653-texas-employer-tax-information) | This quarter or later | [Credit or debit](https://squareup.com/help/us/en/article/6755-state-unemployment-insurance-sui-rates), same quarter |
+| SurePayroll | [In your account](https://www.surepayroll.com/resources/terminology/state-unemployment-insurance), menu not stated | When the notice comes | Not stated |
+| Toast | [Settings > Payroll > Tax accounts > Update unemployment tax rates](https://support.toasttab.com/en/article/Toast-Payroll-Tax-FAQ); its pages differ on automatic updates | By [three business days](https://support.toasttab.com/en/article/Toast-Payroll-Quarter-End-Checklist) after the quarter | If wrong for long, [ask Toast](https://support.toasttab.com/en/article/Toast-Payroll-Get-Help-with-Tax-Accounts) |
+
+Dated guides are the newest found. We could not read OnPay's or Wave's help pages; Paycor's public pages name no menu.
+
+**Where do I find the rate?** In the state's yearly notice, mailed or in your state account. New York [sends it from mid-February](https://dol.ny.gov/unemployment-insurance-rate-information). {{when:..2027-01-31|If the state's site is closed, [our list](/which-state-unemployment-sites-are-down-for-employers/) shows what still works. }}In New Jersey, Tennessee and Vermont new rates [count from July 1](https://quickbooks.intuit.com/learn-support/en-us/help-article/insurance-medical-benefits/update-state-unemployment-insurance-sui-rate/L0VwoJdv1_US_en_US). Extra state charges can need their own entry: Colorado takes [three at Patriot](https://help.patriotsoftware.com/en/articles/16005334-how-to-enter-colorado-suta-rates-in-payroll). In Nevada, Paychex [needs access to your state account](https://www.paychex.com/state-resources/nevada) to receive the rate.
+
+A new payroll company [asks for this rate at set-up](/what-reports-do-i-need-from-my-old-payroll-provider/).
 
 ## Ending the old provider's access
 
