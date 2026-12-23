@@ -6,7 +6,7 @@ Updated: 2026-12-23
 
 On December 22, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
-This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4 or December 22, 2026 and carries its link. The one exception is the part for a day on which [your payroll company is down](#payroll-is-down): it comes from the companies' own pages, read December 23, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page (the labor rules in Cornell Law School's copy) on December 4, 22 or 23, 2026 and carries its link. Three parts come from the companies' own pages, read in December 2026: [how long direct deposit takes](#direct-deposit-speed), [where holiday pay is added](#holiday-pay) and what to do when [your payroll company is down](#payroll-is-down). It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Before the first paycheck
 
@@ -52,7 +52,7 @@ More on each tax is on [What payroll taxes does an employer pay?](https://payrol
 
 - Not stated. Pub. 15 (2027) does not say how wages must be paid (check, direct deposit or cash), how often employees must be paid or what a pay statement must show. It says its references to income tax cover federal tax only and to contact the state or local tax department for their rules. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-The federal tax pages read for this page deal with the tax on wages, not with the form the payment takes. The U.S. Department of Labor's pages could not be read on December 4, 2026, so this page gives nothing from them.
+The federal tax pages read for this page deal with the tax on wages, not with the form the payment takes. The U.S. Department of Labor's pages could not be read on December 4, 2026; what it says on [holiday pay](#holiday-pay) was read on December 23.
 
 ## How long does direct deposit take at each payroll company, and who offers next-day or same-day? {#direct-deposit-speed}
 
@@ -78,6 +78,29 @@ Read December 21 to 23, 2026. A to Z. Not stated: not on the pages read.
 **New customers often start slower.** Gusto's 2-day speed opens after 15 days and one successful debit, Patriot's after at least 30 days and several, Square's and Buddy Punch's once approved. Toast wants [4 days](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020) until Toast POS is live. Weekends and [Federal Reserve holidays](https://www.federalreserve.gov/aboutthefed/k8.htm) usually do not count.
 
 **Payday December 31?** [Last day by company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Deadline missed? [Other ways to pay](#payroll-is-down).
+
+## How do I add holiday pay in my payroll software, and is it required? {#holiday-pay}
+
+**Federal wage law does not require it**, says the U.S. Department of Labor, outside some government contracts: neither pay for [time not worked](https://www.dol.gov/general/topic/workhours/holidays), holidays included, nor in general extra pay for [work on a holiday](https://www.law.cornell.edu/cfr/text/29/778.102). A state's law, a contract or the employer's own policy can say otherwise. Salaried staff exempt from overtime [keep the week's full salary](https://www.law.cornell.edu/cfr/text/29/541.602) when the employer closes for the day, if they worked that week.
+
+| Company | Where it is added | By itself, or typed in | All holidays at once? |
+|---|---|---|---|
+| ADP (RUN) | With Timekeeping Plus: [Settings > Time Settings > Holiday Settings](https://sbshrs.adpinfo.com/timekeeping-support-guides) | By itself once turned on, for salaried, hourly or all staff | Yes: ticked in a list |
+| Buddy Punch | [Settings > Time Off > Company Calendar](https://docs.buddypunch.com/en/articles/6041403-how-to-set-up-a-company-calendar) | The employer types in the hours | Yes: "Add all 6", "Repeats every year" |
+| Gusto | [Time & attendance > Time off > Policies > Add policy > Holiday Pay](https://support.gusto.com/article/999756591000000/set-up-and-manage-time-off-policies-for-admins) | 8 hours each, hourly or salaried; [other amounts](https://support.gusto.com/article/999754831000000/run-a-regular-payroll-for-admins) typed in at payroll | Federal ones, future years too; custom ones yearly |
+| Patriot | [Payroll > Settings > Payroll Settings > Hours & Money Types](https://www.patriotsoftware.com/payroll/training/help/how-to-set-up-hours-types-in-patriot-pay/): a type named Holiday | Hours [typed in at payroll](https://help.patriotsoftware.com/en/articles/15383431-paying-additional-hours-in-payroll); [salaries](https://www.patriotsoftware.com/payroll/training/help/how-to-run-a-payroll/) paid by themselves | Type once, hours each time |
+| Paychex | Time & Attendance: [configuration > holidays/time off > holidays](https://go.paychex.com/sites/go/files/2023-11/Time%20&%20Attendance%20Job%20Aid.pdf) (2023 guide) | Not stated | One list of dates |
+| QuickBooks Desktop Payroll | [Lists > Payroll Item List > Payroll Item > New > Custom Setup > Wage](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/add-change-pay-types-online-payroll/L3SaMIXyY_US_en_US) | The employer names the item; no holiday type listed | Item once, then each employee |
+| QuickBooks Online Payroll | [All apps > Team > Employees > Job & pay > Additional pay types](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/add-change-pay-types-online-payroll/L3SaMIXyY_US_en_US) | [Holiday Pay](https://quickbooks.intuit.com/r/payroll/holiday-pay/), turned on per employee, then shown in each payroll | Premium, Elite: [1.5x or 2x rule](https://quickbooks.intuit.com/r/payroll/holiday-pay/) for hours worked on chosen dates |
+| Rippling | Not stated; Time and Attendance has a [company holiday calendar](https://www.rippling.com/blog/is-holiday-pay-mandatory) | Premium rates by work location; paid days off not stated | Not stated |
+| Square Payroll | No holiday line named in [Staff > Payroll > Run payroll](https://squareup.com/help/us/en/article/5390-square-payroll-faqs) | "Additional" takes extra wages, typed in | Not stated |
+| Toast Payroll | [Settings > Timekeeping > Holiday Rules](https://support.toasttab.com/en/article/Toast-Payroll-Adding-Company-Holidays): Paid Holiday Hours | Flat hours, worked or not; a second rule for hours worked | A rule covers all; holidays added yearly |
+
+Read December 23, 2026. A to Z. Not stated: not on the pages read. No steps there for OnPay, Paycor, SurePayroll.
+
+**Overtime:** federal law counts hours [actually worked](https://www.law.cornell.edu/cfr/text/29/778.102); in the rules' [Christmas example](https://www.law.cornell.edu/cfr/text/29/778.219), 8 hours of holiday pay do not count. Information, not legal advice.
+
+[When payroll companies and banks are closed](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#holiday-hours).
 
 ## Is my payroll company down today, and how do I still pay people by December 31? {#payroll-is-down}
 
