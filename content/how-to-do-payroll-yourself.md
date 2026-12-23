@@ -28,11 +28,19 @@ Among the 19 payroll companies this site reads, we found two that sell an online
 
 A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers.
 
-- **What stays with you on such a plan:** the deposits in Step 4 and the returns in Step 5 below, on [these dates](/when-are-payroll-tax-deposits-and-forms-due/).
-- **When QuickBooks takes the tax money:** on each pay date; it holds the money until the tax is due. Local taxes are automated on Premium and Elite only, so on Workforce Payroll they stay with the employer ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US)).
+- **What stays with you on such a plan:** the federal deposits in Step 4, the returns and Forms W-2 in Step 5 below, on [these dates](/when-are-payroll-tax-deposits-and-forms-due/), and your state's own. At Patriot you can ask for the W-2s to be filed electronically with the SSA ([Patriot](https://www.patriotsoftware.com/updates/basic-payroll-electronic-ssa-w-2-filing-option/)).
 - **QuickBooks Desktop is different:** with Desktop Payroll Enhanced the employer still files and pays ([Intuit's Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-desktop-payroll/L72tiQmbn_US_en_US)). Intuit stopped selling it to new subscribers after September 30, 2024, outside its Enterprise packages ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US)). [Keeping Desktop and moving only the payroll](/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/#desktop)
 {{when:..2026-12-31|- **For a first payday on January 15:** at Patriot, {{jan:15,Patriot Software}}. At SurePayroll, counted with 4 days: start the test of your bank account by January 6 and send payroll by January 11. [How the days are counted](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 }}- **Leaving QuickBooks:** [its cancel steps, in order](/cancel-quickbooks-payroll/)
+
+## When does QuickBooks take the money for payroll taxes? {#tax-money}
+
+As a rule on the paycheck date, even when you run payroll days ahead. In the example of Intuit's notice, a payroll sent on Monday for a Friday payday has its taxes withdrawn on Friday ([Intuit's notice](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/updates-to-quickbooks-workforce-taxes-287441), updated November 16, 2026). QuickBooks holds the money until each tax is due ([its setup page](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US), updated November 9; both read December 22).
+
+- **The exception:** with 5-day funding for direct deposit the tax money goes before the pay date. The Preview step of Run Payroll shows the day.
+- **A second withdrawal** comes when the tax owed goes up, for example after a past payroll is adjusted or a tax rate is updated.
+- **Too little in the account:** QuickBooks tries once more. If that fails too, the tax payments are on hold until the amount is settled, and a tax agency may send a notice or a penalty.
+- **What stays with you:** local taxes on Workforce Payroll (Premium and Elite automate them), and on every plan the few taxes QuickBooks does not support, such as Pennsylvania's Local Services Tax and workers' compensation in Wyoming.
 
 ## Step 1: set up before the first payday
 
@@ -77,7 +85,7 @@ The rates and wage bases for each year are on [How much are payroll taxes?](/how
 ## Step 5: file the returns and the Forms W-2
 
 - {{official:payroll_returns,0}}
-- {{official:form_941_due,0}}
+- {{official:form_941_due,0}} January 31, 2027 is a Sunday, so the return for October to December 2026 is due Monday, February 1.
 - {{official:due_dates,3}}
 - {{official:w2_due_date_2026,0}}
 - {{official:w2_due_date_2026,1}}

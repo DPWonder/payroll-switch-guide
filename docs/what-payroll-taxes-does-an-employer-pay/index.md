@@ -57,7 +57,7 @@ The schedules and dates are on [When are payroll tax deposits, Form 941 and W-2s
 
 ## If a payroll provider or a PEO handles the payroll
 
-- Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+- Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 
 What a professional employer organization is, and who is liable with one, is on [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/) What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

@@ -87,7 +87,7 @@ Whether the provider's staff or you do the setup changes how long it takes. What
 - Your current contract's notice period. Several providers' own pages say to read it before you set a date.
 - Bank account verification with the new provider.
 - State tax account numbers and rates, which the new provider needs before it can file.
-- Your own access to federal tax deposits, if you want to check them yourself: EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
+- Your own access to federal tax deposits, if you want to check them yourself: EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. The IRS page lists 15 months of viewable history; its outsourcing page says 16. Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
 - Tax deposits do not pause for a switch: Monthly depositor if Form 941 taxes in the lookback period were $50,000 or less: deposit by the 15th of the following month. More than $50,000: semiweekly. Lookback for 2027 is July 1, 2025 to June 30, 2026. Pay frequency does not set the schedule. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 ## Who should not switch now
@@ -209,7 +209,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/
 Checked: 2026-12-02
-Updated: 2026-12-08
+Updated: 2026-12-23
 
 On December 2, 2026, the IRS page on outsourcing payroll duties said employers should make sure their payroll provider uses EFTPS, register for their own EFTPS PIN, and use it to check periodically that payments are made ([IRS, Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)).
 
@@ -219,16 +219,27 @@ In a switch, one provider stops making your tax deposits and another starts. The
 
 EFTPS is the Electronic Federal Tax Payment System, where federal tax deposits are made.
 
-- Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. This page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+- Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. The IRS page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
 - When a third party enrolls an employer in EFTPS, the employer receives an Inquiry PIN and should activate and use it to monitor that required deposits are made. A reporting agent must use EFTPS for deposits. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. This page lists 15 months of viewable payment history (the outsourcing page says 16). Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
+- EFTPS is a free U.S. Treasury system. New enrollments can take up to five business days. Enroll at EFTPS or call 800-555-4477. The IRS page lists 15 months of viewable history; its outsourcing page says 16. Source: [IRS, irs.gov/payments/eftps-the-electronic-federal-tax-payment...](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system).
 - Tax Tip 2023-65 (May 10, 2023) names three trusted provider types: CPEO, reporting agent (Form 8655) and section 3504 agent (Form 2678). It urges employers to enroll in EFTPS, and to call 800-829-4933 about bills or notices tied to third-party payments. Source: [IRS, irs.gov/newsroom/picking-the-right-third-party-payroll-se...](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses).
+- A small employer may have no deposit to see: No deposit is required when Form 941 total tax for the current quarter or for the prior quarter is less than $2,500 and no $100,000 next-day deposit obligation arose in the current quarter: the tax may be paid with a timely filed Form 941 without penalty. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
 The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on. Whether a new provider deposits through EFTPS is one of the questions on [What questions do I ask when switching payroll providers?](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/)
 
+## What does a church see at EFTPS for its pastor? {#church}
+
+There may be no payment for the pastor's pay, and that can be right. The IRS says that for services in the exercise of the ministry, members of the clergy receive a Form W-2 but do not have social security or Medicare taxes withheld, and that the salary of an ordained, commissioned or licensed minister for such services isn't subject to federal income tax withholding ([IRS, Publication 517](https://www.irs.gov/publications/p517), page last reviewed April 30, 2026, read December 23).
+
+- **When a payment does show for the pastor:** a minister who is an employee can make a voluntary withholding agreement with the church; the tax withheld under it is then the church's to deposit.
+- **Other church employees,** and a pastor who is none of the three: their wages are generally subject to social security and Medicare tax. A church opposed to these taxes for religious reasons can be exempt through Form 8274 (the same publication).
+- **Federal unemployment tax (Form 940):** a religious organization described in section 501(c)(3) generally isn't subject to it ([IRS, Instructions for Form 940](https://www.irs.gov/instructions/i940), read December 23).
+
+So compare EFTPS with the federal tax on your payroll reports, by quarter, not by payday. Where the reports show none for the pastor, nothing is missing; and with less than $2,500 of Form 941 tax for the quarter, the money may go with the return instead of a deposit.
+
 ## Why it stays the employer's job
 
-- Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+- Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 - If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 - If the third party does not pay, IRS may charge penalties and interest to the employer's account. The employer owes all tax, penalties and interest, and may also be held personally liable for certain unpaid federal taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
 - A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).

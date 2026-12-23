@@ -212,7 +212,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What the IRS says about the first quarter
 
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
@@ -307,7 +307,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What the IRS says about the quarters
 
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
@@ -386,7 +386,7 @@ Providers are listed in alphabetical order, not by how well their stated time fi
 
 - An employer whose first payroll date with a new provider is closer than the time that provider states, unless the provider confirms the date in writing.
 - An employer in the middle of a quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- An employer that has not settled, in writing, which provider files what for the year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+- An employer that has not settled, in writing, which provider files what for the year. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 - Anyone who needs a guaranteed date: a provider's stated time is its general wording on the day it was read, and pages change.
 - Anyone unsure how a switch changes their own taxes or filings: that is a question for an accountant, not for a website.
 

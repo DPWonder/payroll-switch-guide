@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-to-do-payroll-yourself/
 Checked: 2026-12-04
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, the IRS employer's tax guide listed the payroll jobs that belong to every employer: get an employer identification number (EIN), verify each new employee's work eligibility and ask for a Form W-4, withhold federal income tax and social security and Medicare taxes each payday, deposit them, file Form 941 each quarter and Form 940 each year, and give each employee a Form W-2 ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
@@ -26,11 +26,19 @@ Among the 19 payroll companies this site reads, we found two that sell an online
 
 A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers.
 
-- **What stays with you on such a plan:** the deposits in Step 4 and the returns in Step 5 below, on [these dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
-- **When QuickBooks takes the tax money:** on each pay date; it holds the money until the tax is due. Local taxes are automated on Premium and Elite only, so on Workforce Payroll they stay with the employer ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US)).
+- **What stays with you on such a plan:** the federal deposits in Step 4, the returns and Forms W-2 in Step 5 below, on [these dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/), and your state's own. At Patriot you can ask for the W-2s to be filed electronically with the SSA ([Patriot](https://www.patriotsoftware.com/updates/basic-payroll-electronic-ssa-w-2-filing-option/)).
 - **QuickBooks Desktop is different:** with Desktop Payroll Enhanced the employer still files and pays ([Intuit's Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-desktop-payroll/L72tiQmbn_US_en_US)). Intuit stopped selling it to new subscribers after September 30, 2024, outside its Enterprise packages ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US)). [Keeping Desktop and moving only the payroll](https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/#desktop)
 - **For a first payday on January 15:** at Patriot, apply by December 29 (7-day review) or December 31 (5-day); payroll by January 11. At SurePayroll, counted with 4 days: start the test of your bank account by January 6 and send payroll by January 11. [How the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 - **Leaving QuickBooks:** [its cancel steps, in order](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
+
+## When does QuickBooks take the money for payroll taxes? {#tax-money}
+
+As a rule on the paycheck date, even when you run payroll days ahead. In the example of Intuit's notice, a payroll sent on Monday for a Friday payday has its taxes withdrawn on Friday ([Intuit's notice](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/updates-to-quickbooks-workforce-taxes-287441), updated November 16, 2026). QuickBooks holds the money until each tax is due ([its setup page](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-forms/manage-automatic-tax-payments-form-filings/L8IgYMkDo_US_en_US), updated November 9; both read December 22).
+
+- **The exception:** with 5-day funding for direct deposit the tax money goes before the pay date. The Preview step of Run Payroll shows the day.
+- **A second withdrawal** comes when the tax owed goes up, for example after a past payroll is adjusted or a tax rate is updated.
+- **Too little in the account:** QuickBooks tries once more. If that fails too, the tax payments are on hold until the amount is settled, and a tax agency may send a notice or a penalty.
+- **What stays with you:** local taxes on Workforce Payroll (Premium and Elite automate them), and on every plan the few taxes QuickBooks does not support, such as Pennsylvania's Local Services Tax and workers' compensation in Wyoming.
 
 ## Step 1: set up before the first payday
 
@@ -75,7 +83,7 @@ The rates and wage bases for each year are on [How much are payroll taxes?](http
 ## Step 5: file the returns and the Forms W-2
 
 - Employers that withhold federal income tax, social security or Medicare taxes file Form 941 each quarter, or Form 944 once a year if the IRS has notified them in writing. FUTA tax is reported on Form 940. At year end each employee's pay goes on Form W-2, sent to SSA with Form W-3. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). January 31, 2027 is a Sunday, so the return for October to December 2026 is due Monday, February 1.
 - The 2026 Form 940 is due February 1, 2027. An employer that deposited all its FUTA tax when it was due may file by February 10, 2027. Source: [IRS, irs.gov/instructions/i940](https://www.irs.gov/instructions/i940).
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).

@@ -18,8 +18,19 @@ EFTPS is the Electronic Federal Tax Payment System, where federal tax deposits a
 - {{official:eftps_verify,1}}
 - {{official:eftps_enroll,0}}
 - {{official:choose_provider_advice,2}}
+- A small employer may have no deposit to see: {{official:deposit_basics,3}}
 
 The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on. Whether a new provider deposits through EFTPS is one of the questions on [What questions do I ask when switching payroll providers?](/questions-to-ask-when-switching-payroll-providers/)
+
+## What does a church see at EFTPS for its pastor? {#church}
+
+There may be no payment for the pastor's pay, and that can be right. The IRS says that for services in the exercise of the ministry, members of the clergy receive a Form W-2 but do not have social security or Medicare taxes withheld, and that the salary of an ordained, commissioned or licensed minister for such services isn't subject to federal income tax withholding ([IRS, Publication 517](https://www.irs.gov/publications/p517), page last reviewed April 30, 2026, read December 23).
+
+- **When a payment does show for the pastor:** a minister who is an employee can make a voluntary withholding agreement with the church; the tax withheld under it is then the church's to deposit.
+- **Other church employees,** and a pastor who is none of the three: their wages are generally subject to social security and Medicare tax. A church opposed to these taxes for religious reasons can be exempt through Form 8274 (the same publication).
+- **Federal unemployment tax (Form 940):** a religious organization described in section 501(c)(3) generally isn't subject to it ([IRS, Instructions for Form 940](https://www.irs.gov/instructions/i940), read December 23).
+
+So compare EFTPS with the federal tax on your payroll reports, by quarter, not by payday. Where the reports show none for the pastor, nothing is missing; and with less than $2,500 of Form 941 tax for the quarter, the money may go with the return instead of a deposit.
 
 ## Why it stays the employer's job
 

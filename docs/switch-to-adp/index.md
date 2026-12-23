@@ -121,7 +121,7 @@ Leaving one, joining the other, from both providers' own pages:
 
 - An employer whose next payday is closer than the time ADP states for a switch (under "How long ADP says a switch takes" above).
 - An employer that cannot yet get its records out of the old system (what ADP asks for is under "What ADP says it needs from your old provider" above).
-- An employer with nothing in writing on which provider files what this year. Yes. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
+- An employer with nothing in writing on which provider files what this year. Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers))
 - An employer mid-quarter that has not asked both providers who files that quarter's Form 941. The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. ([IRS](https://www.irs.gov/instructions/i941))
 - Anyone unsure how a switch changes their own taxes or filings: a question for an accountant.
 
