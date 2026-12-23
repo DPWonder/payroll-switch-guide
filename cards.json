@@ -140,15 +140,17 @@
  {
   "slug": "payroll-year-end-checklist",
   "until": "2026-12-30",
-  "title": "January 1 is a bank holiday. Does your payroll company pay December 31 or January 4?",
+  "title": "Payday on Friday, January 1? Some payroll companies pay December 31, some January 4",
   "head": "Payday on January 1?",
-  "big": "Dec 31 or Jan 4",
+  "big": "Dec 31 or Jan 4?",
   "line": "The bank is closed that Friday. The day decides the W-2: 2026 or 2027.",
   "must": [
    "Payday on Friday, January 1? It is a bank holiday",
    "what nine companies do with it",
    "January 1 is a bank holiday, so direct deposit cannot arrive that day",
-   "It comes on Thursday, December 31, or on Monday, January 4, and that decides the tax year: paid on December 31 it goes on the 2026 Form W-2, paid in January on the 2027 form"
+   "It comes on Thursday, December 31, or on Monday, January 4, and that decides the tax year: paid on December 31 it goes on the 2026 Form W-2, paid in January on the 2027 form",
+   "Leave the pay date at January 1, and Gusto pays on December 31",
+   "at Patriot and SurePayroll, and by Paycor's table, the money comes on January 4"
   ],
   "foot": "ADP, Gusto, OnPay, Patriot, Paychex, QuickBooks, 3 more"
  },

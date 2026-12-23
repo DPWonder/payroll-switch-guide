@@ -16,7 +16,7 @@ Gusto names no last day to sign up, but its processing times set one for each Ja
 
 <!--january-box-->
 
-The account has to exist before the bank check starts, and the rest of the setup has to fit in too: Gusto's switching page says less than seven days, and its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14. Its free migration support has a last day of its own, January 31, 2027, to speak to Sales and create an account ([Gusto's migration offer page](https://gusto.com/go/limited-time-migration), read {{pday:gusto,current_offer}}). The same days for five other providers are in [the January payday table](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+The account has to exist before the bank check starts, and the rest of the setup has to fit in too: Gusto's switching page says less than seven days, its offer page shows 14 days, from kickoff on Day 1 to the first pay on Day 14, and its [glossary](https://gusto.com/resources/glossary/payroll-provider) says two to six weeks for most companies (read December 23). Its free migration support has a last day of its own, January 31, 2027, to speak to Sales and create an account ([Gusto's migration offer page](https://gusto.com/go/limited-time-migration), read {{pday:gusto,current_offer}}). The same days for five other providers are in [the January payday table](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
 
 This page contains only what Gusto's own public pages say, and days counted from it. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 

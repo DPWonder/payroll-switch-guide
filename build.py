@@ -1962,6 +1962,8 @@ def expand(body, pages_by_type):
             return jan_token(arg)
         if kind == "site":
             return SITE
+        if kind == "sites":
+            return sites_token(arg)
         if kind == "official":
             key, _, i = arg.partition(",")
             if not official(key.strip(), int(i or 0)):   # 12-08: a missing row printed nothing (Jan 1 page step 1, 12-07 to 12-08)
@@ -3243,6 +3245,8 @@ def page_html(pg, published, modified=None):
         body = body.replace("<!--paycheck-->", paycheck_box(), 1).replace("<!--paycheck-table-->", paycheck_table(), 1)
     if "<!--pay-calendar-->" in body and not pg.get("cta"):
         body = body.replace("<!--pay-calendar-->", pay_calendar_box(), 1)
+    if "<!--state-box-->" in body:
+        body = body.replace("<p><!--state-box--></p>", "<!--state-box-->").replace("<!--state-box-->", state_box(), 1)
     if "<!--my-last-day-->" in body and not pg.get("cta"):
         body = _MY_LAST_DAY.sub(lambda m: my_last_day_box(pg["body"], m[1]), body, 1)
     if "<!--records-request-->" in body:
@@ -3533,9 +3537,11 @@ def jan_token(arg):
         return JAN_WORDS[jan_open(int(arg[4:]))[1]]
     if arg == "cell":           # both paydays in one table cell; a payday whose last day to start has passed drops out
         return "; ".join(f"payday January {JAN_PAYDAYS[i].day}: {jan_starts(i)}" for i in (0, 1) if jan_starts(i)) or "passed for paydays up to January 15"
+    if arg == "who":            # the two payday lines of jan_who() alone, with the day they were counted on
+        return f"Counted on {f(first_open_day())} from six providers' own pages:\n\n" + "\n".join(f"- {jan_who(i)}" for i in (0, 1))
     if arg == "whole,Gusto":    # on Gusto's January page, after its bank and payroll days
         r = next(x for x in jan_rows() if x[0] == "Gusto")
-        left = [(i, d) for i, d in ((i, jan_by(r[3][i], r[9][i], r[9][i][2])) for i in (0, 1)) if d >= str(first_open_day())]
+        left = [(i, d) for i, d in ((i, jan_by(r[3][i], r[9][i], r[9][i][3])) for i in (0, 1)) if d >= str(first_open_day())]
         return "By the two weeks Gusto's offer page shows, " + (f"the whole setup has to start earlier: by {' and by '.join(f'{f(date.fromisoformat(d))} for January {JAN_PAYDAYS[i].day}' for i, d in left)}."
                                                             if left else "the last day to start the whole setup has passed for both paydays.")
     who, last = "by the times six payroll providers publish", "the last day to start the bank setup"
@@ -3692,9 +3698,11 @@ JAN_BOX_OPEN = 3     # the box opens at the first payday while this many provide
 # name: (the words, shortest and longest time as jan1_fit() takes them, the day it runs to, what the newest 'time_stated' readings must hold; else the build stops until the
 # line is written again). "run": its words end with the first payroll run ("first live payroll run"), so it is set against the last day to send payroll. "payday": they count to
 # the payday itself (Gusto's timeline ends with "Day 14: your team gets paid"; OnPay's week lies before the first check date). No longest time: a minimum ("at least one week").
+# Gusto's short end is the 2 weeks, not the survey's "less than seven days" on its switching page, and its long end the glossary's 6 weeks, a general sentence counted
+# like SurePayroll's (2026-12-23: until then the company that pays us was counted more kindly).
 # A planning lead is no setup time (QuickBooks' month covers looking for a provider, too). All after a fact check of 2026-12-22.
 JAN_TIME = {
-    "Gusto": ("under 7 days to switch, by its switching page; 2 weeks from the kickoff with its team until your team is paid, by its offer page", "7d", "14d", "payday", ("Less than seven days", "Switch within 2 weeks", "Your team gets paid")),
+    "Gusto": ("2 to 6 weeks for most companies, by its glossary; 2 weeks from the kickoff with its team until your team is paid, by its offer page; less than a week, by its switching page", "14d", "42d", "payday", ("Less than seven days", "Switch within 2 weeks", "Your team gets paid")),
     "OnPay": ("its help page recommends a first payday at least 1 week away", "7d", "", "payday", ("first check date at least one week away",)),
     "Patriot Software": ("6 to 15 business days to the first payroll run, the steps in its guide added up", "6bd", "15bd", "run",
                          ("data gathering 2-5 business days", "import and setup 3-7 business days", "payroll test 1-3 business days")),
@@ -4590,6 +4598,100 @@ LAST_DAY_JS = (
     'if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",start);else start()})();')
 
 
+# "Which state unemployment sites are down for employers?" (owner, 2026-12-23). Cyberattacks took the unemployment systems of at least 17 states offline in
+# December 2026, the employers' side too: the accounts a new payroll company needs. research/state-sites.csv holds one row per state, read on the state's own
+# pages: state, status (closed | part | again | planned | none | unread), label (other words for the status, "Closed on December 15"), agency, says (our sentence),
+# words (the agency's sentence it rests on), page_date, until (the last day of a planned closing; after it the state has no notice), url, more ("words|address", a
+# second page), read_at. {{sites:table}} writes the states with a notice, {{sites:quiet}} the ones without, {{sites:box}} the box that shows the reader's own
+# state, {{sites:<status>}} the names, {{sites:n_<status>}} their number, {{sites:day}} and {{sites:hour}} the last reading. owner/tools/state_sites.py opens every page again and says which
+# sentence is gone. No row, no table: with the file away the tokens are empty and the page keeps its old text. Undo: take the section out of the page.
+def state_sites():
+    f = ROOT / "research" / "state-sites.csv"
+    rs = sorted(csv.DictReader(f.open()), key=lambda r: r["state"]) if f.exists() else []
+    for r in rs:
+        if r["status"] == "planned" and r["until"] < TODAY.isoformat():     # over: the page read had no other notice
+            r.update(status="none", label="", says="", page_date="", more="")
+    return rs
+
+
+SITE_WORDS = {"closed": "Closed", "part": "Open in part", "again": "Open again", "planned": "Planned closing", "none": "No notice found", "unread": "Not read by us"}
+SITE_SAYS = {"none": "The page we read has no notice of an outage for employers. That is no proof that every part works: we sign in nowhere",
+             "unread": "This site lets no program read it, so we do not know. Its own page says it"}
+
+
+def site_link(r, words=None):
+    return f"[{words or r['agency']}]({r['url']})"
+
+
+def site_word(r):
+    return r["label"] or SITE_WORDS[r["status"]]
+
+
+def site_says(r):       # our sentence with its page, and the second page where there is one
+    more = r["more"].split("|") if r["more"] else None
+    return f"{md_cell(r['says'])} ({site_link(r)}{', ' + r['page_date'] if r['page_date'] else ''}{f'; [{more[0]}]({more[1]})' if more else ''})"
+
+
+def sites_token(arg):
+    rs = state_sites()
+    if not rs:
+        raise SystemExit("{{sites:...}}: research/state-sites.csv is missing or empty")
+    bad = [r["state"] for r in rs if r["status"] not in SITE_WORDS or not r["url"].startswith("https://") or not r["read_at"][:10] <= TODAY.isoformat()]
+    if bad:
+        raise SystemExit(f"research/state-sites.csv: status, address or reading day is wrong for {', '.join(bad)}")
+    of = lambda s: [r for r in rs if r["status"] == s]
+    if arg in SITE_WORDS:       # "Connecticut, Kansas (on December 15), Maine, Maryland and Texas (maintenance page)"
+        return and_list([r["state"] + (f" ({r['label'].lower().replace('closed ', '').replace('december', 'December')})" if r["label"] else "") for r in of(arg)])
+    if arg == "firm":           # the closed ones without a reservation
+        return and_list([r["state"] for r in of("closed") if not r["label"]])
+    if arg.startswith("N_"):    # at the head of a sentence
+        return sites_token("n_" + arg[2:]).capitalize()
+    if arg.startswith("n_"):
+        n = len(of(arg[2:])) if arg != "n_all" else len(rs)
+        return ("no one two three four five six seven eight nine ten eleven twelve".split()[n] if n < 13 else str(n))
+    newest = max(r["read_at"] for r in rs)
+    if arg == "day":
+        return long(newest[:10])
+    if arg == "hour":
+        h, m = int(newest[11:13]), newest[14:16]
+        return f"{(h - 1) % 12 + 1}{':' + m if m != '00' else ''} {'AM' if h < 12 else 'PM'} Pacific time"
+    if arg == "table":
+        out = ["| State | What the agency's own page says |", "|---|---|"]
+        for s in ("closed", "part", "again", "planned"):
+            out += [f"| {r['state']}: {site_word(r)[0].lower() + site_word(r)[1:]} | {site_says(r)} |" for r in of(s)]
+        return "\n".join(out)
+    if arg in ("quiet", "refused"):
+        return and_list(site_link(r, r["state"]) for r in of("none" if arg == "quiet" else "unread"))
+    if arg == "box":
+        return "<!--state-box-->"
+    if arg.startswith("note,"):     # in that state's own section, as long as its site is not open: "Closed on December 23, 2026: ..."
+        r = next(x for x in rs if x["state"] == arg[5:])
+        return f"**Its unemployment site, read on {long(r['read_at'][:10])}:** {site_says(r)}.\n\n" if r["status"] in ("closed", "part", "planned") else ""
+    raise SystemExit(f"{{{{sites:{arg}}}}}: no such part")
+
+
+def state_box():
+    rs = state_sites()
+    data = [[r["state"], site_word(r), r["says"] or SITE_SAYS[r["status"]], r["url"], r["agency"], r["page_date"]] + (r["more"].split("|") if r["more"] else []) for r in rs]
+    opts = "".join(f'<option value="{i}">{r["state"]}</option>' for i, r in enumerate(rs))
+    return ('<section class="jb jb--l ld fb" id="state-box" aria-label="Your own state\'s unemployment site for employers">'
+            f'<p class="jb-f" id="sb-f" hidden><b>Is your state\'s unemployment site open to employers?</b><label for="sb-s">State</label><select id="sb-s"><option value="">Choose one of {len(rs)}</option>{opts}</select></p>'
+            '<div id="sb-a" aria-live="polite" hidden></div></section>\n'
+            f"<script>{STATE_JS.replace('ROWS', json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')).replace('READ', json.dumps(sites_token('day')))}</script>\n")
+
+
+STATE_JS = (
+    '(function(){var d=document,g=function(i){return d.getElementById(i)},s=g("sb-s"),a=g("sb-a"),R=ROWS,D=READ,tm,sent=false;if(!s||!a)return;'
+    'function draw(){var r=s.value===""?null:R[s.value];a.hidden=!r;if(!r)return;var P=[],p;for(var i=0;i<3;i++){p=d.createElement("p");P.push(p)}'
+    'p=d.createElement("b");p.textContent=r[0]+": "+r[1].charAt(0).toLowerCase()+r[1].slice(1);P[0].appendChild(p);P[1].textContent=r[2]+". ";'
+    'if(r[6]){p=d.createElement("a");p.href=r[7];p.rel="noopener";p.textContent=r[6].charAt(0).toUpperCase()+r[6].slice(1);P[1].appendChild(p)}'
+    'p=d.createElement("a");p.href=r[3];p.rel="noopener";p.textContent=r[4]+(r[1].indexOf("Not")?", the page we read":"");P[2].className="jb-s";P[2].appendChild(p);'
+    'P[2].appendChild(d.createTextNode((r[1].indexOf("Not")?" on "+D+(r[5]?" (its notice: "+r[5]+")":""):"")+". This can change within hours: that page is newer than this line."));'
+    'a.textContent="";P.forEach(function(q){a.appendChild(q)})}'
+    'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(s.value!==""&&!sent){sent=true;if(typeof window.gtag==="function")window.gtag("event","state_used")}},1200)}'
+    's.addEventListener("change",used);g("sb-f").hidden=false;draw();addEventListener("pageshow",draw)})();')
+
+
 def w2_forms_box():
     n = 5
     sums = ", ".join(f"{p} <b>{money(f * n)}</b>" for p, f in W2_MAILED)
@@ -4731,7 +4833,7 @@ def paste_days_box(body, url):
     each row's own source pages. Letters to news desks say "run the table as it is"; this is how."""
     lines = [[c.strip() for c in ln.strip().strip("|").split("|")] for ln in
              re.search(r"((?:^\|.*\n)+)\n*<!--lastdays-->", body, re.M).group(1).strip().splitlines()]
-    read = re.search(r"All pages in the table were read (\w+ \d+(?: or \d+)?, \d{4})", body).group(1)
+    read = re.search(r"All pages in the table were read (\w+ \d+(?: (?:or|to) \d+)?, \d{4})", body).group(1)
     here = url + "?utm_source=table#last-day-2026-payroll"
     plain = lambda c: re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", c)
     links = lambda c: re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", c)
@@ -4761,7 +4863,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:button|records-request|notice-letter|planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:button|records-request|notice-letter|planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day|state-box)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

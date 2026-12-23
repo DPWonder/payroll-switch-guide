@@ -1,14 +1,38 @@
 ---
 title: How do I give a new payroll provider access to my state tax accounts?
-seo_title: How do I give a payroll provider state tax account access?
+seo_title: Which state unemployment sites are down for employers?
 slug: how-to-give-a-new-payroll-provider-access-to-state-tax-accounts
 type: question
-checked: 2026-12-02
-description: What 15 state agencies say about letting a payroll provider act on a state tax account, and how the old provider's access ends.
+checked: 2026-12-23
+checked_but: except where another date is given
+description: Every state's unemployment site, open or closed to employers after the December cyberattacks, and how a payroll provider gets access.
 ---
-On December 2, 2026, the agency pages read for 15 states showed no single way to give a payroll provider access to a state tax account. In some, the employer grants access in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer ([every state reading, with the agency's page linked]({{site}}data/official.csv)).
+On {{sites:day}}, employers could not get into their online unemployment accounts in {{sites:firm}}, by those states' own pages, after this month's cyberattacks ([Connecticut's notice](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery); [every state](#state-sites)). In Texas the sign-in address led to a maintenance page that lets no program read it. Kansas said on December 15 that public access was off, its newest notice we could open. {{sites:N_unread}} states' pages could not be read.
 
-Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+A new payroll provider asks for the account number and the rate kept there, and in some states for a permission given there.
+
+How that permission is given differs by state. In some, the employer grants it in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer. Each agency keeps its own record of who may act for an employer, apart from the federal Form 8655: a switch can mean one step for the new provider and one to end the old provider's access, in each state with employees. The 15 states below were read on December 2, 2026 ([every reading]({{site}}data/official.csv)). It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Which state unemployment sites are down for employers? {#state-sites}
+
+{{sites:box}}
+
+Read on {{sites:day}}, on the states' own pages only, by {{sites:hour}}:
+
+{{sites:table}}
+
+**No notice for employers** on the page read, which is no proof that every part works: {{sites:quiet}}.
+
+**Not read**, because the site lets no program in; its own page tells you: {{sites:refused}}.
+
+### What a closed site holds up when you change payroll company
+
+- **The account number and the rate.** Four companies differ when one is missing. Gusto adds state and local account numbers later ([set-up](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read {{pday:gusto,new_account_bank}}). OnPay asks for the unemployment ID and the rate of each state ([switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read {{pday:onpay,data_needed}}). At Patriot a number you have applied for can be entered later ([what is needed](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read {{pday:patriot,state_account_needed}}). SurePayroll has the numbers on its list for a January start ([year-end article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read {{pday:surepayroll,data_needed}}). The payroll company you have now files under them, so it has the number and the 2026 rate ([what to ask it for](/what-reports-do-i-need-from-my-old-payroll-provider/)); from January 1 the 2027 rate counts.
+- **The permission.** Where a state takes it only in the employer's online account, that step waits until the site is back. Maine has a paper form for it, UC-28; the other notices do not speak of it.
+- **The wage report for October to December.** No notice we could read moves its date; the maintenance page of Texas, which we could not read, may: look there. Connecticut's [due-date page](https://portal.ct.gov/dol/knowledge-base/articles/unemployment-taxes/what-are-the-due-dates-of-my-quarterly-tax-returns) still says January 31 or the next business day; Kansas promises guidance to those who cannot meet a deadline. Agree in writing which company files it and pays the tax.
+- **The 2027 rate.** Maryland puts its January notice into BEACON and also sends it [the way you chose](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml).
+
+{{when:..2027-01-15|The last day to start with a new company for a first payday on January 8 or 15: [six of them side by side](/when-to-switch-payroll-to-start-january-1/#your-january).}}
 
 ## California
 
@@ -26,7 +50,7 @@ These readings come from two New York agencies, and each names its own form. The
 
 ## Texas
 
-- {{official:state_tx,0}}
+{{sites:note,Texas}}- {{official:state_tx,0}}
 - {{official:state_tx,1}}
 
 The two Texas readings were seen only through a page summary, not confirmed in the page's own text. Open the Texas Workforce Commission pages linked above before relying on them.
@@ -101,7 +125,7 @@ These readings are from each state agency's own pages and forms, read in the pag
 
 ### Virginia
 
-- {{official:state_va,0}}
+{{sites:note,Virginia}}- {{official:state_va,0}}
 - {{official:state_va,1}}
 - {{official:state_va,2}}
 
@@ -159,6 +183,7 @@ The Texas Workforce Commission reading says Form C-43 revokes a Form C-42 author
 
 ## Sources
 
+- The unemployment agencies' own pages, linked in [the list above](#state-sites)
 - [California EDD: e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)
 - [New York Tax Department: Power of attorney](https://www.tax.ny.gov/poa/)
 - [New York Department of Labor: third-party representatives](https://dol.ny.gov/bizserve/ui/register/tpr)

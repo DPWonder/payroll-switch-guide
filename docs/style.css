@@ -118,6 +118,7 @@ tr:last-child td{border-bottom:0}
 .note.ask,.lead-note,.ref,.ref-note{font-family:var(--sans);font-size:13px}
 .ref-note{color:var(--soft)}
 .cta .note{font:13px/1.45 var(--sans);color:var(--soft);margin:12px 0 0}
+.prose .cta+p{margin-top:24px}
 .fine{font:13px/1.5 var(--sans);color:var(--soft);margin:30px 0 0}
 
 /* home: the two indexes read as ruled lists */
