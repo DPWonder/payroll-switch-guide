@@ -101,9 +101,9 @@ Help article notes PEO services are available only in the 50 U.S. states and are
 
 No page about switching to the US PEO specifically was found; the PEO product page and PEO help section say nothing on migration steps, timing or year-to-date history. Source: [remote.com/global-hr/professional-employer-organization](https://remote.com/global-hr/professional-employer-organization), read December 9, 2026.
 
-## What Remote charges, as its pricing page showed on December 21, 2026
+## What Remote charges, as its pricing page showed on December 22, 2026
 
-Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 21, 2026.
+Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity. Source: [remote.com/pricing](https://remote.com/pricing), read December 22, 2026.
 
 Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

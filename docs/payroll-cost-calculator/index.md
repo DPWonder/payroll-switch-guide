@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/payroll-cost-calculator/
 Checked: 2026-12-22
 
-On December 21, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
+On December 22, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person; this calculator adds those listed fees up for the number of people you type ([every price reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)).
 
 ## Work out the listed monthly price for your number of people {#work-it-out}
 
@@ -18,17 +18,17 @@ Starting with a new provider in January? For a first payday on January 8, the la
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 21, 2026](https://gusto.com/product/pricing) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 21, 2026](https://gusto.com/product/pricing) |
 | [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill): Payroll | $50 base + $8 per person | $90 | $130 | $250 | [December 21, 2026](https://www.justworks.com/pricing) |
-| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 21, 2026](https://onpay.com/payroll/software/costs-pricing/) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
-| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 21, 2026](https://www.patriotsoftware.com/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Payroll | $50 base + $7 per person | $85 | $120 | $225 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Premium | $88 base + $13 per person | $153 | $218 | $413 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Elite | $134 base + $17 per person | $219 | $304 | $559 | [December 21, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
-| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/#your-bill): Full-service payroll | $35 base + $6 per person | $65 | $95 | $185 | [December 21, 2026](https://squareup.com/us/en/payroll/pricing) |
+| [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill): Payroll Essentials | $49 base + $6 per person | $79 | $109 | $199 | [December 22, 2026](https://onpay.com/payroll/software/costs-pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Basic Payroll | $17 base + $4 per person | $37 | $57 | $117 | [December 22, 2026](https://www.patriotsoftware.com/pricing/) |
+| [Patriot Software](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill): Full Service Payroll | $37 base + $5 per person | $62 | $87 | $162 | [December 22, 2026](https://www.patriotsoftware.com/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Payroll | $50 base + $7 per person | $85 | $120 | $225 | [December 22, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Premium | $88 base + $13 per person | $153 | $218 | $413 | [December 22, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill): Workforce Elite | $134 base + $17 per person | $219 | $304 | $559 | [December 22, 2026](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Square Payroll](https://payrollswitchguide.com/square-payroll-cost/#your-bill): Full-service payroll | $35 base + $6 per person | $65 | $95 | $185 | [December 22, 2026](https://squareup.com/us/en/payroll/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service | $29 base + $7 per person | $64 | $99 | $204 | [December 21, 2026](https://www.surepayroll.com/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): Full Service payroll + SureHR | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://www.surepayroll.com/pricing) |
 | [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill): No Tax Filing | $20 base + $4 per person | $40 | $60 | $120 | [December 21, 2026](https://www.surepayroll.com/switch) |
-| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/#your-bill): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 21, 2026](https://www.waveapps.com/payroll) |
+| [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/#your-bill): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 22, 2026](https://www.waveapps.com/payroll) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -70,7 +70,7 @@ Accountants, bookkeepers and anyone writing for small employers may show this ca
 
 ### How much does payroll cost per employee each month?
 
-At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 21, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
+At the listed rate, a plan's monthly price is its base fee plus its per-person fee times the people paid. On December 22, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person. Taxes, add-ons, state fees and offers are not included, and a quote sets the price a business pays.
 
 ### Do payroll providers charge a base fee?
 

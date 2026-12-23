@@ -3,11 +3,11 @@
 Source: https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/
 Checked: 2026-12-22
 
-On December 21, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 22, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is SurePayroll's December 31, 2026 offer?
 
-Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
 
 Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
@@ -73,7 +73,7 @@ For more on year-end timing, see [What payroll switch offers expire before Janua
 
 ### What is SurePayroll's December 31, 2026 offer?
 
-Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
 
 ### How long does SurePayroll say it takes to switch?
 

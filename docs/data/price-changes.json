@@ -23,7 +23,7 @@
    "old_value_read": "2026-12-08",
    "new_value": "Three months free on the pricing page for each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027",
    "source_url": "https://gusto.com/product/pricing",
-   "still_shown_on": "2026-12-21",
+   "still_shown_on": null,
    "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
    "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
   },
@@ -36,7 +36,7 @@
    "old_value_read": "2026-12-09",
    "new_value": "A limited-time price for teams of 1 to 9 that sign up online: Paychex Flex Essentials at $39 a month plus $5 per employee, no end date stated",
    "source_url": "https://www.paychex.com/payroll/paychex-flex-essentials",
-   "still_shown_on": "2026-12-21",
+   "still_shown_on": "2026-12-22",
    "switch_page": "https://payrollswitchguide.com/switch-to-paychex/",
    "cost_page": "https://payrollswitchguide.com/paychex-payroll-cost/"
   },
@@ -49,7 +49,7 @@
    "old_value_read": "2026-12-11",
    "new_value": "The same free migration support, now for a business that speaks to Sales and creates an account by January 31, 2027",
    "source_url": "https://gusto.com/go/limited-time-migration",
-   "still_shown_on": "2026-12-21",
+   "still_shown_on": "2026-12-22",
    "switch_page": "https://payrollswitchguide.com/switch-to-gusto/",
    "cost_page": "https://payrollswitchguide.com/gusto-payroll-cost/"
   },
@@ -62,7 +62,7 @@
    "old_value_read": "2026-12-07",
    "new_value": "$1 a month for 3 months on each payroll plan, ending by February 8, 2027 at the latest",
    "source_url": "https://quickbooks.intuit.com/payroll/pricing/",
-   "still_shown_on": "2026-12-21",
+   "still_shown_on": "2026-12-22",
    "switch_page": "https://payrollswitchguide.com/switch-to-quickbooks-payroll/",
    "cost_page": "https://payrollswitchguide.com/quickbooks-payroll-cost/"
   },

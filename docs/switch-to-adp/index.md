@@ -89,13 +89,13 @@ Every ADP plan, offer and fee outside the plan price: [How much does ADP cost pe
 
 ## Any offer ADP states for new or switching customers
 
-Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026.
+Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 
-Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026.
+Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
-Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026.
+Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
-Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 21, 2026.
+Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -157,8 +157,8 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: info.adp.com/lp=11737](https://info.adp.com/lp=11737) (read December 7, 2026)
 - [ADP: adp.com/what-we-offer/products/run-powered-by-adp](https://www.adp.com/what-we-offer/products/run-powered-by-adp) (read December 12, 2026)
 - [ADP: adpreferralrewards.com/clientterms](https://www.adpreferralrewards.com/clientterms/) (read December 12, 2026)
-- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 21, 2026)
-- [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 21, 2026)
+- [ADP: adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) (read December 22, 2026)
+- [ADP: adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs) (read December 22, 2026)
 - [ADP: rollbyadp.com/pricing](https://www.rollbyadp.com/pricing) (read December 21, 2026)
 - [ADP: adp.com/what-we-offer/payroll/payroll-for-one-employee](https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee) (read December 12, 2026)
 - [ADP: ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos) (read December 21, 2026)

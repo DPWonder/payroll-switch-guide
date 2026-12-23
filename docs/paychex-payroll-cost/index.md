@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/paychex-payroll-cost/
 Checked: 2026-12-22
 
-On December 21, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed these prices: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. (That line is from [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026.) All 5 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
+On December 22, 2026, Paychex's own [pricing page](https://www.paychex.com/payroll/compare-payroll-solutions) showed these prices: The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. (That line is from [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 22, 2026.) All 5 lines read from Paychex's pages about its plans and prices are in the table below, each with the day it was read.
 
 Each line below is dated and links the Paychex page it came from; where a page showed no price, this page says so. Its only sums are the labelled "At the listed rate" lines (listed base plus per-person fee). Your own quote or agreement with Paychex, not read here, sets your price. This page is information, not tax, legal or payroll advice.
 
@@ -15,15 +15,15 @@ Switching to Paychex: [How do I switch to Paychex, and what does it need from my
 
 | Plan and price, as Paychex's page showed it | Read | Source |
 |---|---|---|
-| Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. | December 21, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
-| Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. | December 21, 2026 | [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials) |
+| Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. | December 22, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
+| Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. | December 22, 2026 | [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials) |
 | Foundations (described as AI and HR features, tagged 'Best Value'): no price shown, button 'Request Pricing'. | December 21, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
 | Advanced (described as enhanced service needs): no price shown, button 'Request Pricing'. | December 21, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
 | Complete (described as premium services): no price shown, button 'Request Pricing'. | December 21, 2026 | [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) |
 
 ## Paychex Flex Essentials or the $65 starting line: 1 to 9 employees
 
-On December 21, 2026, Paychex's pages showed two listed rates. [Paychex Flex Essentials](https://www.paychex.com/payroll/paychex-flex-essentials) was $39 per month plus $5 per employee, a limited-time offer for businesses with 1 to 9 employees that sign up online. The [packages page](https://www.paychex.com/payroll/compare-payroll-solutions) said plans start at $65 per month plus $8 per employee, without tying that line to a named package. At the listed rate, each base fee plus its per-employee fee comes to:
+On December 22, 2026, Paychex's pages showed two listed rates. [Paychex Flex Essentials](https://www.paychex.com/payroll/paychex-flex-essentials) was $39 per month plus $5 per employee, a limited-time offer for businesses with 1 to 9 employees that sign up online. The [packages page](https://www.paychex.com/payroll/compare-payroll-solutions) said plans start at $65 per month plus $8 per employee, without tying that line to a named package. At the listed rate, each base fee plus its per-employee fee comes to:
 
 - **Paychex Flex Essentials, 1 to 9 employees only** ($39 base + $5 per person): 2 people $49, 3 people $54, 5 people $64, 7 people $74, 9 people $84 a month.
 - **The packages page's starting line** ($65 base + $8 per person): 2 people $81, 3 people $89, 5 people $105, 7 people $121, 9 people $137, 10 people $145 a month.
@@ -41,7 +41,7 @@ What the pages add around those figures:
 
 ## How has Paychex's published price changed?
 
-This site has read Paychex's pages on 12 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. What did change, newest first:
+This site has read Paychex's pages on 13 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. What did change, newest first:
 
 - December 21, 2026, Paychex, offer: A limited-time price for teams of 1 to 9 that sign up online: Paychex Flex Essentials at $39 a month plus $5 per employee, no end date stated. Before (read December 9, 2026): No dollar figure on the small-business payroll page; the pricing page said plans start at $65 a month plus $8 per employee. [Paychex's page](https://www.paychex.com/payroll/paychex-flex-essentials)
 
@@ -49,7 +49,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer Paychex states
 
-**Limited-time price.** Paychex Flex Essentials: $39/month base + $5 per employee, called a limited-time offer, for businesses with 1 to 9 employees that sign up online. No end date is stated on the page. Payroll tax administration fees may apply. Source: [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026.
+**Limited-time price.** Paychex Flex Essentials: $39/month base + $5 per employee, called a limited-time offer, for businesses with 1 to 9 employees that sign up online. No end date is stated on the page. Payroll tax administration fees may apply. Source: [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 22, 2026.
 
 **Offer for new or switching customers.** Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
 
@@ -85,9 +85,9 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Paychex's own pages that name a fee per employee, per person or per worker, as read.
 
-Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 22, 2026.
 
-Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. Source: [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026.
+Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated. Source: [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 22, 2026.
 
 ### Does Paychex have hidden fees or a setup fee?
 
@@ -103,7 +103,7 @@ Small-business page says onboarding can be done on your own or with an implement
 
 What Paychex's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** Paychex Flex Essentials: $39/month base + $5 per employee, called a limited-time offer, for businesses with 1 to 9 employees that sign up online. No end date is stated on the page. Payroll tax administration fees may apply. Source: [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 21, 2026.
+**Limited-time price.** Paychex Flex Essentials: $39/month base + $5 per employee, called a limited-time offer, for businesses with 1 to 9 employees that sign up online. No end date is stated on the page. Payroll tax administration fees may apply. Source: [paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials), read December 22, 2026.
 
 **Offer for new or switching customers.** Only for new clients referred by their CPA under the AICPA/Paychex (CPA.com) Partner Program: up to one month free of a Paychex Flex payroll package, credited for the first 30 days, plus a six-month money-back guarantee. Source: [paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program), read December 9, 2026.
 
@@ -120,7 +120,7 @@ Paychex Promise: free for the first three months of service, then a fixed fee; s
 Every line from Paychex above links the page of Paychex's it was read from. The pages read:
 
 - [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 21, 2026)
-- [Paychex: paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials) (read December 21, 2026)
+- [Paychex: paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials) (read December 22, 2026)
 - [Paychex: paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll) (read December 21, 2026)
 - [Paychex: paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program) (read December 9, 2026)
 - [Paychex: paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection) (read December 9, 2026)

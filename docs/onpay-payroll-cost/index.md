@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/onpay-payroll-cost/
 Checked: 2026-12-22
 
-At its listed price, OnPay costs $49 a month plus $6 per worker for Payroll Essentials, its one base plan; add-ons and bundles come on top ([OnPay's pricing page](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
+At its listed price, OnPay costs $49 a month plus $6 per worker for Payroll Essentials, its one base plan; add-ons and bundles come on top ([OnPay's pricing page](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
 All 9 lines read from OnPay's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -17,19 +17,19 @@ Switching to OnPay: [How do I switch to OnPay, and what does it need from my old
 
 | Plan and price, as OnPay's page showed it | Read | Source |
 |---|---|---|
-| Payroll Essentials (the one base plan): $49/month base + $6/month per worker. | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
-| HR add-on: + $15/month base and $2/month per worker. | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
-| Time Tracking add-on: + $15/month base and $4/month per worker. | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
-| Compliance Resources add-on: + $10/month base (no per-worker fee shown). | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
-| Live HR Support add-on: + $65/month base (no per-worker fee shown). | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Payroll Essentials (the one base plan): $49/month base + $6/month per worker. | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| HR add-on: + $15/month base and $2/month per worker. | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Time Tracking add-on: + $15/month base and $4/month per worker. | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Compliance Resources add-on: + $10/month base (no per-worker fee shown). | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Live HR Support add-on: + $65/month base (no per-worker fee shown). | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
 | Benefits add-on (health, dental, vision and more): no software fee shown; pay plan premiums only. | December 9, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
-| Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
-| Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
-| Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. | December 21, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
+| Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. | December 22, 2026 | [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/) |
 
 ## How has OnPay's published price changed?
 
-This site has read OnPay's pages on 11 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. No offer changed either.
+This site has read OnPay's pages on 12 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. No offer changed either.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -65,25 +65,25 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on OnPay's own pages that name a fee per employee, per person or per worker, as read.
 
-Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
-HR add-on: + $15/month base and $2/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+HR add-on: + $15/month base and $2/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
-Time Tracking add-on: + $15/month base and $4/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Time Tracking add-on: + $15/month base and $4/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
-Compliance Resources add-on: + $10/month base (no per-worker fee shown). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Compliance Resources add-on: + $10/month base (no per-worker fee shown). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
-Live HR Support add-on: + $65/month base (no per-worker fee shown). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Live HR Support add-on: + $65/month base (no per-worker fee shown). Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
-Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
-Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
-Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
 At the listed rate, OnPay's listed base fee plus its per-person fee comes to:
 
-- **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+- **Payroll Essentials** ($49 base + $6 per person): 5 people $79, 10 people $109, 25 people $199 a month. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
 These lines add up OnPay's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 

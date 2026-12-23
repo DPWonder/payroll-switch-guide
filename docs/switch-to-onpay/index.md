@@ -93,9 +93,9 @@ Employees default to a Single/0 tax election unless they or an admin set otherwi
 
 OnPay lists integrations with QuickBooks (Desktop and Online) and Xero, and says its integrations sync payroll data after each pay run. Source: [onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/), read December 22, 2026.
 
-## What OnPay charges, as its pricing page showed on December 21, 2026
+## What OnPay charges, as its pricing page showed on December 22, 2026
 
-Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 21, 2026.
+Payroll Essentials (the one base plan): $49/month base + $6/month per worker. Source: [onpay.com/payroll/software/costs-pricing](https://onpay.com/payroll/software/costs-pricing/), read December 22, 2026.
 
 Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

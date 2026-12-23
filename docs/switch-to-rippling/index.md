@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-to-rippling/
 Checked: 2026-12-22
 
-On December 9, 21 and 22, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
+On December 9 and 22, 2026, Rippling's own [small business page](https://www.rippling.com/solutions/small-businesses) said that an Implementation Manager guides the customer through importing employee data, configuring benefits and the first payroll run. A Rippling blog guide, written as general advice, says a new vendor may ask for pay stubs or a payroll journal, payroll tax returns, and tax deposit dates and amounts.
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -99,9 +99,9 @@ A step-by-step guide, sample timelines by company size and a go-live checklist a
 
 A 2021 Rippling guide for leaving Intuit Online Payroll gives two ways to bring this year's payroll history: give Rippling access (enter the old login during setup, or add setup@rippling.com as an admin), after which Rippling's team starts the import within four business days; or download the payroll detail reports for employees and for contractors and email them to the Rippling contact. Source: [go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf), read December 9, 2026.
 
-## What Rippling charges, as its pricing page showed on December 21, 2026
+## What Rippling charges, as its pricing page showed on December 22, 2026
 
-Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 21, 2026.
+Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added. Source: [rippling.com/solutions/small-businesses](https://www.rippling.com/solutions/small-businesses), read December 22, 2026.
 
 Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

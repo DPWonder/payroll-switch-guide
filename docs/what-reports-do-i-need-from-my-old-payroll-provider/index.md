@@ -3,11 +3,36 @@
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
 Checked: 2026-12-22
 
-On December 22, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+On December 22, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). [A one-page request to your old company, to copy or print](#request), is on this page.
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 **For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
+## A one-page request to send to your old payroll company {#request}
+
+**Payroll records we need before our account closes**
+
+To: [payroll company]
+
+We are changing payroll providers. Our last payday with you is [date]. Please send us these records for [year], or tell us where to download them:
+
+1. Pay, taxes and deductions for that year, for every employee paid in it, including people who have left.
+2. The payroll register or journal for each pay date.
+3. Copies of the federal, state and local payroll tax returns for that year, such as Forms 941 and 940, including any filed after it ends.
+4. The tax deposits made for that year's payrolls, with dates and amounts.
+5. Each employee's current deductions, garnishments and time-off balances.
+
+Please also tell us in writing:
+
+- who prepares and files the Forms W-2 for that year;
+- which reports and forms we can still open after the account closes, and for how long.
+
+This is a request for records. It does not give, change or withdraw any notice of cancellation.
+
+From: [your business]
+
+The first four records are the ones the providers in the table below ask for most. Some ask for less when the first payroll with them is the first of a new year, and some want more: each provider's own list is under [What each provider says it needs](#what-each-provider-says-it-needs). How much notice each company asks for is on [How much notice do payroll providers need?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
 
 ## Reports to get from the old provider before access ends
 

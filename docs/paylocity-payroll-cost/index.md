@@ -21,7 +21,7 @@ Switching to Paylocity: [How do I switch to Paylocity, and what does it need fro
 
 ## How has Paylocity's published price changed?
 
-This site has read Paylocity's pages on 11 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price was shown to a visitor on any of them. No offer changed either.
+This site has read Paylocity's pages on 12 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price was shown to a visitor on any of them. No offer changed either.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -29,15 +29,15 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** Not stated. No limited-time price is shown because no price is shown; the only limited-time item is the new-client free-month offer. Source: [paylocity.com/pricing](https://www.paylocity.com/pricing/), read December 9, 2026.
 
-**Offer for new or switching customers.** A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+**Offer for new or switching customers.** A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
-A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
-**Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+**Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
-Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
@@ -49,7 +49,7 @@ Outside the plan prices above, as Paylocity's pages said them:
 
 Small business payroll FAQ says Paylocity charges per employee per month, not per payroll run, and that cost depends on modules, services and employee count. It also claims no upgrade costs or tiered pricing thresholds as you grow. Source: [paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/), read December 9, 2026.
 
-A note under the tier table says organizations with 1-50 employees are eligible for Small Business Grow tiers. The page does not say what 51-99 employee firms get. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 9, 2026.
+A note under the tier table says organizations with 1-50 employees are eligible for Small Business Grow tiers. The page does not say what 51-99 employee firms get. Source: [paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/), read December 22, 2026.
 
 ## Setup and implementation: who does it, and what Paylocity says it costs
 
@@ -87,15 +87,15 @@ What Paylocity's own pages showed on the day they were read. An offer can end or
 
 **Limited-time price.** Not stated. No limited-time price is shown because no price is shown; the only limited-time item is the new-client free-month offer. Source: [paylocity.com/pricing](https://www.paylocity.com/pricing/), read December 9, 2026.
 
-**Offer for new or switching customers.** A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+**Offer for new or switching customers.** A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
-A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
-**Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+**Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
-Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
 
@@ -106,7 +106,7 @@ Every line from Paylocity above links the page of Paylocity's it was read from. 
 - [Paylocity: paylocity.com/pricing](https://www.paylocity.com/pricing/) (read December 9, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small](https://www.paylocity.com/who-we-serve/company-size/small/) (read December 9, 2026)
 - [Paylocity: paylocity.com/who-we-serve/company-size/small/payroll](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) (read December 9, 2026)
-- [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/) (read December 21, 2026)
+- [Paylocity: paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/) (read December 22, 2026)
 - [Paylocity: paylocity.com/resources/learn/blogs/why-switch-to-paylocity](https://www.paylocity.com/resources/learn/blogs/why-switch-to-paylocity/) (read December 9, 2026)
 - [Paylocity: paylocity.com/company/serving-you/elevate-solutions/imple...](https://www.paylocity.com/company/serving-you/elevate-solutions/implementation/) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)

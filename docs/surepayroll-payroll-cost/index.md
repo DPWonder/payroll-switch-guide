@@ -26,7 +26,7 @@ Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need
 
 ## How has SurePayroll's published price changed?
 
-This site has read SurePayroll's pages on 13 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. No offer changed either.
+This site has read SurePayroll's pages on 14 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. No offer changed either.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -34,7 +34,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** Not stated. No plan price is labelled limited-time; the only limited-time item is the free-months promotion. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
-**Offer for new or switching customers.** Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+**Offer for new or switching customers.** Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
 
 **Terms of the offer.** Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
@@ -102,7 +102,7 @@ What SurePayroll's own pages showed on the day they were read. An offer can end 
 
 **Limited-time price.** Not stated. No plan price is labelled limited-time; the only limited-time item is the free-months promotion. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
 
-**Offer for new or switching customers.** Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+**Offer for new or switching customers.** Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
 
 **Terms of the offer.** Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
@@ -118,7 +118,7 @@ Every line from SurePayroll above links the page of SurePayroll's it was read fr
 - [SurePayroll: surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/switch](https://www.surepayroll.com/switch) (read December 21, 2026)
 - [SurePayroll: surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch) (read December 9, 2026)
-- [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 21, 2026)
+- [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 22, 2026)
 - [SurePayroll: surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)

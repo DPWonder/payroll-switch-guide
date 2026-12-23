@@ -99,7 +99,7 @@ Every SurePayroll plan, offer and fee outside the plan price: [How much does Sur
 
 ## Any offer SurePayroll states for new or switching customers
 
-Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
 
 Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
@@ -164,7 +164,7 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 - [SurePayroll: surepayroll.com/pricing](https://www.surepayroll.com/pricing) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/payroll](https://www.surepayroll.com/payroll) (read December 9, 2026)
-- [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 21, 2026)
+- [SurePayroll: surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer) (read December 22, 2026)
 - [SurePayroll: surepayroll.com/pricing-household](https://www.surepayroll.com/pricing-household) (read December 9, 2026)
 - [SurePayroll: surepayroll.com/legal/terms-of-use](https://www.surepayroll.com/legal/terms-of-use) (read December 9, 2026)
 - [SurePayroll: secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf](https://secure.surepayroll.com/enroll/pdffiles/cts/sp_psa.pdf) (read December 9, 2026)

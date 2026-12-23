@@ -101,9 +101,9 @@ Guarantee: if a tax agency notice results from an error made by Square Payroll, 
 
 If the business type changes and the IRS issues a new EIN, a new Square Payroll account is needed; tax caps reset and W-2s must be filed under both EINs. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 9, 2026.
 
-## What Square Payroll charges, as its pricing page showed on December 21, 2026
+## What Square Payroll charges, as its pricing page showed on December 22, 2026
 
-Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
+Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
 Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

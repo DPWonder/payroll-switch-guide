@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/square-payroll-cost/
 Checked: 2026-12-22
 
-At its listed price, Square Payroll costs $35 a month plus $6 per person paid for full-service payroll, with the payroll taxes filed for you ([Square Payroll's pricing page](https://squareup.com/us/en/payroll/pricing), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
+At its listed price, Square Payroll costs $35 a month plus $6 per person paid for full-service payroll, with the payroll taxes filed for you ([Square Payroll's pricing page](https://squareup.com/us/en/payroll/pricing), read December 22, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
 Both lines read from Square Payroll's pages about its plans and prices are in the table below, each with the day it was read.
 
@@ -17,12 +17,12 @@ Switching to Square Payroll: [How do I switch to Square Payroll, and what does i
 
 | Plan and price, as Square Payroll's page showed it | Read | Source |
 |---|---|---|
-| Full-service payroll: $35/month base + $6/month per person paid. | December 21, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
-| Contractor-only payroll: $6/month per person paid (no base fee shown). | December 21, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
+| Full-service payroll: $35/month base + $6/month per person paid. | December 22, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
+| Contractor-only payroll: $6/month per person paid (no base fee shown). | December 22, 2026 | [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) |
 
 ## How has Square Payroll's published price changed?
 
-This site has read Square Payroll's pages on 12 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings.
+This site has read Square Payroll's pages on 13 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -70,13 +70,13 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on Square Payroll's own pages that name a fee per employee, per person or per worker, as read.
 
-Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
+Full-service payroll: $35/month base + $6/month per person paid. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
-Contractor-only payroll: $6/month per person paid (no base fee shown). Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
+Contractor-only payroll: $6/month per person paid (no base fee shown). Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
 At the listed rate, Square Payroll's listed base fee plus its per-person fee comes to:
 
-- **Full-service payroll** ($35 base + $6 per person): 5 people $65, 10 people $95, 25 people $185 a month. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 21, 2026.
+- **Full-service payroll** ($35 base + $6 per person): 5 people $65, 10 people $95, 25 people $185 a month. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
 
 These lines add up Square Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 

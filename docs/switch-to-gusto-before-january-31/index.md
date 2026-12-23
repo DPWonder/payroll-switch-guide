@@ -17,7 +17,7 @@ New customers who sign up through an existing customer's referral link between O
 
 Three months free on the Simple, Plus, Premium and Solo plans, for new customers who create a Gusto account by January 31, 2027 and run payroll by February 28, 2027. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 21, 2026.
 
-Free migration support for a business that switches from another payroll provider, speaks to Gusto's Sales team and creates an account by January 31, 2027. Under 10 employees: Priority Migration Support (valued at $149). 10 or more employees: Dedicated Migration Support (valued at $349), where a specialist enters employee data, payroll history and deductions. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 21, 2026.
+Free migration support for a business that switches from another payroll provider, speaks to Gusto's Sales team and creates an account by January 31, 2027. Under 10 employees: Priority Migration Support (valued at $149). 10 or more employees: Dedicated Migration Support (valued at $349), where a specialist enters employee data, payroll history and deductions. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
 
 On the page for the free migration support, the 'Terms apply' link goes to Gusto's general promotion terms (last updated February 27, 2023), which do not mention this offer. They say offers cannot be combined unless indicated, need an account in good standing, and Gusto may modify or cancel an offer at any time. Source: [gusto.com/legal/promotions/promotional-terms](https://gusto.com/legal/promotions/promotional-terms), read December 12, 2026.
 
@@ -27,9 +27,9 @@ The three free months and the $100 gift card through a customer's referral link 
 
 ## How long does Gusto say switching takes?
 
-Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 21, 2026.
+Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 22, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 21, 2026.
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
 
 Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 21, 2026.
 
@@ -75,13 +75,13 @@ New customers who sign up through an existing customer's referral link between O
 
 Three months free on the Simple, Plus, Premium and Solo plans, for new customers who create a Gusto account by January 31, 2027 and run payroll by February 28, 2027. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), read December 21, 2026.
 
-Free migration support for a business that switches from another payroll provider, speaks to Gusto's Sales team and creates an account by January 31, 2027. Under 10 employees: Priority Migration Support (valued at $149). 10 or more employees: Dedicated Migration Support (valued at $349), where a specialist enters employee data, payroll history and deductions. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 21, 2026.
+Free migration support for a business that switches from another payroll provider, speaks to Gusto's Sales team and creates an account by January 31, 2027. Under 10 employees: Priority Migration Support (valued at $149). 10 or more employees: Dedicated Migration Support (valued at $349), where a specialist enters employee data, payroll history and deductions. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
 
 ### How long does Gusto say switching takes?
 
-Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 21, 2026.
+Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 22, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 21, 2026.
+Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
 
 Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 21, 2026.
 

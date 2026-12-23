@@ -857,6 +857,10 @@ if "--built" in sys.argv:
                 if ([m for *_, m in them] != [build.money(b + e * n) for b, e in got["e"]] or who in [slugs.get(u) for u, _, _ in them] or len(them) != len(build.BILL_NAMES) - (who in build.BILL_NAMES)
                         or [x[1].lower() for x in them] != sorted(x[1].lower() for x in them) or not all(said_(slugs[u], b, e) for (u, _, _), (b, e) in zip(them, got["e"]))):
                     problems.append(f"{p['slug']}: the other providers in the bill box are not A to Z, not complete, or differ from their own readings")
+        if "<!--records-request-->" in p["body"]:         # the request to the old payroll company: one box, its four gaps, no partner link in it
+            box = re.findall(r'<section class="jb rr" id="records-request".*?</section>', (docs / p["slug"] / "index.html").read_text(), re.S)
+            if len(box) != 1 or sorted(re.findall(r'data-rr="(\w)"', box[0])) != ["b", "c", "d", "y"] or "data-out" in box[0] or "does not give, change or withdraw any notice of cancellation" not in box[0]:
+                problems.append(f"/{p['slug']}/: the request to the old payroll company is missing, doubled, or lost a gap or its last sentence")
         if "<!--pay-calendar-->" in p["body"]:            # the 2027 payday calendar: every day in it worked out again here, by another road than build.py's
             import calendar as _cal
             url_ = f"/{p['slug']}/"

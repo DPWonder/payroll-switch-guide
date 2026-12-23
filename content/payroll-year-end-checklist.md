@@ -101,7 +101,7 @@ January 1 is a bank holiday, so direct deposit cannot arrive that day ([Federal 
 
 <!--slim-->
 
-Read December 21 and 22, 2026; A to Z, not a ranking. † The next banking day, counted by this site. Moved to December 31, an every-other-Friday schedule has 27 paydays in 2026 and 26 in 2027, a weekly one 53 and 52. If the money arrives on December 31 and the paycheck still says January 1, ask the payroll company which year its W-2 will show. Changing companies for January? A payday moved to December 31 belongs to 2026 and to the company you are leaving; the new one starts with the payday after it ([last days to start](/when-to-switch-payroll-to-start-january-1/#your-january)).
+Read December 21 and 22, 2026; A to Z, not a ranking. † The next banking day, counted by this site. Moved to December 31, an every-other-Friday schedule has 27 paydays in 2026 and 26 in 2027, a weekly one 53 and 52. If the money arrives on December 31 and the paycheck still says January 1, ask the payroll company which year its W-2 will show. Changing companies for January? A payday moved to December 31 belongs to 2026 and to the company you are leaving; the new one starts with the payday after it{{when:..2027-01-07| ([last days to start](/when-to-switch-payroll-to-start-january-1/#your-january))}}.
 
 }}## Is December 24, 2026 a federal holiday, and does direct deposit run that day? {#december-24}
 

@@ -3,15 +3,15 @@
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
 Checked: 2026-12-22
 
-At its regular prices, QuickBooks Payroll costs $50 a month plus $7 per employee on Workforce Payroll, $88 plus $13 on Workforce Premium and $134 plus $17 on Workforce Elite ([QuickBooks Payroll's pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
+At its regular prices, QuickBooks Payroll costs $50 a month plus $7 per employee on Workforce Payroll, $88 plus $13 on Workforce Premium and $134 plus $17 on Workforce Elite ([QuickBooks Payroll's pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
 ## How much does QuickBooks Payroll cost per month, plan by plan?
 
 At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee comes to:
 
-- **Workforce Payroll** ($50 base + $7 per person): 5 people $85, 10 people $120, 25 people $225 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
-- **Workforce Premium** ($88 base + $13 per person): 5 people $153, 10 people $218, 25 people $413 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
-- **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+- **Workforce Payroll** ($50 base + $7 per person): 5 people $85, 10 people $120, 25 people $225 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
+- **Workforce Premium** ($88 base + $13 per person): 5 people $153, 10 people $218, 25 people $413 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
+- **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 These lines add up QuickBooks Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -31,13 +31,13 @@ Leaving QuickBooks Payroll, step by step from both providers' own pages: [How do
 
 | Plan and price, as QuickBooks Payroll's page showed it | Read | Source |
 |---|---|---|
-| Workforce Payroll: $50/month base + $7/month per employee. | December 21, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
-| Workforce Premium: $88/month base + $13/month per employee. | December 21, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
-| Workforce Elite: $134/month base + $17/month per employee. | December 21, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
+| Workforce Payroll: $50/month base + $7/month per employee. | December 22, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
+| Workforce Premium: $88/month base + $13/month per employee. | December 22, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
+| Workforce Elite: $134/month base + $17/month per employee. | December 22, 2026 | [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/) |
 
 ## How has QuickBooks Payroll's published price changed?
 
-This site has read QuickBooks Payroll's pages on 11 days, from December 2, 2026 to December 21, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. What did change, newest first:
+This site has read QuickBooks Payroll's pages on 12 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No listed plan price changed between those readings. What did change, newest first:
 
 - December 8, 2026, QuickBooks Payroll, offer: $1 a month for 3 months on each payroll plan, ending by February 8, 2027 at the latest. Before (read December 7, 2026): 70% off the base price for 3 months ($15, $26.40 and $40.20 a month for the three payroll plans), in a sale marked "Ends 12/07". [QuickBooks Payroll's page](https://quickbooks.intuit.com/payroll/pricing/)
 - December 5, 2026, QuickBooks Payroll, offer: The same 70% off for 3 months, in a sale now marked "SALE EXTENDED" and "Ends 12/07". Before (read December 4, 2026): 70% off the base price for 3 months, in a sale marked "Ends 12/04". [QuickBooks Payroll's page](https://quickbooks.intuit.com/payroll/pricing/)
@@ -46,11 +46,11 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 ## Any limited-time price or offer QuickBooks Payroll states
 
-**Limited-time price.** $1 a month and $0 per employee for 3 months on each plan (regular: $50, $88 and $134 a month plus $7, $13 and $17 per employee). Ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+**Limited-time price.** $1 a month and $0 per employee for 3 months on each plan (regular: $50, $88 and $134 a month plus $7, $13 and $17 per employee). Ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
-$1 a month for 3 months, with no per-employee fee in those months, on each QuickBooks Workforce payroll plan (regular: $50 + $7, $88 + $13 or $134 + $17 per employee). For new customers on the monthly plan. The offer ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+$1 a month for 3 months, with no per-employee fee in those months, on each QuickBooks Workforce payroll plan (regular: $50 + $7, $88 + $13 or $134 + $17 per employee). For new customers on the monthly plan. The offer ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 **Terms of the offer.** $1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
@@ -82,17 +82,17 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 These are the lines on QuickBooks Payroll's own pages that name a fee per employee, per person or per worker, as read.
 
-Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+Workforce Payroll: $50/month base + $7/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
-Workforce Premium: $88/month base + $13/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+Workforce Premium: $88/month base + $13/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
-Workforce Elite: $134/month base + $17/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+Workforce Elite: $134/month base + $17/month per employee. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee comes to:
 
-- **Workforce Payroll** ($50 base + $7 per person): 5 people $85, 10 people $120, 25 people $225 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
-- **Workforce Premium** ($88 base + $13 per person): 5 people $153, 10 people $218, 25 people $413 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
-- **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+- **Workforce Payroll** ($50 base + $7 per person): 5 people $85, 10 people $120, 25 people $225 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
+- **Workforce Premium** ($88 base + $13 per person): 5 people $153, 10 people $218, 25 people $413 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
+- **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 These lines add up QuickBooks Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
@@ -110,11 +110,11 @@ Import article says help from a payroll expert is offered at no extra cost (book
 
 What QuickBooks Payroll's own pages showed on the day they were read. An offer can end or change after that day.
 
-**Limited-time price.** $1 a month and $0 per employee for 3 months on each plan (regular: $50, $88 and $134 a month plus $7, $13 and $17 per employee). Ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+**Limited-time price.** $1 a month and $0 per employee for 3 months on each plan (regular: $50, $88 and $134 a month plus $7, $13 and $17 per employee). Ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 **Offer for new or switching customers.** Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 
-$1 a month for 3 months, with no per-employee fee in those months, on each QuickBooks Workforce payroll plan (regular: $50 + $7, $88 + $13 or $134 + $17 per employee). For new customers on the monthly plan. The offer ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+$1 a month for 3 months, with no per-employee fee in those months, on each QuickBooks Workforce payroll plan (regular: $50 + $7, $88 + $13 or $134 + $17 per employee). For new customers on the monthly plan. The offer ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 **Terms of the offer.** $1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
 

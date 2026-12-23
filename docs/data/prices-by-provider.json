@@ -67,12 +67,12 @@
    "plans": [
     {
      "value": "Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
     },
     {
      "value": "Paychex Flex Essentials (sign-up online, 1 to 9 employees): $39 per month plus $5 per employee, shown as a limited-time offer with no end date stated.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://www.paychex.com/payroll/paychex-flex-essentials"
     },
     {
@@ -100,17 +100,17 @@
    "plans": [
     {
      "value": "Workforce Payroll: $50/month base + $7/month per employee",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://quickbooks.intuit.com/payroll/pricing/"
     },
     {
      "value": "Workforce Premium: $88/month base + $13/month per employee",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://quickbooks.intuit.com/payroll/pricing/"
     },
     {
      "value": "Workforce Elite: $134/month base + $17/month per employee",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://quickbooks.intuit.com/payroll/pricing/"
     }
    ],
@@ -123,12 +123,12 @@
    "plans": [
     {
      "value": "Small-business page: Starting at $8 per user per month, plus a $40 per month base fee. Its FAQ says small business plans start at $8 per user per month for payroll, with final cost depending on other products added.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://www.rippling.com/solutions/small-businesses"
     },
     {
      "value": "No named plans. Plans start at $8 per employee per month, with a monthly base fee (amount not shown on this page). Total depends on products and services chosen; contact for a custom quote.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://www.rippling.com/pricing"
     }
    ],
@@ -141,27 +141,27 @@
    "plans": [
     {
      "value": "Payroll Essentials (the one base plan): $49/month base + $6/month per worker",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     },
     {
      "value": "HR add-on: + $15/month base and $2/month per worker",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     },
     {
      "value": "Time Tracking add-on: + $15/month base and $4/month per worker",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     },
     {
      "value": "Compliance Resources add-on: + $10/month base (no per-worker fee shown)",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     },
     {
      "value": "Live HR Support add-on: + $65/month base (no per-worker fee shown)",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     },
     {
@@ -171,17 +171,17 @@
     },
     {
      "value": "Bundle, hourly employees (Payroll Essentials + Time Tracking + HR): $70/month base + $10 per worker, shown against a struck-through $79 base + $12 per worker",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     },
     {
      "value": "Bundle, salaried employees (Payroll Essentials + HR + Compliance Resources + Live HR Support): $120/month base + $7 per worker, shown against a struck-through $139 base + $8 per worker",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     },
     {
      "value": "Bundle, growing businesses (Payroll Essentials + Time Tracking + HR + Compliance Resources + Live HR Support): $130/month base + $10 per worker, shown against a struck-through $154 base + $12 per worker",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://onpay.com/payroll/software/costs-pricing/"
     }
    ],
@@ -222,12 +222,12 @@
    "plans": [
     {
      "value": "Full-service payroll: $35/month base + $6/month per person paid",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://squareup.com/us/en/payroll/pricing"
     },
     {
      "value": "Contractor-only payroll: $6/month per person paid (no base fee shown)",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://squareup.com/us/en/payroll/pricing"
     }
    ],
@@ -240,12 +240,12 @@
    "plans": [
     {
      "value": "Basic Payroll: $17/month base + $4 per worker paid per month (employees and contractors). Customer files its own payroll taxes.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://www.patriotsoftware.com/pricing/"
     },
     {
      "value": "Full Service Payroll: $37/month base + $5 per worker paid per month; adds federal, state and local tax deposits and filings and year-end filings; $12/month for each additional state.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://www.patriotsoftware.com/pricing/"
     }
    ],
@@ -352,32 +352,32 @@
    "plans": [
     {
      "value": "Global Payroll: starting at $19 per employee per month, no base fee (platform included). For paying employees in countries where you own the entity.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://remote.com/pricing"
     },
     {
      "value": "Professional Employer Organization (PEO), US: starting at $99 per employee per month. Billed in USD, requires a U.S. bank account. Platform included.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://remote.com/pricing"
     },
     {
      "value": "Employer of Record: starting at $599 per employee per month, for annual contracts. No base fee. For countries where you have no entity.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://remote.com/pricing"
     },
     {
      "value": "Contractor Management: starting at $29 per contractor per month, charged only for contractors active that month. No base fee.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://remote.com/pricing"
     },
     {
      "value": "Contractor Management Plus: starting at $99 per contractor per month; adds $100,000 indemnity per contractor, up to $1M per company.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://remote.com/pricing"
     },
     {
      "value": "Contractor of Record: starting at $325 per contractor per month; Remote holds the contract and pays the contractor.",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://remote.com/pricing"
     }
    ],
@@ -444,7 +444,7 @@
    "plans": [
     {
      "value": "US: $40 USD base fee + $6 per active employee + $6 per independent contractor paid (monthly fee)",
-     "date_read": "2026-12-21",
+     "date_read": "2026-12-22",
      "source_url": "https://www.waveapps.com/payroll"
     },
     {

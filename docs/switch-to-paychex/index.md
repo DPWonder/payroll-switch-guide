@@ -85,9 +85,9 @@ Related companies seen on Paychex's pages: SurePayroll is described as a Paychex
 
 For QuickBooks Desktop, Paychex Flex General Ledger makes an import-ready file after each payroll, which the customer imports; QuickBooks Online has a direct connection. The page names no plan or price for it. Source: [paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks), read December 22, 2026.
 
-## What Paychex charges, as its pricing page showed on December 21, 2026
+## What Paychex charges, as its pricing page showed on December 22, 2026
 
-Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
+Basic (described as essential payroll and HR): no price on its own card, button 'Request Pricing'. The page-wide line is 'Plans starting at $65/mo + $8 per employee', not tied to a named plan. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 22, 2026.
 
 Every provider's prices, with the day each was read: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -169,7 +169,7 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/accounting-professionals/partner-program](https://www.paychex.com/accounting-professionals/partner-program) (read December 9, 2026)
 - [Paychex: paychex.com/payroll/payroll-protection](https://www.paychex.com/payroll/payroll-protection) (read December 9, 2026)
 - [Paychex: paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions) (read December 21, 2026)
-- [Paychex: paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials) (read December 21, 2026)
+- [Paychex: paychex.com/payroll/paychex-flex-essentials](https://www.paychex.com/payroll/paychex-flex-essentials) (read December 22, 2026)
 - [Paychex: paychex.com/contact](https://www.paychex.com/contact) (read December 15, 2026)
 - [Paychex: paychex.com/support](https://www.paychex.com/support) (read December 15, 2026)
 - [Paychex: paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) (read December 15, 2026)

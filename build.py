@@ -3183,6 +3183,8 @@ def page_html(pg, published, modified=None):
         body = body.replace("<!--pay-calendar-->", pay_calendar_box(), 1)
     if "<!--my-last-day-->" in body and not pg.get("cta"):
         body = _MY_LAST_DAY.sub(lambda m: my_last_day_box(pg["body"], m[1]), body, 1)
+    if "<!--records-request-->" in body:
+        body = _RECORDS_REQUEST.sub(lambda m: records_request_box(m[1]), body, 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     if pg.get("cta"):   # the same button near the top, after the opening paragraph, so a reader need not reach the end
@@ -4050,6 +4052,42 @@ PAY_CALENDAR_JS = (
     'g("pc-f").hidden=false;draw()})();')
 
 
+# A request to the old payroll company, to copy or print (owner, 2026-12-22): something to take away. The words stand in the page's own Markdown between
+# <!--records-request--> and <!--/records-request-->, so an assistant and a reader without scripts get the same letter; the box only fills in the [brackets].
+# What is typed stays in the browser: the two events carry nothing.
+_RECORDS_REQUEST = re.compile(r"<!--records-request-->(.*?)<!--/records-request-->\n*", re.S)
+
+
+def records_request_box(letter):
+    for word, key in (("[payroll company]", "c"), ("[date]", "d"), ("[year]", "y"), ("[your business]", "b")):
+        if letter.count(word) != 1:
+            raise SystemExit(f"records request: {word} must stand in the letter exactly once")
+        letter = letter.replace(word, f'<span data-rr="{key}">{word}</span>')
+    return ('<section class="jb rr" id="records-request" aria-label="Request to your old payroll company">'
+            '<div class="jb-f" id="rr-f" hidden><p><label for="rr-c">Payroll company you are leaving</label><input id="rr-c" type="text" maxlength="60" autocomplete="off"></p>'
+            '<p><label for="rr-d">Last payday with them</label><input id="rr-d" type="date"></p>'
+            '<p><label for="rr-b">Your business</label><input id="rr-b" type="text" maxlength="80" autocomplete="off"></p></div>'
+            f'<div class="rr-l" id="rr-l">{letter.strip()}</div>'
+            '<p class="pc-b" id="rr-k" hidden><button type="button" id="rr-y">Copy the request</button><button type="button" id="rr-p">Print</button><span id="rr-s" role="status" aria-live="polite"></span></p>'
+            '<p class="jb-s">What you type stays in your browser. Information, not legal advice.</p></section>\n'
+            f"<script>{RECORDS_REQUEST_JS}</script>\n")
+
+
+RECORDS_REQUEST_JS = (
+    '(function(){var d=document,g=function(i){return d.getElementById(i)},L=g("rr-l"),S=g("rr-s"),W={};if(!L)return;'
+    '[].forEach.call(L.querySelectorAll("[data-rr]"),function(x){W[x.getAttribute("data-rr")]=[x,x.textContent]});'
+    'var M=["January","February","March","April","May","June","July","August","September","October","November","December"];'
+    'function put(k,v){W[k][0].textContent=v||W[k][1]}'
+    'function draw(){var m=/^(\\d{4})-(\\d\\d)-(\\d\\d)$/.exec(g("rr-d").value);put("c",g("rr-c").value.trim());put("b",g("rr-b").value.trim());put("d",m&&M[m[2]-1]+" "+ +m[3]+", "+m[1]);put("y",m&&m[1]);S.textContent=""}'
+    'function tell(k){if(typeof window.gtag==="function")window.gtag("event",k)}'
+    'function text(){return[].map.call(L.children,function(x){return/^[OU]L$/.test(x.tagName)?[].map.call(x.children,function(y,i){return(x.tagName==="OL"?i+1+". ":"- ")+y.textContent.trim()}).join("\\n"):x.textContent.trim()}).join("\\n\\n")+"\\n"}'
+    'function done(ok){S.textContent=ok?"Copied. Paste it into an email.":"Your browser did not allow it: select the text and copy it.";if(ok)tell("request_copied")}'
+    'function old(){var v=d.createElement("textarea"),ok=false;v.value=text();v.style.cssText="position:absolute;left:-9999px;top:"+window.pageYOffset+"px";d.body.appendChild(v);v.select();try{ok=d.execCommand("copy")}catch(_){}v.remove();done(ok)}'
+    'g("rr-y").addEventListener("click",function(){var c=navigator.clipboard;c&&c.writeText?c.writeText(text()).then(function(){done(true)},old):old()});'
+    'g("rr-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("rrp");window.addEventListener("afterprint",function f(){c.remove("rrp");window.removeEventListener("afterprint",f)});tell("request_printed");window.print()});'
+    '["rr-c","rr-d","rr-b"].forEach(function(i){g(i).addEventListener("input",draw)});g("rr-f").hidden=g("rr-k").hidden=false;draw()})();')
+
+
 # One paycheck in 2026 next to 2027 (owner, 2026-12-22): "2027 w4" is typed 1,263 times a week at Bing, 162 a month before; the W-4 on file stays, but the
 # IRS's tables behind it change on January 1, and no assistant holds a reader's own pay. <!--paycheck--> stands on one page, the W-4 page.
 # WITHHOLD: IRS Publication 15-T, "Percentage Method Tables for Automated Payroll Systems", 2026 and 2027 editions, read 2026-12-22: per filing status
@@ -4369,7 +4407,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:records-request|planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):
