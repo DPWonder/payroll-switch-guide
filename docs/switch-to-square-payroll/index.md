@@ -9,6 +9,8 @@ On December 9 and 22, 2026, Square Payroll's own [help article on signing up](ht
 
 Each line below is dated and links the Square Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Square Payroll describes
 
 Sign up from Square Dashboard; add tax info; link a bank account; authorize Square as Reporting Agent (plus Power of Attorney if the state requires); enter each W-2 employee's exact year-to-date gross wages; add former employees paid this year; upload prior payroll history. Source: [squareup.com/help/us/en/article/5605-sign-up-for-square-p...](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll), read December 9, 2026.

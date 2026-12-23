@@ -9,6 +9,8 @@ On December 9 and 21, 2026, SurePayroll's own [page about switching](https://www
 
 Each line below is dated and links the SurePayroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps SurePayroll describes
 
 Five steps: 1 pick a plan; 2 create an account; 3 review and complete enrollment; 4 SurePayroll staff help move payroll history at no cost; 5 run payroll. Source: [surepayroll.com/switch](https://www.surepayroll.com/switch), read December 9, 2026.

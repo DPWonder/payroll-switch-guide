@@ -9,6 +9,8 @@ On December 9, 2026, Paycor's own [implementation page](https://www.paycor.com/i
 
 Each line below is dated and links the Paycor page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Paycor describes
 
 Paycor implementation phases: Gather, Understand, Import, Deliver, Evaluate; includes kick-off, data exploration call, comparison payroll run, training, go live. Source: [paycor.com/implementation-onboarding](https://www.paycor.com/implementation-onboarding/), read December 9, 2026.

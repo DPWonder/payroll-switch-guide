@@ -9,6 +9,8 @@ On December 9, 14 and 21, 2026, Paycom's own [switching checklist](https://www.p
 
 Each line below is dated and links the Paycom page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Paycom describes
 
 11 steps: contract review, data extraction, filing assignment, data validation, configuration, scenario testing, parallel payroll run, training, first live payroll, records retention, post-launch review. Source: [paycom.com/resources/blog/switching-payroll-companies-che...](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read December 9, 2026.

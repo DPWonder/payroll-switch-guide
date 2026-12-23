@@ -9,6 +9,8 @@ On December 12, 2026, Justworks's own [enrollment FAQ for its PEO](https://help.
 
 Each line below is dated and links the Justworks page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Justworks describes
 
 PEO: create trial account; complete application (workers' comp application, optional health quote); verify company bank account; at 'Complete Enrollment' pick a start date (1st or 16th) and sign the customer service agreement; onboarding associate then helps to first payroll. Source: [help.justworks.com/hc/en-us/articles/360004481811-Justwor...](https://help.justworks.com/hc/en-us/articles/360004481811-Justworks-PEO-Company-Enrollment-and-Onboarding-FAQs), read December 12, 2026.

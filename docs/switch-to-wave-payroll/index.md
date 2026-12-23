@@ -9,6 +9,8 @@ On December 9, 2026, Wave Payroll's own [help article on US payroll setup](https
 
 Each line below is dated and links the Wave Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Wave Payroll describes
 
 US setup in 10 steps: open the payroll setup page; add a company signatory; agree to Check's payroll terms and authorize direct deposit; enter business details; set a pay schedule; add a payroll and tax funding account; add employees and contractors; fill in the tax profile; enter payroll history; authorize tax payments and filings. Then submit the application for review. Source: [support.waveapps.com/hc/en-us/articles/36229343540756--US...](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave), read December 9, 2026.

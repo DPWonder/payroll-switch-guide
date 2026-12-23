@@ -9,6 +9,8 @@ On December 9, 2026, Remote's own [help article on US payroll implementation](ht
 
 Each line below is dated and links the Remote page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Remote describes
 
 1) Meet a dedicated project manager. 2) Get a personalised transition plan with dates and key steps. 3) Remote shares guides for your team. 4) Add employees individually or in bulk; they are invited to enter their details. 5) Remote's in-house experts handle taxes, benefits and onboarding rules. Source: [remote.com/global-hr/switching-to-remote-hr](https://remote.com/global-hr/switching-to-remote-hr), read December 9, 2026.

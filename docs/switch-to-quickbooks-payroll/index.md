@@ -9,6 +9,8 @@ On December 9, 2026, QuickBooks Payroll's own [help article on adding pay histor
 
 Each line below is dated and links the QuickBooks Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps QuickBooks Payroll describes
 
 Import route: Start onboarding; answer Yes to having paid employees this year; Add your team > Upload reports; pick old provider; upload the reports it lists; expert reviews the import; review team; enter tax info and e-sign; match taxes; confirm YTD and quarter totals; connect bank. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/import-employee-pay-history-adp-paychex-gusto/L9c9yz9Ys_US_en_US), read December 9, 2026.

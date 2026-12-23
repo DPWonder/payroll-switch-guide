@@ -9,6 +9,8 @@ On December 9, 2026, OnPay's own [page about switching payroll companies](https:
 
 Each line below is dated and links the OnPay page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps OnPay describes
 
 Customer shares a few company details; OnPay's team finalises account, company and tax setup, migrates employee data and prior wages if switching, then walks the customer through the first pay run. Source: [onpay.com/year-end](https://onpay.com/year-end/), read December 9, 2026.

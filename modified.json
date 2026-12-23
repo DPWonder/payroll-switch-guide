@@ -692,8 +692,8 @@
   "modified": "2026-12-07T08:41:55-08:00"
  },
  "switch-to-adp": {
-  "hash": "6b0d342947cb6a9aef414b27cfcef791",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "8a6a0d5ac5d8fc1c4b17c5c38049722e",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-adp-before-december-24": {
   "hash": "7d47452464b4a6a4ecb392171408c77b",
@@ -704,8 +704,8 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "switch-to-deel": {
-  "hash": "4adc5661bc3d9872af9d64792f4ef147",
-  "modified": "2026-12-16T22:25:34-08:00"
+  "hash": "a110f1967d4261cba0fcd5f5a2bc51ee",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-gusto": {
   "hash": "a4712edce864bbdb0d93203b9446c616",
@@ -716,12 +716,12 @@
   "modified": "2026-12-22T14:23:24-08:00"
  },
  "switch-to-justworks": {
-  "hash": "3c0dda41af1307c44d41f1ff497d23d0",
-  "modified": "2026-12-22T14:35:19-08:00"
+  "hash": "c75f2128532d7ba5610a6facdb56f939",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-onpay": {
-  "hash": "66974aec7771acd52bcfabafe544d2ff",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "96b6423a429ea2e8ce25c5373b775f43",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-patriot-software": {
   "hash": "e26d1d65d14d218216d44f4b1a314c6d",
@@ -736,28 +736,28 @@
   "modified": "2026-12-22T09:49:06-08:00"
  },
  "switch-to-paycom": {
-  "hash": "3352c56d91cadb53b14b7d8d8b96643b",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "df189fa9e05f88d44df620d44290d29f",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-paycor": {
-  "hash": "6635b6130b43b2bb7e7b44ec8a360190",
-  "modified": "2026-12-18T22:05:55-08:00"
+  "hash": "b578ce58f9477e48daf90dc4237c1e5c",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-paylocity": {
-  "hash": "c09ebf0cc64e197bc1a8886f01fa3505",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "69d35952d22301041e09869f9d9257f4",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-paylocity-before-december-31": {
   "hash": "ca074822f01c8d8f3110e7c7db8ecfd5",
   "modified": "2026-12-21T23:21:01-08:00"
  },
  "switch-to-quickbooks-payroll": {
-  "hash": "ef6305e441d6fd3d3cf6c6830bf61820",
-  "modified": "2026-12-22T09:59:48-08:00"
+  "hash": "77d4b3fd2b5103f2c3d16df7cea4adf3",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-remote": {
-  "hash": "8c13299a80ff14f2749495f93750137f",
-  "modified": "2026-12-15T22:05:40-08:00"
+  "hash": "b57a8e9b7506e46c92d8914b11608a97",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-rippling": {
   "hash": "3e674ee9cf42192cf43abbb7c60da9b7",
@@ -768,28 +768,28 @@
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "switch-to-square-payroll": {
-  "hash": "ab6d398ed817c72936e40f6f623644f8",
-  "modified": "2026-12-17T22:02:32-08:00"
+  "hash": "f29974be55ecf975a4b330070744adf5",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-surepayroll": {
-  "hash": "8bf504b91cb0059e7f155aae3925f005",
-  "modified": "2026-12-17T11:50:03-08:00"
+  "hash": "2579c3daea968f17150cb251bec899c0",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-surepayroll-before-december-31": {
   "hash": "fdc8cf26389f5f160f6ed2a9b9befe72",
   "modified": "2026-12-22T09:49:06-08:00"
  },
  "switch-to-toast-payroll": {
-  "hash": "0f3520d43835cfabc383a1fd7e033f71",
-  "modified": "2026-12-22T08:29:29-08:00"
+  "hash": "1c4ffa15c8f7db0d0b5bd5625c70b635",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-trinet": {
-  "hash": "1f11d8736749386abfcd235ee17f716e",
-  "modified": "2026-12-18T22:05:55-08:00"
+  "hash": "4a134e48ed863545e24fd26e35f27c4e",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "switch-to-wave-payroll": {
-  "hash": "d6f3cc145f5275ca906aab27dd782422",
-  "modified": "2026-12-17T22:02:32-08:00"
+  "hash": "af9a1255e78a52fd194099fd67d93c5a",
+  "modified": "2026-12-22T16:36:21-08:00"
  },
  "terms": {
   "hash": "e04c4d6bb10b46d7796f597c5561e85f",

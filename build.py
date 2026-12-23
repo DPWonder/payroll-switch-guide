@@ -580,6 +580,15 @@ def with_pair_table(body, pair, sides=("Leaving: ", "Joining: ")):
     return body + "\n\n" + t if i < 0 else body[:i] + "\n\n" + t + "\n" + body[i:]
 
 
+# The way on near the top of the "How do I switch to X" pages (review run, 2026-12-22): search visitors since 12-02 land on these
+# pages, and on the ones below the first provider button stood 9,000 to 17,500 characters down, or there was none. The words are
+# the ones a second reader passed on /payroll-w2-1099-fees/; they end by themselves after January 7. Undo: empty the tuple.
+JAN1_WAY_ON = ("switch-to-adp", "switch-to-deel", "switch-to-justworks", "switch-to-onpay", "switch-to-paycom", "switch-to-paycor",
+               "switch-to-paylocity", "switch-to-quickbooks-payroll", "switch-to-remote", "switch-to-square-payroll",
+               "switch-to-surepayroll", "switch-to-toast-payroll", "switch-to-trinet", "switch-to-wave-payroll")
+JAN1_WAY_ON_LINE = ('{{when:..2027-01-07|**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}')
+
+
 def provider_page(p):
     n, slug = p["name"], p["slug"]
     day_iso = read_day(slug)
@@ -602,6 +611,8 @@ def provider_page(p):
         b.append(f"**How long a switch takes:** the {n} pages read on {day} gave no time for a switch. Ask {n} directly.")
     # U, dedupe helper 2026-12-08: the method lines are one sentence now; how the site reads pages is on /how-we-check-facts/
     b.append(f"Each line below is dated and links the {n} page it came from; where a page was silent, this page says so. {ADVICE}")
+    if p["page"] in JAN1_WAY_ON and (way_on := _WHEN.sub(_when, JAN1_WAY_ON_LINE)):
+        b.append(way_on)
     part = ROOT / "parts" / f"{p['page']}.md"      # hand-written sections of this one page (12-22: which company the reader has now)
     if part.exists():
         b.append(_WHEN.sub(_when, part.read_text(encoding="utf-8")).strip())

@@ -9,6 +9,8 @@ On December 9, 2026, Toast Payroll's own [onboarding guide](https://support.toas
 
 Each line below is dated and links the Toast Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Toast Payroll describes
 
 Onboarding in five steps: 1) create the Toast Payroll login from the welcome email; 2) complete the Implementation Dashboard (Tax Information, Locations and Jobs, Payroll); 3) complete the Payroll Setup Checklist; 4) sign up for Toast Classroom; 5) after setup, manage taxes in the Tax Center and confirm direct deposit. Source: [support.toasttab.com/en/article/Toast-Payroll-Customer-On...](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding), read December 9, 2026.

@@ -9,6 +9,8 @@ On December 9, 2026, Paylocity's own [guide to switching payroll companies](http
 
 Each line below is dated and links the Paylocity page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Paylocity describes
 
 8 steps: 1 schedule a demo; 2 request a proposal; 3 build a business case; 4 review your current contract; 5 give notice and request reports; 6 coordinate tax filings; 7 inform stakeholders and employees; 8 transition, go live and check the first payroll journal. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.

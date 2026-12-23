@@ -9,6 +9,8 @@ On December 9, 2026, Deel's own [help article on US payroll setup](https://help.
 
 Each line below is dated and links the Deel page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## The steps Deel describes
 
 Blog lists 6 general steps: build the business case; pick the timing; document current payroll operations; choose provider and launch plan; keep employees informed; track progress. With Deel: planning, a data audit, a parallel run, go-live, then post-launch support. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), read December 9, 2026.
