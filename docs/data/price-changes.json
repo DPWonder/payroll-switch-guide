@@ -4,8 +4,8 @@
  "newest_reading": "December 22, 2026",
  "about": "Copied from each provider's own public page on the date shown. Information, not tax, legal or payroll advice.",
  "page": "https://payrollswitchguide.com/payroll-price-changes/",
- "newest_change": "2026-12-21",
- "count": 5,
+ "newest_change": "2026-12-22",
+ "count": 6,
  "fields": {
   "date_observed": "the day the provider's page was read and showed the change",
   "old_value": "what the page said before (null: not shown before)",
@@ -14,6 +14,19 @@
   "source_url": "the provider's own page that was read"
  },
  "changes": [
+  {
+   "date_observed": "2026-12-22",
+   "provider": "Buddy Punch",
+   "kind": "plan price",
+   "change": "changed",
+   "old_value": "Payroll on the payroll product page: $39 a month plus $6 per user",
+   "old_value_read": "2026-12-21",
+   "new_value": "Payroll on the payroll product page: $49 a month plus $8 per user, the same as on the pricing page",
+   "source_url": "https://buddypunch.com/payroll/",
+   "still_shown_on": "2026-12-22",
+   "switch_page": "https://payrollswitchguide.com/switch-to-buddy-punch/",
+   "cost_page": "https://payrollswitchguide.com/buddy-punch-payroll-cost/"
+  },
   {
    "date_observed": "2026-12-21",
    "provider": "Gusto",

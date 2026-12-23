@@ -12,8 +12,8 @@ Starting with a new provider in January? For a first payday on January 8, the la
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
 | [ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): Roll by ADP | $59 base + $7 per person | $94 | $129 | $234 | [December 21, 2026](https://www.rollbyadp.com/pricing) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 21, 2026](https://buddypunch.com/pricing/) |
-| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll | $39 base + $6 per person | $69 | $99 | $189 | [December 21, 2026](https://buddypunch.com/payroll/) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll add-on | $49 base + $8 per person | $89 | $129 | $249 | [December 22, 2026](https://buddypunch.com/pricing/) |
+| [Buddy Punch](https://payrollswitchguide.com/buddy-punch-payroll-cost/#your-bill): Payroll | $49 base + $8 per person | $89 | $129 | $249 | [December 22, 2026](https://buddypunch.com/payroll/) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Simple | $49 base + $7 per person | $84 | $119 | $224 | [December 21, 2026](https://gusto.com/product/pricing) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Plus | $99 base + $12 per person | $159 | $219 | $399 | [December 21, 2026](https://gusto.com/product/pricing) |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill): Premium | $179 base + $22 per person | $289 | $399 | $729 | [December 21, 2026](https://gusto.com/product/pricing) |

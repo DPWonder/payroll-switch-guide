@@ -1645,8 +1645,8 @@ def change_summary(short=False):
     many = lambda k, one: f"{_words(k)} {one}{'s' if k > 1 else ''}"
     a = "No listed plan price changed" if not plans else f"{many(len(plans), 'listed plan price').capitalize()} changed ({who(plans)})"
     if short:
-        return (f"{a} at {len(PROVIDERS)} US payroll providers since {long(days[0])}. "
-                + (f"{many(len(offers), 'offer change').capitalize()}, each with before, after, both days and the source." if offers else "Each reading is dated and linked."))
+        return (f"{a} at {len(PROVIDERS)} payroll providers since {long(days[0])}. "
+                + (f"{many(len(offers), 'offer change').capitalize()}, each with before, after, both days and source." if offers else "Each reading is dated and linked."))
     b = (f"; {many(len(offers), 'offer change')} {'were' if len(offers) > 1 else 'was'} seen, at {who(offers)}" if offers else
          "; no offer changed either" if not plans else "; no offer changed")
     return f"{a} at the {len(PROVIDERS)} US payroll providers this site reads, in its readings from {long(days[0])} to {long(days[-1])}{b}"

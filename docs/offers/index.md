@@ -13,6 +13,7 @@ Only offers a provider states on its own page are listed, in the provider's own 
 
 ## What changed in December 2026?
 
+- December 22, 2026, Buddy Punch, plan price: Payroll on the payroll product page: $49 a month plus $8 per user, the same as on the pricing page. Before (read December 21, 2026): Payroll on the payroll product page: $39 a month plus $6 per user. [Buddy Punch's page](https://buddypunch.com/payroll/)
 - December 21, 2026, Gusto, offer: Three months free on the pricing page for each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027. Before (read December 8, 2026): No discount and no free month on the pricing page. [Gusto's page](https://gusto.com/product/pricing)
 - December 21, 2026, Paychex, offer: A limited-time price for teams of 1 to 9 that sign up online: Paychex Flex Essentials at $39 a month plus $5 per employee, no end date stated. Before (read December 9, 2026): No dollar figure on the small-business payroll page; the pricing page said plans start at $65 a month plus $8 per employee. [Paychex's page](https://www.paychex.com/payroll/paychex-flex-essentials)
 - December 12, 2026, Gusto, offer: The same free migration support, now for a business that speaks to Sales and creates an account by January 31, 2027. Before (read December 11, 2026): Free migration support for a business that speaks to Sales and creates an account by December 11, 2026. [Gusto's page](https://gusto.com/go/limited-time-migration)

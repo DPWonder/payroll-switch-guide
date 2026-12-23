@@ -3,12 +3,13 @@
 Source: https://payrollswitchguide.com/payroll-price-changes/
 Checked: 2026-12-22
 
-No listed plan price changed at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll ([every reading, with the provider's page](https://payrollswitchguide.com/data/pricing-history.csv), newest read December 22, 2026). Each change is below, newest first, with the words before and after, both days, and a link to the provider's page. A listed price is not a quote: what you are charged is in your own agreement. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll ([every reading, with the provider's page](https://payrollswitchguide.com/data/pricing-history.csv), newest read December 22, 2026). Each change is below, newest first, with the words before and after, both days, and a link to the provider's page. A listed price is not a quote: what you are charged is in your own agreement. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Every change in a listed price or an offer, newest first
 
 | Seen on | Provider | What | Before | After | Source |
 |---|---|---|---|---|---|
+| December 22, 2026 | [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) ([price page](https://payrollswitchguide.com/buddy-punch-payroll-cost/)) | Plan price | Payroll on the payroll product page: $39 a month plus $6 per user. Read December 21, 2026. | Payroll on the payroll product page: $49 a month plus $8 per user, the same as on the pricing page. Still shown when read December 22, 2026. | [Buddy Punch's page](https://buddypunch.com/payroll/) |
 | December 21, 2026 | [Gusto](https://payrollswitchguide.com/switch-to-gusto/) ([price page](https://payrollswitchguide.com/gusto-payroll-cost/)) | Offer | No discount and no free month on the pricing page. Read December 8, 2026. | Three months free on the pricing page for each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027. | [Gusto's page](https://gusto.com/product/pricing) |
 | December 21, 2026 | [Paychex](https://payrollswitchguide.com/switch-to-paychex/) ([price page](https://payrollswitchguide.com/paychex-payroll-cost/)) | Offer | No dollar figure on the small-business payroll page; the pricing page said plans start at $65 a month plus $8 per employee. Read December 9, 2026. | A limited-time price for teams of 1 to 9 that sign up online: Paychex Flex Essentials at $39 a month plus $5 per employee, no end date stated. Still shown when read December 22, 2026. | [Paychex's page](https://www.paychex.com/payroll/paychex-flex-essentials) |
 | December 12, 2026 | [Gusto](https://payrollswitchguide.com/switch-to-gusto/) ([price page](https://payrollswitchguide.com/gusto-payroll-cost/)) | Offer | Free migration support for a business that speaks to Sales and creates an account by December 11, 2026. Read December 11, 2026. | The same free migration support, now for a business that speaks to Sales and creates an account by January 31, 2027. Still shown when read December 22, 2026. | [Gusto's page](https://gusto.com/go/limited-time-migration) |
@@ -89,7 +90,7 @@ Any figure here may be quoted or reused free, under Creative Commons Attribution
 
 ### Did payroll providers raise their prices?
 
-No listed plan price changed at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll. The price history starts on December 2, 2026, so an increase before that day is not in it.
+One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll. The price history starts on December 2, 2026, so an increase before that day is not in it.
 
 ### Can my payroll provider raise its price during my agreement?
 
