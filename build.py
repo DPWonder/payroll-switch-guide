@@ -4620,15 +4620,19 @@ def state_sites():
     f = ROOT / "research" / "state-sites.csv"
     rs = sorted(csv.DictReader(f.open()), key=lambda r: r["state"]) if f.exists() else []
     for r in rs:
+        r["was"] = r["status"]      # as it was read: the words about an old reading need it
         if r["status"] == "planned" and r["until"] < TODAY.isoformat():     # over: the page read had no other notice
             r.update(status="none", label="", says="", page_date="", more="")
         elif r["status"] == "closed" and r["until"] and r["until"] < TODAY.isoformat():     # known only from a dated release: it does not stand for ever
             r.update(status="changed", label="Nothing newer than " + r["page_date"])
         elif r["status"] in ("closed", "part", "again", "none") and (TODAY - date.fromisoformat(r["read_at"][:10])).days > 1:       # nobody could read it for a day: no status
-            r.update(status="changed" if r["says"] else "unread", label="Not read again since " + long(r["read_at"][:10]).split(",")[0] if r["says"] else "", says=r["says"] and "On " + long(r["read_at"][:10]) + ": " + r["says"])
+            r.update(status="changed" if r["says"] else "unread", label="Not read again since " + long(r["read_at"][:10]).split(",")[0] if r["says"] else "", says=r["says"] and "As read on " + long(r["read_at"][:10]) + ": " + r["says"])
+        elif r["status"] == "planned" and (TODAY - date.fromisoformat(r["read_at"][:10])).days > 1:
+            r["says"] = "As read on " + long(r["read_at"][:10]) + ": " + r["says"]
     return rs
 
 
+SITE_NUM = "none one two three four five six seven eight nine ten eleven twelve".split()
 SITE_WORDS = {"closed": "Closed", "part": "Open in part", "again": "Open again", "planned": "Planned closing", "changed": "Notice changed", "none": "No notice found", "unread": "Not read by us"}
 SITE_SAYS = {"none": "The page we read has no notice of an outage for employers. That is no proof that every part works: we sign in nowhere",
              "unread": "This site lets no program read it, so we do not know. The agency's own page tells you"}
@@ -4655,6 +4659,40 @@ def sites_token(arg):
     if bad:
         raise SystemExit(f"research/state-sites.csv: status, address or reading day is wrong for {', '.join(bad)}")
     of = lambda s: [r for r in rs if r["status"] == s]
+    newest = max(r["read_at"] for r in rs)
+    old = (TODAY - date.fromisoformat(newest[:10])).days > 1        # nobody has read the pages for more than a day: every sentence says so (2026-12-23)
+    shut = [r for r in rs if r["was"] == "closed"] if old else of("closed")
+    if arg == "opening":        # the page's first paragraph: today's closed states, the closed ones of an old reading, or none
+        on = f"On {sites_token('day')}"
+        own = [r for r in shut if not r["short"]]       # known from the agency's own page; the others have their sentence in the column "short"
+        names = and_list([site_link(r, r["state"]) for r in own])
+        by = "that state's own page" if len(own) == 1 else "those states' own pages"
+        rest = [r for r in shut if r["short"]]
+        if not shut:
+            back = and_list([site_link(r, r["state"]) for r in of("again")])
+            return (f"{on}, at {sites_token('hour')}, no state agency's page that we could read said that employers cannot get into their online unemployment accounts."
+                    + (f" Open again after an outage: {back}." if back else ""))
+        if old:
+            also = and_list([r["state"] for r in rest])
+            return ((f"{on}, the last day this table was read, employers could not get into their online unemployment accounts in {names}, by {by}." if own else f"{on} this table was last read.")
+                    + (f" {also} {'were' if len(rest) > 1 else 'was'} listed with an outage too, by news reports or a maintenance page." if rest else "") + " For today open your state's own page, linked or named in [the table and the lists below it](#state-sites).")
+        more = sum(r["deadlines"].startswith("**More time") for r in shut)
+        return ((f"{on}, at {sites_token('hour')}, employers could not get into their online unemployment accounts in {names}, by {by}." if own else f"{on}, at {sites_token('hour')}:")
+                + "".join(" " + r["short"] for r in rest)
+                + ("" if not more else " It gives employers [more time for deadlines](#deadlines)." if len(shut) == 1 else
+                   f" [{SITE_NUM[more].capitalize()} of these {SITE_NUM[len(shut)]} states](#deadlines) {'gives' if more == 1 else 'give'} employers more time for deadlines."))
+    if arg == "accessline":     # on the page about state access
+        if not shut:
+            return f"Read on {sites_token('day')}: no page we could read says that it is closed to employers."
+        return f"{'Last read' if old else 'Read'} on {sites_token('day')}: closed to employers in {and_list([r['state'] for r in shut]) if old else sites_token('closed')}."
+    if arg == "checkline":      # on the year-end checklist
+        return f"Unemployment sites closed to employers on {sites_token('day')}: {and_list([r['state'] for r in shut]) if old else sites_token('closed')}" if shut else f"Unemployment sites after the outages of December, read on {sites_token('day')}"
+    if arg == "someclosed":     # in the middle of other pages' sentences
+        return f"some states' unemployment sites {'were closed to employers on ' + sites_token('day') if old else 'are closed to employers for now'}" if shut else "some states' unemployment sites were closed to employers in December"
+    if arg == "Someclosed":
+        return "S" + sites_token("someclosed")[1:]
+    if arg == "howoften":
+        return f"The pages were last opened on {sites_token('day')}." if old else "A program opens those pages again several times a day."
     if arg in SITE_WORDS:       # "Connecticut, Kansas (on December 15), Maine, Maryland and Texas (maintenance page)"
         return and_list([r["state"] + (f" ({r['label'].lower().replace('closed ', '').replace('december', 'December')})" if r["label"] else "") for r in of(arg)])
     if arg == "firm":           # the closed ones without a reservation
@@ -4664,7 +4702,6 @@ def sites_token(arg):
     if arg.startswith("n_"):
         n = len(of(arg[2:])) if arg != "n_all" else len(rs)
         return ("no one two three four five six seven eight nine ten eleven twelve".split()[n] if n < 13 else str(n))
-    newest = max(r["read_at"] for r in rs)
     if arg == "day":
         return long(newest[:10])
     if arg == "hour":
@@ -4675,22 +4712,23 @@ def sites_token(arg):
         for s in ("closed", "changed", "unread", "part", "again", "planned"):     # of the unread ones only those of which somebody else printed the agency's statement
             out += [f"| {r['state']}: {site_word(r)[0].lower() + site_word(r)[1:]} | {site_says(r)} |" for r in of(s) if r["says"]]
         return "\n".join(out)
-    if arg == "moretime":       # "Two of these six states"
-        shut = [r for r in of("closed") if r.get("deadlines")]
-        num = "none one two three four five six seven eight nine ten eleven twelve".split()
-        return f"{num[sum(r['deadlines'].startswith('**More time') for r in shut)].capitalize()} of these {num[len(shut)]} states"
-    if arg == "deadlines":      # what the closed states say about employers' deadlines; a state that is not closed any more leaves the table
-        shut = sorted((r for r in of("closed") if r.get("deadlines")), key=lambda r: (not r["deadlines"].startswith("**More time"), r["state"]))
-        more = [r["state"] for r in shut if r["deadlines"].startswith("**More time")]
-        num = "none one two three four five six seven eight nine ten eleven twelve".split()
-        head = f"Only {num[len(more)]} of the {num[len(shut)]}, in the notices we could read: {and_list(more)}." if more else f"None of the {num[len(shut)]}, in the notices we could read."
-        return head + "\n\n| Closed state | Employers' deadlines |\n|---|---|\n" + "\n".join(f"| {r['state']} | {r['deadlines']} |" for r in shut)
-    if arg in ("quiet", "refused"):
-        return and_list(site_link(r, r["state"]) for r in of("none" if arg == "quiet" else "unread") if not r["says"])
+    if arg == "deadlines":      # what the states with an outage say about employers' deadlines; a row stays after its site is back, because late answers are asked then
+        out = sorted((r for r in rs if r["deadlines"]), key=lambda r: (not r["deadlines"].startswith("**More time"), r["state"]))
+        more = [r["state"] for r in out if r["deadlines"].startswith("**More time")]
+        head = f"{'Only ' + SITE_NUM[len(more)] if more else 'None'} of the {SITE_NUM[len(out)]} states below, in the notices we could read{' by ' + sites_token('day') if old else ''}{': ' + and_list(more) if more else ''}."
+        word = lambda r: "" if r["status"] == "closed" or old else " (" + site_word(r)[0].lower() + site_word(r)[1:] + ")"
+        return head + f"\n\n| State | Employers' deadlines |\n|---|---|\n" + "\n".join(f"| {r['state']}{word(r)} | {r['deadlines']} |" for r in out)
+    if arg == "quiet":          # an old reading keeps its list, under the day it was read
+        return and_list(site_link(r, r["state"]) + (f" (its closing announced for {long(r['until'])} is over)" if r["was"] == "planned" else "") for r in rs if (r["was"] in ("none", "planned") and r["status"] in ("none", "unread") if old else r["status"] == "none") and not r["says"])
+    if arg == "refused":        # the sites that let no program in; one that could not be read again since yesterday stands apart
+        fell = [r for r in rs if r["status"] == "unread" and r["was"] != "unread" and not r["says"]]
+        return and_list(site_link(r, r["state"]) for r in rs if r["was"] == "unread" and not r["says"]) + (f". Not read again since the day before: {and_list(site_link(r, r['state']) for r in fell)}" if fell and not old else "")
     if arg == "box":
         return "<!--state-box-->"
     if arg.startswith("state,"):    # a quick answer about one state: "Closed when read on December 23, 2026, at 7:47 AM Pacific time. ..."
         r = next(x for x in rs if x["state"] == arg[6:])
+        if r["status"] == "changed":
+            return f"Not known for today. {r['says'] if r['says'].startswith(('As read on ', 'Its page')) else 'The notice has changed since we read it; before that it said: ' + r['says']}. The page it rests on is linked in [its row](#state-sites)."
         yes = {"closed": "No, by its own page", "part": "In part, by its own page", "again": "Yes, by its own page", "none": "We found no notice on its page", "planned": "Yes, with a closing planned, by its own page"}.get(r["status"], "Not known")
         return f"{yes}, read on {long(r['read_at'][:10])}, at {sites_token('hour')}. {(r['says'] or SITE_SAYS[r['status']])}. The page it rests on is linked in [its row](#state-sites)."
     if arg.startswith("note,"):     # in that state's own section, as long as its site is not open: "Closed on December 23, 2026: ..."
@@ -5178,7 +5216,7 @@ def main():
         w = csv.writer(f)
         w.writerow(["state", "status", "what_the_notice_says", "employers_deadlines", "agency", "source_url", "more_sources", "read_at_pacific_time"])
         for r in state_sites():
-            w.writerow([r["state"], site_word(r), plain(r["says"]) or SITE_SAYS.get(r["status"], ""), plain(r.get("deadlines")) if r["status"] == "closed" else "", r["agency"], r["url"],
+            w.writerow([r["state"], site_word(r), plain(r["says"]) or SITE_SAYS.get(r["status"], ""), plain(r.get("deadlines")), r["agency"], r["url"],
                         " ".join(dict.fromkeys(u for u in re.findall(r"https://[^\s|)]+", r["more"] + " " + r.get("deadlines", "")) if u != r["url"])), r["read_at"] if r["status"] != "unread" else ""])
     write_feeds(pages, data)
     # llms.txt

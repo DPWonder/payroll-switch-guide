@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # Is there free payroll software?
 
@@ -947,6 +947,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, SurePayroll's pricing page put its year-end W-2 and 1099-NEC forms at $50 a year plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 22, 2026). Gusto, OnPay, Patriot Software (Full Service Payroll), Square Payroll and Buddy Punch say on their own pages that year-end W-2s are included, and where a page prices a paper copy sent by mail it is $3 to $10.
 
@@ -1022,6 +1023,20 @@ Every offer with its full terms is on [Which payroll providers have an offer for
 ## Providers whose pages named no year-end form fee
 
 Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
+
+## Do I need a TCC to file Form 1099-NEC for 2026? {#tcc}
+
+Only if you send the forms to the IRS electronically yourself. The Transmitter Control Code (TCC) is the sender's code. Nobody can send 1099s electronically at the moment: since December 7, 2026 the IRS takes none in IRIS, its filing system, while it prepares the new season. It will announce the opening day later ([IRS status page](https://www.irs.gov/filing/iris-operational-status), read December 23, 2026). Forms W-2 are not affected: they go to the Social Security Administration. For 2026 a 1099-NEC is generally needed for a contractor paid $2,000 or more ([IRS instructions](https://www.irs.gov/instructions/i1099mec)).
+
+| How your 1099s reach the IRS | A code of your own? |
+|---|---|
+| A payroll or filing company, or its online software, sends them for you | No. It is the "transmitter" and needs the code itself ([IRS Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)) |
+| You send them, in the free IRIS portal or with software that sends under your own code | Yes, an IRIS code for that way of sending: the portal's and the software's are separate ([Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)). With software you also need an API Client ID from the IRS and have to pass its test yourself first ([IRS answers](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)). A code from FIRE, the old system, does not work ([IRS: FIRE](https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire)) |
+| On paper | No. Paper is open to those who file fewer than 10 forms a year; W-2s, 1099s and almost all other information returns count together ([IRS Topic 801](https://www.irs.gov/taxtopics/tc801)) |
+
+- **How long the code takes:** within 48 hours or up to 45 days ([IRS answers, January 14, 2026](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)); its guide says that a typical application is processed within 45 business days (Publication 5903). Form 1099-NEC is due on Monday, February 1, 2027 ([IRS Publication 509](https://www.irs.gov/publications/p509)). 45 days before that was December 18, so a code asked for now may come too late.
+- **Three other ways** the IRS named in [January 2024](https://content.govdelivery.com/accounts/USIRS/bulletins/3872dcf) for those whose code might come late: let a company send the forms; ask for more time with a signed paper Form 8809, from January 1 until the due date (for Form 1099-NEC it is not automatic: one of the conditions on the form has to apply to you); or ask with Form 8508 to file on paper, which should go in at least 45 days before the due date ([IRS Topic 803](https://www.irs.gov/taxtopics/tc803)). By our count that was December 18 too: ask the IRS before you rely on it.
+- **What to ask a new payroll company:** does it send 1099s for contractors you paid outside its payroll in 2026, do you have to start the filing yourself, does it file with your state too, and by which day does it need the amounts? What each one says about year-end forms is in [the table above](#included); some rows name only W-2s. They wait for the IRS too: Patriot writes that its 1099 e-filing opens once IRIS does ([help page](https://help.patriotsoftware.com/en/articles/15385161-how-to-create-file-and-post-1099-forms), read December 23, 2026).
 
 ## Who should not switch now
 
@@ -1189,81 +1204,5 @@ The IRS page on outsourcing payroll duties, read on December 8, 2026, strongly s
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 The full HTML page at [https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/](https://payrollswitchguide.com/questions-to-ask-when-switching-payroll-providers/) has a disclosed Rippling referral link.
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# How much does Roll by ADP cost per month?
-
-Source: https://payrollswitchguide.com/roll-by-adp-cost/
-Checked: 2026-12-22
-
-On December 21, 2026, Roll by ADP's own [pricing page](https://www.rollbyadp.com/pricing) showed one price, $59 per month plus $7 per employee, with the line "Three months free*" beside it.
-
-Roll by ADP is a separate payroll app from ADP's RUN packages for small businesses; on the same day ADP's page for RUN showed no dollar price, which is covered on [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). This page states what Roll's own pricing page, terms page and FAQ said, each line with the day it was read and its source. It works out no total and does not set one ADP product against another. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## How much does Roll by ADP cost per month?
-
-Roll by ADP's pricing page shows one price for every customer: $59 per month plus $7 per employee. No other plan or tier is shown. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 21, 2026.
-
-Roll by ADP's terms call the $59 a month a base fee for the whole company, and apply the $7 to each W-2 employee or 1099 contractor actively paid through Roll in that month. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 12, 2026.
-
-Roll's FAQ answers 'How much does Roll cost?' with: free for the first 3 months, then $59/month + $7/employee. No other price, plan or tier appears in the FAQ or on the pricing page read the same day. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 12, 2026.
-
-## What do the three free months require?
-
-Roll by ADP: 'Three months free*'. The terms limit it to clients in the United States that have not bought or processed payroll with Roll before. The trial begins when company setup is complete and the terms are accepted. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 12, 2026.
-
-After the trial, Roll charges $59 a month plus $7 per paid worker from the next monthly billing cycle unless the customer cancels. A customer that starts payroll and then stops or cancels during the trial forfeits the time left and any future free offer. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 12, 2026.
-
-No end date is given: the terms call it a limited time offer that ADP may withdraw at any time. It needs direct debit of fees, cannot be transferred, and added services or features may carry fees even during the trial. Source: [rollbyadp.com/en/terms](https://www.rollbyadp.com/en/terms), read December 12, 2026.
-
-## How is Roll billed, and is there a contract?
-
-Roll's FAQ says the fee is deducted from the company bank account each month, and the employee fee is not charged for an employee who is not paid in a given month. A second company on the same account pays its own monthly and per-employee fees. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 12, 2026.
-
-Roll's FAQ says next-day direct deposit is offered, and same-day direct deposit or instant transfer carries a per-transaction fee. The FAQ gives no amount for that fee. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 12, 2026.
-
-Roll's FAQ says there is no annual contract, and that 30 days' notice is required to cancel the account. Its terms say cancelling is done inside the app through the chat. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 12, 2026.
-
-## What does the price cover?
-
-The pricing page lists what the one price covers, including: unlimited payroll runs, taxes calculated, deducted and paid, W-2 and 1099 workers, payroll in all 50 states, direct deposit or company check, new hire reporting and garnishments. Source: [rollbyadp.com/pricing](https://www.rollbyadp.com/pricing), read December 12, 2026.
-
-Roll's FAQ says it calculates payroll taxes each pay period, files them and remits payment, files W-2s and 1099-NEC, and can be used by a company that has only contractors. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 12, 2026.
-
-## Can a business move to Roll partway through the year?
-
-Roll's FAQ says a business that already ran payrolls this year can sign up: it provides a few details, and Roll reflects the earlier payroll payments and tax deductions on workers' year-end tax statements. Source: [rollbyadp.com/en/faqs](https://www.rollbyadp.com/en/faqs), read December 12, 2026.
-
-Roll's pages read that day did not say who files the forms for wages the earlier provider paid. What the IRS says about W-2s after a change of provider is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)
-
-## Who should not switch now
-
-- An employer that reads "three months free" as free whatever happens: the terms say stopping or cancelling payroll during the trial forfeits the time left.
-- An employer under a contract with a notice period at its current provider.
-- An employer partway through a quarter that has not asked its accountant who files that quarter's returns.
-
-## Quick answers
-
-### Is Roll by ADP the same as ADP's RUN payroll?
-
-No. Roll by ADP has its own site and its own pricing page with one published price. ADP's RUN packages are on adp.com, and that page showed no dollar price on the day it was read.
-
-### Does Roll by ADP charge for an employee who was not paid that month?
-
-Roll's FAQ says the employee fee is not charged for an employee who is not paid in a given month.
-
-### Does Roll by ADP have a contract?
-
-Roll's FAQ says there is no annual contract and that 30 days' notice is required to cancel.
-
-## Sources
-
-- [Roll by ADP pricing page](https://www.rollbyadp.com/pricing)
-- [Roll by ADP terms for the three free months](https://www.rollbyadp.com/en/terms)
-- [Roll by ADP FAQ](https://www.rollbyadp.com/en/faqs)
-- [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

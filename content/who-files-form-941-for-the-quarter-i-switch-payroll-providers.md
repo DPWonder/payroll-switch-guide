@@ -12,7 +12,7 @@ On December 7, 2026, payroll providers' own pages described four ways to settle 
 
 On {{oday:one_941_per_quarter,0}}, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So the IRS does not pick between the old provider and the new one. One return covers the quarter under the employer's own number, and which provider prepares it is settled between the employer and the two providers. Some providers state their own rule on their public pages. This page lists what the IRS and each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-{{when:..2027-01-15|**The state's own quarterly report** is separate from Form 941, and some states' unemployment sites are closed to employers at the moment: [which ones today, and which give more time](/which-state-unemployment-sites-are-down-for-employers/).}}
+{{when:..2027-01-15|**The state's own quarterly report** is separate from Form 941, and {{sites:someclosed}}: [which ones, and which give more time](/which-state-unemployment-sites-are-down-for-employers/).}}
 
 {{when:..2027-01-07|**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}
 

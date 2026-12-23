@@ -111,8 +111,8 @@ Read December 21 and 22, 2026; A to Z, not a ranking. † The next banking day, 
 
 Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on); banks are not covered by it, and direct deposit runs. The one bank holiday that week is Friday, December 25 ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/), read {{oday:december_24_2026,1}}).
 
-**QuickBooks may still skip the 24th.** After a similar order in December 2025, its team wrote that deposits would wait for the next banking day ([QuickBooks Community, December 19, 2025](https://quickbooks.intuit.com/community/employees-and-payroll-2/question-on-12-24-and-12-26-federal-holiday-6700), read December 21, 2026). If so again, five-day payroll for December 31 was due December 22. From the 23rd, ask QuickBooks or use paper checks.
-
+{{when:..2026-12-28|**QuickBooks may still skip the 24th.** After a similar order in December 2025, its team wrote that deposits would wait for the next banking day ([QuickBooks Community, December 19, 2025](https://quickbooks.intuit.com/community/employees-and-payroll-2/question-on-12-24-and-12-26-federal-holiday-6700), read December 21, 2026). If so again, five-day payroll for December 31 was due December 22. From the 23rd, ask QuickBooks or use paper checks.
+}}
 - {{official:december_24_2026,1}}
 - {{official:december_24_2026,2}}
 
@@ -131,14 +131,14 @@ Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 1
 - {{official:w2_efile_threshold,0}}
 - {{official:w2_filing,1}}
 
-Each W-2 date: [When are W-2s due for 2026 wages?](/when-are-w2s-due/)
+Each W-2 date: [When are W-2s due for 2026 wages?](/when-are-w2s-due/) For 1099s: [who needs an IRS code](/payroll-w2-1099-fees/#tcc).
 
 ## FUTA and state unemployment at year-end
 
 - {{official:futa_tax,2}}
 - {{official:futa_wage_base,1}}
 - {{official:state_payroll_taxes,0}}
-{{when:..2027-01-15|- Unemployment sites closed to employers on {{sites:day}}: {{sites:closed}} ([every state](/which-state-unemployment-sites-are-down-for-employers/)).}}
+{{when:..2027-01-15|- {{sites:checkline}} ([every state](/which-state-unemployment-sites-are-down-for-employers/)).}}
 
 More on [What is FUTA tax, and how much does an employer pay?](/what-is-futa-tax/)
 
@@ -150,7 +150,7 @@ More on [What is FUTA tax, and how much does an employer pay?](/what-is-futa-tax
 - {{official:deposit_basics,0}}
 - Maryland: [paid leave contributions](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#maryland-paid-leave) start January 1.
 
-Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). [Social Security wage base for 2027](/social-security-wage-base-2027/). 2026 rates: [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
+Your own 2027 paydays, with the day to send payroll: [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). [Social Security wage base for 2027](/social-security-wage-base-2027/). 2026 rates: [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
 
 ## Records to keep after year-end
 

@@ -24,7 +24,7 @@
   "modified": "2026-12-22T16:18:43-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "f61fe394c1300e12a1c392ab4dd497b2",
+  "hash": "3324865ac43388a40640424d0be376ee",
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "cancel-buddy-punch-payroll": {
@@ -48,11 +48,11 @@
   "modified": "2026-12-23T01:33:34-08:00"
  },
  "cancel-patriot-payroll": {
-  "hash": "f851845a3c50ab606a4b639eb87ad1e3",
+  "hash": "2615b1767c2fe08960d0af51674c12af",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "cancel-paychex-payroll": {
-  "hash": "de94d17377aa017f5bc7006370bba69e",
+  "hash": "cf1c7771dae6726b7be81fde55fe9a46",
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "cancel-paycom-payroll": {
@@ -68,7 +68,7 @@
   "modified": "2026-12-23T01:33:34-08:00"
  },
  "cancel-quickbooks-payroll": {
-  "hash": "1955c2db5b262ec4176f99b68e4f9917",
+  "hash": "3a4e25d7c0b4167bee38687683bb8fc6",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "cancel-remote-payroll": {
@@ -184,8 +184,8 @@
   "modified": "2026-12-22T16:18:43-08:00"
  },
  "how-to-give-a-new-payroll-provider-access-to-state-tax-accounts": {
-  "hash": "c7c3db09819b0a0f414dd2866e8c4bbf",
-  "modified": "2026-12-23T08:39:01-08:00"
+  "hash": "b118bd1bb831331c99e9888602ad1c8a",
+  "modified": "2026-12-23T09:12:09-08:00"
  },
  "how-to-move-from-in-house-payroll-to-a-payroll-provider": {
   "hash": "d82ebd1123f0ab46d80760ea5185319f",
@@ -204,7 +204,7 @@
   "modified": "2026-12-23T00:37:45-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
-  "hash": "d3a263bd18e7308242a918fde5868f55",
+  "hash": "aab32ce6b1dc443c13ff61f4b4f4eb31",
   "modified": "2026-12-23T08:39:01-08:00"
  },
  "is-there-free-payroll-software": {
@@ -272,11 +272,11 @@
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "5c587c70a2ac836953d7e9a2e530e6a3",
+  "hash": "92781f401be353466018b2cd81255e1a",
   "modified": "2026-12-23T08:39:01-08:00"
  },
  "payroll-provider-cancellation-notice": {
-  "hash": "ef41ddc5cc4d70bf2141a1570ddc4ab1",
+  "hash": "c4b1617c2ca84ae4f6b3c6e7b0a5e0ef",
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "payroll-provider-programs-for-accountants-and-bookkeepers": {
@@ -296,15 +296,15 @@
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-w2-1099-fees": {
-  "hash": "58dd7f68992dd023c1221256fe94c26d",
-  "modified": "2026-12-22T16:18:43-08:00"
+  "hash": "bfcec84256d9880b7a78c1e58d16ec80",
+  "modified": "2026-12-23T09:12:09-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "ad28b25c1ba18a892295d89d52a751dc",
-  "modified": "2026-12-23T08:39:01-08:00"
+  "hash": "4ed2912f073af1fb7398491fa5cc406d",
+  "modified": "2026-12-23T09:12:09-08:00"
  },
  "privacy": {
-  "hash": "de4c64b723fb5cfcb82c8701bd997ad4",
+  "hash": "8b1d6ac363a0a954bed0964e0c4b0ca2",
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "questions-to-ask-when-switching-payroll-providers": {
@@ -312,7 +312,7 @@
   "modified": "2026-12-18T13:57:21-08:00"
  },
  "quickbooks-payroll-cost": {
-  "hash": "c244508623305129072f428e6794a1cf",
+  "hash": "038c33dd2235c19ef732fd596860a125",
   "modified": "2026-12-23T08:39:01-08:00"
  },
  "remote-payroll-cost": {
@@ -416,7 +416,7 @@
   "modified": "2026-12-14T22:06:56-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "e9bb5b15bf1e75e6af2a29db052b5188",
+  "hash": "fc5c5c1b4df2b2dd64c65b87e2c371c8",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "switch-from-adp-to-justworks": {
@@ -688,7 +688,7 @@
   "modified": "2026-12-22T22:22:28-08:00"
  },
  "switch-planner": {
-  "hash": "fa7f3573fe1e804cae23877a394ca4f0",
+  "hash": "98c5dfdf1e5b8eacbb0b57d9c68e177a",
   "modified": "2026-12-23T00:37:45-08:00"
  },
  "switch-to-adp": {
@@ -764,7 +764,7 @@
   "modified": "2026-12-22T22:22:28-08:00"
  },
  "switch-to-rippling-before-january-1": {
-  "hash": "5de9cc8413908615f530a2f74f743ad1",
+  "hash": "ba77d665eaf74b6215c3b4372755d4e2",
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "switch-to-square-payroll": {
@@ -812,7 +812,7 @@
   "modified": "2026-12-08T07:32:12-08:00"
  },
  "what-happens-to-payroll-records-when-i-leave-quickbooks-payroll": {
-  "hash": "36318a9d8dc5d935960c5ea6ad560707",
+  "hash": "e76ca1064819cb44d19a33e5b6012aca",
   "modified": "2026-12-23T03:15:31-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
@@ -840,7 +840,7 @@
   "modified": "2026-12-22T07:12:46-08:00"
  },
  "what-reports-do-i-need-from-my-old-payroll-provider": {
-  "hash": "5908d7876c9142b0177357ce24eb0295",
+  "hash": "cb7fb49bb0f70dad8dd8861a6089ca3d",
   "modified": "2026-12-23T08:52:03-08:00"
  },
  "what-reports-does-gusto-need-from-paychex": {
@@ -856,19 +856,19 @@
   "modified": "2026-12-22T15:53:46-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "001ea6b080e329f6897b1926d09dbb26",
+  "hash": "27e349c323a19b18f8ca407ab3cbff83",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "which-state-unemployment-sites-are-down-for-employers": {
-  "hash": "c81a7d73db3695a14c689addda0b7171",
-  "modified": "2026-12-23T08:31:52-08:00"
+  "hash": "90f77206df1a98f06399f211d55fd1b0",
+  "modified": "2026-12-23T09:12:09-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
   "hash": "ffc67f2e090458e50d630ff7e1195876",
   "modified": "2026-12-22T20:34:57-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
-  "hash": "5e6d2b1c419ed3b860145e23156a92c3",
+  "hash": "01bc2834aba446e5467a5153d253fe21",
   "modified": "2026-12-23T08:52:03-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {

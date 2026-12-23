@@ -10,7 +10,7 @@ On December 2, 2026, the agency pages read for 15 states showed no single way to
 
 Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-{{when:..2027-01-15|**A state's unemployment site can be closed right now.** Read on {{sites:day}}: closed to employers in {{sites:closed}}. [Every state, with its notice and what still works](/which-state-unemployment-sites-are-down-for-employers/).
+{{when:..2027-01-15|**A state's unemployment site can be closed right now.** {{sites:accessline}} [Every state, with its notice and what still works](/which-state-unemployment-sites-are-down-for-employers/).
 
 }}## California
 

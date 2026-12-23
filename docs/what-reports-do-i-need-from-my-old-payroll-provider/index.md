@@ -84,7 +84,7 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 - Payroll reports by pay date for the quarter that is still open. Several lists take closed quarters as one total per quarter and want the open quarter payday by payday.
 - Copies of the returns already filed this year: Form 941 and the state returns.
 - A record of the tax deposits already made this year, with dates and amounts.
-- Your tax account numbers, your state unemployment rate, and in some lists your federal deposit schedule. Some states' unemployment sites are [closed to employers at the moment](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
+- Your tax account numbers, your state unemployment rate, and in some lists your federal deposit schedule. Some states' unemployment sites are closed to employers for now ([which ones](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)).
 - For each employee: the withholding form, pay rate, deductions, bank details for direct deposit, and time-off balances.
 
 Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)

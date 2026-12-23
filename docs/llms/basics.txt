@@ -708,7 +708,7 @@ Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 1
 - E-filing is required when the Forms W-2 plus the listed information returns (Form 1099 series, 1095-B, 1095-C, 1098 and others) to be filed in a calendar year total at least 10; then all of them must be e-filed. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Pub. 15 says SSA's free e-file service (Business Services Online, at SSA.gov/employer) lets an employer create Forms W-2 online by typing in the wage information, submit them to the SSA and print copies for employees and state or local governments; Form W-3 is created from them. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-Each W-2 date: [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)
+Each W-2 date: [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/) For 1099s: [who needs an IRS code](https://payrollswitchguide.com/payroll-w2-1099-fees/#tcc).
 
 ## FUTA and state unemployment at year-end
 
@@ -727,7 +727,7 @@ More on [What is FUTA tax, and how much does an employer pay?](https://payrollsw
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
 - Maryland: [paid leave contributions](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#maryland-paid-leave) start January 1.
 
-Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). [Social Security wage base for 2027](https://payrollswitchguide.com/social-security-wage-base-2027/). 2026 rates: [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+Your own 2027 paydays, with the day to send payroll: [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). [Social Security wage base for 2027](https://payrollswitchguide.com/social-security-wage-base-2027/). 2026 rates: [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## Records to keep after year-end
 

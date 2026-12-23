@@ -5,11 +5,11 @@ type: question
 checked: 2026-12-23
 description: Can employers get into their state's unemployment site today? All 50 states and DC, read on the agencies' own pages, with each notice and what still works.
 ---
-On {{sites:day}}, at {{sites:hour}}, employers could not get into their online unemployment accounts in {{sites:firm}}, by those states' own pages ([Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/), [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)). Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)), and Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page. [{{sites:moretime}}](#deadlines) give employers more time for deadlines.
+{{sites:opening}}
 
 {{sites:box}}
 
-## Which closed states give employers more time? {#deadlines}
+## Which states give employers more time for deadlines? {#deadlines}
 
 {{sites:deadlines}}
 
@@ -21,7 +21,7 @@ Each row gives the agency's own page or, where it says so, a news report of the 
 
 {{sites:table}}
 
-**No notice for employers** on the page read, which is no proof that every part works, because this site signs in nowhere: {{sites:quiet}}.
+**No notice of a current outage for employers** on the page read on {{sites:day}}, which is no proof that every part works, because this site signs in nowhere: {{sites:quiet}}.
 
 **Not read**, because the site lets no program in; its own page tells you: {{sites:refused}}.
 
@@ -37,16 +37,16 @@ A state's own page is newer than this table. The table is about unemployment ins
 - **December 9:** South Carolina's SUITS, the employers' tax system, is back online after a patch ([its press release](https://www.dew.sc.gov/news/2026-12/south-carolina-department-employment-and-workforce-responds-recent-cyber-incident)).
 - **December 8:** Kansas switches off public access, to protect the personal information of claimants and employers ([its bulletin](https://content.govdelivery.com/accounts/KSOG/bulletins/4368105)).
 
-The words are the states' own: Connecticut, Kansas and Mississippi write of a cyberattack, Maine and Maryland of a cybersecurity incident, Texas of a cyber incident, Missouri and South Carolina of unauthorized access, Virginia of a precaution. Delaware's notice names an upgrade. The own sites of Kansas, Mississippi and Texas let no program in; for these three the table also gives what a news site printed from the agency's statement, and names it.
+The words are the states' own: Connecticut, Kansas and Mississippi write of a cyberattack, Maine and Maryland of a cybersecurity incident, Texas of a cyber incident, Missouri and South Carolina of unauthorized access, Virginia of a precaution. Delaware's notice names an upgrade. The states' own sites in Kansas, Mississippi and Texas let no program in; for these three the table also gives what a news site printed from the agency's statement, and names it.
 
 ## What does a closed site hold up when you change payroll companies?
 
 - **The account number and the rate.** Four companies differ when one is missing. Gusto adds state and local account numbers later ([set-up](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read {{pday:gusto,new_account_bank}}). OnPay asks for the unemployment ID and the rate of each state ([switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read {{pday:onpay,data_needed}}). At Patriot a number you have applied for can be entered later ([what is needed](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read {{pday:patriot,state_account_needed}}). SurePayroll has the numbers on its list for a January start ([year-end article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read {{pday:surepayroll,data_needed}}). The payroll company you have now files under them, so it has the number and the 2026 rate ([what to ask it for](/what-reports-do-i-need-from-my-old-payroll-provider/)); from January 1 the 2027 rate counts.
 - **The permission.** Where a state takes it only in the employer's online account, that step waits until the site is back. Maine has a form for it, UC-28, and [Maryland's tax page](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml) lists one too; ask the agency whether it takes the form now.
 - **The wage report for October to December.** Texas gives extra time to employers who have had a deadline since December 4, with instructions to follow once its systems are back; [Fox 4's report](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe) does not name the quarterly report. No other notice we could read moves the date of this report. The dates differ by state: Connecticut's general [due-date page](https://portal.ct.gov/dol/knowledge-base/articles/unemployment-taxes/what-are-the-due-dates-of-my-quarterly-tax-returns), older than the outage, says January 31 or the next business day; Michigan names [January 25, 2027](https://www.michigan.gov/leo/news/2026/12/01/uia-urges-employers-to-review-accounts-and-payments-for-tax-savings-in-2027). Kansas promises guidance to those who cannot meet a deadline. Agree in writing which company files it and pays the tax.
-- **The 2027 rate.** Maryland's general tax page, which does not mention the outage, says that the January notice is in BEACON and is also sent [the way you chose](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml); BEACON is offline.
+- **The 2027 rate.** Maryland's general tax page, which does not mention the outage, says that the January notice is in BEACON and is also sent [the way you chose](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml): that second way counts for as long as BEACON is closed.
 
-{{when:..2027-01-15|The last day to start with a new company for a first payday on January 8 or 15: [six of them side by side](/when-to-switch-payroll-to-start-january-1/#your-january).}}
+{{when:..2027-01-07|The last day to start with a new company for a first payday on January 8 or 15: [six of them side by side](/when-to-switch-payroll-to-start-january-1/#your-january).}}
 
 How each state lets a payroll company in, and how the old one's access ends: [15 states, from their own pages](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/).
 
@@ -56,7 +56,7 @@ An employer whose new payroll company needs the state account number or the rate
 
 ## How is this table kept?
 
-Each row rests on a page of the state's own agency, linked in the row; for Kansas, Mississippi and Texas, whose own sites let no program in, on a news site that printed or reported the agency's statement. A program opens those pages again several times a day. When a page no longer says what the row says, or cannot be read for a day, the row loses its status and says so until somebody has read the page. "Closed" means that the agency's own page says employers cannot get in; for Kansas, that it has no date for full public access. Something wrong here? Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com); an agency's correction goes in the same day.
+Each row rests on a page of the state's own agency, linked in the row; for Kansas, Mississippi and Texas, whose own sites let no program in, on a news site that printed or reported the agency's statement. {{sites:howoften}} When a page no longer says what the row says, or cannot be read for a day, the row loses its status (a planned closing stays until its day is over) and says so until somebody has read the page. "Closed" means that the agency's own page says employers cannot get in; for Kansas, that it has no date for full public access. Something wrong here? Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com); an agency's correction goes in the same day.
 
 ## Quick answers
 

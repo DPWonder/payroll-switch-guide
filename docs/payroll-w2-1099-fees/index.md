@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/payroll-w2-1099-fees/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, SurePayroll's pricing page put its year-end W-2 and 1099-NEC forms at $50 a year plus $5 per form ([SurePayroll: pricing](https://www.surepayroll.com/pricing), read December 22, 2026). Gusto, OnPay, Patriot Software (Full Service Payroll), Square Payroll and Buddy Punch say on their own pages that year-end W-2s are included, and where a page prices a paper copy sent by mail it is $3 to $10.
 
@@ -77,6 +78,20 @@ Every offer with its full terms is on [Which payroll providers have an offer for
 ## Providers whose pages named no year-end form fee
 
 Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
+
+## Do I need a TCC to file Form 1099-NEC for 2026? {#tcc}
+
+Only if you send the forms to the IRS electronically yourself. The Transmitter Control Code (TCC) is the sender's code. Nobody can send 1099s electronically at the moment: since December 7, 2026 the IRS takes none in IRIS, its filing system, while it prepares the new season. It will announce the opening day later ([IRS status page](https://www.irs.gov/filing/iris-operational-status), read December 23, 2026). Forms W-2 are not affected: they go to the Social Security Administration. For 2026 a 1099-NEC is generally needed for a contractor paid $2,000 or more ([IRS instructions](https://www.irs.gov/instructions/i1099mec)).
+
+| How your 1099s reach the IRS | A code of your own? |
+|---|---|
+| A payroll or filing company, or its online software, sends them for you | No. It is the "transmitter" and needs the code itself ([IRS Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)) |
+| You send them, in the free IRIS portal or with software that sends under your own code | Yes, an IRIS code for that way of sending: the portal's and the software's are separate ([Publication 5903](https://www.irs.gov/pub/irs-pdf/p5903.pdf)). With software you also need an API Client ID from the IRS and have to pass its test yourself first ([IRS answers](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)). A code from FIRE, the old system, does not work ([IRS: FIRE](https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire)) |
+| On paper | No. Paper is open to those who file fewer than 10 forms a year; W-2s, 1099s and almost all other information returns count together ([IRS Topic 801](https://www.irs.gov/taxtopics/tc801)) |
+
+- **How long the code takes:** within 48 hours or up to 45 days ([IRS answers, January 14, 2026](https://www.irs.gov/pub/irs-efile/january-14-2026-iris-working-group-qas.pdf)); its guide says that a typical application is processed within 45 business days (Publication 5903). Form 1099-NEC is due on Monday, February 1, 2027 ([IRS Publication 509](https://www.irs.gov/publications/p509)). 45 days before that was December 18, so a code asked for now may come too late.
+- **Three other ways** the IRS named in [January 2024](https://content.govdelivery.com/accounts/USIRS/bulletins/3872dcf) for those whose code might come late: let a company send the forms; ask for more time with a signed paper Form 8809, from January 1 until the due date (for Form 1099-NEC it is not automatic: one of the conditions on the form has to apply to you); or ask with Form 8508 to file on paper, which should go in at least 45 days before the due date ([IRS Topic 803](https://www.irs.gov/taxtopics/tc803)). By our count that was December 18 too: ask the IRS before you rely on it.
+- **What to ask a new payroll company:** does it send 1099s for contractors you paid outside its payroll in 2026, do you have to start the filing yourself, does it file with your state too, and by which day does it need the amounts? What each one says about year-end forms is in [the table above](#included); some rows name only W-2s. They wait for the IRS too: Patriot writes that its 1099 e-filing opens once IRIS does ([help page](https://help.patriotsoftware.com/en/articles/15385161-how-to-create-file-and-post-1099-forms), read December 23, 2026).
 
 ## Who should not switch now
 
