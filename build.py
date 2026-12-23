@@ -3339,6 +3339,9 @@ def page_html(pg, published, modified=None):
                                          f'<meta property="article:modified_time" content="{stamp(modified or published)}">\n')
     layout = "page" + (" wide" if wide else "") + (" has-rail" if rail else "")
     newest = counts()["day"]
+    bar = ("Read from each provider's own pages", "Latest fact check: " + newest)
+    if pg["slug"] == SITES_PAGE:      # this page is read several times a day, the providers' pages on days of their own
+        bar = ("Read from each state agency's page", "Last read: " + sites_token("day").split(",")[0] + ", " + sites_token("hour").replace("Pacific time", "PT"))
     # U, dedupe helper 2026-12-08: the closing line was the same 42 words inside every article. A page whose own words
     # already say it is not advice gets one short line; any other keeps the advice sentence, short. Short site pages
     # (about, disclosure and the like) keep the whole line, so none of them loses words.
@@ -3378,7 +3381,7 @@ def page_html(pg, published, modified=None):
 {ANALYTICS}</head>
 <body class="t-{e(kind)}">
 <a class="skip" href="#main">Skip to the page</a>
-<div class="bar"><div class="wrap"><span>Read from each provider's own pages</span><span>Latest fact check: {e(newest)}</span></div></div>
+<div class="bar"><div class="wrap"><span>{bar[0]}</span><span>{e(bar[1])}</span></div></div>
 <header class="mast"><div class="wrap">
 <a class="brand" href="{BASE}">{e(NAME)}</a>
 <p class="strap">{e(STRAP)}</p>
@@ -4605,12 +4608,17 @@ LAST_DAY_JS = (
 # second page), read_at. {{sites:table}} writes the states with a notice, {{sites:quiet}} the ones without, {{sites:box}} the box that shows the reader's own
 # state, {{sites:<status>}} the names, {{sites:n_<status>}} their number, {{sites:day}} and {{sites:hour}} the last reading. owner/tools/state_sites.py opens every page again and says which
 # sentence is gone. No row, no table: with the file away the tokens are empty and the page keeps its old text. Undo: take the section out of the page.
+SITES_PAGE = "which-state-unemployment-sites-are-down-for-employers"
+
+
 def state_sites():
     f = ROOT / "research" / "state-sites.csv"
     rs = sorted(csv.DictReader(f.open()), key=lambda r: r["state"]) if f.exists() else []
     for r in rs:
         if r["status"] == "planned" and r["until"] < TODAY.isoformat():     # over: the page read had no other notice
             r.update(status="none", label="", says="", page_date="", more="")
+        elif r["status"] == "closed" and r["until"] and r["until"] < TODAY.isoformat():     # known only from a dated release: it does not stand for ever
+            r.update(status="changed", label="Nothing newer than " + r["page_date"])
         elif r["status"] in ("closed", "part", "again", "none") and (TODAY - date.fromisoformat(r["read_at"][:10])).days > 1:       # nobody could read it for a day: no status
             r.update(status="changed" if r["says"] else "unread", label="Not read again since " + long(r["read_at"][:10]).split(",")[0] if r["says"] else "", says=r["says"] and "On " + long(r["read_at"][:10]) + ": " + r["says"])
     return rs
@@ -4630,8 +4638,8 @@ def site_word(r):
 
 
 def site_says(r):       # our sentence with its page, and the second page where there is one
-    more = r["more"].split("|") if r["more"] else None
-    return f"{md_cell(r['says'])} ({site_link(r)}{', ' + r['page_date'] if r['page_date'] else ''}{f'; [{more[0]}]({more[1]})' if more else ''})"
+    more = "".join("; [{}]({})".format(*m.split("|")) for m in r["more"].split("||")) if r["more"] else ""
+    return f"{md_cell(r['says'])} ({site_link(r)}{', ' + r['page_date'] if r['page_date'] else ''}{more})"
 
 
 def sites_token(arg):
@@ -4658,12 +4666,12 @@ def sites_token(arg):
         h, m = int(newest[11:13]), newest[14:16]
         return f"{(h - 1) % 12 + 1}{':' + m if m != '00' else ''} {'AM' if h < 12 else 'PM'} Pacific time"
     if arg == "table":
-        out = ["| State | What the agency's own page says |", "|---|---|"]
-        for s in ("closed", "changed", "part", "again", "planned"):
-            out += [f"| {r['state']}: {site_word(r)[0].lower() + site_word(r)[1:]} | {site_says(r)} |" for r in of(s)]
+        out = ["| State | What the agency's own page, or a named news report, says |", "|---|---|"]
+        for s in ("closed", "changed", "unread", "part", "again", "planned"):     # of the unread ones only those of which somebody else printed the agency's statement
+            out += [f"| {r['state']}: {site_word(r)[0].lower() + site_word(r)[1:]} | {site_says(r)} |" for r in of(s) if r["says"]]
         return "\n".join(out)
     if arg in ("quiet", "refused"):
-        return and_list(site_link(r, r["state"]) for r in of("none" if arg == "quiet" else "unread"))
+        return and_list(site_link(r, r["state"]) for r in of("none" if arg == "quiet" else "unread") if not r["says"])
     if arg == "box":
         return "<!--state-box-->"
     if arg.startswith("state,"):    # a quick answer about one state: "Closed when read on December 23, 2026, at 7:47 AM Pacific time. ..."
@@ -4678,7 +4686,7 @@ def sites_token(arg):
 
 def state_box():
     rs = state_sites()
-    data = [[r["state"], site_word(r), r["says"] or SITE_SAYS[r["status"]], r["url"], r["agency"], r["page_date"]] + (r["more"].split("|") if r["more"] else []) for r in rs]
+    data = [[r["state"], site_word(r), r["says"] or SITE_SAYS[r["status"]], r["url"], r["agency"], r["page_date"]] + (r["more"].split("||")[0].split("|") if r["more"] else []) for r in rs]
     opts = "".join(f'<option value="{i}">{r["state"]}</option>' for i, r in enumerate(rs))
     return ('<section class="jb jb--l ld fb" id="state-box" aria-label="Your own state\'s unemployment site for employers">'
             f'<p class="jb-f" id="sb-f" hidden><b>Is your state\'s unemployment site open to employers?</b><label for="sb-s">State</label><select id="sb-s"><option value="">Choose one of {len(rs)}</option>{opts}</select></p>'

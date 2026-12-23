@@ -8,7 +8,7 @@ On December 2, 2026, the agency pages read for 15 states showed no single way to
 
 Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-**A state's unemployment site can be closed right now.** Read on December 23, 2026: closed to employers in Connecticut, Kansas (on December 15), Maine, Maryland and Texas (maintenance page). [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
+**A state's unemployment site can be closed right now.** Read on December 23, 2026: closed to employers in Connecticut, Kansas (on December 22), Maine, Maryland, Mississippi (offline, by news reports) and Texas (maintenance page). [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 
 ## California
 
@@ -26,7 +26,7 @@ These readings come from two New York agencies, and each names its own form. The
 
 ## Texas
 
-**Its unemployment site, read on December 23, 2026:** When read, the sign-in address of Unemployment Tax Services led to the commission's system maintenance page, which lets no program read it ([Texas Workforce Commission](https://apps.twc.texas.gov/UITAXSERV/security/logon.do)).
+**Its unemployment site, read on December 23, 2026:** On December 14 several of the commission's systems were offline after a cyber incident. It gave extra time to employers who have had a deadline since December 4, with instructions to follow, and since December 10 it mails paper notices with deadlines to those who otherwise get them online, as Fox 4 reported. When read, the sign-in address of Unemployment Tax Services led to a maintenance page, which lets no program read it. Employers call 866-630-3739 ([Texas Workforce Commission](https://apps.twc.texas.gov/UITAXSERV/security/logon.do); [Fox 4, December 14](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe)).
 
 - Form C-42 authorises an individual or service company to represent the employer before TWC. It is submitted online in Unemployment Tax Services (Account Info tab, Third Party Authorization, signed by DocuSign) by an owner, partner or officer. Form C-43 revokes it. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/forms/c-42](https://www.twc.texas.gov/programs/unemployment-tax/forms/c-42).
 - TWC says a new Texas Unemployment System (TxUS) will replace current systems, go-live date still being finalised. Employers using an agent will need a new TWC Agent ID from the agent and then add the agent themselves. Existing C-42s: not stated. Source: [TX TWC, twc.texas.gov/programs/unemployment-tax/texas-unemploymen...](https://www.twc.texas.gov/programs/unemployment-tax/texas-unemployment-system-txus-announcement).
