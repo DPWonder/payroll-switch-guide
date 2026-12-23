@@ -16,7 +16,7 @@ description: {{jan:when_short}}
 
 {{when:..2027-01-15|**Still under notice at the old company?** ADP's RUN terms ask for at least 30 days in writing, Paychex's agreements generally for 30. The RUN terms say nothing against paying through a new company while the notice runs. Paycom's terms do: it can end the agreement at once. Paychex's payroll agreement is not public, so look in yours. The old company may bill until the notice ends ([each company's notice](/payroll-provider-cancellation-notice/), [one to copy](/payroll-provider-cancellation-notice/#letter)).}}
 
-{{when:..2027-01-31|**Who does the 2026 W-2s?** With a January start, SurePayroll's and Square's pages leave them to the old company. Ask it before you cancel, or in your notice: ADP's RUN terms do not say who does them after you leave, Paychex prints and ships them, and QuickBooks prepares them only on request, for $150.00 ([company by company](/who-files-w2s-if-i-switch-payroll/)).}}
+{{when:..2027-01-31|**Who does the 2026 W-2s?** With a January start, SurePayroll's and Square's pages leave them to the old company. Ask it [before you cancel](/who-files-w2s-if-i-switch-payroll/#when-to-cancel), or in your notice: ADP's RUN terms do not say who does them after you leave, Paychex prints and ships them, and QuickBooks prepares them only on request, for $150.00 ([company by company](/who-files-w2s-if-i-switch-payroll/)).}}
 
 This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 

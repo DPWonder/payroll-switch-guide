@@ -12,6 +12,8 @@ On December 7, 2026, the IRS instructions for Form 941 said to file Form 941 onl
 
 **For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
+**For October to December 2026,** the day you cancel the old company can decide who files: [the day that counts, company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel).
+
 ## What the IRS says
 
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).

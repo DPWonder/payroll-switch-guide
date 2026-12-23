@@ -16,6 +16,8 @@ On {{oday:one_941_per_quarter,0}}, the IRS instructions for Form 941 said to fil
 
 {{when:..2027-01-07|**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}
 
+{{when:..2027-01-31|**For October to December 2026,** the day you cancel the old company can decide who files: [the day that counts, company by company](/who-files-w2s-if-i-switch-payroll/#when-to-cancel).}}
+
 ## What the IRS says
 
 - {{official:one_941_per_quarter,0}}

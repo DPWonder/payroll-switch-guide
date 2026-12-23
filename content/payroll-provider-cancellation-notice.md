@@ -25,7 +25,7 @@ Type the day your written notice goes in, and the table counts the days each pro
 
 <!--notice-box-->
 
-The five in the table, Rippling and TriNet were read on December 22, 2026. The days are calendar days; look in your own contract for when notice counts as received, and for a different number of days. The renewal terms of Rippling and TriNet are linked under "Notice periods named on the providers' own pages". Toast Payroll goes by the quarter instead: [its form](/cancel-toast-payroll/) has to be in before the last day of the quarter of your final payroll. The dates you type stay in your browser. Whether a new provider can be ready by then: [the switch planner](/switch-planner/).
+The five in the table, Rippling and TriNet were read on December 22, 2026. The days are calendar days; look in your own contract for when notice counts as received, and for a different number of days. The renewal terms of Rippling and TriNet are linked under "Notice periods named on the providers' own pages". Toast Payroll goes by the quarter instead: [its form](/cancel-toast-payroll/) has to be in before the last day of the quarter of your final payroll. At Patriot the end date you choose, and at Wave the month in which you cancel, [can decide who files the forms for 2026](/who-files-w2s-if-i-switch-payroll/#when-to-cancel). The dates you type stay in your browser. Whether a new provider can be ready by then: [the switch planner](/switch-planner/).
 
 ## A payroll cancellation letter to copy or print {#letter}
 

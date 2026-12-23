@@ -172,7 +172,7 @@ Which provider files the 2026 forms after a switch: [Who files the W-2s if I swi
 
 The IRS pages read give no later date for a change at year-end. They point to these cases:
 
-- An employer changing providers in December or January that has no written answer on which provider files the 2026 Forms W-2, the fourth-quarter Form 941 and the 2026 Form 940.
+- An employer changing providers in December or January that has no written answer on [which provider files](/who-files-w2s-if-i-switch-payroll/#when-to-cancel) the 2026 Forms W-2, the fourth-quarter Form 941 and the 2026 Form 940.
 - An employer that has not checked, with its own EFTPS access, that the 2026 deposits were made. See [How do I check payroll taxes were paid when I switch?](/how-to-check-payroll-taxes-were-paid-when-switching-providers/)
 - Anyone unsure what a change does to their filings: ask your accountant first.
 

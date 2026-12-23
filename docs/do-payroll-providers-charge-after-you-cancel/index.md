@@ -40,6 +40,7 @@ The providers' pages above describe three different things, and they are easy to
 
 ## Before you set the date you leave
 
+- The day you cancel can decide who files the fourth quarter and the year's W-2s: [the day that counts, company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel)
 - Which provider files the quarter's Form 941 and the year's W-2s after a switch is on [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/) and [Who files Form 941 for the quarter I switch?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 - How long each provider keeps your records after you cancel, and how long the IRS says to keep them, is on [How long do I have to keep payroll records?](https://payrollswitchguide.com/how-long-to-keep-payroll-records/)
 - Each provider's own steps to cancel are on its cancel page, for example [How do I cancel ADP RUN payroll?](https://payrollswitchguide.com/cancel-adp-payroll/) and [How do I cancel Gusto payroll?](https://payrollswitchguide.com/cancel-gusto-payroll/)

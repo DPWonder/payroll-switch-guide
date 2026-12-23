@@ -136,7 +136,7 @@
   "modified": "2026-12-22T20:34:57-08:00"
  },
  "do-payroll-providers-charge-after-you-cancel": {
-  "hash": "21f13a81d0d386800c333598dca5b919",
+  "hash": "2b82141a6bbb6beccebe204152e11ae6",
   "modified": "2026-12-22T16:18:43-08:00"
  },
  "do-wage-bases-restart-when-i-join-or-leave-a-peo": {
@@ -204,7 +204,7 @@
   "modified": "2026-12-23T00:37:45-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
-  "hash": "bb4fd46e64e043be71f9118d3ec221a0",
+  "hash": "71e538482d8f187181122ff1499ad2ed",
   "modified": "2026-12-23T09:45:40-08:00"
  },
  "is-there-free-payroll-software": {
@@ -276,7 +276,7 @@
   "modified": "2026-12-23T08:39:01-08:00"
  },
  "payroll-provider-cancellation-notice": {
-  "hash": "c4b1617c2ca84ae4f6b3c6e7b0a5e0ef",
+  "hash": "042a57ade49ad76f4db8f8c414b86a62",
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "payroll-provider-programs-for-accountants-and-bookkeepers": {
@@ -300,7 +300,7 @@
   "modified": "2026-12-23T09:12:09-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "6c0ef01388b0812944579e1cf0e6bec7",
+  "hash": "a7f89e4794890ec2e05cd734352e81f6",
   "modified": "2026-12-23T09:12:09-08:00"
  },
  "privacy": {
@@ -856,7 +856,7 @@
   "modified": "2026-12-22T15:53:46-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "27e349c323a19b18f8ca407ab3cbff83",
+  "hash": "03e3fff189c0ff8e29f387e2f2ce5388",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "which-state-unemployment-sites-are-down-for-employers": {
@@ -868,11 +868,11 @@
   "modified": "2026-12-22T20:34:57-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
-  "hash": "01bc2834aba446e5467a5153d253fe21",
+  "hash": "028e5da9209e9d994653ba7fef53bcd3",
   "modified": "2026-12-23T08:52:03-08:00"
  },
  "who-files-w2s-if-i-switch-payroll": {
-  "hash": "3acc3f7f9709109b7f2ec0c5a203316a",
-  "modified": "2026-12-21T23:21:01-08:00"
+  "hash": "bce86609a906e1956ef442a68d82894b",
+  "modified": "2026-12-23T10:47:09-08:00"
  }
 }
