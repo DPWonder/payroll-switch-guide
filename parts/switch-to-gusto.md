@@ -4,20 +4,20 @@ What changes with the company you leave is how this year's pay history gets into
 
 <!--from-box-->
 
-A first payday in January leaves little to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026).{{when:..2027-01-31| With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026).}}
+A first payday in January leaves no earlier payrolls of the year to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026).{{when:..2027-01-31| With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026). Sales is at (800) 936-0383 ([its switching page](https://gusto.com/product/solutions/switch-providers), read December 9, 2026).}}
 
-| You have now | This year's pay history | Notice and leaving fees its pages name |
+| You have now | This year's pay history (none if Gusto runs your first payday of the year) | Notice and leaving fees its pages name |
 |---|---|---|
-| [ADP (RUN)](/cancel-adp-payroll/) | Import of two PDF reports: Employee Summary and Payroll Details | At least 30 days, in writing |
+| [ADP (RUN)](/cancel-adp-payroll/) | Import of two PDF reports: Employee Summary and Payroll Details | At least 30 days, in writing ([can Gusto start before that?](/cancel-adp-payroll/#start-before)) |
 | BambooHR | By hand; BambooHR exports it to Excel or CSV | 60 days before an extended subscription ends, says Gusto's guide |
 | [Buddy Punch](/cancel-buddy-punch-payroll/) | By hand | None named; $300 if it files your year-end taxes after you stop |
 | [Deel](/cancel-deel-payroll/) | By hand | No notice named; your order form sets the minimum term |
 | [Justworks Payroll](/cancel-justworks-payroll/) | By hand | None named; $200 for the tax returns of a company that left |
 | [OnPay](/cancel-onpay-payroll/) | By hand | None named; a month begun is paid in full |
 | [Patriot Software](/cancel-patriot-payroll/) | By hand | None named; you pay for the days used |
-| [Paychex Flex](/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report |
-| [Paycom](/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early |
-| [Paycor](/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise |
+| [Paychex Flex](/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report ([can Gusto start before that?](/cancel-paychex-payroll/#start-before)) |
+| [Paycom](/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early ([can Gusto start before that?](/payroll-provider-cancellation-notice/#start-before)) |
+| [Paycor](/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise ([can Gusto start before that?](/payroll-provider-cancellation-notice/#start-before)) |
 | [Paylocity](/cancel-paylocity-payroll/) | By hand | Not on a public page; it is in your agreement |
 | [QuickBooks Payroll](/cancel-quickbooks-payroll/) | Import of the employee report and the Payroll Summary by Employee | None named; $150 if Intuit prepares your year-end forms |
 | [Remote](/cancel-remote-payroll/) | By hand | 90 days, in writing |

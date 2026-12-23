@@ -1,7 +1,7 @@
 /* Payroll Switch Guide: the date-and-cost box near the top of pages people land on. Reads window.SB: the longest switch
    time each provider's own pages state, and each listed base fee and fee per person, inlined by build.py from the same
    readings as the switch planner and the cost calculator. Providers A to Z, never by fit or price; no partner link in the
-   box; no libraries, nothing stored. */
+   box; no libraries; the number of people typed is kept in the browser tab by the head's script, nothing else is stored. */
 (function(){
   var S=window.SB,d=document,box=d.getElementById("your-dates");
   if(!S||!box)return;
@@ -21,6 +21,8 @@
   // the first Friday at least two weeks away
   var first=new Date(today);first.setDate(first.getDate()+14);while(first.getDay()!==5)first.setDate(first.getDate()+1);
   date.min=iso(today);date.value=iso(first);
+  // the number of people typed into another tool of this site, kept in this browser tab (build.py, PEOPLE_JS)
+  var asked=/[?&]people=(\d{1,4})(?:&|$)/.exec(window.PEOPLE||location.search);if(asked&&+asked[1]>0&&+asked[1]<1001)num.value=+asked[1];
   // the next start of each quarter
   var starts=[0,3,6,9].map(function(m){var x=new Date(today.getFullYear(),m,1);return x>today?x:new Date(today.getFullYear()+1,m,1);}).sort(function(a,b){return a-b;});
   starts.forEach(function(x){var b=d.createElement("button");b.type="button";b.textContent=M[x.getMonth()]+" 1";b.value=iso(x);
@@ -55,4 +57,5 @@
   goW.addEventListener("click",function(){tell("switchbox_go",{to:"planner"});});
   goC.addEventListener("click",function(){tell("switchbox_go",{to:"calculator"});});
   g("sb-off").hidden=true;g("sb-on").hidden=false;dates();price();
+  window.addEventListener("pageshow",function(){dates();price();});   // after Back the browser fills the fields in again, later than this script runs
 })();

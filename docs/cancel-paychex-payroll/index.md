@@ -2,14 +2,21 @@
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 Paychex payroll can generally be ended with 30 days' notice: Paychex's 2026 annual report says its customer service agreements generally have no set contract period and either side can end them that way ([annual report](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026). Notice given on December 23, 2026 would run to January 22, 2027. Your own agreement decides: it may name another notice, or a charge for ending early.
+
+## Can a new company start before the 30 days are over? {#start-before}
+
+Paychex's payroll agreement is not on a public page, so look in yours for a rule against it. The guide of another payroll company, Gusto, closes the old account only after the first payroll at the new one ([its switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026). Whether Paychex bills until the notice ends is in your agreement.
+
+**What can go to Paychex today?** A notice with its date and the last payday Paychex is to run, in the form your agreement asks for. Paychex's public pages name no form and no address for it. The support line for payroll clients is 877-PAYCHEX (877-729-2439). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request); that page is not a notice.
 
 Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Paychex's public pages did not give steps for cancelling Paychex payroll. On December 15, 2026, they did give the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and said a former client's W-2s are printed and shipped to the employer or to its employees. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, How do I switch from Paychex to QuickBooks Payroll?, [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
+Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), [How do I switch to ADP?](https://payrollswitchguide.com/switch-to-adp/), [How do I switch to QuickBooks Payroll?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), [How do I switch to OnPay?](https://payrollswitchguide.com/switch-to-onpay/), [How do I switch to Paylocity?](https://payrollswitchguide.com/switch-to-paylocity/). SurePayroll belongs to Paychex: Paychex's [home page](https://www.paychex.com/), read December 12, 2026, calls it a subsidiary.
 
 ## What is the last day to run payroll in Paychex Flex for 2026?
 
@@ -25,9 +32,9 @@ Not stated: no page with steps for cancelling Paychex payroll was found on paych
 
 ## Notice and fees Paychex states
 
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
+
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -106,9 +113,9 @@ Rippling's own [guide to switching HR systems](https://www.rippling.com/blog/hr-
 
 No public Paychex page set out a cancellation policy for payroll customers. What Paychex's own pages said about notice and fees:
 
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
+
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -118,9 +125,9 @@ The policy that binds a business is the one in its own Paychex service agreement
 
 What Paychex's own pages said about notice and fees:
 
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
+
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -151,7 +158,7 @@ Every statement from Paychex above links the page of Paychex's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paychex? How a move to Rippling works, from its own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paychex? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-paychex-payroll/](https://payrollswitchguide.com/cancel-paychex-payroll/) has a disclosed Rippling referral link.
 

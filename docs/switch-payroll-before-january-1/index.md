@@ -2,8 +2,9 @@
 
 Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
-Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) and [what it leaves to pay in the first 12 months](#first-12-months) are in the tables below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026). If your first payroll with the new provider is in January, Gusto's two offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Five offers for new payroll customers end before January 1, 2027: ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) and [what it leaves to pay in the first 12 months](#first-12-months) are in the tables below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026). If your first payroll with the new provider is in January, Gusto's offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Which payroll offers end in December 2026, and what does each one need? {#offers-by-date}
 
@@ -19,7 +20,7 @@ In order of end date, then A to Z; this is not a ranking.
 
 ## What do the first 12 months cost after each offer? {#first-12-months}
 
-For five people, the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
+Example for five people: the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers, if it shows one, is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
 
 | Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
 |---|---|---|
@@ -34,6 +35,8 @@ For five people, the first 12 months come to $384 (SurePayroll) to $1,080 (Justw
 | [Justworks](https://payrollswitchguide.com/justworks-payroll-cost/#your-bill) Payroll: no offer shown | $1,080 | $1,080 |
 
 Lowest first 12 months first; a sum, not a ranking of the services. Listed fees and offers read December 12, 21 and 22, 2026; [each offer with its source](https://payrollswitchguide.com/offers/).
+
+**To start in January with Gusto, OnPay, Patriot, QuickBooks, Square or SurePayroll:** [the day to start by, where the company gives a time, and a button to each](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january); referral links are marked there.
 
 **"Free months" do not all fall in the first year.** SurePayroll's nine are spread over 18 months, every other month ([terms](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026). Of ADP RUN's up to six, three are months 4, 5 and 6 and three are months 13, 14 and 15 ([terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026). Deel's three, for its PEO only, come as a credit at the end of a term of at least two years ([terms](https://www.deel.com/pricing/), read December 21, 2026). Paychex's six are all in the first year, as credits in months 4 to 9 ([terms](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). Paycor's offer is half price for the first six months ([its small-business page](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026), and Paylocity's is the second month ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026). ADP RUN, Paycor and Paylocity list no price for the plans these offers cover; Paychex shows a starting price, $65 a month plus $8 per employee, without saying for which plan ([plans](https://www.paychex.com/payroll/compare-payroll-solutions), read December 22, 2026); its [Flex Essentials](https://www.paychex.com/payroll/paychex-flex-essentials) plan, a limited-time $39 a month plus $5 per employee for 1 to 9 employees that sign up online, is not among the plans its offer names. Only a quote completes the sum.
 
@@ -84,7 +87,7 @@ Credits show on the invoice. Covers only base and per-employee payroll fees; exc
 
 A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
-## Gusto: both offers run to January 31, 2027
+## Gusto: all three offers run to January 31, 2027 {#gusto-both-offers-run-to-january-31-2027}
 
 New customers who sign up through an existing customer's referral link between October 22, 2026 and January 31, 2027 and run a paid payroll get a $100 Visa gift card. Source: [gusto.com/legal/promotions/referral-rewards-terms](https://gusto.com/legal/promotions/referral-rewards-terms), read December 21, 2026.
 
@@ -112,7 +115,7 @@ The IRS says each employer stays responsible for the information on its employee
 
 ### Does Gusto have an offer for switching?
 
-Yes, two, both to January 31, 2027. One is free migration support for a business that speaks to Sales and creates an account by that day: Priority Migration Support under 10 employees (valued at $149), Dedicated Migration Support from 10 employees (valued at $349). It first ran to December 11, 2026 and was extended ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026). The other is three free months on each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027 ([Gusto's pricing page](https://gusto.com/product/pricing), read December 21, 2026).
+Yes, two, both to January 31, 2027, besides the gift card through a referral link. One is free migration support for a business that speaks to Sales and creates an account by that day: Priority Migration Support under 10 employees (valued at $149), Dedicated Migration Support from 10 employees (valued at $349). It first ran to December 11, 2026 and was extended ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 12, 2026). The other is three free months on each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027 ([Gusto's pricing page](https://gusto.com/product/pricing), read December 21, 2026).
 
 ### Does ADP have a December offer?
 

@@ -2,8 +2,11 @@
 
 Source: https://payrollswitchguide.com/switch-to-gusto/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 12 and 22, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
+
+**Starting with Gusto in January:** **by the times its pages give, it fits before January 8 if you start by December 24.** Whole setup: under 7 days to switch, by its switching page; 2 weeks from the kickoff with its team until your team is paid, by its offer page. For a first payday on January 8, enter your business bank account by December 28 at the latest and send payroll by January 4; for January 15, by January 5 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only Gusto can confirm it. Listed price: $49 a month plus $7 a person, with the payroll taxes filed for you (for one state; more states need its Plus plan). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from Gusto's own pages:** Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Every reading on timing, with its link, is under "How long Gusto says a switch takes" below.
 
@@ -13,20 +16,20 @@ Each line below is dated and links the Gusto page it came from; where a page was
 
 What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup: the quarter's totals for each quarter that is over, then each pay date of the current one ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026).
 
-A first payday in January leaves little to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026).
+A first payday in January leaves no earlier payrolls of the year to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026). Sales is at (800) 936-0383 ([its switching page](https://gusto.com/product/solutions/switch-providers), read December 9, 2026).
 
-| You have now | This year's pay history | Notice and leaving fees its pages name |
+| You have now | This year's pay history (none if Gusto runs your first payday of the year) | Notice and leaving fees its pages name |
 |---|---|---|
-| [ADP (RUN)](https://payrollswitchguide.com/cancel-adp-payroll/) | Import of two PDF reports: Employee Summary and Payroll Details | At least 30 days, in writing |
+| [ADP (RUN)](https://payrollswitchguide.com/cancel-adp-payroll/) | Import of two PDF reports: Employee Summary and Payroll Details | At least 30 days, in writing ([can Gusto start before that?](https://payrollswitchguide.com/cancel-adp-payroll/#start-before)) |
 | BambooHR | By hand; BambooHR exports it to Excel or CSV | 60 days before an extended subscription ends, says Gusto's guide |
 | [Buddy Punch](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) | By hand | None named; $300 if it files your year-end taxes after you stop |
 | [Deel](https://payrollswitchguide.com/cancel-deel-payroll/) | By hand | No notice named; your order form sets the minimum term |
 | [Justworks Payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) | By hand | None named; $200 for the tax returns of a company that left |
 | [OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/) | By hand | None named; a month begun is paid in full |
 | [Patriot Software](https://payrollswitchguide.com/cancel-patriot-payroll/) | By hand | None named; you pay for the days used |
-| [Paychex Flex](https://payrollswitchguide.com/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report |
-| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early |
-| [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise |
+| [Paychex Flex](https://payrollswitchguide.com/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report ([can Gusto start before that?](https://payrollswitchguide.com/cancel-paychex-payroll/#start-before)) |
+| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early ([can Gusto start before that?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#start-before)) |
+| [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise ([can Gusto start before that?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#start-before)) |
 | [Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/) | By hand | Not on a public page; it is in your agreement |
 | [QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) | Import of the employee report and the Payroll Summary by Employee | None named; $150 if Intuit prepares your year-end forms |
 | [Remote](https://payrollswitchguide.com/cancel-remote-payroll/) | By hand | 90 days, in writing |
@@ -68,7 +71,7 @@ Every provider on this: [What reports do I need from my old payroll provider to 
 
 Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 22, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
+Offer page: 'Switch within 2 weeks', with a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup, review and test payrolls; Day 14 ready, 'Your team gets paid'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
 
 Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 21, 2026.
 
@@ -191,7 +194,7 @@ Every payroll provider Buddy Punch's pages name, in one table: [Which payroll pr
 
 ### How long does it take to switch to Gusto?
 
-Gusto's own page, read December 21 and 22, 2026, said: Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO.
+Gusto's own page, read December 21 and 22, 2026, said: Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Offer page: 'Switch within 2 weeks', with a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup, review and test payrolls; Day 14 ready, 'Your team gets paid'. Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO.
 
 ### What does Gusto need from my old payroll provider?
 

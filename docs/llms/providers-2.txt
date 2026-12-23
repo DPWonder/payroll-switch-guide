@@ -8,14 +8,15 @@ The full text of 9 pages, one after another. Every page: https://payrollswitchgu
 
 Source: https://payrollswitchguide.com/switch-to-square-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9 and 22, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
 
-**How long a switch takes, from Square Payroll's own pages:** Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Every reading on timing, with its link, is under "How long Square Payroll says a switch takes" below.
+**Starting with Square Payroll in January:** **ask Square whether January 8 works.** Whole setup: its pages give no time for it. For a first payday on January 8, enter your business bank account by December 29 at the latest and send payroll by January 4; for January 15, by January 6 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Listed price: $35 a month plus $6 a person, with the payroll taxes filed for you. [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
+
+**How long a switch takes:** Square Payroll's own pages give no time for the whole of it. What they do say: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Every reading on timing, with its link, is under "How long Square Payroll says a switch takes" below.
 
 Each line below is dated and links the Square Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps Square Payroll describes
 
@@ -189,7 +190,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 
 [Open Square Payroll's own page about switching](https://squareup.com/us/en/payroll/how-to-switch). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -199,8 +200,11 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
+
+**Starting with Patriot Software in January:** **it fits before January 8 only if it takes no more than 6 business days and you start by December 23.** Whole setup: 6 to 15 business days to the first payroll run, the steps in its guide added up. For a first payday on January 8, apply for direct deposit by December 23 at the latest and send payroll by January 4; for January 15, by December 29 to 31 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only Patriot can confirm it. Its review of the application takes 5 to 7 business days: the last day shown counts on 5, and on a bank it can link at once. Listed price: $37 a month plus $5 a person, with the payroll taxes filed for you (for one state; each further state is $12 a month). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from Patriot Software's own pages:** Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Every reading on timing, with its link, is under "How long Patriot Software says a switch takes" below.
 
@@ -398,14 +402,15 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9 and 21, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
+
+**Starting with SurePayroll in January:** **it fits before January 8 only if it takes no more than 2 weeks and you start by December 23.** Whole setup: 2 to 4 weeks from the decision to the first payroll run, for most switches, by its blog. For a first payday on January 8, enter your business bank account by December 31 at the latest and send payroll by January 6; for January 15, by January 8 and January 13 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only SurePayroll can confirm it. Its year-end article says payroll is likely due several business days before the payday, so ask for your day. Listed price: $29 a month plus $7 a person, with the payroll taxes filed for you (the first state included; local taxes extra). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from SurePayroll's own pages:** Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Every reading on timing, with its link, is under "How long SurePayroll says a switch takes" below.
 
 Each line below is dated and links the SurePayroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps SurePayroll describes
 
@@ -576,7 +581,7 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 
 [Open SurePayroll's own page about switching](https://www.surepayroll.com/switch). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -589,7 +594,7 @@ Checked: 2026-12-22
 
 On December 9, 2026, Paylocity's own [guide to switching payroll companies](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) said as general advice that a switch runs in 8 steps, from scheduling a demo to checking the first payroll journal, and that at step 5 the employer gives notice and asks the old provider for payroll register reports, payroll tax returns, pay stubs and W-2 forms.
 
-**How long a switch takes, from Paylocity's own pages:** Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Every reading on timing, with its link, is under "How long Paylocity says a switch takes" below.
+**How long a switch takes:** Paylocity's own pages give no time for the whole of it. What they do say: Planning timeline for a full HR and payroll system rollout (not payroll alone): Start 2 weeks; Design 3-4 weeks; Validate 6-8 weeks; Finalize 3-4 weeks; Launch 2 weeks. Page says length depends on complexity; other modules may begin once payroll is tested and validated. Every reading on timing, with its link, is under "How long Paylocity says a switch takes" below.
 
 Each line below is dated and links the Paylocity page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
 
@@ -751,7 +756,7 @@ Paylocity's own page, read December 9, 2026, said: Says you can change at any po
 
 [Open Paylocity's own page about switching](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -918,7 +923,7 @@ Deel's own page, read December 9, 2026, said: Blog: yes, you can switch mid-year
 
 [Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1096,7 +1101,7 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 
 [Open Remote's own page about switching](https://remote.com/global-hr/switching-to-remote-hr). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1252,7 +1257,7 @@ Paycor's own page, read December 9, 2026, said: Mid-year: migrate YTD earnings, 
 
 [Open Paycor's own page about switching](https://www.paycor.com/implementation-onboarding/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1400,7 +1405,7 @@ Paycom's own page, read December 9, 2026, said: Midyear switches called routine;
 
 [Open Paycom's own page about switching](https://www.paycom.com/implementation/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1552,6 +1557,6 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 
 [Open TriNet's own page about switching](https://www.trinet.com/payroll). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

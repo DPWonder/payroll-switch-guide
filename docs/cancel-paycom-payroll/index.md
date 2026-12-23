@@ -2,8 +2,11 @@
 
 Source: https://payrollswitchguide.com/cancel-paycom-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
+
+**Can a new company start before the notice is over?** Look in your signed agreement first. Paycom's General Terms let Paycom end the agreement at once if you stop using only Paycom for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026). After that the tax deposits and filings are yours, and looking up your old records costs an extra fee. [A one-page request for those records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request) can go out before the first payroll at the new company.
 
 Each line below is dated and links the Paycom page it came from; where a page was silent or could not be read, this page says so. Your own Paycom agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -19,7 +22,9 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
 
-Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) say Paycom can end the agreement at once if the client 'discontinues its exclusive use of Paycom's payroll processing services for one or more pay periods', and that all its other services can then be ended at Paycom's option. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -81,7 +86,9 @@ What Paycom's own pages said about notice and fees:
 
 Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
 
-Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) say Paycom can end the agreement at once if the client 'discontinues its exclusive use of Paycom's payroll processing services for one or more pay periods', and that all its other services can then be ended at Paycom's option. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -105,7 +112,9 @@ Same General Terms: Paycom 'shall not be required to amend or refile any payroll
 
 Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
 
-Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) say Paycom can end the agreement at once if the client 'discontinues its exclusive use of Paycom's payroll processing services for one or more pay periods', and that all its other services can then be ended at Paycom's option. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -122,7 +131,7 @@ Every statement from Paycom above links the page of Paycom's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paycom? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving Paycom? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-paycom-payroll/](https://payrollswitchguide.com/cancel-paycom-payroll/) has a disclosed Gusto referral link.
 

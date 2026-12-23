@@ -2,14 +2,15 @@
 
 Source: https://payrollswitchguide.com/switch-to-square-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9 and 22, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
 
-**How long a switch takes, from Square Payroll's own pages:** Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Every reading on timing, with its link, is under "How long Square Payroll says a switch takes" below.
+**Starting with Square Payroll in January:** **ask Square whether January 8 works.** Whole setup: its pages give no time for it. For a first payday on January 8, enter your business bank account by December 29 at the latest and send payroll by January 4; for January 15, by January 6 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Listed price: $35 a month plus $6 a person, with the payroll taxes filed for you. [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
+
+**How long a switch takes:** Square Payroll's own pages give no time for the whole of it. What they do say: Two-day payroll is a separate application: approval can take up to 2 business days, and until it is approved payroll must be submitted four business days before pay date. Every reading on timing, with its link, is under "How long Square Payroll says a switch takes" below.
 
 Each line below is dated and links the Square Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps Square Payroll describes
 
@@ -183,6 +184,6 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 
 [Open Square Payroll's own page about switching](https://squareup.com/us/en/payroll/how-to-switch). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

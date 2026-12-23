@@ -16,7 +16,7 @@ This site reads what each provider's own pages say about moving your payroll to 
 
 January 1, 2027 is a bank holiday, so the first payday of the year is a later one. For a payday on Friday, January 8, six providers' own pages give times that count back to these dates (read December 21, 2026; A to Z, not a ranking):
 
-| New provider | Start the bank check by | Send payroll by |
+| New provider | Enter your bank account by | Send payroll by |
 |---|---|---|
 | [Gusto](/switch-to-gusto/) | December 28 | January 4 |
 | [OnPay](/switch-to-onpay/) | December 24 | January 4 |

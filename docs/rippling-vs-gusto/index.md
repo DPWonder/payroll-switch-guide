@@ -28,7 +28,7 @@ These lines add up Gusto's listed base and per-person fee only; taxes, add-ons, 
 
 Each line is dated and linked; where a page was silent, this page says so. It ranks neither, and a business's own agreement, not read here, holds its terms. This page is information, not tax, legal or payroll advice.
 
-Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step: [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and How do I switch from Rippling to Gusto?.
+Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). A switch between the two, step by step: [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/) and [How do I switch to Gusto?](https://payrollswitchguide.com/switch-to-gusto/).
 
 ## Rippling and Gusto side by side, from their own pages
 
@@ -108,7 +108,7 @@ Gusto:
 
 Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 22, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
+Offer page: 'Switch within 2 weeks', with a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup, review and test payrolls; Day 14 ready, 'Your team gets paid'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
 
 Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 21, 2026.
 

@@ -11,6 +11,14 @@ On {{pday:adp,leaving_how_to_cancel}}, ADP's own pages said this about how a cus
 
 **Is there a fee?** ADP's [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026, named no early termination or cancellation fee and asked for at least 30 days' written notice; the charges ADP's pages did name are in the table under "Is there a fee to cancel ADP RUN?" below.
 
+## Can a new company start before the 30 days are over? {#start-before}
+
+The RUN terms say nothing against it, and the guide of another payroll company, Gusto, closes the old account only after the first payroll at the new one ([its switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026). Notice given on {{j1:from}} runs to {{j1:end30}}; nothing in those terms stops a new company from paying your people before that. For a 30-day period in which no payroll was run, ADP may charge maintenance fees; no amount is given, and the terms exempt "digital purchasers of online payroll subscriptions", so ask ADP whether that is you.
+
+**What can go to ADP today?** A written notice with its date, your client ID and the last payday ADP is to run. Ask in it who prepares the 2026 W-2s: the RUN terms do not say. They name no address for the notice either, so that is a question for ADP's support ([its phone lines by region](#how-adp-says-to-cancel)). With the notice can go [a one-page request for your records](/what-reports-do-i-need-from-my-old-payroll-provider/#request); that page is not a notice.
+
+<!--button-->
+
 This page states what ADP's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own ADP agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ADP's public pages gave terms, not steps. No step-by-step cancellation page was found, and the RUN terms did not say who files the quarter's returns or the year's W-2s after a client leaves. The sections below say so where it applies.

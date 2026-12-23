@@ -2,8 +2,11 @@
 
 Source: https://payrollswitchguide.com/switch-to-patriot-software/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Patriot Software's own [payroll page](https://www.patriotsoftware.com/payroll/) said that a switching customer sets up alone with its payroll setup wizard or contacts its onboarding team. Patriot's setup checklist asks for these from the old provider, for the current year: all payroll registers by pay date, all employer taxes by pay date, and copies of all tax filings.
+
+**Starting with Patriot Software in January:** **it fits before January 8 only if it takes no more than 6 business days and you start by December 23.** Whole setup: 6 to 15 business days to the first payroll run, the steps in its guide added up. For a first payday on January 8, apply for direct deposit by December 23 at the latest and send payroll by January 4; for January 15, by December 29 to 31 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only Patriot can confirm it. Its review of the application takes 5 to 7 business days: the last day shown counts on 5, and on a bank it can link at once. Listed price: $37 a month plus $5 a person, with the payroll taxes filed for you (for one state; each further state is $12 a month). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from Patriot Software's own pages:** Patriot's blog guide says a switch can take a few days or weeks: data gathering 2-5 business days, import and setup 3-7 business days, payroll test 1-3 business days, first run at the next scheduled payroll. Patriot gives no setup duration for its own service on the pages read. Every reading on timing, with its link, is under "How long Patriot Software says a switch takes" below.
 

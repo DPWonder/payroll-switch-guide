@@ -11,13 +11,15 @@ On {{n:day}}, this site's newest readings held what each of the {{n:n}} payroll 
 
 Providers are listed in alphabetical order, not by how well their stated time fits. This page is information, not tax, legal or payroll advice.
 
+<!--january-line-->
+
 {{planner}}
 
 ## How this works
 
 - **Where the times come from.** Each line under a provider is that provider's own wording about how long a switch, setup or implementation takes, read from its public page on the day shown and linked to that page. Nothing on this page is a measurement or a guess by this site.
-- **The number the planner compares.** Where a provider's pages state a longest time in days, weeks or months, the planner turns it into days (a week is 7 days, a month is counted as 31) and compares it with the days from today to your date. A shortest time ("as little as", "as fast as"), a single step such as bank verification, or words a page quotes from a customer is not used. Where the longest time a provider states has no number, such as "a few weeks", the planner says there is no number to compare.
-- **What the three answers mean.** "Its stated time fits before your date" means only that the longest time its own pages state is no more than the days you have. "Its stated time is longer than the days you have" means the opposite. Neither is a promise by the provider or by this site.
+- **The number the planner compares.** Where a provider's pages state a longest time in days, weeks or months, the planner turns it into days (a week is 7 days, a month is counted as 31) and compares it with the days from today to your date; for SurePayroll, whose time runs to the first payroll run, with the days until payroll has to be sent. A shortest time ("as little as") never makes a provider fit; when the longest one does not fit, or has no number, the planner says whether the shortest does. A week that OnPay recommends is shown as its recommendation. A single step such as bank verification, or words a page quotes from a customer, is not used. Where neither has a number, as in "a few weeks", the planner says there is no number to compare.
+- **What the three answers mean.** "Its stated time fits before your date" means only that the longest time its own pages state is no more than the days you have, as counted above. "Its stated time is longer than the days you have" means the opposite. Neither is a promise by the provider or by this site.
 - **Confirm the date.** A provider's stated time is what its page says in general, not a commitment for your business. Ask the provider to confirm your first payroll date in writing, and ask your accountant how the date fits your tax deposits and filings.
 - **What sets the pace besides the provider.** Your current contract's notice period, the reports the new provider asks for, bank verification and state tax account numbers. Tax deposits do not pause for a switch: {{official:deposit_schedule,0}}
 - Every provider's full reading on timing is also on [How long does it take to switch payroll providers?](/how-long-does-it-take-to-switch-payroll-providers/), and what each asks for first is on [What reports do I need from my old payroll provider?](/what-reports-do-i-need-from-my-old-payroll-provider/)

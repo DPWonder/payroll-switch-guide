@@ -338,7 +338,7 @@ for p in pages:
             bad(f"the listed range above the bill box is wrong: ${lo} to ${hi}")
         sums |= {"$" + lo.replace(",", ""), "$" + hi.replace(",", "")}
     # the range above the table of the first 12 months ({{firstyear:lead}}): worked out again from the offers' own words
-    for n, lo, who, hi, who2, lo2, hi2 in re.findall(r"For (\w+) people, the first 12 months come to \$([\d,.]+\d) \(([^)]+)\) to \$([\d,.]+\d) \(([^)]+)\) once each company's own offer .*? 12 months are \$([\d,.]+\d) to \$([\d,.]+\d)", main):
+    for n, lo, who, hi, who2, lo2, hi2 in re.findall(r"Example for (\w+) people: the first 12 months come to \$([\d,.]+\d) \(([^)]+)\) to \$([\d,.]+\d) \(([^)]+)\) once each company's own offer .*? 12 months are \$([\d,.]+\d) to \$([\d,.]+\d)", main):
         t_ = first_year_again()
         full = sorted(x[3] for x in t_)
         if (n, "$" + lo, who, "$" + hi, who2, "$" + lo2, "$" + hi2) != (build._words(build.BILL_PEOPLE), build.money(t_[0][2]), t_[0][0], build.money(t_[-1][2]), t_[-1][0], build.money(full[0]), build.money(full[-1])):
@@ -449,9 +449,58 @@ for p in pages:
                 and re.search(r"(?:for|to) (?:a )?January 1 start|start (?:payroll )?on January 1", sent)
                 and not re.search(r"\boffer|\bno (?:[\w-]+ ){0,2}(?:deadline|cutoff)|\bnot a (?:payroll )?start deadline", sent, re.I)):
             problems.append(f"{p['slug']}: calls a dated cutoff a deadline for a January 1 start without saying whose offer it is: {sent[:110]!r}")
+JAN_LATER = []      # (page, company, its data in the January box, what the count here says for each day ahead, those days)
 _PLAN = {r["page"]: r for r in build.make_planner.planner()}
+
+
+def setup_days(words):
+    """'2 to 4 weeks from the decision to the first payroll run' -> ((14, False), (28, False)): the shortest and the longest time in the words of the January box, True for business
+    days; the longest is None after "at least"; None without a number."""
+    size = lambda n, unit: (int(n), True) if "business" in unit else (int(n) * {"d": 1, "w": 7, "m": 31}[unit[0]], False)
+    found = [size(n, unit) for a, b, unit in re.findall(r"(\d+)(?: to (\d+))? (business days?|days?|weeks?|months?)", words) for n in (a, b) if n]
+    return (min(found), None if "at least" in words else max(found)) if found else None
+
+
+def setup_left(business, day, end):
+    """How many days are there from day (counted) to end (not counted)? Business days one by one, with the bank holidays of build.py."""
+    days = [day + build.timedelta(days=i) for i in range(max((end - day).days, 0))]
+    return sum(1 for d in days if not business or (d.weekday() < 5 and d.isoformat() not in build.BANK_HOLIDAYS))
+
+
+def setup_start(size, starts, words, payday, send):
+    """The last day on which a setup of this size can start: back from the last day for the bank check, day by day, to a banking day from which it still ends in time."""
+    end, day = send if "first payroll run" in words else payday, build.date.fromisoformat(max(map(str, starts)))      # words that end with the first payroll run run to the day payroll is sent
+    while day.weekday() > 4 or day.isoformat() in build.BANK_HOLIDAYS or setup_left(size[1], day, end) < size[0]:
+        day -= build.timedelta(days=1)
+    return day
+
+
+def setup_verdict(short, payday, starts, words, today, send):
+    """(the column "Start by", the verdict under the company): counted here from the words the table itself shows."""
+    name, said = f"January {payday.day}", setup_days(words)
+    if not any(str(d) >= str(today) for d in starts):
+        return "passed", f"The last day to start for {name} has passed; ask {short} whether it still works."
+    if not said:
+        return "ask", f"Ask {short} whether {name} works."
+    least, most = said
+    size = f"{least[0]} business days" if least[1] else "1 week" if least[0] == 7 else f"{least[0] // 7} weeks" if least[0] % 7 == 0 else f"{least[0]} days"
+    for n, how in ((most or least, f"By the times its pages give, it fits before {name}."), (least, f"It fits before {name} only if it takes no more than {size}.")):
+        day = setup_start(n, starts, words, payday, send)
+        if str(day) >= str(today):
+            return build.long(str(day)).split(",")[0], how
+    return "ask", f"Even {size} is longer than the time left; ask {short} whether {name} works."
+
+
 _CAL = build.jan1_left()[0]
 _LEFT = {"j1fit": (build.JAN1, *build.jan1_left()), "p1fit": build.payday_left()}     # (the day counted to, calendar days, business days)
+
+
+def _days(r, spec, end, cal, bd):
+    """(calendar days, business days) the planner sets this provider's time against: to the payday, or to the day payroll is sent where its time runs to that."""
+    if not r.get("sent_bd") or not re.search(r",s\d$", spec.replace(" ", "")):
+        return cal, bd
+    run = build.sent_day(end, r["sent_bd"])
+    return (run - build.TODAY).days, build.business_days(build.TODAY, run - build.timedelta(days=1))
 _FIT = re.compile(r"\{\{(j1fit|p1fit):([^}]+)\}\}")
 for f in sorted((ROOT / "content").glob("*.md")):
     for line in f.read_text().splitlines():
@@ -463,6 +512,7 @@ for f in sorted((ROOT / "content").glob("*.md")):
             end, cal, _ = _LEFT[kind]
             if cal <= 0:
                 continue
+            cal = _days(r, spec, end, cal, 0)[0]
             fits = r["max_days"] <= cal
             v = build.jan1_fit(spec, _LEFT[kind])
             if (fits and v.startswith("No")) or (not fits and v.startswith(("Yes", "Short end yes; long end not"))):
@@ -564,7 +614,8 @@ for f in sorted((ROOT / "content").glob("*.md")):
             first = _FIT.search(sc)
             if not slug or not first:
                 continue
-            spec = first.group(2).replace(" ", "")
+            whole = first.group(2).replace(" ", "")
+            spec = re.sub(r",s\d$", "", whole)
             _SPECS.setdefault(slug, []).append((f.stem, spec))
             r = _PSLUG.get(slug)
             if not r:
@@ -575,8 +626,11 @@ for f in sorted((ROOT / "content").glob("*.md")):
                 problems.append(f"{f.stem}: {r['name']}'s long end is {long_} here, but the switch planner's longest days are {r.get('max_days')}")
             end, cal, bd = _LEFT[first.group(1)]
             if cal > 0:
+                if whole != spec and whole != f"{spec},s{r.get('sent_bd')}":
+                    problems.append(f"{f.stem}: {r['name']}'s time is counted with {whole!r} here; the planner sends payroll {r.get('sent_bd')} business days before the payday")
+                cal, bd = _days(r, whole, end, cal, bd)
                 st = build.make_planner.status(r, cal, bd)
-                v = build.jan1_fit(spec, _LEFT[first.group(1)])
+                v = build.jan1_fit(whole, _LEFT[first.group(1)])
                 if (st == "fits" and v.startswith("No")) or (st == "long" and v.startswith(("Yes", "Short end yes; long end not"))):
                     problems.append(f"{f.stem}: {r['name']} says {v!r} for {end}, but the switch planner says {st!r} at {cal} days, {bd} business days")
 for slug, uses in _SPECS.items():
@@ -798,7 +852,7 @@ if "--built" in sys.argv:
         problems.append("sitemap-recheck.xml: a date has no time and zone, or robots.txt names it")
     # a number travels in a link only when somebody changed it: robots run the scripts too, and "?people=5" on every link gives each page a second address
     for f in docs.glob("*/index.html"):
-        h = f.read_text()
+        h = f.read_text().replace(build.PEOPLE_JS, "")       # the head's script only hands the tab's number to the tools; the rule is about links
         if re.search(r'href="[^"]*[?&]people=', h) or any("!==5?" not in h[max(0, m.start() - 24):m.start()] for m in re.finditer(r'"\?people="\+', h)):
             problems.append(f"{f.parent.name}: a link carries ?people= for the number every page starts with")
     # a link to a spot on one of our pages finds that spot, and a price pressed in a tool or a price table opens at the reader's own month (build.price_spot)
@@ -1043,10 +1097,11 @@ if "--built" in sys.argv:
             jan = (ROOT / "content" / f"{build.JAN_PAGE}.md").read_text()
             today, n = str(build.first_open_day()), build.JAN_BOX_PEOPLE
             iso = lambda m: f"{2026 if m[0] == 'December' else 2027}-{12 if m[0] == 'December' else 1:02d}-{int(m[1]):02d}"
-            lines, rows = [ln.split("|") for ln in build.PASTE.search(jan).group(1).strip().splitlines()], {}
+            lines, rows, sends = [ln.split("|") for ln in build.PASTE.search(jan).group(1).strip().splitlines()], {}, {}
             cols = [i for i, c in enumerate(lines[0]) if c.strip().startswith("Payday")][-2:]
             for c in lines[2:]:
                 rows[re.match(r"\s*\[([^\]]+)\]", c[1]).group(1)] = [[iso(m) for m in re.findall(r"(December|January) (\d+)", c[i])][:-1] for i in cols]
+                sends[re.match(r"\s*\[([^\]]+)\]", c[1]).group(1)] = [build.date.fromisoformat(iso(re.findall(r"(December|January) (\d+)", c[i])[-1])) for i in cols]      # the last day to send payroll
             still = [sorted(d for r in rows.values() for d in r[i] if d >= today) for i in (0, 1)]
             if not any(still):
                 if box:
@@ -1072,9 +1127,42 @@ if "--built" in sys.argv:
                 problems.append(f"{p['slug']}: the January box does not link the table that holds the source of each day")
             elif mark == "january-box":
                 seen = {a: (b, c) for a, b, c in re.findall(r'<tr><th scope="row"><a href="/switch-to-[^"]+">([^<]+)</a></th><td>([^<]+)</td><td><a href="/[^"]+">([^<]+)</a></td></tr>', box.group(0))}
-                bad_ = [s for s, (days, fee) in want.items() if s not in seen or seen[s] != (build.jan_when(days, today), build.money(fee))]
+                bad_ = [s for s, (days, fee) in want.items() if s not in seen or seen[s][1] != build.money(fee)]
                 if bad_ or list(seen) != sorted(seen, key=str.lower) or len(seen) != len(rows):
-                    problems.append(f"{p['slug']}: the January box differs from the payday table or the listed prices: {', '.join(bad_) or 'order or number of rows'}")
+                    problems.append(f"{p['slug']}: the January box differs from the listed prices: {', '.join(bad_) or 'order or number of rows'}")
+                # the day to start by, "Whole setup: ... Bank account entered by ... Fits before January 8." of each company: from the numbers in its own words, counted here day by day, for today and
+                # for every day until the payday; the bank account's day from the payday table
+                setup = re.findall(r'<tr class="jb-w"><td colspan="3">(.*?)Whole setup: (.*?)\. (Bank account entered|Direct deposit applied for) by <span>([^<]+)</span>\. <b>([^<]+)</b></td></tr>', box.group(0))
+                held = json.loads(re.search(r"window\.JB=(\[.*?\]);</script>", h).group(1))
+                pay = [build.date(2027, 1, 8), build.date(2027, 1, 15)]
+                if len(setup) != len(seen) or [x[4] for x in held] != list(seen):
+                    problems.append(f"{p['slug']}: the January box has {len(setup)} whole-setup lines for {len(seen)} companies")
+                long_name = {v[0]: k for k, v in build.JAN_PLAN.items()}
+                ahead = [build.first_open_day() + build.timedelta(days=q) for q in range(0, 24)]
+                for (offer, words, step, bank, says), short, x in zip(setup, seen, held):
+                    name = long_name[short]
+                    said_ = lambda d: build.long(str(d)).split(",")[0]
+                    last = lambda q, day: said_(max(rows[name][q])) + (f" ({said_(min(rows[name][q]))} if its review takes 7 business days)" if len(rows[name][q]) == 2 and str(min(rows[name][q])) >= str(day) else "")
+                    count = lambda q, day: [*setup_verdict(short, pay[q], rows[name][q], words, day, sends[name][q]), last(q, day)]
+                    if [seen[short][0], says, bank] != count(i, ahead[0]):
+                        problems.append(f"{p['slug']}: {short} reads {words!r}, and the January box says {[seen[short][0], says, bank]!r}; counted here: {count(i, ahead[0])!r}")
+                    if (step == "Direct deposit applied for") != (short == "Patriot"):
+                        problems.append(f"{p['slug']}: {short}'s first step in the January box is {step!r}")
+                    if x[0] != rows[name]:
+                        problems.append(f"{p['slug']}: {short}'s last days in the January box's script differ from the payday table")
+                    JAN_LATER.append((p["slug"], short, x, [[count(q, day) for q in (0, 1)] for day in ahead], ahead))      # the box's own script is asked for each of these days in one run, below
+                    if bool(offer) != (p["slug"] == "offers") or (offer and not re.match(r"(?:Offer: .+|No offer shown on its pages)\. $", offer)):
+                        problems.append(f"{p['slug']}: {short}'s offer in the January box reads {offer!r}")
+                if p["slug"] == build.JAN_PAGE:      # "Payday January 8: Gusto (start by December 24) fits; ...": the list above the table puts each company where the count here puts it, with the same day
+                    told = {int(d): said.rstrip(".").split("; ") for which, said in re.findall(r"<strong>Payday January ([\d or]+):</strong> ([^<]+)</li>", h) for d in which.split(" or ")}
+                    for q, short, words in [(q, s, x[1]) for q in (0, 1) if still[q] for s, x in zip(seen, setup)]:
+                        by, v = setup_verdict(short, pay[q], rows[long_name[short]][q], words, ahead[0], sends[long_name[short]][q])
+                        part = next((x for x in told.get(pay[q].day, []) if re.search(rf"\b{short}\b", x)), "")
+                        size = (re.search(r"(?:no more than|^Even) (\d+ (?:business )?(?:days|weeks?))", v) or [0, ""])[1]
+                        place = next(b for a, b in (("^The last day", "last day to start has passed at"), ("^Ask ", " no time, so ask$"), ("^Even ", rf"^at {short}, even {size} is longer than the time left, so ask$"),
+                                                    ("^It fits", rf" if it takes no more than {size}$"), ("^By the times", r"\) fits? by the times (?:its|their) pages give$"), ("", "(?!)")) if re.search(a, v))
+                        if not re.search(place, part) or (by not in ("ask", "passed") and not re.search(rf"\b{short} \((?:start by )?{by}\)", part)):
+                            problems.append(f"{p['slug']}: the list above the table says {part!r} of {short} for January {pay[q].day}; counted here: {by!r}, {v!r}")
             else:
                 lo, hi = min(f for _, f in want.values()), max(f for _, f in want.values())
                 if f">{build.money(lo)} to {build.money(hi)}</b>" not in box.group(0) or f">{build.jan_when([still[i][0], still[i][-1]], today)}</b>" not in box.group(0):
@@ -1118,6 +1206,38 @@ if "--built" in sys.argv:
     # it found were right, never that one was missing (2026-12-22). A page taken down on purpose: ALLOW_GONE=slug,slug or redirects.json.
     compared = last_publish()
     problems += vanished(compared, docs)
+
+if JAN_LATER and shutil.which("node"):       # "Fits before January 8 if you start by December 24.": the script on the page says for each day ahead what the count here says
+    _js = build.JAN_BOX_JS
+    _run = ("var R=[],D=" + re.search(r"D=(\[[^\]]+\])", _js).group(1) + ",HOL=" + re.search(r"HOL=(\[[^\]]+\])", _js).group(1) + ",k,p;" + _js[_js.index("function day(s)"):_js.index("var p=R.filter")]
+            + "console.log(JSON.stringify(" + json.dumps([[x, [str(d) for d in days]] for _, _, x, _, days in JAN_LATER]) + ".map(function(q){return q[1].map(function(t){k=t;return[0,1].map(function(i){p=i;return row(q[0])})})})))")
+    try:
+        for (slug, short, _, want, days), got in zip(JAN_LATER, json.loads(subprocess.run(["node", "-e", _run], capture_output=True, text=True, timeout=30).stdout)):
+            wrong = [(str(d), g, w) for d, w, g in zip(days, want, got) if g != w]
+            if wrong:
+                problems.append(f"{slug}: on {len(wrong)} of {len(days)} days ahead the January box's script says something else for {short} than the count here, first on {wrong[0][0]}: {wrong[0][1]} instead of {wrong[0][2]}")
+    except (ValueError, subprocess.SubprocessError) as e:
+        problems.append(f"the January box's script could not be run in node: {e}")
+
+if "--built" in sys.argv:       # what stays in the reader's browser: a number of people and a payday, in the tab's own memory, and two pages say so (2026-12-22)
+    _keeps = {f'sessionStorage.{x}' for x in ('getItem("payday")', 'setItem("payday",p)')}
+    for p in pages:
+        f = (docs if p["slug"] == "index" else docs / p["slug"]) / "index.html"
+        h = f.read_text() if f.exists() else ""
+        rest = h.replace(f"<script>{build.PEOPLE_JS}</script>", "")
+        has = any(f'id="{i}"' in rest for i in build.PEOPLE_FIELDS)
+        if has != (rest != h) or (has and h.find(build.PEOPLE_JS) > h.find("</head>")):
+            problems.append(f"{p['slug']}: a tool asks for a number of people and the head's script that keeps it is not there, or the other way round")
+        other = set(re.findall(r"(?:session|local)Storage[.\[][^;}]*?\)", rest)) - _keeps
+        if other or "document.cookie" in rest:
+            problems.append(f"{p['slug']}: a script keeps something else in the reader's browser: {', '.join(sorted(other))[:120]}")
+        for i in build.PEOPLE_FIELDS:
+            m = re.search(rf'<label for="{i}">([^<]+)</label>', rest)
+            if f'id="{i}"' in rest and not (m and "people" in m[1].lower()):
+                problems.append(f"{p['slug']}: the field {i} is kept as a number of people, and its label does not ask for one: {m and m[1]!r}")
+    for slug in ("privacy", "disclosure"):
+        if "stay in the browser tab you are using" not in next(p["body"] for p in pages if p["slug"] == slug):
+            problems.append(f"{slug}: does not say that the number of people and the payday stay in the browser tab")
 
 if "--built" in sys.argv:
     home_links = INBOUND  # {page: the pages that link it}

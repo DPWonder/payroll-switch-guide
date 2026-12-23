@@ -27,6 +27,10 @@ Type the day your written notice goes in, and the table counts the days each pro
 
 The five in the table, Rippling and TriNet were read on December 22, 2026. The days are calendar days; look in your own contract for when notice counts as received, and for a different number of days. The renewal terms of Rippling and TriNet are linked under "Notice periods named on the providers' own pages". Toast Payroll goes by the quarter instead: [its form](/cancel-toast-payroll/) has to be in before the last day of the quarter of your final payroll. The dates you type stay in your browser. Whether a new provider can be ready by then: [the switch planner](/switch-planner/).
 
+## Can the new company pay your people while the notice still runs? {#start-before}
+
+In ADP's RUN terms and Paycor's General Terms this site found no clause against it. Paycom's have one: Paycom can end the agreement at once if a client stops using Paycom alone for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)). Paychex's payroll agreement is not on a public page. All three terms were read on December 22, 2026; your own contract decides, and the old company may bill until the notice ends.
+
 ## How do I cancel at my provider?
 
 What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page:

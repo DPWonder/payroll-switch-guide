@@ -9,19 +9,23 @@ description: Payroll switch promotions in {{n:month}}: the free months, trials a
 ---
 On {{n:day}}, the day of its newest reading, this site had an offer or promotion for new customers on file from {{n:offers}} of the {{n:n}} payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
+{{when:..2027-01-07|**Six of them side by side:** the offer, the price for your own number of people, and the last day to start for a January payday.
+
+<!--january-box-->}}
+
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
-
-## What changed in December 2026?
-
-{{changes:6}}
-
-The log, with every reading behind it, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
 ## Which payroll switch offers end soonest?
 
 {{list:offer_ends}}
 
 {{when:..2027-01-07|**For a January start,** the last day to start comes before some of these offers end: [last day and price, six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}
+
+## What changed in December 2026?
+
+{{changes:6}}
+
+The log, with every reading behind it, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
 ## Offers the providers state
 

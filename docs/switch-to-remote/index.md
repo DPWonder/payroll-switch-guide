@@ -170,6 +170,6 @@ Remote's own page, read December 9, 2026, said: Mid-year go-live is supported: Y
 
 [Open Remote's own page about switching](https://remote.com/global-hr/switching-to-remote-hr). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

@@ -8,14 +8,21 @@ The full text of 11 pages, one after another. Every page: https://payrollswitchg
 
 Source: https://payrollswitchguide.com/cancel-paychex-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 Paychex payroll can generally be ended with 30 days' notice: Paychex's 2026 annual report says its customer service agreements generally have no set contract period and either side can end them that way ([annual report](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026). Notice given on December 23, 2026 would run to January 22, 2027. Your own agreement decides: it may name another notice, or a charge for ending early.
+
+## Can a new company start before the 30 days are over? {#start-before}
+
+Paychex's payroll agreement is not on a public page, so look in yours for a rule against it. The guide of another payroll company, Gusto, closes the old account only after the first payroll at the new one ([its switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026). Whether Paychex bills until the notice ends is in your agreement.
+
+**What can go to Paychex today?** A notice with its date and the last payday Paychex is to run, in the form your agreement asks for. Paychex's public pages name no form and no address for it. The support line for payroll clients is 877-PAYCHEX (877-729-2439). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request); that page is not a notice.
 
 Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Paychex's public pages did not give steps for cancelling Paychex payroll. On December 15, 2026, they did give the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and said a former client's W-2s are printed and shipped to the employer or to its employees. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), How do I switch from Paychex to ADP?, How do I switch from Paychex to QuickBooks Payroll?, [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), How do I switch from Paychex to OnPay?, How do I switch from Paychex to Paylocity?.
+Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), [How do I switch to ADP?](https://payrollswitchguide.com/switch-to-adp/), [How do I switch to QuickBooks Payroll?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), [How do I switch to OnPay?](https://payrollswitchguide.com/switch-to-onpay/), [How do I switch to Paylocity?](https://payrollswitchguide.com/switch-to-paylocity/). SurePayroll belongs to Paychex: Paychex's [home page](https://www.paychex.com/), read December 12, 2026, calls it a subsidiary.
 
 ## What is the last day to run payroll in Paychex Flex for 2026?
 
@@ -31,9 +38,9 @@ Not stated: no page with steps for cancelling Paychex payroll was found on paych
 
 ## Notice and fees Paychex states
 
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
+
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -112,9 +119,9 @@ Rippling's own [guide to switching HR systems](https://www.rippling.com/blog/hr-
 
 No public Paychex page set out a cancellation policy for payroll customers. What Paychex's own pages said about notice and fees:
 
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
+
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -124,9 +131,9 @@ The policy that binds a business is the one in its own Paychex service agreement
 
 What Paychex's own pages said about notice and fees:
 
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
-
 Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
+
+Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -157,7 +164,7 @@ Every statement from Paychex above links the page of Paychex's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paychex? How a move to Rippling works, from its own pages](https://payrollswitchguide.com/switch-from-paychex-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paychex? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-paychex-payroll/](https://payrollswitchguide.com/cancel-paychex-payroll/) has a disclosed Rippling referral link.
 
@@ -169,8 +176,11 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-paycom-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
+
+**Can a new company start before the notice is over?** Look in your signed agreement first. Paycom's General Terms let Paycom end the agreement at once if you stop using only Paycom for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026). After that the tax deposits and filings are yours, and looking up your old records costs an extra fee. [A one-page request for those records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request) can go out before the first payroll at the new company.
 
 Each line below is dated and links the Paycom page it came from; where a page was silent or could not be read, this page says so. Your own Paycom agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -186,7 +196,9 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
 
-Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) say Paycom can end the agreement at once if the client 'discontinues its exclusive use of Paycom's payroll processing services for one or more pay periods', and that all its other services can then be ended at Paycom's option. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -248,7 +260,9 @@ What Paycom's own pages said about notice and fees:
 
 Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
 
-Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) say Paycom can end the agreement at once if the client 'discontinues its exclusive use of Paycom's payroll processing services for one or more pay periods', and that all its other services can then be ended at Paycom's option. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -272,7 +286,9 @@ Same General Terms: Paycom 'shall not be required to amend or refile any payroll
 
 Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
 
-Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) say Paycom can end the agreement at once if the client 'discontinues its exclusive use of Paycom's payroll processing services for one or more pay periods', and that all its other services can then be ended at Paycom's option. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -289,7 +305,7 @@ Every statement from Paycom above links the page of Paycom's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paycom? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving Paycom? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-paycom-payroll/](https://payrollswitchguide.com/cancel-paycom-payroll/) has a disclosed Gusto referral link.
 
@@ -426,7 +442,7 @@ Every statement from Paycor above links the page of Paycor's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paycor? How a move to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paycor? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-paycor-payroll/](https://payrollswitchguide.com/cancel-paycor-payroll/) has a disclosed Rippling referral link.
 
@@ -563,7 +579,7 @@ Every statement from Paylocity above links the page of Paylocity's it was read f
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paylocity? How a move to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paylocity? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-paylocity-payroll/](https://payrollswitchguide.com/cancel-paylocity-payroll/) has a disclosed Rippling referral link.
 
@@ -575,14 +591,26 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-quickbooks-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
-On December 9, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+On December 9, 2026, QuickBooks Payroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Online payroll, which the article calls QuickBooks Workforce: finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
+**Cancel before or after January 1, and who makes the W-2s?** Intuit's article names no day for it. Its first step is the final payroll, so the last payroll of the year comes before the cancelation. When you cancel, Intuit prepares the year-end filings and W-2s only on request, for $150.00 ([Intuit's article](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026). Whether that is still so once the W-2s are out is not stated; ask Intuit before you send the form, because it cannot be changed afterwards.
+
+**Is there a fee?** Only the $150.00 above, if you ask for the year-end forms. The article names no other cancellation fee and no notice period. Taxes still owed are debited when Intuit processes the form.
+
 ## What is the last day to run payroll in QuickBooks Payroll for 2026?
 
-For direct deposit on December 31, 2026: December 23 when it takes 5 banking days (December 22 if QuickBooks skips [December 24](https://payrollswitchguide.com/payroll-year-end-checklist/#december-24)), December 29 when it takes 2 and December 30 when it takes 1, by 5 PM PT, or December 31 before 7 AM PT with same-day deposit ([QuickBooks on direct deposit lead time](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), read December 22, 2026; this site counted the days). Same-day and 1-day come with Premium and Elite, 1-day also with Desktop Assisted. Your account shows which lead time you have. QuickBooks' own checklists put the final 2026 payroll on December 29 to 31 in QuickBooks Online Payroll and December 29 to 30 in Desktop, within that lead time ([Online checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US), [Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US), read December 21, 2026). An error in the W-2 preview has to be fixed by January 3, 2027 on one Intuit page and by January 6 on another; the earlier day meets both ([final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US)). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For direct deposit on December 31, 2026, the last time to send payroll is:
+
+- **December 23, 5 PM PT,** if your direct deposit takes 5 banking days (December 22 if QuickBooks skips [December 24](https://payrollswitchguide.com/payroll-year-end-checklist/#december-24))
+- **December 29, 5 PM PT,** if it takes 2
+- **December 30, 5 PM PT,** if it takes 1
+- **December 31, before 7 AM PT,** with same-day deposit
+
+This site counted the days from [QuickBooks' page on direct deposit lead time](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), read December 22, 2026. Same-day and 1-day come with Premium and Elite, 1-day also with Desktop Assisted. Your account shows which lead time you have. QuickBooks' own checklists put the final 2026 payroll on December 29 to 31 in QuickBooks Online Payroll and December 29 to 30 in Desktop, within that lead time ([Online checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-online-payroll/L8ljkFylP_US_en_US), [Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/year-end-payroll/year-end-checklist-quickbooks-payroll-desktop/L5JcfUi7a_US_en_US), read December 21, 2026). An error in the W-2 preview has to be fixed by January 3, 2027 on one Intuit page and by January 6 on another; the earlier day meets both ([final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US)). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## Cancelling QuickBooks Payroll in order, as Intuit's article puts it
 
@@ -610,7 +638,7 @@ Switching to QuickBooks Payroll: [How do I switch to QuickBooks Payroll, and wha
 
 ## How QuickBooks Payroll says to cancel
 
-QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+Online payroll, which the article calls QuickBooks Workforce: finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
@@ -694,7 +722,7 @@ If your payroll service has you pay or file your own taxes: before cancelling, p
 
 What QuickBooks Payroll's own pages said about how a customer cancels:
 
-QuickBooks Workforce (online payroll): finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+Online payroll, which the article calls QuickBooks Workforce: finish and process the final payroll and print reports, then Settings > Subscriptions and billing > Payroll section > Cancel, and fill out the online cancelation form. Once submitted, the form cannot be edited or changed. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
 Only the Master Administrator or Company Administrator sees the cancel option; if QuickBooks was bought through an accountant, the accountant cancels. With full service payroll, Intuit emails within 3 business days once it has reviewed the request, and again when cancelation is complete. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
 
@@ -711,7 +739,7 @@ Every statement from QuickBooks Payroll above links the page of QuickBooks Payro
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving QuickBooks Payroll? QuickBooks Payroll to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-quickbooks-payroll-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving QuickBooks Payroll? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-quickbooks-payroll/](https://payrollswitchguide.com/cancel-quickbooks-payroll/) has a disclosed Gusto referral link.
 
@@ -840,7 +868,7 @@ Every statement from Remote above links the page of Remote's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Remote? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving Remote? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-remote-payroll/](https://payrollswitchguide.com/cancel-remote-payroll/) has a disclosed Gusto referral link.
 
@@ -955,7 +983,7 @@ Every statement from Rippling above links the page of Rippling's it was read fro
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Rippling? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving Rippling? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-rippling-payroll/](https://payrollswitchguide.com/cancel-rippling-payroll/) has a disclosed Gusto referral link.
 
@@ -1088,7 +1116,7 @@ Every statement from Square Payroll above links the page of Square Payroll's it 
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Square Payroll? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving Square Payroll? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-square-payroll/](https://payrollswitchguide.com/cancel-square-payroll/) has a disclosed Gusto referral link.
 
@@ -1206,7 +1234,7 @@ Every statement from SurePayroll above links the page of SurePayroll's it was re
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving SurePayroll? SurePayroll to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-surepayroll-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving SurePayroll? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-surepayroll-payroll/](https://payrollswitchguide.com/cancel-surepayroll-payroll/) has a disclosed Gusto referral link.
 
@@ -1356,7 +1384,7 @@ Every statement from Toast Payroll above links the page of Toast Payroll's it wa
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Toast Payroll? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving Toast Payroll? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-toast-payroll/](https://payrollswitchguide.com/cancel-toast-payroll/) has a disclosed Gusto referral link.
 
@@ -1489,7 +1517,7 @@ Every statement from TriNet above links the page of TriNet's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving TriNet? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving TriNet? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-trinet-payroll/](https://payrollswitchguide.com/cancel-trinet-payroll/) has a disclosed Gusto referral link.
 

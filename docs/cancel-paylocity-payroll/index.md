@@ -127,7 +127,7 @@ Every statement from Paylocity above links the page of Paylocity's it was read f
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Paylocity? How a move to Rippling works, from its own pages](https://payrollswitchguide.com/switch-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Paylocity? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-paylocity-payroll/](https://payrollswitchguide.com/cancel-paylocity-payroll/) has a disclosed Rippling referral link.
 

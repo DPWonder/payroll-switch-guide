@@ -36,7 +36,7 @@ The article said there is no option to pause a subscription, and that where an a
 
 Each line below is dated and links the Gusto page it came from; where a page was silent or could not be read, this page says so. Your own Gusto agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Switching to Gusto: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). Gusto's price, with the day it was read: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: How do I switch from Gusto to ADP?, How do I switch from Gusto to QuickBooks Payroll?, [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), How do I switch from Gusto to OnPay?.
+Switching to Gusto: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/). Gusto's price, with the day it was read: [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/). Moves from Gusto to a named provider are on: [How do I switch to ADP?](https://payrollswitchguide.com/switch-to-adp/), [How do I switch to QuickBooks Payroll?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/), [How do I switch from Gusto to Rippling?](https://payrollswitchguide.com/switch-from-gusto-to-rippling/), [How do I switch to OnPay?](https://payrollswitchguide.com/switch-to-onpay/).
 
 ## How Gusto says to cancel
 
@@ -142,7 +142,7 @@ Every statement from Gusto above links the page of Gusto's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving Gusto? Gusto to Rippling, in order, from their own pages](https://payrollswitchguide.com/switch-from-gusto-to-rippling/). A page on this site, not a referral link. Its Rippling button is a referral link and says so.
+[Leaving Gusto? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-gusto-payroll/](https://payrollswitchguide.com/cancel-gusto-payroll/) has a disclosed Rippling referral link.
 

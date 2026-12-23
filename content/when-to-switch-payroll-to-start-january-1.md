@@ -8,23 +8,25 @@ checked: 2026-12-14
 opening: answer
 description: {{jan:when_short}}
 ---
-{{jan:when}} ({{when:..2027-01-07|[the table, provider by provider](#your-january)}}{{when:2027-01-08..|[the table, provider by provider](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)}}). Payroll Switch Guide's free [switch planner](/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the {{n:n}} payroll providers this site reads, {{n:cutoff}} names a cutoff of its own for a January 1 start ({{n:cutoff_names}}); most of the others give a setup time to count back from ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Each provider's own wording is listed below with its source and the day it was read.
-
-{{when:..2027-01-07|**Your own payday and number of people:** pick January 8 or 15 and type how many people you pay.}}
+{{jan:when}} ({{when:..2027-01-07|[the table, provider by provider](#your-january)}}{{when:2027-01-08..|[the table, provider by provider](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)}}).{{jan:whole}} Payroll Switch Guide's free [switch planner](/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the {{n:n}} payroll providers this site reads, {{n:cutoff}} names a cutoff of its own for a January 1 start ({{n:cutoff_names}}); most of the others give a setup time to count back from ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Each provider's own wording is listed below with its source and the day it was read.
 
 <!--january-box-->
 
-Most providers publish no sign-up deadline, only a setup time: count back from your first payday in January. This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
+{{when:..2027-01-07|**Paid on Friday, January 1?** It is a bank holiday. [What nine companies do with that pay](/payroll-year-end-checklist/#payday-january-1). Paid on December 31 by the company you have now, it is 2026 pay, and the new company starts clean with the next payday. Paid by them on January 4, it is 2027 pay and has to be moved over.}}
+
+{{when:..2027-01-15|**Still under notice at the old company?** ADP's RUN terms ask for at least 30 days in writing, Paychex's agreements generally for 30. The RUN terms say nothing against paying through a new company while the notice runs. Paycom's terms do: it can end the agreement at once. Paychex's payroll agreement is not public, so look in yours. The old company may bill until the notice ends ([each company's notice](/payroll-provider-cancellation-notice/)).}}
+
+{{when:..2027-01-31|**Who does the 2026 W-2s?** With the first new payroll in January, SurePayroll's and Square's pages leave them to the old company. Ask it before you cancel: ADP's RUN terms do not say who does them after you leave, Paychex prints and ships them, and QuickBooks prepares them only on request, for $150.00 ([company by company](/who-files-w2s-if-i-switch-payroll/)).}}
+
+This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
 ## Should I switch payroll now or wait until after January? {#now-or-wait}
 
 Both are possible; what changes is the paperwork. With a start on your first January payday, no 2027 pay has to be moved over. With a start later in the quarter it does, and the two providers have to agree who files the first-quarter Form 941. The next clean break is the first payday of April. Of the {{n:n}} providers read, {{n:mid}} describe a start in the middle of a year or a quarter, and none rules it out ([each one's words](/can-i-switch-payroll-providers-mid-year/)).
 
-| First paycheck with the new provider | What the providers' and the IRS's own pages say | Last day to start |
-|---|---|---|
-| First payday of January | No pay history of the new year to move; Paycom adds that this start competes with W-2 season ([Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read {{pday:paycom,mid_year_mid_quarter}}) | By provider, {{jan:cell}} ([the dates](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)) |
-| Later in January, in February or March | The pay already run in 2027 is moved over. Form 941 is filed once for the quarter ([IRS](https://www.irs.gov/instructions/i941)); Gusto files from the quarter that holds its first check date ([Gusto](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read {{pday:gusto,mid_year_mid_quarter}}) | The payday you pick, less [the new provider's setup time](#setup-times) |
-| First payday of April | One provider has the full quarter (Paycom, the same page). The pay of January to March still has to be moved over ([Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read {{pday:paylocity,mid_year_mid_quarter}}) | The same |
+- **First payday of January:** no pay history of the new year to move; Paycom adds that this start competes with W-2 season ([Paycom](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/), read {{pday:paycom,mid_year_mid_quarter}}). Last day to start the whole setup: {{jan:cell}} ([the dates](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)).
+- **Later in January, in February or March:** the pay already run in 2027 is moved over. Form 941 is filed once for the quarter ([IRS](https://www.irs.gov/instructions/i941)); Gusto files from the quarter that holds its first check date ([Gusto](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read {{pday:gusto,mid_year_mid_quarter}}). Last day to start: the payday you pick, less [the new provider's setup time](#setup-times).
+- **First payday of April:** one provider has the full quarter (Paycom, the same page). The pay of January to March still has to be moved over ([Paylocity](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read {{pday:paylocity,mid_year_mid_quarter}}). Last day to start: counted the same way.
 
 Whichever payday it is, the notice the old provider asks for can run past it: [each provider's notice](/payroll-provider-cancellation-notice/). For a start after January 1 see [I missed January 1](/switch-payroll-providers-in-first-quarter/).
 
@@ -46,22 +48,22 @@ January 1, 2027 is a bank holiday, so this counts to the next Friday payday, {{p
 |---|---|---|---|
 | [ADP](/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | {{p1fit:2d,?}} |
 | [Deel](/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | {{p1fit:10d,93d}} |
-| [Gusto](/switch-to-gusto/) | Less than seven days (switch page) | 2 weeks, Day 1 to Day 14 (offer page) | {{p1fit:7d,14d}} |
+| [Gusto](/switch-to-gusto/) | Less than seven days (switch page) | 2 weeks, Day 1 kickoff to Day 14, when "your team gets paid" (offer page) | {{p1fit:7d,14d}} |
 | [Justworks](/switch-to-justworks/) | Payroll-only: as few as two business days to start paying | PEO: expedited enrollment in 2-3 weeks. Payroll-only names no overall time; its history reports are due 6-15 business days before the first payroll | {{p1fit:2bd,21d}} |
 | [OnPay](/switch-to-onpay/) | First check date at least one week away | Not stated | {{p1fit:7d,-}} |
 | [Patriot Software](/switch-to-patriot-software/) | Not stated as a total | "A few days or weeks" (no number). Its three steps' ranges add up to 6-15 business days, this site's sum, not its statement | {{p1fit:-,?}} |
 | [Paychex](/switch-to-paychex/) | As few as two business days | "Up to a few weeks" (no number) | {{p1fit:2bd,?}} |
 | [Paycom](/switch-to-paycom/) | Not stated | Most organizations within three months | {{p1fit:-,93d}} |
 | [Paycor](/switch-to-paycor/) | Not stated | For a January 1 go-live, start no later than October | No, by its own cutoff |
-| [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | Not stated as a setup time. Its blog's general advice is to plan at least one month ahead | Not stated | The blog's one month: {{p1fit:31d,-}} |
+| [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | Not stated as a setup time. Its blog's general advice is to plan at least one month ahead | Not stated | {{p1fit:-,-}} |
 | [Remote](/switch-to-remote/) | 8 weeks | 12 weeks | {{p1fit:56d,84d}} |
 | [Rippling](/switch-to-rippling/) | One week, the short end of the 1-3 weeks most small businesses take (small-business page); as fast as two weeks for a first pay run (implementation page) | Most small businesses take 1-3 weeks to set up (small-business page). Its blog's eight-week plan is for an HR system switch | {{p1fit:7d,21d}}. The blog's eight-week plan: {{p1fit:56d,-}} |
-| [SurePayroll](/switch-to-surepayroll/) | Two weeks (switching article). Its year-end article says "in days, not weeks" of mid-year switches, with no number | Four weeks | {{p1fit:14d,28d}} |
+| [SurePayroll](/switch-to-surepayroll/) | Two weeks (switching article). Its year-end article says "in days, not weeks" of mid-year switches, with no number | Four weeks | {{p1fit:14d,28d,s2}} |
 | [Toast Payroll](/switch-to-toast-payroll/) | Four weeks, for the whole Toast system (none for payroll alone) | Six weeks, for the whole Toast system | {{p1fit:28d,42d}} |
 | [TriNet](/switch-to-trinet/) | Not stated | Around 8 weeks (article example) | {{p1fit:-,56d}} |
 | [Wave Payroll](/switch-to-wave-payroll/) | Not stated for a whole switch | Not stated; the application review alone takes about 1-2 business days | {{p1fit:-,-}} |
 
-Buddy Punch, Paylocity and Square Payroll state no setup time on the pages read, so they are not in this table. Set up in time is not the same as free of the old provider: [ADP RUN to Gusto for a January 1 start, worked out](/switch-from-adp-to-gusto/#jan1-worked-example) sets Gusto's setup time against the day ADP's 30 days' written notice ends, and the days between. Each figure and its source page is in the table under the next heading; Rippling's 1-3 weeks is from [its small-business page](https://www.rippling.com/solutions/small-businesses), read December 9, 2026. The [switch planner](/switch-planner/) counts the days to any payday you enter.
+Buddy Punch, Paylocity and Square Payroll state no setup time on the pages read, so they are not in this table. Set up in time is not the same as free of the old provider: [ADP RUN to Gusto for a January 1 start, worked out](/switch-from-adp-to-gusto/#jan1-worked-example) sets Gusto's setup time against the day ADP's 30 days' written notice ends, and the days between. Each figure and its source page is in the table under the next heading; Rippling's 1-3 weeks is from [its small-business page](https://www.rippling.com/solutions/small-businesses), read December 9, 2026.
 
 ### What each provider's own page ties to a January 1 start
 
@@ -106,13 +108,6 @@ The last 2026 payroll, bonuses included, still runs at the old provider: [the la
 - {{official:employer_stays_liable,4}}
 
 A January 1 start usually means the old provider handles the last payroll of the year and the forms for it, and the new provider starts with the first payroll of the new year. Whether your old provider still files the fourth-quarter return and the W-2s after you cancel depends on your contract with it, so ask it in writing before you give notice.
-
-## Why the first January payday matters more than January 1
-
-Payroll is reported by the date wages are paid. A switch "for January 1" is really a switch for your first check date in January. By then the new provider needs your company and tax details, your employees and a verified bank account. From the IRS, for employers who set up their own access to check deposits:
-
-- {{official:eftps_enroll,0}}
-- {{official:eftps_verify,0}}
 
 ## Who should not switch now
 

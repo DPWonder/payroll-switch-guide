@@ -8,8 +8,11 @@ The full text of 7 pages, one after another. Every page: https://payrollswitchgu
 
 Source: https://payrollswitchguide.com/switch-to-gusto/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 12 and 22, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
+
+**Starting with Gusto in January:** **by the times its pages give, it fits before January 8 if you start by December 24.** Whole setup: under 7 days to switch, by its switching page; 2 weeks from the kickoff with its team until your team is paid, by its offer page. For a first payday on January 8, enter your business bank account by December 28 at the latest and send payroll by January 4; for January 15, by January 5 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only Gusto can confirm it. Listed price: $49 a month plus $7 a person, with the payroll taxes filed for you (for one state; more states need its Plus plan). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from Gusto's own pages:** Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Every reading on timing, with its link, is under "How long Gusto says a switch takes" below.
 
@@ -19,20 +22,20 @@ Each line below is dated and links the Gusto page it came from; where a page was
 
 What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup: the quarter's totals for each quarter that is over, then each pay date of the current one ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026).
 
-A first payday in January leaves little to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026).
+A first payday in January leaves no earlier payrolls of the year to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026). Sales is at (800) 936-0383 ([its switching page](https://gusto.com/product/solutions/switch-providers), read December 9, 2026).
 
-| You have now | This year's pay history | Notice and leaving fees its pages name |
+| You have now | This year's pay history (none if Gusto runs your first payday of the year) | Notice and leaving fees its pages name |
 |---|---|---|
-| [ADP (RUN)](https://payrollswitchguide.com/cancel-adp-payroll/) | Import of two PDF reports: Employee Summary and Payroll Details | At least 30 days, in writing |
+| [ADP (RUN)](https://payrollswitchguide.com/cancel-adp-payroll/) | Import of two PDF reports: Employee Summary and Payroll Details | At least 30 days, in writing ([can Gusto start before that?](https://payrollswitchguide.com/cancel-adp-payroll/#start-before)) |
 | BambooHR | By hand; BambooHR exports it to Excel or CSV | 60 days before an extended subscription ends, says Gusto's guide |
 | [Buddy Punch](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) | By hand | None named; $300 if it files your year-end taxes after you stop |
 | [Deel](https://payrollswitchguide.com/cancel-deel-payroll/) | By hand | No notice named; your order form sets the minimum term |
 | [Justworks Payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) | By hand | None named; $200 for the tax returns of a company that left |
 | [OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/) | By hand | None named; a month begun is paid in full |
 | [Patriot Software](https://payrollswitchguide.com/cancel-patriot-payroll/) | By hand | None named; you pay for the days used |
-| [Paychex Flex](https://payrollswitchguide.com/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report |
-| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early |
-| [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise |
+| [Paychex Flex](https://payrollswitchguide.com/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report ([can Gusto start before that?](https://payrollswitchguide.com/cancel-paychex-payroll/#start-before)) |
+| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early ([can Gusto start before that?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#start-before)) |
+| [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise ([can Gusto start before that?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#start-before)) |
 | [Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/) | By hand | Not on a public page; it is in your agreement |
 | [QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) | Import of the employee report and the Payroll Summary by Employee | None named; $150 if Intuit prepares your year-end forms |
 | [Remote](https://payrollswitchguide.com/cancel-remote-payroll/) | By hand | 90 days, in writing |
@@ -74,7 +77,7 @@ Every provider on this: [What reports do I need from my old payroll provider to 
 
 Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Source: [gusto.com/product/solutions/switch-providers](https://gusto.com/product/solutions/switch-providers), read December 22, 2026.
 
-Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
+Offer page: 'Switch within 2 weeks', with a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup, review and test payrolls; Day 14 ready, 'Your team gets paid'. Source: [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 22, 2026.
 
 Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO. Source: [gusto.com/resources/guides/switch-payroll-providers/adp](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 21, 2026.
 
@@ -197,7 +200,7 @@ Every payroll provider Buddy Punch's pages name, in one table: [Which payroll pr
 
 ### How long does it take to switch to Gusto?
 
-Gusto's own page, read December 21 and 22, 2026, said: Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Offer page says 'Switch within 2 weeks' and shows a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup and review with test payrolls; Day 14 ready. Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO.
+Gusto's own page, read December 21 and 22, 2026, said: Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Offer page: 'Switch within 2 weeks', with a timeline: Day 1 kickoff; Day 3-5 data import; Day 7-10 setup, review and test payrolls; Day 14 ready, 'Your team gets paid'. Gusto's guide to leaving ADP says there is no universal timeline: it depends on contractual notice, report availability, tax-account setup, bank verification, employee onboarding and benefits, and on whether the business is leaving payroll software or a PEO.
 
 ### What does Gusto need from my old payroll provider?
 
@@ -424,7 +427,7 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -543,7 +546,7 @@ What each company's offer leaves to pay in the first 12 months, for your own num
 
 ## Cancelling Paychex
 
-Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
 
 Cancelling Paychex, notice, fees, records and who files, in full: [Paychex cancellation policy: how do I cancel payroll with 30 days' notice?](https://payrollswitchguide.com/cancel-paychex-payroll/)
 
@@ -606,8 +609,8 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/support](https://www.paychex.com/support) (read December 15, 2026)
 - [Paychex: paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) (read December 15, 2026)
 - [Paychex: paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms) (read December 9, 2026)
-- [Paychex: download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf) (read December 15, 2026)
 - [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 22, 2026)
+- [Paychex: download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf) (read December 15, 2026)
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
 - [Paychex: paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks) (read December 22, 2026)
 - [Paychex: go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGui...](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf) (read December 22, 2026)
@@ -628,14 +631,15 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
+
+**Starting with QuickBooks Payroll in January:** **ask QuickBooks whether January 8 works.** Whole setup: its pages give no time for it; its blog says to plan at least a month ahead. For a first payday on January 8, enter your business bank account by December 28 at the latest and send payroll by December 31; for January 15, by January 5 and January 8 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Listed price: $50 a month plus $7 a person, with the payroll taxes filed for you (federal and state, not local; a state filing fee is extra). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from QuickBooks Payroll's own pages:** No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Every reading on timing, with its link, is under "How long QuickBooks Payroll says a switch takes" below.
 
 Each line below is dated and links the QuickBooks Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps QuickBooks Payroll describes
 
@@ -816,7 +820,7 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1036,14 +1040,15 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-to-onpay/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
+
+**Starting with OnPay in January:** **by the times its pages give, it fits before January 8 if you start by December 24.** Whole setup: its help page recommends a first payday at least 1 week away. For a first payday on January 8, enter your business bank account by December 24 at the latest and send payroll by January 4; for January 15, by January 4 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only OnPay can confirm it. Listed price: $49 a month plus $6 a person, with the payroll taxes filed for you. [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from OnPay's own pages:** Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Every reading on timing, with its link, is under "How long OnPay says a switch takes" below.
 
 Each line below is dated and links the OnPay page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps OnPay describes
 
@@ -1212,7 +1217,7 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 
 [Open OnPay's own page about switching](https://onpay.com/payroll/software/switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.
 
@@ -1391,7 +1396,7 @@ Justworks's own page, read December 12, 2026, said: PEO: create trial account; c
 
 ### How do we move from Paycom to Justworks?
 
-Justworks's own page, read December 12 and 14, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. On leaving Paycom, read December 22, 2026: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf).
+Justworks's own page, read December 12 and 14, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. On leaving Paycom, read December 22, 2026: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf).
 
 ### Can I switch to Justworks in the middle of the year?
 
@@ -1429,6 +1434,6 @@ Justworks's own page, read December 12, 2026, said: PEO: YTD data lets Justworks
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

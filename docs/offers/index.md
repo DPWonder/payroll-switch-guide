@@ -2,25 +2,13 @@
 
 Source: https://payrollswitchguide.com/offers/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, the day of its newest reading, this site had an offer or promotion for new customers on file from 15 of the 19 payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
-**Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
-
-**Before the last day with the old provider:** [which reports to download](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/) and [each provider's own list of steps](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
+**Six of them side by side:** the offer, the price for your own number of people, and the last day to start for a January payday.
 
 Only offers a provider states on its own page are listed, in the provider's own terms, with the end date when it gives one. An offer is not a reason to switch by itself: free months often come with a minimum stay, and fees outside the monthly price still apply. This page is information, not tax, legal or payroll advice.
-
-## What changed in December 2026?
-
-- December 22, 2026, Buddy Punch, plan price: Payroll on the payroll product page: $49 a month plus $8 per user, the same as on the pricing page. Before (read December 21, 2026): Payroll on the payroll product page: $39 a month plus $6 per user. [Buddy Punch's page](https://buddypunch.com/payroll/)
-- December 21, 2026, Gusto, offer: Three months free on the pricing page for each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027. Before (read December 8, 2026): No discount and no free month on the pricing page. [Gusto's page](https://gusto.com/product/pricing)
-- December 21, 2026, Paychex, offer: A limited-time price for teams of 1 to 9 that sign up online: Paychex Flex Essentials at $39 a month plus $5 per employee, no end date stated. Before (read December 9, 2026): No dollar figure on the small-business payroll page; the pricing page said plans start at $65 a month plus $8 per employee. [Paychex's page](https://www.paychex.com/payroll/paychex-flex-essentials)
-- December 12, 2026, Gusto, offer: The same free migration support, now for a business that speaks to Sales and creates an account by January 31, 2027. Before (read December 11, 2026): Free migration support for a business that speaks to Sales and creates an account by December 11, 2026. [Gusto's page](https://gusto.com/go/limited-time-migration)
-- December 8, 2026, QuickBooks Payroll, offer: $1 a month for 3 months on each payroll plan, ending by February 8, 2027 at the latest. Before (read December 7, 2026): 70% off the base price for 3 months ($15, $26.40 and $40.20 a month for the three payroll plans), in a sale marked "Ends 12/07". [QuickBooks Payroll's page](https://quickbooks.intuit.com/payroll/pricing/)
-- December 5, 2026, QuickBooks Payroll, offer: The same 70% off for 3 months, in a sale now marked "SALE EXTENDED" and "Ends 12/07". Before (read December 4, 2026): 70% off the base price for 3 months, in a sale marked "Ends 12/04". [QuickBooks Payroll's page](https://quickbooks.intuit.com/payroll/pricing/)
-
-The log, with every reading behind it, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
 
 ## Which payroll switch offers end soonest?
 
@@ -36,6 +24,17 @@ Offers whose own page states an end date, by that date (not a ranking):
 - **Paylocity**, ends June 30, 2027: A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 **For a January start,** the last day to start comes before some of these offers end: [last day and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
+## What changed in December 2026?
+
+- December 22, 2026, Buddy Punch, plan price: Payroll on the payroll product page: $49 a month plus $8 per user, the same as on the pricing page. Before (read December 21, 2026): Payroll on the payroll product page: $39 a month plus $6 per user. [Buddy Punch's page](https://buddypunch.com/payroll/)
+- December 21, 2026, Gusto, offer: Three months free on the pricing page for each plan, for new customers who create an account by January 31, 2027 and run payroll by February 28, 2027. Before (read December 8, 2026): No discount and no free month on the pricing page. [Gusto's page](https://gusto.com/product/pricing)
+- December 21, 2026, Paychex, offer: A limited-time price for teams of 1 to 9 that sign up online: Paychex Flex Essentials at $39 a month plus $5 per employee, no end date stated. Before (read December 9, 2026): No dollar figure on the small-business payroll page; the pricing page said plans start at $65 a month plus $8 per employee. [Paychex's page](https://www.paychex.com/payroll/paychex-flex-essentials)
+- December 12, 2026, Gusto, offer: The same free migration support, now for a business that speaks to Sales and creates an account by January 31, 2027. Before (read December 11, 2026): Free migration support for a business that speaks to Sales and creates an account by December 11, 2026. [Gusto's page](https://gusto.com/go/limited-time-migration)
+- December 8, 2026, QuickBooks Payroll, offer: $1 a month for 3 months on each payroll plan, ending by February 8, 2027 at the latest. Before (read December 7, 2026): 70% off the base price for 3 months ($15, $26.40 and $40.20 a month for the three payroll plans), in a sale marked "Ends 12/07". [QuickBooks Payroll's page](https://quickbooks.intuit.com/payroll/pricing/)
+- December 5, 2026, QuickBooks Payroll, offer: The same 70% off for 3 months, in a sale now marked "SALE EXTENDED" and "Ends 12/07". Before (read December 4, 2026): 70% off the base price for 3 months, in a sale marked "Ends 12/04". [QuickBooks Payroll's page](https://quickbooks.intuit.com/payroll/pricing/)
+
+The log, with every reading behind it, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
 
 ## Offers the providers state
 

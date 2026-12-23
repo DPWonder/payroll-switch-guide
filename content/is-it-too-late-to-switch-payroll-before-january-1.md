@@ -10,7 +10,9 @@ opening: answer
 description: {{jan:late_short}}
 ---
 
-{{jan:late}}. [The table by provider is just below](#first-january-payday). That is the latest day, for the bank setup and the payroll itself. The whole switch can take longer: the pages of these six give from under seven days ([Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read {{pday:gusto,time_stated}}) to at least one month of planning ([QuickBooks's blog](https://quickbooks.intuit.com/r/payroll/switching-providers/), read {{pday:quickbooks-payroll,time_stated}}). If that gives an earlier day, the earlier day counts. January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](/switch-planner/) sets every provider's stated time against your own date. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+{{jan:late}}. For the whole setup, their times run from under seven days ([Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read {{pday:gusto,time_stated}}) to four weeks ([SurePayroll's blog](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read {{pday:surepayroll,time_stated}}); QuickBooks and Square give none.
+
+{{jan:bank}}January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](/switch-planner/) sets every provider's stated time against your own date. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Is there still time before the first January 2027 payday? {#first-january-payday}
 
@@ -18,7 +20,7 @@ description: {{jan:late_short}}
 
 <!--january-box-->
 
-{{jan:five}} In the table below, the first date in a cell is the last day to start the bank setup, the second the last day to send payroll. "Passed": that day is over.
+In the table below, **bank check** means that the company checks your business bank account (it is not a cashier's check): the date is the last day to start it. The second date is the last day to send payroll. "Passed": that day is over.
 
 | Provider | Payday Tuesday, January 5 | Payday Friday, January 8 | Payday Friday, January 15 | Times its own pages give |
 | --- | --- | --- | --- | --- |
@@ -31,7 +33,7 @@ description: {{jan:late_short}}
 
 <!--paste-->
 
-**Bank setup** is the bank check, in which the provider verifies the company's bank account; at Patriot it is the application for direct deposit. **If that day has passed:** Gusto, OnPay, QuickBooks and Square also describe an instant bank link, which skips the bank test. The dates shown for Patriot already assume one.
+At Patriot the first step is the application for direct deposit. **If that day has passed:** Gusto, OnPay, QuickBooks and Square also describe an instant bank link, which skips the bank test. The dates shown for Patriot already assume one.
 
 {{when:..2026-12-31|**The old provider's last 2026 payroll** has its own last day, December 22 to 31 where a day is given: [the last day by provider, from 12 providers' own pages](/payroll-year-end-checklist/#last-day-2026-payroll).}}
 
@@ -43,7 +45,7 @@ All pages in the table were read December 21, 2026. Providers A to Z; this is a 
 
 A payday on January 1 is different. January 1, 2027 is a Friday and a Federal Reserve holiday ([Federal Reserve holiday schedule](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 21, 2026), so direct deposit does not arrive that day. OnPay's help page tells the employer to change a January 1 check date to Thursday, December 31 ([OnPay's New Year's Day article](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), read December 21, 2026), and Paychex says a payroll moved to December 31 counts toward 2026 Forms W-2 ([Paychex's 2027 payroll calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar), read December 21, 2026). The first payday of 2027 is then the one after it. Gusto moves such a payday to December 31 by itself, and Paycor's table moves it to January 4{{when:..2027-02-01|: [what nine companies do with it](/payroll-year-end-checklist/#payday-january-1)}}.
 
-**Which date counts?** The earlier one. The table gives the latest day for the bank setup and the payroll itself. Company, tax account and employee details have to be in by then too, and most of the six give a time for all of it: Gusto under seven days on its switching page and two weeks on its offer page, OnPay a first payday at least one week away, Patriot a few days or weeks, QuickBooks at least one month of planning, SurePayroll two to four weeks (the last three as general advice, not as a promise about their own service). Square gives none. If a provider's time is longer than the days left, only that provider can confirm that your payday still works; ask for it in writing. [The January 1 page](/when-to-switch-payroll-to-start-january-1/) sets every provider's figure, with its source, against the next January payday.
+**Which date counts?** The earlier one. The table gives the latest day for the bank setup and the payroll itself. Company, tax account and employee details have to be in by then too, and four of the six give a time for all of it: Gusto under seven days on its switching page and two weeks on its offer page, OnPay a first payday at least one week away, Patriot a few days or weeks, SurePayroll two to four weeks (the last two as general advice, not as a promise about their own service). QuickBooks and Square give none; QuickBooks' blog says to plan at least one month ahead. If a provider's time is longer than the days left, only that provider can confirm that your payday still works; ask for it in writing. [The January 1 page](/when-to-switch-payroll-to-start-january-1/) sets every provider's figure, with its source, against the next January payday.
 
 ADP, Paychex and Rippling are not in the table, because the pages read give no bank check time for a new customer. ADP's RUN guide does give the payroll itself a deadline: 5 PM ET (4:45 PM PT for clients on Pacific time) on the business day before the check date ([ADP's RUN support guide](https://sbshrs.adpinfo.com/getting-started-with-adp), read December 22, 2026). The Paychex and Rippling pages read give none. Ask for both dates in writing, for your own first payday.
 

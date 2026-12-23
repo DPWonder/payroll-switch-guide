@@ -2,14 +2,15 @@
 
 Source: https://payrollswitchguide.com/switch-to-onpay/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
+
+**Starting with OnPay in January:** **by the times its pages give, it fits before January 8 if you start by December 24.** Whole setup: its help page recommends a first payday at least 1 week away. For a first payday on January 8, enter your business bank account by December 24 at the latest and send payroll by January 4; for January 15, by January 4 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only OnPay can confirm it. Listed price: $49 a month plus $6 a person, with the payroll taxes filed for you. [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from OnPay's own pages:** Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Every reading on timing, with its link, is under "How long OnPay says a switch takes" below.
 
 Each line below is dated and links the OnPay page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps OnPay describes
 
@@ -178,6 +179,6 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 
 [Open OnPay's own page about switching](https://onpay.com/payroll/software/switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

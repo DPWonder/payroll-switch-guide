@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, 14 of the 19 payroll providers this site reads showed a monthly price on their own public pages, 13 stated how long a switch takes, and 1 stated a date or cutoff for starting on January 1 ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -11,7 +12,7 @@ This site reads what each provider's own pages say about moving your payroll to 
 
 January 1, 2027 is a bank holiday, so the first payday of the year is a later one. For a payday on Friday, January 8, six providers' own pages give times that count back to these dates (read December 21, 2026; A to Z, not a ranking):
 
-| New provider | Start the bank check by | Send payroll by |
+| New provider | Enter your bank account by | Send payroll by |
 |---|---|---|
 | [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 28 | January 4 |
 | [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 24 | January 4 |
@@ -229,6 +230,6 @@ Some provider buttons on this site are referral links. Each one says so beside t
 - [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 - [How we check facts](https://payrollswitchguide.com/how-we-check-facts/)
 
-[Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

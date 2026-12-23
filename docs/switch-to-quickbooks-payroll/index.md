@@ -2,14 +2,15 @@
 
 Source: https://payrollswitchguide.com/switch-to-quickbooks-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, QuickBooks Payroll's own [help article on adding pay history](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) said that a customer who already paid staff this year adds each employee, then enters year-to-date amounts for each and company totals for each payday in the current quarter. That takes pay stubs or payroll reports and, if asked, the old provider's quarterly tax liability report.
+
+**Starting with QuickBooks Payroll in January:** **ask QuickBooks whether January 8 works.** Whole setup: its pages give no time for it; its blog says to plan at least a month ahead. For a first payday on January 8, enter your business bank account by December 28 at the latest and send payroll by December 31; for January 15, by January 5 and January 8 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Listed price: $50 a month plus $7 a person, with the payroll taxes filed for you (federal and state, not local; a state filing fee is extra). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from QuickBooks Payroll's own pages:** No overall setup time is stated. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days to appear and must be confirmed before payroll can run. Every reading on timing, with its link, is under "How long QuickBooks Payroll says a switch takes" below.
 
 Each line below is dated and links the QuickBooks Payroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps QuickBooks Payroll describes
 
@@ -190,6 +191,6 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

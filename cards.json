@@ -42,96 +42,95 @@
  {
   "slug": "when-to-switch-payroll-to-start-january-1",
   "until": "2026-12-23",
-  "title": "New payroll for January 8? The last day to start the bank setup is December 23 to 31",
-  "head": "New payroll for January: the last day to start",
+  "title": "New payroll for January 8? The last day to start the setup is December 23 or 24",
+  "head": "New payroll for January: start the setup by",
   "rows": [
    [
     "First payday January 8",
-    "Dec 23 to 31"
+    "Dec 23 or 24"
    ],
    [
     "First payday January 15",
-    "Dec 29 to Jan 8"
+    "Dec 30 to Jan 4"
    ]
   ],
-  "foot": "The bank setup by then; the whole switch can take longer.",
+  "foot": "Depends on the company; two of the six give no time.",
   "must": [
-   "between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15",
-   "by the times six payroll providers publish",
-   "the whole switch can take longer"
+   "by the times four of the six give for it, the last day to start it is December 23 or 24 for January 8 and December 30 to January 4 for January 15",
+   "QuickBooks",
+   "Square"
   ]
  },
  {
   "slug": "when-to-switch-payroll-to-start-january-1",
   "from": "2026-12-24",
   "until": "2026-12-24",
-  "title": "New payroll for January 8? The last day to start the bank setup is December 24 to 31",
-  "head": "New payroll for January: the last day to start",
+  "title": "New payroll for January 8? The last day to start the setup is December 24",
+  "head": "New payroll for January: start the setup by",
   "rows": [
    [
     "First payday January 8",
-    "Dec 24 to 31"
+    "Dec 24"
    ],
    [
     "First payday January 15",
-    "Dec 29 to Jan 8"
+    "Dec 30 to Jan 4"
    ]
   ],
-  "foot": "The bank setup by then; the whole switch can take longer.",
+  "foot": "Depends on the company; two of the six give no time.",
   "must": [
-   "between December 24 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15",
-   "by the times six payroll providers publish",
-   "the whole switch can take longer"
+   "by the times four of the six give for it, the last day to start it is December 24 for January 8 and December 30 to January 4 for January 15",
+   "QuickBooks",
+   "Square"
   ]
  },
  {
   "slug": "when-to-switch-payroll-to-start-january-1",
   "from": "2026-12-25",
   "until": "2026-12-28",
-  "title": "New payroll for January 8? The last day to start the bank setup is December 28 to 31",
-  "head": "New payroll for January: the last day to start",
+  "title": "New payroll for January 15? Last day to start: December 30 to January 4, by company",
+  "head": "New payroll for January: start the setup by",
   "rows": [
    [
     "First payday January 8",
-    "Dec 28 to 31"
+    "ask the company"
    ],
    [
     "First payday January 15",
-    "Dec 29 to Jan 8"
+    "Dec 30 to Jan 4"
    ]
   ],
-  "foot": "The bank setup by then; the whole switch can take longer.",
+  "foot": "Depends on the company; two of the six give no time.",
   "must": [
-   "between December 28 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15",
-   "by the times six payroll providers publish",
-   "the whole switch can take longer"
+   "by the times four of the six give for it, the last day to start it is December 28 for January 8 and December 30 to January 4 for January 15",
+   "fits before January 8 only if it takes no more than 1 week"
   ]
  },
  {
   "slug": "when-to-switch-payroll-to-start-january-1",
   "from": "2026-12-29",
   "until": "2027-01-05",
-  "title": "New payroll for January 15? Last day to start the bank setup at six companies, and price",
-  "head": "First payday January 15: start by, and price a month",
+  "title": "New payroll for January 15? Last day for the bank account at six companies, and the price",
+  "head": "First payday January 15: bank account by, and price",
   "rows": [
    [
     "Gusto",
-    "Jan 5, $84"
+    "Jan 5, $84 a month"
    ],
    [
     "QuickBooks",
-    "Jan 5, $85"
+    "Jan 5, $85 a month"
    ],
    [
     "Square",
-    "Jan 6, $65"
+    "Jan 6, $65 a month"
    ]
   ],
-  "foot": "Bank setup by then. Price listed for 5 people. 3 more inside.",
+  "foot": "Three of six companies, 5 people. A switch can take longer.",
   "must": [
-   "Gusto January 5 $84",
-   "QuickBooks January 5 $85",
-   "Square January 6 $65",
+   "$84 Whole setup: under 7 days to switch, by its switching page; 2 weeks from the kickoff with its team until your team is paid, by its offer page. Bank account entered by January 5",
+   "$85 Whole setup: its pages give no time for it; its blog says to plan at least a month ahead. Bank account entered by January 5",
+   "$65 Whole setup: its pages give no time for it. Bank account entered by January 6",
    "5 people , a month",
    "for a first payday on January 15",
    "by the times six payroll providers publish",
@@ -459,8 +458,8 @@
  {
   "slug": "is-it-too-late-to-switch-payroll-before-january-1",
   "until": "2026-12-28",
-  "title": "Too late for new payroll by January 8? Gusto, QuickBooks: bank setup starts by December 28",
-  "head": "Paying people on January 8? The last day to start",
+  "title": "Too late for new payroll by January 8? Gusto, QuickBooks: start bank setup by December 28",
+  "head": "Paying people on January 8? Start the bank setup by",
   "rows": [
    [
     "Gusto",
@@ -480,7 +479,7 @@
    "Gusto Start the bank check by December 28 Send payroll by January 4",
    "QuickBooks Payroll Start the bank check by December 28",
    "Square Payroll Start the bank check by December 29",
-   "by the times six payroll providers publish",
+   "by the times four of six payroll providers give",
    "for a first payday on January 8",
    "the whole switch can take longer"
   ]
@@ -489,8 +488,8 @@
   "slug": "is-it-too-late-to-switch-payroll-before-january-1",
   "from": "2026-12-29",
   "until": "2027-01-05",
-  "title": "Too late for new payroll by January 15? Gusto, QuickBooks: bank setup starts by January 5",
-  "head": "Paying people on January 15? The last day to start",
+  "title": "Too late for new payroll by January 15? Gusto, QuickBooks: start bank setup by January 5",
+  "head": "Paying people on January 15? Start the bank setup by",
   "rows": [
    [
     "Gusto",
@@ -510,7 +509,6 @@
    "Start the bank check by January 5 Send payroll by January 11 Gusto",
    "Start the bank check by January 5 Send payroll by January 8 QuickBooks",
    "Start the bank check by January 6 Send payroll by January 11 Square",
-   "by the times six payroll providers publish",
    "for a first payday on January 15",
    "the whole switch can take longer"
   ]

@@ -2,14 +2,15 @@
 
 Source: https://payrollswitchguide.com/switch-to-surepayroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9 and 21, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
+
+**Starting with SurePayroll in January:** **it fits before January 8 only if it takes no more than 2 weeks and you start by December 23.** Whole setup: 2 to 4 weeks from the decision to the first payroll run, for most switches, by its blog. For a first payday on January 8, enter your business bank account by December 31 at the latest and send payroll by January 6; for January 15, by January 8 and January 13 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only SurePayroll can confirm it. Its year-end article says payroll is likely due several business days before the payday, so ask for your day. Listed price: $29 a month plus $7 a person, with the payroll taxes filed for you (the first state included; local taxes extra). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from SurePayroll's own pages:** Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Every reading on timing, with its link, is under "How long SurePayroll says a switch takes" below.
 
 Each line below is dated and links the SurePayroll page it came from; where a page was silent, this page says so. This page is information, not tax, legal or payroll advice.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## The steps SurePayroll describes
 
@@ -180,6 +181,6 @@ SurePayroll's own page, read December 9, 2026, said: Says you can switch mid-yea
 
 [Open SurePayroll's own page about switching](https://www.surepayroll.com/switch). This is not a referral link. This site earns nothing if you use it.
 
-[Still choosing? How a switch to Gusto works, from its own pages](https://payrollswitchguide.com/switch-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Still choosing? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

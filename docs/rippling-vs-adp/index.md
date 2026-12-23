@@ -9,7 +9,7 @@ Those are plain links, not referral links; a referral button on this page says s
 
 Each line is dated and linked; where a page was silent, this page says so. It ranks neither, and a business's own agreement, not read here, holds its terms. This page is information, not tax, legal or payroll advice.
 
-Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). A switch between the two, step by step: [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/) and How do I switch from Rippling to ADP?.
+Each provider in full: [How do I switch to Rippling, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-rippling/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). A switch between the two, step by step: [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/) and [How do I switch to ADP?](https://payrollswitchguide.com/switch-to-adp/).
 
 ## Rippling and ADP side by side, from their own pages
 

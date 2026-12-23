@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/cancel-adp-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 21, 2026, ADP's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days prior written notice. The agreement renews automatically with each processing cycle. No step-by-step cancellation page was found. Source: [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026.
 
@@ -15,11 +16,17 @@ ADP's client support page gives no cancel steps. For former clients: 'For any ot
 
 **Is there a fee?** ADP's [RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026, named no early termination or cancellation fee and asked for at least 30 days' written notice; the charges ADP's pages did name are in the table under "Is there a fee to cancel ADP RUN?" below.
 
+## Can a new company start before the 30 days are over? {#start-before}
+
+The RUN terms say nothing against it, and the guide of another payroll company, Gusto, closes the old account only after the first payroll at the new one ([its switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026). Notice given on December 23, 2026 runs to January 22, 2027; nothing in those terms stops a new company from paying your people before that. For a 30-day period in which no payroll was run, ADP may charge maintenance fees; no amount is given, and the terms exempt "digital purchasers of online payroll subscriptions", so ask ADP whether that is you.
+
+**What can go to ADP today?** A written notice with its date, your client ID and the last payday ADP is to run. Ask in it who prepares the 2026 W-2s: the RUN terms do not say. They name no address for the notice either, so that is a question for ADP's support ([its phone lines by region](#how-adp-says-to-cancel)). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request); that page is not a notice.
+
 Each line below is dated and links the ADP page it came from; where a page was silent or could not be read, this page says so. Your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 ADP's public pages gave terms, not steps. No step-by-step cancellation page was found, and the RUN terms did not say who files the quarter's returns or the year's W-2s after a client leaves. The sections below say so where it applies.
 
-Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). ADP's price, with the day it was read: [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto, and how long does it take?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), How do I switch from ADP to Paychex?, How do I switch from ADP to QuickBooks Payroll?, How do I switch from ADP to OnPay?, [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
+Switching to ADP: [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). ADP's price, with the day it was read: [How much does ADP cost per month?](https://payrollswitchguide.com/adp-payroll-cost/). Moves from ADP to a named provider are on: [How do I switch from ADP to Gusto, and how long does it take?](https://payrollswitchguide.com/switch-from-adp-to-gusto/), [How do I switch to Paychex?](https://payrollswitchguide.com/switch-to-paychex/), [How do I switch to QuickBooks Payroll?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/), [How do I switch to OnPay?](https://payrollswitchguide.com/switch-to-onpay/), [How do I switch from ADP to Rippling?](https://payrollswitchguide.com/switch-from-adp-to-rippling/).
 
 ADP also sells Roll by ADP, a separate payroll app with its own published price; what its pages say is on [How much does Roll by ADP cost per month?](https://payrollswitchguide.com/roll-by-adp-cost/)
 
@@ -165,7 +172,7 @@ Every statement from ADP above links the page of ADP's it was read from.
 - [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
-[Leaving ADP? ADP to Gusto, in order, from their own pages](https://payrollswitchguide.com/switch-from-adp-to-gusto/). A page on this site, not a referral link. Its Gusto button is a referral link and says so.
+[Leaving ADP? Last day to start for January and price, six companies side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 The full HTML page at [https://payrollswitchguide.com/cancel-adp-payroll/](https://payrollswitchguide.com/cancel-adp-payroll/) has a disclosed Gusto referral link.
 

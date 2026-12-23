@@ -10,7 +10,7 @@ description: The last day to start Gusto's bank check and to send payroll for th
 google_noindex: true
 ---
 
-Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: {{jan:8,Gusto}}. For Friday, January 15: {{jan:15,Gusto}} ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
+Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: {{jan:8,Gusto}}. For Friday, January 15: {{jan:15,Gusto}} ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). {{jan:whole,Gusto}} Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
 
 **Your own payday and number of people:** pick January 8 or 15 and type how many people you pay, and the box on this page gives the last day to start with Gusto and with five other providers, and what each lists a month for that many people.
 
