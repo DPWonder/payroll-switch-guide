@@ -19,7 +19,8 @@ EFTPS is the Electronic Federal Tax Payment System, where federal tax deposits a
 - {{official:eftps_enroll,0}}
 - {{official:choose_provider_advice,2}}
 - A small employer may have no deposit to see: {{official:deposit_basics,3}}
-
+{{when:..2027-01-15|- When December's deposits are due: [the IRS's days for paydays from December 16 to 31, 2026](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits).
+}}
 The two IRS pages give different lengths for the payment history you can view online, as quoted above. Either way the history shown online is limited, so deposits from early in the year may no longer show there later on. Whether a new provider deposits through EFTPS is one of the questions on [What questions do I ask when switching payroll providers?](/questions-to-ask-when-switching-payroll-providers/)
 
 ## For a church: is the pastor set up right at the payroll company? {#church}

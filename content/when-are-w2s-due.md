@@ -6,9 +6,10 @@ type: question
 group: basics
 checked: 2026-12-22
 checked_but: except where another date is given
+opening: answer
 description: By February 1, 2027. Some companies name an earlier online day: Paychex Flex January 3, Gusto from around January 12, Toast January 18 to 22. 17 in one table.
 ---
-On {{oday:w2_due_date_2026,0}}, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)). Some payroll companies put the form online sooner: [what each page says](#by-provider).
+Your W-2 for 2026 is due by February 1, 2027. That is generally the last day for an employer to give the form to its employees; if you left the job during 2026 and asked for it, it can be due sooner. One mailed to the right address by that day is in time, so it can reach you a few days later ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_due_date_2026,0}}). Some payroll companies put it online sooner: Paychex Flex names January 3, Wave January 11 to 15, Gusto a start around January 12 (its page for employees says mid-to-late January). [What 17 companies say](#by-provider); nine name no online day. Employers send Copy A to the Social Security Administration by the same February 1, whether on paper or electronically.
 
 ## When do we get our W-2 for 2026?
 

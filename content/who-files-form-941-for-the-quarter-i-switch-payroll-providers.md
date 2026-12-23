@@ -31,7 +31,9 @@ For an employer on the semiweekly deposit schedule, the return also carries a sc
 
 - {{official:schedule_b,0}}
 
-## Which periods each provider is authorized for
+{{when:..2027-01-15|The days on which the deposits for paydays from December 16 to 31, 2026 are due, with Christmas Day and New Year's Day in between: [the IRS's own table](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits).
+
+}}## Which periods each provider is authorized for
 
 - {{official:form_8655_change_agent,0}}
 - {{official:form_8655,2}}

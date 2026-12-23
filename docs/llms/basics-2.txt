@@ -8,6 +8,7 @@ The full text of 2 pages, one after another. Every page: https://payrollswitchgu
 
 Source: https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 A biweekly payroll has 26 paydays in 2027 and a weekly one has 52, unless one lands on January 1, a bank holiday ([Federal Reserve Board](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 22, 2026). Set your own 2027 pay period calendar here, then save, print or copy it.
 
@@ -67,6 +68,29 @@ The readings behind the table:
 A payday that moves from January 1 to December 31 changes the year the wages count in:
 
 - The entries on Form W-2 must be based on wages paid during the calendar year. The IRS example: if an employee worked from December 13, 2026, through December 26, 2026, and the wages for that period were paid on January 1, 2027, those wages go on the 2027 Form W-2. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+
+## A payroll tax deposit is due on Christmas Day or New Year's Day: when does it have to be made? {#december-deposits}
+
+By the next business day. For the semiweekly schedule the IRS prints the days itself: the social security, Medicare and withheld federal income taxes on a payday from December 19 to 22, 2026 are due Monday, December 28 (the usual day, Friday, December 25, is Christmas Day), and those on a payday from December 26 to 29 are due Monday, January 4, 2027 (the usual day, Friday, January 1, is New Year's Day) ([IRS Publication 509 for 2026](https://www.irs.gov/pub/irs-prior/p509--2026.pdf), Table 2, read December 23, 2026).
+
+| Payday in 2026 | Deposit due, semiweekly schedule |
+|---|---|
+| December 16 to 18 | Wednesday, December 23, 2026 |
+| December 19 to 22 | Monday, December 28, 2026 |
+| December 23 to 25 | Wednesday, December 30, 2026 |
+| December 26 to 29 | Monday, January 4, 2027 |
+| December 30 and 31 | Wednesday, January 6, 2027 |
+
+- **Monthly schedule:** the same taxes on wages paid in December 2026 are due by Friday, January 15, 2027.
+- **Which schedule counts:** the one for 2026, for every payday in December, also when the deposit day is in January 2027; the one exception is under $100,000 below. This is our reading of two IRS rules: the schedule is set for a calendar year, and what counts is the day the wages are paid. Yours for 2026 comes from line 12 of your Forms 941 for July 1, 2024 to June 30, 2025: $50,000 or less in all is monthly, more is semiweekly (Forms 943, 944 and 945: the year 2024).
+- **A January 1 payday paid out on December 31** belongs to December 2026. Wages paid on January 1 belong to a new quarter and to your schedule for 2027: on the semiweekly schedule they need a separate deposit, by January 6, 2027; on the monthly schedule they go with the rest of January, by February 16, 2027.
+- **$100,000 or more:** on either schedule, an employer whose taxes add up to that much on any day of a deposit period has to deposit them by the next business day, not by the days above. An employer on the monthly schedule is then on the semiweekly schedule from the next day, for at least the rest of that year and the whole next year.
+- **The hour:** EFTPS, the government's payment system, takes a payment of $1 million or less for the same day only before 3 PM Eastern time. A payroll company that pays for you may have another cutoff.
+- **These days are not for** federal unemployment tax (FUTA) or state payroll taxes.
+
+The rules: [IRS Publication 15 for 2026](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), section 11, read December 23, 2026. January 15 and February 16: [IRS Publication 509 for 2027](https://www.irs.gov/pub/irs-pdf/p509.pdf), read December 22, 2026. State payroll taxes are in neither; ask your state.
+
+If payroll moves to a new company in January, ask the old one in writing which of these deposits it makes, and look them up yourself: [how to check that the payroll taxes were paid](https://payrollswitchguide.com/how-to-check-payroll-taxes-were-paid-when-switching-providers/).
 
 ## Deposits of withheld income tax, social security and Medicare taxes
 
@@ -161,6 +185,8 @@ IRS Publication 509 (2027), read on December 22, 2026, lists Form 941 due on Feb
 - [Federal Reserve Financial Services: holiday schedules](https://www.frbservices.org/about/holiday-schedules)
 - [IRS: Employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates)
 - [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509) and its [PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf)
+- [IRS: Publication 509 (2026), Tax Calendars, PDF](https://www.irs.gov/pub/irs-prior/p509--2026.pdf)
+- [IRS: Publication 15 (2026), PDF](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)
 - [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS: Topic no. 757, Forms 941 and 944 deposit requirements](https://www.irs.gov/taxtopics/tc757)
 - [IRS: Topic no. 758, Form 941 and Form 944](https://www.irs.gov/taxtopics/tc758)
@@ -181,8 +207,9 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/when-are-w2s-due/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
-On December 22, 2026, the IRS General Instructions for Forms W-2 and W-3 (2026) said 2026 Forms W-2 and W-3 are due to the Social Security Administration by February 1, 2027, on paper or electronically, and that employees' copies are generally due by the same date ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3)). Some payroll companies put the form online sooner: [what each page says](#by-provider).
+Your W-2 for 2026 is due by February 1, 2027. That is generally the last day for an employer to give the form to its employees; if you left the job during 2026 and asked for it, it can be due sooner. One mailed to the right address by that day is in time, so it can reach you a few days later ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 22, 2026). Some payroll companies put it online sooner: Paychex Flex names January 3, Wave January 11 to 15, Gusto a start around January 12 (its page for employees says mid-to-late January). [What 17 companies say](#by-provider); nine name no online day. Employers send Copy A to the Social Security Administration by the same February 1, whether on paper or electronically.
 
 ## When do we get our W-2 for 2026?
 

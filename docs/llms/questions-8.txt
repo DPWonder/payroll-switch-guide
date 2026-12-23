@@ -130,6 +130,8 @@ For an employer on the semiweekly deposit schedule, the return also carries a sc
 
 - Semiweekly schedule depositors file Schedule B with Form 941, listing tax liability for each day wages were paid. An employer that became semiweekly during the quarter completes Schedule B for the entire quarter. Not needed if line 12 is under $2,500. Source: [IRS, irs.gov/instructions/i941sb](https://www.irs.gov/instructions/i941sb).
 
+The days on which the deposits for paydays from December 16 to 31, 2026 are due, with Christmas Day and New Year's Day in between: [the IRS's own table](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits).
+
 ## Which periods each provider is authorized for
 
 - Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
