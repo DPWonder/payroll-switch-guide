@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/cancel-paycor-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
@@ -25,7 +26,7 @@ General Terms (effective May 2025): sixty (60) days advance written notice, unle
 
 If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), with [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Paycor
 

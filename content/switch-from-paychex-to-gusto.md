@@ -25,7 +25,7 @@ In short: Paychex's 2026 annual report says its service agreements can generally
 4. **Set up Gusto while Paychex still runs payroll.** Gusto's switching page gives three steps: its step-by-step onboarding, its team's help with benefits, deductions, time off and integrations, then Gusto confirms setup and you run payroll in the next cycle ([Gusto: switch providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026).
 5. **Settle the taxes of the quarter you switch in.** If you switch in the middle of a quarter, Gusto's tax article says the old provider should refund the state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and Gusto then collects and pays them. Paychex's article lists confirming the old provider's final deposits in EFTPS and signing a new Form 8655 naming the new provider.
 
-Not stated on the pages read: how many days Paychex takes to act on a notice, or how long Paychex Flex records stay reachable after the service ends. Ask Paychex before you give notice.
+Not stated on the pages read: how many days Paychex takes to act on a notice, or how long Paychex Flex records stay reachable after the service ends. [The cancellation letter to copy](/payroll-provider-cancellation-notice/#letter) asks Paychex about the records.
 
 ## Leaving Paychex: what Paychex's own pages say
 

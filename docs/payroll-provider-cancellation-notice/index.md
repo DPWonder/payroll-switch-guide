@@ -6,7 +6,7 @@ Updated: 2026-12-23
 
 On December 9, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 9, 2026).
 
-A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
+[A cancellation letter to copy or print](#letter), with your dates filled in, is below the table. A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
 
 ## If I give notice today, when can my payroll contract end?
 
@@ -22,15 +22,46 @@ Type the day your written notice goes in, and the table counts the days each pro
 
 The five in the table, Rippling and TriNet were read on December 22, 2026. The days are calendar days; look in your own contract for when notice counts as received, and for a different number of days. The renewal terms of Rippling and TriNet are linked under "Notice periods named on the providers' own pages". Toast Payroll goes by the quarter instead: [its form](https://payrollswitchguide.com/cancel-toast-payroll/) has to be in before the last day of the quarter of your final payroll. The dates you type stay in your browser. Whether a new provider can be ready by then: [the switch planner](https://payrollswitchguide.com/switch-planner/).
 
+## A payroll cancellation letter to copy or print {#letter}
+
+For a payroll company that asks for written notice. The day the service ends is counted from the table above; you can type a later one. Leave the last payday empty until the new company has confirmed its first one: the letter then asks for payroll as usual. Once it has, name the last payday in a short message, or both companies may pay your people; a new letter would count the days again. Payroll stops when the service ends, even if you named none.
+
+**Notice that we are moving our payroll to another company**
+
+To: [payroll company]
+
+Date: [today's date]
+
+This is our written notice: we are moving our payroll to another company, and our business goes on. Please end our payroll service with you on the first day our agreement allows without a charge for ending early. If our agreement for payroll has a term, we do not renew it.
+
+Please run our payroll as usual until the service ends, or until an earlier last payday we name in writing.
+
+Please confirm in writing by [a day two weeks from now]:
+
+1. that you have this notice, and the day on which the service ends;
+2. what we still owe, and what you will bill after that day;
+3. that you deposit the payroll taxes for every payday you run, and which tax returns and Forms W-2 you prepare and file for [year];
+4. until which day we can sign in and download our records.
+
+From: [your business], client number [client number]
+
+[name, title and phone of the person on the account]
+
+**How it has to reach them** is in your signed agreement, and some public terms say it too, read on December 22, 2026. Rippling's want it by mail to its Legal Department, 2443 Fillmore St #380-7361, San Francisco, CA 94115, with a copy to support@rippling.com ([section 9.3](https://app.rippling.com/legal)). Remote's take legal notices in writing by email ([section 8.2](https://remote.com/policy/terms-of-service)), TriNet's HR Platform terms on TriNet's notices page ([section 19.4](https://www.trinet.com/legal/msa)). Paycom's want notices as its General Terms say or through your account on its website ([section 11](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)).
+
+ADP's RUN terms ask for writing and name no address ([ADP's support lines](https://payrollswitchguide.com/cancel-adp-payroll/#how-adp-says-to-cancel)), and Paychex's public pages name no form and no address ([its line for payroll clients](https://payrollswitchguide.com/cancel-paychex-payroll/#start-before)). Paycor's terms send the client to its account closure form guide, and Toast has [its own form](https://payrollswitchguide.com/cancel-toast-payroll/). Buddy Punch, Gusto, OnPay, Patriot Software, QuickBooks Payroll, Square Payroll and Wave Payroll are cancelled inside the account, and Justworks Payroll by email: their steps, each with the day it was read, are on [the company's own cancel page](#cancel-pages).
+
+With a last payday typed in, the letter names it and says "Please run no payroll for a later payday." Every payday after it has to run at the new company. For the records to take along there is [a one-page request](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request).
+
 ## Can the new company pay your people while the notice still runs? {#start-before}
 
 In ADP's RUN terms and Paycor's General Terms this site found no clause against it. Paycom's have one: Paycom can end the agreement at once if a client stops using Paycom alone for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)). Paychex's payroll agreement is not on a public page. All three terms were read on December 22, 2026; your own contract decides, and the old company may bill until the notice ends.
 
-## How do I cancel at my provider?
+## How do I cancel at my provider? {#cancel-pages}
 
 What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page:
 
-[Cancel ADP payroll](https://payrollswitchguide.com/cancel-adp-payroll/) · [Cancel Buddy Punch payroll](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) · [Cancel Deel payroll](https://payrollswitchguide.com/cancel-deel-payroll/) · [Cancel Gusto payroll](https://payrollswitchguide.com/cancel-gusto-payroll/) · [Cancel Justworks payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) · [Cancel OnPay payroll](https://payrollswitchguide.com/cancel-onpay-payroll/) · [Cancel Patriot Software payroll](https://payrollswitchguide.com/cancel-patriot-payroll/) · [Cancel Paychex payroll](https://payrollswitchguide.com/cancel-paychex-payroll/) · [Cancel Paycor payroll](https://payrollswitchguide.com/cancel-paycor-payroll/) · [Cancel Paylocity payroll](https://payrollswitchguide.com/cancel-paylocity-payroll/) · [Cancel QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) · [Cancel Remote payroll](https://payrollswitchguide.com/cancel-remote-payroll/) · [Cancel Rippling payroll](https://payrollswitchguide.com/cancel-rippling-payroll/) · [Cancel Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) · [Cancel SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) · [Cancel Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) · [Cancel TriNet payroll](https://payrollswitchguide.com/cancel-trinet-payroll/) · [Cancel Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/)
+[Cancel ADP payroll](https://payrollswitchguide.com/cancel-adp-payroll/) · [Cancel Buddy Punch payroll](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) · [Cancel Deel payroll](https://payrollswitchguide.com/cancel-deel-payroll/) · [Cancel Gusto payroll](https://payrollswitchguide.com/cancel-gusto-payroll/) · [Cancel Justworks payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) · [Cancel OnPay payroll](https://payrollswitchguide.com/cancel-onpay-payroll/) · [Cancel Patriot Software payroll](https://payrollswitchguide.com/cancel-patriot-payroll/) · [Cancel Paychex payroll](https://payrollswitchguide.com/cancel-paychex-payroll/) · [Cancel Paycom payroll](https://payrollswitchguide.com/cancel-paycom-payroll/) · [Cancel Paycor payroll](https://payrollswitchguide.com/cancel-paycor-payroll/) · [Cancel Paylocity payroll](https://payrollswitchguide.com/cancel-paylocity-payroll/) · [Cancel QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) · [Cancel Remote payroll](https://payrollswitchguide.com/cancel-remote-payroll/) · [Cancel Rippling payroll](https://payrollswitchguide.com/cancel-rippling-payroll/) · [Cancel Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) · [Cancel SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) · [Cancel Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) · [Cancel TriNet payroll](https://payrollswitchguide.com/cancel-trinet-payroll/) · [Cancel Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/)
 
 For a January 1 start see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) Gusto's and QuickBooks Payroll's cancel steps, in the order their own help articles give them, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/) and [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 

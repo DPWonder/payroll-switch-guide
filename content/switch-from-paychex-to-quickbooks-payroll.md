@@ -25,7 +25,7 @@ In short: Paychex's 2026 annual report says its service agreements can generally
 4. **Set up QuickBooks Payroll while Paychex still runs payroll.** QuickBooks' import steps: start onboarding, upload the reports, a payroll expert reviews the import (help offered at no extra cost), review your team, enter tax information and e-sign, then confirm year-to-date and quarter totals. If the bank account cannot be linked instantly, a test debit under $1.00 can take up to two business days and must be confirmed before payroll can run ([QuickBooks: company direct deposit](https://quickbooks.intuit.com/learn-support/en-us/help-article/direct-deposits/set-company-payroll-direct-deposit/L9WF6v9Ia_US_en_US), read December 7, 2026).
 5. **Close out the taxes of the switch quarter.** Paychex's article lists confirming the old provider's final deposits in EFTPS and signing a new Form 8655 naming the new provider. QuickBooks says entered pay history goes onto W-2s, and some annual forms need quarterly totals from the prior provider's quarterly tax liability report. Who files the earlier quarters' returns and the year's W-2s after a Paychex payroll client leaves is not stated on either provider's pages.
 
-Not stated on the pages read: how many days Paychex takes to act on a notice, which Paychex reports QuickBooks names, or how long Paychex records stay open. Ask Paychex before you give notice.
+Not stated on the pages read: how many days Paychex takes to act on a notice, which Paychex reports QuickBooks names, or how long Paychex records stay open. [The cancellation letter to copy](/payroll-provider-cancellation-notice/#letter) asks Paychex about the records.
 
 ## Leaving Paychex: what Paychex's own pages say
 

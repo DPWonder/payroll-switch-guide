@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/cancel-rippling-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
@@ -23,7 +24,7 @@ A customer can deactivate its Rippling account at any time with the tools in the
 
 At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), with [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Rippling
 

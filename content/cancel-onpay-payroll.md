@@ -55,7 +55,7 @@ More on the authorization form is on [Do I need a new Form 8655 when I switch pa
 
 Each line repeats something in the readings above. None of it is advice.
 
-- OnPay's terms ask for written notice. The length is under "Notice and fees OnPay states" above.
+- OnPay's terms name no notice period: the customer can cancel the account at any time from within OnPay.
 - OnPay's article said the change request cannot be undone once it is submitted.
 - The questionnaire asks how OnPay is to handle payroll filings for the rest of the tax year, including year-end forms. The article did not list the choices or any fee.
 - OnPay's billing article said the per-worker fee looks back at pay runs in the previous billing period, and did not say whether a last charge follows cancellation.

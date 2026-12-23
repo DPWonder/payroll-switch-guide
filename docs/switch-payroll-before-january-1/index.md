@@ -20,11 +20,11 @@ In order of end date, then A to Z; this is not a ranking.
 
 ## What do the first 12 months cost after each offer? {#first-12-months}
 
-Example for five people: the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers, if it shows one, is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
+Example for five people: the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers, if it shows one, is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people and the table counts again. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
 
 | Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
 |---|---|---|
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: 9 months free, every other month for 18 months: 6 of them in the first 12; agreement signed by December 31, 2026, account kept for 18 months | $384 | $768 |
 | [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
 | [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill) Workforce Payroll: $1 a month for 3 months, counted with no fee per person, as its offer terms say (its plan card shows $7 a person a month); on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |

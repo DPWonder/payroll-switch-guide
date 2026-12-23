@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/cancel-onpay-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
@@ -62,7 +63,7 @@ Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](
 
 Each line repeats a reading above.
 
-- OnPay's terms ask for written notice. The length is under "Notice and fees OnPay states" above.
+- OnPay's terms name no notice period: the customer can cancel the account at any time from within OnPay.
 - OnPay's article said the change request cannot be undone once it is submitted.
 - The questionnaire asks how OnPay is to handle payroll filings for the rest of the tax year, including year-end forms. The article did not list the choices or any fee.
 - OnPay's billing article said the per-worker fee looks back at pay runs in the previous billing period, and did not say whether a last charge follows cancellation.

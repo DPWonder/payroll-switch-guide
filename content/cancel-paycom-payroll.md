@@ -8,7 +8,7 @@ description: What Paycom's own pages say about cancelling: how to cancel, notice
 ---
 On {{pday:paycom,leaving_how_to_cancel}}, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:paycom,leaving_how_to_cancel}}
 
-**Can a new company start before the notice is over?** Look in your signed agreement first. Paycom's General Terms let Paycom end the agreement at once if you stop using only Paycom for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026). After that the tax deposits and filings are yours, and looking up your old records costs an extra fee. [A one-page request for those records](/what-reports-do-i-need-from-my-old-payroll-provider/#request) can go out before the first payroll at the new company.
+**Can a new company start before the notice is over?** Look in your signed agreement first. Paycom's General Terms let Paycom end the agreement at once if you stop using only Paycom for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026). After that the tax deposits and filings are yours, and looking up your old records costs an extra fee. [A one-page request for those records](/what-reports-do-i-need-from-my-old-payroll-provider/#request) can go out before the first payroll at the new company, and so can [a cancellation letter to copy or print](/payroll-provider-cancellation-notice/#letter).
 
 <!--button-->
 

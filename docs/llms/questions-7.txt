@@ -2,7 +2,255 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 7 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 8 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+
+# What happens to 401(k) deductions when I switch payroll providers?
+
+Source: https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/
+Checked: 2026-12-08
+
+On December 8, 2026, the Labor Department's rule at 29 CFR 2510.3-102 said 401(k) contributions withheld from employees' pay become plan money as soon as they can reasonably be separated from the employer's own funds, with a 7-business-day safe harbor for plans with fewer than 100 participants ([eCFR, 29 CFR 2510.3-102](https://www.ecfr.gov/current/title-29/section-2510.3-102)).
+
+A 401(k) plan and a payroll system are two different things. The plan is held with a 401(k) provider or recordkeeper; the payroll system withholds each employee's contribution from pay and sends it, with any company match, to the plan. The payroll providers' pages read for this page describe keeping an existing plan when payroll moves, through a connection between the two systems or through a deduction set up by hand. So at a switch, the deduction has to be set up again in the new payroll system, the plan has to be told where its money and data will now come from, and the deposits have to keep reaching the plan on time. This page sets out what the Labor Department and the IRS say about those deposits and the yearly limit, and what each payroll provider's own page said about 401(k) deductions. It is information, not tax, legal or payroll advice; ask your plan administrator and your accountant about your own case.
+
+## When the withheld money has to reach the plan
+
+The rule is about the employer's plan, whichever payroll provider withholds the money; the regulation's own first example is an employer that uses an outside payroll processing service. The Labor Department regulation and the IRS 401(k) fix-it guide, read on December 8, 2026, say:
+
+- Labor Department regulation 29 CFR 2510.3-102(a) says amounts an employer withholds from wages for a participant's contribution to a plan become plan assets as of the earliest date they can reasonably be segregated from the employer's general assets. For a plan with fewer than 100 participants at the start of the plan year, an amount deposited with the plan by the 7th business day after the day it would have been paid in cash is treated as on time; the rule calls this a safe harbor. Source: [U.S. Department of Labor (29 CFR), ecfr.gov/current/title-29/section-2510.3-102](https://www.ecfr.gov/current/title-29/section-2510.3-102).
+- The same regulation, paragraph (b), says that for a pension plan such as a 401(k) the date can in no event be later than the 15th business day of the month after the month in which the amounts would otherwise have been paid to the participant in cash. Its first example is an employer with a 30-participant 401(k) that uses an outside payroll processing service: the service sends deduction information within 1 business day of payday, the employer checks it, and the withheld contributions reach the plan's trust on the 7th business day after payday, which meets the safe harbor. Source: [U.S. Department of Labor (29 CFR), ecfr.gov/current/title-29/section-2510.3-102](https://www.ecfr.gov/current/title-29/section-2510.3-102).
+- IRS '401(k) Plan fix-it guide - You haven't timely deposited employee elective deferrals' says the employer is responsible for contributing participants' deferrals to the plan trust, and tells employers to coordinate with their payroll provider to determine the earliest date deferrals can reasonably be segregated from general assets and to set up procedures to deposit by that date. It says the 15th-business-day rule is not a safe harbor but the maximum deadline. A late deposit can be both an operational mistake and a prohibited transaction; the initial excise tax on a prohibited transaction is 15% of the amount involved for each year. Source: [IRS, irs.gov/retirement-plans/401k-plan-fix-it-guide-you-haven...](https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-you-havent-timely-deposited-employee-elective-deferrals).
+
+At a switch, the first payrolls on the new system are the ones where a deposit route is new: new bank details, a new file or connection, a new person checking it. The IRS guide's advice to coordinate the deposit date with the payroll provider applies to the new provider from its first payroll.
+
+## The yearly limit and the deductions taken before the switch
+
+The 401(k) limit is per employee per year, not per payroll system. The IRS pages read on December 8, 2026 say:
+
+- IRS 'Retirement topics - 401(k) and profit-sharing plan contribution limits' says the limit on employee elective deferrals to traditional and safe harbor 401(k) plans is $24,500 in 2026. A person generally adds together the elective deferrals made to all plans to see whether the limit is passed, and a plan's own terms may set a lower limit. Source: [IRS, irs.gov/retirement-plans/plan-participant-employee/retire...](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits).
+- The 2026 W-2 instructions say elective deferrals to a section 401(k) plan are reported in box 12 with code D, and are also reported in box 3 (social security wages) even though they are not included in box 1. Their worked example for 2026 shows an employee who deferred $26,500, more than the $24,500 limit: the full $26,500 is reported with code D, and the amount over the limit is not reported in box 1. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The same IRS page says an employee who has an excess deferral (elective deferrals to all plans above the year's limit) should notify the plan administrator before April 15 of the following year to have the excess, adjusted for earnings, paid out from the plan; the April 15 date is not tied to the due date of the employee's tax return. Source: [IRS, irs.gov/retirement-plans/plan-participant-employee/retire...](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits).
+
+So the 401(k) deductions the old provider took this year count toward the same limit as the ones the new provider takes, and the Form W-2 for the year shows the year's deferrals in box 12 with code D. Patriot Software's page below says it tracks the calendar-year total itself. How that history is entered, and who enters it, is on [How do I enter prior payroll history when I switch payroll providers?](https://payrollswitchguide.com/how-to-enter-prior-payroll-history-when-switching-payroll-providers/)
+
+Court-ordered deductions such as child support and wage garnishments follow their own orders, set out with what payroll providers' pages say on [What happens to wage garnishments and child support orders when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-wage-garnishments-when-i-switch-payroll-providers/)
+
+## What each payroll provider's page said about 401(k) deductions
+
+Each section below is what that provider's own page said, with the day it was read. Gusto's and ADP's pages on 401(k) and payroll could not be read on December 8, 2026, so they are not summarized here; ask them directly.
+
+### QuickBooks Payroll
+
+A retirement plan deduction or company match is set up on each employee's profile (Deductions & contributions, Retirement Plans, then the plan type, with the provider or plan name as the paycheck description and any annual maximum). Supported types include 401(k) and Roth 401(k) with their catch-up versions, SIMPLE IRA, 403(b) and SARSEP. The help article says amounts contributed to a retirement plan must be reported on Form W-2. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US), read December 9, 2026.
+
+For a QuickBooks 401(k) by Vestwell plan, the 401(k) partner sets up the automatic payroll deductions; the contributions are deducted from employees' paychecks and the employer pays the 401(k) provider directly. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/re...](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US), read December 9, 2026.
+
+### OnPay
+
+OnPay names two 401(k) partners whose plans sync with it, Betterment at Work and Vestwell: contributions sync every pay period, and employee and payroll data move between the two systems. Source: [onpay.com/schedule/401k-partners](https://onpay.com/schedule/401k-partners), read December 9, 2026.
+
+For other plans, a 401(k) deduction is set up from OnPay's deduction templates, added to each employee, and paid to the plan by direct deposit if the plan accepts it. Before that, OnPay lists questions to ask the plan administrator: does it accept ACH deposits from a third-party payroll provider, what routing and account numbers each employee's contributions go to, and what must appear in the memo field. The company match must also be sent to the retirement administrator, with the deferral or separately. Source: [help.onpay.com/hc/en-us/articles/360049936392-Set-up-dire...](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions), read December 9, 2026.
+
+### Justworks
+
+For a 401(k) plan outside Justworks, the help centre gives three steps: keep employee census information current with the 401(k) provider; enter each employee's contribution changes in Justworks by hand as manual deductions; and send the 401(k) provider census and payroll information after every payroll, for example by uploading Justworks' retirement report. Manually deducted amounts stay in the company's bank account for the company to send to the provider; Justworks does not transfer them to a third party. Source: [help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k), read December 12, 2026.
+
+### Paychex
+
+Paychex says its 401(k) plans connect with more than 100 payroll companies through its partner Payroll Integrations (the page names ADP, Paylocity and QuickBooks Online among them), at no extra charge for Paychex retirement customers. Payroll is run as usual; Payroll Integrations converts the payroll data and sends it on, and the retirement money is collected by Paychex Retirement Services. Paychex tells Payroll Integrations about contribution or loan changes, and the payroll company is then told to adjust withholding. Source: [go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations), read December 9, 2026.
+
+### Square Payroll
+
+Square Payroll's 401(k) partner is Vestwell; Square Payroll syncs employee contribution deductions from Vestwell for 401(k) and 403(b) plans, but not 401(k) loan repayments, which need a post-tax deduction. If manual 401(k) deductions were already set up in Square Payroll, deactivate them after Vestwell setup, or employees may have duplicate retirement deductions. Source: [squareup.com/help/us/en/article/6562-payroll-401-k-benefits](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits), read December 9, 2026.
+
+### Patriot Software
+
+Patriot applies the IRS elective deferral limit to employee 401(k) and Roth 401(k) deductions by itself: it tracks the calendar-year total, including the combined year-to-date total when one employee has two deductions of the same type, and stops the deduction when the limit is reached. Employer contributions are not capped automatically; the employer sets that limit. Source: [help.patriotsoftware.com/en/articles/15383304-deduction-a...](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits), read December 9, 2026.
+
+Patriot names Vestwell as its preferred 401(k) provider, with a free integration with Patriot Payroll and discounts for Patriot customers who sign up with Vestwell. Source: [patriotsoftware.com/payroll/training/help/retirement-plan...](https://www.patriotsoftware.com/payroll/training/help/retirement-plan-integrations/), read December 9, 2026.
+
+### Rippling
+
+Rippling's integrations page describes keeping payroll and a 401(k) provider in sync: contribution choices are sent to the 401(k) provider and then pulled into Rippling Payroll. It does not say which 401(k) providers connect or what happens to an existing plan's deductions at a switch. Source: [rippling.com/platform/integrations](https://www.rippling.com/platform/integrations), read December 9, 2026.
+
+## Points to check at the switch, from the pages read
+
+| Point | What the page read said | Source |
+|---|---|---|
+| Will the plan accept deposits from the new payroll provider? | OnPay lists this as the first question for the plan administrator: does it accept ACH deposits from a third-party payroll provider, and what account numbers and memo line it needs | [OnPay](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions) |
+| Who sends the money to the plan? | Justworks: for an outside plan the amounts stay in the company's account for the company to send. QuickBooks 401(k) by Vestwell: the employer pays the 401(k) provider directly. Paychex: Paychex Retirement Services collects it | [Justworks](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k), [QuickBooks Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/retirement-benefits/get-human-interest-guideline-401-k-plan-quickbooks/L9gckFbBZ_US_en_US), [Paychex](https://go.paychex.com/payroll-integrations) |
+| Is the company match included? | OnPay says the match has to be sent to the retirement administrator as well as the employee deferral | [OnPay](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions) |
+| Are 401(k) loan repayments carried over? | Square Payroll's sync with Vestwell does not include loan repayments; they need a post-tax deduction | [Square Payroll](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) |
+| Could a deduction be taken twice? | Square Payroll: manual 401(k) deductions left active next to a synced plan can duplicate deductions | [Square Payroll](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits) |
+| Does the plan get the payroll data it needs? | Justworks: send the 401(k) provider census and payroll information after every payroll | [Justworks](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k) |
+| Does the new system stop at the yearly limit? | Patriot Software applies the IRS limit to employee deferrals by itself; employer contributions are capped only if the employer sets a limit | [Patriot Software](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits) |
+
+Other checks for the first payrolls on a new provider are on the [payroll provider switching checklist](https://payrollswitchguide.com/payroll-provider-switching-checklist/).
+
+## Who should not switch now
+
+- An employer whose 401(k) plan administrator has not yet confirmed that it accepts deposits, and the payroll data it needs, from the new payroll provider.
+- An employer with late 401(k) deposits from earlier payrolls that are not yet corrected: the IRS fix-it guide treats a late deposit as a mistake to correct.
+- An employer with employees repaying 401(k) loans through payroll that has not checked how the new system takes those repayments.
+- Anyone unsure what a change of payroll provider does to their own plan: ask the plan administrator and your accountant first.
+
+## Quick answers
+
+### Do I need a new 401(k) plan if I change payroll providers?
+
+The payroll provider pages read on December 8, 2026 describe keeping a plan that sits outside the payroll system: Justworks describes managing an outside 401(k) with manual deductions and a report after every payroll, OnPay describes paying a plan by direct deposit if the plan accepts deposits from a third-party payroll provider, and Paychex says its own 401(k) plans connect with more than 100 payroll companies through its partner Payroll Integrations. Whether your plan and the new payroll system connect is a question for both of them.
+
+### How fast do 401(k) deductions have to reach the plan after payday?
+
+The Labor Department regulation, read on December 8, 2026, says as soon as they can reasonably be separated from the employer's own funds, and in no event later than the 15th business day of the month after the month the pay would have been paid in cash. For a plan with fewer than 100 participants, a deposit by the 7th business day after payday is treated as on time. The IRS fix-it guide says the 15th business day is a maximum, not a safe harbor.
+
+### Who sends 401(k) money to the plan after I switch payroll providers?
+
+The IRS fix-it guide, read on December 8, 2026, says the employer is responsible for getting participants' deferrals to the plan trust, whoever runs payroll. The providers' pages describe different routes: Justworks leaves manually deducted amounts in the company's account for the company to send, QuickBooks' Vestwell help page says the employer pays the 401(k) provider directly, OnPay can pay a plan by direct deposit, and Paychex Retirement Services collects the money for its own plans.
+
+## Sources
+
+- [eCFR: 29 CFR 2510.3-102, Definition of plan assets, participant contributions](https://www.ecfr.gov/current/title-29/section-2510.3-102)
+- [IRS: 401(k) Plan fix-it guide, You haven't timely deposited employee elective deferrals](https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-you-havent-timely-deposited-employee-elective-deferrals)
+- [IRS: Retirement topics, 401(k) and profit-sharing plan contribution limits](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [OnPay: Set up direct deposit for HSA and retirement plan deductions](https://help.onpay.com/hc/en-us/articles/360049936392-Set-up-direct-deposit-for-HSA-and-retirement-plan-deductions)
+- [Justworks: Managing your outside 401(k)](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k)
+- [Square: Set up 401(k) benefits with Vestwell](https://squareup.com/help/us/en/article/6562-payroll-401-k-benefits)
+- [Paychex: Connect our 401(k) plan with your payroll provider](https://go.paychex.com/payroll-integrations)
+- [Patriot Software: Deduction and contribution limits](https://help.patriotsoftware.com/en/articles/15383304-deduction-and-contribution-limits)
+- [QuickBooks: Set up or change a retirement plan](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/retirement-plan-deductions-contributions/L7urY4oVC_US_en_US)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What happens to my payroll records when I leave QuickBooks Payroll?
+
+Source: https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/
+Checked: 2026-12-22
+
+On December 9, 2026, QuickBooks Payroll's own pages said this about record access after cancellation ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+This page states what QuickBooks Payroll's own public pages said about data access, W-2s and returns after a customer cancels, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, this page says so. It is information, not tax, legal or payroll advice; ask your accountant about your own filings.
+
+The steps for cancelling QuickBooks Payroll, and the fees Intuit states, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/). What to collect from your old provider before switching is on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/).
+
+## How long can you access your QuickBooks Payroll data after you cancel?
+
+QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+Intuit's article said to export and save copies of your reports while the account is still open. It did not say what happens to employee access to pay stubs through QuickBooks Workforce after cancellation. The reports each new provider asks for are listed on [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/).
+
+## Who files year-end W-2s and quarterly returns after you leave QuickBooks Payroll?
+
+Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+What Intuit stated it charges for year-end filings and W-2s on request:
+
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 9, 2026.
+
+The IRS due dates for W-2s and Form 941 apply regardless of which provider a business uses. What each provider's pages say about year-end W-2 fees when a customer leaves before December 31 is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/). What the IRS and each provider's pages say about who files Form 941 for the quarter a business switches is on [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/).
+
+## On QuickBooks Desktop: can I keep it for the books and move only the payroll? {#desktop}
+
+Yes. Gusto, OnPay, Patriot and Paychex name QuickBooks Desktop on their own pages. At Gusto, Patriot and Paychex you download a file after each payroll and import it into Desktop yourself. OnPay's page says its integrations sync after each pay run. For five people those four list $62 to $84 a month; Desktop Payroll Enhanced is $105 on Intuit's page.
+
+| Payroll company | How the pay gets into QuickBooks Desktop | Listed price, 5 people |
+|---|---|---|
+| QuickBooks Desktop Payroll Enhanced, for comparison | Payroll runs inside Desktop; you file the taxes | $105 a month ($70 base plus 5 × $7), or $700 a year in place of the $70 a month ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-fees/understand-payroll-price-changes-quickbooks/L5t4gKsnX_US_en_US)) |
+| Gusto | An IIF file you download after a payroll and import; Pro, Premier, Mac and Enterprise ([help page](https://support.gusto.com/article/102994477100000/integrate-with-quickbooks-desktop)) | $84 a month ($49 base plus 5 × $7) |
+| OnPay | "QuickBooks (Desktop and Online)" is on its list; integrations sync after each pay run ([page for accountants](https://onpay.com/payroll/software/accountants/)) | $79 a month ($49 base plus 5 × $6) |
+| Patriot | An IIF file you download after each payroll and import, on both plans ([help page](https://help.patriotsoftware.com/en/articles/17037672-export-payroll-to-quickbooks-desktop-through-iif-file)) | $62 a month ($37 base plus 5 × $5), or $37 a month ($17 base plus 5 × $4) if you [file the taxes yourself](https://payrollswitchguide.com/how-to-do-payroll-yourself/#own-taxes) |
+| Paychex | A file Paychex Flex General Ledger makes after each payroll; you import it ([Paychex](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks)) | $64 a month ($39 base plus 5 × $5) on Essentials, a limited-time price for 1 to 9 employees; the page names no plan for the file |
+
+<!--slim-->
+
+**Your own month:** type how many people you pay, at [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill), [OnPay](https://payrollswitchguide.com/onpay-payroll-cost/#your-bill) or [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill). Paychex's plans are on [its price page](https://payrollswitchguide.com/paychex-payroll-cost/).
+
+The four are A to Z, not a ranking. The pages were read December 22, 2026. Square's payroll page names [QuickBooks Online only](https://squareup.com/us/en/payroll); ADP's page on [RUN's integrations](https://www.adp.com/knowledge/products/run/integrations/common-integrations) names QuickBooks without saying which one. Price: the lowest listed plan that files the payroll taxes, before add-ons and offers ([every plan, with the day it was read](https://payrollswitchguide.com/payroll-prices-today/)).
+
+- **Did your renewal go up?** Two firms that work with QuickBooks report more than Intuit's page shows for Enhanced: $805 a year for renewals from February 1, 2026 ([Brady Martz](https://www.bradymartz.com/quickbooks-desktop-pricing-update-what-businesses-should-expect-in-2026/)) and $870 from October 1, 2026, with the older Enhanced plans to follow from December 1 ([QB-LA](https://losangelesquickbookshelp.com/quickbooks-desktop-price-changes-are-coming-in-october-2026-what-business-owners-should-know/)). The $7 for each employee stays. Your own renewal notice is the price that counts: divide it by 12, add $7 for each employee, and [set it next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill).
+- **On Basic or Standard:** Intuit no longer offers them. It moves you to Enhanced at your yearly renewal, with a notice about 30 days before, and you have to agree to it in QuickBooks ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-fees/understand-payroll-price-changes-quickbooks/L5t4gKsnX_US_en_US), updated August 5, 2026).
+- **On Desktop 2023:** Intuit ended support on May 31, 2026. It says paychecks can still be made there, but taxes are not calculated and the amounts will be wrong ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/quickbooks-desktop-discontinuation-faq-payroll/L9ibWi1s1_US_en_US)).
+- **Before you cancel:** run the last payroll and print the reports. On Basic, Standard or Enhanced, where you pay and file the taxes yourself, also pay the deposits still open and file the forms still open. Then, in the company file: Employees, My Payroll Service, Account/Billing Info, Cancel Service ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), updated August 3, 2026).
+- **On Assisted, Intuit does the taxes:** the same page has its own cancel steps, and says Intuit charges $150 if you ask it to prepare the year-end filings or the W-2s.
+- **After you cancel Basic, Standard or Enhanced:** the payroll data stays, but tax forms cannot be made again. Save a copy of each one first (same page).
+- **Coming back:** Intuit stopped selling Desktop Payroll Enhanced to new subscribers after September 30, 2024 ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US), updated October 16, 2026). Its cancel page offers help to reactivate a payroll service, without naming plans.
+- **For a first payday in January:** [the last day to start, by payroll company](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
+
+## What to export from QuickBooks Payroll before you cancel
+
+Intuit's cancel article said to export and save copies of your reports before the subscription ends. The standard reports a new provider will ask for are:
+
+- **Year-to-date payroll summary**: wages, taxes and deductions by employee for the current year. Used by the new provider to load prior payroll history so W-2 totals are correct at year-end.
+- **Quarterly tax liability reports**: FUTA, SUTA and 941 totals by quarter. Some state annual forms need totals by quarter taken from the prior provider's report.
+- **Payroll tax payment history**: confirmation of each federal and state deposit made, with dates and amounts. Useful if a deposit is questioned after you leave.
+- **Employee records**: names, addresses, Social Security numbers, pay rates and direct deposit details.
+
+QuickBooks Payroll's own setup article said entered pay history goes onto employees' W-2s and that some annual forms need totals by quarter from the prior provider's quarterly tax liability report.
+
+## What the IRS says stays with the employer
+
+From the IRS pages this site reads; they hold for any provider.
+
+- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
+- Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
+- Keep all employment tax records for at least 4 years and have them available for IRS review (relevant before losing access to an old provider's system). Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Who should not switch now
+
+- An employer that has not yet exported its payroll reports, tax returns and employees' forms out of QuickBooks Payroll. Access ends one year after the cancel date according to Intuit's article.
+- An employer in a quarter where it has not settled, in writing, who files that quarter's Form 941 and state returns.
+- An employer on full-service payroll that has not checked, in writing, whether Intuit will prepare year-end W-2s and filings and what it charges.
+- Anyone unsure what cancelling does to their own filings: that is a question for an accountant.
+
+## Quick answers
+
+### How long can I access my QuickBooks Payroll data after I cancel?
+
+What QuickBooks Payroll's own pages said:
+
+QuickBooks Workforce: you have access to your payroll data until one year after the date the subscription was canceled. The article says to export and save copies of your reports. It does not mention employee access. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+### Who files the W-2s and quarterly returns after I leave QuickBooks Payroll?
+
+What QuickBooks Payroll's own pages said:
+
+Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+### Does QuickBooks charge to prepare W-2s after I cancel?
+
+What QuickBooks Payroll's own pages said:
+
+Workforce Payroll, Premium or Elite: Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. No notice period and no other cancellation fee are stated in the article. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
+
+Intuit terms for QuickBooks (no date seen on the page): on cancellation you stop using the platform and pay all fees for what was used; ending the subscription does not entitle you to any refund. Source: [intuit.com/legal/terms/en-us/quickbooks/online](https://www.intuit.com/legal/terms/en-us/quickbooks/online/), read December 9, 2026.
+
+## Sources
+
+Every statement from QuickBooks Payroll above links the page of Intuit's it was read from.
+
+- [Intuit: Cancel your QuickBooks Payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US) (shown as updated 8/3/2026, read 2026-12-09)
+- [Intuit: Set up prior payroll in QuickBooks Online Payroll](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/set-prior-payroll-quickbooks-online-payroll/L4aB79qdw_US_en_US) (read 2026-12-09)
+- [IRS: General Instructions for Forms W-2 and W-3](https://www.irs.gov/instructions/iw2w3)
+- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
+- [IRS: Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
 
 # What happens to payroll taxes and W-2s when I leave a PEO?
 
@@ -223,6 +471,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). [A one-page request to your old company, to copy or print](#request), is on this page.
 
@@ -236,24 +485,26 @@ The names of the reports differ from one system to the next, and a few providers
 
 To: [payroll company]
 
-We are changing payroll providers. Our last payday with you is [date]. Please send us these records for [year], or tell us where to download them:
+Date: [today's date]
 
-1. Pay, taxes and deductions for that year, for every employee paid in it, including people who have left.
+We are changing payroll providers. We will name our last payday with you separately. Please send us these records for [year], or tell us where to download them:
+
+1. Pay, taxes and deductions per year, for every employee paid, including people who have left.
 2. The payroll register or journal for each pay date.
-3. Copies of the federal, state and local payroll tax returns for that year, such as Forms 941 and 940, including any filed after it ends.
-4. The tax deposits made for that year's payrolls, with dates and amounts.
+3. Copies of the federal, state and local payroll tax returns, such as Forms 941 and 940, including any you file later.
+4. The tax deposits made for these payrolls, with dates and amounts.
 5. Each employee's current deductions, garnishments and time-off balances.
 
 Please also tell us in writing:
 
-- who prepares and files the Forms W-2 for that year;
+- who prepares and files the Forms W-2 for [the same year];
 - which reports and forms we can still open after the account closes, and for how long.
 
 This is a request for records. It does not give, change or withdraw any notice of cancellation.
 
 From: [your business]
 
-The first four records are the ones the providers in the table below ask for most. Some ask for less when the first payroll with them is the first of a new year, and some want more: each provider's own list is under [What each provider says it needs](#what-each-provider-says-it-needs). How much notice each company asks for is on [How much notice do payroll providers need?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+The first four records are the ones the providers in the table below ask for most. Some ask for less when the first payroll with them is the first of a new year, and some want more: each provider's own list is under [What each provider says it needs](#what-each-provider-says-it-needs). Cancelling is a step of its own: where the company asks for written notice, there is [a letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter), on the page that says how much notice each company asks for.
 
 ## Reports to get from the old provider before access ends
 
@@ -460,11 +711,11 @@ Updated: 2026-12-23
 
 There is no single deadline, but your first January payday sets one: by the times six payroll providers publish, the last day to start the bank setup falls between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15, depending on the provider ([the table, provider by provider](#your-january)). The whole setup takes longer than that step: by the times four of the six give for it, the last day to start it is December 23 or 24 for January 8 and December 30 to January 4 for January 15. For a January 1 payday it is too late at all six. Payroll Switch Guide's free [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the 19 payroll providers this site reads, 1 names a cutoff of its own for a January 1 start (Paycor); most of the others give a setup time to count back from ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
-**Paid on Friday, January 1?** It is a bank holiday. [What nine companies do with that pay](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1). Paid on December 31 by the company you have now, it is 2026 pay, and the new company starts clean with the next payday. Paid by them on January 4, it is 2027 pay and has to be moved over.
+**Paid on Friday, January 1?** [What nine companies do with that pay](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1). Paid on December 31 by your present company, it is 2026 pay, and the new company starts clean with the next payday. Paid by them on January 4, it is 2027 pay and has to be moved over.
 
-**Still under notice at the old company?** ADP's RUN terms ask for at least 30 days in writing, Paychex's agreements generally for 30. The RUN terms say nothing against paying through a new company while the notice runs. Paycom's terms do: it can end the agreement at once. Paychex's payroll agreement is not public, so look in yours. The old company may bill until the notice ends ([each company's notice](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)).
+**Still under notice at the old company?** ADP's RUN terms ask for at least 30 days in writing, Paychex's agreements generally for 30. The RUN terms say nothing against paying through a new company while the notice runs. Paycom's terms do: it can end the agreement at once. Paychex's payroll agreement is not public, so look in yours. The old company may bill until the notice ends ([each company's notice](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), [one to copy](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter)).
 
-**Who does the 2026 W-2s?** With the first new payroll in January, SurePayroll's and Square's pages leave them to the old company. Ask it before you cancel: ADP's RUN terms do not say who does them after you leave, Paychex prints and ships them, and QuickBooks prepares them only on request, for $150.00 ([company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)).
+**Who does the 2026 W-2s?** With a January start, SurePayroll's and Square's pages leave them to the old company. Ask it before you cancel, or in your notice: ADP's RUN terms do not say who does them after you leave, Paychex prints and ships them, and QuickBooks prepares them only on request, for $150.00 ([company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)).
 
 This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -574,7 +825,7 @@ The last 2026 payroll, bonuses included, still runs at the old provider: [the la
 - The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 
-A January 1 start usually means the old provider handles the last payroll of the year and the forms for it, and the new provider starts with the first payroll of the new year. Whether your old provider still files the fourth-quarter return and the W-2s after you cancel depends on your contract with it, so ask it in writing before you give notice.
+A January 1 start usually means the old provider handles the last payroll of the year and the forms for it, and the new provider starts with the first payroll of the new year. Whether your old provider still files the fourth-quarter return and the W-2s after you cancel depends on your contract with it, so ask it in writing before you cancel, or in your notice.
 
 ## Who should not switch now
 
@@ -703,126 +954,5 @@ It varies. Some providers enter it themselves as part of a managed migration. Ot
 - [Gusto: switch providers](https://gusto.com/product/solutions/switch-providers), December 2026
 - [Rippling: switching payroll](https://www.rippling.com/solutions/small-businesses), December 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# Who files Form 941 for the quarter I switch payroll providers?
-
-Source: https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/
-Checked: 2026-12-22
-
-On December 7, 2026, payroll providers' own pages described four ways to settle the quarter of a switch: the employer settles which provider files it (Paychex, Paylocity), in writing for Paycom and Patriot Software; each provider files for the payrolls it ran (SurePayroll); the new provider takes the quarter's unemployment taxes (OnPay, Justworks Payroll, Toast Payroll); or the old provider refunds the quarter's tax money and the new one collects it again (Rippling's 2021 switch guide, Square's blog) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
-
-On December 7, 2026, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So the IRS does not pick between the old provider and the new one. One return covers the quarter under the employer's own number, and which provider prepares it is settled between the employer and the two providers. Some providers state their own rule on their public pages. This page lists what the IRS and each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
-
-## What the IRS says
-
-- The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Not stated. The Form 941 instructions do not discuss two payroll service providers running payroll under the same employer EIN in one quarter. What they do say: file once per quarter; Pub. 15 section 16 says PSPs and reporting agents act under the employer's EIN. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-- A payroll service provider (PSP) prepares returns and makes deposits under the client's own EIN. Using one does not relieve the employer of its duties, and the PSP takes on no liability for the client's withholding, reporting, payment or filing. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/third-p...](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements).
-
-Both payroll service providers act under the employer's own number. So whichever one prepares the quarter's return needs the other's figures for that quarter.
-
-For an employer on the semiweekly deposit schedule, the return also carries a schedule by payday:
-
-- Semiweekly schedule depositors file Schedule B with Form 941, listing tax liability for each day wages were paid. An employer that became semiweekly during the quarter completes Schedule B for the entire quarter. Not needed if line 12 is under $2,500. Source: [IRS, irs.gov/instructions/i941sb](https://www.irs.gov/instructions/i941sb).
-
-## Which periods each provider is authorized for
-
-- Changing agents: filing a new Form 8655 naming a new reporting agent ends the prior agent's authority starting with the period shown on the new form. The prior agent stays authorised, with disclosure access, for earlier periods unless specifically revoked. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-- Form 8655 (Rev. January 2024): authority starts with the period entered on lines 15, 16 or 18 and continues indefinitely until the taxpayer or the agent terminates or revokes it. Nothing is authorised for earlier periods. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
-
-The period written on the new provider's Form 8655 is where its authority starts. More on that form is on [Do I need a new Form 8655 when I switch payroll providers?](https://payrollswitchguide.com/do-i-need-a-new-form-8655-when-i-switch-payroll-providers/)
-
-## Who files the quarter of the switch, in each provider's words
-
-Each provider's own pages, joining it and leaving it, with the day each page was read.
-
-| Provider | What its own page says about the switch quarter | Read |
-|---|---|---|
-| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | Joining: the prior provider files completed quarters and Gusto files from the quarter that holds the first Gusto check date. Only one provider may file a given quarter; a second filing is rejected. Its example: join May 7, the old provider files Q1, Gusto files Q2. Leaving for a new provider: Gusto refunds the outstanding tax balance, stops future tax payments and filings, and you confirm which quarter the new provider takes over. | [December 6, 2026](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto) (joining); [December 2, 2026](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto) (leaving) |
-| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | Joining mid-quarter: tell the current provider, and make sure it does not file the current quarter's unemployment taxes, because OnPay makes that filing. Its mid-year guide says that mid-quarter the old and new providers each handle part of the tax work, and that filings from earlier in the year belong to the provider used at that time. Leaving: when cancelling you are asked how OnPay is to handle filings for the rest of the tax year. | [December 7, 2026](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay); [guide](https://onpay.com/insights/switch-payroll-software-mid-year-guide/); [leaving](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account) |
-| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | Joining mid-quarter: ask the former provider which tax payments and filings it will still make. Square's blog says to have the old provider refund quarterly taxes collected but not submitted, and a new provider like Square Payroll collects and submits them again. Square files W-2s for all employees paid in the current calendar year. Leaving: not stated in its help article or terms. | [December 7, 2026](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers); [help article](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) |
-| [Justworks](https://payrollswitchguide.com/switch-to-justworks/) | Justworks Payroll, joining mid-quarter: the old provider pays federal and state withholding in full, and Justworks Payroll asks for a wire for FUTA, SUI and other quarterly taxes already collected that quarter. Leaving Justworks Payroll: you decide whether it or the new provider files the current quarter's returns. Justworks PEO files only for its own period of the year; joining mid-quarter in "client reporting" states, it files an amendment to the previous provider's return. | [December 7, 2026](https://help.justworks.com/hc/en-us/articles/25284463361691-Justworks-Payroll-Payroll-History-Reports); [leaving](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll); [PEO](https://help.justworks.com/hc/en-us/articles/58142214527259-Justworks-PEO-End-of-Year-Task-List-2026); [PEO mid-quarter](https://help.justworks.com/hc/en-us/articles/41440944636315-Year-to-Date-YTD-Reports-for-Justworks-PEO-Onboarding) |
-| [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | Joining mid-quarter: confirm how and when the quarter's tax amounts will be remitted. Toast Payroll debits the payroll account for FUTA and SUTA within two weeks of the first payroll; confirming the prior provider has not already remitted them is the customer's job. Once live, cancel the prior provider's tax filing services. Leaving: the last quarter's Form 941 is not addressed. | [December 7, 2026](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding); [FAQs](https://support.toasttab.com/en/article/Toast-Payroll-New-Customer-Onboarding-FAQs); [December 5, 2026](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) (leaving) |
-| [Rippling](https://payrollswitchguide.com/switch-to-rippling/) | Its 2021 switch guide: mid-quarter, tell the previous provider that someone else will file the quarterly taxes and ask it to refund the tax money; Rippling collects the unpaid liabilities and files the next quarterly documents. Its blog says more than one vendor inside a single quarter makes pulling data and filing taxes messier, and to confirm quarter-end filing responsibilities in writing. Leaving: Rippling has no obligation to make further payroll tax filings after termination. | [December 7, 2026](https://go.rippling.com/rs/345-FHM-674/images/IOP_Switch_v01b.pdf); [blog](https://www.rippling.com/blog/essential-guide-switching-payroll-providers); [blog, in writing](https://www.rippling.com/blog/hr-system-switch-survival-guide); [terms](https://app.rippling.com/legal/payroll) |
-| [Paychex](https://payrollswitchguide.com/switch-to-paychex/) | The business files one Form 941 for the whole quarter, so a mid-quarter switch needs extra care; the employer decides which provider files returns for quarters that end before or during the transition. A new Form 8655 makes the new provider the IRS reporting agent from the period written on it; the old provider keeps authority for earlier periods unless revoked. | [December 7, 2026](https://www.paychex.com/articles/payroll-taxes/form-8655) |
-| [Paycom](https://payrollswitchguide.com/switch-to-paycom/) | A switch on a quarter boundary (April 1, July 1, October 1) gives one provider the full quarter; a mid-quarter switch splits filing, and who files the switch-quarter 941 is decided in writing by both providers. Its payroll tax page says Paycom handles quarterly Forms 941 for current clients, including one that starts mid-quarter. | [December 7, 2026](https://www.paycom.com/resources/blog/switching-payroll-companies-checklist/); [tax page](https://www.paycom.com/software/payroll-tax-management/) |
-| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | Its blog guide: decide in writing which provider files the final quarter's 941 and state returns, and avoid overlap; it gives no fixed rule of Patriot's own. Full Service: the customer picks a tax filing start date, and a prior quarter can be back-filed by moving the tax takeover date to the end of that quarter. Leaving Full Service: Patriot files and deposits through the end date you choose. | [December 7, 2026](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/); [help](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service); [leaving](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product) |
-| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. A mid-quarter switch also needs quarter-to-date totals. | [December 7, 2026](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers) |
-| [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/) | The customer decides which company handles tax filings based on timing, and tells both providers. At the end of a quarter, the new provider processes and files the new quarter's taxes. Mid-quarter is not addressed. | [December 7, 2026](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/) |
-| [Remote](https://payrollswitchguide.com/switch-to-remote/) | Its US transition guide (updated about two years before it was read): for mid-year transitions, have the old provider file its final 941/944 and settle pending tax liabilities, and confirm Remote takes over ongoing filings such as Form 941/944 and state unemployment. Which quarter that final return covers is not stated. | [December 7, 2026](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide) |
-| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | Joining: if tax service is authorized in the middle of a quarter, Wave emails about an upcoming payment for taxes due earlier in the quarter. Leaving: the month you cancel decides the last filings. Cancel in April, July or October and Wave completes that month's quarterly payments and filings; cancel in February, March, May, June, August, September, November or December and it files no quarter-end forms. | [December 7, 2026](https://support.waveapps.com/hc/en-us/articles/36229343540756--US-Set-up-payroll-in-Wave); [leaving](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave) |
-| [Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/) | Joining: unpaid tax liabilities from the previous provider's payrolls that fall in an open tax period are debited from the employer and paid to the agencies, automatically 10 days after the first payday. Which provider files the quarter in which the switch happens is not stated. | [December 7, 2026](https://docs.buddypunch.com/en/articles/6602035-what-is-historic-liability-debit); [tax forms](https://docs.buddypunch.com/en/articles/10751367-tax-forms-filed-by-buddy-punch) |
-| [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | Leaving: on termination Paycor is not responsible for further payroll tax deposits or filings; on request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms. Joining: mid-quarter adds complexity to quarterly filings; who files is not stated. | [December 5, 2026](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf) (leaving); [December 7, 2026](https://www.paycor.com/resource-center/articles/switching-payroll-companies/) |
-
-ADP, QuickBooks Payroll, Deel and TriNet are not in this table: the pages read did not say who files the quarter of a switch.
-## If one side is a PEO
-
-A professional employer organization (PEO) may pay wages under its own number. Then the quarter is not one return:
-
-- If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
-
-Which kind of provider files under whose number is on [What is the difference between a payroll provider, a PEO and a CPEO?](https://payrollswitchguide.com/difference-between-a-payroll-provider-a-peo-and-a-cpeo/)
-
-## What providers say they file after a customer leaves
-
-This is the old provider's side of the same question, from each provider's own pages or terms on leaving.
-
-- **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** If you pick 'switching to a new payroll provider': Gusto refunds the outstanding tax balance, stops all future tax payments and filings, and the new provider handles them. You share Gusto's year-to-date reports and confirm which quarter the new provider takes over. Otherwise you choose. Yes: Gusto pays outstanding taxes and files all quarterly and year-end returns, including Form 940, W-2s and 1099s (fees apply). No: Gusto refunds overpaid taxes and you file everything. The choice covers all filings, not some. Gusto files final W-2s and 1099s at the end of the tax year unless you chose otherwise; if not, you file W-2s yourself with the SSA. It does not mark forms as final, so you close tax accounts with each agency. Filing choice can be changed within the same calendar year. Source: [support.gusto.com/article/250327190420853/payroll-tax-res...](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), [support.gusto.com/article/100567434100000/Cancel-your-com...](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 12, 2026.
-- **[ADP](https://payrollswitchguide.com/switch-to-adp/):** A former ADP tax filing client with an agency notice sends it to taxnoticesetup@adp.com; ADP will 'create a tracer and work with the federal, state, or local tax agency on your behalf'. If ADP ends the services, the client at once becomes solely responsible for all third-party payment obligations then or later due, including tax filing penalties and interest. Source: [adp.com/contact-us/support-for-client-administrators](https://www.adp.com/contact-us/support-for-client-administrators), [ngapps.adp.com/apps/run_activation/api/provisioning/runtos](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 12 and 15, 2026.
-- **[Paychex](https://payrollswitchguide.com/switch-to-paychex/):** Payroll: 'If you are no longer a Paychex client, your W-2s will be printed and shipped to you or directly to your employees.' If unsure how they will arrive, call 833-299-0168. The page does not say who files the W-2s with the SSA or who files the quarter's Form 941. Paychex HR PEO only (terms version effective 10/7/2026): after the PEO service ends, Paychex still reports federal employment taxes for wages it issued that year; the client is responsible for everything after. If not active through December 31, Paychex may charge a W-2 fee per W-2 it issues. Source: [paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq), [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9 and 15, 2026.
-- **[QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/):** Full service (Intuit pays and files your taxes): tax liabilities, including annual ones, are paid when Intuit processes the cancelation form; keep the bank account open until they are debited. Year-end filings and W-2s are prepared by Intuit only on request, for $150.00. If your payroll service has you pay or file your own taxes: before cancelling, pay any outstanding tax deposits and file any outstanding annual or quarterly forms yourself. Source: [quickbooks.intuit.com/learn-support/en-us/help-article/pa...](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 9, 2026.
-- **[Rippling](https://payrollswitchguide.com/switch-to-rippling/):** From the effective time of termination of the Payroll Services, Rippling has no obligation to make further payroll tax filings or payments on the customer's behalf. The terms add that Rippling may provide some supplemental Payroll Services associated with account termination; they do not say which, or who prepares the year's W-2s. Source: [app.rippling.com/legal/payroll](https://app.rippling.com/legal/payroll), read December 9, 2026.
-- **[OnPay](https://payrollswitchguide.com/switch-to-onpay/):** You choose when cancelling: the questionnaire asks how you want OnPay to handle payroll filings for the rest of the tax year, including delivering year-end forms, and you confirm you understand your tax responsibilities. The article does not list the choices or any fee. Terms of Service (updated December 3, 2026): if payroll ends before year-end, you may be asked to choose whether and how OnPay makes the remaining filings up to the end date, which can include zero-wage returns and W-2s. OnPay does not file final returns for businesses that are closing. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), [onpay.com/terms-of-service](https://onpay.com/terms-of-service/), read December 9, 2026.
-- **[Justworks](https://payrollswitchguide.com/switch-to-justworks/):** Justworks Payroll files under your company's own EIN, and you decide: whether Justworks Payroll or the new provider produces W-2s and 1099s, files the current quarter's returns and the annual returns, and whether state returns are marked 'final' to close the state accounts. Source: [help.justworks.com/hc/en-us/articles/27740397795611-Trans...](https://help.justworks.com/hc/en-us/articles/27740397795611-Transitioning-from-Justworks-Payroll), read December 12, 2026.
-- **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Not stated: the help article does not say who files the quarter's returns or the year's W-2s after a Square Payroll account is closed. It only says Square Payroll keeps filing taxes while an account is paused. Not stated: the Square Payroll Terms (last updated March 16, 2026) do not say what happens to tax filings after a customer stops using the service. Source: [squareup.com/help/us/en/article/8309-manage-square-subscr...](https://squareup.com/help/us/en/article/8309-manage-square-subscriptions), [squareup.com/us/en/legal/general/payroll](https://squareup.com/us/en/legal/general/payroll), read December 9, 2026.
-- **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Full-Service Payroll: you choose the end date. Patriot files and deposits payroll taxes through that date; cancel before year-end without a December 31 end date and Patriot does not handle year-end filings. Choose 12/31 and it files the fourth quarter and year-end. Patriot may not file W-2s for you, depending on your cancellation date; you generate the forms in the software and handle the filing if Patriot does not. Subscription Agreement (no date shown on the page): if the relationship ends for any reason, Patriot is not responsible for depositing current or future payroll taxes for partial tax periods, or for filing W-2s or other documents for partial tax periods past the termination date. Source: [help.patriotsoftware.com/en/articles/15330032-how-to-canc...](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), [help.patriotsoftware.com/en/articles/16071835-what-happen...](https://help.patriotsoftware.com/en/articles/16071835-what-happens-to-my-data-and-access-after-canceling-my-patriot-software-subscription), [patriotsoftware.com/about/terms](https://www.patriotsoftware.com/about/terms/), read December 9, 2026.
-- **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Not stated: no public SurePayroll page found says who files the quarter's returns or the year's W-2s after a customer cancels. Its switching articles describe leaving a previous provider in general, not leaving SurePayroll. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
-- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Not stated: no public Paylocity page found says who files the quarter's returns or the year's W-2s after a client leaves. The Payroll Services section of the Service Specific Terms (Version 17, October 2026) does not cover it. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
-- **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service, read December 22, 2026, do not say either. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
-- **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Remote PEO (US): when the PEO terms end for any reason, all PEO obligations, including paying wages and providing benefits, revert to the customer, retroactive to the last date the PEO was paid in full. The PEO agrees to cooperate with moving payroll to a new vendor; additional fees may apply. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
-- **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** On termination Paycor is not responsible for further payroll tax deposits or filings, and the client remits all tax and third-party payments from that date. On request, if the client has paid for it and is not in default, Paycor may file outstanding employment tax forms and prepare W-2s. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
-- **[Paycom](https://payrollswitchguide.com/switch-to-paycom/):** For current clients only: Paycom says it handles quarterly Forms 941 and annual Forms 940, including for a client that starts mid-quarter. The page says nothing about who files once a client has left. Paycom's General Terms and Conditions (released April 17, 2026): 'upon termination of Services relating to payroll processing, Client will immediately become responsible for all payroll tax deposits and payroll tax filings (including amendments and refilings) then and thereafter due', with related penalties and interest. A client's own signed agreement can say otherwise. Same General Terms: Paycom 'shall not be required to amend or refile any payroll tax return or payroll tax filing on behalf of Client' once the client stops using Paycom's payroll processing or appoints another provider as its tax agent. Source: [paycom.com/software/payroll-tax-management](https://www.paycom.com/software/payroll-tax-management/), [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 9 and 14, 2026.
-- **[TriNet](https://payrollswitchguide.com/switch-to-trinet/):** TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. HR Platform and HR Plus payroll (not the PEO): TriNet says it is not liable for tax shortfalls, interest or penalties for pay periods after its tax services end, and W-2s are supplied only once fees are paid in full. Who files the last quarter's return is not stated. Source: [trinet.com/faqs](https://www.trinet.com/faqs), [trinet.com/legal/msa](https://www.trinet.com/legal/msa), read December 9, 2026.
-- **[Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/):** Cancelling ends Wave's tax payments and filings, and the month of cancelling decides the last ones. Cancel in January: Wave pays and files what is due by January 31, including the quarterly payments and filings for the year that ended December 31, and refunds taxes due later. Cancel in February, March, May, June, August, September, November or December: Wave pays taxes due by the end of that month and refunds later ones, but does not file quarter-end or year-end forms or close tax accounts. Cancel in April, July or October: it also completes that month's quarterly payments and filings. If the business is closing, final filings (marking wages final, closing IRS and state payroll accounts) are done outside Wave. Source: [support.waveapps.com/hc/en-us/articles/360053213191--US-E...](https://support.waveapps.com/hc/en-us/articles/360053213191--US-Ending-payroll-tax-payments-and-filings-with-Wave), read December 9, 2026.
-- **[Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/):** Toast files only full quarters. A last check date in March, June or September (new provider from April, July or October): Toast does that quarter's filings. A last check date in December: Toast also does the annual filings and W-2s. A switch in the middle of a quarter: collected but unpaid taxes are returned in about 4 to 6 weeks if nothing is outstanding. Business not closing, with a new provider in the same year: Toast will not file or provide W-2s or annual returns. Business closing: Toast files all quarterly and annual returns through year end, provides W-2s, and marks the fourth-quarter filing as final. Toast files the year's W-2s when the customer used Toast Payroll for the full year. If a company ended its Toast Payroll contract during the year and moved elsewhere, the W-2 article says the new provider produces that year's W-2. The last quarter's Form 941 is not addressed. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), [d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast...](https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/payroll/Toast-Payroll-FEIN-Deactivation-and-Removal-Form.pdf), [support.toasttab.com/en/article/Toast-Payroll-Year-End-Ch...](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), read December 7, 15 and 21, 2026.
-- **[Buddy Punch](https://payrollswitchguide.com/switch-to-buddy-punch/):** Not stated directly. The fee schedule implies Buddy Punch files year-end tax returns for a company that ended payroll before year-end, for $300. Who files the remaining quarterly returns after leaving is not stated. Source: [docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 9, 2026.
-
-## Who should not switch now
-
-- An employer that has no written answer from both providers on which one files the Form 941 for the quarter of the switch.
-- An employer that cannot give the provider that will file the pay and tax figures for every payday the other provider ran in that quarter.
-- An employer on the semiweekly deposit schedule that cannot get the old provider's tax liability for each payday of the quarter. The IRS says Schedule B lists it day by day.
-- An employer whose old provider has not said whether it will still file anything once the account is closed.
-- Anyone unsure what a switch does to their own filings: ask your accountant first.
-
-## Quick answers
-
-### Can both payroll providers file a Form 941 for the same quarter?
-
-The IRS instructions say to file Form 941 only once for each quarter. Gusto's page on tax responsibilities when switching, read on December 2, 2026, said only one provider may file a given quarter and that a second filing is rejected.
-
-### Who files Form 941 if I switch payroll providers mid-quarter?
-
-The IRS instructions read on December 2, 2026 do not say: they do not discuss two payroll service providers in one quarter. It is settled between the employer and the two providers, and each provider's own wording is listed on this page. The IRS says using a payroll service provider does not relieve the employer of its duties.
-
-### When is Form 941 due for the quarter of a switch?
-
-Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941). The dates go by the quarter, whichever provider prepares the return. For a switch that starts after January 1, 2027, what each provider says about the first quarter is on [I missed January 1. Can I still switch payroll providers in the first quarter of 2027?](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/)
-
-## Sources
-
-- [IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941)
-- [IRS: Instructions for Schedule B (Form 941)](https://www.irs.gov/instructions/i941sb)
-- [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
-- [IRS: Form 8655, Reporting Agent Authorization (PDF)](https://www.irs.gov/pub/irs-pdf/f8655.pdf)
-- [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.

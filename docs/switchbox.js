@@ -38,8 +38,8 @@
     say.push(days+(days===1?" day":" days")+" from today to "+long(v)+", with "+bd+" business days before it."+(S.h.indexOf(v)>=0?" That day is a bank holiday, so direct deposit does not arrive on it.":""));
     when.appendChild(line(d.createElement("p"),say));
     say=[S.t.length+" of the "+S.k+" providers read here give a switch time that can be counted in days. "];
-    if(!ok.length)say.push("Going by the longest time each one gives, none fits before your date.");
-    else{say.push("Going by the longest time each one gives, "+(ok.length===1?"one fits":ok.length===S.t.length?"all "+ok.length+" fit":ok.length+" fit")+" before your date"+(ok.length>1?", A to Z: ":": "));ok.forEach(function(t,i){if(i)say.push(", ");say.push(t);say.push(" ("+t.d+" days)");});say.push(".");}
+    if(!ok.length)say.push("Going by the longest time each one gives, none of them fits before your date.");
+    else{say.push("Going by the longest time each one gives, "+(ok.length===1?"one of them fits":ok.length===S.t.length?"all "+ok.length+" fit":ok.length+" of them fit")+" before your date"+(ok.length>1?", A to Z: ":": "));ok.forEach(function(t,i){if(i)say.push(", ");say.push(t);say.push(" ("+t.d+" days)");});say.push(".");}
     when.appendChild(line(d.createElement("p"),say));
     goW.setAttribute(H,baseW+"?date="+v+"#planner");
   }

@@ -5,6 +5,7 @@ type: question
 dated: reading
 checked: 2026-12-18
 description: SurePayroll to Gusto, in order: what SurePayroll's own pages say about cancelling and what Gusto's own pages say about switching, with notice, records, history entry and who files the quarter.
+google_noindex: true
 ---
 On {{pday:surepayroll,leaving_how_to_cancel}}, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:surepayroll,leaving_how_to_cancel}}
 

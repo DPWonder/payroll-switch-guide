@@ -17,7 +17,7 @@ Gusto's own pages give two times for the switch: less than seven days on its swi
 |---|---|---|
 | Notice to ADP, for RUN | At least 30 days, in writing | [ADP's RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read {{pday:adp,leaving_how_to_cancel}} |
 | Setup at Gusto, the short figure | Less than seven days; the footnote names a survey of 712 customers from October 2023 | [Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read {{pday:gusto,time_stated}} |
-| Setup at Gusto, day by day | Day 1 kickoff; days 3 to 5 data import; days 7 to 10 setup and test payrolls; day 14 ready | [Gusto's offer page](https://gusto.com/go/limited-time-migration), read {{pday:gusto,time_stated}} |
+| Setup at Gusto, day by day | Day 1 kickoff; days 3 to 5 data import; days 7 to 10 setup and test payrolls; day 14 ready, "Your team gets paid" | [Gusto's offer page](https://gusto.com/go/limited-time-migration), read {{pday:gusto,time_stated}} |
 | Bank check on a new Gusto account | 2 to 3 business days | [Gusto's help page](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026 |
 | Sending a payroll before payday | 4 business days before payday, by 4 PM PT, for most new employers | [Gusto's help page](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), read December 21, 2026 |
 
@@ -38,7 +38,7 @@ For a new Gusto account, by the bank check and lead time in the table above:
 - **Payday on Friday, January 8:** {{jan:8,Gusto}}.
 - **Payday on Friday, January 15:** {{jan:15,Gusto}}.
 
-January 1, 2027 is a bank holiday. These are the last days for two steps only; Gusto's 14-day plan is longer, and if it applies to you the earlier day counts. The same dates for five more providers are in [the January payday table](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+January 1, 2027 is a bank holiday. These are the last days for two steps only. {{jan:whole,Gusto}} The same dates for five more providers are in [the January payday table](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
 
 Everything this site has read from each provider is on [How do I switch to Gusto, and what does it need from my old provider?](/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](/switch-to-adp/). The move in the other direction is on [How do I switch from Gusto to ADP?](/switch-from-gusto-to-adp/).
 
@@ -46,13 +46,13 @@ Everything this site has read from each provider is on [How do I switch to Gusto
 
 The order below puts the two providers' statements together; each step names the page it comes from. It does not say which provider suits a business, and the terms that apply to you are in your own ADP agreement, which this site has not read.
 
-1. **Give ADP written notice early.** ADP's RUN terms (effective February 12, 2026) say either party can end the agreement at any time with at least thirty days' prior written notice; no early termination fee is named, and invoiced fees stay payable ([ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026).
+1. **Give ADP written notice early** ([one to copy or print](/payroll-provider-cancellation-notice/#letter)). ADP's RUN terms (effective February 12, 2026) say either party can end the agreement at any time with at least thirty days' prior written notice; no early termination fee is named, and invoiced fees stay payable ([ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026).
 2. **Pick the quarter Gusto takes over.** Gusto's tax article says you can switch at any time; the old provider files the quarters it finished, Gusto files from the quarter that holds the first Gusto check date, and only one provider may file a given quarter ([Gusto: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 6, 2026).
 3. **Pull two reports from ADP Run while you can still sign in.** Gusto's payroll transfer automation names the ADP Run reports it reads: the Employee Summary PDF and Payroll Details, with separate reports for each quarter. It works only during onboarding and does not set up deductions, contributions or other pay items ([Gusto: payroll transfer automation](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7, 2026). ADP's terms say access to RUN ends when the agreement ends, and Document Vault files can be downloaded for "a limited amount of time" (no number given).
 4. **Set up Gusto while ADP still runs payroll.** Gusto's switching page gives three steps: its step-by-step onboarding, its team's help with benefits, deductions, time off and integrations, then Gusto confirms setup and you run payroll in the next cycle ([Gusto: switch providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026). Gusto's ADP guide says not to run the same live payroll through both providers; a parallel run compares draft calculations only ([Gusto: switching from ADP](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026).
 5. **Settle the taxes of the quarter you switch in.** If you switch in the middle of a quarter, Gusto's tax article says the old provider should refund the state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and Gusto then collects and pays them. ADP's terms do not say who files after a client leaves, and say the client stays responsible for timely filing and payment of payroll taxes.
 
-Not stated on the pages read: how many days ADP takes to answer a written notice, or how long Document Vault files stay downloadable. Ask ADP before you send the notice.
+Not stated on the pages read: how many days ADP takes to answer a written notice, or how long Document Vault files stay downloadable. [The cancellation letter to copy](/payroll-provider-cancellation-notice/#letter) puts the second question to ADP.
 
 ## Worked example: ADP RUN to Gusto for a January 1, 2027 start {#jan1-worked-example}
 

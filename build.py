@@ -3245,6 +3245,8 @@ def page_html(pg, published, modified=None):
         body = _MY_LAST_DAY.sub(lambda m: my_last_day_box(pg["body"], m[1]), body, 1)
     if "<!--records-request-->" in body:
         body = _RECORDS_REQUEST.sub(lambda m: records_request_box(m[1]), body, 1)
+    if "<!--notice-letter-->" in body:
+        body = _NOTICE_LETTER.sub(lambda m: notice_letter_box(m[1]), body, 1)
     if "<!--handoff-->" in body and pg.get("pair"):
         body = body.replace("<!--handoff-->", handoff_req_html(pg, url), 1)
     kind = pg.get("type", "site")
@@ -3524,7 +3526,7 @@ def jan_token(arg):
     if arg == "whole,Gusto":    # on Gusto's January page, after its bank and payroll days
         r = next(x for x in jan_rows() if x[0] == "Gusto")
         left = [(i, d) for i, d in ((i, jan_by(r[3][i], r[9][i], r[9][i][2])) for i in (0, 1)) if d >= str(first_open_day())]
-        return "By the two weeks its offer page shows, " + (f"the whole setup has to start earlier: by {' and by '.join(f'{f(date.fromisoformat(d))} for January {JAN_PAYDAYS[i].day}' for i, d in left)}."
+        return "By the two weeks Gusto's offer page shows, " + (f"the whole setup has to start earlier: by {' and by '.join(f'{f(date.fromisoformat(d))} for January {JAN_PAYDAYS[i].day}' for i, d in left)}."
                                                             if left else "the last day to start the whole setup has passed for both paydays.")
     who, last = "by the times six payroll providers publish", "the last day to start the bank setup"
     four = "by the times four of six payroll providers give"        # for the whole setup; QuickBooks and Square give none
@@ -3804,6 +3806,8 @@ def jan_when(days, first):
     return "passed" if not ok else f(ok[0]) if ok[0] == ok[-1] else f"{f(ok[0])} to {ok[-1].day if ok[0].month == ok[-1].month else f(ok[-1])}"
 
 
+# Under SurePayroll's button (owner, 2026-12-23): a reader who was leaving Paychex nearly picked it without knowing. check.py holds it to the reading of Paychex's home page.
+SURE_IS_PAYCHEX = '<span class="ref-note">SurePayroll belongs to <a class="tx" href="https://www.paychex.com/" rel="noopener">Paychex</a>.</span>'
 JAN_GO = "when-to-switch-payroll-to-start-january-1"     # the one page whose box also has a way out per provider: the January button leads here
 
 
@@ -3816,7 +3820,8 @@ def jan_go(name):
                  else ("noopener", "Not a paid link."))
     return (f'<tr class="jb-o"><td colspan="3"><a href="{html.escape(c["url"])}" rel="{rel}" target="_blank" data-out="{c["key"]}" data-pos="january">'
             f'Go to {JAN_PLAN[name][0]}{" (referral link)" if c["sponsored"] else ""}</a> <span class="ref-note">{note}</span>'
-            + ('<span class="ref-note">Its three free months are a separate offer: <a class="tx" href="#jb-free">see below</a>.</span>' if c["sponsored"] and referee_limit(p["slug"]) else "") + '</td></tr>')
+            + ('<span class="ref-note">Its three free months are a separate offer: <a class="tx" href="#jb-free">see below</a>.</span>' if c["sponsored"] and referee_limit(p["slug"]) else "")
+            + (SURE_IS_PAYCHEX if p["slug"] == "surepayroll" else "") + '</td></tr>')
 
 
 def jan_offers():
@@ -3844,7 +3849,7 @@ def january_box(full, slug=""):
         go = {JAN_PLAN[k][0]: jan_go(k) for k in JAN_PLAN} if slug == JAN_GO else {}
         deal = jan_offers() if slug == "offers" else {}       # no partner link stands on that page
         early = ("" if first > "2027-01-01" or slug == JAN_PAGE else          # paid every Friday: "nothing says who pays my people that day" (a test reader, 2026-12-22); the other page has it in its list
-                 f'<p class="jb-y">Paid on Friday, January 1, too? By the same count it is too late for that payday at all six, so that pay stays with the company you have now. <a href="{BASE}payroll-year-end-checklist/#last-day-2026-payroll">Its last day to send payroll for money on December 31</a>.</p>')
+                 f'<p class="jb-y">Paid on Friday, January 1, too? It is a bank holiday, and by the same count too late at all six, so that pay stays with your present company. <a href="{BASE}payroll-year-end-checklist/#last-day-2026-payroll">That company\'s last day to send payroll for money on December 31.</a></p>')
         box = (f'<section class="jb{" jb--o" if go else ""}" id="your-january" aria-label="The day to start by, the whole setup and the listed price, by provider">'
                '<div class="jb-f" id="jb-f" hidden><fieldset><legend>First payday</legend>'
                + "".join(f'<button type="button" value="{k}" aria-pressed="{"true" if k == i else "false"}">{d}</button>' for k, d in enumerate(days))
@@ -4041,7 +4046,7 @@ FIRST_YEAR = {   # slug: months paid in full out of the first 12, dollars on top
     "patriot": (9.5, 0, "30 days free, then half price for 3 months", "no end date given", None, "current_offer", ("30 days free + 50% off for 3 months", "Full Service $18.50/mo plus $2.50")),
     "quickbooks-payroll": (9, 3, "$1 a month for 3 months, counted with no fee per person, as its offer terms say (its plan card shows $7 a person a month)", "on the monthly plan; ends by February 8, 2027 at the latest", "2027-02-08", "current_offer", ("$1 a month for 3 months, with no per-employee fee", "by February 8, 2027 at the latest")),
     "square-payroll": (12, 0, "no offer shown", "", None, "current_offer", ("no free months, discount, waived fee or credit",)),
-    "surepayroll": (6, 0, "9 free months over 18, 6 of them in the first 12", "agreement signed by December 31, 2026, account open for 18 months", "2026-12-31", "current_offer", ("months 1, 3, 5, 7, 9, 11, 13, 15 and 17", "between December 1 and December 31, 2026", "active account for 18 consecutive months")),
+    "surepayroll": (6, 0, "9 months free, every other month for 18 months: 6 of them in the first 12", "agreement signed by December 31, 2026, account kept for 18 months", "2026-12-31", "current_offer", ("months 1, 3, 5, 7, 9, 11, 13, 15 and 17", "between December 1 and December 31, 2026", "active account for 18 consecutive months")),
     "wave-payroll": (11, 0, "up to 30 days free", "from the first payroll; no end date given", None, "current_offer", ("free for 30 days",)),
 }
 FIRST_QUOTE = (   # the reader's own amount: the name in the list, the name of its row, months paid in full, words under it, last day, slug and field of the reading, words it must hold
@@ -4270,34 +4275,120 @@ PAY_CALENDAR_JS = (
 _RECORDS_REQUEST = re.compile(r"<!--records-request-->(.*?)<!--/records-request-->\n*", re.S)
 
 
+# Without a day typed in, the request must not name a last payday either: the cancellation letter says that a last payday named in writing stops payroll (2026-12-23).
+REQUEST_NO_DAY = "We will name our last payday with you separately."
+
+
+def letter_gaps(what, letter, gaps):
+    """The words of a letter that the box fills in, each found exactly as often as it should stand there (once, unless a number says otherwise)."""
+    for word, key, *times in gaps:
+        said = letter if word in letter else letter.replace("&#x27;", "'").replace("’", "'")
+        if said.count(word) != (times or [1])[0]:
+            raise SystemExit(f"{what}: {word} must stand in the letter exactly {(times or [1])[0]} time(s)")
+        letter = said.replace(word, f'<span data-rr="{key}">{word}</span>')
+    return letter
+
+
 def records_request_box(letter):
-    for word, key in (("[payroll company]", "c"), ("[date]", "d"), ("[year]", "y"), ("[your business]", "b")):
-        if letter.count(word) != 1:
-            raise SystemExit(f"records request: {word} must stand in the letter exactly once")
-        letter = letter.replace(word, f'<span data-rr="{key}">{word}</span>')
+    letter = letter_gaps("records request", letter, (("[payroll company]", "c"), ("[today's date]", "a"), (REQUEST_NO_DAY, "d"), ("[year]", "y"), ("[the same year]", "w"), ("[your business]", "b")))
     return ('<section class="jb rr" id="records-request" aria-label="Request to your old payroll company">'
-            '<div class="jb-f" id="rr-f" hidden><p><label for="rr-c">Payroll company you are leaving</label><input id="rr-c" type="text" maxlength="60" autocomplete="off"></p>'
-            '<p><label for="rr-d">Last payday with them</label><input id="rr-d" type="date"></p>'
-            '<p><label for="rr-b">Your business</label><input id="rr-b" type="text" maxlength="80" autocomplete="off"></p></div>'
+            '<div class="jb-f" id="rr-f" hidden><p><label for="rr-c">Payroll company you are leaving</label><input id="rr-c" type="text" maxlength="60"></p>'
+            '<p><label for="rr-d">Last payday with them (leave empty until the new company has confirmed its first one)</label><input id="rr-d" type="date"></p>'
+            '<p><label for="rr-b">Your business</label><input id="rr-b" type="text" maxlength="80" autocomplete="organization"></p></div>'
             f'<div class="rr-l" id="rr-l">{letter.strip()}</div>'
             '<p class="pc-b" id="rr-k" hidden><button type="button" id="rr-y">Copy the request</button><button type="button" id="rr-p">Print</button><span id="rr-s" role="status" aria-live="polite"></span></p>'
             '<p class="jb-s">What you type stays in your browser. Information, not legal advice.</p></section>\n'
-            f"<script>{RECORDS_REQUEST_JS}</script>\n")
+            "<script>" + letter_js("request", "Copied. Paste it into an email.", ("rr-c", "rr-d", "rr-b"), RECORDS_REQUEST_DRAW) + "</script>\n")
 
 
-RECORDS_REQUEST_JS = (
-    '(function(){var d=document,g=function(i){return d.getElementById(i)},L=g("rr-l"),S=g("rr-s"),W={};if(!L)return;'
-    '[].forEach.call(L.querySelectorAll("[data-rr]"),function(x){W[x.getAttribute("data-rr")]=[x,x.textContent]});'
-    'var M=["January","February","March","April","May","June","July","August","September","October","November","December"];'
-    'function put(k,v){W[k][0].textContent=v||W[k][1]}'
-    'function draw(){var m=/^(\\d{4})-(\\d\\d)-(\\d\\d)$/.exec(g("rr-d").value);put("c",g("rr-c").value.trim());put("b",g("rr-b").value.trim());put("d",m&&M[m[2]-1]+" "+ +m[3]+", "+m[1]);put("y",m&&m[1]);S.textContent=""}'
+# Both letters share one script. @VARS@ and @DRAW@ are what each fills in; the company comes from the page the reader comes from, if that page names one
+# (a reader came from the ADP page and found the box for the company empty, 2026-12-23).
+LETTER_JS = (
+    '(function(){var d=document,g=function(i){return d.getElementById(i)},L=g("rr-l"),S=g("rr-s"),X=g("rr-c"),W={};if(!L)return;'
+    '[].forEach.call(L.querySelectorAll("[data-rr]"),function(x){var k=x.getAttribute("data-rr");(W[k]=W[k]||[]).push([x,x.textContent])});'
+    'var M=["January","February","March","April","May","June","July","August","September","October","November","December"],C=@NAMES@,'
+    'r=/^https?:\\/\\/([^\\/]+)\\/(?:cancel|switch-from)-([a-z-]+?)(?:-payroll|-to-[a-z-]+)\\/(?:[?#]|$)/.exec(d.referrer||"");'
+    'if(r&&r[1]===location.host&&!X.value)X.value=C[r[2].replace(/-(payroll|software)$/,"")]||"";'
+    'function put(k,v){W[k].forEach(function(x){x[0].textContent=v||x[1]})}'
+    'function say(v){var m=/^(\\d{4})-(\\d\\d)-(\\d\\d)$/.exec(v);return m&&M[m[2]-1]+" "+ +m[3]+", "+m[1]}'
+    'function years(s,z){var y=+s.slice(0,4),lo=s.slice(5,7)==="01"?y-1:y,hi=+(z||s).slice(0,4);if(!y)return"";if(hi<lo)lo=hi;return lo===hi?""+hi:lo+(hi-lo>1?" to ":" and ")+hi}'      # the years whose returns and W-2s are still open: from the day the letter is sent (in January last year's too) to its last payday
+    '@VARS@function draw(){@DRAW@S.textContent=""}'
     'function tell(k){if(typeof window.gtag==="function")window.gtag("event",k)}'
     'function text(){return[].map.call(L.children,function(x){return/^[OU]L$/.test(x.tagName)?[].map.call(x.children,function(y,i){return(x.tagName==="OL"?i+1+". ":"- ")+y.textContent.trim()}).join("\\n"):x.textContent.trim()}).join("\\n\\n")+"\\n"}'
-    'function done(ok){S.textContent=ok?"Copied. Paste it into an email.":"Your browser did not allow it: select the text and copy it.";if(ok)tell("request_copied")}'
+    'function done(ok){S.textContent=ok?"@DONE@"+(text().indexOf("[")<0?"":" Still to fill in: the words in [brackets]."):"Your browser did not allow it: select the text and copy it.";if(ok)tell("@EV@_copied")}'
     'function old(){var v=d.createElement("textarea"),ok=false;v.value=text();v.style.cssText="position:absolute;left:-9999px;top:"+window.pageYOffset+"px";d.body.appendChild(v);v.select();try{ok=d.execCommand("copy")}catch(_){}v.remove();done(ok)}'
     'g("rr-y").addEventListener("click",function(){var c=navigator.clipboard;c&&c.writeText?c.writeText(text()).then(function(){done(true)},old):old()});'
-    'g("rr-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("rrp");window.addEventListener("afterprint",function f(){c.remove("rrp");window.removeEventListener("afterprint",f)});tell("request_printed");window.print()});'
-    '["rr-c","rr-d","rr-b"].forEach(function(i){g(i).addEventListener("input",draw)});g("rr-f").hidden=g("rr-k").hidden=false;draw();addEventListener("pageshow",draw)})();')
+    'g("rr-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("rrp");window.addEventListener("afterprint",function f(){c.remove("rrp");window.removeEventListener("afterprint",f)});tell("@EV@_printed");window.print()});'
+    '[@FIELDS@].forEach(function(i){g(i).addEventListener("input",draw)});g("rr-f").hidden=g("rr-k").hidden=false;draw();addEventListener("pageshow",draw)})();')
+
+
+def letter_js(ev, done, fields, draw, vars_=""):
+    names = {re.sub("-(payroll|software)$", "", p["slug"]): p["name"] for p in PROVIDERS}
+    return (LETTER_JS.replace("@VARS@", vars_).replace("@DRAW@", draw).replace("@DONE@", done).replace("@EV@", ev)
+            .replace("@FIELDS@", ",".join(f'"{x}"' for x in fields)).replace("@NAMES@", json.dumps(names, separators=(",", ":"))))
+
+
+RECORDS_REQUEST_DRAW = ('var v=g("rr-d").value,k=new Date(),q=new Date(k-k.getTimezoneOffset()*6e4).toISOString().slice(0,10);put("c",X.value.trim());put("a",say(q));put("b",g("rr-b").value.trim());'
+                        'put("d",say(v)&&"Our last payday with you is "+say(v)+".");put("y",years(q,v)+(v?"":", and for every later payday you run"));put("w",years(q,v||new Date(Date.parse(q)+2592e6).toISOString().slice(0,10)));')
+
+
+# The notice itself, to copy or print (owner, 2026-12-23): two readers knew after five minutes that ADP and Paychex ask for 30 days and had nothing to send. It stands
+# under the table of notice periods; the day it names is counted from that table's own days and from the day typed above it, so no term is written twice.
+_NOTICE_LETTER = re.compile(r"<!--notice-letter-->(.*?)<!--/notice-letter-->\n*", re.S)
+# How a company is ended when a letter and a number of days is not all of it: slug: (words its newest reading must hold, the line over the letter; "@" = a link to its cancel page).
+LETTER_HOW = {**{s: (w, "By its own pages, {} is cancelled inside the account, not by letter" + ({"gusto": " (by your accountant, if it is billed through one)", "quickbooks-payroll": " (by your accountant, if you bought it through one)"}[s] if s in ("gusto", "quickbooks-payroll") else ", and the whole account ends" if s == "buddy-punch" else "") + ": @.") for s, w in {
+    "buddy-punch": "Settings > Billing", "gusto": "Plan & billing > Cancel account", "onpay": "In the account", "patriot": "In the account",
+    "quickbooks-payroll": "Settings > Subscriptions and billing", "square-payroll": "In Square Dashboard", "wave-payroll": "Business settings"}.items()},
+    "adp": ("RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days", "That is the rule in ADP's RUN terms; another ADP service can have its own."),
+    "deel": ("Organization Settings > Security > Close Account", "By its own pages, a Deel account is closed inside the account or by email; nothing is said about ending payroll alone: @."),
+    "justworks": ("email support@payroll.justworks.com", "By its own pages, Justworks Payroll is cancelled by email: @."),
+    "paychex": ("Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term", "A Paychex HR PEO agreement runs to the last day of its term instead."),
+    "paycom": ("They mention an early termination fee", "Its report says this of many clients. Its terms speak of a fee for ending before the term is over, and let Paycom end at once if you stop using only Paycom for payroll."),
+    "paycor": ("account closure form guide", "Paycor's terms send you to its own form guide for this: @."),
+    "remote": ("90 days' prior written notice for Payroll Services", "That is the rule for Payroll Services."),
+    "rippling": ("at least thirty (30) days before the term ends", "At {} the days count back from the end of your contract term: type its last day above the table, and the line under the table gives the last day for the notice. Your own agreement decides."),
+    "toast-payroll": ("deactivation form must reach Toast before the last day of the quarter of the final payroll", "By its own pages, {} is ended with a form of its own, due before the last day of the quarter of your final payroll: @."),
+    "trinet": ("at least 30 days before the monthly or annual renewal date", "At {}'s HR Platform the days count back from the end of your term: type its last day above the table, and the line under the table gives the last day for the notice. For its PEO service your agreement has it."),
+}
+
+
+# Without a last payday the letter must never stop payroll: with "run no payroll for a later payday" in it a company not yet set up elsewhere would have left seven
+# people unpaid (a reader in the part of a bookkeeper, 2026-12-23). check.py holds this sentence in the built page.
+NOTICE_GOES_ON = "Please run our payroll as usual until the service ends, or until an earlier last payday we name in writing."
+
+
+def notice_letter_box(letter):
+    letter = letter_gaps("cancellation letter", letter, (("[payroll company]", "c"), ("[today's date]", "a"), ("the first day our agreement allows", "e"), (NOTICE_GOES_ON, "d"), ("[a day two weeks from now]", "f"),
+                                                         ("[year]", "y"), ("[your business]", "b"), (", client number [client number]", "n")))
+    how = {}
+    for slug, (words, line) in LETTER_HOW.items():
+        if not any(words in r["value"] for r in rows(slug, "leaving_how_to_cancel") + rows(slug, "leaving_notice_or_fees")):
+            raise SystemExit(f"cancellation letter: {slug}'s newest cancel steps no longer say '{words}'; look how it is ended now")
+        key = re.sub("-(payroll|software)$", "", slug)
+        how[key.split("-")[0]] = [line.replace("{}", next(p["name"] for p in PROVIDERS if p["slug"] == slug)), f"/cancel-{key}-payroll/"]
+    draw = ('var c=X.value.trim(),n=g("rr-n").value.trim(),z=g("rr-d").value,k=days(),q=ends(k);if(!own)e.value=q;'
+            'put("c",c);put("a",say(a.value));put("e",say(e.value)&&say(e.value)+", or on the first later day our agreement allows");put("d",say(z)&&"The last payday you run for us is "+say(z)+". Please run no payroll for a later payday.");'
+            'put("f",say(ends(14)));put("y",years(a.value,z||e.value||ends(30)));put("b",g("rr-b").value.trim());W.n[0][0].textContent=n?", client number "+n:"";'
+            'var h=I[who()]||[""],s=q?"At least "+k+" days, by the table above: notice on "+say(a.value)+" runs until "+say(q)+". ":"";'
+            's=(s+h[0]).trim();if(q)s+=" Your own agreement decides.";if(c&&!s)s="The table above has no number of days for this company. Look under \\u201cNotice periods named on the providers\\u2019 own pages\\u201d below, and in your agreement.";if(own&&q&&e.value<q)s+=" The day you typed comes before those days are over.";if(say(z))s+=" Every payday after "+say(z)+" has to run at the new company.";if(z&&e.value&&z>e.value)s+=" The last payday you typed is after the day the service ends.";'
+            'H.textContent="";s.split("@").forEach(function(x,i){if(i){var u=d.createElement("a");u.href=h[1];u.className="tx";u.textContent="its steps";H.appendChild(u)}H.appendChild(d.createTextNode(x))});')
+    return ('<section class="jb rr" id="notice-letter" aria-label="Cancellation letter to your payroll company">'
+            '<div class="jb-f" id="rr-f" hidden><p><label for="rr-c">Payroll company you are leaving</label><input id="rr-c" type="text" maxlength="60"></p>'
+            '<p><label for="rr-d">Last payday with them (leave empty until the new company has confirmed its first one)</label><input id="rr-d" type="date"></p>'
+            '<p><label for="rr-e">Day the service ends</label><input id="rr-e" type="date"></p>'
+            '<p><label for="rr-b">Your business</label><input id="rr-b" type="text" maxlength="80" autocomplete="organization"></p>'
+            '<p><label for="rr-n">Client number, if you have one</label><input id="rr-n" type="text" maxlength="40" autocomplete="off"></p></div>'
+            '<p class="jb-a" id="rr-h" aria-live="polite"></p>'
+            f'<div class="rr-l" id="rr-l">{letter.strip()}</div>'
+            '<p class="pc-b" id="rr-k" hidden><button type="button" id="rr-y">Copy the letter</button><button type="button" id="rr-p">Print</button><span id="rr-s" role="status" aria-live="polite"></span></p>'
+            '<p class="jb-s">What you type stays in your browser. Information, not legal advice.</p></section>\n'
+            "<script>" + letter_js("notice", "Copied.", ("rr-c", "rr-d", "rr-b", "rr-n"), draw,
+                                   f'var a=g("nb-d"),T=g("nb-t").querySelector("table"),e=g("rr-e"),H=g("rr-h"),I={json.dumps(how, separators=(",", ":"))},own=false;'
+                                   'function who(){var w=X.value.trim().toLowerCase().split(/[^a-z]/)[0];return w==="intuit"?"quickbooks":w}'
+                                   'function days(){var l=who(),k=0;[].forEach.call(T.tBodies[0].rows,function(r){if(l&&l===r.cells[0].textContent.toLowerCase().split(/[ (]/)[0])k=parseInt(r.cells[1].textContent,10)});return k}'
+                                   'function ends(k){return k&&say(a.value)?new Date(Date.parse(a.value)+k*864e5).toISOString().slice(0,10):""}'
+                                   'e.addEventListener("input",function(){own=!!e.value;draw()});a.addEventListener("input",draw);'
+                                   'addEventListener("pageshow",function(){own=!!e.value&&e.value!==ends(days())});') + "</script>\n")      # after Back: a day the reader typed stays
 
 
 # One paycheck in 2026 next to 2027 (owner, 2026-12-22): "2027 w4" is typed 1,263 times a week at Bing, 162 a month before; the W-4 on file stays, but the
@@ -4640,7 +4731,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:button|records-request|planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:button|records-request|notice-letter|planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

@@ -25,7 +25,7 @@ In short: Paychex's 2026 annual report says its service agreements can generally
 4. **Set up RUN while Paychex still runs payroll.** ADP's switching page gives three steps: share a few details and ADP tells you which forms and documents to provide, implementation experts guide you through the transition, then ADP confirms you are ready ([ADP: switching to ADP](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp), read December 7, 2026). The same page says most businesses can switch in a few days.
 5. **Close out the taxes of the switch quarter.** Paychex's article lists confirming the old provider's final deposits in EFTPS and signing a new Form 8655 naming the new provider. ADP's switching pages do not say who files W-2s or quarterly forms for the part of the year before the switch ([ADP: switching to RUN](https://www.adp.com/knowledge/products/run/implementation/switching-to-run), read December 7, 2026).
 
-Not stated on the pages read: how many days Paychex takes to act on a notice, how long Paychex Flex records stay reachable after the service ends, or which Paychex report ADP prefers. Ask both before you give notice.
+Not stated on the pages read: how many days Paychex takes to act on a notice, how long Paychex Flex records stay reachable after the service ends, or which Paychex report ADP prefers. [The cancellation letter to copy](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter) asks Paychex about the records; the report is a question for ADP.
 
 ## The switch from Paychex to ADP in order, from their own pages
 

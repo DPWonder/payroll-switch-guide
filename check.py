@@ -911,10 +911,17 @@ if "--built" in sys.argv:
                 if ([m for *_, m in them] != [build.money(b + e * n) for b, e in got["e"]] or who in [slugs.get(u) for u, _, _ in them] or len(them) != len(build.BILL_NAMES) - (who in build.BILL_NAMES)
                         or [x[1].lower() for x in them] != sorted(x[1].lower() for x in them) or not all(said_(slugs[u], b, e) for (u, _, _), (b, e) in zip(them, got["e"]))):
                     problems.append(f"{p['slug']}: the other providers in the bill box are not A to Z, not complete, or differ from their own readings")
-        if "<!--records-request-->" in p["body"]:         # the request to the old payroll company: one box, its four gaps, no partner link in it
+        if "<!--records-request-->" in p["body"]:         # the request to the old payroll company: one box, its gaps, no last payday named until one is typed, no partner link in it
             box = re.findall(r'<section class="jb rr" id="records-request".*?</section>', (docs / p["slug"] / "index.html").read_text(), re.S)
-            if len(box) != 1 or sorted(re.findall(r'data-rr="(\w)"', box[0])) != ["b", "c", "d", "y"] or "data-out" in box[0] or "does not give, change or withdraw any notice of cancellation" not in box[0]:
+            if len(box) != 1 or sorted(re.findall(r'data-rr="(\w)"', box[0])) != ["a", "b", "c", "d", "w", "y"] or build.REQUEST_NO_DAY not in box[0] or "data-out" in box[0] or "does not give, change or withdraw any notice of cancellation" not in box[0]:
                 problems.append(f"/{p['slug']}/: the request to the old payroll company is missing, doubled, or lost a gap or its last sentence")
+        if "<!--notice-letter-->" in p["body"]:           # the cancellation notice: one box, its eight gaps, the sentences a sender needs, under the table its days come from; no partner link in it
+            h = (docs / p["slug"] / "index.html").read_text()
+            box = re.findall(r'<section class="jb rr" id="notice-letter".*?</section>', h, re.S)
+            if (len(box) != 1 or sorted(re.findall(r'data-rr="(\w)"', box[0])) != ["a", "b", "c", "d", "e", "f", "n", "y"] or "data-out" in box[0] or "sponsored" in box[0]
+                    or any(x not in re.sub(r"<[^>]+>", "", box[0]) for x in ("This is our written notice: we are moving our payroll to another company, and our business goes on.", "without a charge for ending early. If our agreement for payroll has a term, we do not renew it.", build.NOTICE_GOES_ON, "that you deposit the payroll taxes for every payday you run", "What you type stays in your browser. Information, not legal advice."))
+                    or not 0 < h.find('id="nb-t"') < h.find('id="notice-letter"')):
+                problems.append(f"/{p['slug']}/: the cancellation notice is missing, doubled, lost a gap or a sentence, or no longer stands under the table of notice periods")
         if "<!--pay-calendar-->" in p["body"]:            # the 2027 payday calendar: every day in it worked out again here, by another road than build.py's
             import calendar as _cal
             url_ = f"/{p['slug']}/"
@@ -1119,6 +1126,9 @@ if "--built" in sys.argv:
                         or any(("sponsored" in rel) != paid(k) or ("(referral link)" in words) != paid(k) or ("may pay this site a fee" in note) != paid(k)
                                or (note == "Not a paid link.") == paid(k) or (paid(k) and build.html.unescape(url) != build.LINKS[k]["url"]) for url, rel, k, words, note in go)):
                     problems.append(f"{p['slug']}: a provider's link in the January box is missing, out of order or says the wrong kind")
+                owned = [r["value"] for r in csv.DictReader((ROOT / "research" / "providers" / "paychex.csv").open(encoding="utf-8")) if r["field"] == "other_switching_note" and "SurePayroll" in r["value"]]
+                if box.group(0).count("SurePayroll belongs to ") != 1 or not owned or "subsidiary" not in owned[-1]:
+                    problems.append(f"{p['slug']}: the line on who owns SurePayroll is missing or no reading of Paychex's own pages holds it")
             elif go:
                 problems.append(f"{p['slug']}: the January box has provider links; only {build.JAN_GO} may")
             if not box or f"<!--{mark}-->" in h or ("sponsored" in box.group(0) and p["slug"] != build.JAN_GO) or 'id="jb-n"' not in box.group(0):

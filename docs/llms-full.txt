@@ -1399,7 +1399,7 @@ ADP's client support page gives no cancel steps. For former clients: 'For any ot
 
 The RUN terms say nothing against it, and the guide of another payroll company, Gusto, closes the old account only after the first payroll at the new one ([its switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026). Notice given on December 23, 2026 runs to January 22, 2027; nothing in those terms stops a new company from paying your people before that. For a 30-day period in which no payroll was run, ADP may charge maintenance fees; no amount is given, and the terms exempt "digital purchasers of online payroll subscriptions", so ask ADP whether that is you.
 
-**What can go to ADP today?** A written notice with its date, your client ID and the last payday ADP is to run. Ask in it who prepares the 2026 W-2s: the RUN terms do not say. They name no address for the notice either, so that is a question for ADP's support ([its phone lines by region](#how-adp-says-to-cancel)). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request); that page is not a notice.
+**What can go to ADP today?** A written notice: [here is a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). It has today's date and the day the 30 days run out, and asks for payroll as usual until you name the last payday; leave that empty until the new company has confirmed its first one. It also asks which W-2s ADP prepares, which the RUN terms do not say. They name no address for a notice either; that is a question for ADP's support ([its phone lines by region](#how-adp-says-to-cancel)). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request).
 
 Each line below is dated and links the ADP page it came from; where a page was silent or could not be read, this page says so. Your own ADP agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -2117,6 +2117,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-onpay-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, OnPay's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): In the account: Company > My Company > Manage Account, pick the option to change the Payroll Essentials base plan, answer a questionnaire (why, and how the rest of the year's filings are handled), then Submit Change Request. The article says this cannot be undone. Source: [help.onpay.com/hc/en-us/articles/58966067377819-Manage-yo...](https://help.onpay.com/hc/en-us/articles/58966067377819-Manage-your-company-account), read December 9, 2026.
 
@@ -2177,7 +2178,7 @@ Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](
 
 Each line repeats a reading above.
 
-- OnPay's terms ask for written notice. The length is under "Notice and fees OnPay states" above.
+- OnPay's terms name no notice period: the customer can cancel the account at any time from within OnPay.
 - OnPay's article said the change request cannot be undone once it is submitted.
 - The questionnaire asks how OnPay is to handle payroll filings for the rest of the tax year, including year-end forms. The article did not list the choices or any fee.
 - OnPay's billing article said the per-worker fee looks back at pay runs in the previous billing period, and did not say whether a last charge follows cancellation.
@@ -2401,13 +2402,15 @@ Paychex payroll can generally be ended with 30 days' notice: Paychex's 2026 annu
 
 Paychex's payroll agreement is not on a public page, so look in yours for a rule against it. The guide of another payroll company, Gusto, closes the old account only after the first payroll at the new one ([its switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026). Whether Paychex bills until the notice ends is in your agreement.
 
-**What can go to Paychex today?** A notice with its date and the last payday Paychex is to run, in the form your agreement asks for. Paychex's public pages name no form and no address for it. The support line for payroll clients is 877-PAYCHEX (877-729-2439). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request); that page is not a notice.
+**What can go to Paychex today?** A notice, in the form your agreement asks for: [here is a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). It has today's date and the day the 30 days run out, and asks for payroll as usual until you name the last payday; leave that empty until the new company has confirmed its first one. Paychex's public pages name no form and no address for it; the support line for payroll clients is 877-PAYCHEX (877-729-2439). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request).
+
+One of the six companies in the table behind the next button, SurePayroll, belongs to Paychex: Paychex's [home page](https://www.paychex.com/), read December 12, 2026, calls it a subsidiary.
 
 Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
 Paychex's public pages did not give steps for cancelling Paychex payroll. On December 15, 2026, they did give the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and said a former client's W-2s are printed and shipped to the employer or to its employees. The payroll service agreement itself was not found on a public page. Two of the readings below are about Paychex HR PEO only, which is a different service. For a payroll customer, the terms are in its own Paychex service agreement, and that is the document to read.
 
-Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), [How do I switch to ADP?](https://payrollswitchguide.com/switch-to-adp/), [How do I switch to QuickBooks Payroll?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), [How do I switch to OnPay?](https://payrollswitchguide.com/switch-to-onpay/), [How do I switch to Paylocity?](https://payrollswitchguide.com/switch-to-paylocity/). SurePayroll belongs to Paychex: Paychex's [home page](https://www.paychex.com/), read December 12, 2026, calls it a subsidiary.
+Switching to Paychex: [How do I switch to Paychex, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paychex/). Paychex's price, with the day it was read: [How much does Paychex cost per month?](https://payrollswitchguide.com/paychex-payroll-cost/). Moves from Paychex to a named provider are on: [How do I switch from Paychex to Gusto?](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), [How do I switch to ADP?](https://payrollswitchguide.com/switch-to-adp/), [How do I switch to QuickBooks Payroll?](https://payrollswitchguide.com/switch-to-quickbooks-payroll/), [How do I switch from Paychex to Rippling?](https://payrollswitchguide.com/switch-from-paychex-to-rippling/), [How do I switch to OnPay?](https://payrollswitchguide.com/switch-to-onpay/), [How do I switch to Paylocity?](https://payrollswitchguide.com/switch-to-paylocity/).
 
 ## What is the last day to run payroll in Paychex Flex for 2026?
 
@@ -2565,7 +2568,7 @@ Updated: 2026-12-23
 
 On December 9, 2026, Paycom's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
-**Can a new company start before the notice is over?** Look in your signed agreement first. Paycom's General Terms let Paycom end the agreement at once if you stop using only Paycom for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026). After that the tax deposits and filings are yours, and looking up your old records costs an extra fee. [A one-page request for those records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request) can go out before the first payroll at the new company.
+**Can a new company start before the notice is over?** Look in your signed agreement first. Paycom's General Terms let Paycom end the agreement at once if you stop using only Paycom for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026). After that the tax deposits and filings are yours, and looking up your old records costs an extra fee. [A one-page request for those records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request) can go out before the first payroll at the new company, and so can [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter).
 
 Each line below is dated and links the Paycom page it came from; where a page was silent or could not be read, this page says so. Your own Paycom agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -2702,6 +2705,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-paycor-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Paycor's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): General Terms and Conditions (effective May 2025): either side may end all or part of the services at any time with sixty (60) days advance written notice. The client gives its notice by following Paycor's account closure form guide in its support centre. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
@@ -2725,7 +2729,7 @@ General Terms (effective May 2025): sixty (60) days advance written notice, unle
 
 If a client ends, or never starts, a purchased service, Paycor may re-price the service at its then-current standard pricing. Uncommitted client funds are returned within thirty (30) days of termination, less amounts owed to Paycor. Source: [paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_...](https://www.paycor.com/wp-content/uploads/2025/05/PaycorGeneralTerms_May2025-protected-updated.pdf), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), with [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Paycor
 
@@ -2839,6 +2843,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-paylocity-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, this is what Paylocity's own public pages gave on how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Not stated: no public Paylocity page was found with steps for ending its payroll service. Its Service Specific Terms say termination is governed by the Subscription Services Agreement, which was not found on a public page. Source: [paylocity.com/terms-and-conditions](https://www.paylocity.com/terms-and-conditions/), read December 9, 2026.
 
@@ -2858,7 +2863,7 @@ Service Specific Terms (Version 17, October 2026) list an 'Extended Access' fee:
 
 Service Specific Terms (Version 17, October 2026): if the agreement or Payroll Services are ending, Paylocity may switch off On-Demand Pay at any time in the 90 days before the end date. Leased timekeeping equipment goes back at the client's cost. The notice period itself is not in this document. Source: [paylocity.com/content/dam/paylocity/media/other/po-terms-...](https://www.paylocity.com/content/dam/paylocity/media/other/po-terms---cond/pcty-additional-service-terms-online.pdf/), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), with [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Paylocity
 
@@ -3136,6 +3141,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-remote-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Remote's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Terms of Service (last updated August 3, 2026), Payroll Services: either side may end Payroll Services at any time with at least 90 days' prior written notice. The General Terms run 12 months and renew for 12-month periods; they allow ending a Service with at least 30 days' prior written notice. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
@@ -3159,7 +3165,7 @@ Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll S
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), with [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Remote
 
@@ -3265,6 +3271,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-rippling-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Rippling's own pages said this about how a customer cancels ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): Customer Terms of Service Agreement (last updated November 4, 2026): the subscription term is the one on the customer's Order Form and renews automatically for the same length or twelve (12) months, whichever is shorter, unless either party gives written notice of non-renewal at least thirty (30) days before the term ends. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
@@ -3286,7 +3293,7 @@ A customer can deactivate its Rippling account at any time with the tools in the
 
 At least thirty (30) days written notice of non-renewal before the subscription term ends. No termination fee is named, but after deactivating the customer stays obligated to pay outstanding fees and charges under its Order Form, and fees are non-refundable except as the terms provide. Order Form amounts are not public. Source: [app.rippling.com/legal](https://app.rippling.com/legal), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), with [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel Rippling
 
@@ -3781,6 +3788,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/cancel-trinet-payroll/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, TriNet's own pages said this about whose name and tax ID payroll taxes and W-2s go under in its PEO, which is what changes when a business leaves it ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)): TriNet PEO: all federal payroll taxes are reported under TriNet's FEINs and W-2s are issued under TriNet's name and FEIN (California and Oregon income tax withholding go under the client's FEIN). The pages do not say what happens for the quarter or year in which a client leaves. Source: [trinet.com/faqs](https://www.trinet.com/faqs), read December 9, 2026.
 
@@ -3804,7 +3812,7 @@ HR Platform and HR Plus (not the PEO): first term is 12 months unless the order 
 
 Not stated: TriNet's own PEO contract is not on its public pages. Its PEO pricing FAQ says only that most PEOs require an annual agreement and may include early-termination fees, and to check the contract for renewal terms and cancellation windows. Source: [trinet.com/peo/pricing](https://www.trinet.com/peo/pricing), read December 9, 2026.
 
-Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
+Every provider's stated notice: [How much notice do I have to give to cancel my payroll provider, and is there a contract?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), with [a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). What can still be billed after you cancel, provider by provider, is on [Will my payroll provider keep charging me after I cancel?](https://payrollswitchguide.com/do-payroll-providers-charge-after-you-cancel/).
 
 ## Your records and your employees' access after you cancel TriNet
 
@@ -7129,7 +7137,7 @@ Updated: 2026-12-23
 
 On December 9, 2026, Remote's terms asked for 90 days' prior written notice to end its Payroll Services, and ADP's RUN terms asked for at least 30 days' prior written notice, while OnPay, Patriot Software, Square Payroll and Wave Payroll named no notice period on the pages read ([Remote: terms of service](https://remote.com/policy/terms-of-service), read December 9, 2026).
 
-A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
+[A cancellation letter to copy or print](#letter), with your dates filled in, is below the table. A notice period matters most in December, when many employers want the old provider gone before the first payroll of the new year. The pages this site reads state notice in three ways: a number of days before the service ends, a number of days before a contract term renews, or not at all. Some say the length is set in the customer's own signed papers, which are not public. This page lists what each provider's own pages and terms said, with the date read and a link. It is information, not tax, legal or payroll advice; your own contract is what applies, so read it, and ask your accountant about your own case.
 
 ## If I give notice today, when can my payroll contract end?
 
@@ -7145,15 +7153,46 @@ Type the day your written notice goes in, and the table counts the days each pro
 
 The five in the table, Rippling and TriNet were read on December 22, 2026. The days are calendar days; look in your own contract for when notice counts as received, and for a different number of days. The renewal terms of Rippling and TriNet are linked under "Notice periods named on the providers' own pages". Toast Payroll goes by the quarter instead: [its form](https://payrollswitchguide.com/cancel-toast-payroll/) has to be in before the last day of the quarter of your final payroll. The dates you type stay in your browser. Whether a new provider can be ready by then: [the switch planner](https://payrollswitchguide.com/switch-planner/).
 
+## A payroll cancellation letter to copy or print {#letter}
+
+For a payroll company that asks for written notice. The day the service ends is counted from the table above; you can type a later one. Leave the last payday empty until the new company has confirmed its first one: the letter then asks for payroll as usual. Once it has, name the last payday in a short message, or both companies may pay your people; a new letter would count the days again. Payroll stops when the service ends, even if you named none.
+
+**Notice that we are moving our payroll to another company**
+
+To: [payroll company]
+
+Date: [today's date]
+
+This is our written notice: we are moving our payroll to another company, and our business goes on. Please end our payroll service with you on the first day our agreement allows without a charge for ending early. If our agreement for payroll has a term, we do not renew it.
+
+Please run our payroll as usual until the service ends, or until an earlier last payday we name in writing.
+
+Please confirm in writing by [a day two weeks from now]:
+
+1. that you have this notice, and the day on which the service ends;
+2. what we still owe, and what you will bill after that day;
+3. that you deposit the payroll taxes for every payday you run, and which tax returns and Forms W-2 you prepare and file for [year];
+4. until which day we can sign in and download our records.
+
+From: [your business], client number [client number]
+
+[name, title and phone of the person on the account]
+
+**How it has to reach them** is in your signed agreement, and some public terms say it too, read on December 22, 2026. Rippling's want it by mail to its Legal Department, 2443 Fillmore St #380-7361, San Francisco, CA 94115, with a copy to support@rippling.com ([section 9.3](https://app.rippling.com/legal)). Remote's take legal notices in writing by email ([section 8.2](https://remote.com/policy/terms-of-service)), TriNet's HR Platform terms on TriNet's notices page ([section 19.4](https://www.trinet.com/legal/msa)). Paycom's want notices as its General Terms say or through your account on its website ([section 11](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)).
+
+ADP's RUN terms ask for writing and name no address ([ADP's support lines](https://payrollswitchguide.com/cancel-adp-payroll/#how-adp-says-to-cancel)), and Paychex's public pages name no form and no address ([its line for payroll clients](https://payrollswitchguide.com/cancel-paychex-payroll/#start-before)). Paycor's terms send the client to its account closure form guide, and Toast has [its own form](https://payrollswitchguide.com/cancel-toast-payroll/). Buddy Punch, Gusto, OnPay, Patriot Software, QuickBooks Payroll, Square Payroll and Wave Payroll are cancelled inside the account, and Justworks Payroll by email: their steps, each with the day it was read, are on [the company's own cancel page](#cancel-pages).
+
+With a last payday typed in, the letter names it and says "Please run no payroll for a later payday." Every payday after it has to run at the new company. For the records to take along there is [a one-page request](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request).
+
 ## Can the new company pay your people while the notice still runs? {#start-before}
 
 In ADP's RUN terms and Paycor's General Terms this site found no clause against it. Paycom's have one: Paycom can end the agreement at once if a client stops using Paycom alone for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)). Paychex's payroll agreement is not on a public page. All three terms were read on December 22, 2026; your own contract decides, and the old company may bill until the notice ends.
 
-## How do I cancel at my provider?
+## How do I cancel at my provider? {#cancel-pages}
 
 What each provider's pages say about the steps, records and year-end filings when you leave is on its own cancel page:
 
-[Cancel ADP payroll](https://payrollswitchguide.com/cancel-adp-payroll/) · [Cancel Buddy Punch payroll](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) · [Cancel Deel payroll](https://payrollswitchguide.com/cancel-deel-payroll/) · [Cancel Gusto payroll](https://payrollswitchguide.com/cancel-gusto-payroll/) · [Cancel Justworks payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) · [Cancel OnPay payroll](https://payrollswitchguide.com/cancel-onpay-payroll/) · [Cancel Patriot Software payroll](https://payrollswitchguide.com/cancel-patriot-payroll/) · [Cancel Paychex payroll](https://payrollswitchguide.com/cancel-paychex-payroll/) · [Cancel Paycor payroll](https://payrollswitchguide.com/cancel-paycor-payroll/) · [Cancel Paylocity payroll](https://payrollswitchguide.com/cancel-paylocity-payroll/) · [Cancel QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) · [Cancel Remote payroll](https://payrollswitchguide.com/cancel-remote-payroll/) · [Cancel Rippling payroll](https://payrollswitchguide.com/cancel-rippling-payroll/) · [Cancel Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) · [Cancel SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) · [Cancel Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) · [Cancel TriNet payroll](https://payrollswitchguide.com/cancel-trinet-payroll/) · [Cancel Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/)
+[Cancel ADP payroll](https://payrollswitchguide.com/cancel-adp-payroll/) · [Cancel Buddy Punch payroll](https://payrollswitchguide.com/cancel-buddy-punch-payroll/) · [Cancel Deel payroll](https://payrollswitchguide.com/cancel-deel-payroll/) · [Cancel Gusto payroll](https://payrollswitchguide.com/cancel-gusto-payroll/) · [Cancel Justworks payroll](https://payrollswitchguide.com/cancel-justworks-payroll/) · [Cancel OnPay payroll](https://payrollswitchguide.com/cancel-onpay-payroll/) · [Cancel Patriot Software payroll](https://payrollswitchguide.com/cancel-patriot-payroll/) · [Cancel Paychex payroll](https://payrollswitchguide.com/cancel-paychex-payroll/) · [Cancel Paycom payroll](https://payrollswitchguide.com/cancel-paycom-payroll/) · [Cancel Paycor payroll](https://payrollswitchguide.com/cancel-paycor-payroll/) · [Cancel Paylocity payroll](https://payrollswitchguide.com/cancel-paylocity-payroll/) · [Cancel QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) · [Cancel Remote payroll](https://payrollswitchguide.com/cancel-remote-payroll/) · [Cancel Rippling payroll](https://payrollswitchguide.com/cancel-rippling-payroll/) · [Cancel Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) · [Cancel SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) · [Cancel Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) · [Cancel TriNet payroll](https://payrollswitchguide.com/cancel-trinet-payroll/) · [Cancel Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/)
 
 For a January 1 start see [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) Gusto's and QuickBooks Payroll's cancel steps, in the order their own help articles give them, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/) and [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
@@ -8242,11 +8281,11 @@ In order of end date, then A to Z; this is not a ranking.
 
 ## What do the first 12 months cost after each offer? {#first-12-months}
 
-Example for five people: the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers, if it shows one, is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
+Example for five people: the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers, if it shows one, is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people and the table counts again. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
 
 | Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
 |---|---|---|
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: 9 free months over 18, 6 of them in the first 12; agreement signed by December 31, 2026, account open for 18 months | $384 | $768 |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: 9 months free, every other month for 18 months: 6 of them in the first 12; agreement signed by December 31, 2026, account kept for 18 months | $384 | $768 |
 | [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
 | [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill) Workforce Payroll: $1 a month for 3 months, counted with no fee per person, as its offer terms say (its plan card shows $7 a person a month); on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
@@ -8740,7 +8779,7 @@ Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
 Checked: 2026-12-22
 Updated: 2026-12-23
 
-Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: bank check by December 28, payroll by January 4. For Friday, January 15: bank check by January 5, payroll by January 11 ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). By the two weeks its offer page shows, the whole setup has to start earlier: by December 24 for January 8 and by December 31 for January 15. Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
+Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: bank check by December 28, payroll by January 4. For Friday, January 15: bank check by January 5, payroll by January 11 ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). By the two weeks Gusto's offer page shows, the whole setup has to start earlier: by December 24 for January 8 and by December 31 for January 15. Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
 
 **Your own payday and number of people:** pick January 8 or 15 and type how many people you pay, and the box on this page gives the last day to start with Gusto and with five other providers, and what each lists a month for that many people.
 
@@ -10049,6 +10088,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, the 19 payroll providers this site reads asked on their own public pages for much the same records from the old provider: each employee's pay and taxes for the year so far and, in many lists, the tax returns already filed and the tax deposits already made ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). [A one-page request to your old company, to copy or print](#request), is on this page.
 
@@ -10062,24 +10102,26 @@ The names of the reports differ from one system to the next, and a few providers
 
 To: [payroll company]
 
-We are changing payroll providers. Our last payday with you is [date]. Please send us these records for [year], or tell us where to download them:
+Date: [today's date]
 
-1. Pay, taxes and deductions for that year, for every employee paid in it, including people who have left.
+We are changing payroll providers. We will name our last payday with you separately. Please send us these records for [year], or tell us where to download them:
+
+1. Pay, taxes and deductions per year, for every employee paid, including people who have left.
 2. The payroll register or journal for each pay date.
-3. Copies of the federal, state and local payroll tax returns for that year, such as Forms 941 and 940, including any filed after it ends.
-4. The tax deposits made for that year's payrolls, with dates and amounts.
+3. Copies of the federal, state and local payroll tax returns, such as Forms 941 and 940, including any you file later.
+4. The tax deposits made for these payrolls, with dates and amounts.
 5. Each employee's current deductions, garnishments and time-off balances.
 
 Please also tell us in writing:
 
-- who prepares and files the Forms W-2 for that year;
+- who prepares and files the Forms W-2 for [the same year];
 - which reports and forms we can still open after the account closes, and for how long.
 
 This is a request for records. It does not give, change or withdraw any notice of cancellation.
 
 From: [your business]
 
-The first four records are the ones the providers in the table below ask for most. Some ask for less when the first payroll with them is the first of a new year, and some want more: each provider's own list is under [What each provider says it needs](#what-each-provider-says-it-needs). How much notice each company asks for is on [How much notice do payroll providers need?](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)
+The first four records are the ones the providers in the table below ask for most. Some ask for less when the first payroll with them is the first of a new year, and some want more: each provider's own list is under [What each provider says it needs](#what-each-provider-says-it-needs). Cancelling is a step of its own: where the company asks for written notice, there is [a letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter), on the page that says how much notice each company asks for.
 
 ## Reports to get from the old provider before access ends
 
@@ -10630,11 +10672,11 @@ Updated: 2026-12-23
 
 There is no single deadline, but your first January payday sets one: by the times six payroll providers publish, the last day to start the bank setup falls between December 23 and 31 for a payday on January 8 and between December 29 and January 8 for one on January 15, depending on the provider ([the table, provider by provider](#your-january)). The whole setup takes longer than that step: by the times four of the six give for it, the last day to start it is December 23 or 24 for January 8 and December 30 to January 4 for January 15. For a January 1 payday it is too late at all six. Payroll Switch Guide's free [switch planner](https://payrollswitchguide.com/switch-planner/) counts the days left to your payday and compares each provider's stated setup time. No IRS page this site has read sets a deadline. Of the 19 payroll providers this site reads, 1 names a cutoff of its own for a January 1 start (Paycor); most of the others give a setup time to count back from ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)). The payday decides because the IRS bases each Form W-2 on the wages paid in that calendar year: wages paid on January 1, 2027 go on the 2027 Form W-2 even for work done in December ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Each provider's own wording is listed below with its source and the day it was read.
 
-**Paid on Friday, January 1?** It is a bank holiday. [What nine companies do with that pay](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1). Paid on December 31 by the company you have now, it is 2026 pay, and the new company starts clean with the next payday. Paid by them on January 4, it is 2027 pay and has to be moved over.
+**Paid on Friday, January 1?** [What nine companies do with that pay](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1). Paid on December 31 by your present company, it is 2026 pay, and the new company starts clean with the next payday. Paid by them on January 4, it is 2027 pay and has to be moved over.
 
-**Still under notice at the old company?** ADP's RUN terms ask for at least 30 days in writing, Paychex's agreements generally for 30. The RUN terms say nothing against paying through a new company while the notice runs. Paycom's terms do: it can end the agreement at once. Paychex's payroll agreement is not public, so look in yours. The old company may bill until the notice ends ([each company's notice](https://payrollswitchguide.com/payroll-provider-cancellation-notice/)).
+**Still under notice at the old company?** ADP's RUN terms ask for at least 30 days in writing, Paychex's agreements generally for 30. The RUN terms say nothing against paying through a new company while the notice runs. Paycom's terms do: it can end the agreement at once. Paychex's payroll agreement is not public, so look in yours. The old company may bill until the notice ends ([each company's notice](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), [one to copy](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter)).
 
-**Who does the 2026 W-2s?** With the first new payroll in January, SurePayroll's and Square's pages leave them to the old company. Ask it before you cancel: ADP's RUN terms do not say who does them after you leave, Paychex prints and ships them, and QuickBooks prepares them only on request, for $150.00 ([company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)).
+**Who does the 2026 W-2s?** With a January start, SurePayroll's and Square's pages leave them to the old company. Ask it before you cancel, or in your notice: ADP's RUN terms do not say who does them after you leave, Paychex prints and ships them, and QuickBooks prepares them only on request, for $150.00 ([company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)).
 
 This page is information, not tax, legal or payroll advice; ask your accountant about your own case, and ask the provider to confirm any date in writing.
 
@@ -10744,7 +10786,7 @@ The last 2026 payroll, bonuses included, still runs at the old provider: [the la
 - The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 - Form W-2 side: using a reporting agent or other payroll provider does not relieve the employer of making sure Forms W-2 reach employees and Forms W-2 and W-3 reach SSA correctly and on time. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 
-A January 1 start usually means the old provider handles the last payroll of the year and the forms for it, and the new provider starts with the first payroll of the new year. Whether your old provider still files the fourth-quarter return and the W-2s after you cancel depends on your contract with it, so ask it in writing before you give notice.
+A January 1 start usually means the old provider handles the last payroll of the year and the forms for it, and the new provider starts with the first payroll of the new year. Whether your old provider still files the fourth-quarter return and the W-2s after you cancel depends on your contract with it, so ask it in writing before you cancel, or in your notice.
 
 ## Who should not switch now
 
@@ -11076,7 +11118,7 @@ Where a provider's page says January 31, that is the date in an ordinary year. J
 
 ## Switch for January 1, or switch in December?
 
-If the old provider pays the last wages of 2026 and the new provider pays the first wages of 2027, the year belongs to one provider and the question is only whether the old one still files after you cancel. Ask it, in writing, before you give notice: some contracts charge for year-end forms, and some stop filing when the account closes. What each provider's own pages say about those charges is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
+If the old provider pays the last wages of 2026 and the new provider pays the first wages of 2027, the year belongs to one provider and the question is only whether the old one still files after you cancel. Ask it in writing before you cancel, or in [the notice](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter) where the company takes one: some contracts charge for year-end forms, and some stop filing when the account closes. What each provider's own pages say about those charges is on [Do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/)
 
 If the new provider runs any December payroll, the 2026 wages are split between two systems. The IRS says the same federal tax data must not be reported twice, so one of two things has to happen: the new provider loads the year's history and prepares one W-2 per employee, or each provider prepares a W-2 for the wages it paid. Which one applies is in the provider lists above and in your contracts.
 
@@ -17959,6 +18001,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/switch-from-adp-to-gusto/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 Gusto's own pages give two times for the switch: less than seven days on its switching page, and 14 days on its offer page (day 1 kickoff, days 3 to 5 data import, days 7 to 10 setup and test payrolls, day 14 ready) ([Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 22, 2026). Leaving ADP takes longer than that: its RUN terms ask for at least 30 days' written notice ([ADP's RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026). The two can overlap. [What to have ready](#have-ready) and [the last days for a January 2027 payday](#first-january-payday) are below. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -17968,7 +18011,7 @@ Gusto's own pages give two times for the switch: less than seven days on its swi
 |---|---|---|
 | Notice to ADP, for RUN | At least 30 days, in writing | [ADP's RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 21, 2026 |
 | Setup at Gusto, the short figure | Less than seven days; the footnote names a survey of 712 customers from October 2023 | [Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read December 22, 2026 |
-| Setup at Gusto, day by day | Day 1 kickoff; days 3 to 5 data import; days 7 to 10 setup and test payrolls; day 14 ready | [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 22, 2026 |
+| Setup at Gusto, day by day | Day 1 kickoff; days 3 to 5 data import; days 7 to 10 setup and test payrolls; day 14 ready, "Your team gets paid" | [Gusto's offer page](https://gusto.com/go/limited-time-migration), read December 22, 2026 |
 | Bank check on a new Gusto account | 2 to 3 business days | [Gusto's help page](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026 |
 | Sending a payroll before payday | 4 business days before payday, by 4 PM PT, for most new employers | [Gusto's help page](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), read December 21, 2026 |
 
@@ -17989,7 +18032,7 @@ For a new Gusto account, by the bank check and lead time in the table above:
 - **Payday on Friday, January 8:** bank check by December 28, payroll by January 4.
 - **Payday on Friday, January 15:** bank check by January 5, payroll by January 11.
 
-January 1, 2027 is a bank holiday. These are the last days for two steps only; Gusto's 14-day plan is longer, and if it applies to you the earlier day counts. The same dates for five more providers are in [the January payday table](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+January 1, 2027 is a bank holiday. These are the last days for two steps only. By the two weeks Gusto's offer page shows, the whole setup has to start earlier: by December 24 for January 8 and by December 31 for January 15. The same dates for five more providers are in [the January payday table](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
 
 Each provider in full: [How do I switch to Gusto, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-gusto/) and [How do I switch to ADP, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-adp/). 
 
@@ -17997,13 +18040,13 @@ Each provider in full: [How do I switch to Gusto, and what does it need from my 
 
 The order below puts the two providers' statements together; each step names the page it comes from. It does not say which provider suits a business, and the terms that apply to you are in your own ADP agreement, which this site has not read.
 
-1. **Give ADP written notice early.** ADP's RUN terms (effective February 12, 2026) say either party can end the agreement at any time with at least thirty days' prior written notice; no early termination fee is named, and invoiced fees stay payable ([ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026).
+1. **Give ADP written notice early** ([one to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter)). ADP's RUN terms (effective February 12, 2026) say either party can end the agreement at any time with at least thirty days' prior written notice; no early termination fee is named, and invoiced fees stay payable ([ADP: RUN terms](https://ngapps.adp.com/apps/run_activation/api/provisioning/runtos), read December 7, 2026).
 2. **Pick the quarter Gusto takes over.** Gusto's tax article says you can switch at any time; the old provider files the quarters it finished, Gusto files from the quarter that holds the first Gusto check date, and only one provider may file a given quarter ([Gusto: payroll tax responsibilities when switching](https://support.gusto.com/article/250327190420853/payroll-tax-responsibilities-when-switching-to-gusto), read December 6, 2026).
 3. **Pull two reports from ADP Run while you can still sign in.** Gusto's payroll transfer automation names the ADP Run reports it reads: the Employee Summary PDF and Payroll Details, with separate reports for each quarter. It works only during onboarding and does not set up deductions, contributions or other pay items ([Gusto: payroll transfer automation](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 7, 2026). ADP's terms say access to RUN ends when the agreement ends, and Document Vault files can be downloaded for "a limited amount of time" (no number given).
 4. **Set up Gusto while ADP still runs payroll.** Gusto's switching page gives three steps: its step-by-step onboarding, its team's help with benefits, deductions, time off and integrations, then Gusto confirms setup and you run payroll in the next cycle ([Gusto: switch providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026). Gusto's ADP guide says not to run the same live payroll through both providers; a parallel run compares draft calculations only ([Gusto: switching from ADP](https://gusto.com/resources/guides/switch-payroll-providers/adp), read December 7, 2026).
 5. **Settle the taxes of the quarter you switch in.** If you switch in the middle of a quarter, Gusto's tax article says the old provider should refund the state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and Gusto then collects and pays them. ADP's terms do not say who files after a client leaves, and say the client stays responsible for timely filing and payment of payroll taxes.
 
-Not stated on the pages read: how many days ADP takes to answer a written notice, or how long Document Vault files stay downloadable. Ask ADP before you send the notice.
+Not stated on the pages read: how many days ADP takes to answer a written notice, or how long Document Vault files stay downloadable. [The cancellation letter to copy](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter) puts the second question to ADP.
 
 ## Worked example: ADP RUN to Gusto for a January 1, 2027 start {#jan1-worked-example}
 
@@ -18535,7 +18578,7 @@ In short: Paychex's 2026 annual report says its service agreements can generally
 4. **Set up Gusto while Paychex still runs payroll.** Gusto's switching page gives three steps: its step-by-step onboarding, its team's help with benefits, deductions, time off and integrations, then Gusto confirms setup and you run payroll in the next cycle ([Gusto: switch providers](https://gusto.com/product/solutions/switch-providers), read December 7, 2026).
 5. **Settle the taxes of the quarter you switch in.** If you switch in the middle of a quarter, Gusto's tax article says the old provider should refund the state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and Gusto then collects and pays them. Paychex's article lists confirming the old provider's final deposits in EFTPS and signing a new Form 8655 naming the new provider.
 
-Not stated on the pages read: how many days Paychex takes to act on a notice, or how long Paychex Flex records stay reachable after the service ends. Ask Paychex before you give notice.
+Not stated on the pages read: how many days Paychex takes to act on a notice, or how long Paychex Flex records stay reachable after the service ends. [The cancellation letter to copy](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter) asks Paychex about the records.
 
 ## What Gusto's own pages say about coming from Paychex
 

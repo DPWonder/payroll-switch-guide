@@ -21,17 +21,19 @@ The names of the reports differ from one system to the next, and a few providers
 
 To: [payroll company]
 
-We are changing payroll providers. Our last payday with you is [date]. Please send us these records for [year], or tell us where to download them:
+Date: [today's date]
 
-1. Pay, taxes and deductions for that year, for every employee paid in it, including people who have left.
+We are changing payroll providers. We will name our last payday with you separately. Please send us these records for [year], or tell us where to download them:
+
+1. Pay, taxes and deductions per year, for every employee paid, including people who have left.
 2. The payroll register or journal for each pay date.
-3. Copies of the federal, state and local payroll tax returns for that year, such as Forms 941 and 940, including any filed after it ends.
-4. The tax deposits made for that year's payrolls, with dates and amounts.
+3. Copies of the federal, state and local payroll tax returns, such as Forms 941 and 940, including any you file later.
+4. The tax deposits made for these payrolls, with dates and amounts.
 5. Each employee's current deductions, garnishments and time-off balances.
 
 Please also tell us in writing:
 
-- who prepares and files the Forms W-2 for that year;
+- who prepares and files the Forms W-2 for [the same year];
 - which reports and forms we can still open after the account closes, and for how long.
 
 This is a request for records. It does not give, change or withdraw any notice of cancellation.
@@ -40,7 +42,7 @@ From: [your business]
 
 <!--/records-request-->
 
-The first four records are the ones the providers in the table below ask for most. Some ask for less when the first payroll with them is the first of a new year, and some want more: each provider's own list is under [What each provider says it needs](#what-each-provider-says-it-needs). How much notice each company asks for is on [How much notice do payroll providers need?](/payroll-provider-cancellation-notice/)
+The first four records are the ones the providers in the table below ask for most. Some ask for less when the first payroll with them is the first of a new year, and some want more: each provider's own list is under [What each provider says it needs](#what-each-provider-says-it-needs). Cancelling is a step of its own: where the company asks for written notice, there is [a letter to copy or print](/payroll-provider-cancellation-notice/#letter), on the page that says how much notice each company asks for.
 
 ## Reports to get from the old provider before access ends
 

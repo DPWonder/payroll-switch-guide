@@ -5,6 +5,7 @@ type: question
 dated: reading
 checked: 2026-12-17
 description: SurePayroll to Rippling, in order: what SurePayroll's own pages say about cancelling and what Rippling's own pages say about switching, with notice period, records access and who files after.
+google_noindex: true
 ---
 On {{pday:surepayroll,leaving_how_to_cancel}}, SurePayroll's own pages said this about how a customer cancels ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)): {{pfacts:surepayroll,leaving_how_to_cancel}}
 

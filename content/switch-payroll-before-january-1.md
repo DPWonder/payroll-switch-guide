@@ -24,7 +24,7 @@ In order of end date, then A to Z; this is not a ranking.
 
 ## What do the first 12 months cost after each offer? {#first-12-months}
 
-{{firstyear:lead}} Type your own number of people. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
+{{firstyear:lead}} Type your own number of people and the table counts again. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
 
 <!--first-year-->
 
