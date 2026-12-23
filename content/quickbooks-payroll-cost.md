@@ -14,6 +14,8 @@ description: QuickBooks Payroll pricing per month in {{n:year}}: what its own pa
 
 {{cost:quickbooks-payroll,listed}}
 
+**Who counts for the fee per employee:** every employee who is active in payroll during the billing period, also one who earned nothing in that month. An employee who has left stops counting once the payroll status is set to inactive ([answer by an Intuit community manager, December 22, 2026](https://quickbooks.intuit.com/community/employees-and-payroll-2/how-does-the-per-employee-fee-work-in-quickbooks-workforce-payroll-38), read December 23, 2026).
+
 {{pfacts:quickbooks-payroll,plan_features}}
 
 What QuickBooks Payroll's pages name outside the plan price is under the hidden-fees question below. What each provider read charges for year-end W-2 and 1099 forms is on [What do payroll providers charge for year-end W-2s and 1099s?](/payroll-w2-1099-fees/)

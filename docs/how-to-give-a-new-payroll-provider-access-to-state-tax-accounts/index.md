@@ -116,6 +116,17 @@ These readings are from each state agency's own pages and forms, read in the pag
 - On the Power of Attorney for Unemployment Insurance form the employer picks what its representative may handle: tax reports and amendments, tax payments and billing statements, electronic access, audits. The authorizations stay in effect until the employer revokes them in writing. Source: [WA ESD, esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download](https://esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download).
 - For Paid Family and Medical Leave, an employer that uses an employer agent or TPA needs an approved Power of Attorney on file. From its employer account it can start one with the agent, or approve the agent's request to link to the account. Source: [WA Paid Leave, paidleave.wa.gov/manage-your-employer-account](https://paidleave.wa.gov/manage-your-employer-account/).
 
+## Maryland: paid leave contributions from January 1, 2027 {#maryland-paid-leave}
+
+Maryland's paid leave insurance (FAMLI) takes contributions on wages from January 1, 2027; leave can be taken from January 1, 2028. An employer with at least one employee who works in Maryland has to register, and a payroll company cannot do that for it ([Maryland Department of Labor, for employers](https://paidleave.maryland.gov/employers/), read December 23, 2026). The payroll company sends an invitation. Once the employer is registered, its Authorized Officer signs a power of attorney so that the company can send the reports and pay; an invitation expires after 30 days and then has to be sent again ([for payroll companies](https://paidleave.maryland.gov/employers/manage-famli-for-clients/), read December 23, 2026). A PEO can register as the employer of record instead ([registration](https://paidleave.maryland.gov/employers/understand-employer-registration/), read December 23, 2026).
+
+- In the State Plan the rate is 0.9% of wages up to the Social Security wage cap, for wages paid from January 1 to December 31, 2027. Up to half can be withheld from pay. With fewer than 15 employees, counted in all states, the employer remits half of the rate only.
+- It is withheld in the regular pay cycle and cannot be deducted after the pay period has ended. When a paycheck is too small for it, there are up to six pay periods to collect the rest.
+- The first payment, for January to March 2027, is due April 30, 2027 ([contributions](https://paidleave.maryland.gov/employers/make-contributions/), read December 23, 2026). An employer with an approved private plan pays nothing to the state, but still sends the wage and hour reports every quarter.
+- Every employer has to give its employees a notice one pay period before the deductions begin. Someone who is the only owner and the only employee does not count as an employer here ([for employers](https://paidleave.maryland.gov/employers/), read December 23, 2026).
+
+Two questions for both companies when the switch falls at New Year: who withholds it from the first January payday, and when the invitation for the power of attorney comes.
+
 ## What the federal form covers
 
 - Form 8655 does not revoke any Form 2848 or Form 8821 already in effect. Line 19 can also authorise the agent to sign and file related state or local returns. By signing, the taxpayer accepts it stays responsible and may enroll in EFTPS to view deposits. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).

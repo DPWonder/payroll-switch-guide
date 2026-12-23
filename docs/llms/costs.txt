@@ -1399,6 +1399,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 At its regular prices, QuickBooks Payroll costs $50 a month plus $7 per employee on Workforce Payroll, $88 plus $13 on Workforce Premium and $134 plus $17 on Workforce Elite ([QuickBooks Payroll's pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
@@ -1411,6 +1412,8 @@ At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee
 - **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 These lines add up QuickBooks Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+**Who counts for the fee per employee:** every employee who is active in payroll during the billing period, also one who earned nothing in that month. An employee who has left stops counting once the payroll status is set to inactive ([answer by an Intuit community manager, December 22, 2026](https://quickbooks.intuit.com/community/employees-and-payroll-2/how-does-the-per-employee-fee-work-in-quickbooks-workforce-payroll-38), read December 23, 2026).
 
 Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-File, expert product support and next-day direct deposit. Workforce Premium adds same-day direct deposit, expert review of the payroll setup, time tracking (the Time app), hiring and onboarding, time off management and benefits administration. Workforce Elite adds expert setup ('An expert sets up your payroll for you'), tax penalty protection (penalty fees and interest up to $25,000/year, terms apply), performance management and a personal HR advisor. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 

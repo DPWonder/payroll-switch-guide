@@ -14,7 +14,7 @@ description: {{jan:late_short}}
 
 {{jan:bank}}January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](/switch-planner/) sets every provider's stated time against your own date. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-## Is there still time before the first January 2027 payday? {#first-january-payday}
+## Can you still sign up with a new payroll company in time for the first January 2027 payday? {#first-january-payday}
 
 {{jan:table}}
 
@@ -52,6 +52,12 @@ ADP, Paychex and Rippling are not in the table, because the pages read give no b
 **If the date has passed,** two other routes appear on the providers' pages. One is paper checks: QuickBooks names them for a missed direct deposit cutoff ([QuickBooks on holidays](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US), read December 21, 2026). The other is to run the first January payroll with the old provider and [switch later in the first quarter](/switch-payroll-providers-in-first-quarter/); the new provider then needs the pay history since January 1, and the IRS says Form 941 is filed only once for each quarter, so the two providers have to agree who files it.
 
 **What a January first payroll changes.** The old provider still runs your last 2026 payroll, bonuses included ([the last day for it, by provider](/payroll-year-end-checklist/#last-day-2026-payroll)). Wages paid in 2026 go on 2026 Forms W-2, and wages paid in 2027 on 2027 forms, whatever weeks they were earned in ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 21, 2026). October to December wages go on the fourth-quarter Form 941, and the first 2027 payroll starts a new one, due April 30 ([IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941), read December 21, 2026). Rippling, Square and SurePayroll each say a start with the first January payroll means last year's pay history does not have to be moved ([Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Square](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 21, 2026). A first payroll in December does need it.
+
+{{when:..2027-01-08|## FreshBooks Payroll was offline from December 17 to 20: is it too late to move before January? {#freshbooks-payroll}
+
+The last days to start the whole setup are in [the list above the table](#first-january-payday), counted from the new company's own times. FreshBooks' status page names FreshBooks Payroll among the parts hit by an outage that began on Thursday, December 17, 2026. Customers could log in again on Sunday, December 20, at 9:32 AM Eastern time, and at 5:53 PM FreshBooks called its core services fully operational. It names a security threat aimed at its system and says that it isolated its systems as a precaution. On December 20 it had no indication that information in customers' accounts was impacted, and its investigation was still going on ([FreshBooks status page](https://status.freshbooks.com/incidents/dt5v35rvyq3f), read December 23, 2026).
+
+Two questions for FreshBooks before leaving: who files the returns for October to December and the 2026 W-2s, and until when the payroll reports can be downloaded. The list to ask for: [what reports do I need from my old payroll provider](/what-reports-do-i-need-from-my-old-payroll-provider/). Who files after a switch: [company by company](/who-files-w2s-if-i-switch-payroll/). FreshBooks Payroll was launched on Gusto's payroll technology ([CPA Practice Advisor, January 9, 2024](https://www.cpapracticeadvisor.com/2024/01/09/freshbooks-adds-gusto-payroll-into-bookkeeping-solution/99896/), read December 23, 2026), so an employer that looks at Gusto itself can ask both whether the payroll records move over.}}
 
 ## What Rippling says about setup time
 

@@ -148,8 +148,9 @@ More on [What is FUTA tax, and how much does an employer pay?](/what-is-futa-tax
 - {{official:employer_tax_rates_2027,0}}
 - {{official:pub15_2027,0}}
 - {{official:deposit_basics,0}}
+- Maryland: [paid leave contributions](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#maryland-paid-leave) start January 1.
 
-Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). 2027 wage base: [What is the Social Security wage base for 2027?](/social-security-wage-base-2027/) 2026 rates: [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
+Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). [Social Security wage base for 2027](/social-security-wage-base-2027/). 2026 rates: [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/)
 
 ## Records to keep after year-end
 

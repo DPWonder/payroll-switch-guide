@@ -23,6 +23,10 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 {{table:listed}}
 
+{{when:..2027-01-07|**Starting in January: the last day to start the setup, for the prices above.** {{jan:who}}
+
+Gusto's own pages give from less than seven days to six weeks for a switch ([its glossary](https://gusto.com/resources/glossary/payroll-provider): two to six weeks for most companies; read December 23, 2026), so ask Gusto to confirm your day.}}
+
 {{when:..2027-01-07|**For a January start,** the price beside the last day to start, [six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), is on a page of this site where referral links are marked.}}
 
 ## Is it worth switching payroll companies to save money? {#save}

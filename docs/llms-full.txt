@@ -691,6 +691,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 21, 2026).
 
@@ -742,6 +743,13 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 | [Wave Payroll](https://payrollswitchguide.com/wave-payroll-cost/#your-bill): US payroll | $40 base + $6 per person | $70 | $100 | $190 | [December 22, 2026](https://www.waveapps.com/payroll) |
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+**Starting in January: the last day to start the setup, for the prices above.** Counted on December 23 from six providers' own pages:
+
+- **Payday January 8:** OnPay (start by December 24) fits by the times its pages give; Gusto (December 24) fits if it takes no more than 2 weeks; Patriot (December 23) if it takes no more than 6 business days; SurePayroll (December 23) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
+- **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; Gusto (December 31) fits if it takes no more than 2 weeks; Patriot (December 31) if it takes no more than 6 business days; SurePayroll (December 30) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
+
+Gusto's own pages give from less than seven days to six weeks for a switch ([its glossary](https://gusto.com/resources/glossary/payroll-provider): two to six weeks for most companies; read December 23, 2026), so ask Gusto to confirm your day.
 
 **For a January start,** the price beside the last day to start, [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), is on a page of this site where referral links are marked.
 
@@ -6197,6 +6205,17 @@ These readings are from each state agency's own pages and forms, read in the pag
 - On the Power of Attorney for Unemployment Insurance form the employer picks what its representative may handle: tax reports and amendments, tax payments and billing statements, electronic access, audits. The authorizations stay in effect until the employer revokes them in writing. Source: [WA ESD, esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download](https://esd.wa.gov/media/pdf/339/powerofattorneyformpdf/download).
 - For Paid Family and Medical Leave, an employer that uses an employer agent or TPA needs an approved Power of Attorney on file. From its employer account it can start one with the agent, or approve the agent's request to link to the account. Source: [WA Paid Leave, paidleave.wa.gov/manage-your-employer-account](https://paidleave.wa.gov/manage-your-employer-account/).
 
+## Maryland: paid leave contributions from January 1, 2027 {#maryland-paid-leave}
+
+Maryland's paid leave insurance (FAMLI) takes contributions on wages from January 1, 2027; leave can be taken from January 1, 2028. An employer with at least one employee who works in Maryland has to register, and a payroll company cannot do that for it ([Maryland Department of Labor, for employers](https://paidleave.maryland.gov/employers/), read December 23, 2026). The payroll company sends an invitation. Once the employer is registered, its Authorized Officer signs a power of attorney so that the company can send the reports and pay; an invitation expires after 30 days and then has to be sent again ([for payroll companies](https://paidleave.maryland.gov/employers/manage-famli-for-clients/), read December 23, 2026). A PEO can register as the employer of record instead ([registration](https://paidleave.maryland.gov/employers/understand-employer-registration/), read December 23, 2026).
+
+- In the State Plan the rate is 0.9% of wages up to the Social Security wage cap, for wages paid from January 1 to December 31, 2027. Up to half can be withheld from pay. With fewer than 15 employees, counted in all states, the employer remits half of the rate only.
+- It is withheld in the regular pay cycle and cannot be deducted after the pay period has ended. When a paycheck is too small for it, there are up to six pay periods to collect the rest.
+- The first payment, for January to March 2027, is due April 30, 2027 ([contributions](https://paidleave.maryland.gov/employers/make-contributions/), read December 23, 2026). An employer with an approved private plan pays nothing to the state, but still sends the wage and hour reports every quarter.
+- Every employer has to give its employees a notice one pay period before the deductions begin. Someone who is the only owner and the only employee does not count as an employer here ([for employers](https://paidleave.maryland.gov/employers/), read December 23, 2026).
+
+Two questions for both companies when the switch falls at New Year: who withholds it from the first January payday, and when the invitation for the power of attorney comes.
+
 ## What the federal form covers
 
 - Form 8655 does not revoke any Form 2848 or Form 8821 already in effect. Line 19 can also authorise the agent to sign and file related state or local returns. By signing, the taxpayer accepts it stays responsible and may enroll in EFTPS to view deposits. Source: [IRS, irs.gov/pub/irs-pdf/f8655.pdf](https://www.irs.gov/pub/irs-pdf/f8655.pdf).
@@ -6499,7 +6518,7 @@ At some companies there is still time, if your first January payday is January 8
 
 One step, your bank account, has a last day of its own: December 23 to 31 for January 8, December 29 to January 8 for January 15. [The table just below](#first-january-payday) has both days, company by company. January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own date. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-## Is there still time before the first January 2027 payday? {#first-january-payday}
+## Can you still sign up with a new payroll company in time for the first January 2027 payday? {#first-january-payday}
 
 At some companies, yes. Counted on December 23, for the whole setup, from what the six companies' own pages say:
 
@@ -6537,6 +6556,12 @@ ADP, Paychex and Rippling are not in the table, because the pages read give no b
 **If the date has passed,** two other routes appear on the providers' pages. One is paper checks: QuickBooks names them for a missed direct deposit cutoff ([QuickBooks on holidays](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US), read December 21, 2026). The other is to run the first January payroll with the old provider and [switch later in the first quarter](https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/); the new provider then needs the pay history since January 1, and the IRS says Form 941 is filed only once for each quarter, so the two providers have to agree who files it.
 
 **What a January first payroll changes.** The old provider still runs your last 2026 payroll, bonuses included ([the last day for it, by provider](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll)). Wages paid in 2026 go on 2026 Forms W-2, and wages paid in 2027 on 2027 forms, whatever weeks they were earned in ([IRS: Calendar year basis](https://www.irs.gov/instructions/iw2w3), read December 21, 2026). October to December wages go on the fourth-quarter Form 941, and the first 2027 payroll starts a new one, due April 30 ([IRS: Instructions for Form 941](https://www.irs.gov/instructions/i941), read December 21, 2026). Rippling, Square and SurePayroll each say a start with the first January payroll means last year's pay history does not have to be moved ([Rippling](https://www.rippling.com/blog/essential-guide-switching-payroll-providers), [Square](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), [SurePayroll](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 21, 2026). A first payroll in December does need it.
+
+## FreshBooks Payroll was offline from December 17 to 20: is it too late to move before January? {#freshbooks-payroll}
+
+The last days to start the whole setup are in [the list above the table](#first-january-payday), counted from the new company's own times. FreshBooks' status page names FreshBooks Payroll among the parts hit by an outage that began on Thursday, December 17, 2026. Customers could log in again on Sunday, December 20, at 9:32 AM Eastern time, and at 5:53 PM FreshBooks called its core services fully operational. It names a security threat aimed at its system and says that it isolated its systems as a precaution. On December 20 it had no indication that information in customers' accounts was impacted, and its investigation was still going on ([FreshBooks status page](https://status.freshbooks.com/incidents/dt5v35rvyq3f), read December 23, 2026).
+
+Two questions for FreshBooks before leaving: who files the returns for October to December and the 2026 W-2s, and until when the payroll reports can be downloaded. The list to ask for: [what reports do I need from my old payroll provider](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/). Who files after a switch: [company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). FreshBooks Payroll was launched on Gusto's payroll technology ([CPA Practice Advisor, January 9, 2024](https://www.cpapracticeadvisor.com/2024/01/09/freshbooks-adds-gusto-payroll-into-bookkeeping-solution/99896/), read December 23, 2026), so an employer that looks at Gusto itself can ask both whether the payroll records move over.
 
 ## What Rippling says about setup time
 
@@ -7940,8 +7965,9 @@ More on [What is FUTA tax, and how much does an employer pay?](https://payrollsw
 - For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Publication 15 (2027), the IRS employer's tax guide for use in 2027, is posted. Its What's New says social security and Medicare taxes apply to the wages of household workers paid $3,100 or more in cash wages in 2027 and to election workers paid $2,700 or more. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+- Maryland: [paid leave contributions](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#maryland-paid-leave) start January 1.
 
-Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). 2027 wage base: [What is the Social Security wage base for 2027?](https://payrollswitchguide.com/social-security-wage-base-2027/) 2026 rates: [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
+Your own 2027 paydays, each moved off bank holidays, with the day to send payroll, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/). New employees fill in the 2027 Form W-4, and an exemption claimed for 2026 runs out: [who has to give a new Form W-4 for 2027](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/) and [what the new tables do to one paycheck](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027). [Social Security wage base for 2027](https://payrollswitchguide.com/social-security-wage-base-2027/). 2026 rates: [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/)
 
 ## Records to keep after year-end
 
@@ -12724,6 +12750,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/quickbooks-payroll-cost/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 At its regular prices, QuickBooks Payroll costs $50 a month plus $7 per employee on Workforce Payroll, $88 plus $13 on Workforce Premium and $134 plus $17 on Workforce Elite ([QuickBooks Payroll's pricing page](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
@@ -12736,6 +12763,8 @@ At the listed rate, QuickBooks Payroll's listed base fee plus its per-person fee
 - **Workforce Elite** ($134 base + $17 per person): 5 people $219, 10 people $304, 25 people $559 a month. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
 
 These lines add up QuickBooks Payroll's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
+
+**Who counts for the fee per employee:** every employee who is active in payroll during the billing period, also one who earned nothing in that month. An employee who has left stops counting once the payroll status is set to inactive ([answer by an Intuit community manager, December 22, 2026](https://quickbooks.intuit.com/community/employees-and-payroll-2/how-does-the-per-employee-fee-work-in-quickbooks-workforce-payroll-38), read December 23, 2026).
 
 Plan cards: Workforce Payroll lists full service payroll, auto payroll, 1099 E-File, expert product support and next-day direct deposit. Workforce Premium adds same-day direct deposit, expert review of the payroll setup, time tracking (the Time app), hiring and onboarding, time off management and benefits administration. Workforce Elite adds expert setup ('An expert sets up your payroll for you'), tax penalty protection (penalty fees and interest up to $25,000/year, terms apply), performance management and a personal HR advisor. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 9, 2026.
 
