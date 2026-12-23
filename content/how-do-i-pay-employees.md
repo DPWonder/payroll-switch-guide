@@ -33,7 +33,7 @@ New employees in 2027 fill in the 2027 form: [what changed on Form W-4, and who 
 - {{official:employer_tax_rates,1}}
 - {{official:each_payday,2}}
 
-The rates and wage bases for each year, in one table, are on [How much are payroll taxes?](/how-much-are-payroll-taxes/)
+The rates and wage bases for each year, in one table, are on [How much are payroll taxes?](/how-much-are-payroll-taxes/) A bonus as a payroll of its own: [what 13 payroll companies charge for it, and what comes out](/payroll-w2-1099-fees/#bonus-payroll).
 
 ## What the employer pays on top of the wages
 

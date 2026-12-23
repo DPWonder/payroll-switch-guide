@@ -31,7 +31,7 @@ New employees in 2027 fill in the 2027 form: [what changed on Form W-4, and who 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-The rates and wage bases for each year, in one table, are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
+The rates and wage bases for each year, in one table, are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/) A bonus as a payroll of its own: [what 13 payroll companies charge for it, and what comes out](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll).
 
 ## What the employer pays on top of the wages
 

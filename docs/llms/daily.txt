@@ -60,7 +60,7 @@ The calculator shows only plans whose own pricing page lists a monthly base fee 
 ## What these totals leave out
 
 - **Payroll taxes.** The employer's own payroll taxes are owed to the IRS and the states whichever provider runs payroll; what they are is on [How much are payroll taxes for an employer?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
-- **Fees outside the monthly price.** Year-end forms, extra states, contractor payments and other add-ons are listed apart on several pricing pages; see [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/) and [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
+- **Fees outside the monthly price.** Year-end forms, extra states, contractor payments and other add-ons are listed apart on several pricing pages; see [What do payroll providers charge for year-end W-2s and 1099s?](https://payrollswitchguide.com/payroll-w2-1099-fees/) and [Do payroll providers charge a setup fee to switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/); for an extra run, a bonus for example, [what 13 companies charge](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll).
 - **Offers and limited-time prices.** A discount for new or switching customers is not applied here; offers a provider states on its own page, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 - **Your quote.** The price a business pays is the one in its own quote or agreement with the provider.
 

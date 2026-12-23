@@ -79,6 +79,36 @@ Every offer with its full terms is on [Which payroll providers have an offer for
 
 Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
 
+## Does my payroll company charge extra for a bonus payroll, and how do I run one by December 31? {#bonus-payroll}
+
+Nine of the 13 payroll companies below say on their own pages that an extra run for a bonus costs nothing more: Buddy Punch, Gusto, OnPay, Patriot, QuickBooks, Rippling, Square, SurePayroll and, for now, Toast. Paylocity says it does not bill by the run. ADP's RUN charges a fee, amount not shown; Paychex and Paycor name no price.
+
+| Payroll company | An extra (off-cycle) run, by its own page | The bonus run in its software |
+|---|---|---|
+| ADP (RUN) | [Fees apply](https://sbshrs.adpinfo.com/getting-started-with-adp) and [rise with frequency](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages); no amount shown | [Pay a Bonus](https://sbshrs.adpinfo.com/getting-started-with-adp) |
+| Buddy Punch | [No additional fees](https://docs.buddypunch.com/en/articles/10318124-what-s-included-in-buddy-punch-payroll), however often you run | [Off-cycle payroll](https://docs.buddypunch.com/en/articles/6628324-how-to-run-an-off-cycle-payroll) |
+| Gusto | [No extra fee for a bonus run](https://support.gusto.com/article/999946501000000/extra-pay-payroll-for-admins-aka-bonus-payroll) | [Extra pay payroll](https://support.gusto.com/article/999946501000000/extra-pay-payroll-for-admins-aka-bonus-payroll) |
+| OnPay | [No additional charge per pay run](https://onpay.com/payroll/software/costs-pricing/) | Bonus pay run, linked from its [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
+| Patriot Software | [No charge for extra payrolls](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) | [Off-schedule payroll](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) |
+| Paychex | [Names no price](https://www.paychex.com/payroll/compare-payroll-solutions); "unlimited" processing, but the bill depends on payroll frequency | [Separate payroll](https://go.paychex.com/tax-filing), added as a new pay period |
+| Paycor | [Names no price](https://www.paycor.com/plans-pricing/small-business/); no limit on runs. Reopening closed 2026 books costs [at least $750](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) | Off-cycle payrun; no how-to found |
+| Paylocity | [By employee and month, not by run](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) | Not read |
+| QuickBooks Payroll | [Bonus runs included](https://quickbooks.intuit.com/compare/quickbooks-vs-adp/) in Workforce, its online payroll | [Bonus only](https://quickbooks.intuit.com/learn-support/en-us/help-article/special-payroll/pay-employee-bonus/L1wtTcHJN_US_en_US), under Run payroll |
+| Rippling | [No extra cost](https://www.rippling.com/blog/rippling-payroll-review) in the United States | [Off-cycle pay run](https://www.rippling.com/ai-use-cases/run-off-cycle-pay-runs-on-demand) |
+| Square Payroll | [No extra cost](https://squareup.com/us/en/payroll) with full-service payroll | [Off-cycle payment](https://squareup.com/help/us/en/article/5808-off-cycle-payroll-payments), type Bonus Pay |
+| SurePayroll | [No extra charge](https://www.surepayroll.com/resources/terminology/off-cycle-payroll) | [Off-cycle payroll](https://www.surepayroll.com/resources/terminology/off-cycle-payroll) |
+| Toast Payroll | [No fee at this time; typically $50](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) | [Off-cycle](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls), under One time payment |
+
+<!--slim-->
+
+Read December 23, 2026 (Paylocity and OnPay's year-end dates December 12). A to Z, not a ranking. Justworks and Wave are missing: their help centers are closed to our programs.
+
+**Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2026](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
+
+**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)). The last day to send it, by company, is in [our table](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Toast's off-cycle runs need longer than its regular ones: [four business days](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) if paid through Toast, so by our count the last moment for 2026 is December 24, 4:20 PM CST, if Toast works that day.
+
+Listed monthly prices for your number of people: [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
+
 ## Do I need a TCC to file Form 1099-NEC for 2026? {#tcc}
 
 Only if you send the forms to the IRS electronically yourself. The Transmitter Control Code (TCC) is the sender's code. Nobody can send 1099s electronically at the moment: since December 7, 2026 the IRS takes none in IRIS, its filing system, while it prepares the new season. It will announce the opening day later ([IRS status page](https://www.irs.gov/filing/iris-operational-status), read December 23, 2026). Forms W-2 are not affected: they go to the Social Security Administration. For 2026 a 1099-NEC is generally needed for a contractor paid $2,000 or more ([IRS instructions](https://www.irs.gov/instructions/i1099mec)).

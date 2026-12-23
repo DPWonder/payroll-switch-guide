@@ -4284,6 +4284,12 @@ def pay_calendar_box():
             f"<script>window.PC={data};</script>\n<script>{PAY_CALENDAR_JS}</script>\n")
 
 
+def print_end(cls):
+    """After a print button: the class that leaves only the sheet goes when the reader next touches the page, not on "afterprint": Safari on iPhone and iPad fires that before the sheet is drawn (WebKit bug 245171)."""
+    return ('setTimeout(function(){var E=["pointerdown","keydown","wheel"];function z(){c.remove("' + cls + '");E.forEach(function(x){window.removeEventListener(x,z,true)})}'
+            'E.forEach(function(x){window.addEventListener(x,z,true)})},500);')
+
+
 PAY_CALENDAR_JS = (
     '(function(){var d=document,P=window.PC,g=function(i){return d.getElementById(i)},e=g("pc-e"),a=g("pc-d"),n=g("pc-n"),T=g("pc-t"),D=864e5,tm,sent=false,R=[];if(!P||!e)return;'
     'var W=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],M=["January","February","March","April","May","June","July","August","September","October","November","December"];'
@@ -4313,7 +4319,7 @@ PAY_CALENDAR_JS = (
     'function tell(k){if(typeof window.gtag==="function")window.gtag("event",k,{every:e.value})}'
     'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent){sent=true;tell("paycal_used")}},1500)}'
     'g("pc-i").addEventListener("click",function(){var l=d.createElement("a"),h=URL.createObjectURL(new Blob([file()],{type:"text/calendar"}));l.href=h;l.download="payroll-calendar-2027.ics";d.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(h)},6e4);tell("paycal_saved")});'
-    'g("pc-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("pcp");window.addEventListener("afterprint",function f(){c.remove("pcp");window.removeEventListener("afterprint",f)});tell("paycal_printed");window.print()});'
+    'g("pc-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("pcp");' + print_end("pcp") + 'tell("paycal_printed");window.print()});'
     'function link(x){var w=e.value==="7"||e.value==="14";return"https://payrollswitchguide.com"+location.pathname+"?every="+P.k[e.value]+(w&&a.value?"&payday="+a.value:"")+"&send="+n.value+"&utm_source="+x+"#pay-calendar-box"}'
     'function copied(){var b=\' style="border:1px solid #bbb;padding:6px 10px;text-align:left;vertical-align:top"\',o_=function(x){return x.options[x.selectedIndex].text},h=link("table").replace(/&/g,"&amp;"),'
     't="2027 payroll calendar, paid "+o_(e),m=(g("pc-m").hidden?"":"* Moved to the banking day before a weekend or a bank holiday. ")+"Payroll is sent "+o_(n)+" payday. Banking days are Monday to Friday, less the holidays the Federal Reserve Banks keep, read "+P.r+". The payroll provider\'s own deadline counts.",'
@@ -4381,7 +4387,7 @@ LETTER_JS = (
     'function done(ok){S.textContent=ok?"@DONE@"+(text().indexOf("[")<0?"":" Still to fill in: the words in [brackets]."):"Your browser did not allow it: select the text and copy it.";if(ok)tell("@EV@_copied")}'
     'function old(){var v=d.createElement("textarea"),ok=false;v.value=text();v.style.cssText="position:absolute;left:-9999px;top:"+window.pageYOffset+"px";d.body.appendChild(v);v.select();try{ok=d.execCommand("copy")}catch(_){}v.remove();done(ok)}'
     'g("rr-y").addEventListener("click",function(){var c=navigator.clipboard;c&&c.writeText?c.writeText(text()).then(function(){done(true)},old):old()});'
-    'g("rr-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("rrp");window.addEventListener("afterprint",function f(){c.remove("rrp");window.removeEventListener("afterprint",f)});tell("@EV@_printed");window.print()});'
+    'g("rr-p").addEventListener("click",function(){var c=d.documentElement.classList;c.add("rrp");' + print_end("rrp") + 'tell("@EV@_printed");window.print()});'
     '[@FIELDS@].forEach(function(i){g(i).addEventListener("input",draw)});g("rr-f").hidden=g("rr-k").hidden=false;draw();addEventListener("pageshow",draw)})();')
 
 
@@ -4936,7 +4942,7 @@ CHECKLIST_PRINT = (
     'note("yc-m",w,"<p>Sources and the day each was read: "+safe(location.host+location.pathname)+"</p>");'
     'var q=d.getElementById("what-changes-for-2027"),u=q;while(u&&u.tagName!=="UL")u=u.nextElementSibling;'
     '[k.previousElementSibling,w,q,u].forEach(function(x){x&&x.classList.add("yc")});'
-    'c.add("ycp");window.addEventListener("afterprint",function f(){c.remove("ycp");window.removeEventListener("afterprint",f)});tell("checklist_printed");window.print()});'
+    'c.add("ycp");' + print_end("ycp") + 'tell("checklist_printed");window.print()});'
     'button("Copy it for Excel or Word",function(){var r=d.createRange(),g=window.getSelection(),ok=false;r.selectNode(table().querySelector("table"));g.removeAllRanges();g.addRange(r);'
     'try{ok=d.execCommand("copy")}catch(e){}if(ok)g.removeAllRanges();s.textContent=ok?"Copied. Paste it into a sheet or a document.":"Your browser did not allow it: the table is selected now, copy it by hand.";if(ok)tell("checklist_copied")});'
     's.setAttribute("role","status");s.setAttribute("aria-live","polite");k.appendChild(s)})();</script>\n')

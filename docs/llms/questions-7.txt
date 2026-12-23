@@ -4,6 +4,111 @@
 
 The full text of 8 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
+# What is SurePayroll's December 31 offer, and can I still switch in time?
+
+Source: https://payrollswitchguide.com/switch-to-surepayroll-before-december-31/
+Checked: 2026-12-22
+
+On December 22, 2026, SurePayroll's own pages showed an offer of 9 months free payroll plus free W-2s for businesses that start by December 31, 2026 ([SurePayroll pricing](https://www.surepayroll.com/pricing), read December 2026). SurePayroll's switching article said most payroll transitions take two to four weeks. Its year-end article said most businesses are up and running "in days, not weeks", in a passage about mid-year switches, not January starts. This page contains only what SurePayroll's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What is SurePayroll's December 31, 2026 offer?
+
+Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
+
+Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+
+Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+
+A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+
+Six of the nine free months fall in the first year. What that leaves to pay for your own number of people, next to other companies' offers: [the first 12 months, company by company](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+
+## How long does SurePayroll say switching takes?
+
+Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+## Is there a stated January 1 deadline to sign up?
+
+Not stated. No fixed cutoff date stated. Says to work backward from the first January payday and its payroll submission deadline (likely several business days before payday). Starting in October gives more room, but October 'is not a hard deadline'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+## What data does SurePayroll say it needs to switch?
+
+Mid-year: per-employee year-to-date gross, net and taxable wages; dates and amounts of federal, state and local tax deposits incl. state unemployment; W-4s, direct deposit, pay rates, deductions, time off, garnishments; contractor W-9s and payments; prior payroll reports. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+January start: EIN; state and local payroll tax account numbers; business bank account; employee names, addresses, SSNs; withholding forms; direct deposit details; pay rates and schedules; deductions and contributions; PTO balances; contractor info. No prior-year wages needed. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who does the setup?
+
+Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge. The customer enters company, employee, tax ID and bank details and confirms accuracy before going live. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+Pricing page plan card lists 'Free onboarding support'; its sign-up steps say the customer adds company, employee, bank and tax information, and that onboarding support is always free. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+## What about switching mid-December?
+
+Says you can switch mid-year, at quarter-end or at year-end. Mid-year needs verified year-to-date totals; mid-quarter also needs quarter-to-date totals. Advises cutting over at the start of a pay period, not mid-cycle, after an off-cycle test run. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+Says 'Switching mid-year? No problem.' and that its team moves the existing payroll information. Source: [surepayroll.com/compare-switch](https://www.surepayroll.com/compare-switch), read December 9, 2026.
+
+## Who files W-2s and quarterly forms after the switch?
+
+If the old provider ran every payroll of the year, confirm it does that year's tax filings and W-2s; the new provider covers forms from the first January payroll. If the new provider runs payroll before year-end with full year-to-date data, it can produce one full-year W-2 per employee. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+Each provider handles tax filings for the payroll it processed: the old one covers deposits made before the switch, the new one everything from its first payroll. Deposit records and year-to-date totals must be carried over so year-end forms come out right. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+SurePayroll prepares, provides and files W-2 and 1099-NEC forms. Year-end forms are billed annually, not monthly: $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+Year-end W-2 and 1099-NEC forms are billed once a year: a $50 base fee plus $5 per form. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 21, 2026.
+
+For more on quarterly and year-end filing responsibilities, see [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- A business counting on the 9-months-free offer that has not started enrollment and signed a service agreement with SurePayroll by December 31, 2026. The offer's terms ask for those two steps by that date; they do not ask for a first payroll run by then ([SurePayroll's offer terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026).
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
+
+For more on year-end timing, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### What is SurePayroll's December 31, 2026 offer?
+
+Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
+
+### How long does SurePayroll say it takes to switch?
+
+Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+Year-end article says that for mid-year switches to SurePayroll most businesses are up and running 'in days, not weeks'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
+
+Pricing page says creating the account takes 30 seconds; it gives no time for a complete switch. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+### Does SurePayroll charge a setup fee when switching?
+
+Setup specialists handle account setup and data migration through the first live payroll, included in the service at no charge. The customer enters company, employee, tax ID and bank details and confirms accuracy before going live. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026.
+
+Pricing page plan card lists 'Free onboarding support'; its sign-up steps say the customer adds company, employee, bank and tax information, and that onboarding support is always free. Source: [surepayroll.com/pricing](https://www.surepayroll.com/pricing), read December 9, 2026.
+
+## Sources
+
+- [SurePayroll: pricing](https://www.surepayroll.com/pricing), December 2026
+- [SurePayroll: offer terms (legal disclaimer)](https://www.surepayroll.com/legal/disclaimer), December 2026
+- [SurePayroll: how to switch payroll providers at year end](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), December 2026
+- [SurePayroll: how to switch payroll providers](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), December 2026
+- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
 # What happens to 401(k) deductions when I switch payroll providers?
 
 Source: https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/
@@ -959,115 +1064,5 @@ On your first January payday: payroll is reported by the date wages are paid. Co
 - [IRS: Outsourcing payroll duties](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties)
 - [IRS: EFTPS, the Electronic Federal Tax Payment System](https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
-
-This page is information, not tax, legal or payroll advice.
-
----
-
-# Which state unemployment sites are down for employers?
-
-Source: https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/
-Checked: 2026-12-23
-
-On December 23, 2026, at 11:37 AM Pacific time, employers could not get into their online unemployment accounts in [Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/) and [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml), by those states' own pages. Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)). Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page. [Two of these six states](#deadlines) give employers more time for deadlines.
-
-## Which states give employers more time for deadlines? {#deadlines}
-
-Only two of the six states below, in the notices we could read: Kansas and Texas.
-
-| State | Employers' deadlines |
-|---|---|
-| Kansas | **More time.** Late answers to its requests for information are accepted from those who could not respond while the system was offline. Guidance will follow for those who cannot meet other deadlines; appeals can be filed by mail or fax ([release of December 22, printed by Hays Post](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)) |
-| Texas | **More time** for employers who have had a deadline since December 4, with instructions to follow once the systems are back. The report does not say how much time, nor whether the quarterly report is meant. Since December 10 notices with deadlines also come on paper to those who otherwise get them online ([Fox 4, December 14](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe)) |
-| Connecticut | **No extension named.** Employers should answer every separation notice (form 21A), through SIDES or on paper, also for lack of work. Questions about a balance due, a letter of good standing or a payment plan wait until the system is back ([its recovery page, December 22](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery)) |
-| Maine | **No extension named:** its outage page says nothing about employers' deadlines ([page of December 21](https://www.maine.gov/labor/reemployme/)) |
-| Maryland | **No extension named.** To the question whether employers can pay, report wages or answer a request for separation information, the agency says that it cannot help with employer accounts at this time ([question 14, December 22](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)) |
-| Mississippi | **Not known.** Its own site lets no program in, and the news reports we read say nothing about employers' deadlines ([WLOX, December 13](https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/); [StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)) |
-
-Why the answers matter: employers get their federal unemployment tax credit in full only in a state whose law does not lift a benefit charge from an employer's account when the money was paid because the employer, or an agent of the employer, was at fault for not answering the agency's request on time or in full, and has a pattern of that; a state may be stricter ([26 U.S.C. 3303(f)](https://www.law.cornell.edu/uscode/text/26/3303), read December 23, 2026). If your payroll company answers these requests for you, agree in writing who does it from the day you leave.
-
-## Is your state's unemployment site open to employers today? {#state-sites}
-
-Each row gives the agency's own page or, where it says so, a news report of the agency's statement.
-
-| State | What the notice says |
-|---|---|
-| Connecticut: closed | Employers cannot get into ReEmployCT, shut since December 13. The return planned for December 22 was put off, with no new day. Separation notices (form 21A) should still be answered, also for lack of work, through SIDES or on paper ([Connecticut Department of Labor](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), December 22; [its Tax Division, for employers](https://portal.ct.gov/dol/divisions/unemployment-insurance-tax)) |
-| Kansas: closed on December 22 | The department has no estimated date for restoring full public access to its unemployment website, offline since December 8. Employers should go on using the services that still work (it gives no list; appeals can be filed by mail or fax). Those who could not answer its requests for information while the system was offline may answer late, and guidance will follow for those who cannot meet a deadline. Its own site, dol.ks.gov, lets no program in: open it for today. For general questions only: 785-575-1460 or 1-800-292-6333 ([Kansas Department of Labor, as Hays Post printed it](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0), December 22; [its bulletin of December 15](https://content.govdelivery.com/accounts/KSOG/bulletins/4368105)) |
-| Maine: closed | Employers cannot get into ReEmployME, offline since December 14, with no day for its return. Its general forms page, which does not mention the outage, has the registration, the quarterly report (UC-1) and a power of attorney (UC-28) to print, and to mail or fax to 207-287-3733. Its employer line is 207-621-5120, closed on December 24 and 25 like all state offices ([Maine Department of Labor](https://www.maine.gov/labor/reemployme/), December 21; [the forms](https://www.maine.gov/unemployment/employers/)) |
-| Maryland: closed | BEACON is offline, with no day for its return. The agency cannot help with employers' or agents' accounts at this time; it answers general questions at 410-949-0033, Monday to Friday, 8:00 AM to 4:30 PM, but not on December 24 and 25. Its general tax page, which does not mention the outage, also takes a paper check, mailed to P.O. Box 17291, Baltimore, MD 21297-0365 ([Maryland Department of Labor](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml), December 22; [its tax page](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml)) |
-| Mississippi: offline, by news reports | The agency took its unemployment system offline on December 13, until further notice, after a coordinated cyberattack. StateScoop counted Mississippi among at least seven states still disrupted on December 22. Its own site, mdes.ms.gov, lets no program in: open it for today ([Mississippi Department of Employment Security, as WLOX reported](https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/), December 13; [StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)) |
-| Texas: maintenance page | On December 14 several of the commission's systems were offline after a cyber incident. It gave extra time to employers who have had a deadline since December 4, with instructions to follow, and since December 10 it mails paper notices with deadlines to those who otherwise get them online, as Fox 4 reported. When read, the sign-in address of Unemployment Tax Services led to a maintenance page, which lets no program read it. Employers call 866-630-3739 ([Texas Workforce Commission](https://apps.twc.texas.gov/UITAXSERV/security/logon.do); [the maintenance page](https://www.twc.texas.gov/system-maintenance); [Fox 4, December 14](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe)) |
-| Delaware: open in part | Reports can be filed in the employer portal; payments cannot, while the payment module is upgraded (since November 1). They go by mail to DOL UI Tax, P.O. Box 5515, Binghamton, NY 13902 ([Delaware Department of Labor](https://labor.delaware.gov/divisions/unemployment-insurance/)) |
-| Missouri: open in part | Employers with an account can use UInteract. On December 14, after suspicious activity and attempted unauthorized access, one thing was off: registering for a new account. A business that has none calls the unemployment tax staff at 573-751-1995 ([Missouri Department of Labor and Industrial Relations](https://labor.mo.gov/news/press-releases/update-unemployment-insurance-application-uinteract), December 14) |
-| Oregon: one change for reports | Frances Online no longer shows employees' Social Security numbers. Whoever fills in the payroll report from the last quarter types them in by hand; most employers will see little change, the department says ([Oregon Employment Department](https://www.oregon.gov/employ/Businesses/Pages/default.aspx); [its employer news](https://www.oregon.gov/employ/Businesses/Pages/ER-News-Archive-Sept-Dec-issues.aspx)) |
-| Virginia: open in part | The contact form and the online forms are switched off as a precaution. Small employers who file the quarterly report on those forms (FC-20, FC-21) are sent to Employer Self Service ([Virginia Employment Commission](https://www.vec.virginia.gov/temporary-service-notice); [other ways to reach it](https://www.vec.virginia.gov/alternate-forms-contact)) |
-| Georgia: open again | The Employer Portal is available again ([Georgia Department of Labor](https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online), December 21) |
-| Indiana: sign-in page opens | The employers' sign-in page opened when read. The agency writes that it stopped suspicious behavior quickly and took the portal offline to complete security patching; we found no page that says in words that it is back ([Indiana Department of Workforce Development](https://www.in.gov/dwd/newsroom/blog/indiana-unemployment-insurance-program-responds-successfully-to-nationwide-cybersecurity-attack)) |
-| New Jersey: claims platform restored | The department took its systems for unemployment, temporary disability, family leave and workers' compensation offline on December 2. The unemployment platform for claims is fully restored since December 17; the notice does not name the employers' side ([New Jersey Department of Labor and Workforce Development](https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml), December 18) |
-| South Carolina: open again | SUITS, the employers' tax system, was brought down after unauthorized access, came back on December 7, went down on December 9 for a patch and was back that evening. The agency says that documents with names and wages of about 2,400 workers were downloaded ([South Carolina Department of Employment and Workforce](https://www.dew.sc.gov/news/2026-12/south-carolina-department-employment-and-workforce-responds-recent-cyber-incident), December 10; [its sign-in page](https://www.dew.sc.gov/employers/suits)) |
-| Michigan: planned closing | MiUI, where employers handle unemployment tax, is off on December 23 from 6 to 8 PM ([Michigan Unemployment Insurance Agency](https://www.michigan.gov/leo/bureaus-agencies/uia)) |
-| Minnesota: planned closing | Online accounts are off on December 25 ([Minnesota Unemployment Insurance](https://ui.mn.gov/employers/)) |
-| New York: planned closing | NYS-45 Web File, for the quarterly return on withholding, wages and unemployment insurance, is off from 5 PM on December 31 to 9 AM on January 6. From 4 PM on January 1 to 7 AM on January 4 nobody can use any application on the Tax Department's website or log in to Online Services; what has to be filed in that time may be filed on paper ([Department of Taxation and Finance](https://www.tax.ny.gov/online/), December 22; [what the NYS-45 covers](https://dol.ny.gov/bizserve/ui/prg/filing)) |
-
-**No notice of a current outage for employers** on the page read on December 23, 2026, which is no proof that every part works, because this site signs in nowhere: [Alabama](https://workforce.alabama.gov/employers/), [Alaska](https://labor.alaska.gov/news/2026/news26-23.htm), [Arkansas](https://tax21.reemployment.acom.arkansas.gov/), [California](https://eddservices.edd.ca.gov/), [Colorado](https://cdle.colorado.gov/ui/employers/account-management), [District of Columbia](https://essp.does.dc.gov/), [Florida](https://floridarevenue.com/taxes/eservices/Pages/rtlogin.aspx), [Hawaii](https://labor.hawaii.gov/ui/employer-website/), [Idaho](https://www2.labor.idaho.gov/eServices/EmployerPortal/Login), [Illinois](https://ides.illinois.gov/employer-resources/tax-employer-information.html), [Iowa](https://workforce.iowa.gov/employers/unemployment-insurance), [Kentucky](https://ui.ky.gov/Redesign/ResourcePages/KUIPEmployerTPAResources.aspx), [Louisiana](https://laors9.laworks.net/lawatsemployer/Identity/Account/Login), [Montana](https://uid.dli.mt.gov/employers/), [Nebraska](https://dol.nebraska.gov/UITax/UnemploymentInsuranceTax/CombinedTaxRates), [New Mexico](https://www.dws.nm.gov/News/Latest-News/new-mexicos-enhanced-security-protocols-protect-integrity-of-unemployment-insurance-system), [North Carolina](https://www.des.nc.gov/ncsuits), [North Dakota](https://www.jobsnd.com/news/scheduled-maintenance-wednesday-december-16th-will-affect-job-seekers-and-employers), [Ohio](https://thesource.jfs.ohio.gov/employer.html), [Oklahoma](https://eztaxexpress.oesc.ok.gov/), [Pennsylvania](https://www.uctax.pa.gov/), [South Dakota](https://dlr.sd.gov/ra/businesses/default.aspx), [Tennessee](https://www.tn.gov/jobs4tn), [Utah](https://jobs.utah.gov/ui/Employer/EmployerHome.aspx), [Vermont](https://employerregistration.labor.vermont.gov/), [Washington](https://esd.wa.gov/about-us/alerts-and-updates) and [West Virginia](https://workforcewv.org/businesses/unemployment-tax-information/tax-filing-reporting/).
-
-**Not read**, because the site lets no program in; its own page tells you: [Arizona](https://des.az.gov/services/employment/unemployment-employer), [Massachusetts](https://www.mass.gov/orgs/department-of-unemployment-assistance), [Nevada](https://nui.nv.gov/ESS/_/), [New Hampshire](https://www.nhes.nh.gov/), [Rhode Island](https://dlt.ri.gov/ui/employers), [Wisconsin](https://dwd.wisconsin.gov/ui/) and [Wyoming](https://wyui.wyo.gov/).
-
-A state's own page is newer than this table. The table is about unemployment insurance only: the employer's account number, rate, wage reports and separation notices, not state income tax withholding. It is information, not tax, legal or payroll advice.
-
-## What happened, day by day?
-
-- **December 22:** Kansas has no estimated date for full public access; it has paid benefits again since December 21 ([its release, printed by Hays Post](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)). Connecticut put off the return it had planned for that day, because of critical concerns that arose during testing; each test takes 5 to 11 hours ([its press release](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing?language=en_US)). Maryland updated its [questions and answers](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml): no day for BEACON's return.
-- **December 21:** Georgia's Employer Portal is available again ([its notice](https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online)). Maine: no day yet for ReEmployME ([its page](https://www.maine.gov/labor/reemployme/)). Connecticut asks employers to answer every separation notice, also for lack of work ([its press release](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update-employer-information-fraud-prevention?language=en_US)).
-- **December 17:** New Jersey's unemployment platform for claims, offline since December 2, is restored for all users; those with an account of the last 12 months were back on December 15 ([its press release](https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml)).
-- **December 14:** Maine takes ReEmployME offline at 1:30 AM, in response to suspicious activity ([its press release](https://www.maine.gov/labor/news_events/article.shtml?id=13370159)). Missouri says that UInteract works for everybody who has an account, and that nobody can register for a new one ([its notice](https://labor.mo.gov/news/press-releases/update-unemployment-insurance-application-uinteract)). Texas, with several systems offline after a cyber incident, gives employers and claimants extra time for deadlines since December 4 ([Fox 4](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe)).
-- **December 13:** Connecticut shuts ReEmployCT down ([its press release of December 22](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing?language=en_US)). Mississippi takes its system offline until further notice ([WLOX](https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/)).
-- **December 9:** South Carolina's SUITS, the employers' tax system, is back online after a patch ([its press release](https://www.dew.sc.gov/news/2026-12/south-carolina-department-employment-and-workforce-responds-recent-cyber-incident)).
-- **December 8:** Kansas switches off public access, to protect the personal information of claimants and employers ([its bulletin](https://content.govdelivery.com/accounts/KSOG/bulletins/4368105)).
-
-The words are the states' own: Connecticut, Kansas and Mississippi write of a cyberattack, Maine and Maryland of a cybersecurity incident, Texas of a cyber incident, Missouri and South Carolina of unauthorized access, Virginia of a precaution. Delaware's notice names an upgrade. The states' own sites in Kansas, Mississippi and Texas let no program in; for these three the table also gives what a news site printed from the agency's statement, and names it.
-
-## What does a closed site hold up when you change payroll companies?
-
-- **The account number and the rate.** Four companies differ when one is missing. Gusto adds state and local account numbers later ([set-up](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 22, 2026). OnPay asks for the unemployment ID and the rate of each state ([switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 9, 2026). At Patriot a number you have applied for can be entered later ([what is needed](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 21, 2026). SurePayroll has the numbers on its list for a January start ([year-end article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026). The payroll company you have now files under them, so it has the number and the 2026 rate ([what to ask it for](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)); from January 1 the 2027 rate counts.
-- **The permission.** Where a state takes it only in the employer's online account, that step waits until the site is back. Maine has a form for it, UC-28, and [Maryland's tax page](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml) lists one too; ask the agency whether it takes the form now.
-- **The wage report for October to December.** Texas gives extra time to employers who have had a deadline since December 4, with instructions to follow once its systems are back; [Fox 4's report](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe) does not name the quarterly report. No other notice we could read moves the date of this report. The dates differ by state: Connecticut's general [due-date page](https://portal.ct.gov/dol/knowledge-base/articles/unemployment-taxes/what-are-the-due-dates-of-my-quarterly-tax-returns), older than the outage, says January 31 or the next business day; Michigan names [January 25, 2027](https://www.michigan.gov/leo/news/2026/12/01/uia-urges-employers-to-review-accounts-and-payments-for-tax-savings-in-2027). Kansas promises guidance to those who cannot meet a deadline. Agree in writing which company files it and pays the tax.
-- **The 2027 rate.** Maryland's general tax page, which does not mention the outage, says that the January notice is in BEACON and is also sent [the way you chose](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml): that second way counts for as long as BEACON is closed.
-
-The last day to start with a new company for a first payday on January 8 or 15: [six of them side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
-
-How each state lets a payroll company in, and how the old one's access ends: [15 states, from their own pages](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/).
-
-## Who should not switch now
-
-An employer whose new payroll company needs the state account number or the rate before the first payroll, while the state's site is closed and neither is on paper: the present payroll company files under both and can name them.
-
-## How is this table kept?
-
-Each row rests on a page of the state's own agency, linked in the row; for Kansas, Mississippi and Texas, whose own sites let no program in, on a news site that printed or reported the agency's statement. A program opens those pages again several times a day. When a page no longer says what the row says, or cannot be read for a day, the row loses its status (a planned closing stays until its day is over) and says so until somebody has read the page. "Closed" means that the agency's own page says employers cannot get in; for Kansas, that it has no date for full public access. Something wrong here? Write to [team@payrollswitchguide.com](mailto:team@payrollswitchguide.com); an agency's correction goes in the same day.
-
-## Quick answers
-
-### Is Maryland's BEACON open to employers?
-
-No, by its own page, read on December 23, 2026, at 11:37 AM Pacific time. BEACON is offline, with no day for its return. The agency cannot help with employers' or agents' accounts at this time; it answers general questions at 410-949-0033, Monday to Friday, 8:00 AM to 4:30 PM, but not on December 24 and 25. Its general tax page, which does not mention the outage, also takes a paper check, mailed to P.O. Box 17291, Baltimore, MD 21297-0365. The page it rests on is linked in [its row](#state-sites).
-
-### Is Connecticut's ReEmployCT back for employers?
-
-No, by its own page, read on December 23, 2026, at 11:37 AM Pacific time. Employers cannot get into ReEmployCT, shut since December 13. The return planned for December 22 was put off, with no new day. Separation notices (form 21A) should still be answered, also for lack of work, through SIDES or on paper. The page it rests on is linked in [its row](#state-sites).
-
-### Do employers get more time because of the outage?
-
-In Kansas and Texas, by the notices we could read. Kansas accepts late answers to its requests for information from those who could not respond while the system was offline, and promises guidance for other deadlines. Texas gives extra time to employers who have had a deadline since December 4, as Fox 4 reported on December 14. No notice we could read names a new date for the wage report for October to December. Read on December 23, 2026; the agency's own page counts.
-
-## Sources
-
-- [Connecticut Department of Labor: ReEmployCT Cyberattack Recovery](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery)
-- [Maryland Department of Labor: BEACON Cybersecurity Incident, questions and answers](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)
-- [Maine Department of Labor: ReEmployME System Outage](https://www.maine.gov/labor/reemployme/)
-- [Kansas Department of Labor: release of December 22, 2026, printed by Hays Post](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0) and [bulletin of December 15](https://content.govdelivery.com/accounts/KSOG/bulletins/4368105)
-- [Texas Workforce Commission: sign-in address of Unemployment Tax Services](https://apps.twc.texas.gov/UITAXSERV/security/logon.do)
-- Every other state: the page linked in [the table and the list](#state-sites)
 
 This page is information, not tax, legal or payroll advice.
