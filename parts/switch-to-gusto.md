@@ -1,6 +1,6 @@
 ## How do I switch to Gusto from the payroll company I have now? {#from}
 
-What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup, pay date by pay date ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 22, 2026).
+What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup: the quarter's totals for each quarter that is over, then each pay date of the current one ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026).
 
 <!--from-box-->
 
@@ -16,7 +16,7 @@ A first payday in January leaves little to bring: Gusto's own guide says a Janua
 | [OnPay](/cancel-onpay-payroll/) | By hand | None named; a month begun is paid in full |
 | [Patriot Software](/cancel-patriot-payroll/) | By hand | None named; you pay for the days used |
 | [Paychex Flex](/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report |
-| [Paycom](/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report |
+| [Paycom](/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early |
 | [Paycor](/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise |
 | [Paylocity](/cancel-paylocity-payroll/) | By hand | Not on a public page; it is in your agreement |
 | [QuickBooks Payroll](/cancel-quickbooks-payroll/) | Import of the employee report and the Payroll Summary by Employee | None named; $150 if Intuit prepares your year-end forms |
@@ -24,12 +24,12 @@ A first payday in January leaves little to bring: Gusto's own guide says a Janua
 | [Rippling](/cancel-rippling-payroll/) | By hand | 30 days before the term ends, in writing |
 | [Square Payroll](/cancel-square-payroll/) | By hand | None named |
 | [SurePayroll](/cancel-surepayroll-payroll/) | By hand | None named; cancel anytime |
-| [Toast Payroll](/cancel-toast-payroll/) | By hand | 30 days before the yearly term of its POS contract renews, in writing |
+| [Toast Payroll](/cancel-toast-payroll/) | By hand | Its FEIN deactivation form in before the last day of the quarter of your final payroll; otherwise the monthly fees go on |
 | [TriNet](/cancel-trinet-payroll/) | Not on Gusto's import list; ask Gusto how it goes in | PEO contract not on a public page |
 | [Wave Payroll](/cancel-wave-payroll/) | By hand | None named; a last bill comes the month after |
 | Another one, such as Namely | By hand | Read your own agreement |
 
-Gusto's side was read on December 22, 2026. Each other company's notice and fees come from its own pages, read between December 9 and 21, 2026; the page behind its name gives the source, the day, the steps and what happens to your records.
+Gusto's import list was read on December 22, 2026; "By hand" is what follows for a company that is not on it. Each other company's notice and fees come from its own pages, read between December 9 and 22, 2026; the page behind its name gives the source, the day, the steps and what happens to your records.
 
 ### Moving from TriNet to Gusto {#from-trinet}
 

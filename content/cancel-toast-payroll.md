@@ -57,8 +57,7 @@ More on the authorization form is on [Do I need a new Form 8655 when I switch pa
 
 Each line repeats something in the readings above. None of it is advice.
 
-- Toast's article said telling Toast of an intention to leave is not enough: its own cancellation process has to be completed, ahead of the renewal date.
-- The article said the order and Merchant Agreement renew automatically for a further period unless notice is given. The period and the notice are under "Notice and fees Toast Payroll states" above.
+- For the POS contract, Toast's article said written notice goes to Toast at least 30 days before the term ends, and that notice alone is not enough: its own cancellation process has to be completed too. Otherwise the order and Merchant Agreement renew automatically. That article does not name Payroll.
 - Who produces the year's W-2s depends on the last check date. Toast's FEIN removal article said that with a last check date in December and the new provider's first in January, Toast also does the annual filings and the W-2s; its year-end article said that when a company ended its contract during the year, the new provider produces them.
 - Toast's FEIN removal article said the deactivation form has to reach Toast before the last day of the quarter of the final payroll; if it does not, Toast Payroll's monthly fees continue and Toast keeps filing.
 - The same article said that when a business closes or ends all its FEINs, access to Toast Payroll lasts 60 days into the following year, and more access can be bought monthly. That is the date to plan a download around.

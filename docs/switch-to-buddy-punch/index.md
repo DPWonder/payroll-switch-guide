@@ -156,7 +156,7 @@ On December 21, 2026, Buddy Punch's pricing page showed: Payroll add-on (added t
 - [Buddy Punch: buddypunch.com/time-clock-software/integrations](https://buddypunch.com/time-clock-software/integrations/) (read December 9, 2026)
 - [Buddy Punch: docs.buddypunch.com/en/articles/3658393-payroll-integrations](https://docs.buddypunch.com/en/articles/3658393-payroll-integrations) (read December 9, 2026)
 - [Buddy Punch: docs.buddypunch.com/en/articles/6687831-how-to-access-w-2...](https://docs.buddypunch.com/en/articles/6687831-how-to-access-w-2s-or-1099s-employee-contractor-web) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-buddy-punch/](https://payrollswitchguide.com/switch-to-buddy-punch/) has a disclosed Buddy Punch referral link.

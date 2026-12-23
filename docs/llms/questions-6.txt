@@ -9,7 +9,7 @@ The full text of 11 pages, one after another. Every page: https://payrollswitchg
 Source: https://payrollswitchguide.com/switch-payroll-providers-in-first-quarter/
 Checked: 2026-12-22
 
-On December 7, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
+On December 22, 2026, the IRS instructions for Form 941 said the return for the first quarter (January, February, March) is due April 30, and that Form 941 is filed only once for each quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So a switch that starts after January 1 lands inside the first quarter, and the two providers have to agree which of them files it.
 
 **Your own dates and cost:** with JavaScript on, this page shows which providers' stated switch times fit before the first payday you pick, and what the listed plans come to a month for the number of people you pay. Both tools also have pages of their own: the [switch planner](https://payrollswitchguide.com/switch-planner/) and the [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -67,7 +67,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What the IRS says about the first quarter
 
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
@@ -107,7 +107,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/switch-payroll-to-start-april-1/
 Checked: 2026-12-22
 
-On December 7, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
+On December 22, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
 
 Each provider's own pages state how long setup takes and what they need when a business has already paid people in the year; both are below, provider by provider, with each page linked and the day it was read. None of these pages names April 1 as a date, and this page does not pick a start date for any business. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -162,7 +162,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What the IRS says about the quarters
 
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 
@@ -425,7 +425,7 @@ For a list of the reports each provider asks for, see [What reports do I need fr
 
 ## Why starting on January 1 is simpler than switching mid-year
 
-Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
+Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them in onboarding: quarter-to-date amounts for each past quarter, and each check date of the current quarter from its paystubs; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 
 Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 12, 2026.
 

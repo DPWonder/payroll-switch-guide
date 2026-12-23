@@ -6,7 +6,7 @@ type: question
 checked: 2026-12-22
 description: The 2027 Form W-4 is out. Who has to fill one in, what changed from 2026, the day an exemption runs out, and what a new payroll provider needs.
 ---
-On {{oday:w4_in_effect,0}}, IRS Publication 15 (2027) said a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The final 2027 form is out ([IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf)), and new employees are asked to complete that one.
+On {{oday:w4_in_effect,0}}, IRS Publication 15 (2027) said a Form W-4 for 2026 or earlier years remains in effect for 2027 unless the employee gives the employer a 2027 Form W-4, and that an employee who gave a Form W-4 before 2020 isn't required to submit a new one merely because the form was redesigned ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The exception is an employee who claimed exemption from withholding for 2026: a new form is due by February 16, 2027. The final 2027 form is out ([IRS, Form W-4 (2027), PDF](https://www.irs.gov/pub/irs-pdf/fw4.pdf)), and new employees are asked to complete that one.
 
 A Form W-4 is the employee's withholding certificate, and it is given to the employer, not to the payroll provider. When a business moves its payroll from one provider to another, the employer and its employer identification number (EIN) stay the same; what changes is the company that runs the payroll for it. This page lists what changed on the 2027 form, what IRS pages say about when an existing Form W-4 stays in effect and when a new one is needed, and what payroll providers' own pages ask for at a switch, each with the day it was read. It covers the federal Form W-4 only; state withholding forms come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -19,6 +19,7 @@ A Form W-4 is the employee's withholding certificate, and it is given to the emp
 | Standard deduction in the Deductions Worksheet: single or married filing separately | $16,100 | $16,600 |
 | The same, head of household | $24,150 | $24,925 |
 | The same, married filing jointly or qualifying surviving spouse | $32,200 | $33,200 |
+| Step 4(a), other income: what the form names | Interest, dividends and retirement income | Self-employment income too |
 | An employee who claims exemption gives the next form by | February 16, 2027 | February 15, 2028 |
 | Length | 5 pages | 8 pages |
 
@@ -54,10 +55,10 @@ What payroll services list for doing this each payday, for your number of people
 | Situation | What the IRS pages say | Source |
 |---|---|---|
 | An employee with a Form W-4 on file who changes nothing | No new form: one for 2026 or earlier years remains in effect for 2027 | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
-| A new employee | The 2027 form, signed, when they start work; effective with the first wage payment | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
-| An employee who claimed exemption from withholding for 2026 | A new form by February 16, 2027 to stay exempt; February 15 is a holiday that year. Without it, you begin withholding on February 17 | [IRS, Form W-4 (2026)](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf), [Pub. 509 (2027)](https://www.irs.gov/publications/p509) |
+| A new employee | The 2027 form, signed, when they start work; effective with the first wage payment. Without one, the employer withholds as for single or married filing separately, with no other entries | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
+| An employee who claimed exemption from withholding for 2026 | A new form by February 16, 2027 to stay exempt; February 15 is a holiday that year. Without it, you begin withholding on February 17 | [IRS, Form W-4 (2026)](https://www.irs.gov/pub/irs-prior/fw4--2026.pdf), [Pub. 509 (2027), PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf) |
 | An employee who wants to change withholding | A replacement Form W-4, on the redesigned form, put into effect by the start of the first payroll period ending on or after the 30th day after it is received | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
-| An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
+| An invalid Form W-4 | Not used; the employer asks for another and meanwhile withholds under an earlier valid form, or, if there is none, as for single or married filing separately, with no other entries | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
 | Your payroll provider changes | None of the IRS pages read names it as a reason for a new form | The next section |
 | A business taken over by another employer | The successor secures new Forms W-4 unless the Revenue Procedure 2004-53 alternative procedure applies | [IRS, Pub. 15 (2027)](https://www.irs.gov/publications/p15) |
 | An IRS lock-in letter for an employee | Forms W-4 that lower withholding below the letter are disregarded until the IRS says otherwise | [IRS, Topic no. 753](https://www.irs.gov/taxtopics/tc753) |
@@ -104,12 +105,12 @@ How long the signed forms are kept, next to every other payroll record, is on [H
 
 Each of these lines is what a provider's page said about W-4s at a switch or at setup, with the day it was read:
 
-- OnPay, guide to switching mid-year, read December 7, 2026: its list of what is needed to switch includes W-4s, and it says the new provider has no access to W-2s, W-4s or 1099s processed by the former provider, so collect them. Source: [onpay.com](https://onpay.com/insights/switch-payroll-software-mid-year-guide/).
-- Square Payroll, sign-up help article, read December 7, 2026: employees give their Form W-4 withholding details; a business switching midyear also gathers each employee's Form W-4 and state withholding form. Source: [squareup.com help article 5605](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll).
-- SurePayroll, guide to switching providers, read December 7, 2026: for a mid-year switch, its list of data includes W-4s, direct deposit details, pay rates and deductions. Source: [surepayroll.com](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers).
-- Remote, US transition guide, read December 7, 2026: W-4s are on its list of what to ask the old provider for. Source: [support.remote.com](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide).
-- Patriot Software, setup checklist, read December 7, 2026: employee W-4 details, including names, dates of birth, hire dates, addresses, Social Security numbers and filing status. Source: [help.patriotsoftware.com](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll).
-- Toast Payroll, onboarding article, read December 7, 2026: every staff member gives Form W-4 information (federal, state and local where applicable). Source: [support.toasttab.com](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding).
+- OnPay, guide to switching mid-year, read December 22, 2026: its list of what is needed to switch includes W-4s, and it says the new provider has no access to W-2s, W-4s or 1099s processed by the former provider, so collect them. Source: [onpay.com](https://onpay.com/insights/switch-payroll-software-mid-year-guide/).
+- Square Payroll, sign-up help article, read December 22, 2026: employees give their Form W-4 withholding details; a business switching midyear also gathers each employee's Form W-4 (if paid by check, or to enter the details itself) and state withholding form (where the state withholds income tax). Source: [squareup.com help article 5605](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll).
+- SurePayroll, guide to switching providers, read December 22, 2026: its list of data needed to switch includes W-4s, direct deposit details, pay rates and deductions. Source: [surepayroll.com](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers).
+- Remote, US transition guide, read December 22, 2026: W-4s are on its list of documents to request from the customer or the previous payroll provider. Source: [support.remote.com](https://support.remote.com/payroll/united-states/employee-payroll/smooth-transition-to-remote-payroll-in-the-us-essential-communication-guide).
+- Patriot Software, setup checklist, read December 22, 2026: the employee W-4 form, filled out by the employees, with names, dates of birth, hire dates, addresses, Social Security numbers and filing status. Source: [help.patriotsoftware.com](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll).
+- Toast Payroll, onboarding article, read December 22, 2026: every staff member gives Form W-4 information (federal, state and local where applicable), and every imported employee completes a Form W-4 there. Source: [support.toasttab.com](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding).
 
 The lines read ask for the forms or their details; none of them says the IRS requires employees to sign a new Form W-4 because the employer changed providers. The other steps of a switch are on [What is on a payroll provider switching checklist?](/payroll-provider-switching-checklist/) What federal and state pages say about telling employees of the switch itself is on [Do I have to tell employees I'm changing payroll providers?](/do-i-have-to-tell-employees-when-i-change-payroll-providers/)
 
@@ -135,7 +136,7 @@ This page is about Form W-4, not about whether to change providers. The pages re
 
 ### Do employees need to fill out a new W-4 when we change payroll companies?
 
-IRS Publication 15 (2027), read on December 22, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching.
+IRS Publication 15 (2027), read on December 22, 2026, says a Form W-4 remains in effect until the employee gives the employer a new one, and none of the IRS pages read names a change of payroll provider as a reason for a new form. The employer stays the same and keeps the signed forms. What changes is who needs the details: OnPay, Square Payroll, SurePayroll and Remote each listed W-4s among what to gather when switching, and Toast Payroll has every imported employee complete one.
 
 ### Do employees need to fill out a new W-4 every year?
 
@@ -153,7 +154,7 @@ Only a claim of exemption does, by IRS Topic no. 753, read on December 7, 2026: 
 - [IRS: Publication 15-T (2027), Federal Income Tax Withholding Methods](https://www.irs.gov/publications/p15t)
 - [IRS: Publication 15-T (2026), PDF](https://www.irs.gov/pub/irs-prior/p15t--2026.pdf)
 - [IRS: Publication 15-B (2026), Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b)
-- [IRS: Publication 509 (2027), Tax Calendars](https://www.irs.gov/publications/p509)
+- [IRS: Publication 509 (2027), Tax Calendars, PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf)
 - [IRS: Topic no. 753, Form W-4, Employee's Withholding Certificate](https://www.irs.gov/taxtopics/tc753)
 - [IRS: Hiring employees](https://www.irs.gov/businesses/small-businesses-self-employed/hiring-employees)
 - [IRS: Third party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)

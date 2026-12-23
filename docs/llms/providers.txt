@@ -17,7 +17,7 @@ Each line below is dated and links the Gusto page it came from; where a page was
 
 ## How do I switch to Gusto from the payroll company I have now? {#from}
 
-What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup, pay date by pay date ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 22, 2026).
+What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup: the quarter's totals for each quarter that is over, then each pay date of the current one ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026).
 
 A first payday in January leaves little to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026).
 
@@ -31,7 +31,7 @@ A first payday in January leaves little to bring: Gusto's own guide says a Janua
 | [OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/) | By hand | None named; a month begun is paid in full |
 | [Patriot Software](https://payrollswitchguide.com/cancel-patriot-payroll/) | By hand | None named; you pay for the days used |
 | [Paychex Flex](https://payrollswitchguide.com/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report |
-| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report |
+| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early |
 | [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise |
 | [Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/) | By hand | Not on a public page; it is in your agreement |
 | [QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) | Import of the employee report and the Payroll Summary by Employee | None named; $150 if Intuit prepares your year-end forms |
@@ -39,12 +39,12 @@ A first payday in January leaves little to bring: Gusto's own guide says a Janua
 | [Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/) | By hand | 30 days before the term ends, in writing |
 | [Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) | By hand | None named |
 | [SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) | By hand | None named; cancel anytime |
-| [Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) | By hand | 30 days before the yearly term of its POS contract renews, in writing |
+| [Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) | By hand | Its FEIN deactivation form in before the last day of the quarter of your final payroll; otherwise the monthly fees go on |
 | [TriNet](https://payrollswitchguide.com/cancel-trinet-payroll/) | Not on Gusto's import list; ask Gusto how it goes in | PEO contract not on a public page |
 | [Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/) | By hand | None named; a last bill comes the month after |
 | Another one, such as Namely | By hand | Read your own agreement |
 
-Gusto's side was read on December 22, 2026. Each other company's notice and fees come from its own pages, read between December 9 and 21, 2026; the page behind its name gives the source, the day, the steps and what happens to your records.
+Gusto's import list was read on December 22, 2026; "By hand" is what follows for a company that is not on it. Each other company's notice and fees come from its own pages, read between December 9 and 22, 2026; the page behind its name gives the source, the day, the steps and what happens to your records.
 
 ### Moving from TriNet to Gusto {#from-trinet}
 
@@ -82,7 +82,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 ## Whether Gusto brings over your payroll history
 
-Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
+Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them in onboarding: quarter-to-date amounts for each past quarter, and each check date of the current quarter from its paystubs; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 
 Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 12, 2026.
 
@@ -238,7 +238,7 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/179147571483347](https://support.gusto.com/article/179147571483347) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/106622170100000/distribute-w-2s...](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/106622141100000/view-print-or-d...](https://support.gusto.com/article/106622141100000/view-print-or-download-your-w-2-for-employees) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-gusto/](https://payrollswitchguide.com/switch-to-gusto/) has a disclosed Gusto referral link.
@@ -417,7 +417,7 @@ ADP's own page, read December 7 and 12, 2026, said: ADP says it can support a mo
 - [ADP: sbshrs.adpinfo.com/getting-started-with-adp](https://sbshrs.adpinfo.com/getting-started-with-adp) (read December 22, 2026)
 - [ADP: sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-...](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day) (read December 22, 2026)
 - [ADP: adp.com/contact-us/support-for-employees/form-w2-and-form...](https://www.adp.com/contact-us/support-for-employees/form-w2-and-form-1099-for-employees.aspx) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open ADP's own page about switching](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/switching-to-adp). This is not a referral link. This site earns nothing if you use it.
@@ -605,13 +605,13 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) (read December 15, 2026)
 - [Paychex: paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms) (read December 9, 2026)
 - [Paychex: download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf) (read December 15, 2026)
-- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 9, 2026)
+- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 22, 2026)
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
 - [Paychex: paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks) (read December 22, 2026)
 - [Paychex: go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGui...](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf) (read December 22, 2026)
 - [Paychex: paychex.com/articles/payroll-taxes/payroll-calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar) (read December 22, 2026)
 - [Paychex: paychex.com/articles/payroll-taxes/year-end-payroll-benef...](https://www.paychex.com/articles/payroll-taxes/year-end-payroll-benefits-planning) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paychex's own page about switching](https://www.paychex.com/payroll/switch-payroll-companies). This is not a referral link. This site earns nothing if you use it.
@@ -806,7 +806,7 @@ QuickBooks Payroll's own page, read December 9, 2026, said: Supported. Starting 
 - [QuickBooks Payroll: quickbooks.intuit.com/community/getting-the-most-out-of-q...](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/why-don-t-my-w-2-and-941-match-top-year-end-payroll-questions-for-quickbooks-workforce-377605) (read December 21, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/fo...](https://quickbooks.intuit.com/learn-support/en-us/help-article/form-w-2/view-print-w-2s-quickbooks-workforce/L0fCqetxm_US_en_US) (read December 22, 2026)
 - [QuickBooks Payroll: quickbooks.intuit.com/learn-support/en-us/help-article/de...](https://quickbooks.intuit.com/learn-support/en-us/help-article/deliver-paycheck/invite-employees-quickbooks-workforce-see-pay-w-2s/L1Rh6k0Mz_US_en_US) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open QuickBooks Payroll's own pricing page](https://quickbooks.intuit.com/payroll/pricing/). This is not a referral link. This site earns nothing if you use it.
@@ -1018,7 +1018,7 @@ Rippling's own page, read December 9, 2026, said: You can switch to Rippling at 
 - [Rippling: rippling.com/compare/rippling-vs-gusto](https://www.rippling.com/compare/rippling-vs-gusto) (read December 9, 2026)
 - [Rippling: rippling.com/platform/integrations](https://www.rippling.com/platform/integrations) (read December 9, 2026)
 - [Rippling: rippling.com/partners/accountants-partnership-program](https://www.rippling.com/partners/accountants-partnership-program) (read December 9, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-rippling/](https://payrollswitchguide.com/switch-to-rippling/) has a disclosed Rippling referral link.
@@ -1200,7 +1200,7 @@ OnPay's own page, read December 9, 2026, said: Switch page says switching works 
 - [OnPay: help.onpay.com/hc/en-us/articles/200109137-California-Pow...](https://help.onpay.com/hc/en-us/articles/200109137-California-Power-of-Attorney-required) (read December 9, 2026)
 - [OnPay: onpay.com/payroll/software/accountants](https://onpay.com/payroll/software/accountants/) (read December 9, 2026)
 - [OnPay: help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-...](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027) (read December 21, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open OnPay's own page about switching](https://onpay.com/payroll/software/switch-payroll-companies/). This is not a referral link. This site earns nothing if you use it.
@@ -1382,7 +1382,7 @@ Justworks's own page, read December 12, 2026, said: PEO: create trial account; c
 
 ### How do we move from Paycom to Justworks?
 
-Justworks's own page, read December 12 and 14, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. On leaving Paycom, read December 9, 2026: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf).
+Justworks's own page, read December 12 and 14, 2026, said: PEO: a year-to-date payroll report per employee: Social Security, Medicare and unemployment withholdings, work state(s), period from January 1 to the Justworks start date; PDF, CSV or Excel, showing each name, state and YTD taxable wages. PEO enrollment documents: formation documents (Articles of Incorporation); loss runs report if a workers' comp policy is active; EPLI certificate if any; for health: Summary of Benefits and Coverage per plan, latest invoice, renewal packet if available. Payroll-only, if paid under the EIN this calendar year: YTD report; payroll journal per pay period (check dates for current quarter) or month-to-date report; quarterly returns (941, 940, state); cash requirements (list of tax deposits the old provider made). Payroll-only also needs: IRS deposit schedule (semiweekly or monthly), state withholding and state unemployment account details, company bank account, and a signatory's date of birth, Social Security Number and address for ID verification. Payroll-only, coming from another payroll provider: a Cash Requirements report, which 'would be a complete list of tax deposits made by that provider'. On leaving Paycom, read December 22, 2026: Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf).
 
 ### Can I switch to Justworks in the middle of the year?
 
@@ -1415,7 +1415,7 @@ Justworks's own page, read December 12, 2026, said: PEO: YTD data lets Justworks
 - [Justworks: help.justworks.com/hc/en-us/articles/360004990551-Managin...](https://help.justworks.com/hc/en-us/articles/360004990551-Managing-Your-Outside-401-k) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/360004473392-Wage-Ga...](https://help.justworks.com/hc/en-us/articles/360004473392-Wage-Garnishment-Orders) (read December 12, 2026)
 - [Justworks: help.justworks.com/hc/en-us/articles/30319977757979-Justw...](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) (read December 21, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Justworks's own pricing page](https://www.justworks.com/pricing). This is not a referral link. This site earns nothing if you use it.

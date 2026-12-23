@@ -93,7 +93,7 @@ Deel:
 
 Deel's Terms of Service: payment obligations for a billing cycle 'cannot be canceled after a billing cycle has commenced', and there is no partial refund for stopping before the end of a billing cycle; fees paid are non-refundable except as the terms or the law say. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
 
-Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 9, 2026.
+Deel's Payroll Terms of Service (effective December 09, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account, read December 9, 2026, names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 22, 2026.
 
 ## Sources
 

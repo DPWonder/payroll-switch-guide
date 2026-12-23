@@ -32,7 +32,7 @@ Medicare tax has no wage base, and a further tax starts at a fixed amount of pay
 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-Which federal taxes the employer pays itself and which it withholds from pay, with the rates for 2026 and 2027, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What all of them do to one paycheck, 2026 next to 2027: [type an employee's pay](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027).
+Which federal taxes the employer pays itself and which it withholds from pay, with the rates for 2026 and 2027, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What three of them do to one paycheck, 2026 next to 2027: [type an employee's pay](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027).
 
 ## When an employee passes the base during the year
 
@@ -62,7 +62,7 @@ Joining or leaving a PEO is a separate case, on [Do Social Security and FUTA wag
 
 ### What is the Social Security wage base for 2027?
 
-$192,300. SSA's notice in the Federal Register, published October 26, 2026 and read on December 22, 2026, sets the contribution and benefit base at that amount for pay received in 2027, up from $184,500 for 2026.
+$192,300. SSA's notice in the Federal Register, published October 26, 2026 and read on December 4, 2026, sets the contribution and benefit base at that amount for pay received in 2027, up from $184,500 for 2026.
 
 ### What was the Social Security wage base in 2026?
 

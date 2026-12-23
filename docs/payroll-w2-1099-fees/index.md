@@ -9,12 +9,12 @@ The fee for year-end forms is easy to miss because it is rarely on the plan card
 
 ## Which payroll services include W-2s and 1099s in their price? {#included}
 
-A to Z, from each provider's own page, read December 22, 2026 (OnPay's year-end dates: December 12):
+A to Z, from each provider's own page, read December 22, 2026 (OnPay's year-end dates: December 12; Wave's checklist: December 4):
 
 | Provider | Year-end W-2s and 1099s | Paper copy by mail, each | Source |
 |---|---|---|---|
 | ADP (RUN) | Extra fee, no amount shown | Not shown | [Plans](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages) |
-| Buddy Punch | Included, as electronic copies | $4.99 | [Fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) |
+| Buddy Punch | Included, as electronic copies | $4.99; required for workers who left | [Fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) |
 | Gusto | Filing W-2s is included | Not stated on the pages read | [Switching page](https://gusto.com/product/solutions/switch-providers) |
 | OnPay | Included in every plan | $10; printing them yourself is free | [Pricing](https://onpay.com/payroll/software/costs-pricing/), [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
 | Patriot Software (Full Service) | W-2s and year-end filings included; 1099 e-filing is optional | You print them, or give them electronically | [Pricing](https://www.patriotsoftware.com/pricing/) |
@@ -22,8 +22,8 @@ A to Z, from each provider's own page, read December 22, 2026 (OnPay's year-end 
 | Rippling | Filed, with digital copies | "A small fee", no amount shown | [Small businesses](https://www.rippling.com/solutions/small-businesses) |
 | Square Payroll | Included, as digital copies | $3 | [Pricing](https://squareup.com/us/en/payroll/pricing) |
 | SurePayroll | $50 a year plus $5 per form | Not stated | [Pricing](https://www.surepayroll.com/pricing) |
-| Toast Payroll | Not stated on the page read | $5 per printed W-2 | [Billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information) |
-| Wave Payroll | W-2s and 1099-NECs are made; its IRS filing leaves out 1099s | Not stated | [Payroll](https://www.waveapps.com/payroll) |
+| Toast Payroll | W-2s filed, with digital copies, if you used it the full year; whether the plan price covers them is not stated | $5 plus shipping, sent to you, not to your employees | [Billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), [W-2 article](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) |
+| Wave Payroll | W-2s and 1099-NECs are made; its pages disagree on whether it files 1099s | Not stated | [Payroll](https://www.waveapps.com/payroll), [checklist](https://support.waveapps.com/hc/en-us/articles/360035504092) |
 
 <!--w2-forms-->
 
@@ -37,7 +37,7 @@ QuickBooks Payroll is not in the table: its plan cards listed 1099 E-File when r
 - **ADP (RUN):** the pricing page says ADP creates and delivers W-2 and 1099 forms for an additional fee, and the packages page says fees also apply for year-end tax filings in the contractor bundle. No amount is shown. Sources: [ADP: RUN](https://www.adp.com/what-we-offer/products/run-powered-by-adp) and [ADP: payroll packages](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 - **Paylocity:** its promotion terms show W-2 and 1099 year-end form fees are normally charged under an "Annual Fees" section of the order. No amount is shown. Source: [Paylocity: promotion terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 - **Justworks (Payroll only, billed through an accountant):** the wholesale bill does not cover year-end and quarter-end filing fees; their amount is not stated. Source: [Justworks help: Advisor Dashboard wholesale billing](https://help.justworks.com/hc/en-us/articles/43711761718555-Advisor-Dashboard-Wholesale-Billing), read December 22, 2026.
-- **Remote:** its terms list year-end close activities among payroll fees, at costs the customer approves first. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 22, 2026.
+- **Remote:** its terms list year-end close activities among payroll fees and put making and handing out Forms W-2 under an additional charge. No amount is shown. Source: [Remote: terms of service](https://remote.com/policy/terms-of-service), read December 22, 2026.
 
 ## Included in the plan price
 
@@ -50,8 +50,8 @@ QuickBooks Payroll is not in the table: its plan cards listed 1099 E-File when r
 ## Printing and mailing each form
 
 - **Square Payroll:** $3 per mailed W-2 or 1099, charged once a year. Source: [Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 22, 2026.
-- **Buddy Punch:** $4.99 per user for printed and mailed W-2s and 1099s. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 22, 2026.
-- **Toast Payroll:** $5 per printed W-2, among fees its billing page says a contract may override. Source: [Toast support: invoice and billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 22, 2026.
+- **Buddy Punch:** $4.99 per user for printed and mailed W-2s and 1099s. Under that fee its schedule says workers who left ("terminated users") are required to receive a mailed copy. Sources: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule) and [W-2s and 1099s](https://docs.buddypunch.com/en/articles/6687531-how-to-access-or-distribute-w-2s-1099s), read December 22, 2026.
+- **Toast Payroll:** $5 per printed W-2 plus standard shipping, in one package to your business; Toast cannot ship them to employees. Correcting a W-2 for a wrong Social Security number, wage or tax amount is $250 per request (as of February 2026). Its billing page says a contract may override its fees. Sources: [Toast support: the W-2 article](https://support.toasttab.com/en/article/Toast-Payroll-The-Complete-W-2-Experience) and [invoice and billing](https://support.toasttab.com/en/article/Toast-Payroll-Invoice-and-Billing-Information), read December 22, 2026.
 - **OnPay:** $10 per mailed form; printing them yourself is free. Source: [OnPay help: 2026 year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines), read December 12, 2026.
 - **Rippling:** printing and mailing W-2s or 1099s costs "a small fee"; the amount is not stated. Source: [Rippling: small businesses](https://www.rippling.com/solutions/small-businesses), read December 22, 2026.
 
@@ -59,12 +59,12 @@ QuickBooks Payroll is not in the table: its plan cards listed 1099 E-File when r
 
 This is the case that matters when switching in the last weeks of the year.
 
-- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If the reason is switching to a new payroll provider, Gusto's article says no fees apply. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 22, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
+- **Gusto:** if you ask Gusto to keep paying and filing taxes after cancelling: $100 flat for federal forms, $100 per state for state forms and $5 per W-2 or 1099. If you are switching to a new payroll provider, Gusto charges no filing fee and files nothing more: the new provider handles all filing. Source: [Gusto help: cancel your account](https://support.gusto.com/article/100567434100000/Cancel-your-company-s-Gusto-account-for-admins), read December 22, 2026. Gusto's cancel steps, in order, are on [How do I cancel Gusto payroll, and is there a fee?](https://payrollswitchguide.com/cancel-gusto-payroll/)
 - **QuickBooks Payroll (Workforce Payroll, Premium or Elite):** Intuit charges $150.00 if you ask it to prepare year-end filings and/or W-2s when cancelling. Source: [QuickBooks help: cancel a payroll subscription](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), read December 7, 2026. Intuit's cancel steps, in order, are on [How do I cancel QuickBooks Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 - **Buddy Punch:** $300 for "tax returns filed for employers no longer using the service", charged if payroll ends before year-end and Buddy Punch must still file year-end taxes. Source: [Buddy Punch help: payroll fee schedule](https://docs.buddypunch.com/en/articles/8712819-payroll-fee-schedule), read December 22, 2026.
 - **Patriot Software:** if Patriot keeps handling taxes after you cancel Full Service Payroll, it charges the existing base price for each further month upfront, and through year-end the rest of the year is billed upfront. Source: [Patriot help: cancel an account](https://help.patriotsoftware.com/en/articles/15330032-how-to-cancel-an-account-or-product), read December 22, 2026.
 - **Paychex (HR PEO only):** if the client is not active through December 31, Paychex may charge a W-2 fee for each W-2 it issues. Source: [Paychex: PEO terms](https://www.paychex.com/corporate/peo-terms), read December 22, 2026.
-- **TriNet (HR Platform and HR Plus payroll, not the PEO):** W-2s and year-end filings are handed over only after all fees owed to TriNet are paid. Source: [TriNet: master services agreement](https://www.trinet.com/legal/msa), read December 22, 2026.
+- **TriNet (HR Platform and HR Plus payroll, not the PEO):** W-2s and year-end filings are handed over only after all fees owed to TriNet are paid. Source: [TriNet: Master Subscription Agreement](https://www.trinet.com/legal/msa), read December 22, 2026.
 
 ## Offers that waive the fee for one year
 
@@ -76,7 +76,7 @@ Every offer with its full terms is on [Which payroll providers have an offer for
 
 ## Providers whose pages named no year-end form fee
 
-Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026). Ask these providers directly.
+Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
 
 ## Who should not switch now
 
@@ -92,11 +92,11 @@ Some do. On December 22, 2026, SurePayroll billed $50 plus $5 per form once a ye
 
 ### What are typical fees for W-2 and 1099 forms at a payroll provider?
 
-On the pages read December 22, 2026, SurePayroll's was the one priced yearly charge: $50 plus $5 per form. A paper copy by mail was $3 at Square Payroll, $4.99 at Buddy Punch, $5 per printed W-2 at Toast Payroll and $10 at OnPay. ADP and Paylocity charge a fee without showing it.
+On the pages read December 22, 2026, SurePayroll's was the one priced yearly charge: $50 plus $5 per form. A paper copy by mail was $3 at Square Payroll, $4.99 at Buddy Punch and $10 at OnPay; Toast Payroll prints them for $5 each plus shipping and sends them to you. ADP and Paylocity charge a fee without showing it.
 
 ### Will my old payroll provider charge me to file W-2s if I switch in December?
 
-It can. Gusto named $100 for federal forms, $100 per state and $5 per W-2 if asked to keep filing, but no fees when the reason is a switch to a new provider; QuickBooks Payroll named $150 and Buddy Punch $300. Ask your current provider in writing before you set the date.
+It can. QuickBooks Payroll named $150 and Buddy Punch $300. When you leave Gusto for a new provider, Gusto charges no filing fee and stops filing; the new provider files the W-2s. Asked to keep filing after the account closes, it named $100 for federal forms, $100 per state and $5 per W-2. Ask your current provider in writing before you set the date.
 
 ## Sources
 

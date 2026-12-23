@@ -21,7 +21,7 @@ Automated import needs two reports from the old provider (employee data, payroll
 
 ## Payroll history Gusto says to bring from any outgoing provider
 
-Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
+Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them in onboarding: quarter-to-date amounts for each past quarter, and each check date of the current quarter from its paystubs; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 
 Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 12, 2026.
 
@@ -54,7 +54,7 @@ Automated import needs two reports from the old provider (employee data, payroll
 
 What Gusto's support pages said about its automated payroll transfer for Paychex accounts:
 
-Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
+Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them in onboarding: quarter-to-date amounts for each past quarter, and each check date of the current quarter from its paystubs; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 
 Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 12, 2026.
 

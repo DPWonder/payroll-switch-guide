@@ -175,13 +175,13 @@ Paychex's own page, read December 9, 2026, said: Says you can switch at any poin
 - [Paychex: paychex.com/support/support-options-by-solution/employee-...](https://www.paychex.com/support/support-options-by-solution/employee-support/w-2-faq) (read December 15, 2026)
 - [Paychex: paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms) (read December 9, 2026)
 - [Paychex: download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf) (read December 15, 2026)
-- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 9, 2026)
+- [Paychex: investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf) (read December 22, 2026)
 - [Paychex: go.paychex.com/payroll-integrations](https://go.paychex.com/payroll-integrations) (read December 9, 2026)
 - [Paychex: paychex.com/compare/paychex-vs-intuit-quickbooks](https://www.paychex.com/compare/paychex-vs-intuit-quickbooks) (read December 22, 2026)
 - [Paychex: go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGui...](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf) (read December 22, 2026)
 - [Paychex: paychex.com/articles/payroll-taxes/payroll-calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar) (read December 22, 2026)
 - [Paychex: paychex.com/articles/payroll-taxes/year-end-payroll-benef...](https://www.paychex.com/articles/payroll-taxes/year-end-payroll-benefits-planning) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Paychex's own page about switching](https://www.paychex.com/payroll/switch-payroll-companies). This is not a referral link. This site earns nothing if you use it.

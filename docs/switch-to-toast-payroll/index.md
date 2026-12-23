@@ -91,7 +91,7 @@ Every provider on this: [Which payroll providers have an offer for new or switch
 
 ## Cancelling Toast Payroll
 
-The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 22, 2026.
 
 Cancelling Toast Payroll, notice, fees, records and who files, in full: [How do I cancel Toast Payroll, and is there a fee?](https://payrollswitchguide.com/cancel-toast-payroll/)
 
@@ -146,7 +146,7 @@ Toast Payroll's own page, read December 9, 2026, said: Mid-quarter: confirm how 
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-When-Will-M...](https://support.toasttab.com/en/article/Toast-Payroll-When-Will-My-Employees-Be-Paid) (read December 22, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-How-to-mana...](https://support.toasttab.com/en/article/Toast-Payroll-How-to-manage-Bank-Holidays) (read December 22, 2026)
 - [Toast Payroll: support.toasttab.com/en/article/Toast-Payroll-Where-are-W...](https://support.toasttab.com/en/article/Toast-Payroll-Where-are-W-2-Forms) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Toast Payroll's own page about switching](https://support.toasttab.com/en/article/Toast-Payroll-Customer-Onboarding). This is not a referral link. This site earns nothing if you use it.

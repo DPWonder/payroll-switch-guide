@@ -48,7 +48,7 @@ Table 3 of the 2026 edition carries a footnote to its 2023 rate about certain si
 - {{official:each_payday,1}}
 - {{official:state_payroll_taxes,1}}
 
-The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base could not be read on December 4, 2026; the 2027 figure above is in SSA's notice in the Federal Register and in Publication 15 (2027).
+The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base, read on December 2, 2026, gives $192,300 for 2027 too, as do SSA's notice in the Federal Register and Publication 15 (2027).
 
 ## Who pays which tax
 

@@ -3814,15 +3814,15 @@ FIRST_YEAR = {   # slug: months paid in full out of the first 12, dollars on top
     "justworks": (12, 0, "no offer shown", "", None, "current_offer", ("shows no offer for new or switching customers",)),
     "onpay": (11, 0, "first month free", "no end date given", None, "current_offer", ("First month free for new customers",)),
     "patriot": (9.5, 0, "30 days free, then half price for 3 months", "no end date given", None, "current_offer", ("30 days free + 50% off for 3 months", "Full Service $18.50/mo plus $2.50")),
-    "quickbooks-payroll": (9, 3, "$1 a month for 3 months", "on the monthly plan; ends by February 8, 2027 at the latest", "2027-02-08", "current_offer", ("$1 a month for 3 months, with no per-employee fee", "by February 8, 2027 at the latest")),
+    "quickbooks-payroll": (9, 3, "$1 a month for 3 months, counted with no fee per person, as its offer terms say (its plan card shows $7 a person a month)", "on the monthly plan; ends by February 8, 2027 at the latest", "2027-02-08", "current_offer", ("$1 a month for 3 months, with no per-employee fee", "by February 8, 2027 at the latest")),
     "square-payroll": (12, 0, "no offer shown", "", None, "current_offer", ("no free months, discount, waived fee or credit",)),
     "surepayroll": (6, 0, "9 free months over 18, 6 of them in the first 12", "agreement signed by December 31, 2026, account open for 18 months", "2026-12-31", "current_offer", ("months 1, 3, 5, 7, 9, 11, 13, 15 and 17", "between December 1 and December 31, 2026", "active account for 18 consecutive months")),
     "wave-payroll": (11, 0, "up to 30 days free", "from the first payroll; no end date given", None, "current_offer", ("free for 30 days",)),
 }
 FIRST_QUOTE = (   # the reader's own amount: the name in the list, the name of its row, months paid in full, words under it, last day, slug and field of the reading, words it must hold
     ("What I pay now", "What you pay now", 12, "no new customer's offer", None, None, None, ()),
-    ("A quote from ADP (RUN)", "Your ADP RUN quote", 9, "3 of up to 6 free months fall in the first 12 (months 4, 5 and 6); the others are months 13, 14 and 15", "2026-12-24", "adp", "offer_terms", ("Free months are 4, 5, 6 and 13, 14, 15",)),
-    ("A quote from Paychex", "Your Paychex quote", 6, "all 6 free months: credits in months 4 to 9", "2026-12-31", "paychex", "offer_december_2026", ("credits in months 4 to 9",)),
+    ("A quote from ADP (RUN)", "Your ADP RUN quote", 9, "3 of up to 6 free months fall in the first 12 (months 4, 5 and 6); the others are months 13, 14 and 15; for 5 to 49 employees, payroll started by December 24, 2026", "2026-12-24", "adp", "offer_terms", ("Free months are 4, 5, 6 and 13, 14, 15",)),
+    ("A quote from Paychex", "Your Paychex quote", 6, "all 6 free months: credits in months 4 to 9; for a business with 1 to 49 employees that runs payroll with Paychex 12 months in a row", "2026-12-31", "paychex", "offer_december_2026", ("credits in months 4 to 9",)),
     ("A quote from Paycor", "Your Paycor quote", 9, "half price for the first 6 months", None, "paycor", "current_offer", ("50% off for the first 6 months",)),
     ("A quote from Paylocity", "Your Paylocity quote", 11, "the second month free", "2027-06-30", "paylocity", "current_offer", ("the second month of payroll free",)),
 )
@@ -4108,7 +4108,7 @@ def paycheck_box():
             f'<p class="jb-a" id="pk-o" aria-live="polite">{paycheck_words(rows[3][0], rows[3][1])}</p>'
             f'<div class="tw"><table><thead><tr><th scope="col">One payday</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody id="pk-t">{tr}</tbody></table></div>'
             f'<p class="jb-s"><span id="pk-n" hidden></span>Worked out with Worksheet 1A and the percentage method tables of IRS Publication 15-T, <a href="https://www.irs.gov/pub/irs-prior/p15t--2026.pdf" rel="noopener">2026</a> and '
-            f'<a href="https://www.irs.gov/publications/p15t" rel="noopener">2027</a> editions, read {read}, for a Form W-4 from 2020 or later. Not in it: state and local tax. '
+            f'<a href="https://www.irs.gov/publications/p15t" rel="noopener">2027</a> editions, read {read}, for a Form W-4 from 2020 or later. Not in it: state and local tax, and the federal (FUTA) and state unemployment tax you pay on each employee\'s first wages of the year. '
             'A payroll system may round the income tax to the dollar. What you type stays in your browser. Information, not tax advice.</p></section>\n'
             f"<script>window.PK={data};</script>\n<script>{PAYCHECK_JS}</script>\n")
 
@@ -4123,7 +4123,7 @@ def paycheck_table():
 # What the year-end forms cost for the reader's own number of forms (owner, 2026-12-22). <!--w2-forms--> stands on /payroll-w2-1099-fees/ only. The amounts are
 # the ones in that page's table, each from the provider's own page; check.py compares them with the table. A to Z, never by price.
 W2_YEARLY = ("SurePayroll", 50, 5)
-W2_MAILED = (("Buddy Punch", 4.99), ("OnPay", 10), ("Square Payroll", 3), ("Toast Payroll", 5))
+W2_MAILED = (("Buddy Punch", 4.99), ("OnPay", 10), ("Square Payroll", 3))
 
 
 # "Which company do you have now?" on a joining provider's page (12-22): Google showed /switch-to-gusto/ at places 7 to 9 for
@@ -4227,11 +4227,11 @@ def notice_box(table):
     by = NOTICE_TERM_END - timedelta(days=NOTICE_RENEW)
     return ('<section class="jb pc" id="notice-box" aria-label="Your own notice dates">'
             f'<div class="jb-f" id="nb-f" hidden><p><label for="nb-d">Day your written notice goes in</label><input id="nb-d" type="date" value="{NOTICE_DAY.isoformat()}"></p>'
-            f'<p><label for="nb-e">Last day of your term (Rippling, Toast, TriNet)</label><input id="nb-e" type="date" value="{NOTICE_TERM_END.isoformat()}"></p></div>'
+            f'<p><label for="nb-e">Last day of your term (Rippling, TriNet)</label><input id="nb-e" type="date" value="{NOTICE_TERM_END.isoformat()}"></p></div>'
             '<style>#nb-t th,#nb-t td{white-space:normal}#nb-t td:last-child{min-width:92px}</style>'
             f'<div class="tw-n" id="nb-t">{table}</div>'
-            f'<p class="jb-a" id="nb-a" aria-live="polite">Rippling, Toast and TriNet\'s HR Platform count back from the end of a term instead: for a term whose last day is <b id="nb-x">{long(NOTICE_TERM_END.isoformat())}</b>, '
-            f'notice at least {NOTICE_RENEW} days ahead goes in by <b id="nb-y">{long(by.isoformat())}</b><span id="nb-z"></span>. Toast also asks you to complete its own cancellation process.</p></section>\n'
+            f'<p class="jb-a" id="nb-a" aria-live="polite">Rippling and TriNet\'s HR Platform count back from the end of a term instead: for a term whose last day is <b id="nb-x">{long(NOTICE_TERM_END.isoformat())}</b>, '
+            f'notice at least {NOTICE_RENEW} days ahead goes in by <b id="nb-y">{long(by.isoformat())}</b><span id="nb-z"></span>.</p></section>\n'
             f"<script>{NOTICE_JS.replace('RENEW', str(NOTICE_RENEW))}</script>\n")
 
 
@@ -4263,13 +4263,13 @@ PAYCHECK_JS = (
     'function m(x){return"$"+(Math.round(x*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})}'
     'function tax(t,w,n,v){var b=g("pk-b").checked,a=Math.max(0,w*n+v[1]-v[2]-(b?0:s.value==="m"?12900:8600)),k=t[s.value][b?1:0],i=7;while(k[0][i]>a)i--;return r2(Math.max(0,(k[1][i]+(a-k[0][i])*R[i])/n-v[0]/n)+v[3])}'
     'function draw(){var p=num(G),n=+e.value,v=F.map(function(i){return num(g(i))}),bad=!(p>0)||p>1e6||v.some(function(x){return isNaN(x)}),f=p-v[5],over=!bad&&v[4]+v[5]>p,c=[];'
-    'if(!bad&&!over)c=[0,1].map(function(y){var t=tax(P.t[y],f-v[4],n,v),a=r2(f*.062),q=r2(f*.0145);return[t,a,q,p-v[4]-v[5]-t-a-q,a+q]});'
+    'if(!bad&&!over)c=[0,1].map(function(y){var t=tax(P.t[y],f-v[4],n,v),a=r2(f*.062),q=r2(f*.0145);return[t,a,q,p-v[4]-v[5]-t-a-q,a+q]});var neg=c.length&&(c[0][3]<0||c[1][3]<0);if(neg)c=[];'
     '[].forEach.call(T.rows,function(r,i){[0,1].forEach(function(y){r.cells[y+1].textContent=c.length?m(c[y][i]):"\\u2013"})});'
     'T.rows[3].cells[0].textContent="Left after these taxes"+(v[4]>0&&v[5]>0?", the 401(k) and the premium":v[4]>0?" and the 401(k)":v[5]>0?" and the premium":"");'
     'var h=c.length?r2(c[1][3])-r2(c[0][3]):0;h=Math.round(h*100)/100;'
-    'O.textContent=bad?"Type the pay for one payday, in dollars.":over?"The 401(k) and the premium are more than the pay.":h?"From the first 2027 payday this employee takes home "+m(Math.abs(h))+(h>0?" more: ":" less: ")+m(c[1][3])+" instead of "+m(c[0][3])+", if nothing else changes."'
-    ':"This employee takes home the same in 2027 as in 2026: "+m(c[1][3])+" a payday, if nothing else changes.";'
-    'var z=c.length&&f*n>P.b[0],u=c.length&&f*n>2e5;N.hidden=!z;N.textContent=z?"At this pay the yearly limit for Social Security tax ($"+P.b[0].toLocaleString("en-US")+" in 2026, $"+P.b[1].toLocaleString("en-US")+" in 2027) is reached during the year; the table shows a payday before that."+(u?" Above $200,000 in the year, 0.9% more Medicare tax is withheld; that is not in the table.":"")+" ":""}'
+    'O.textContent=bad?"Type the pay for one payday, in dollars.":over?"The 401(k) and the premium are more than the pay.":neg?"These taxes, and what else you typed, are more than the pay.":h?(f*n>P.b[0]?"On a payday before the Social Security limit, this employee takes home ":"From the first 2027 payday this employee takes home ")+m(Math.abs(h))+(h>0?" more":" less")+(f*n>P.b[0]?" in 2027: ":": ")+m(c[1][3])+" instead of "+m(c[0][3])+", if nothing else changes."'
+    ':(f*n>P.b[0]?"On a payday before the Social Security limit, this employee":"This employee")+" takes home the same in 2027 as in 2026: "+m(c[1][3])+" a payday, if nothing else changes.";'
+    'var z=c.length&&f*n>P.b[0],w=z&&f*n>P.b[1],u=c.length&&f*n>2e5,l=P.b.map(function(x){return"$"+x.toLocaleString("en-US")});N.hidden=!z;N.textContent=z?(w?"At this pay the yearly limit for Social Security tax ("+l[0]+" in 2026, "+l[1]+" in 2027) is reached during the year":"At this pay the yearly limit for Social Security tax is reached in 2026 ("+l[0]+") but not in 2027 ("+l[1]+")")+"; the table shows a payday before that. The tax starts again each January, so the first paycheck of 2027 can be smaller than the last of 2026."+(u?" Above $200,000 in the year, 0.9% more Medicare tax is withheld; that is not in the table.":"")+" ":""}'
     'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(!sent){sent=true;if(typeof window.gtag==="function")window.gtag("event","paycheck_used",{every:e.value})}},1500)}'
     '[G,e,s,g("pk-b")].concat(F.map(g)).forEach(function(x){x.addEventListener("input",used)});g("pk-f").hidden=false;g("pk-x").hidden=false;draw()})();')
 

@@ -10,7 +10,7 @@ On {{pday:paycom,leaving_how_to_cancel}}, Paycom's own pages said this about how
 
 This page states what Paycom's own public pages say about cancelling its payroll service, and stops there. Each statement has the date it was read and a link to the page it came from. Where a page was silent, or could not be read, this page says so. It does not say whether to stay or to leave. The terms that apply to your business are in your own Paycom agreement, which this site has not read. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-Paycom does not publish its client service agreement on its website. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from the client agreement itself. The agreement a business signed may differ, so it is the document to read before giving notice.
+Paycom publishes its [General Terms and Conditions](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), but not the agreement a business signs with them. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from either of the two. The agreement a business signed may differ, so it is the document to read before giving notice.
 
 What Paycom's pages say about switching to it, with its prices, is on [How do I switch to Paycom, and what does it need from my old provider?](/switch-to-paycom/). What Paycom's own pages show about its price, with the day it was read, is on [How much does Paycom cost per month?](/paycom-payroll-cost/).
 
@@ -53,8 +53,8 @@ More on the authorization form is on [Do I need a new Form 8655 when I switch pa
 
 Each line repeats something in the readings above. None of it is advice.
 
-- Paycom does not publish its client service agreement, so the steps to cancel and the exact notice required are in a business's own Paycom agreement.
-- Paycom's annual report says most clients can cancel with 30 days' written notice, but the agreement a business signed controls.
+- Paycom's public terms name no steps to cancel and no notice period; this site has not read the agreement a business signs, which may set both.
+- Paycom's annual report says many of its clients can cancel with 30 days' written notice, but the agreement a business signed controls.
 - Former employee login help says whether a worker can still sign in depends on the former employer's policies and setup; employers should ask Paycom what access employees retain after the service ends.
 - The reports each new provider asks for, which come out of the old system, are on [What reports do I need from my old payroll provider to switch?](/what-reports-do-i-need-from-my-old-payroll-provider/)
 

@@ -33,7 +33,7 @@ Not stated: no page with steps for cancelling Paychex payroll was found on paych
 
 Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -114,7 +114,7 @@ No public Paychex page set out a cancellation policy for payroll customers. What
 
 Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -126,7 +126,7 @@ What Paychex's own pages said about notice and fees:
 
 Paychex Retirement (401(k)) Services Agreement only (RS0060 Rev. 5/2026): either side may end it with 30 days' prior written notice, and 'Terminating payroll services with Paychex shall not terminate this Agreement.' Plan transfer and plan termination fees may be charged when plan assets move to another recordkeeper. Source: [download.paychex.com/pas_pbs/formfiles/service_agreement.pdf](https://download.paychex.com/pas_pbs/formfiles/service_agreement.pdf), read December 15, 2026.
 
-Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 9, 2026.
+Paychex's 2026 annual report (fiscal year ended May 31, 2026) says its customer service agreements generally have no set contract period and either side can end them with 30 days' notice. The payroll service agreement itself was not found on a public page. Source: [investor.paychex.com/sec-filings/all-sec-filings/content/...](https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-382815/d112171dars.pdf), read December 22, 2026.
 
 Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term with the written notice set in your signature packet. A transition fee applies unless that notice is given; leaving before a Term ends brings an early termination fee per employee per remaining day. Source: [paychex.com/corporate/peo-terms](https://www.paychex.com/corporate/peo-terms), read December 9, 2026.
 
@@ -174,7 +174,7 @@ On December 9, 2026, Paycom's own pages said this about how a customer cancels (
 
 Each line below is dated and links the Paycom page it came from; where a page was silent or could not be read, this page says so. Your own Paycom agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Paycom does not publish its client service agreement on its website. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from the client agreement itself. The agreement a business signed may differ, so it is the document to read before giving notice.
+Paycom publishes its [General Terms and Conditions](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), but not the agreement a business signs with them. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from either of the two. The agreement a business signed may differ, so it is the document to read before giving notice.
 
 Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Paycom's price, with the day it was read: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/).
 
@@ -184,7 +184,9 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 ## Notice and fees Paycom states
 
-Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 9, 2026.
+Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -225,8 +227,8 @@ Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](
 
 Each line repeats a reading above.
 
-- Paycom does not publish its client service agreement, so the steps to cancel and the exact notice required are in a business's own Paycom agreement.
-- Paycom's annual report says most clients can cancel with 30 days' written notice, but the agreement a business signed controls.
+- Paycom's public terms name no steps to cancel and no notice period; this site has not read the agreement a business signs, which may set both.
+- Paycom's annual report says many of its clients can cancel with 30 days' written notice, but the agreement a business signed controls.
 - Former employee login help says whether a worker can still sign in depends on the former employer's policies and setup; employers should ask Paycom what access employees retain after the service ends.
 - Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -244,7 +246,9 @@ Each line repeats a reading above.
 
 What Paycom's own pages said about notice and fees:
 
-Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 9, 2026.
+Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -266,7 +270,9 @@ Same General Terms: Paycom 'shall not be required to amend or refile any payroll
 
 ### How much notice does Paycom ask for?
 
-Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 9, 2026.
+Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -736,7 +742,7 @@ Help article on cancelling a Remote contract (shown as updated over 1 year ago) 
 
 ## Notice and fees Remote states
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities, and ad hoc services such as off-boarding payroll employees, which begin once you approve their costs. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 22, 2026.
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
@@ -795,7 +801,7 @@ Each line repeats a reading above.
 
 What Remote's own pages said about notice and fees:
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities, and ad hoc services such as off-boarding payroll employees, which begin once you approve their costs. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 22, 2026.
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
@@ -817,7 +823,7 @@ Not stated: the Payroll Services terms do not say who files the quarter's return
 
 Remote's pages put notice and fees together, so the readings are the same ones:
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities, and ad hoc services such as off-boarding payroll employees, which begin once you approve their costs. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 22, 2026.
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
@@ -1243,7 +1249,7 @@ To cancel and stop renewal, contact Toast at least 30 days before the renewal da
 
 ## Notice and fees Toast Payroll states
 
-The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 22, 2026.
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
@@ -1286,8 +1292,7 @@ Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](
 
 Each line repeats a reading above.
 
-- Toast's article said telling Toast of an intention to leave is not enough: its own cancellation process has to be completed, ahead of the renewal date.
-- The article said the order and Merchant Agreement renew automatically for a further period unless notice is given. The period and the notice are under "Notice and fees Toast Payroll states" above.
+- For the POS contract, Toast's article said written notice goes to Toast at least 30 days before the term ends, and that notice alone is not enough: its own cancellation process has to be completed too. Otherwise the order and Merchant Agreement renew automatically. That article does not name Payroll.
 - Who produces the year's W-2s depends on the last check date. Toast's FEIN removal article said that with a last check date in December and the new provider's first in January, Toast also does the annual filings and the W-2s; its year-end article said that when a company ended its contract during the year, the new provider produces them.
 - Toast's FEIN removal article said the deactivation form has to reach Toast before the last day of the quarter of the final payroll; if it does not, Toast Payroll's monthly fees continue and Toast keeps filing.
 - The same article said that when a business closes or ends all its FEINs, access to Toast Payroll lasts 60 days into the following year, and more access can be bought monthly. That is the date to plan a download around.
@@ -1308,7 +1313,7 @@ Each line repeats a reading above.
 
 What Toast Payroll's own pages said about notice and fees:
 
-The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 22, 2026.
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 
@@ -1334,7 +1339,7 @@ Toast files the year's W-2s when the customer used Toast Payroll for the full ye
 
 Toast Payroll's pages put notice and fees together, so the readings are the same ones:
 
-The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 15, 2026.
+The FEIN deactivation form must reach Toast before the last day of the quarter of the final payroll (March 31, June 30, September 30 or December 31). If it does not, Toast Payroll's monthly fees continue and Toast keeps filing payroll taxes, which may mean duplicate or incomplete filings. Source: [support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal](https://support.toasttab.com/en/article/Toast-Payroll-FEIN-Removal), read December 22, 2026.
 
 The order and Merchant Agreement renew automatically after the first term for successive one (1) year periods; no month-to-month option after the first term. Not renewing takes at least 30 days' written notice before the term ends. Stated for the POS contract; no early-termination fee is given. Source: [support.toasttab.com/en/article/End-User-License-Agreemen...](https://support.toasttab.com/en/article/End-User-License-Agreement-Terms-of-Service-Internal), read December 9, 2026.
 

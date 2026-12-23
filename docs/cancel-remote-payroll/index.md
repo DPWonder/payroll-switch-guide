@@ -21,7 +21,7 @@ Help article on cancelling a Remote contract (shown as updated over 1 year ago) 
 
 ## Notice and fees Remote states
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities, and ad hoc services such as off-boarding payroll employees, which begin once you approve their costs. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 22, 2026.
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
@@ -80,7 +80,7 @@ Each line repeats a reading above.
 
 What Remote's own pages said about notice and fees:
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities, and ad hoc services such as off-boarding payroll employees, which begin once you approve their costs. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 22, 2026.
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 
@@ -102,7 +102,7 @@ Not stated: the Payroll Services terms do not say who files the quarter's return
 
 Remote's pages put notice and fees together, so the readings are the same ones:
 
-Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities and ad hoc services such as off-boarding payroll employees, at costs you approve first. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
+Terms (last updated August 3, 2026): 90 days' prior written notice for Payroll Services. No termination fee is named in the Payroll Services terms. Payroll fees listed include year-end close activities, and ad hoc services such as off-boarding payroll employees, which begin once you approve their costs. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 22, 2026.
 
 General Terms: invoices related to Order Form termination or Minimum Contract Value are due on the date shown on the invoice. The amounts are not on this page; they would be in a customer's own Order Form. Source: [remote.com/policy/terms-of-service](https://remote.com/policy/terms-of-service), read December 9, 2026.
 

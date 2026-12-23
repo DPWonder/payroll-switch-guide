@@ -137,7 +137,7 @@ TriNet's own page, read December 9, 2026, said: On joining TriNet PEO: all feder
 - [TriNet: trinet.com/support](https://www.trinet.com/support) (read December 9, 2026)
 - [TriNet: trinet.com/partners/accountants](https://www.trinet.com/partners/accountants) (read December 9, 2026)
 - [TriNet: trinet.com/referrals](https://www.trinet.com/referrals) (read December 21, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open TriNet's own page about switching](https://www.trinet.com/payroll). This is not a referral link. This site earns nothing if you use it.

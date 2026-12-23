@@ -33,7 +33,7 @@ This example applies the one filer per quarter rule Gusto's own page states (rea
 
 | Filing | Who files it under Gusto's rule | Date the IRS pages give |
 |---|---|---|
-| Form 941 for the fourth quarter of 2026 | The old provider, because Gusto's page says the prior provider files completed quarters. | Form 941 is due by the last day of the month after the quarter ends, so January 31 for the fourth quarter (10 more days if all deposits were timely and in full). The IRS instructions print no specific 2027 date; a weekend or holiday due date moves to the next business day. |
+| Form 941 for the fourth quarter of 2026 | The old provider, because Gusto's page says the prior provider files completed quarters. | February 1, 2027, because January 31 is a Sunday; February 10, 2027 if all deposits were made on time and in full ([IRS, Pub. 509 (2027), PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf)). |
 | Form 941 for the first quarter of 2027 | The new provider, because Gusto files from the quarter that holds its first check date. | April 30, by the same table. |
 | 2026 Forms W-2 | Gusto's page says to file one set only and to tell the prior provider not to file W-2s, provided the full year-to-date history was entered. | {{official:w2_due_date_2026,0}} |
 

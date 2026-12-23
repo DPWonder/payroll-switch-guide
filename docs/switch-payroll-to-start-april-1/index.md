@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/switch-payroll-to-start-april-1/
 Checked: 2026-12-22
 
-On December 7, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
+On December 22, 2026, the IRS instructions for Form 941 gave July 31 as the due date for the quarter of April, May and June ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)), so a payroll that starts on April 1, 2027 is the first payroll of a new quarter. The first quarter, January to March, is due April 30 and covers the months the old provider ran.
 
 Each provider's own pages state how long setup takes and what they need when a business has already paid people in the year; both are below, provider by provider, with each page linked and the day it was read. None of these pages names April 1 as a date, and this page does not pick a start date for any business. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -58,7 +58,7 @@ Providers whose pages did not state this when read: TriNet.
 
 ## What the IRS says about the quarters
 
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - The instructions say to file Form 941 only once for each quarter, and not to send a paper Form 941 if one was filed electronically. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - If the employer and a section 3504 agent, a CPEO or another third-party payer each paid wages to an employee in a quarter, each files its own Form 941 for the wages it paid, and each issues Forms W-2 for the wages it paid in the year. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 

@@ -7,7 +7,7 @@ On December 9, 2026, Paycom's own pages said this about how a customer cancels (
 
 Each line below is dated and links the Paycom page it came from; where a page was silent or could not be read, this page says so. Your own Paycom agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
-Paycom does not publish its client service agreement on its website. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from the client agreement itself. The agreement a business signed may differ, so it is the document to read before giving notice.
+Paycom publishes its [General Terms and Conditions](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), but not the agreement a business signs with them. The 30-day notice figure below comes from Paycom's annual report to the SEC, not from either of the two. The agreement a business signed may differ, so it is the document to read before giving notice.
 
 Switching to Paycom: [How do I switch to Paycom, and what does it need from my old provider?](https://payrollswitchguide.com/switch-to-paycom/). Paycom's price, with the day it was read: [How much does Paycom cost per month?](https://payrollswitchguide.com/paycom-payroll-cost/).
 
@@ -17,7 +17,9 @@ Not stated: looked at Paycom's website terms of use (last modified August 11, 20
 
 ## Notice and fees Paycom states
 
-Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 9, 2026.
+Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -58,8 +60,8 @@ Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](
 
 Each line repeats a reading above.
 
-- Paycom does not publish its client service agreement, so the steps to cancel and the exact notice required are in a business's own Paycom agreement.
-- Paycom's annual report says most clients can cancel with 30 days' written notice, but the agreement a business signed controls.
+- Paycom's public terms name no steps to cancel and no notice period; this site has not read the agreement a business signs, which may set both.
+- Paycom's annual report says many of its clients can cancel with 30 days' written notice, but the agreement a business signed controls.
 - Former employee login help says whether a worker can still sign in depends on the former employer's policies and setup; employers should ask Paycom what access employees retain after the service ends.
 - Reports each new provider asks for: [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 
@@ -77,7 +79,9 @@ Each line repeats a reading above.
 
 What Paycom's own pages said about notice and fees:
 
-Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 9, 2026.
+Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 
@@ -99,7 +103,9 @@ Same General Terms: Paycom 'shall not be required to amend or refile any payroll
 
 ### How much notice does Paycom ask for?
 
-Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 9, 2026.
+Paycom's 2025 annual report (fiscal year ended December 31, 2025) says many of its clients 'have the right to cancel their agreements with us for any or no reason by providing 30 days' prior written notice', and that the contract period for the majority of contracts is one month because both sides typically can end a wholly unperformed contract without compensating the other by giving 30 days' notice of termination. The client agreement itself was not found on a public page. Source: [s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Tab...](https://s201.q4cdn.com/761236765/files/doc_financials/2025/ar/Table-of-Contents-Digital-Version_V3.pdf), read December 22, 2026.
+
+Paycom's General Terms and Conditions (revised April 17, 2026) name no notice period and no amount for leaving. They mention an early termination fee, and say that if a client ends the agreement before its term is over and that fee is challenged or unenforceable, Paycom can seek the gain it expected from the rest of the term. A client's own signed agreement can say otherwise. Source: [cdn.paycom.com/mkon/www/media/resources-content/General_T...](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf), read December 22, 2026.
 
 Not stated: looked at Paycom's website terms of use (last modified August 11, 2025), contact page, login help, dedicated service page, payroll tax page and year-end page; no client service agreement is published on them, and the terms of use cover the website only. Source: [paycom.com/terms-of-use](https://www.paycom.com/terms-of-use/), read December 9, 2026.
 

@@ -13,7 +13,7 @@ IRS Publication 509 (2027), Tax Calendars, read on December 22, 2026, prints the
 
 | Date in 2027 | What the IRS calendar lists | Later date if the tax was deposited timely, properly and in full |
 |---|---|---|
-| February 1 | Form 941 for the fourth quarter of 2026; Form 940 for 2026; Form 944 for 2026 (certain small employers); Forms W-2 for 2026 to employees; Form W-3 with Copy A of every 2026 Form W-2 | February 10 for Forms 941, 940 and 944 |
+| February 1 | Form 941 for the fourth quarter of 2026; Form 940 for 2026; Form 944 for 2026 (certain small employers); Forms W-2 for 2026 to employees; Form W-3 with Copy A of every 2026 Form W-2; Form 1099-NEC for nonemployee pay in 2026 | February 10 for Forms 941, 940 and 944 |
 | April 30 | Form 941 for the first quarter of 2027; FUTA tax owed through March, if more than $500, deposited | May 10 for Form 941 |
 | August 2 | Form 941 for the second quarter of 2027; FUTA tax owed through June, if more than $500, deposited | August 10 for Form 941 |
 | November 1 | Form 941 for the third quarter of 2027; FUTA tax owed through September, if more than $500, deposited | November 10 for Form 941 |
@@ -69,7 +69,7 @@ On December 4, 2026, IRS pages said monthly schedule depositors deposit payroll 
 | Deposit rule | Who it applies to | Deposit is due |
 |---|---|---|
 | Monthly | Taxes of $50,000 or less reported in the lookback period | By the 15th day of the following month |
-| Semiweekly | Taxes of more than $50,000 reported in the lookback period | Payday on Wednesday, Thursday or Friday: the following Wednesday. Payday on Saturday, Sunday, Monday or Tuesday: the following Friday |
+| Semiweekly | Taxes of more than $50,000 reported in the lookback period | Payday on Wednesday, Thursday or Friday: the following Wednesday. Payday on Saturday, Sunday, Monday or Tuesday: the following Friday. One more business day for each legal holiday on the due day or the two weekdays before it |
 | Next day | $100,000 or more in taxes accumulated on any day | The next business day |
 
 Source: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), section 11, read December 22, 2026. The readings behind the table:
@@ -94,7 +94,7 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 
 | Form | What it covers | Due |
 |---|---|---|
-| Form 941 | Each calendar quarter | April 30, July 31, October 31 and January 31; 10 more days when all deposits were made on time and in full |
+| Form 941 | Each calendar quarter | In 2027: February 1, April 30, August 2 and November 1. When all deposits were made on time and in full: February 10, May 10, August 10 and November 10 |
 | Form 944, only for employers the IRS has notified | The year 2026 | February 1, 2027; February 10, 2027 when deposits were made on time and in full |
 | Form 940 | FUTA tax for 2026 | February 1, 2027; February 10, 2027 when all FUTA tax was deposited when due |
 | Forms W-2 with Form W-3, to the SSA | Wages paid in 2026 | February 1, 2027 |
@@ -102,7 +102,7 @@ The FUTA rate and wage base are on [What is FUTA tax, and how much does an emplo
 
 The readings behind the table:
 
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - For 2026, Form 944 is due February 1, 2027, or February 10, 2027 if deposits were made on time in full payment of the year's taxes. Form 944 is filed only once for each calendar year. Source: [IRS, irs.gov/instructions/i944](https://www.irs.gov/instructions/i944).
 - Form 944 is designed for employers with an annual employment tax liability of $1,000 or less and replaces the four quarterly Forms 941 with one annual return. An employer may not file it unless the IRS has notified it to do so. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 - The 2026 Form 940 is due February 1, 2027. An employer that deposited all its FUTA tax when it was due may file by February 10, 2027. Source: [IRS, irs.gov/instructions/i940](https://www.irs.gov/instructions/i940).
@@ -139,11 +139,11 @@ The IRS pages read state these dates with no exception for an employer that is c
 
 ### What is the payroll tax deposit schedule?
 
-IRS Publication 15 (2027), read on December 22, 2026, gives two schedules. A monthly schedule depositor, with $50,000 or less of taxes in the lookback period, deposits by the 15th day of the following month. A semiweekly schedule depositor, with more than $50,000, deposits by the following Wednesday for paydays on Wednesday to Friday and by the following Friday for paydays on Saturday to Tuesday. Either one deposits by the next business day once $100,000 or more accumulates on any day.
+IRS Publication 15 (2027), read on December 22, 2026, gives two schedules. A monthly schedule depositor, with $50,000 or less of taxes in the lookback period, deposits by the 15th day of the following month. A semiweekly schedule depositor, with more than $50,000, deposits by the following Wednesday for paydays on Wednesday to Friday and by the following Friday for paydays on Saturday to Tuesday, one business day later for each legal holiday on that due day or the two weekdays before it. Either one deposits by the next business day once $100,000 or more accumulates on any day.
 
 ### How many pay periods are there in 2027?
 
-Counted by paydays: 52 weekly, 26 every two weeks, 24 twice a month and 12 monthly. A schedule that lands on January 1, 2027 has one more, 53 or 27. January 1 is a bank holiday, and Form W-2 goes by the year wages are paid: paid on December 31, 2026, that pay belongs on the 2026 Form W-2 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Which payroll companies move that payday by themselves, and to which side: [nine companies](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1).
+Counted by paydays: 52 weekly, 26 every two weeks, 24 twice a month and 12 monthly. A weekly or two-week schedule that lands on January 1, 2027, a bank holiday, has 53 or 27 paydays if that one moves to January 4, and 52 or 26 if it moves to December 31, 2026. Form W-2 goes by the year wages are paid: paid on December 31, 2026, that pay belongs on the 2026 Form W-2 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Which payroll companies move that payday by themselves, and to which side: [nine companies](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1).
 
 ### What are the Form 941 due dates for 2027?
 

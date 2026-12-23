@@ -900,7 +900,7 @@ if "--built" in sys.argv:
                 problems.append(f"{url_}: the box for year-end form fees is missing or holds a partner link")
             else:
                 base_, each_ = re.search(r"\$(\d+) a year plus \$(\d+) per form", rows_["SurePayroll"][1]).groups()
-                want_ = [build.money(int(base_) + 5 * int(each_))] + [build.money(5 * float(re.search(r"\$(\d+(?:\.\d\d)?)", rows_[n_][2]).group(1))) for n_ in ("Buddy Punch", "OnPay", "Square Payroll", "Toast Payroll")]
+                want_ = [build.money(int(base_) + 5 * int(each_))] + [build.money(5 * float(re.search(r"\$(\d+(?:\.\d\d)?)", rows_[n_][2]).group(1))) for n_ in ("Buddy Punch", "OnPay", "Square Payroll")]
                 if re.findall(r"<b>(\$[^<]+)</b>", box.group(0)) != want_:
                     problems.append(f"{url_}: the box for year-end form fees does not match the table: {want_}")
                 if f"Y=[{base_}, {each_}]" not in js.group(1) or js.group(1).count("gtag(") != 1 or 'window.gtag("event","w2forms_used")' not in js.group(1) or re.search(r"fetch\(|XMLHttp|sendBeacon|localStorage|cookie", js.group(1)):

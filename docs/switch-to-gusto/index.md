@@ -11,7 +11,7 @@ Each line below is dated and links the Gusto page it came from; where a page was
 
 ## How do I switch to Gusto from the payroll company I have now? {#from}
 
-What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup, pay date by pay date ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 22, 2026).
+What changes with the company you leave is how this year's pay history gets into Gusto, and what leaving takes. Gusto's import reads the history of four systems: QuickBooks Online, QuickBooks Desktop, ADP Run and Paychex, the last in beta and not in every account ([Gusto: payroll transfer](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 22, 2026). From any other company, payrolls run earlier in the same year are typed in during setup: the quarter's totals for each quarter that is over, then each pay date of the current one ([Gusto: previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026).
 
 A first payday in January leaves little to bring: Gusto's own guide says a January 1 start avoids moving payrolls from earlier in the calendar year ([Gusto: leaving Paychex](https://gusto.com/resources/guides/switch-payroll-providers/paychex), read December 22, 2026). With 10 or more people, a Gusto specialist enters employee data, payroll history and deductions, free for a business that speaks to Gusto's Sales team and creates an account by January 31, 2027; with fewer than 10 the free help is scheduled calls ([Gusto's offer](https://gusto.com/go/limited-time-migration), read December 22, 2026).
 
@@ -25,7 +25,7 @@ A first payday in January leaves little to bring: Gusto's own guide says a Janua
 | [OnPay](https://payrollswitchguide.com/cancel-onpay-payroll/) | By hand | None named; a month begun is paid in full |
 | [Patriot Software](https://payrollswitchguide.com/cancel-patriot-payroll/) | By hand | None named; you pay for the days used |
 | [Paychex Flex](https://payrollswitchguide.com/cancel-paychex-payroll/) | Import in beta: Employee Profile PDFs and the Employee Earnings Record | 30 days, says its annual report |
-| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report |
+| [Paycom](https://payrollswitchguide.com/cancel-paycom-payroll/) | By hand | 30 days in writing for many clients, says its annual report; its terms mention a fee for ending early |
 | [Paycor](https://payrollswitchguide.com/cancel-paycor-payroll/) | By hand | 60 days in writing, unless your agreement says otherwise |
 | [Paylocity](https://payrollswitchguide.com/cancel-paylocity-payroll/) | By hand | Not on a public page; it is in your agreement |
 | [QuickBooks Payroll](https://payrollswitchguide.com/cancel-quickbooks-payroll/) | Import of the employee report and the Payroll Summary by Employee | None named; $150 if Intuit prepares your year-end forms |
@@ -33,12 +33,12 @@ A first payday in January leaves little to bring: Gusto's own guide says a Janua
 | [Rippling](https://payrollswitchguide.com/cancel-rippling-payroll/) | By hand | 30 days before the term ends, in writing |
 | [Square Payroll](https://payrollswitchguide.com/cancel-square-payroll/) | By hand | None named |
 | [SurePayroll](https://payrollswitchguide.com/cancel-surepayroll-payroll/) | By hand | None named; cancel anytime |
-| [Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) | By hand | 30 days before the yearly term of its POS contract renews, in writing |
+| [Toast Payroll](https://payrollswitchguide.com/cancel-toast-payroll/) | By hand | Its FEIN deactivation form in before the last day of the quarter of your final payroll; otherwise the monthly fees go on |
 | [TriNet](https://payrollswitchguide.com/cancel-trinet-payroll/) | Not on Gusto's import list; ask Gusto how it goes in | PEO contract not on a public page |
 | [Wave Payroll](https://payrollswitchguide.com/cancel-wave-payroll/) | By hand | None named; a last bill comes the month after |
 | Another one, such as Namely | By hand | Read your own agreement |
 
-Gusto's side was read on December 22, 2026. Each other company's notice and fees come from its own pages, read between December 9 and 21, 2026; the page behind its name gives the source, the day, the steps and what happens to your records.
+Gusto's import list was read on December 22, 2026; "By hand" is what follows for a company that is not on it. Each other company's notice and fees come from its own pages, read between December 9 and 22, 2026; the page behind its name gives the source, the day, the steps and what happens to your records.
 
 ### Moving from TriNet to Gusto {#from-trinet}
 
@@ -76,7 +76,7 @@ Every provider on this: [How long does it take to switch payroll providers?](htt
 
 ## Whether Gusto brings over your payroll history
 
-Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them check date by check date in onboarding; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
+Payrolls run earlier in the same year must be entered during account setup so year-to-date filings and W-2s are right. The customer enters them in onboarding: quarter-to-date amounts for each past quarter, and each check date of the current quarter from its paystubs; after the first Gusto payroll they go in through the 'non-Gusto payroll' flow instead. Source: [support.gusto.com/article/100759043100000/Enter-previous-...](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), read December 12, 2026.
 
 Payroll transfer automation uploads past payroll records and employee data from QuickBooks Online, QuickBooks Desktop, ADP Run or Paychex (Paychex history import is beta). Only during onboarding. It does not set up deductions, contributions or other pay items. Contractor history is separate. Source: [support.gusto.com/article/241107121237530/payroll-transfe...](https://support.gusto.com/article/241107121237530/payroll-transfer-automation-for-admins-and-gusto-pro-accountants), read December 12, 2026.
 
@@ -232,7 +232,7 @@ Gusto's own page, read December 12, 2026, said: Allowed at any time. Prior provi
 - [Gusto: support.gusto.com/article/179147571483347](https://support.gusto.com/article/179147571483347) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/106622170100000/distribute-w-2s...](https://support.gusto.com/article/106622170100000/distribute-w-2s-to-your-employees-for-admins) (read December 22, 2026)
 - [Gusto: support.gusto.com/article/106622141100000/view-print-or-d...](https://support.gusto.com/article/106622141100000/view-print-or-download-your-w-2-for-employees) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-gusto/](https://payrollswitchguide.com/switch-to-gusto/) has a disclosed Gusto referral link.

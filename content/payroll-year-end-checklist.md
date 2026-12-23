@@ -33,7 +33,7 @@ A payroll year-end is a short list of federal dates and checks: the last forms f
 |---|---|---|---|
 | Forms W-2 to employees (Copies B, C and 2) | 2026 wages | February 1, 2027; a properly addressed form mailed on or before that date meets it | [IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3) |
 | Forms W-2 with Form W-3 to the Social Security Administration | 2026 wages | February 1, 2027, on paper or electronically | [IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3) |
-| Form 941 for October to December | Fourth quarter of 2026 | January 31; a date on a Saturday, Sunday or legal holiday moves to the next business day; 10 more days if all deposits were timely and in full | [IRS, Form 941 instructions](https://www.irs.gov/instructions/i941) |
+| Form 941 for October to December | Fourth quarter of 2026 | February 1, 2027, or February 10, 2027 if all deposits were made on time and in full | [IRS, Pub. 509 (2027), PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf) |
 | Fourth-quarter FUTA deposit, when over $500 with earlier undeposited amounts | 2026 | February 1, 2027 | [IRS, Form 940 instructions](https://www.irs.gov/pub/irs-pdf/i940.pdf) |
 | Form 940 (FUTA) | 2026 | February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due | [IRS, Form 940 instructions](https://www.irs.gov/instructions/i940) |
 | Form 944, only for an employer the IRS has told to file it | 2026 | February 1, 2027, or February 10, 2027 if deposits were made on time in full | [IRS, Form 944 instructions](https://www.irs.gov/instructions/i944) |
@@ -47,8 +47,6 @@ The readings behind the table:
 - {{official:due_dates,3}}
 - {{official:due_dates,1}}
 - {{official:due_dates,2}}
-
-The Form 941 instructions read on {{oday:form_941_due,0}} print no specific 2027 date for the fourth-quarter return; they give the rule above.
 
 ## What is the last day to run payroll for 2026, by provider? {#last-day-2026-payroll}
 

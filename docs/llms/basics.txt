@@ -252,7 +252,7 @@ Table 3 of the 2026 edition carries a footnote to its 2023 rate about certain si
 - Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
 - A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
 
-The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base could not be read on December 4, 2026; the 2027 figure above is in SSA's notice in the Federal Register and in Publication 15 (2027).
+The IRS pages read list each rate separately and print the employer-plus-employee totals of 12.4% and 2.9%. They do not print one combined percentage for an employer, and this page does not add one up. SSA's own page on the wage base, read on December 2, 2026, gives $192,300 for 2027 too, as do SSA's notice in the Federal Register and Publication 15 (2027).
 
 ## Who pays which tax
 
@@ -381,7 +381,7 @@ The rates and wage bases for each year are on [How much are payroll taxes?](http
 ## Step 5: file the returns and the Forms W-2
 
 - Employers that withhold federal income tax, social security or Medicare taxes file Form 941 each quarter, or Form 944 once a year if the IRS has notified them in writing. FUTA tax is reported on Form 940. At year end each employee's pay goes on Form W-2, sent to SSA with Form W-3. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - The 2026 Form 940 is due February 1, 2027. An employer that deposited all its FUTA tax when it was due may file by February 10, 2027. Source: [IRS, irs.gov/instructions/i940](https://www.irs.gov/instructions/i940).
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
@@ -608,7 +608,7 @@ A payroll year-end is a short list of federal dates and checks: the last forms f
 |---|---|---|---|
 | Forms W-2 to employees (Copies B, C and 2) | 2026 wages | February 1, 2027; a properly addressed form mailed on or before that date meets it | [IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3) |
 | Forms W-2 with Form W-3 to the Social Security Administration | 2026 wages | February 1, 2027, on paper or electronically | [IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3) |
-| Form 941 for October to December | Fourth quarter of 2026 | January 31; a date on a Saturday, Sunday or legal holiday moves to the next business day; 10 more days if all deposits were timely and in full | [IRS, Form 941 instructions](https://www.irs.gov/instructions/i941) |
+| Form 941 for October to December | Fourth quarter of 2026 | February 1, 2027, or February 10, 2027 if all deposits were made on time and in full | [IRS, Pub. 509 (2027), PDF](https://www.irs.gov/pub/irs-pdf/p509.pdf) |
 | Fourth-quarter FUTA deposit, when over $500 with earlier undeposited amounts | 2026 | February 1, 2027 | [IRS, Form 940 instructions](https://www.irs.gov/pub/irs-pdf/i940.pdf) |
 | Form 940 (FUTA) | 2026 | February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due | [IRS, Form 940 instructions](https://www.irs.gov/instructions/i940) |
 | Form 944, only for an employer the IRS has told to file it | 2026 | February 1, 2027, or February 10, 2027 if deposits were made on time in full | [IRS, Form 944 instructions](https://www.irs.gov/instructions/i944) |
@@ -617,13 +617,11 @@ The readings behind the table:
 
 - 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
 - Copies B, C and 2 of the 2026 Form W-2 must generally be furnished to employees by February 1, 2027. A properly addressed form mailed on or before that date meets the requirement. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3).
-- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31 (10 more days if all deposits were timely and in full). A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
+- Form 941 is due by the last day of the month after the quarter ends: April 30, July 31, October 31, January 31; or, when all deposits were made on time and in full, by May 10, August 10, November 10, February 10. A due date on a Saturday, Sunday or legal holiday moves to the next business day; no specific 2027 date is printed. Source: [IRS, irs.gov/instructions/i941](https://www.irs.gov/instructions/i941).
 - The 2026 Form 940 is due February 1, 2027, or February 10, 2027 if all FUTA tax was deposited when due. Fourth-quarter FUTA tax over $500 (with earlier undeposited amounts) must be deposited by February 1, 2027. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 - The 2026 Form 940 is due February 1, 2027. An employer that deposited all its FUTA tax when it was due may file by February 10, 2027. Source: [IRS, irs.gov/instructions/i940](https://www.irs.gov/instructions/i940).
 - For 2026, Form 944 is due February 1, 2027, or February 10, 2027 if deposits were made on time in full payment of the year's taxes. Form 944 is filed only once for each calendar year. Source: [IRS, irs.gov/instructions/i944](https://www.irs.gov/instructions/i944).
 - Form 944 is designed for employers with an annual employment tax liability of $1,000 or less and replaces the four quarterly Forms 941 with one annual return. An employer may not file it unless the IRS has notified it to do so. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
-
-The Form 941 instructions read on December 7, 2026 print no specific 2027 date for the fourth-quarter return; they give the rule above.
 
 ## What is the last day to run payroll for 2026, by provider? {#last-day-2026-payroll}
 
@@ -807,7 +805,7 @@ Medicare tax has no wage base, and a further tax starts at a fixed amount of pay
 
 - The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 
-Which federal taxes the employer pays itself and which it withholds from pay, with the rates for 2026 and 2027, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What all of them do to one paycheck, 2026 next to 2027: [type an employee's pay](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027).
+Which federal taxes the employer pays itself and which it withholds from pay, with the rates for 2026 and 2027, is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What three of them do to one paycheck, 2026 next to 2027: [type an employee's pay](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/#paycheck-2027).
 
 ## When an employee passes the base during the year
 
@@ -837,7 +835,7 @@ Joining or leaving a PEO is a separate case, on [Do Social Security and FUTA wag
 
 ### What is the Social Security wage base for 2027?
 
-$192,300. SSA's notice in the Federal Register, published October 26, 2026 and read on December 22, 2026, sets the contribution and benefit base at that amount for pay received in 2027, up from $184,500 for 2026.
+$192,300. SSA's notice in the Federal Register, published October 26, 2026 and read on December 4, 2026, sets the contribution and benefit base at that amount for pay received in 2027, up from $184,500 for 2026.
 
 ### What was the Social Security wage base in 2026?
 

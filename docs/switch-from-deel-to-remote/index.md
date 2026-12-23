@@ -11,7 +11,7 @@ Deel's Terms of Service: 'You or the Business, as applicable, may request the te
 
 Closing the whole organization account: an organization admin goes to Organization Settings > Security > Close Account. Deel checks eligibility first: no contracts in Active, Created or Onboarding status, no unpaid invoices, all balances zero and no active payroll. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
 
-Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service could not be read (see the notice and fees reading). Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
+Not stated: no help-centre article was found on ending Deel Payroll - US alone while keeping the organization account. The Payroll Terms of Service, read December 22, 2026, name no steps to cancel. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
 
 Each line below is dated and links the Deel or Remote page it came from; where a page was silent, this page says so. It ranks neither, and your own Deel agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -66,7 +66,7 @@ What Deel's own pages said about notice and fees:
 
 Deel's Terms of Service: payment obligations for a billing cycle 'cannot be canceled after a billing cycle has commenced', and there is no partial refund for stopping before the end of a billing cycle; fees paid are non-refundable except as the terms or the law say. Source: [deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/), read December 15, 2026.
 
-Deel's Payroll Terms of Service (effective July 01, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 9, 2026.
+Deel's Payroll Terms of Service (effective December 09, 2026) say the Minimum Term 'will be as set out in the applicable Order Form or otherwise agreed in writing between the parties'. The page states no notice period and no fee figure; it refers to 'termination and Early Termination provisions' without giving them. The help article on closing the organization account, read December 9, 2026, names no notice period and no fee. Source: [deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/), read December 22, 2026.
 
 ### How long does Remote say a switch from another provider takes?
 
@@ -82,7 +82,7 @@ Bank account verification by test transactions 'may take a couple of days'. No o
 
 What Deel's own pages said about filing after a customer leaves:
 
-Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service could not be read. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
+Not stated: no Deel help-centre article found says who files the quarter's returns or the year's W-2s after a client stops using Deel Payroll - US. The Payroll Terms of Service, read December 22, 2026, do not say either. Source: [help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account), read December 9, 2026.
 
 What Remote's own pages said about W-2s and tax forms after a switch to it:
 

@@ -1,7 +1,7 @@
 # How do I switch to Deel, and what does it need from my old provider?
 
 Source: https://payrollswitchguide.com/switch-to-deel/
-Checked: 2026-12-21
+Checked: 2026-12-22
 
 On December 9, 2026, Deel's own [help article on US payroll setup](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account) said that setup starts with adding a payroll entity, answering triage questions and reviewing a quote with Sales. It asks for entity details, state tax registration details, employee data and a CSV of payroll data from the previous provider, which Deel's Payroll Implementation Manager imports.
 
@@ -148,11 +148,11 @@ Deel's own page, read December 9, 2026, said: Blog: yes, you can switch mid-year
 - [Deel: help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to...](https://help.letsdeel.com/hc/en-gb/articles/51748765472145-How-to-Delete-Your-Organization-Account) (read December 15, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-...](https://help.letsdeel.com/hc/en-gb/articles/4407745447185-How-do-I-delete-my-account-on-Deel) (read December 15, 2026)
 - [Deel: deel.com/legal/terms-of-service](https://www.deel.com/legal/terms-of-service/) (read December 15, 2026)
-- [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 9, 2026)
+- [Deel: deel.com/legal/payroll-terms-of-service](https://www.deel.com/legal/payroll-terms-of-service/) (read December 22, 2026)
 - [Deel: help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to...](https://help.letsdeel.com/hc/en-gb/articles/21079007591185-How-to-Access-Deel-account-after-termination) (read December 9, 2026)
 - [Deel: deel.com/partner/accounting](https://www.deel.com/partner/accounting/) (read December 9, 2026)
 - [Deel: deel.com/pricing](https://www.deel.com/pricing) (read December 16, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Deel's own pricing page](https://www.deel.com/pricing/). This is not a referral link. This site earns nothing if you use it.

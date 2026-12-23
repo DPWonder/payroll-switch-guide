@@ -188,7 +188,7 @@ Patriot Software's own page, read December 9, 2026, said: Switching allowed at a
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383477-how-to-set-...](https://help.patriotsoftware.com/en/articles/15383477-how-to-set-up-and-manage-auto-payroll) (read December 22, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15383783-view-your-e...](https://help.patriotsoftware.com/en/articles/15383783-view-your-electronic-w-2-in-the-employee-portal) (read December 22, 2026)
 - [Patriot Software: help.patriotsoftware.com/en/articles/15424603-how-to-post...](https://help.patriotsoftware.com/en/articles/15424603-how-to-post-w-2s-to-the-employee-portal) (read December 22, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 The full HTML page at [https://payrollswitchguide.com/switch-to-patriot-software/](https://payrollswitchguide.com/switch-to-patriot-software/) has a disclosed Patriot Software referral link.

@@ -176,7 +176,7 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/6917-square-payroll-pay-y...](https://squareup.com/help/us/en/article/6917-square-payroll-pay-your-team-faster-using-your-square-balance) (read December 22, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5808-off-cycle-payroll-pa...](https://squareup.com/help/us/en/article/5808-off-cycle-payroll-payments) (read December 21, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5832-register-with-your-s...](https://squareup.com/help/us/en/article/5832-register-with-your-state-tax-agency) (read December 21, 2026)
-- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 2, 2026)
+- [IRS: irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers) (read December 22, 2026)
 - [IRS: irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3) (read December 22, 2026)
 
 [Open Square Payroll's own page about switching](https://squareup.com/us/en/payroll/how-to-switch). This is not a referral link. This site earns nothing if you use it.
