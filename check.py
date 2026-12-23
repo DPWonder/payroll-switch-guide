@@ -748,7 +748,7 @@ if "--built" in sys.argv:
         for m in re.finditer(r"<img\b[^>]*>", h):
             if " src=" not in m.group(0):
                 problems.append(f"{p['slug']}: <img> without src")
-        if "<table>" in h.replace('<div class="tw"><table>', ""):
+        if "<table>" in re.sub(r'<div class="tw(?: tw-[ps])?"[^>]*><table>', "", h):
             problems.append(f"{p['slug']}: a table outside its scroll box (would widen a phone)")
         try:
             ld = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)]

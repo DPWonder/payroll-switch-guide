@@ -230,6 +230,32 @@ footer a:hover{text-decoration:underline}
 .tw-n th,.tw-n td{min-width:0;padding-right:12px}
 .tw-n thead th{white-space:normal}
 @media(max-width:600px){.tw-n td{font-size:14.5px}.tw-n td:last-child{padding-right:0}}
+/* every other table on a phone: up to three columns shrink to the screen (tw-p), more become one block a row, each cell under its column's name (tw-s) */
+@media(max-width:600px){
+.tw-p th,.tw-p td{min-width:0;padding-right:12px}
+.tw-p thead th{white-space:normal}
+.tw-p th:last-child,.tw-p td:last-child{padding-right:0}
+.tw-s{overflow:visible;background:none;position:relative}
+.tw-s table,.tw-s tbody{display:block}
+.tw-s thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tw-s tbody tr:not([hidden]){display:block;padding:14px 0 6px;border-bottom:1px solid var(--rule)}
+.tw-s tbody tr:last-child{border-bottom:0}
+.tw-s tbody tr>*:not([hidden]){display:block;min-width:0;padding:0 0 9px;border:0;font-size:15px;text-align:left}
+.tw-s tbody tr>:first-child{font-size:16px;font-weight:700}
+.tw-s tbody tr>:nth-child(n+2):before{display:block;font-size:12px;font-weight:700;color:var(--soft)}
+.tw-s tbody tr>:nth-child(2):not([hidden]){display:var(--d2,block);margin-right:22px}
+.tw-s tbody tr>:nth-child(3):not([hidden]){display:var(--d3,block);margin-right:22px}
+.tw-s tbody tr>:nth-child(4):not([hidden]){display:var(--d4,block);margin-right:22px}
+.tw-s tbody tr>:nth-child(5):not([hidden]){display:var(--d5,block);margin-right:22px}
+.tw-s tbody tr>:nth-child(6):not([hidden]){display:var(--d6,block);margin-right:22px}
+.tw-s tbody tr>:nth-child(7):not([hidden]){display:var(--d7,block)}
+.tw-s tbody tr>:nth-child(2):before{content:var(--c2)}
+.tw-s tbody tr>:nth-child(3):before{content:var(--c3)}
+.tw-s tbody tr>:nth-child(4):before{content:var(--c4)}
+.tw-s tbody tr>:nth-child(5):before{content:var(--c5)}
+.tw-s tbody tr>:nth-child(6):before{content:var(--c6)}
+.tw-s tbody tr>:nth-child(7):before{content:var(--c7)}
+}
 /* the January box: last day to start and listed price (owner, 2026-12-22) */
 .jb{margin:2px 0 20px;font:15px/1.5 var(--sans)}
 .jb-f{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-end;margin:0 0 10px}

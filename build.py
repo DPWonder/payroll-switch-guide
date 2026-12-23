@@ -3209,6 +3209,37 @@ AFTER_ANSWER = re.compile(r"<h2[^>]*>(?:The switch from [^<]* in order|[^<]* sid
                           r"|How [^<]* says to cancel)")   # Boardroom 12-09: the 18 cancel-<x> pages too
 
 
+_TW = re.compile(r'<div class="tw">\s*<table[^>]*>\s*<thead>(.*?)</thead>(.*?)</table>', re.S)
+
+
+def phone_tables(body):
+    """Tables on a phone (owner, 2026-12-23). 162 tables on 224 pages hid columns at 390 points: every "switch from A to B" page the
+    column "What it said", every "A vs B" page the second company, the price log what a price was before and after. A table of up to
+    three columns, or four short ones, now shrinks to the screen (tw-p); with more, each row becomes a block in which every cell stands
+    under its column's name (tw-s; the names travel as CSS variables, so the cells, the copies and the page's own scripts see the same
+    table as before). Not touched: tables with a layout of their own (tw-n, and tw-l on the year-end page, whose test is read first)."""
+    def words(x):
+        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+
+    def one(m):     # a web address as a link's words may break after its slashes and dots, a mail address after its @
+        t = re.sub(r"(<a [^>]*>)([^<\s]*/[^<\s]*)(</a>)", lambda a: a[1] + re.sub(r"(\w{16})(?=\w{5})", r"\1<wbr>", re.sub(r"([/.])(?=\w)", r"\1<wbr>", a[2])) + a[3], m[0])
+        t = re.sub(r"(?<=[\w.+-]{4}@)(?=[\w-]+\.\w)(?![^<>]*>)", "<wbr>", t)
+        if re.search(r'<div class="tw-[nl]"[^>]*>\s*$', body[max(0, m.start() - 80):m.start()]):
+            return t
+        names = [words(x) for x in re.findall(r"<th[^>]*>(.*?)</th>", m[1], re.S)]
+        rows = [[words(c) for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, re.S)] for r in re.findall(r"<tr[^>]*>(.*?)</tr>", m[2], re.S)]
+        if not names or not rows:
+            return t
+        if len(names) <= 3 or (len(names) == 4 and sum(len("".join(r)) for r in rows) / len(rows) <= 90):
+            return t.replace('<div class="tw">', '<div class="tw tw-p">', 1)
+        css = []
+        for i, name in enumerate(names[1:], 2):
+            longest = max([len(r[i - 1]) for r in rows if len(r) >= i] or [0])
+            css.append(f"--c{i}:'" + name.replace("\\", "").replace("'", "\\27 ") + "'" + (f";--d{i}:inline-block" if longest <= 24 and len(name) <= 28 else ""))
+        return t.replace('<div class="tw">', f'<div class="tw tw-s" style="{html.escape(";".join(css))}">', 1)
+    return _TW.sub(one, body)
+
+
 def page_html(pg, published, modified=None):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
     body, box = switchbox_split(calc_html(planner_html(to_html(pg["body"]))))
@@ -3313,6 +3344,8 @@ def page_html(pg, published, modified=None):
         n = body.find("<h2", q) if q >= 0 else -1
         n = n if n >= 0 else body.find('<h2 id="sources">')
         body = body[:n] + ask_box_html(url) + body[n:] if n >= 0 else body + "\n" + ask_box_html(url)
+    if not home:
+        body = phone_tables(body)
     wide = kind in ("tracker", "offers")
     rail = "" if (home or wide) else toc_html(body)
     # moneypath helper 2026-12-08: no page showed a button on its first screen (top button at 672 to 935 px on a
