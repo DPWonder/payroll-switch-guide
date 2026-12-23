@@ -8,7 +8,7 @@ description: What IRS pages say an employer does to pay employees: the forms bef
 ---
 On December 22, 2026, IRS Publication 15 said an employer does not pay employees all the money they earned: on each payday it withholds federal income tax based on each employee's Form W-4 and the employee's share of social security and Medicare taxes, then deposits that money with the U.S. Treasury together with its own share of those two taxes ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)).
 
-This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4 or December 22, 2026 and carries its link. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+This page sets out what US government pages say about paying employees: what has to be in place before the first paycheck, what comes out of each paycheck, what the employer adds on top, and where the money and the forms go. Every line below was read on the official page on December 4 or December 22, 2026 and carries its link. The one exception is the part for a day on which [your payroll company is down](#payroll-is-down): it comes from the companies' own pages, read December 23, 2026. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Before the first paycheck
 
@@ -55,6 +55,36 @@ More on each tax is on [What payroll taxes does an employer pay?](/what-payroll-
 - {{official:each_payday,7}}
 
 The federal tax pages read for this page deal with the tax on wages, not with the form the payment takes. The U.S. Department of Labor's pages could not be read on December 4, 2026, so this page gives nothing from them.
+
+{{when:..2026-12-31|## Is my payroll company down today, and how do I still pay people by December 31? {#payroll-is-down}
+
+}}{{when:2027-01-01..|## Is my payroll company down today, and how do I still pay people on payday? {#payroll-is-down}
+
+}}Its own status page says whether something is down right now. Nine companies have a public one, which does not mean that they are down: {{when:..2027-01-08|[FreshBooks](/is-it-too-late-to-switch-payroll-before-january-1/#freshbooks-payroll)}}{{when:2027-01-09..|FreshBooks}}, [Gusto](https://gusto.statuspage.io/), [Justworks](https://status.justworks.com/), [Patriot](https://status.patriotsoftware.com/), [QuickBooks](https://status.quickbooks.intuit.com/) (no line of its own for payroll), [Rippling](https://status.rippling.com/), [Square](https://www.issquareup.com/united-states), [Toast](https://status.toasttab.com/) and [Wave](https://status.waveapps.com/). We found none for ADP (RUN), OnPay, Paychex, Paycor and SurePayroll; for those five it is the support line{{when:..2027-01-03| ([hours](/is-it-too-late-to-switch-payroll-before-january-1/#holiday-hours))}}.
+
+**While the software is down,** one way that does not need it is a check the employer writes; what has to come out of it is [above](#what-comes-out-of-each-paycheck). ADP, Gusto, Patriot and [Toast](https://support.toasttab.com/en/article/Toast-Payroll-Missed-Employee-or-Missed-Pay-on-Payroll) describe how to enter such a check in the software, though not for an outage. Toast wants it entered in the same quarter{{when:..2026-12-31|, [ADP](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) before January 1}}.
+
+**Once it works, but {{when:..2026-12-31|[too late for the usual direct deposit](/payroll-year-end-checklist/#last-day-2026-payroll)}}{{when:2027-01-01..|too late for the usual direct deposit}}:** paper checks (ten of the eleven below); payroll one business day ahead, with the money wired to Patriot or taken from a Square balance; same-day pay, with conditions (Gusto, Paychex, QuickBooks, Rippling).
+
+| Company | Other ways to pay, from its own pages |
+|---|---|
+| ADP (RUN) | [Manual check](https://sbshrs.adpinfo.com/getting-started-with-adp), recorded with the next payroll |
+| Gusto | [Checks](https://support.gusto.com/article/999877761000000/pay-your-team-by-check-and-print-checks-for-admins) the employer prints or writes; if offered, [same-day pay](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) before 11 AM PT, or instant pay at any hour if the employee's bank supports it |
+| OnPay | [Checks](https://onpay.com/payroll/software/features/) the employer prints |
+| Patriot | Payroll approved and [wire or instant payment](https://help.patriotsoftware.com/en/articles/15383302-how-to-set-up-direct-deposit-in-payroll) sent to Patriot by 3 PM ET the banking day before payday; [paper check](https://help.patriotsoftware.com/en/articles/16648036-does-patriot-software-support-same-day-direct-deposit-what-alternatives-do-i-have-for-urgent-payroll-needs); no same-day deposit |
+| Paychex | Paper check; [same-day or real-time payment](https://www.paychex.com/articles/payroll-taxes/employee-payment-methods), depending on the employee's bank |
+| Paycor | [Manual checks](https://www.paycor.com/services-support/) the employer prints |
+| QuickBooks Payroll | [Paper check](https://quickbooks.intuit.com/learn-support/en-us/help-article/pay-schedules/federal-holidays-affect-direct-deposit/L0UFKTe4M_US_en_US); [same-day deposit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US) before 7 AM PT on Premium and Elite, once approved |
+| Rippling | [Same-day payroll](https://www.rippling.com/blog/introducing-business-banking) by 1 PM ET with its Business Banking, if eligible |
+| Square Payroll | [Manual check](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule) once payroll is processed; payroll one business day ahead from a stored [Square balance](https://squareup.com/help/us/en/article/6917-square-payroll-pay-your-team-faster-using-your-square-balance) |
+| SurePayroll | [Checks](https://www.surepayroll.com/resources/terminology/payroll/payroll-checks) the employer writes; SurePayroll works out the amounts |
+| Toast Payroll | [Manual checks](https://support.toasttab.com/en/article/Toast-Payroll-When-Will-My-Employees-Be-Paid) for the net pay; the employer then voids the late payroll's own checks |
+
+Read December 23, 2026. A to Z, no ranking. The faster ways can cost extra. Not compared: FreshBooks, Justworks, Paylocity, Wave.
+
+**The payday rule** in California, for example: wages are due "on the days designated in advance as regular paydays"; no exception is named for software that is down ([Labor Commissioner](https://www.dir.ca.gov/dlse/faq_paydays.htm)). [Other states](https://www.dol.gov/agencies/whd/state/payday): U.S. Labor Department.{{when:..2027-01-15|
+
+**Leaving because of it:** [who can still take over for a first payday in January](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).}}
 
 ## Where the withheld money goes
 
