@@ -5,9 +5,9 @@ type: question
 group: basics
 opening: answer
 checked: 2026-12-22
-description: Set how often you pay and get every 2027 payday moved off bank holidays, the day to send payroll and the IRS due dates, to save in your own calendar.
+description: Set how often you pay and get every 2027 payday moved off bank holidays, the day to send payroll and the IRS due dates, to print or save in your own calendar.
 ---
-A biweekly payroll has 26 paydays in 2027 and a weekly one has 52, unless one lands on January 1, a bank holiday ([Federal Reserve Board](https://www.federalreserve.gov/aboutthefed/k8.htm), read {{oday:bank_holidays_2027,0}}). Set your own 2027 pay period calendar here, then save, print or copy it.
+A biweekly payroll has 26 paydays in 2027 and a weekly one has 52, unless one lands on January 1, a bank holiday ([Federal Reserve Board](https://www.federalreserve.gov/aboutthefed/k8.htm), read {{oday:bank_holidays_2027,0}}). Set your own 2027 pay period calendar here, weekly, biweekly, semimonthly or monthly, then print it on one page or as a PDF, copy it into Excel or Google Sheets, or save the dates to your own calendar. [Months with three paydays](#three-paydays-2027).
 
 <!--pay-calendar-->
 
@@ -36,6 +36,20 @@ Source: [IRS, Publication 509 (2027), Tax Calendars (PDF)](https://www.irs.gov/p
 - {{official:calendar_2027,3}}
 - {{official:calendar_2027,4}}
 - {{official:calendar_2027,5}}
+
+## Which months have three paydays in 2027? {#three-paydays-2027}
+
+Paid every two weeks, two months of 2027 have three paydays; one Friday schedule can have three such months. Which ones depends on the weekday and on your first payday of the year:
+
+| Payday | First payday January 4 to 8 | First payday January 11 to 15 |
+|---|---|---|
+| Monday | March and August | May and November |
+| Tuesday | March and August | June and November |
+| Wednesday | March and September | June and December |
+| Thursday | April and September | July and December |
+| Friday | April and October | July and December; January too if the January 1 payday is paid on January 4 |
+
+Paid every week, the months in both columns of your weekday have five paydays. Semimonthly pay, on two fixed dates, has two in every month. This is our own count. A payday on a bank holiday is counted on the banking day before it; except for January 1, that never changes the month. Your own dates are in [the calendar above](#pay-calendar-box).
 
 ## Bank holidays in 2027: which days can direct deposit not arrive?
 

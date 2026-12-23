@@ -51,7 +51,7 @@ Read together: going from biweekly (26 pay periods a year in Table 3) to semimon
 
 ## Are there 26 or 27 pay periods in 2027, and what happens to salaries if there are 27? {#pay-periods-2027}
 
-**A two-week schedule has 26 paydays in 2027, whatever the weekday, except the Friday schedule that includes January 1. That one has 27 if the New Year's payday is paid on January 4, 26 if on December 31, 2026 (2026 then has 27).** Weekly pay has 52; in the same case, 53 or 52. Our count; on December 31, 2027 [the Reserve Banks are open](https://www.federalreserve.gov/aboutthefed/k8.htm).
+**A two-week schedule has 26 paydays in 2027, whatever the weekday, except the Friday schedule that includes January 1. That one has 27 if the New Year's payday is paid on January 4, 26 if on December 31, 2026 (2026 then has 27).** Weekly pay has 52; in the same case, 53 or 52. Our count; on December 31, 2027 [the Reserve Banks are open](https://www.federalreserve.gov/aboutthefed/k8.htm). Which months have three paydays: [by weekday](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#three-paydays-2027).
 
 On the pages read, only Gusto, SurePayroll and a QuickBooks moderator say what the software does with 27 paydays:
 
