@@ -72,6 +72,7 @@ A to Z, not a ranking. "Gives none": the pages read name no time for its own ser
 - **Faster:** an instant bank link, no test deposit. [Patriot](https://help.patriotsoftware.com/en/articles/15383324-how-to-manually-verify-a-business-bank-account-with-test-pennies) cannot link Chase, US Bank and PNC that way.
 - **Can be faster:** a first payroll paid in January, with less pay history to carry over ([ADP](https://www.adp.com/knowledge/products/run/implementation/switching-to-run)).
 - **Slower:** a missing state tax number. Some states take one to two weeks, and [SurePayroll](https://www.surepayroll.com/resources/article/set-up-payroll-account) says to confirm it before connecting the bank account; some states' unemployment sites are closed to employers for now ([which ones](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)).
+- **After the start:** how fast the direct deposit is, [12 companies side by side](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed).
 
 ## FreshBooks Payroll was offline from December 17 to 20: is it too late to move before January? {#freshbooks-payroll}
 

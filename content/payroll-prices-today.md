@@ -58,6 +58,7 @@ Offers for new or switching customers, with their terms and end dates, are on [W
 }}{{when:..2026-12-31|- [What is the last day to run payroll for 2026?](/payroll-year-end-checklist/#last-day-2026-payroll) 12 companies side by side.
 - [Does a payroll run for a bonus cost extra?](/payroll-w2-1099-fees/#bonus-payroll) 13 companies.
 }}{{when:..2027-01-07|- [Which payroll company is the fastest to set up?](/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) 11 companies.
+- [How long does direct deposit take at each payroll company?](/how-do-i-pay-employees/#direct-deposit-speed) 12 companies.
 - [Is my payroll company down, and how do I still pay people?](/how-do-i-pay-employees/#payroll-is-down)
 - [Which state unemployment sites are down for employers?](/which-state-unemployment-sites-are-down-for-employers/)
 - [A payroll tax deposit falls on Christmas Day or New Year's Day: when is it due?](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)
