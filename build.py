@@ -4670,6 +4670,16 @@ def sites_token(arg):
         for s in ("closed", "changed", "unread", "part", "again", "planned"):     # of the unread ones only those of which somebody else printed the agency's statement
             out += [f"| {r['state']}: {site_word(r)[0].lower() + site_word(r)[1:]} | {site_says(r)} |" for r in of(s) if r["says"]]
         return "\n".join(out)
+    if arg == "moretime":       # "Two of these six states"
+        shut = [r for r in of("closed") if r.get("deadlines")]
+        num = "none one two three four five six seven eight nine ten eleven twelve".split()
+        return f"{num[sum(r['deadlines'].startswith('**More time') for r in shut)].capitalize()} of these {num[len(shut)]} states"
+    if arg == "deadlines":      # what the closed states say about employers' deadlines; a state that is not closed any more leaves the table
+        shut = sorted((r for r in of("closed") if r.get("deadlines")), key=lambda r: (not r["deadlines"].startswith("**More time"), r["state"]))
+        more = [r["state"] for r in shut if r["deadlines"].startswith("**More time")]
+        num = "none one two three four five six seven eight nine ten eleven twelve".split()
+        head = f"Only {num[len(more)]} of the {num[len(shut)]}, in the notices we could read: {and_list(more)}." if more else f"None of the {num[len(shut)]}, in the notices we could read."
+        return head + "\n\n| Closed state | What it says about employers' deadlines |\n|---|---|\n" + "\n".join(f"| {r['state']} | {r['deadlines']} |" for r in shut)
     if arg in ("quiet", "refused"):
         return and_list(site_link(r, r["state"]) for r in of("none" if arg == "quiet" else "unread") if not r["says"])
     if arg == "box":

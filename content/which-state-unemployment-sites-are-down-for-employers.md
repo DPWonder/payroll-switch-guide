@@ -5,9 +5,15 @@ type: question
 checked: 2026-12-23
 description: Can employers get into their state's unemployment site today? All 50 states and DC, read on the agencies' own pages, with each notice and what still works.
 ---
-On {{sites:day}}, at {{sites:hour}}, employers could not get into their online unemployment accounts in {{sites:firm}}, by those states' own pages ([Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/), [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)). Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)), and Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page; employers there get extra time for deadlines since December 4 ([Fox 4, December 14](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe)).
+On {{sites:day}}, at {{sites:hour}}, employers could not get into their online unemployment accounts in {{sites:firm}}, by those states' own pages ([Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/), [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)). Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)), and Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page. [{{sites:moretime}}](#deadlines) give employers more time for deadlines.
 
 {{sites:box}}
+
+## Which closed states give employers more time? {#deadlines}
+
+{{sites:deadlines}}
+
+Why the answers matter: employers get their federal unemployment tax credit in full only in a state whose law does not lift a benefit charge from an employer's account when the money was paid because the employer, or an agent of the employer, was at fault for not answering the agency's request on time or in full, and has a pattern of that; a state may be stricter ([26 U.S.C. 3303(f)](https://www.law.cornell.edu/uscode/text/26/3303), read December 23, 2026). If your payroll company answers these requests for you, agree in writing who does it from the day you leave.
 
 ## Is your state's unemployment site open to employers today? {#state-sites}
 
@@ -60,9 +66,9 @@ Each row rests on a page of the state's own agency, linked in the row; for Kansa
 
 {{sites:state,Connecticut}}
 
-### Is the wage report for October to December due later because of the outage?
+### Do employers get more time because of the outage?
 
-Perhaps in Texas: the commission gives extra time to employers who have had a deadline since December 4, and instructions once its systems are back, as Fox 4 reported on December 14; the report does not name this one. No other notice we could read moves the date of this report. The dates differ by state: Connecticut's general page says January 31 or the next business day, Michigan names January 25, 2027. Kansas promises guidance to those who cannot meet a deadline. Read on {{sites:day}}; the agency's own page counts.
+In Kansas and Texas, by the notices we could read. Kansas accepts late answers to its requests for information from those who could not respond while the system was offline, and promises guidance for other deadlines. Texas gives extra time to employers who have had a deadline since December 4, as Fox 4 reported on December 14. No notice we could read names a new date for the wage report for October to December. Read on {{sites:day}}; the agency's own page counts.
 
 ## Sources
 

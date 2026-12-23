@@ -3,7 +3,22 @@
 Source: https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/
 Checked: 2026-12-23
 
-On December 23, 2026, at 8:17 AM Pacific time, employers could not get into their online unemployment accounts in Connecticut, Maine and Maryland, by those states' own pages ([Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/), [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)). Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)), and Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page; employers there get extra time for deadlines since December 4 ([Fox 4, December 14](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe)).
+On December 23, 2026, at 8:17 AM Pacific time, employers could not get into their online unemployment accounts in Connecticut, Maine and Maryland, by those states' own pages ([Connecticut](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [Maine](https://www.maine.gov/labor/reemployme/), [Maryland](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)). Kansas has no date for full public access ([release of December 22](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)), and Mississippi's system is offline until further notice, by news reports ([StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)). In Texas the sign-in address led to a maintenance page. [Two of these six states](#deadlines) give employers more time for deadlines.
+
+## Which closed states give employers more time? {#deadlines}
+
+Only two of the six, in the notices we could read: Kansas and Texas.
+
+| Closed state | What it says about employers' deadlines |
+|---|---|
+| Kansas | **More time.** Late answers to its requests for information are accepted from those who could not respond while the system was offline. Guidance will follow for those who cannot meet other deadlines; appeals can be filed by mail or fax ([release of December 22, printed by Hays Post](https://hayspost.com/posts/761436b4-ef11-45e4-a2b3-1e99a37a1ef0)) |
+| Texas | **More time** for employers who have had a deadline since December 4, with instructions to follow once the systems are back. The report does not say how much time, nor whether the quarterly report is meant. Since December 10 notices with deadlines also come on paper to those who otherwise get them online ([Fox 4, December 14](https://www.fox4news.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe)) |
+| Connecticut | **No extension named.** Employers should answer every separation notice (form 21A), through SIDES or on paper, also for lack of work. Questions about a balance due, a letter of good standing or a payment plan wait until the system is back ([its recovery page, December 22](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery)) |
+| Maine | **No extension named:** its outage page says nothing about employers' deadlines ([page of December 21](https://www.maine.gov/labor/reemployme/)) |
+| Maryland | **No extension named.** To the question whether employers can pay, report wages or answer a request for separation information, the agency says that it cannot help with employer accounts at this time ([question 14, December 22](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)) |
+| Mississippi | **Not known.** Its own site lets no program in, and the news reports we read say nothing about employers' deadlines ([WLOX, December 13](https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/); [StateScoop, December 22](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)) |
+
+Why the answers matter: employers get their federal unemployment tax credit in full only in a state whose law does not lift a benefit charge from an employer's account when the money was paid because the employer, or an agent of the employer, was at fault for not answering the agency's request on time or in full, and has a pattern of that; a state may be stricter ([26 U.S.C. 3303(f)](https://www.law.cornell.edu/uscode/text/26/3303), read December 23, 2026). If your payroll company answers these requests for you, agree in writing who does it from the day you leave.
 
 ## Is your state's unemployment site open to employers today? {#state-sites}
 
@@ -74,9 +89,9 @@ No, by its own page, read on December 23, 2026, at 8:17 AM Pacific time. BEACON 
 
 No, by its own page, read on December 23, 2026, at 8:17 AM Pacific time. Employers cannot get into ReEmployCT, shut since December 13. The return planned for December 22 was put off, with no new day. Separation notices (form 21A) should still be answered, also for lack of work, through SIDES or on paper. The page it rests on is linked in [its row](#state-sites).
 
-### Is the wage report for October to December due later because of the outage?
+### Do employers get more time because of the outage?
 
-Perhaps in Texas: the commission gives extra time to employers who have had a deadline since December 4, and instructions once its systems are back, as Fox 4 reported on December 14; the report does not name this one. No other notice we could read moves the date of this report. The dates differ by state: Connecticut's general page says January 31 or the next business day, Michigan names January 25, 2027. Kansas promises guidance to those who cannot meet a deadline. Read on December 23, 2026; the agency's own page counts.
+In Kansas and Texas, by the notices we could read. Kansas accepts late answers to its requests for information from those who could not respond while the system was offline, and promises guidance for other deadlines. Texas gives extra time to employers who have had a deadline since December 4, as Fox 4 reported on December 14. No notice we could read names a new date for the wage report for October to December. Read on December 23, 2026; the agency's own page counts.
 
 ## Sources
 
