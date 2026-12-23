@@ -57,6 +57,8 @@ Employees' bank details have to reach the new provider, either moved over by the
 
 OnPay's help article on switching, read {{pday:onpay,other_switching_note}}, said employee direct deposits show the employer's company name ([onpay.com](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay)).
 
+The new provider may also want the payroll earlier or later than the old one did: [how many days before payday, at 12 companies](/how-do-i-pay-employees/#direct-deposit-speed).
+
 ## What payroll providers' own pages say to tell employees
 
 Two providers' switching guides spell out what to tell employees. Gusto:

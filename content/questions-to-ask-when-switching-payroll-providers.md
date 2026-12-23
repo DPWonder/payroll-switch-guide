@@ -80,7 +80,7 @@ Notice periods and contract terms for leaving a provider are on [How much notice
 - {{official:provider_types,3}}
 - {{official:employer_stays_liable,1}}
 
-Employees' 401(k) contributions withheld from pay follow a separate Labor Department deposit rule, set out with what payroll providers' pages say on [What happens to 401(k) deductions when I switch payroll providers?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+Employees' 401(k) contributions withheld from pay follow a separate Labor Department deposit rule, set out with what payroll providers' pages say on [What happens to 401(k) deductions when I switch payroll providers?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/) Staying with a 401(k) at ADP, Gusto or Paychex: [what each one asks of you](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan).
 
 ## The questions in one list
 

@@ -52,7 +52,7 @@ The readings behind the table:
 
 ## What is the last day to run payroll for 2026, by provider? {#last-day-2026-payroll}
 
-Between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit. Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. December 24 is a banking day ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/)), although federal offices are closed ([Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on)).
+Between December 22 and December 31, 2026, depending on the provider and the [speed of its direct deposit](/how-do-i-pay-employees/#direct-deposit-speed). Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. December 24 is a banking day ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/)), although federal offices are closed ([Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on)).
 
 <!--january-line-->
 

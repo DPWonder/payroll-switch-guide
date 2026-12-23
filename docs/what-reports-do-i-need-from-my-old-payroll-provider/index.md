@@ -89,7 +89,7 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 
 Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 
-What happens to employees' 401(k) deductions, and to the deposits a 401(k) plan expects, is on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+What happens to employees' 401(k) deductions, and to the deposits a 401(k) plan expects, is on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/) Staying with a 401(k) at ADP, Gusto or Paychex: [what each one asks of you](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan).
 
 Some lists are shorter when the new provider starts with the first payroll of a new year. Each provider's own wording is above.
 

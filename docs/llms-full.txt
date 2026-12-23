@@ -791,7 +791,7 @@ At listed prices, the plans that file the payroll taxes for you are $48 a month 
 | 10 | $87, Patriot Software's Full Service Payroll | $220, Deel's HR and US payroll bundle (sold through a demo) | $133 |
 | 25 | $162, Patriot Software's Full Service Payroll | $550, Deel's HR and US payroll bundle (sold through a demo) | $388 |
 
-The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice: [type its amount next to the listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), and [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice).
+The plans do not include the same things, and the sums leave out offers, state fees and year-end forms. ADP, Paycom, Paycor, Paylocity and TriNet show no price on the pages read (ADP does for a separate product, Roll by ADP). For a customer of one of those, the comparison starts from the last invoice: [type its amount next to the listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill) for the same number of people. On the other side stand the costs of the move: [a setup fee, where there is one](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/), [what the old provider asks when you leave](https://payrollswitchguide.com/payroll-provider-cancellation-notice/), [how much notice the new one gives before its own price goes up](https://payrollswitchguide.com/payroll-price-changes/#notice), and [who raised prices in 2026](https://payrollswitchguide.com/payroll-price-changes/#rises-2026).
 
 ## Published plans and prices
 
@@ -4462,6 +4462,8 @@ Employees' bank details have to reach the new provider, either moved over by the
 
 OnPay's help article on switching, read December 9, 2026, said employee direct deposits show the employer's company name ([onpay.com](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay)).
 
+The new provider may also want the payroll earlier or later than the old one did: [how many days before payday, at 12 companies](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed).
+
 ## What payroll providers' own pages say to tell employees
 
 Two providers' switching guides spell out what to tell employees. Gusto:
@@ -8095,7 +8097,7 @@ The readings behind the table:
 
 ## What is the last day to run payroll for 2026, by provider? {#last-day-2026-payroll}
 
-Between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit. Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. December 24 is a banking day ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/)), although federal offices are closed ([Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on)).
+Between December 22 and December 31, 2026, depending on the provider and the [speed of its direct deposit](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed). Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. December 24 is a banking day ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/)), although federal offices are closed ([Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on)).
 
 | Provider | Last day to run a payroll with a 2026 payday | Adding or correcting 2026 pay in January | Source |
 |---|---|---|---|
@@ -8327,7 +8329,7 @@ Notice periods and contract terms for leaving a provider are on [How much notice
 - IRS Tax Tip 2023-65 also says an unreliable or fraudulent payroll provider can lead to missed deposits, theft or returns not being filed, and that the business stays legally responsible for reporting and paying the taxes due even if it sent the funds to the provider. Source: [IRS, irs.gov/newsroom/picking-the-right-third-party-payroll-se...](https://www.irs.gov/newsroom/picking-the-right-third-party-payroll-service-provider-helps-protect-businesses).
 - If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 
-Employees' 401(k) contributions withheld from pay follow a separate Labor Department deposit rule, set out with what payroll providers' pages say on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+Employees' 401(k) contributions withheld from pay follow a separate Labor Department deposit rule, set out with what payroll providers' pages say on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/) Staying with a 401(k) at ADP, Gusto or Paychex: [what each one asks of you](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan).
 
 ## The questions in one list
 
@@ -10563,7 +10565,7 @@ Read side by side, the lists above keep asking for the same things. In plain wor
 
 Whether employees sign a new withholding form at a switch is on [Do employees need a new W-4 when you switch payroll providers?](https://payrollswitchguide.com/do-employees-need-a-new-w4-when-you-switch-payroll-providers/)
 
-What happens to employees' 401(k) deductions, and to the deposits a 401(k) plan expects, is on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/)
+What happens to employees' 401(k) deductions, and to the deposits a 401(k) plan expects, is on [What happens to 401(k) deductions when I switch payroll providers?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/) Staying with a 401(k) at ADP, Gusto or Paychex: [what each one asks of you](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan).
 
 Some lists are shorter when the new provider starts with the first payroll of a new year. Each provider's own wording is above.
 
