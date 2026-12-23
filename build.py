@@ -3285,6 +3285,8 @@ def page_html(pg, published, modified=None):
         body = body.replace("<p><!--state-box--></p>", "<!--state-box-->").replace("<!--state-box-->", state_box(), 1)
     if "<!--my-last-day-->" in body and not pg.get("cta"):
         body = _MY_LAST_DAY.sub(lambda m: my_last_day_box(pg["body"], m[1]), body, 1)
+    if "<!--checklist-print-->" in body:
+        body = body.replace("<!--checklist-print-->", CHECKLIST_PRINT)
     if "<!--records-request-->" in body:
         body = _RECORDS_REQUEST.sub(lambda m: records_request_box(m[1]), body, 1)
     if "<!--notice-letter-->" in body:
@@ -4913,12 +4915,40 @@ JAN_BOX_JS = (
     'addEventListener("pageshow",draw);draw()})();')     # after Back the browser fills the number in again, later than this script runs: a reader saw 9 in the box over prices for 5 (2026-12-22)
 
 
+# The checklist to take away (owner, 2026-12-23): all three visitors Bing sent in two days landed on /payroll-year-end-checklist/, and people type
+# "payroll year end checklist template" and "payroll checklist pdf / excel". <!--checklist-print--> stands right under the heading of a table; the script
+# puts two buttons there, prints the heading and the table with boxes to tick (and the reader's own payroll company, if one is picked above) and copies
+# the table for Excel or Word. No script, no buttons. The words below hold no fact and no day.
+CHECKLIST_PRINT = (
+    '<p class="pc-b" id="yc-k"></p>\n'
+    '<style>.yc-n{display:none}@media print{.ycp body *:not(:has(.yc)):not(.yc):not(.yc *){display:none!important}.ycp .yc-n{display:block!important;font:12px/1.45 var(--sans);margin:0 0 8px}.ycp .yc-n p{margin:0 0 6px}.ycp h2.yc{margin:0 0 10px;padding:0;border:0;font-size:22px}.ycp h2.yc~h2.yc{margin:10px 0 6px;font-size:16px}.ycp ul.yc{font:11px/1.4 var(--sans);margin:0}.ycp ul.yc li{margin:0 0 3px;font-size:11px}.ycp .yc.tw{font-size:12px;margin:0 0 10px}.ycp .yc.tw :is(th,td){padding:4px 8px 4px 0;font-size:11.5px}'
+    '.ycp .yc th[scope=row]::before,.ycp .yc-n b::before{content:"\\2610\\00a0\\00a0"}.ycp .yc tr{break-inside:avoid}}</style>\n'
+    '<script>(function(){var d=document,k=d.getElementById("yc-k"),s=d.createElement("span");if(!k)return;'
+    'function tell(e){if(typeof window.gtag==="function")window.gtag("event",e,{page_path:location.pathname,transport_type:"beacon"})}'
+    'function table(){var e=k;while(e&&!e.classList.contains("tw"))e=e.nextElementSibling;return e}'
+    'function button(t,f){var x=d.createElement("button");x.type="button";x.className="btn btn--sec";x.textContent=t;x.addEventListener("click",f);k.appendChild(x);k.appendChild(d.createTextNode(" "))}'
+    'function note(i,w,html){var n=d.getElementById(i);if(!n){n=d.createElement("div");n.id=i;n.className="yc yc-n";w.parentNode.insertBefore(n,i==="yc-n"?w:w.nextSibling)}n.innerHTML=html}'
+    'button("Print the checklist",function(){var c=d.documentElement.classList,p=d.getElementById("ld-s"),w=table(),own="",e=d.createElement("i");'
+    'function safe(x){e.textContent=x;return e.innerHTML}'
+    'if(p&&p.value)[].forEach.call(d.querySelectorAll("#my-last-day li"),function(x){var t=x.textContent.replace(/\\s+/g," ").trim(),m=/^((?:Last day to run|Adding or correcting)[^:]*):(.*)$/.exec(t);'
+    'if(m)own+="<p><b>"+safe(p.options[p.selectedIndex].textContent+": "+m[1].charAt(0).toLowerCase()+m[1].slice(1))+":</b> "+safe(m[2])+"</p>"});'
+    'note("yc-n",w,own||"<p><b>Last day to send the last payroll of the year to our payroll company:</b> ____________________</p>");'
+    'note("yc-m",w,"<p>Sources and the day each was read: "+safe(location.host+location.pathname)+"</p>");'
+    'var q=d.getElementById("what-changes-for-2027"),u=q;while(u&&u.tagName!=="UL")u=u.nextElementSibling;'
+    '[k.previousElementSibling,w,q,u].forEach(function(x){x&&x.classList.add("yc")});'
+    'c.add("ycp");window.addEventListener("afterprint",function f(){c.remove("ycp");window.removeEventListener("afterprint",f)});tell("checklist_printed");window.print()});'
+    'button("Copy it for Excel or Word",function(){var r=d.createRange(),g=window.getSelection(),ok=false;r.selectNode(table().querySelector("table"));g.removeAllRanges();g.addRange(r);'
+    'try{ok=d.execCommand("copy")}catch(e){}if(ok)g.removeAllRanges();s.textContent=ok?"Copied. Paste it into a sheet or a document.":"Your browser did not allow it: the table is selected now, copy it by hand.";if(ok)tell("checklist_copied")});'
+    's.setAttribute("role","status");s.setAttribute("aria-live","polite");k.appendChild(s)})();</script>\n')
+
+
 def copy_box(words, text, out):
     """The box with the button: what it says, the plain text it copies and the HTML it copies."""
     return ('<section class="cp" id="copy-table" aria-label="Copy this table">'
             f'<p><b>Passing this on to clients or readers?</b> {words} Free to use; please keep the source line.</p>'
             '<p class="cp-b"><button type="button" class="btn btn--sec" id="cp-b" hidden>Copy the table</button> <span id="cp-s" role="status" aria-live="polite"></span></p>'
-            f'<details id="cp-d"><summary>See what you paste</summary><div class="cp-t" id="cp-t" data-text="{html.escape(text)}">{out}</div></details></section>\n'
+            f'<details id="cp-d"><summary>See what you paste</summary><div class="cp-t" id="cp-t" data-text="{html.escape(text)}">{out}</div></details>'
+            '<style>@media(max-width:600px){.cp-t{padding:8px}.cp-t table{min-width:0;width:100%;table-layout:fixed;overflow-wrap:anywhere}.cp-t :is(th,td){white-space:normal;padding:6px!important}}</style></section>\n'
             "<script>(function(){var d=document,b=d.getElementById('cp-b'),t=d.getElementById('cp-t'),s=d.getElementById('cp-s'),x=d.getElementById('cp-d');if(!b||!t)return;b.hidden=false;"
             "function done(ok){s.textContent=ok?'Copied. Paste it where you write.':'Your browser did not allow it: select the table below and copy it.';"
             "if(!ok)x.open=true;else if(typeof window.gtag==='function')window.gtag('event','table_copied',{page_path:location.pathname,transport_type:'beacon'})}"
@@ -4965,7 +4995,7 @@ def paste_days_box(body, url):
 
 def md_copy(pg):
     url = SITE if pg["slug"] == "index" else f"{SITE}{pg['slug']}/"
-    body = re.sub(r"<!--/?(?:button|records-request|notice-letter|planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day|state-box)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
+    body = re.sub(r"<!--/?(?:button|checklist-print|records-request|notice-letter|planner|calc|switchbox|paste|paste-days|lastdays|january-box|january-line|my-bill|pay-calendar|from-box|notice-box|my-last-day|state-box)-->\n*", "", pg["body"].replace("<!--first-year-->", first_year_md() if "<!--first-year-->" in pg["body"] else ""))     # the planner's and calculator's markers are for the HTML only
     up = updated_day(pg, pg.get("modified"))
     out = f"# {pg['title']}\n\nSource: {url}\nChecked: {pg['checked']}\n" + (f"Updated: {up}\n" if up else "") + f"\n{abs_links(body)}\n"
     for c in (pg.get("cta"), pg.get("cta2")):

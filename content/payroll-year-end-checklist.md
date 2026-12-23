@@ -30,6 +30,8 @@ Federal dates, forms and 2027 figures are given as the IRS or SSA page states th
 
 ## The 2026 payroll year-end checklist, by date
 
+<!--checklist-print-->
+
 | Item | Covers | Due | Source |
 |---|---|---|---|
 | Forms W-2 to employees (Copies B, C and 2) | 2026 wages | February 1, 2027; a properly addressed form mailed on or before that date meets it | [IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3) |
