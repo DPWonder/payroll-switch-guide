@@ -906,6 +906,28 @@ The last days to start the whole setup are in [the list above the table](#first-
 
 Two questions for FreshBooks before leaving: who files the returns for October to December and the 2026 W-2s, and until when the payroll reports can be downloaded. The list to ask for: [what reports do I need from my old payroll provider](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/). Who files after a switch: [company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). FreshBooks Payroll was launched on Gusto's payroll technology ([CPA Practice Advisor, January 9, 2024](https://www.cpapracticeadvisor.com/2024/01/09/freshbooks-adds-gusto-payroll-into-bookkeeping-solution/99896/), read December 23, 2026), so an employer that looks at Gusto itself can ask both whether the payroll records move over.
 
+## Is my payroll company open on Christmas Eve? ADP, Gusto, Paychex, QuickBooks and five others {#holiday-hours}
+
+Of these nine, only Patriot names December 24 as a day it is closed, and none names December 31. On December 25 and January 1 Patriot, Paycor, Paychex's offices and Gusto's phone line are closed. ADP says the phone line for RUN answers day and night, holidays included. OnPay, QuickBooks, Square and SurePayroll say nothing about the holidays on the pages read ("No word" in the table). All were read December 23, 2026.
+
+| Company | Dec 24 | Dec 25, Jan 1 | Usual hours |
+|---|---|---|---|
+| ADP (RUN) | Phone open | Phone open; [its calendar](https://www.adp.com/-/media/adp/resourcehub/pdf/2025-and-2026-payroll-calendar.pdf) says ADP is closed on Dec 25 | Phone 24/7; chat Mon to Fri, 7:30 AM to 10 PM ET ([support](https://www.adp.com/knowledge/products/run/about/customer-support)) |
+| Gusto | Not on its holiday list | Phone closed, [chat and email open](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) | Chat and calls Mon to Fri, 5 AM to 5 PM PT; chat Sat and Sun to 3 PM ([contact](https://support.gusto.com/article/115266364100000/contact-gusto-support)) |
+| OnPay | No word | No word | Mon to Fri, 9 AM to 8 PM ET ([contact](https://onpay.com/about-us/contact/)) |
+| Patriot | Closed | Closed | Mon to Fri, 9 AM to 7 PM ET ([hours](https://help.patriotsoftware.com/en/articles/15383649-patriot-software-hours-and-holidays)) |
+| Paychex | Not on [its list of closing days](https://go.paychex.com/tax-filing) | Offices closed; [service center for an emergency](https://www.paychex.com/sites/default/files/2025-09/2026_payroll_calendar.pdf) | None named for payroll ([support](https://www.paychex.com/support/client-support)) |
+| Paycor | Not on [its list of closing days](https://www.paycor.com/year-end/) | Closed | Payroll phone Mon to Fri, 8 AM to 8 PM ET ([contact](https://www.paycor.com/customer-hub/)) |
+| QuickBooks Payroll | No word | No word | Mon to Fri, 6 AM to 6 PM PT; Premium and Elite 5 AM to 7 PM, Sat and Sun 6 AM to 3 PM ([help](https://quickbooks.intuit.com/learn-support/en-us/help-article/customer-relationship/help-quickbooks-products-services/L2f6qs6An_US_en_US)) |
+| Square Payroll | No word | No word | Mon to Fri, 6 AM to 6 PM PT ([pricing page](https://squareup.com/us/en/payroll/pricing)) |
+| SurePayroll | No word | No word | Mon to Fri, 8 AM to 7 PM CT ([contact](https://www.surepayroll.com/contact-us)) |
+
+<!--slim-->
+
+A phone line that answers moves no money. December 25 and January 1 are bank holidays, December 24 and 31 are not ([Federal Reserve](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 21, 2026): [the last day to send a 2026 payroll, company by company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
+
+**Starting with a new company this week:** ADP's line for new customers is open day and night, every day. For theirs QuickBooks names Monday to Friday, 5 AM to 6 PM PT, OnPay 9 AM to 8 PM ET and SurePayroll 7 AM to 6 PM CT, all three without a word on the holidays.
+
 ## What Rippling says about setup time
 
 Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.

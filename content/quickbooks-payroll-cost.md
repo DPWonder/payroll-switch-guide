@@ -36,6 +36,26 @@ Leaving QuickBooks Payroll, step by step from both providers' own pages: [How do
 
 Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/) Every change, before and after, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
+## Why did my QuickBooks Payroll bill go up in 2026? {#rise-2026}
+
+On July 1, 2026 Intuit raised the monthly fee per employee on all three plans and left the base fees at $50, $88 and $134 ([Intuit's notice, May 14, 2026](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/), read December 23, 2026).
+
+| Plan | Per employee before | Since July 1, 2026 | More a month for 10 |
+|---|---|---|---|
+| Workforce Payroll (was Core) | $6.50 | $7 | $5 |
+| Workforce Premium (was Premium) | $10 | $13 | $30 |
+| Workforce Elite (was Elite) | $12 | $17 | $50 |
+
+<!--slim-->
+
+The last column is this site's own sum for 10 employees.
+
+**When it reaches a bill.** The exact day depends on the subscription. New clients kept the old fee for their first six paid invoices: in Intuit's example, a company that signed up on May 1 with the 30-day free trial pays the new fee from December 1. Counted the same way, one that signed up on June 1 pays it from January 1, 2027. A discount runs to its end first. Intuit writes to the clients it bills itself about 30 days ahead; clients billed through their accountant get no message from Intuit.
+
+**An add-on from the same day:** benefits administration at $5 per employee a month on Premium and Elite, optional, at first for customers with 20 or more employees.
+
+Other companies' rises this year are in [the table for 2026](/payroll-price-changes/#rises-2026). To compare, [set your own bill next to nine listed prices](/payroll-price-changes/#my-bill).
+
 ## Any limited-time price or offer QuickBooks Payroll states
 
 {{cost:quickbooks-payroll,offers}}

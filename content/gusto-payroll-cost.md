@@ -32,6 +32,24 @@ Gusto's Solo plan for an owner paying only themselves, next to ADP's owner-only 
 
 Changes for every provider are listed on [What do payroll providers charge per month today?](/payroll-prices-today/) Every change, before and after, is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
+## Did Gusto raise its prices in December 2026? {#two-prices}
+
+Its pricing page shows two sets of prices, and which one a visitor sees can change from one visit to the next ([Gusto: pricing](https://gusto.com/product/pricing), last read December 23, 2026, when it showed the lower set).
+
+| Plan | Lower set, a month | Higher set, a month |
+|---|---|---|
+| Simple | $49 plus $6 per person | $49 plus $7 per person |
+| Plus | $80 plus $12 | $99 plus $12 |
+| Premium | $180 plus $22 | $179 plus $22 |
+
+<!--slim-->
+
+This site saw the higher set at its first reading, on December 2, 2026, and at most readings since. The lower set came up on one load of four on December 9, on two of four on December 20, on both on December 22 and on the only one on December 23. On those last two days it stood there without the three free months. [PricingSaaS](https://pricingsaas.com/companies/gusto), a site that records price pages week by week, had the lower set until mid-December and the higher one on December 20. It had seen a rise come and go before: Plus at $89 plus $14 in March 2026, and at $80 plus $12 again a week later.
+
+**For a customer of Gusto,** a higher figure on that page does not by itself mean a higher bill; the invoice and any notice from Gusto say what applies. Its terms promise at least 30 days' notice before a price goes up ([what each company promises](/payroll-price-changes/#notice)). Its help page on the plans since October 1, 2026 says it is not changing any prices or fees "at this time" ([Gusto help](https://support.gusto.com/article/178940181843255/whats-new-with-gusto-plans-starting-october), no date on the page, read December 23, 2026). **A new customer** can compare the price in the account with both sets before accepting it.
+
+Other companies' rises this year: [the table for 2026](/payroll-price-changes/#rises-2026).
+
 ## Any limited-time price or offer Gusto states
 
 {{cost:gusto,offers}}

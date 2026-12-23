@@ -6,6 +6,29 @@ Updated: 2026-12-23
 
 One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll ([every reading, with the provider's page](https://payrollswitchguide.com/data/pricing-history.csv), newest read December 22, 2026). Each change is below, newest first, with the words before and after, both days, and a link to the provider's page. A listed price is not a quote: what you are charged is in your own agreement. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+## Which payroll companies raised their prices in 2026? {#rises-2026}
+
+QuickBooks Payroll did, on July 1, 2026: the monthly fee per employee went from $6.50 to $7 on Workforce Payroll, from $10 to $13 on Premium and from $12 to $17 on Elite, with the base fees unchanged ([Intuit's notice, May 14, 2026](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/), read December 23, 2026). The table adds the other rises this site found a dated record of, and Gusto, whose page shows two sets of prices: that is not a confirmed rise. Companies A to Z.
+
+| Company | Before and after | When, and whose record |
+|---|---|---|
+| Buddy Punch | Payroll, on its payroll product page: from $39 a month plus $6 per user to $49 plus $8, the figure its pricing page showed already | Seen by this site on December 22, 2026 (first line of the log below) |
+| Gusto | Two sets of prices on the same page: Simple $49 plus $6 or $7 per person, Plus $80 or $99 plus $12, Premium $180 or $179 plus $22 | Both seen by this site in December 2026 ([which one, and when](https://payrollswitchguide.com/gusto-payroll-cost/#two-prices)) |
+| Homebase, payroll add-on | Base fee from $39 to $49 a month, with $6 per employee paid unchanged. It had been $49 until late August | September 2026 ([PricingSaaS](https://pricingsaas.com/companies/homebase), a site that records price pages week by week) |
+| Justworks, PEO Plus | From $109 to $124 a month per employee | June 2026 ([PricingSaaS](https://pricingsaas.com/companies/justworks)) |
+| QuickBooks Payroll | Fee per employee a month: $6.50 to $7, $10 to $13, $12 to $17 | July 1, 2026 ([Intuit's notice](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/)) |
+| QuickBooks Desktop Payroll | The yearly renewal: Enhanced from $700 to $805, then $870; Basic from $550 to $640, then $690. The $7 a month per employee on top did not change | February 1 and October 1, 2026; for renewals of the older Enhanced plans December 1. Two firms that work with it report this ([Brady Martz](https://www.bradymartz.com/quickbooks-desktop-pricing-update-what-businesses-should-expect-in-2026/); [QB-LA](https://losangelesquickbookshelp.com/quickbooks-desktop-price-changes-are-coming-in-october-2026-what-business-owners-should-know/)) |
+
+<!--slim-->
+
+**ADP and Paychex give no figure for one bill.** ADP shows no list price for RUN, its payroll for small businesses. Its annual report for the year to June 30, 2026 names "an increase in pricing" among the reasons its revenue grew ([annual report](https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf)). Its finance chief put the part from price at a little over 1.3 points of growth in the business with employers and expects about the same this fiscal year ([call of July 29, 2026](https://s205.q4cdn.com/887941133/files/doc_financials/2026/q4/ADP-Transcript-4QFY26.pdf)). Paychex names "price realization" among the reasons for higher revenue in its largest line of business in the three months to May 31, 2026, in one line with Paycor's larger clients ([results of June 24, 2026](https://investor.paychex.com/news-events/press-releases/detail/838)). Both speak of all clients together.
+
+All read December 22 and 23, 2026. A company that is not named here may still have raised a price: this site found no dated record of it, and that proves nothing.
+
+### Why did my QuickBooks Payroll bill go up in December or January? {#quickbooks-bill}
+
+New clients kept the old fee for their first six paid invoices. In Intuit's own example, a company that signed up on May 1 with the 30-day free trial pays the new fee from December 1. Counted the same way, one that signed up on June 1 pays it from January 1, 2027. A discount runs to its end first. Intuit writes to the clients it bills itself about 30 days ahead, and sends no message to clients who are billed through their accountant ([the same notice](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/), read December 23, 2026). [What the rise adds to a bill for 10 employees](https://payrollswitchguide.com/quickbooks-payroll-cost/#rise-2026).
+
 ## Every change in a listed price or an offer, newest first
 
 | Seen on | Provider | What | Before | After | Source |
@@ -93,7 +116,7 @@ Any figure here may be quoted or reused free, under Creative Commons Attribution
 
 ### Did payroll providers raise their prices?
 
-One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll. The price history starts on December 2, 2026, so an increase before that day is not in it.
+One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll. The price history starts on December 2, 2026; rises from earlier in the year, such as QuickBooks Payroll's on July 1, are in [the table for 2026](#rises-2026).
 
 ### Can my payroll provider raise its price during my agreement?
 

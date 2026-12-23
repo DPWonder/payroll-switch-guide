@@ -580,6 +580,29 @@ Updated: 2026-12-23
 
 One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll ([every reading, with the provider's page](https://payrollswitchguide.com/data/pricing-history.csv), newest read December 22, 2026). Each change is below, newest first, with the words before and after, both days, and a link to the provider's page. A listed price is not a quote: what you are charged is in your own agreement. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+## Which payroll companies raised their prices in 2026? {#rises-2026}
+
+QuickBooks Payroll did, on July 1, 2026: the monthly fee per employee went from $6.50 to $7 on Workforce Payroll, from $10 to $13 on Premium and from $12 to $17 on Elite, with the base fees unchanged ([Intuit's notice, May 14, 2026](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/), read December 23, 2026). The table adds the other rises this site found a dated record of, and Gusto, whose page shows two sets of prices: that is not a confirmed rise. Companies A to Z.
+
+| Company | Before and after | When, and whose record |
+|---|---|---|
+| Buddy Punch | Payroll, on its payroll product page: from $39 a month plus $6 per user to $49 plus $8, the figure its pricing page showed already | Seen by this site on December 22, 2026 (first line of the log below) |
+| Gusto | Two sets of prices on the same page: Simple $49 plus $6 or $7 per person, Plus $80 or $99 plus $12, Premium $180 or $179 plus $22 | Both seen by this site in December 2026 ([which one, and when](https://payrollswitchguide.com/gusto-payroll-cost/#two-prices)) |
+| Homebase, payroll add-on | Base fee from $39 to $49 a month, with $6 per employee paid unchanged. It had been $49 until late August | September 2026 ([PricingSaaS](https://pricingsaas.com/companies/homebase), a site that records price pages week by week) |
+| Justworks, PEO Plus | From $109 to $124 a month per employee | June 2026 ([PricingSaaS](https://pricingsaas.com/companies/justworks)) |
+| QuickBooks Payroll | Fee per employee a month: $6.50 to $7, $10 to $13, $12 to $17 | July 1, 2026 ([Intuit's notice](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/)) |
+| QuickBooks Desktop Payroll | The yearly renewal: Enhanced from $700 to $805, then $870; Basic from $550 to $640, then $690. The $7 a month per employee on top did not change | February 1 and October 1, 2026; for renewals of the older Enhanced plans December 1. Two firms that work with it report this ([Brady Martz](https://www.bradymartz.com/quickbooks-desktop-pricing-update-what-businesses-should-expect-in-2026/); [QB-LA](https://losangelesquickbookshelp.com/quickbooks-desktop-price-changes-are-coming-in-october-2026-what-business-owners-should-know/)) |
+
+<!--slim-->
+
+**ADP and Paychex give no figure for one bill.** ADP shows no list price for RUN, its payroll for small businesses. Its annual report for the year to June 30, 2026 names "an increase in pricing" among the reasons its revenue grew ([annual report](https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf)). Its finance chief put the part from price at a little over 1.3 points of growth in the business with employers and expects about the same this fiscal year ([call of July 29, 2026](https://s205.q4cdn.com/887941133/files/doc_financials/2026/q4/ADP-Transcript-4QFY26.pdf)). Paychex names "price realization" among the reasons for higher revenue in its largest line of business in the three months to May 31, 2026, in one line with Paycor's larger clients ([results of June 24, 2026](https://investor.paychex.com/news-events/press-releases/detail/838)). Both speak of all clients together.
+
+All read December 22 and 23, 2026. A company that is not named here may still have raised a price: this site found no dated record of it, and that proves nothing.
+
+### Why did my QuickBooks Payroll bill go up in December or January? {#quickbooks-bill}
+
+New clients kept the old fee for their first six paid invoices. In Intuit's own example, a company that signed up on May 1 with the 30-day free trial pays the new fee from December 1. Counted the same way, one that signed up on June 1 pays it from January 1, 2027. A discount runs to its end first. Intuit writes to the clients it bills itself about 30 days ahead, and sends no message to clients who are billed through their accountant ([the same notice](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/), read December 23, 2026). [What the rise adds to a bill for 10 employees](https://payrollswitchguide.com/quickbooks-payroll-cost/#rise-2026).
+
 ## Every change in a listed price or an offer, newest first
 
 | Seen on | Provider | What | Before | After | Source |
@@ -667,7 +690,7 @@ Any figure here may be quoted or reused free, under Creative Commons Attribution
 
 ### Did payroll providers raise their prices?
 
-One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll. The price history starts on December 2, 2026, so an increase before that day is not in it.
+One listed plan price changed (Buddy Punch) at the 19 US payroll providers this site reads, in its readings from December 2, 2026 to December 22, 2026; five offer changes were seen, at Gusto, Paychex and QuickBooks Payroll. The price history starts on December 2, 2026; rises from earlier in the year, such as QuickBooks Payroll's on July 1, are in [the table for 2026](#rises-2026).
 
 ### Can my payroll provider raise its price during my agreement?
 
@@ -6571,6 +6594,28 @@ The last days to start the whole setup are in [the list above the table](#first-
 
 Two questions for FreshBooks before leaving: who files the returns for October to December and the 2026 W-2s, and until when the payroll reports can be downloaded. The list to ask for: [what reports do I need from my old payroll provider](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/). Who files after a switch: [company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). FreshBooks Payroll was launched on Gusto's payroll technology ([CPA Practice Advisor, January 9, 2024](https://www.cpapracticeadvisor.com/2024/01/09/freshbooks-adds-gusto-payroll-into-bookkeeping-solution/99896/), read December 23, 2026), so an employer that looks at Gusto itself can ask both whether the payroll records move over.
 
+## Is my payroll company open on Christmas Eve? ADP, Gusto, Paychex, QuickBooks and five others {#holiday-hours}
+
+Of these nine, only Patriot names December 24 as a day it is closed, and none names December 31. On December 25 and January 1 Patriot, Paycor, Paychex's offices and Gusto's phone line are closed. ADP says the phone line for RUN answers day and night, holidays included. OnPay, QuickBooks, Square and SurePayroll say nothing about the holidays on the pages read ("No word" in the table). All were read December 23, 2026.
+
+| Company | Dec 24 | Dec 25, Jan 1 | Usual hours |
+|---|---|---|---|
+| ADP (RUN) | Phone open | Phone open; [its calendar](https://www.adp.com/-/media/adp/resourcehub/pdf/2025-and-2026-payroll-calendar.pdf) says ADP is closed on Dec 25 | Phone 24/7; chat Mon to Fri, 7:30 AM to 10 PM ET ([support](https://www.adp.com/knowledge/products/run/about/customer-support)) |
+| Gusto | Not on its holiday list | Phone closed, [chat and email open](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections) | Chat and calls Mon to Fri, 5 AM to 5 PM PT; chat Sat and Sun to 3 PM ([contact](https://support.gusto.com/article/115266364100000/contact-gusto-support)) |
+| OnPay | No word | No word | Mon to Fri, 9 AM to 8 PM ET ([contact](https://onpay.com/about-us/contact/)) |
+| Patriot | Closed | Closed | Mon to Fri, 9 AM to 7 PM ET ([hours](https://help.patriotsoftware.com/en/articles/15383649-patriot-software-hours-and-holidays)) |
+| Paychex | Not on [its list of closing days](https://go.paychex.com/tax-filing) | Offices closed; [service center for an emergency](https://www.paychex.com/sites/default/files/2025-09/2026_payroll_calendar.pdf) | None named for payroll ([support](https://www.paychex.com/support/client-support)) |
+| Paycor | Not on [its list of closing days](https://www.paycor.com/year-end/) | Closed | Payroll phone Mon to Fri, 8 AM to 8 PM ET ([contact](https://www.paycor.com/customer-hub/)) |
+| QuickBooks Payroll | No word | No word | Mon to Fri, 6 AM to 6 PM PT; Premium and Elite 5 AM to 7 PM, Sat and Sun 6 AM to 3 PM ([help](https://quickbooks.intuit.com/learn-support/en-us/help-article/customer-relationship/help-quickbooks-products-services/L2f6qs6An_US_en_US)) |
+| Square Payroll | No word | No word | Mon to Fri, 6 AM to 6 PM PT ([pricing page](https://squareup.com/us/en/payroll/pricing)) |
+| SurePayroll | No word | No word | Mon to Fri, 8 AM to 7 PM CT ([contact](https://www.surepayroll.com/contact-us)) |
+
+<!--slim-->
+
+A phone line that answers moves no money. December 25 and January 1 are bank holidays, December 24 and 31 are not ([Federal Reserve](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 21, 2026): [the last day to send a 2026 payroll, company by company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
+
+**Starting with a new company this week:** ADP's line for new customers is open day and night, every day. For theirs QuickBooks names Monday to Friday, 5 AM to 6 PM PT, OnPay 9 AM to 8 PM ET and SurePayroll 7 AM to 6 PM CT, all three without a word on the holidays.
+
 ## What Rippling says about setup time
 
 Small businesses can be live for their first scheduled pay run in as fast as two weeks. FAQ: many businesses are live in just a few weeks; more complex set-ups follow a structured plan. Source: [rippling.com/implementation](https://www.rippling.com/implementation), read December 9, 2026.
@@ -6933,6 +6978,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/payroll-cost-for-contractors-only/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Square Payroll's pricing page listed a contractor-only plan at $6 a month per person paid, with no base fee shown, and said that plan leaves out automated federal and state tax payments and filings, which are full-service only ([Square Payroll: pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026).
 
@@ -6950,7 +6996,7 @@ Several providers' pages tie contractor pay to a year-end form, Form 1099-NEC, w
 - **Wave Payroll:** $40 base fee + $6 per active employee + $6 per independent contractor paid, a month. Source: [Wave: payroll](https://www.waveapps.com/payroll), read December 7, 2026.
 - **Patriot Software, Basic Payroll:** $17 a month base + $4 per worker paid, employees and contractors; the customer files its own payroll taxes, and 1099 e-filing has nominal fees on Basic. Source: [Patriot Software: pricing](https://www.patriotsoftware.com/pricing/), read December 7, 2026.
 - **OnPay:** the per-worker fee is charged once a month for each employee or contractor included in at least one pay run, even at $0 pay; year-end W-2s and 1099s are included. Its one base plan is $49 a month + $6 per worker. Sources: [OnPay help: account and billing FAQ](https://help.onpay.com/hc/en-us/articles/360046701252-FAQ-Account-and-billing) and [OnPay: pricing](https://onpay.com/payroll/software/costs-pricing/), read December 7, 2026.
-- **Gusto:** US contractors are billed per person only in months they are paid. Its plan prices are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/) Source: [Gusto: pricing](https://gusto.com/product/pricing), read December 7, 2026.
+- **Gusto:** its Contractor-only plan has been closed to new customers since October 1, 2026; whoever has it keeps it, and new customers pay contractors inside the ordinary plans ([Gusto help](https://support.gusto.com/article/178940181843255/whats-new-with-gusto-plans-starting-october), read December 23, 2026). US contractors are billed per person only in months they are paid. Its plan prices are on [How much does Gusto cost per month?](https://payrollswitchguide.com/gusto-payroll-cost/) Source: [Gusto: pricing](https://gusto.com/product/pricing), read December 7, 2026.
 - **Justworks Payroll:** US-based contractors are an add-on at $8 a month per paid contractor, only in months paid. Source: [Justworks: pricing](https://www.justworks.com/pricing), read December 7, 2026.
 
 ## Who files the 1099-NEC
@@ -7949,7 +7995,7 @@ Read December 21 and 22, 2026; A to Z, not a ranking. † The next banking day, 
 
 ## Is December 24, 2026 a federal holiday, and does direct deposit run that day? {#december-24}
 
-Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on); banks are not covered by it, and direct deposit runs. The one bank holiday that week is Friday, December 25 ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/), read December 22, 2026).
+Federal offices are closed on Thursday, December 24, 2026 ([Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on)); banks are not, and direct deposit runs. [Which payroll companies answer on the holidays](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#holiday-hours). The bank holiday that week is Friday, December 25 ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/), read December 22, 2026).
 
 **QuickBooks may still skip the 24th.** After a similar order in December 2025, its team wrote that deposits would wait for the next banking day ([QuickBooks Community, December 19, 2025](https://quickbooks.intuit.com/community/employees-and-payroll-2/question-on-12-24-and-12-26-federal-holiday-6700), read December 21, 2026). If so again, five-day payroll for December 31 was due December 22. From the 23rd, ask QuickBooks or use paper checks.
 
@@ -11785,6 +11831,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/gusto-payroll-cost/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 At its listed prices, Gusto costs $49 a month plus $7 per person on Simple, $99 plus $12 on Plus and $179 plus $22 on Premium ([Gusto's pricing page](https://gusto.com/product/pricing), read December 21, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
@@ -11827,6 +11874,24 @@ This site has read Gusto's pages on 13 days, from December 2, 2026 to December 2
 - December 12, 2026, Gusto, offer: The same free migration support, now for a business that speaks to Sales and creates an account by January 31, 2027. Before (read December 11, 2026): Free migration support for a business that speaks to Sales and creates an account by December 11, 2026. [Gusto's page](https://gusto.com/go/limited-time-migration)
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every change, before and after, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
+
+## Did Gusto raise its prices in December 2026? {#two-prices}
+
+Its pricing page shows two sets of prices, and which one a visitor sees can change from one visit to the next ([Gusto: pricing](https://gusto.com/product/pricing), last read December 23, 2026, when it showed the lower set).
+
+| Plan | Lower set, a month | Higher set, a month |
+|---|---|---|
+| Simple | $49 plus $6 per person | $49 plus $7 per person |
+| Plus | $80 plus $12 | $99 plus $12 |
+| Premium | $180 plus $22 | $179 plus $22 |
+
+<!--slim-->
+
+This site saw the higher set at its first reading, on December 2, 2026, and at most readings since. The lower set came up on one load of four on December 9, on two of four on December 20, on both on December 22 and on the only one on December 23. On those last two days it stood there without the three free months. [PricingSaaS](https://pricingsaas.com/companies/gusto), a site that records price pages week by week, had the lower set until mid-December and the higher one on December 20. It had seen a rise come and go before: Plus at $89 plus $14 in March 2026, and at $80 plus $12 again a week later.
+
+**For a customer of Gusto,** a higher figure on that page does not by itself mean a higher bill; the invoice and any notice from Gusto say what applies. Its terms promise at least 30 days' notice before a price goes up ([what each company promises](https://payrollswitchguide.com/payroll-price-changes/#notice)). Its help page on the plans since October 1, 2026 says it is not changing any prices or fees "at this time" ([Gusto help](https://support.gusto.com/article/178940181843255/whats-new-with-gusto-plans-starting-october), no date on the page, read December 23, 2026). **A new customer** can compare the price in the account with both sets before accepting it.
+
+Other companies' rises this year: [the table for 2026](https://payrollswitchguide.com/payroll-price-changes/#rises-2026).
 
 ## Any limited-time price or offer Gusto states
 
@@ -12823,6 +12888,26 @@ This site has read QuickBooks Payroll's pages on 12 days, from December 2, 2026 
 - December 5, 2026, QuickBooks Payroll, offer: The same 70% off for 3 months, in a sale now marked "SALE EXTENDED" and "Ends 12/07". Before (read December 4, 2026): 70% off the base price for 3 months, in a sale marked "Ends 12/04". [QuickBooks Payroll's page](https://quickbooks.intuit.com/payroll/pricing/)
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/) Every change, before and after, is on [What changed in payroll prices and offers?](https://payrollswitchguide.com/payroll-price-changes/)
+
+## Why did my QuickBooks Payroll bill go up in 2026? {#rise-2026}
+
+On July 1, 2026 Intuit raised the monthly fee per employee on all three plans and left the base fees at $50, $88 and $134 ([Intuit's notice, May 14, 2026](https://www.firmofthefuture.com/product-update/quickbooks-payroll-price-changes/), read December 23, 2026).
+
+| Plan | Per employee before | Since July 1, 2026 | More a month for 10 |
+|---|---|---|---|
+| Workforce Payroll (was Core) | $6.50 | $7 | $5 |
+| Workforce Premium (was Premium) | $10 | $13 | $30 |
+| Workforce Elite (was Elite) | $12 | $17 | $50 |
+
+<!--slim-->
+
+The last column is this site's own sum for 10 employees.
+
+**When it reaches a bill.** The exact day depends on the subscription. New clients kept the old fee for their first six paid invoices: in Intuit's example, a company that signed up on May 1 with the 30-day free trial pays the new fee from December 1. Counted the same way, one that signed up on June 1 pays it from January 1, 2027. A discount runs to its end first. Intuit writes to the clients it bills itself about 30 days ahead; clients billed through their accountant get no message from Intuit.
+
+**An add-on from the same day:** benefits administration at $5 per employee a month on Premium and Elite, optional, at first for customers with 20 or more employees.
+
+Other companies' rises this year are in [the table for 2026](https://payrollswitchguide.com/payroll-price-changes/#rises-2026). To compare, [set your own bill next to nine listed prices](https://payrollswitchguide.com/payroll-price-changes/#my-bill).
 
 ## Any limited-time price or offer QuickBooks Payroll states
 
