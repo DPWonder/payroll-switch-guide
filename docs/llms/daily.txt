@@ -162,7 +162,9 @@ Five of the thirteen providers below promise at least 30 days' notice before a p
 | TriNet (HR Platform, HR Plus) | None promised: unless the order says otherwise, a renewal is at that day's list price, charged "without further notice" except where the law asks for one ([terms](https://www.trinet.com/legal/msa)) | It renews by itself unless either side says no at least 30 days before the renewal date |
 | Wave Payroll | It will try to tell you at least 30 days before ([terms](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf)) | You may cancel before the increase takes effect |
 
-Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet's PEO. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it.
+<!--slim-->
+
+Not in the table: Deel, Justworks, Paychex, Paylocity, SurePayroll, Toast and TriNet's PEO. This site has not found their line about price rises on a public page it could read; a customer's own copy of the agreement has it. Paychex's PEO is the exception: its public terms say that it can raise its fees when taxes or other amounts it has to pay by law go up, and that it will try to give "reasonable advance notice" when it changes the terms ([PEO terms](https://www.paychex.com/corporate/peo-terms), read December 23, 2026).
 
 If you are thinking of leaving instead, each provider has its own rule for that too: [how much notice each one asks for when you cancel](https://payrollswitchguide.com/payroll-provider-cancellation-notice/).
 
