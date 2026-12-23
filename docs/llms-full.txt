@@ -894,6 +894,7 @@ Offers for new or switching customers, with their terms and end dates, are on [W
 - [Is my payroll company down, and how do I still pay people?](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down)
 - [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)
 - [A payroll tax deposit falls on Christmas Day or New Year's Day: when is it due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)
+- [Are there 26 or 27 pay periods in 2027?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027)
 - [When do I cancel the old payroll company if the new one starts in January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel)
 - [Can we keep our 401(k) if we leave our payroll company?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan)
 
@@ -1204,11 +1205,13 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/
 Checked: 2026-12-07
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 On December 7, 2026, the U.S. Department of Labor's table of State Payday Requirements, last revised January 1, 2023, listed for each state which weekly, bi-weekly, semi-monthly or monthly paydays apply, and IRS Publication 15 (2027), read on December 22, 2026, did not say how often employees must be paid ([U.S. Department of Labor, State Payday Requirements](https://www.dol.gov/agencies/whd/state/payday)).
 
 A pay schedule is how often employees are paid and on which days. A switch of payroll provider is one of the moments a business sets it again, because every provider asks for it during setup. This page lists who sets the limits on a pay schedule, what a different schedule changes for federal withholding and deposits, and what payroll providers' own pages say about the schedule at a switch, each with the day it was read. It does not cover every state's rule; the Department of Labor itself says to check with the state labor office. It is information, not tax, legal or payroll advice; ask your accountant or your state labor office about your own case.
+
+**27 paydays in 2027?** Only on one two-week schedule: [who has them, and what happens to a yearly salary](#pay-periods-2027).
 
 ## Who sets how often employees are paid
 
@@ -1248,6 +1251,28 @@ Federal income tax withholding is figured per payroll period, so a new schedule 
 - An employer becomes liable for employment taxes when it pays the wages, not when the pay period ends. The IRS example: wages for a pay period ending September 24 that are paid on October 1 are reported in the fourth quarter. Source: [IRS, irs.gov/taxtopics/tc758](https://www.irs.gov/taxtopics/tc758).
 
 Read together: going from biweekly (26 pay periods a year in Table 3) to semimonthly (24) changes the payroll period used to figure each paycheck's withholding, and it does not by itself change whether the business is a monthly or a semiweekly depositor. The paydays of 2027 for each schedule, and the deposit dates, are on the [2027 payroll calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/).
+
+## Are there 26 or 27 pay periods in 2027, and what happens to salaries if there are 27? {#pay-periods-2027}
+
+**A two-week schedule has 26 paydays in 2027, whatever the weekday, except the Friday schedule that includes January 1. That one has 27 if the New Year's payday is paid on January 4, 26 if on December 31, 2026 (2026 then has 27).** Weekly pay has 52; in the same case, 53 or 52. Our count; on December 31, 2027 [the Reserve Banks are open](https://www.federalreserve.gov/aboutthefed/k8.htm).
+
+On the pages read, only Gusto, SurePayroll and a QuickBooks moderator say what the software does with 27 paydays:
+
+| Payroll company | A salaried check every two weeks | Where you change it |
+|---|---|---|
+| Gusto | Yearly salary divided by 26, also with 27 paydays. Gusto pays 26 in 2027: a holiday payday [moves to the business day before](https://support.gusto.com/article/100758806100000/add-change-or-remove-a-pay-schedule-for-admins) | [Compensation](https://support.gusto.com/article/177990991515306/manage-a-year-with-27-pay-periods-for-biweekly-salaried-employees) |
+| Patriot | Enter yearly salary or amount per pay period; it shows the other | [Pay Info](https://help.patriotsoftware.com/en/articles/15383398-how-to-update-employee-pay-information) |
+| QuickBooks Payroll | Online: not stated. Desktop: for 2020, a [forum moderator](https://quickbooks.intuit.com/learn-support/en-us/employees-and-payroll/how-does-qb-handle-27-pay-periods-in-2020-for-salaried-employees/00/425217) said it divides by 27 | [Online: Job & pay](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-setup/add-change-pay-types-online-payroll/L3SaMIXyY_US_en_US) |
+| Square Payroll | [An hourly rate](https://developer.squareup.com/docs/team/integration) from yearly salary and weekly hours, times [the usual hours](https://community.squareup.com/t5/Archived-Discussions-Read-Only/Square-Payroll-Update-Salaried-Employees/td-p/26853) (2016 post) | [Job and compensation](https://squareup.com/help/us/en/article/8356-add-and-manage-team-members) |
+| SurePayroll | [Keeps the amount per pay period](https://www.surepayroll.com/resources/article/how-many-pay-periods-in-a-year), also on a 27th payday; its page names 2031 as the next year with 27 | Not stated |
+
+These pages do not say: [ADP (RUN)](https://www.adp.com/resources/articles-and-insights/articles/p/payroll-calendar), [Buddy Punch](https://docs.buddypunch.com/en/articles/5738979-how-to-add-salaried-workers), [Paychex](https://www.paychex.com/articles/payroll-taxes/payroll-calendar), [Paycor](https://www.paycor.com/resource-center/articles/leap-year-payroll-how-to-handle-27-pay-periods/), [Rippling](https://www.rippling.com/blog/how-many-pay-periods-in-a-year), [Toast](https://support.toasttab.com/en/article/Toast-Payroll-Adding-or-Editing-Earnings-Deductions).
+
+**The two ways.** Divided by 27 from the year's first check, every check is 3.7 percent smaller than with 26. Most executive, administrative and professional employees exempt from overtime must still get at least $1,368 for two weeks ([29 CFR 541.600](https://www.law.cornell.edu/cfr/text/29/541.600)); some states ask for more. Most states want written notice before checks shrink, says [Gusto](https://support.gusto.com/article/177990991515306/manage-a-year-with-27-pay-periods-for-biweekly-salaried-employees). The usual amount 27 times adds 3.85 percent to the year's pay. Offer letters and contracts may set terms ([Fisher Phillips, employment lawyers](https://www.fisherphillips.com/en/insights/insights/steps-for-employers-facing-27-pay-periods-in-2026)).
+
+**Tax and deductions.** The IRS table counts 26 pay periods for two weeks, with no line for 27 ([Publication 15-T for 2027](https://www.irs.gov/publications/p15t), Table 3). Yearly limits stay: social security tax ends at $192,300 of pay ([Publication 15](https://www.irs.gov/publications/p15)), and a flat 401(k) amount taken 27 times may pass its limit ([Gusto](https://support.gusto.com/article/177990991515306/manage-a-year-with-27-pay-periods-for-biweekly-salaried-employees)).
+
+See your 2027 paydays on [our calendar](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#pay-calendar-box); it moves a holiday payday to the banking day before, so it counts 26. Which company moves the January 1 payday to which side: [year-end checklist](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1). Pages read December 23, 2026.
 
 ## Changing in the middle of a pay period
 
@@ -1295,7 +1320,7 @@ The Department of Labor's State Payday Requirements table, read on December 7, 2
 
 ### How many pay periods are in a year?
 
-IRS Publication 15-T (2027), read on December 22, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets.
+IRS Publication 15-T (2027), read on December 22, 2026, counts them in its Table 3 for withholding: weekly 52, biweekly 26, semimonthly 24, monthly 12, quarterly 4, semiannually 2 and daily 260. The count of actual paydays in a given calendar year depends on the payday dates the employer sets; for 2027, see [26 or 27](#pay-periods-2027).
 
 ## Sources
 
@@ -10825,7 +10850,7 @@ IRS Publication 15 (2027), read on December 22, 2026, gives two schedules. A mon
 
 ### How many pay periods are there in 2027?
 
-Counted by paydays: 52 weekly, 26 every two weeks, 24 twice a month and 12 monthly. A weekly or two-week schedule that lands on January 1, 2027, a bank holiday, has 53 or 27 paydays if that one moves to January 4, and 52 or 26 if it moves to December 31, 2026. Form W-2 goes by the year wages are paid: paid on December 31, 2026, that pay belongs on the 2026 Form W-2 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Which payroll companies move that payday by themselves, and to which side: [nine companies](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1).
+Counted by paydays: 52 weekly, 26 every two weeks, 24 twice a month and 12 monthly. A weekly or two-week schedule that lands on January 1, 2027, a bank holiday, has 53 or 27 paydays if that one moves to January 4, and 52 or 26 if it moves to December 31, 2026. Form W-2 goes by the year wages are paid: paid on December 31, 2026, that pay belongs on the 2026 Form W-2 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 9, 2026). Which payroll companies move that payday by themselves, and to which side: [nine companies](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1). What a 27th payday does to a yearly salary: [by payroll company](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027).
 
 ### What are the Form 941 due dates for 2027?
 

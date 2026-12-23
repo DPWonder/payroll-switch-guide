@@ -172,7 +172,7 @@ IRS Publication 15 (2027), read on December 22, 2026, gives two schedules. A mon
 
 ### How many pay periods are there in 2027?
 
-Counted by paydays: 52 weekly, 26 every two weeks, 24 twice a month and 12 monthly. A weekly or two-week schedule that lands on January 1, 2027, a bank holiday, has 53 or 27 paydays if that one moves to January 4, and 52 or 26 if it moves to December 31, 2026. Form W-2 goes by the year wages are paid: paid on December 31, 2026, that pay belongs on the 2026 Form W-2 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}).{{when:..2027-02-01| Which payroll companies move that payday by themselves, and to which side: [nine companies](/payroll-year-end-checklist/#payday-january-1).}}
+Counted by paydays: 52 weekly, 26 every two weeks, 24 twice a month and 12 monthly. A weekly or two-week schedule that lands on January 1, 2027, a bank holiday, has 53 or 27 paydays if that one moves to January 4, and 52 or 26 if it moves to December 31, 2026. Form W-2 goes by the year wages are paid: paid on December 31, 2026, that pay belongs on the 2026 Form W-2 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}).{{when:..2027-02-01| Which payroll companies move that payday by themselves, and to which side: [nine companies](/payroll-year-end-checklist/#payday-january-1).}} What a 27th payday does to a yearly salary: [by payroll company](/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027).
 
 ### What are the Form 941 due dates for 2027?
 

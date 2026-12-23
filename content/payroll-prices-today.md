@@ -61,6 +61,7 @@ Offers for new or switching customers, with their terms and end dates, are on [W
 - [Is my payroll company down, and how do I still pay people?](/how-do-i-pay-employees/#payroll-is-down)
 - [Which state unemployment sites are down for employers?](/which-state-unemployment-sites-are-down-for-employers/)
 - [A payroll tax deposit falls on Christmas Day or New Year's Day: when is it due?](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)
+- [Are there 26 or 27 pay periods in 2027?](/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027)
 - [When do I cancel the old payroll company if the new one starts in January?](/who-files-w2s-if-i-switch-payroll/#when-to-cancel)
 - [Can we keep our 401(k) if we leave our payroll company?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan)
 
