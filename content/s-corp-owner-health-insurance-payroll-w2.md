@@ -8,7 +8,7 @@ google_noindex: true
 checked: 2026-12-23
 description: Where an S corp owner's health insurance goes in Gusto, QuickBooks, Paychex, Square and other payroll software, by when for 2026, and what the IRS says.
 ---
-Health insurance premiums that an S corporation pays or reimburses for an employee who owns more than 2 percent of it are wages: they go in box 1 of that person's W-2, with income tax withholding ([IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026). {{when:..2026-12-31|Most of the 11 payroll products below want the amount in the last payroll of 2026. For the time after that: [what if December 31 has passed?](#after-december-31)}}{{when:2027-01-01..|Most of the 11 payroll products below wanted the amount in the last payroll of 2026; [some still take it in January](#after-december-31).}}
+Health insurance premiums that an S corporation pays or reimburses for an employee who owns more than 2 percent of it are wages: they go in box 1 of that person's W-2, with income tax withholding ([IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026). {{when:..2026-12-31|Most of the 11 payroll products below want the amount by the last payroll of 2026. For the time after that: [what if December 31 has passed?](#after-december-31)}}{{when:2027-01-01..|Most of the 11 payroll products below wanted the amount by the last payroll of 2026; [some still take it in January](#after-december-31).}}
 
 This page puts the payroll companies' own instructions side by side. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -59,11 +59,11 @@ Not if the premiums are paid under a plan or system for all employees or a class
 
 ### Which box of the W-2 is it in?
 
-Box 1. Under such a plan the amount stays out of boxes 3 and 5. Box 14a of the 2026 form may name it for information.
+Box 1. Under a plan or system for all employees or a class of them, the amount stays out of boxes 3 and 5. Box 14a of the 2026 form may name it for information.
 
 ### Can I still add it in January?
 
-At some companies. Patriot takes the 2026 total until January 10, 2027. Gusto corrects a benefit that was already on a payroll. Once the W-2 is filed with the Social Security Administration, the IRS's form for a correction is Form W-2c ([W-2 instructions](https://www.irs.gov/instructions/iw2w3)).
+At some companies. Gusto and QuickBooks Online name January 3, 2027 for corrections, Square and Toast January 6. Patriot takes the 2026 total until January 10. Paycor reopens its 2026 books for at least $750. Once the W-2 is filed with the Social Security Administration, the IRS's form for a correction is Form W-2c ([W-2 instructions](https://www.irs.gov/instructions/iw2w3)).
 
 ## Sources
 
