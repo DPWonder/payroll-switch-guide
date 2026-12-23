@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 8 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 9 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # How long does it take to switch payroll providers?
 
@@ -433,45 +433,14 @@ This page is information, not tax, legal or payroll advice.
 # How do I give a new payroll provider access to my state tax accounts?
 
 Source: https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/
-Checked: 2026-12-23
+Checked: 2026-12-02
+Updated: 2026-12-23
 
-On December 23, 2026, employers could not get into their online unemployment accounts in Connecticut, Maine and Maryland, by those states' own pages, after this month's cyberattacks ([Connecticut's notice](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery); [every state](#state-sites)). In Texas the sign-in address led to a maintenance page that lets no program read it. Kansas said on December 15 that public access was off, its newest notice we could open. Eight states' pages could not be read.
+On December 2, 2026, the agency pages read for 15 states showed no single way to give a payroll provider access to a state tax account. In some, the employer grants access in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer ([every state reading, with the agency's page linked](https://payrollswitchguide.com/data/official.csv)).
 
-A new payroll provider asks for the account number and the rate kept there, and in some states for a permission given there.
+Each state agency keeps its own record of who may act for an employer, apart from the federal Form 8655. So a switch can mean a step with each agency in each state where the employer has employees: one for the new provider, and one to end the old provider's access. This page covers 15 states, from each agency's own pages: California, New York and Texas first, then Colorado, Florida, Georgia, Illinois, Massachusetts, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Virginia and Washington. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-How that permission is given differs by state. In some, the employer grants it in the state's online account (Colorado, Pennsylvania); others use a state form (Georgia's RD-1063, Ohio's WT 8655); in California the EDD verifies the agent itself, then writes to the employer. Each agency keeps its own record of who may act for an employer, apart from the federal Form 8655: a switch can mean one step for the new provider and one to end the old provider's access, in each state with employees. The 15 states below were read on December 2, 2026 ([every reading](https://payrollswitchguide.com/data/official.csv)). It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-## Which state unemployment sites are down for employers? {#state-sites}
-
-Read on December 23, 2026, on the states' own pages only, by 7:47 AM Pacific time:
-
-| State | What the agency's own page says |
-|---|---|
-| Connecticut: closed | Employers cannot get into ReEmployCT, shut since December 13. The return planned for December 22 was put off, with no new day. Separation notices (form 21A) still have to be answered, through SIDES or on paper ([Connecticut Department of Labor](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), December 22; [its Tax Division, for employers](https://portal.ct.gov/dol/divisions/unemployment-insurance-tax)) |
-| Kansas: closed on December 15 | Public access to the unemployment system was switched off on December 8, with no day for its return. Employers can go on using the services that still work (it does not say which); those who cannot meet a deadline are promised guidance. This is the newest notice we could open. Questions: 785-575-1460 or 1-800-292-6333 ([Kansas Department of Labor](https://content.govdelivery.com/accounts/KSOG/bulletins/4368105), December 15) |
-| Maine: closed | Employers cannot get into ReEmployME, offline since December 14, with no day for its return. The registration, the quarterly report (UC-1) and a power of attorney (UC-28) can be printed and mailed, or faxed to 207-287-3733. Its employer line is 207-621-5120 ([Maine Department of Labor](https://www.maine.gov/labor/reemployme/), December 21; [the forms](https://www.maine.gov/unemployment/employers/)) |
-| Maryland: closed | BEACON is offline, with no day for its return. The agency cannot help with employers' or agents' accounts either; it answers general questions at 410-949-0033, Monday to Friday, 8:00 AM to 4:30 PM, but not on December 24 and 25. The tax can be paid by paper check, mailed to P.O. Box 17291, Baltimore, MD 21297-0365 ([Maryland Department of Labor](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml), December 22; [its tax page](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml)) |
-| Texas: maintenance page | When read, the sign-in address of Unemployment Tax Services led to the commission's system maintenance page, which lets no program read it ([Texas Workforce Commission](https://apps.twc.texas.gov/UITAXSERV/security/logon.do)) |
-| Delaware: open in part | Reports can be filed in the employer portal, payments cannot: until an upgrade is finished they go by mail to DOL UI Tax, P.O. Box 5515, Binghamton, NY 13902. The page names no attack ([Delaware Department of Labor](https://labor.delaware.gov/divisions/unemployment-insurance/)) |
-| Virginia: open in part | The contact form and the online forms are switched off as a precaution. Small employers who file the quarterly report on those forms (FC-20, FC-21) are sent to Employer Self Service ([Virginia Employment Commission](https://www.vec.virginia.gov/temporary-service-notice); [other ways to reach it](https://www.vec.virginia.gov/alternate-forms-contact)) |
-| Georgia: open again | The Employer Portal is available again ([Georgia Department of Labor](https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online), December 21) |
-| Indiana: sign-in page opens | The employers' sign-in page opened when read. The agency said on December 15 that it had taken the portal offline after an attack; we found no page that says it is back ([Indiana Department of Workforce Development](https://www.in.gov/dwd/newsroom/blog/indiana-unemployment-insurance-program-responds-successfully-to-nationwide-cybersecurity-attack), December 15) |
-| Michigan: planned closing | MiUI, where employers handle unemployment tax, is off on December 23 from 6 to 8 PM ([Michigan Unemployment Insurance Agency](https://www.michigan.gov/leo/bureaus-agencies/uia)) |
-| Minnesota: planned closing | Online accounts are off on December 25 ([Minnesota Unemployment Insurance](https://ui.mn.gov/employers/)) |
-| New York: planned closing | NYS-45 Web File, for the quarterly report of wages and unemployment insurance, is off from 5 PM on December 31 to 9 AM on January 6. Nobody can log in to the Tax Department's Online Services from 4 PM on January 1 to 7 AM on January 4; what has to be filed in that time may be filed on paper ([Department of Taxation and Finance](https://www.tax.ny.gov/online/), December 22) |
-
-**No notice for employers** on the page read, which is no proof that every part works: [Alabama](https://workforce.alabama.gov/employers/), [Alaska](https://labor.alaska.gov/news/2026/news26-23.htm), [Arkansas](https://tax21.reemployment.acom.arkansas.gov/), [California](https://eddservices.edd.ca.gov/), [Colorado](https://cdle.colorado.gov/ui/employers/account-management), [District of Columbia](https://essp.does.dc.gov/), [Florida](https://floridarevenue.com/taxes/eservices/Pages/rtlogin.aspx), [Hawaii](https://labor.hawaii.gov/ui/employer-website/), [Idaho](https://www2.labor.idaho.gov/eServices/EmployerPortal/Login), [Illinois](https://ides.illinois.gov/employer-resources/tax-employer-information.html), [Iowa](https://workforce.iowa.gov/employers/unemployment-insurance), [Kentucky](https://ui.ky.gov/Redesign/ResourcePages/KUIPEmployerTPAResources.aspx), [Louisiana](https://laors9.laworks.net/lawatsemployer/Identity/Account/Login), [Missouri](https://labor.mo.gov/des/employers/quarterly-reports), [Montana](https://uid.dli.mt.gov/employers/), [Nebraska](https://dol.nebraska.gov/UITax/UnemploymentInsuranceTax/CombinedTaxRates), [New Jersey](https://www.nj.gov/labor/), [New Mexico](https://www.dws.nm.gov/News/Latest-News/new-mexicos-enhanced-security-protocols-protect-integrity-of-unemployment-insurance-system), [North Carolina](https://www.des.nc.gov/ncsuits), [North Dakota](https://www.jobsnd.com/news/scheduled-maintenance-wednesday-december-16th-will-affect-job-seekers-and-employers), [Ohio](https://thesource.jfs.ohio.gov/employer.html), [Oklahoma](https://eztaxexpress.oesc.ok.gov/), [Oregon](https://www.oregon.gov/employ/Businesses/Pages/default.aspx), [Pennsylvania](https://www.uctax.pa.gov/), [South Carolina](https://www.dew.sc.gov/employers/suits), [South Dakota](https://dlr.sd.gov/ra/businesses/default.aspx), [Tennessee](https://www.tn.gov/jobs4tn), [Utah](https://jobs.utah.gov/ui/Employer/EmployerHome.aspx), [Vermont](https://employerregistration.labor.vermont.gov/), [Washington](https://esd.wa.gov/about-us/alerts-and-updates) and [West Virginia](https://workforcewv.org/businesses/unemployment-tax-information/tax-filing-reporting/).
-
-**Not read**, because the site lets no program in; its own page tells you: [Arizona](https://des.az.gov/services/employment/unemployment-employer), [Massachusetts](https://www.mass.gov/orgs/department-of-unemployment-assistance), [Mississippi](https://mdes.ms.gov/), [Nevada](https://nui.nv.gov/ESS/_/), [New Hampshire](https://www.nhes.nh.gov/), [Rhode Island](https://dlt.ri.gov/ui/employers), [Wisconsin](https://dwd.wisconsin.gov/ui/) and [Wyoming](https://wyui.wyo.gov/).
-
-### What a closed site holds up when you change payroll company
-
-- **The account number and the rate.** Four companies differ when one is missing. Gusto adds state and local account numbers later ([set-up](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 22, 2026). OnPay asks for the unemployment ID and the rate of each state ([switching](https://help.onpay.com/hc/en-us/articles/115002836483-What-to-know-when-switching-to-OnPay), read December 9, 2026). At Patriot a number you have applied for can be entered later ([what is needed](https://help.patriotsoftware.com/en/articles/15383457-what-information-is-needed-to-set-up-payroll), read December 21, 2026). SurePayroll has the numbers on its list for a January start ([year-end article](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026). The payroll company you have now files under them, so it has the number and the 2026 rate ([what to ask it for](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)); from January 1 the 2027 rate counts.
-- **The permission.** Where a state takes it only in the employer's online account, that step waits until the site is back. Maine has a paper form for it, UC-28; the other notices do not speak of it.
-- **The wage report for October to December.** No notice we could read moves its date; the maintenance page of Texas, which we could not read, may: look there. Connecticut's [due-date page](https://portal.ct.gov/dol/knowledge-base/articles/unemployment-taxes/what-are-the-due-dates-of-my-quarterly-tax-returns) still says January 31 or the next business day; Kansas promises guidance to those who cannot meet a deadline. Agree in writing which company files it and pays the tax.
-- **The 2027 rate.** Maryland puts its January notice into BEACON and also sends it [the way you chose](https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml).
-
-The last day to start with a new company for a first payday on January 8 or 15: [six of them side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
+**A state's unemployment site can be closed right now.** Read on December 23, 2026: closed to employers in Connecticut, Kansas (on December 15), Maine, Maryland and Texas (maintenance page). [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 
 ## California
 
@@ -626,7 +595,6 @@ The Texas Workforce Commission reading says Form C-43 revokes a Form C-42 author
 
 ## Sources
 
-- The unemployment agencies' own pages, linked in [the list above](#state-sites)
 - [California EDD: e-Services for Business FAQ](https://edd.ca.gov/en/payroll_taxes/FAQ_-_e-Services_for_Business/)
 - [New York Tax Department: Power of attorney](https://www.tax.ny.gov/poa/)
 - [New York Department of Labor: third-party representatives](https://dol.ny.gov/bizserve/ui/register/tpr)
@@ -913,7 +881,7 @@ All pages in the table were read December 21, 2026. Providers A to Z; this is a 
 
 A payday on January 1 is different. January 1, 2027 is a Friday and a Federal Reserve holiday ([Federal Reserve holiday schedule](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 21, 2026), so direct deposit does not arrive that day. OnPay's help page tells the employer to change a January 1 check date to Thursday, December 31 ([OnPay's New Year's Day article](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), read December 21, 2026), and Paychex says a payroll moved to December 31 counts toward 2026 Forms W-2 ([Paychex's 2027 payroll calendar](https://www.paychex.com/articles/payroll-taxes/payroll-calendar), read December 21, 2026). The first payday of 2027 is then the one after it. Gusto moves such a payday to December 31 by itself, and Paycor's table moves it to January 4: [what nine companies do with it](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1).
 
-**Which date counts?** The earlier one. The table gives the latest day for the bank setup and the payroll itself. Company, tax account and employee details have to be in by then too (some states' unemployment sites are closed to employers for now: [which ones](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#state-sites)), and four of the six give a time for all of it: Gusto under seven days on its switching page, two weeks on its offer page and two to six weeks for most companies in its [glossary](https://gusto.com/resources/glossary/payroll-provider) (read December 23), OnPay a first payday at least one week away, Patriot a few days or weeks, SurePayroll two to four weeks (the last two as general advice, not as a promise about their own service). QuickBooks and Square give none; QuickBooks' blog says to plan at least one month ahead. If a provider's time is longer than the days left, only that provider can confirm that your payday still works; ask for it in writing. [The January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) sets every provider's figure, with its source, against the next January payday.
+**Which date counts?** The earlier one. The table gives the latest day for the bank setup and the payroll itself. Company, tax account and employee details have to be in by then too (some states' unemployment sites are closed to employers for now: [which ones](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)), and four of the six give a time for all of it: Gusto under seven days on its switching page, two weeks on its offer page and two to six weeks for most companies in its [glossary](https://gusto.com/resources/glossary/payroll-provider) (read December 23), OnPay a first payday at least one week away, Patriot a few days or weeks, SurePayroll two to four weeks (the last two as general advice, not as a promise about their own service). QuickBooks and Square give none; QuickBooks' blog says to plan at least one month ahead. If a provider's time is longer than the days left, only that provider can confirm that your payday still works; ask for it in writing. [The January 1 page](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) sets every provider's figure, with its source, against the next January payday.
 
 ADP, Paychex and Rippling are not in the table, because the pages read give no bank check time for a new customer. ADP's RUN guide does give the payroll itself a deadline: 5 PM ET (4:45 PM PT for clients on Pacific time) on the business day before the check date ([ADP's RUN support guide](https://sbshrs.adpinfo.com/getting-started-with-adp), read December 22, 2026). The Paychex and Rippling pages read give none. Ask for both dates in writing, for your own first payday.
 
@@ -1000,5 +968,148 @@ If you switch mid-quarter, the old provider should refund state/local taxes paid
 - [All readings, with the page linked](https://payrollswitchguide.com/data/provider-facts.csv)
 
 [Plan your switch date (free switch planner)](https://payrollswitchguide.com/switch-planner/). A page on this site: pick a start date and see how long each provider's own pages say a switch takes.
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# Is there free payroll software?
+
+Source: https://payrollswitchguide.com/is-there-free-payroll-software/
+Checked: 2026-12-07
+Updated: 2026-12-16
+
+On December 22, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+Three more (ADP, Paylocity and SurePayroll) stated free months for new customers with conditions and an end date. This page lists what each provider's own page said, in the provider's own terms, and what "free" did not cover where the page said so. It covers only the 19 providers this site reads, so it cannot say that no free payroll software exists anywhere. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Is there free payroll software?
+
+Among the providers read, a free plan with no end: none shown. 5 providers showed no dollar price at all (ADP, Paycom, Paycor, Paylocity and TriNet), so their pages show neither a price nor a free plan. What the other 14 charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/), and [the payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/) adds up each listed base fee and per-person fee for the number of people you pay.
+
+## Payroll providers with a free trial or a free first month
+
+In alphabetical order; this is a list, not a ranking.
+
+### Buddy Punch
+
+14 days free, no credit card required. No discount or credit for customers switching payroll providers is stated. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 21, 2026.
+
+The trial lets you use the system and all features free; add a card to continue after it; no terms or contracts, cancel any time; no free plan. Whether payroll can be run during the trial is not stated. Refund: full amount (not pro-rated) if cancelled within 72 hours of a monthly sign-up or 30 days of an annual one. Source: [buddypunch.com/pricing](https://buddypunch.com/pricing/), read December 9, 2026.
+
+Buddy Punch's plans, its payroll price and its fees for leaving are on [How much does Buddy Punch cost per month?](https://payrollswitchguide.com/buddy-punch-payroll-cost/), and its switching steps on [How do I switch to Buddy Punch?](https://payrollswitchguide.com/switch-to-buddy-punch/)
+
+### OnPay
+
+First month free for new customers. The sign-up page states the first month is free; the free-setup page calls it one month or 30 days free. No extra discount or credit specific to switchers is stated beyond free setup and migration. Source: [onpay.com/get-started](https://onpay.com/get-started/), read December 21, 2026.
+
+The free 30 days begin once the 7-step self-onboarding is done and the bank account is verified. Full access to payroll and HR tools and unlimited pay runs during it. No end date, promo code or other conditions stated; the Terms of Service do not mention a trial. Source: [onpay.com/payroll/software/payroll-software-and-free-setup](https://onpay.com/payroll/software/payroll-software-and-free-setup/), read December 9, 2026.
+
+Help centre pricing article says OnPay is unable to offer student or other discounts. Source: [help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing](https://help.onpay.com/hc/en-us/articles/200108067-OnPay-Pricing), read December 9, 2026.
+
+### Patriot
+
+30 days free + 50% off for 3 months, shown on every payroll and accounting plan. Promo prices shown: Basic Payroll $8.50/mo plus $2 per worker paid; Full Service $18.50/mo plus $2.50 per worker paid; add-ons $3/month plus $1 per employee. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 22, 2026.
+
+A top banner on Patriot's switching guide and free-setup pages counts down the days to Jan 1, calls it the easiest time to switch payroll, and repeats 30 days free and 50% off for 3 months. No end date for the offer itself is stated. Source: [patriotsoftware.com/blog/payroll/switching-payroll-compan...](https://www.patriotsoftware.com/blog/payroll/switching-payroll-companies-process/), read December 9, 2026.
+
+No end date, eligibility rule or terms shown; page calls it "the current" offer. Not tied to switching. Sign-up buttons carry promo code USA250. FAQ: 30-day free trial on all products, then 50% off for 3 months. Bookkeeping Service excluded from discounts. Source: [patriotsoftware.com/pricing](https://www.patriotsoftware.com/pricing/), read December 9, 2026.
+
+Fees are charged monthly in arrears after any promotional period (Subscription Agreement). The sign-up button reads 'Create My Free Account' with 'No obligations'. Source: [signup.patriotsoftware.com](https://signup.patriotsoftware.com/?code=USA250), read December 6, 2026.
+
+### QuickBooks Payroll
+
+Alternative to the discount: free 30-day trial of the monthly base price for new subscriptions (cannot be combined with the discount). Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+
+$1 a month for 3 months, with no per-employee fee in those months, on each QuickBooks Workforce payroll plan (regular: $50 + $7, $88 + $13 or $134 + $17 per employee). For new customers on the monthly plan. The offer ends by February 8, 2027 at the latest. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 22, 2026.
+
+$1/month offer terms: new QuickBooks Workforce or Contractor Payments customers on the monthly plan pay $1 per month with $0 per employee/contractor fees for the first 3 months from enrolment, then the then-current base and per-employee prices until cancelled. Excludes state tax filing fees and other add-ons. Offers for the same product cannot be combined. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+
+End date: the banner shows none. The terms say the $1/month offer is available on December 8, 2026 and expires on or before February 8, 2027, and that Intuit may modify or terminate it at any time. The free 30-day trial excludes per-employee, per-contractor and state tax filing fees and charges automatically when it ends. Source: [quickbooks.intuit.com/payroll/pricing](https://quickbooks.intuit.com/payroll/pricing/), read December 21, 2026.
+
+### Wave Payroll
+
+Payroll page: 'Try payroll software free for 30 days.'. Source: [waveapps.com/payroll](https://www.waveapps.com/payroll), read December 21, 2026.
+
+The trial starts when the first payroll is approved (the FAQ says 'Upon processing your first payroll') and lasts up to 30 days, with fees waived. During it, 1099 filing and approving payrolls beyond the trial period are not available. If the trial ends without activating, access is limited to the billing page until activation. Source: [cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b...](https://cdn.prod.website-files.com/62446230dcb514b828a6e237/6765b975f027b6eb947e8fde_Wave%20Payroll%20Terms%20of%20Service%20%E2%80%93%20Jan-10-25.pdf), read December 9, 2026.
+
+## Payroll providers that stated free months for new customers
+
+In alphabetical order. Each has conditions; the provider's terms page is linked in each reading.
+
+### ADP
+
+Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
+
+Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+
+Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+
+Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+
+### Paylocity
+
+A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+
+A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+
+New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+
+Free month is an invoice credit equal to one month of recurring payroll fees, applied after the first full month is paid. Not covered: implementation, setup, tax filing, banking, delivery, third-party fees, corrections and other one-off charges. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+
+Free W-2s means standard W-2 processing fees waived for the first applicable tax year; shipping of paper forms and corrections (W-2Cs) are billed separately. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+
+Benefit must be written into the order form, quote or agreement. Client must stay active and in good standing. No cash value, not transferable, not combinable with other discounts unless Paylocity approves in writing. US only. Paylocity may change or end it. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026.
+
+### SurePayroll
+
+Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
+
+Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+
+Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+
+A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
+
+## Free offers limited to certain customers
+
+Some providers stated a free period only for one group or one product, such as startups, referred clients or a PEO. Those are in the full table on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/), with every provider that stated no offer.
+
+## Doing payroll without software
+
+An employer can run payroll itself and file with the IRS directly. What the IRS pages say that takes is on [How do I do payroll myself for a small business?](https://payrollswitchguide.com/how-to-do-payroll-yourself/)
+
+## Who should not switch now
+
+- An employer whose first payday with the new provider would fall after the offer's end date. The end date in each reading above is the provider's own; several are in December 2026.
+- An employer that has not read what the free period leaves out. Several terms above exclude per-employee fees, tax filing fees, setup or year-end forms.
+- An employer under a contract with a notice period at its current provider. What each provider's pages said about leaving is on its cancel page, listed on the [home page](https://payrollswitchguide.com/).
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### Is there payroll software that is free forever?
+
+Among the 19 providers this site reads, none showed a free plan with no end in the readings of December 22, 2026. 14 publish a monthly price and 5 showed no dollar price. This site does not read every payroll product, so it cannot say none exists.
+
+### Which payroll providers have a free trial?
+
+In the latest readings, Buddy Punch stated 14 days free with no credit card required (December 7, 2026), OnPay stated a free first month, Patriot 30 days free, QuickBooks Payroll a free 30-day trial of the monthly base price, and Wave a 30-day free trial of its payroll software. Each provider's terms are quoted above with a link to its page.
+
+### What does a free month of payroll usually leave out?
+
+It depends on the provider's terms. In the readings above, QuickBooks Payroll's trial excludes per-employee, per-contractor and state tax filing fees, Paylocity's free month does not cover implementation, setup or tax filing fees, and ADP's free months exclude off-cycle and delivery fees. Each terms page is linked in its reading.
+
+## Sources
+
+- [Buddy Punch: pricing](https://buddypunch.com/pricing/)
+- [OnPay: offer page](https://onpay.com/get-started/)
+- [Patriot: pricing](https://www.patriotsoftware.com/pricing/)
+- [QuickBooks Payroll: pricing](https://quickbooks.intuit.com/payroll/pricing/)
+- [Wave: payroll](https://www.waveapps.com/payroll)
+- [ADP: offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs)
+- [Paylocity: offer page](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/)
+- [SurePayroll: offer terms](https://www.surepayroll.com/legal/disclaimer)
+- [Every reading for all 19 providers (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 
 This page is information, not tax, legal or payroll advice.

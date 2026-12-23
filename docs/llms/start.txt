@@ -128,6 +128,7 @@ Each page answers: how do I switch to this provider, and what does it need from 
 - [What reports do I need from my old payroll provider to switch?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
 - [What reports does Gusto need from Paychex when I switch?](https://payrollswitchguide.com/what-reports-does-gusto-need-from-paychex/)
 - [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+- [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)
 - [Who does the setup when you switch payroll providers?](https://payrollswitchguide.com/who-does-the-setup-when-switching-payroll-providers/)
 - [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
 - [Who files the W-2s if I switch payroll in December or January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/)

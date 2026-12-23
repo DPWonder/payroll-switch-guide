@@ -123,7 +123,7 @@ Each W-2 date: [When are W-2s due for 2026 wages?](https://payrollswitchguide.co
 - FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - For tax year 2026, California is the only FUTA credit reduction state: employers with wages under California unemployment law check line 2 and complete Schedule A (Form 940), and may owe more FUTA tax. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 - Pub. 15 covers federal tax only: for state or local income tax it says to contact the state or local tax department. It says most employers pay both a federal and a state unemployment tax and points to the U.S. Department of Labor's list of state unemployment agencies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Unemployment sites closed to employers on December 23, 2026: Connecticut, Kansas (on December 15), Maine, Maryland and Texas (maintenance page) ([every state](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#state-sites)).
+- Unemployment sites closed to employers on December 23, 2026: Connecticut, Kansas (on December 15), Maine, Maryland and Texas (maintenance page) ([every state](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)).
 
 More on [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)
 

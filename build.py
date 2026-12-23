@@ -4611,10 +4611,12 @@ def state_sites():
     for r in rs:
         if r["status"] == "planned" and r["until"] < TODAY.isoformat():     # over: the page read had no other notice
             r.update(status="none", label="", says="", page_date="", more="")
+        elif r["status"] in ("closed", "part", "again", "none") and (TODAY - date.fromisoformat(r["read_at"][:10])).days > 1:       # nobody could read it for a day: no status
+            r.update(status="changed" if r["says"] else "unread", label="Not read again since " + long(r["read_at"][:10]).split(",")[0] if r["says"] else "", says=r["says"] and "On " + long(r["read_at"][:10]) + ": " + r["says"])
     return rs
 
 
-SITE_WORDS = {"closed": "Closed", "part": "Open in part", "again": "Open again", "planned": "Planned closing", "none": "No notice found", "unread": "Not read by us"}
+SITE_WORDS = {"closed": "Closed", "part": "Open in part", "again": "Open again", "planned": "Planned closing", "changed": "Notice changed", "none": "No notice found", "unread": "Not read by us"}
 SITE_SAYS = {"none": "The page we read has no notice of an outage for employers. That is no proof that every part works: we sign in nowhere",
              "unread": "This site lets no program read it, so we do not know. Its own page says it"}
 
@@ -4657,13 +4659,17 @@ def sites_token(arg):
         return f"{(h - 1) % 12 + 1}{':' + m if m != '00' else ''} {'AM' if h < 12 else 'PM'} Pacific time"
     if arg == "table":
         out = ["| State | What the agency's own page says |", "|---|---|"]
-        for s in ("closed", "part", "again", "planned"):
+        for s in ("closed", "changed", "part", "again", "planned"):
             out += [f"| {r['state']}: {site_word(r)[0].lower() + site_word(r)[1:]} | {site_says(r)} |" for r in of(s)]
         return "\n".join(out)
     if arg in ("quiet", "refused"):
         return and_list(site_link(r, r["state"]) for r in of("none" if arg == "quiet" else "unread"))
     if arg == "box":
         return "<!--state-box-->"
+    if arg.startswith("state,"):    # a quick answer about one state: "Closed when read on December 23, 2026, at 7:47 AM Pacific time. ..."
+        r = next(x for x in rs if x["state"] == arg[6:])
+        yes = {"closed": "No, by its own page", "part": "In part, by its own page", "again": "Yes, by its own page", "none": "We found no notice on its page", "planned": "Yes, with a closing planned, by its own page"}.get(r["status"], "Not known")
+        return f"{yes}, read on {long(r['read_at'][:10])}, at {sites_token('hour')}. {(r['says'] or SITE_SAYS[r['status']])}. The page it rests on is linked in [its row](#state-sites)."
     if arg.startswith("note,"):     # in that state's own section, as long as its site is not open: "Closed on December 23, 2026: ..."
         r = next(x for x in rs if x["state"] == arg[5:])
         return f"**Its unemployment site, read on {long(r['read_at'][:10])}:** {site_says(r)}.\n\n" if r["status"] in ("closed", "part", "planned") else ""
@@ -4676,8 +4682,9 @@ def state_box():
     opts = "".join(f'<option value="{i}">{r["state"]}</option>' for i, r in enumerate(rs))
     return ('<section class="jb jb--l ld fb" id="state-box" aria-label="Your own state\'s unemployment site for employers">'
             f'<p class="jb-f" id="sb-f" hidden><b>Is your state\'s unemployment site open to employers?</b><label for="sb-s">State</label><select id="sb-s"><option value="">Choose one of {len(rs)}</option>{opts}</select></p>'
-            '<div id="sb-a" aria-live="polite" hidden></div></section>\n'
-            f"<script>{STATE_JS.replace('ROWS', json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')).replace('READ', json.dumps(sites_token('day')))}</script>\n")
+            '<div id="sb-a" aria-live="polite" hidden></div>'
+            f'<p class="jb-s" id="sb-w" hidden><b>More than a day old:</b> this table was last read on {sites_token("day")}. Open the state\'s own page for today.</p></section>\n'
+            f"<script>{STATE_JS.replace('ROWS', json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')).replace('READAT', json.dumps(max(r["read_at"] for r in rs).replace(" ", "T") + ":00-08:00")).replace('READ', json.dumps(sites_token('day')))}</script>\n")
 
 
 STATE_JS = (
@@ -4689,7 +4696,8 @@ STATE_JS = (
     'P[2].appendChild(d.createTextNode((r[1].indexOf("Not")?" on "+D+(r[5]?" (its notice: "+r[5]+")":""):"")+". This can change within hours: that page is newer than this line."));'
     'a.textContent="";P.forEach(function(q){a.appendChild(q)})}'
     'function used(){draw();clearTimeout(tm);tm=setTimeout(function(){if(s.value!==""&&!sent){sent=true;if(typeof window.gtag==="function")window.gtag("event","state_used")}},1200)}'
-    's.addEventListener("change",used);g("sb-f").hidden=false;draw();addEventListener("pageshow",draw)})();')
+    's.addEventListener("change",used);g("sb-f").hidden=false;draw();addEventListener("pageshow",draw);'
+    'var W=g("sb-w"),H=Date.now()-Date.parse(READAT);if(W&&H>108e6)W.hidden=false})();')
 
 
 def w2_forms_box():

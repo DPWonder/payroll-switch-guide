@@ -138,7 +138,7 @@ Each W-2 date: [When are W-2s due for 2026 wages?](/when-are-w2s-due/)
 - {{official:futa_tax,2}}
 - {{official:futa_wage_base,1}}
 - {{official:state_payroll_taxes,0}}
-{{when:..2027-01-15|- Unemployment sites closed to employers on {{sites:day}}: {{sites:closed}} ([every state](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#state-sites)).}}
+{{when:..2027-01-15|- Unemployment sites closed to employers on {{sites:day}}: {{sites:closed}} ([every state](/which-state-unemployment-sites-are-down-for-employers/)).}}
 
 More on [What is FUTA tax, and how much does an employer pay?](/what-is-futa-tax/)
 
