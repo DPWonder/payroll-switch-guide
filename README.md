@@ -18,23 +18,24 @@ Every fact about a provider is read from that provider's own public pages, dated
 
 ## Year-end 2026 and January 2027
 
-Each page carries its dates with the provider's or the agency's own page and the day it was read.
+Each page carries its dates with the provider's or the agency's own page and the day it was read. The short answers below are as of December 23, 2026.
 
 - [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/) All 51, read on the agencies' own pages several times a day; which closed states give employers more time.
-- [What is the last day to run payroll for 2026, by provider?](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) ADP RUN, Gusto, OnPay, Patriot, Paychex Flex, Paycor, QuickBooks Payroll, Square, SurePayroll, Toast, Wave and Justworks.
+- [What is the last day to run payroll for 2026, by provider?](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) Between December 22 and 31, depending on the company and the speed of its direct deposit. ADP RUN, Gusto, OnPay, Patriot, Paychex Flex, Paycor, QuickBooks Payroll, Square, SurePayroll, Toast, Wave and Justworks.
 - [What if payday falls on Friday, January 1, 2027?](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1) Which payroll companies move it, to which side, and which year's Form W-2 the pay goes on.
 - [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/) Last day to start at six providers for a January payday.
 - [When are payroll taxes and forms due, and when are the 2027 paydays?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/) With a 2027 payroll calendar for your own pay schedule.
 - [When are W-2s due for 2026 wages?](https://payrollswitchguide.com/when-are-w2s-due/)
-- [Does my payroll company charge extra for a bonus payroll?](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll) 13 companies.
-- [How long does direct deposit take at each payroll company, and who offers next-day or same-day?](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed) 12 companies.
-- [Is my payroll company down today, and how do I still pay people?](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down) Nine public status pages, and the other ways to pay.
-- [Where do I enter my new 2027 unemployment (SUTA) rate in my payroll software?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027) Eleven products.
-- [Which payroll company is the fastest to set up?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) 11 companies.
-- [When do I cancel the old payroll company if the new one starts in January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel) By company.
-- [When is a payroll tax deposit due if the day is Christmas Day or New Year's Day?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits) The IRS's own days.
-- [Are there 26 or 27 pay periods in 2027?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027) And what happens to a yearly salary.
-- [Can we keep our 401(k) if we leave ADP, Gusto or Paychex payroll?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan)
+- [Does my payroll company charge extra for a bonus payroll?](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll) Not at nine of the 13 companies, by their own pages. ADP's RUN charges a fee and does not show how much.
+- [How long does direct deposit take at each payroll company, and who offers next-day or same-day?](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed) Ten of 12 usually want payroll 2 to 5 business days before payday. The shortest is 1, at ADP (RUN), for eligible businesses.
+- [Is my payroll company down today, and how do I still pay people?](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down) Nine companies have a public status page. A check the employer writes does not need the software.
+- [Where do I enter my new 2027 unemployment (SUTA) rate in my payroll software?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027) In the software's tax settings, or by sending in the state's notice. At ten of 11 products the employer does it.
+- [Which payroll company is the fastest to set up?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) Seven of 11 companies name a time for their own service. Counted in days, the shortest is 2, at ADP, for "some customers".
+- [When do I cancel the old payroll company if the new one starts in January?](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel) At most companies, let the service end only after the last 2026 payroll has been paid. At some of them the day decides who files the 2026 W-2s.
+- [When is a payroll tax deposit due if the day is Christmas Day or New Year's Day?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits) By the next business day: Monday, December 28, 2026 and Monday, January 4, 2027.
+- [Are there 26 or 27 pay periods in 2027?](https://payrollswitchguide.com/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027) A two-week schedule has 26, whatever the weekday, except the Friday schedule that includes January 1: that one has 27 if the New Year's payday is paid on January 4.
+- [Which months have three paydays in 2027?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#three-paydays-2027) One table by weekday, for both alternating weeks.
+- [Can we keep our 401(k) if we leave ADP, Gusto or Paychex payroll?](https://payrollswitchguide.com/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan) Yes, by the pages of ADP, Gusto and Paychex. What changes is how the money and the data reach the plan.
 
 ## What payroll software costs
 

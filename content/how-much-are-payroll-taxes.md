@@ -61,7 +61,11 @@ For nonprofit employers, IRS Publication 15-A (2027), section 3, read on {{oday:
 - {{official:nonprofit_payroll_tax,1}}
 - {{official:nonprofit_payroll_tax,2}}
 
-More on each tax is on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](/payroll-prices-today/)
+{{when:..2027-03-31|**Where does a new 2027 state unemployment (SUTA) rate go?** In the payroll software's tax settings, or by sending in the state's notice. At ten of 11 products the employer does it: [the place in each product](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027).
+
+}}{{when:..2027-01-04|**A tax deposit that falls on Christmas Day or New Year's Day** is due by the next business day: Monday, December 28, 2026 and Monday, January 4, 2027 ([which deposits these are](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)).
+
+}}More on each tax is on [What payroll taxes does an employer pay?](/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](/payroll-prices-today/)
 
 ## Who should not switch now
 

@@ -1348,6 +1348,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/can-i-switch-payroll-providers-mid-year/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, the pages read said yes: 18 of the 19 payroll providers this site reads described a switch in the middle of a year or a quarter on their own public pages, and none said it is not allowed ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -1381,6 +1382,10 @@ This example applies the one filer per quarter rule Gusto's own page states (rea
 | 2026 Forms W-2 | Gusto's page says to file one set only and to tell the prior provider not to file W-2s, provided the full year-to-date history was entered. | 2026 Forms W-2 and W-3 are due to SSA by February 1, 2027, whether filed on paper or electronically. Source: [IRS, irs.gov/instructions/iw2w3](https://www.irs.gov/instructions/iw2w3). |
 
 A second filing for the same quarter is rejected, according to Gusto's page, which is why agreeing the split in writing comes first. The same page says that if the first new check date falls inside a quarter that the old provider already started, the old provider should refund state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and the new provider then collects and pays them. For the other providers' versions of this rule, see the table above.
+
+**When does the old service end?** At most companies, let it end only after the last 2026 payroll has been paid. At some of them the day decides who files the 2026 W-2s ([company by company](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/#when-to-cancel)).
+
+**How fast can the new one be set up?** Seven of 11 companies name a time for their own service. Counted in days, the shortest is 2, at ADP, for "some customers" ([all eleven](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup)).
 
 ## What each provider says about a mid-year or mid-quarter switch
 
@@ -5660,6 +5665,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/how-much-are-payroll-taxes/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, IRS Publication 15 said that for 2027 social security tax is 6.2% each for the employer and the employee on wages up to $192,300, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The rates for 2026 are the same, with social security tax on wages up to $184,500 ([IRS, Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)).
 
@@ -5715,6 +5721,10 @@ For nonprofit employers, IRS Publication 15-A (2027), section 3, read on Decembe
 - Pub. 15-A (2027), section 3: "Wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes unless" the organization pays an employee "less than $100 in a calendar year", or it is a church or church-controlled organization that has filed Form 8274 to elect exemption from social security and Medicare taxes. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Pub. 15-A (2027), section 3: "An organization that is exempt from federal income tax under section 501(c)(3) of the Internal Revenue Code is also exempt from FUTA tax. This exemption can't be waived." It is subject to FUTA tax when it pays wages to employees on behalf of a non-section 501(c)(3) organization, for example as a section 3504 agent or a common paymaster. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Pub. 15-A (2027), section 3: nonprofit organizations that aren't section 501(c)(3) organizations "aren't exempt from withholding federal income, social security, or Medicare tax from their employees' pay, or from paying FUTA tax." Two special rules apply: wages under $100 in a calendar year are not subject to social security and Medicare taxes, and wages under $50 in a calendar quarter are not subject to FUTA tax for that quarter. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+
+**Where does a new 2027 state unemployment (SUTA) rate go?** In the payroll software's tax settings, or by sending in the state's notice. At ten of 11 products the employer does it: [the place in each product](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027).
+
+**A tax deposit that falls on Christmas Day or New Year's Day** is due by the next business day: Monday, December 28, 2026 and Monday, January 4, 2027 ([which deposits these are](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)).
 
 More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -6856,7 +6866,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
-Updated: 2026-12-16
+Updated: 2026-12-23
 
 On December 22, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -6953,6 +6963,8 @@ A separate household version has the same shape: 9 free months over 18 and free 
 ## Free offers limited to certain customers
 
 Some providers stated a free period only for one group or one product, such as startups, referred clients or a PEO. Those are in the full table on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/), with every provider that stated no offer.
+
+**Does an extra run, for a bonus for example, cost more?** Not at nine of the 13 companies, by their own pages. ADP's RUN charges a fee and does not show how much ([what each charges](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll)).
 
 ## Doing payroll without software
 
@@ -7545,12 +7557,17 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026).
 
 An accountant or bookkeeper who moves several clients from one payroll provider to another meets the same switch many times: the same records to bring, the same year-end filings to settle, and a new provider's own setup. Most providers run a programme for firms, and what it gives differs: free payroll for the firm, a portal that shows every client, a discount passed to the client, or a revenue share or referral fee paid to the firm. This page lists what each provider's own page for accountants said on the day it was read, with a link. A firm that takes a revenue share or referral fee from a provider it recommends may owe its clients a disclosure under its own professional rules. It is information, not tax, legal or payroll advice; ask your accountant or your professional body about your own case.
 
 What every provider asks a new customer to bring is on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/), and the timing of a January start is on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+**For clients at year-end, on one sheet to print or copy:** [the last day each payroll company takes a payroll with a 2026 payday](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). It lies between December 22 and 31, depending on the company and the speed of its direct deposit.
+
+**State unemployment sites:** Read on December 23, 2026: closed to employers in Connecticut, Kansas (on December 22), Maine, Maryland, Mississippi (offline, by news reports) and Texas (maintenance page). [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 
 ## What each provider's page for accountants said
 
@@ -10334,7 +10351,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/what-is-payroll-software/
 Checked: 2026-12-05
-Updated: 2026-12-09
+Updated: 2026-12-23
 
 On December 2, 2026, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
 
@@ -10364,6 +10381,8 @@ In alphabetical order; this is a list, not a ranking. Six providers' product pag
 
 Providers whose pages did not state this when read: Gusto, ADP, QuickBooks Payroll, Justworks, Paylocity, Toast Payroll.
 
+**How long before payday does the software want the payroll?** For direct deposit, ten of 12 companies usually want it 2 to 5 business days before payday. The shortest is 1, at ADP (RUN), for eligible businesses ([12 companies side by side](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed)).
+
 ## What stays the employer's job
 
 If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
@@ -10371,6 +10390,10 @@ If the provider defaults, the employer still has to deposit the federal tax and 
 Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 
 Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. The IRS page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+
+**The yearly state unemployment (SUTA) rate** is the employer's part at ten of 11 products: it is entered in the tax settings, or the state's notice is sent in ([where it goes in each](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027)).
+
+**Paying people while the software is down:** nine companies have a public status page, and a check the employer writes does not need the software ([what else is left](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down)).
 
 ## Who should not switch now
 

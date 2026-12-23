@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/is-there-free-payroll-software/
 Checked: 2026-12-07
-Updated: 2026-12-16
+Updated: 2026-12-23
 
 On December 22, 2026, none of the 14 payroll providers that publish a price, out of the 19 this site reads, showed a free plan in this site's latest readings; five of them (Buddy Punch, OnPay, Patriot, QuickBooks Payroll and Wave) stated a free first month or a free trial of 14 to about 30 days ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
@@ -99,6 +99,8 @@ A separate household version has the same shape: 9 free months over 18 and free 
 ## Free offers limited to certain customers
 
 Some providers stated a free period only for one group or one product, such as startups, referred clients or a PEO. Those are in the full table on [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/), with every provider that stated no offer.
+
+**Does an extra run, for a bonus for example, cost more?** Not at nine of the 13 companies, by their own pages. ADP's RUN charges a fee and does not show how much ([what each charges](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll)).
 
 ## Doing payroll without software
 

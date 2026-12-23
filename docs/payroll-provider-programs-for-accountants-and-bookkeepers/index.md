@@ -2,12 +2,17 @@
 
 Source: https://payrollswitchguide.com/payroll-provider-programs-for-accountants-and-bookkeepers/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 9, 2026, Rippling's, OnPay's and Patriot Software's pages for accounting firms each named free payroll or software for the firm itself (Patriot from six active clients), while Deel, Paylocity and SurePayroll named a portal or dashboard for working across client accounts ([Rippling: Partner Program for accounting firms](https://www.rippling.com/partners/accountants-partnership-program), read December 9, 2026).
 
 An accountant or bookkeeper who moves several clients from one payroll provider to another meets the same switch many times: the same records to bring, the same year-end filings to settle, and a new provider's own setup. Most providers run a programme for firms, and what it gives differs: free payroll for the firm, a portal that shows every client, a discount passed to the client, or a revenue share or referral fee paid to the firm. This page lists what each provider's own page for accountants said on the day it was read, with a link. A firm that takes a revenue share or referral fee from a provider it recommends may owe its clients a disclosure under its own professional rules. It is information, not tax, legal or payroll advice; ask your accountant or your professional body about your own case.
 
 What every provider asks a new customer to bring is on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/), and the timing of a January start is on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
+
+**For clients at year-end, on one sheet to print or copy:** [the last day each payroll company takes a payroll with a 2026 payday](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). It lies between December 22 and 31, depending on the company and the speed of its direct deposit.
+
+**State unemployment sites:** Read on December 23, 2026: closed to employers in Connecticut, Kansas (on December 22), Maine, Maryland, Mississippi (offline, by news reports) and Texas (maintenance page). [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 
 ## What each provider's page for accountants said
 

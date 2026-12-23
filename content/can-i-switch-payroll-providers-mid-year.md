@@ -39,6 +39,10 @@ This example applies the one filer per quarter rule Gusto's own page states (rea
 
 A second filing for the same quarter is rejected, according to Gusto's page, which is why agreeing the split in writing comes first. The same page says that if the first new check date falls inside a quarter that the old provider already started, the old provider should refund state and local taxes paid only at quarter-end, SUTA, and FUTA under $500 for that quarter, and the new provider then collects and pays them. For the other providers' versions of this rule, see the table above.
 
+{{when:..2027-01-31|**When does the old service end?** At most companies, let it end only after the last 2026 payroll has been paid. At some of them the day decides who files the 2026 W-2s ([company by company](/who-files-w2s-if-i-switch-payroll/#when-to-cancel)).
+
+}}**How fast can the new one be set up?** Seven of 11 companies name a time for their own service. Counted in days, the shortest is 2, at ADP, for "some customers" ([all eleven](/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup)).
+
 ## What each provider says about a mid-year or mid-quarter switch
 
 {{facts:mid_year_mid_quarter}}

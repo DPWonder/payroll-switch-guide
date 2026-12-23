@@ -75,7 +75,9 @@ In alphabetical order. Each has conditions; the provider's terms page is linked 
 
 Some providers stated a free period only for one group or one product, such as startups, referred clients or a PEO. Those are in the full table on [Which payroll providers have an offer for new or switching customers?](/offers/), with every provider that stated no offer.
 
-## Doing payroll without software
+{{when:..2027-01-31|**Does an extra run, for a bonus for example, cost more?** Not at nine of the 13 companies, by their own pages. ADP's RUN charges a fee and does not show how much ([what each charges](/payroll-w2-1099-fees/#bonus-payroll)).
+
+}}## Doing payroll without software
 
 An employer can run payroll itself and file with the IRS directly. What the IRS pages say that takes is on [How do I do payroll myself for a small business?](/how-to-do-payroll-yourself/)
 

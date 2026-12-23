@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/how-much-are-payroll-taxes/
 Checked: 2026-12-22
+Updated: 2026-12-23
 
 On December 22, 2026, IRS Publication 15 said that for 2027 social security tax is 6.2% each for the employer and the employee on wages up to $192,300, Medicare tax is 1.45% each on all wages, and federal unemployment (FUTA) tax is 6.0% on the first $7,000 paid to each employee, or 0.6% after the maximum state credit ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). The rates for 2026 are the same, with social security tax on wages up to $184,500 ([IRS, Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)).
 
@@ -57,6 +58,10 @@ For nonprofit employers, IRS Publication 15-A (2027), section 3, read on Decembe
 - Pub. 15-A (2027), section 3: "Wages paid to employees of section 501(c)(3) organizations are subject to social security and Medicare taxes unless" the organization pays an employee "less than $100 in a calendar year", or it is a church or church-controlled organization that has filed Form 8274 to elect exemption from social security and Medicare taxes. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Pub. 15-A (2027), section 3: "An organization that is exempt from federal income tax under section 501(c)(3) of the Internal Revenue Code is also exempt from FUTA tax. This exemption can't be waived." It is subject to FUTA tax when it pays wages to employees on behalf of a non-section 501(c)(3) organization, for example as a section 3504 agent or a common paymaster. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
 - Pub. 15-A (2027), section 3: nonprofit organizations that aren't section 501(c)(3) organizations "aren't exempt from withholding federal income, social security, or Medicare tax from their employees' pay, or from paying FUTA tax." Two special rules apply: wages under $100 in a calendar year are not subject to social security and Medicare taxes, and wages under $50 in a calendar quarter are not subject to FUTA tax for that quarter. Source: [IRS, irs.gov/publications/p15a](https://www.irs.gov/publications/p15a).
+
+**Where does a new 2027 state unemployment (SUTA) rate go?** In the payroll software's tax settings, or by sending in the state's notice. At ten of 11 products the employer does it: [the place in each product](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027).
+
+**A tax deposit that falls on Christmas Day or New Year's Day** is due by the next business day: Monday, December 28, 2026 and Monday, January 4, 2027 ([which deposits these are](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)).
 
 More on each tax is on [What payroll taxes does an employer pay?](https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/) What payroll providers charge to run payroll is a separate cost, on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 

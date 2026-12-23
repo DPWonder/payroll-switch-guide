@@ -2,7 +2,7 @@
 
 Source: https://payrollswitchguide.com/what-is-payroll-software/
 Checked: 2026-12-05
-Updated: 2026-12-09
+Updated: 2026-12-23
 
 On December 2, 2026, the IRS page on third-party payroll arrangements said a payroll service provider prepares returns and makes deposits under the client's own EIN, and that using one does not relieve the employer of its duties ([IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)).
 
@@ -32,6 +32,8 @@ In alphabetical order; this is a list, not a ranking. Six providers' product pag
 
 Providers whose pages did not state this when read: Gusto, ADP, QuickBooks Payroll, Justworks, Paylocity, Toast Payroll.
 
+**How long before payday does the software want the payroll?** For direct deposit, ten of 12 companies usually want it 2 to 5 business days before payday. The shortest is 1, at ADP (RUN), for eligible businesses ([12 companies side by side](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed)).
+
 ## What stays the employer's job
 
 If the provider defaults, the employer still has to deposit the federal tax and file returns on time. Suspected provider misconduct can be reported on Form 14157 (by mail, or fax 855-889-7957); IRS says these complaints get expedited handling. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
@@ -39,6 +41,10 @@ If the provider defaults, the employer still has to deposit the federal tax and 
 Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
 
 Employers should make sure the provider uses EFTPS, register for their own EFTPS PIN and use it to check periodically that payments are made. A first missed or late payment is a red flag. The IRS page says online history covers 16 months. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-duties).
+
+**The yearly state unemployment (SUTA) rate** is the employer's part at ten of 11 products: it is entered in the tax settings, or the state's notice is sent in ([where it goes in each](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027)).
+
+**Paying people while the software is down:** nine companies have a public status page, and a check the employer writes does not need the software ([what else is left](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down)).
 
 ## Who should not switch now
 

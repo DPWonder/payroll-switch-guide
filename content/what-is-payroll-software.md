@@ -20,6 +20,8 @@ In alphabetical order; this is a list, not a ranking. Six providers' product pag
 
 {{facts:what_the_software_does}}
 
+**How long before payday does the software want the payroll?** For direct deposit, ten of 12 companies usually want it 2 to 5 business days before payday. The shortest is 1, at ADP (RUN), for eligible businesses ([12 companies side by side](/how-do-i-pay-employees/#direct-deposit-speed)).
+
 ## What stays the employer's job
 
 {{official:employer_stays_liable,1}}
@@ -27,6 +29,10 @@ In alphabetical order; this is a list, not a ranking. Six providers' product pag
 {{official:employer_stays_liable,0}}
 
 {{official:eftps_verify,0}}
+
+**The yearly state unemployment (SUTA) rate** is the employer's part at ten of 11 products: it is entered in the tax settings, or the state's notice is sent in ([where it goes in each](/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027)).
+
+**Paying people while the software is down:** nine companies have a public status page, and a check the employer writes does not need the software ([what else is left](/how-do-i-pay-employees/#payroll-is-down)).
 
 ## Who should not switch now
 
