@@ -4351,9 +4351,9 @@ def paste_days_box(body, url):
         if not src or any(u in REF_URLS for _, u in src):
             raise SystemExit(f"copy button: {name} has no source page of its own, or a partner link")
         tr.append(f'<tr><th scope="row" style="{cell}">{name}</th>'
-                  + "".join(f'<td style="{cell}">{_LASTDAY.sub(lambda m: f"<span data-d={chr(34)}{iso(m)}{chr(34)}>{m.group(0)}</span>", html.escape(x, quote=False))}</td>' for x in c[1:-1])
+                  + "".join(f'<td style="{cell}">{_LASTDAY.sub(lambda m: f"<span data-d={chr(34)}{iso(m)}{chr(34)}>{m.group(0)}</span>", html.escape(plain(x), quote=False))}</td>' for x in c[1:-1])
                   + f'<td style="{cell}">' + ", ".join(f'<a href="{html.escape(u)}" rel="noopener">{html.escape(w, quote=False)}</a>' for w, u in src) + "</td></tr>")
-        tx.append(f"{name}\n" + "\n".join(f"{h}: {_LASTDAY.sub(lambda m: m.group(0) + f'[[{iso(m)}]]', x)}" for h, x in zip(lines[0][1:-1], c[1:-1]))
+        tx.append(f"{name}\n" + "\n".join(f"{h}: {_LASTDAY.sub(lambda m: m.group(0) + f'[[{iso(m)}]]', plain(x))}" for h, x in zip(lines[0][1:-1], c[1:-1]))
                   + "\nSource: " + ", ".join(u for _, u in src))
     title = "Last day to run a payroll with a 2026 payday, by payroll provider"
     note = (f"For employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. † Counted from the provider's own lead "

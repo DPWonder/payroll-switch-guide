@@ -228,6 +228,8 @@ On December 22, 2026, the 19 payroll providers this site reads asked on their ow
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## Reports to get from the old provider before access ends
 
 On December 7, 2026, these were the records providers' own switching pages asked for from the old provider; each name links to the page that asks for it.
@@ -601,6 +603,8 @@ It depends on the provider. For this year's pay history, the pages of Deel, OnPa
 
 Setup help differs just as much: some providers assign a specialist, others guide the customer through self-service. What applies to a small business can differ from what a provider's enterprise or premium page describes, so ask before choosing. This page contains only what each provider's public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## What each provider's own pages say about setup
 
 - **[Gusto](https://payrollswitchguide.com/switch-to-gusto/):** Standard: the customer does Gusto's step-by-step onboarding with help from its team; pricing page says 'Free account setup' and the switching page says no extra fees for setup. Pricing FAQ: for larger teams Gusto can often handle payroll data transfers itself. Gusto's guide says hands-on migration and setup support varies by plan, company size and account; its ADP guide lists migration and account-setup assistance among Premium plan additions. State tax registration is a separately priced service. Offer page: under 10 employees get free Priority Migration Support (scheduled calls, guidance; valued at $149); 10 or more get free Dedicated Migration Support (a specialist enters employee data, payroll history and deductions; valued at $349). Both are free for a business that speaks to Sales and creates an account by January 31, 2027. Source: [gusto.com/product/pricing](https://gusto.com/product/pricing), [gusto.com/resources/guides/switch-payroll-providers](https://gusto.com/resources/guides/switch-payroll-providers), [gusto.com/go/limited-time-migration](https://gusto.com/go/limited-time-migration), read December 7, 12 and 21, 2026.
@@ -691,6 +695,8 @@ Checked: 2026-12-22
 On December 7, 2026, payroll providers' own pages described four ways to settle the quarter of a switch: the employer settles which provider files it (Paychex, Paylocity), in writing for Paycom and Patriot Software; each provider files for the payrolls it ran (SurePayroll); the new provider takes the quarter's unemployment taxes (OnPay, Justworks Payroll, Toast Payroll); or the old provider refunds the quarter's tax money and the new one collects it again (Rippling's 2021 switch guide, Square's blog) ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
 
 On December 7, 2026, the IRS instructions for Form 941 said to file Form 941 only once for each quarter, and they did not discuss two payroll service providers running payroll under the same employer identification number in one quarter ([IRS, Instructions for Form 941](https://www.irs.gov/instructions/i941)). So the IRS does not pick between the old provider and the new one. One return covers the quarter under the employer's own number, and which provider prepares it is settled between the employer and the two providers. Some providers state their own rule on their public pages. This page lists what the IRS and each provider said, with links. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
 
 ## What the IRS says
 

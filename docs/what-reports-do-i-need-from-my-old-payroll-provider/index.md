@@ -7,6 +7,8 @@ On December 22, 2026, the 19 payroll providers this site reads asked on their ow
 
 The names of the reports differ from one system to the next, and a few providers name the exact report to pull. This page gives each provider's own list, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.
+
 ## Reports to get from the old provider before access ends
 
 On December 7, 2026, these were the records providers' own switching pages asked for from the old provider; each name links to the page that asks for it.

@@ -141,7 +141,7 @@
  {
   "slug": "payroll-year-end-checklist",
   "until": "2026-12-23",
-  "title": "Last day to send payroll this year: December 23 to 31, depending on your payroll company",
+  "title": "Last day to send payroll this year: December 22 to 31, depending on your payroll company",
   "head": "Last day to run a 2026 payroll",
   "rows": [
    [
@@ -161,9 +161,9 @@
   "must": [
    "ADP (RUN) December 30",
    "Gusto December 24 at 4-day speed, December 29 at 2-day, December 30 for next-day",
-   "QuickBooks Payroll December 23 when your direct deposit takes 5 banking days, December 29 at 2 and December 30 at 1",
+   "QuickBooks Payroll December 23 when your direct deposit takes 5 banking days",
    "what 12 providers' own pages say",
-   "falls between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit"
+   "falls between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit"
   ]
  },
  {

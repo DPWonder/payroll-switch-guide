@@ -10,6 +10,8 @@ On {{n:day}}, some payroll providers' own pages said they charge no setup fee an
 
 A line such as "no setup fee" is the provider's own statement on the day it was read, not a quote for your business. This page gives each provider's wording, with a link to the page it came from. It is information, not tax, legal or payroll advice; ask the provider for a written quote, and ask your accountant about your own case.
 
+{{when:..2027-01-07|**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}
+
 ## Setup fee by provider, as each one's own page states it
 
 One line per provider, A to Z, with the page and the day it was read. "Not stated" means the pages read gave no setup fee either way; ask that provider for a written quote.

@@ -13,6 +13,8 @@ It depends on the provider. For this year's pay history, the pages of Deel, OnPa
 
 Setup help differs just as much: some providers assign a specialist, others guide the customer through self-service. What applies to a small business can differ from what a provider's enterprise or premium page describes, so ask before choosing. This page contains only what each provider's public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
+{{when:..2027-01-07|**For a January start,** the last day to start and the listed price stand together in one table: [six providers side by side](/when-to-switch-payroll-to-start-january-1/#your-january), on a page of this site where referral links are marked.}}
+
 ## What each provider's own pages say about setup
 
 {{facts:who_does_setup_and_cost}}

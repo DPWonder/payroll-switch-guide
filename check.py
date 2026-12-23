@@ -6,8 +6,10 @@
 """
 import csv
 import json
+import os
 import re
 import struct
+import subprocess
 import sys
 from datetime import date, timedelta
 from pathlib import Path
@@ -21,6 +23,21 @@ DISPARAGE = r"\b(scam|rip-?off|terrible|awful|worst|avoid at all costs|nightmare
 FIRST_PERSON = r"\b(I|we) (tested|tried|used|recommend|switched)\b"
 NEEDS_FULL = {"provider", "question", "tracker", "offers", "home"}       # full rule set
 NEEDS_WHO = {"provider", "question"}                                    # "Who should not switch now"
+
+def last_publish():
+    """The files of docs/ in the last commit; nothing when this is a trial copy without git."""
+    r = subprocess.run(["git", "ls-tree", "-r", "--name-only", "HEAD", "docs"], cwd=ROOT, capture_output=True, text=True)
+    return [x for x in r.stdout.split("\n") if x.endswith(("/index.html", "/index.md", ".xml", ".txt"))] if (ROOT / ".git").exists() else []
+
+
+def vanished(names, docs):
+    allowed = {s for s in os.environ.get("ALLOW_GONE", "").split(",") if s}
+    out = [f"{x}: on the site since the last publish and missing from this build" for x in names
+           if not (docs.parent / x).exists() and x.split("/")[1] not in allowed]
+    if (ROOT / ".git").exists() and len(names) < 200:
+        out.append(f"only {len(names)} files of the last publish could be read: nothing was really compared")
+    return out
+
 
 pages = build.all_pages()
 slugs = {p["slug"] for p in pages}
@@ -621,6 +638,9 @@ if "--built" in sys.argv:
             problems.append(f"{p['slug']}: not built")
             continue
         h = f.read_text()
+        raw = re.search(r"[^\]\n]{0,40}\]\((?:#|/|https?:)", h)      # Markdown a reader would see as code, in the page or in what its copy button hands over (12-22)
+        if raw:
+            problems.append(f"{p['slug']}: raw link code on the built page: {build.html.unescape(raw.group(0))!r}")
         if not (d / "index.md").exists():
             problems.append(f"{p['slug']}: no Markdown copy")
         if p.get("handoff_checked") and build.pair_of(p["slug"]):   # W: a hand-checked handoff section must pass, or the page stays noindex
@@ -1070,7 +1090,7 @@ if "--built" in sys.argv:
             days = lambda s: {build._last_day(m) for m in build._LASTDAY.finditer(s)}
             for name, said in re.findall(r"^- \*\*(.+?):\*\* (.*)", re.sub(r"\{\{when:[^|]*\||\}\}", "", short.group(1)) if short else "", re.M):
                 row = next((r for r, n in zip(rows, names) if n.replace("(", "").replace(")", "") == name), None)
-                cell = row.strip().strip("|").split("|")[1] if row else ""
+                cell = re.sub(r" \(passed\)|(?<=\()passed; ", "", row.strip().strip("|").split("|")[1]) if row else ""      # the build has marked the days that are over in the row, not yet in the list
                 if not row or not days(said) <= days(cell) or (days(said) and min(days(said)) != min(days(cell))) or (not days(said) and "No direct deposit day" not in cell):
                     problems.append(f"{p['slug']}: the days shown for {name} above the table are not those of its row, or leave its earliest day out")
         if "<!--paste-days-->" in p["body"]:        # the same button under a table of last days: every row, every source page
@@ -1090,6 +1110,10 @@ if "--built" in sys.argv:
     for forbidden in ("BRIEF.md", "RESUME.md", "GROWTH.md", "RUNBOOK.md", "CLAUDE.md"):
         if (docs / forbidden).exists():
             problems.append(f"docs/{forbidden} must not be published")
+    # every address of the last publish is still there: search engines and answers link it. "All green" used to say only that the pages
+    # it found were right, never that one was missing (2026-12-22). A page taken down on purpose: ALLOW_GONE=slug,slug or redirects.json.
+    compared = last_publish()
+    problems += vanished(compared, docs)
 
 if "--built" in sys.argv:
     home_links = INBOUND  # {page: the pages that link it}
@@ -1101,7 +1125,7 @@ if "--built" in sys.argv:
             problems.append(f"{p['slug']}: the home page does not link it")
         if len(frm - {"index"}) < 3:
             problems.append(f"{p['slug']}: linked from only {len(frm - {'index'})} pages besides the home page (3 at least)")
-print(f"{len(pages)} pages checked, {len(problems)} problems")
+print(f"{len(pages)} pages checked, {len(problems)} problems" + (f"; {len(compared)} files of the last publish compared with this build" if "--built" in sys.argv else ""))
 for x in problems:
     print(" -", x)
 long_titles = sorted(((len(p["title"]), p["slug"]) for p in pages if len(p.get("title", "")) > 75), reverse=True)

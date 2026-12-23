@@ -8,7 +8,7 @@ opening: answer
 checked: 2026-12-22
 description: Last day to run a 2026 payroll for direct deposit at ADP, Gusto, Paychex, QuickBooks, Square and 6 more, from their own pages; W-2, 941 and 940 due dates.
 ---
-The last day to send a payroll with a 2026 payday falls between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_due_date_2026,0}}), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).
+The last day to send a payroll with a 2026 payday falls between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_due_date_2026,0}}), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).
 
 <!--my-last-day-->
 
@@ -17,7 +17,7 @@ The last day to send a payroll with a 2026 payday falls between December 23 and 
 {{when:..2026-12-31|- **ADP RUN:** December 30; for changes, before December 29 if RUN & Done runs it by itself
 - **Gusto:** December 24 at 4-day speed, December 29 at 2-day
 - **Paychex Flex:** December 29, by the two days it recommends; ask Paychex for your day and hour. Changes to 2026: before your first payroll with a 2027 check date, December 31, 4 PM, at the latest
-- **QuickBooks Payroll:** December 23 at 5 banking days, December 29 at 2; earlier if a state holiday falls in between}}
+- **QuickBooks Payroll:** December 23 at 5 banking days, December 22 if it skips [the 24th](#december-24), December 29 at 2; earlier if a state holiday falls in between}}
 
 {{when:..2026-12-31|**Payday on Friday, January 1?** It is a bank holiday. Paid December 31 instead, it counts for 2026 and has to be sent by the days above: [what nine companies do with it](#payday-january-1).}}
 
@@ -25,7 +25,7 @@ The last day to send a payroll with a 2026 payday falls between December 23 and 
 
 <!--/my-last-day-->
 
-A payroll year-end is a short list of federal dates and checks: the last forms for 2026 wages, and the figures that change for 2027. Each is given as the IRS or SSA page states it, with the date it was read. State forms and dates come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+Federal dates, forms and 2027 figures are given as the IRS or SSA page states them, with the day each was read. State forms and dates come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## The 2026 payroll year-end checklist, by date
 
@@ -50,7 +50,7 @@ The readings behind the table:
 
 ## What is the last day to run payroll for 2026, by provider? {#last-day-2026-payroll}
 
-Between December 23 and December 31, 2026, depending on the provider and the speed of its direct deposit. Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. December 24 is a banking day ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/)), although federal offices are closed ([Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on)).
+Between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit. Each day below is for employees paid by direct deposit on Thursday, December 31, 2026, unless the cell says otherwise. December 24 is a banking day ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/)), although federal offices are closed ([Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on)).
 
 <!--january-line-->
 
@@ -63,7 +63,7 @@ Between December 23 and December 31, 2026, depending on the provider and the spe
 | [Patriot Software](/switch-to-patriot-software/) | December 24† at 4 banking days, December 29† at 2, December 30† when funded ahead, 8 PM ET | Through its support, with a possible fee for each amended quarter; S corporation health premiums until January 10 | [Lead times](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options), [changes](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings), [S corp premiums](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update) |
 | [Paychex Flex](/switch-to-paychex/) | December 29†: for direct deposit around the holidays its 2021 year-end guide asks for at least two banking days before the check date, and its payroll demonstration of October 2025 recommends two days. Its page for 2026 names no direct deposit day: ask Paychex for your day and hour. December 31, 4 PM local time, is its deadline to report 2026 payroll information or changes, or before your first payroll with a 2027 check date if that comes first | Through your service representative, with an additional charge and a processing delay | [Paychex's tax and year-end page](https://go.paychex.com/tax-filing), [2021 guide (PDF)](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf), [payroll demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex) |
 | [Paycor](/switch-to-paycor/) | December 29, 3 PM ET | Reopening 2026 costs at least $750; the notice to keep the books open was due December 4, 2026 | [Paycor's year-end kit (PDF)](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), [hour](https://www.paycor.com/holiday-paycheck-processing-dates/) |
-| [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | December 23† when your direct deposit takes 5 banking days, December 29† at 2 and December 30† at 1, 5 PM PT. December 31†, before 7 AM PT, with same-day deposit. Same-day and 1-day come with Premium and Elite, 1-day also with Desktop Assisted. It processes nothing on a state holiday | Online: W-2 errors by January 3 in its final payroll checklist, by January 6 on its help page; the earlier day meets both. Desktop Assisted: errors could be fixed through December 15 | [Lead times](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US), [final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548) |
+| [QuickBooks Payroll](/switch-to-quickbooks-payroll/) | December 23† when your direct deposit takes 5 banking days, December 22† if QuickBooks skips [the 24th](#december-24), December 29† at 2 and December 30† at 1, 5 PM PT. December 31†, before 7 AM PT, with same-day deposit. Same-day and 1-day come with Premium and Elite, 1-day also with Desktop Assisted. It processes nothing on a state holiday | Online: W-2 errors by January 3 in its final payroll checklist, by January 6 on its help page; the earlier day meets both. Desktop Assisted: errors could be fixed through December 15 | [Lead times](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US), [final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548) |
 | [Square Payroll](/switch-to-square-payroll/) | December 24† at 4 business days, December 29† once two-day payroll is approved, 8 PM PT. December 30† with instant payments from a Square balance. Square says a bank holiday does not move its four-day due dates, so your account may show December 25 | By January 6 (the third business day of the year): every 2026 payment submitted and recorded | [Two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [holidays](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule), [instant payments](https://squareup.com/help/us/en/article/6917-square-payroll-pay-your-team-faster-using-your-square-balance), [run payroll](https://squareup.com/help/us/en/article/5855-run-payroll), [W-2s](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s) |
 | [SurePayroll](/switch-to-surepayroll/) | December 29† at its 2 business days for direct deposit. It calls the last business day before year end the practical cutoff; a run sent on the 31st may not process in time | Payroll processed after December 31 counts for the next tax year, its article says | [Direct deposit](https://www.surepayroll.com/resources/terminology/direct-deposit), [year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end) |
 | [Toast Payroll](/switch-to-toast-payroll/) | December 28†, 4 PM CT, its due date (an older page of its own says 4:20 PM). The latest it names is December 30†, 4:20 PM CT, with no buffer for delays. Before going live on Toast POS it asks for four days. Off-cycle payrolls go before the last payroll of the year | By January 6; later changes miss the fourth-quarter and annual filings | [When employees are paid](https://support.toasttab.com/en/article/Toast-Payroll-When-Will-My-Employees-Be-Paid), [due dates](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020), [year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist) |
@@ -77,7 +77,7 @@ Between December 23 and December 31, 2026, depending on the provider and the spe
 
 {{when:..2026-12-31|**No payroll at all yet in 2026,** for example for the owner of an S corporation? Paid by check, a first payroll can still have a December 31 payday: [where, by which day, and what has to be ready first](/payroll-cost-for-s-corp-owner/#by-december-31).}}
 
-The payday decides the year, not the days worked: pay with a check date up to December 31, 2026 goes on the 2026 Form W-2 ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). Direct deposit has to be sent days before that, so the last day depends on the provider. An employer leaving a provider at the end of the year needs that provider's day, bonuses included.
+The payday decides the year, not the days worked: pay with a check date up to December 31, 2026 goes on the 2026 Form W-2 ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read {{oday:w2_calendar_year,0}}). An employer leaving a provider at the end of the year needs that provider's day, bonuses included.
 
 The last day to send the first payroll of 2027 at a new provider is on [Is it too late to switch payroll providers before January 1, 2027?](/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
@@ -89,7 +89,7 @@ January 1 is a bank holiday, so direct deposit cannot arrive that day ([Federal 
 
 | Payroll company | Does it move by itself? | What its pages say about a payday on a bank holiday |
 |---|---|---|
-| ADP (RUN) | No, you change it | To pay the business day before, adjust the check date ([ADP](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day)) |
+| ADP (RUN) | No, ask ADP | To pay the business day before, adjust the check date ([ADP](https://sbshrs.adpinfo.com/blog/rules-for-providing-time-off-and-paying-employees-on-veterans-day)); after your first payroll, ADP's service team changes it ([RUN guide](https://sbshrs.adpinfo.com/getting-started-with-adp)) |
 | Gusto | Yes, to December 31 | The payday moves to the business day before ([pay schedules](https://support.gusto.com/article/100758806100000/add-change-or-remove-a-pay-schedule-for-admins)) |
 | OnPay | No, you change it | Change the check date to December 31; submit by December 25 at a 4-day turnaround, December 29 at 2-day ([New Year's Day](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027)) |
 | Patriot Software | No, you change it | Paid the next banking day, January 4†, unless you pay one day earlier ([bank holidays](https://help.patriotsoftware.com/en/articles/15383363-patriot-direct-deposit-bank-holidays)). For Auto Payroll, whether the payday moves is not stated ([Auto Payroll](https://help.patriotsoftware.com/en/articles/15383477-how-to-set-up-and-manage-auto-payroll)) |
@@ -107,7 +107,8 @@ Read December 21 and 22, 2026; A to Z, not a ranking. † The next banking day, 
 
 Federal offices are closed on Thursday, December 24, 2026, by [Executive Order 14444](https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on); banks are not covered by it, and direct deposit runs. The one bank holiday that week is Friday, December 25 ([Federal Reserve](https://www.frbservices.org/news/fed360/dates-to-remember/), read {{oday:december_24_2026,1}}).
 
-- {{official:december_24_2026,0}}
+**QuickBooks may still skip the 24th.** After a similar order in December 2025, its team wrote that deposits would wait for the next banking day ([QuickBooks Community, December 19, 2025](https://quickbooks.intuit.com/community/employees-and-payroll-2/question-on-12-24-and-12-26-federal-holiday-6700), read December 21, 2026). If so again, five-day payroll for December 31 was due December 22. From the 23rd, ask QuickBooks or use paper checks.
+
 - {{official:december_24_2026,1}}
 - {{official:december_24_2026,2}}
 
@@ -173,7 +174,7 @@ The IRS pages read give no later date for a change at year-end. They point to th
 
 ### What is the last day to run payroll for 2026?
 
-For employees paid by direct deposit on Thursday, December 31, 2026, it depends on the provider and on how fast its direct deposit is: QuickBooks December 23 at 5 banking days, 29 at 2, 30 at 1 or 31 with same-day deposit, Gusto December 24, 29 or 30, OnPay December 25 or 29, Toast and Wave December 28, Paycor December 29, Paychex December 29 by the two days it recommends, and ADP RUN December 30. OnPay's list asked for year-end bonus runs "before" December 22. The provider prints some of these days; this site counted the others from its lead time. The table on this page has all 12, with links (read December 21 and 22, 2026).
+For employees paid by direct deposit on Thursday, December 31, 2026, it depends on the provider and on how fast its direct deposit is: QuickBooks December 23 at 5 banking days (December 22 if it skips the 24th), 29 at 2, 30 at 1 or 31 with same-day deposit, Gusto December 24, 29 or 30, OnPay December 25 or 29, Toast and Wave December 28, Paycor December 29, Paychex December 29 by the two days it recommends, and ADP RUN December 30. OnPay's list asked for year-end bonus runs "before" December 22. The provider prints some of these days; this site counted the others from its lead time. The table on this page has all 12, with links (read December 21 and 22, 2026).
 
 ### What payroll figures change for 2027?
 
