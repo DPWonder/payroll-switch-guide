@@ -53,7 +53,18 @@ The plans do not include the same things, and the sums leave out offers, state f
 
 Offers for new or switching customers, with their terms and end dates, are on [Which payroll providers have an offer for new or switching customers?](/offers/)
 
-## One provider's price on a page of its own
+{{when:..2027-01-07|## Answers for the days around January 1
+
+}}{{when:..2026-12-31|- [What is the last day to run payroll for 2026?](/payroll-year-end-checklist/#last-day-2026-payroll) 12 companies side by side.
+- [Does a payroll run for a bonus cost extra?](/payroll-w2-1099-fees/#bonus-payroll) 13 companies.
+}}{{when:..2027-01-07|- [Which payroll company is the fastest to set up?](/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) 11 companies.
+- [Is my payroll company down, and how do I still pay people?](/how-do-i-pay-employees/#payroll-is-down)
+- [Which state unemployment sites are down for employers?](/which-state-unemployment-sites-are-down-for-employers/)
+- [A payroll tax deposit falls on Christmas Day or New Year's Day: when is it due?](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)
+- [When do I cancel the old payroll company if the new one starts in January?](/who-files-w2s-if-i-switch-payroll/#when-to-cancel)
+- [Can we keep our 401(k) if we leave our payroll company?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan)
+
+}}## One provider's price on a page of its own
 
 Each page below gives one provider's plans, prices, offers and extra fees as its own pages showed them, with the day they were read.
 
@@ -63,7 +74,7 @@ Each page below gives one provider's plans, prices, offers and extra fees as its
 
 - "Base" is a monthly fee for the account; "per employee" or "per person" is charged for each person paid.
 - A provider with no dollar figure publishes none; this site does not estimate one.
-- Fees outside the monthly price, such as year-end forms, are on [What do payroll providers charge for year-end W-2s and 1099s?](/payroll-w2-1099-fees/) and each provider's cost page.
+- Fees outside the monthly price, such as year-end forms, are on [What do payroll providers charge for year-end W-2s and 1099s?](/payroll-w2-1099-fees/) and each provider's cost page. An extra run, for a bonus for example: [what 13 companies charge](/payroll-w2-1099-fees/#bonus-payroll).
 
 ## Quote these figures in an article or report
 
